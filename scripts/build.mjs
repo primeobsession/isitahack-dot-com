@@ -43,7 +43,7 @@ const SITE = {
   xHandle: "@isitahack",
   tagline:
     "Public-source fact-checks of security news. Each incident carries a label (Confirmed, Reported, Unverified, Rumor, Debunked, Not established), source links, and a dated update log.",
-  footer: "Made for entertainment using AI. Not endorsed by anyone named here.",
+  footer: "Researched by AI agents from public sources. Not endorsed by anyone named here.",
   repo: "https://github.com/primeobsession/isitahack-dot-com",
   x: "https://x.com/isitahack",
   // The email follow service: a story's updates, or a daily or weekly summary. It runs apart from
@@ -173,7 +173,7 @@ ${body}
 <div>
 ${WORDMARK}
 <p class="disclaimer-short">${esc(disclaimer)}</p>
-<p class="meta">Researched and organized by AI agents from public sources. Not security, legal, financial or safety advice.</p>
+<p class="meta">A person approves only the final verdict. Not security, legal, financial or safety advice.</p>
 </div>
 <nav class="footer-nav" aria-label="Footer">
 <a href="${home}#incidents">Incidents</a>

@@ -127,6 +127,7 @@ rule("a likely verdict named in a note", (t) => t.swap("notes/background.md", "\
 rule("an incident with no answer group", (t) => t.head((h) => { delete h.answer_group; }), /answer_group: missing \(required\)/);
 rule("an incident with no incident type", (t) => t.head((h) => { delete h.incident_type; }), /incident_type: missing \(required\)/);
 rule("an incident type outside the three", (t) => t.head((h) => { h.incident_type = "ransomware"; }), /incident\.json\.incident_type: "ransomware" is not one of/);
+rule("a disclaimer with the old wording", (t) => t.head((h) => { h.disclaimer = "Made for entertainment using AI. Not endorsed by anyone named."; }), /incident\.json\.disclaimer: must start "Researched by AI agents from public sources\. Not endorsed by "/);
 rule("an answer that opens with its label", (t) => t.swap("questions.csv", "answered,Not shown by any public source.", "answered,Reported. Not shown by any public source."), /questions\.csv row 1, answer_text: starts with the label "Reported"; the page shows the label beside the answer/);
 rule("a main answer labelled with a claim-only label", (t) => t.swap("questions.csv", ",Reported,c004;c001", ",Debunked,c004;c001"), /label: the main question is labelled Debunked; a main answer is Confirmed, Reported or Not established/);
 rule("filed as a stated hack while the main answer is not Confirmed", (t) => t.head((h) => { h.answer_group = "hack-stated"; }), /answer_group: "hack-stated" needs the main question to be labelled Confirmed; it is labelled Reported/);

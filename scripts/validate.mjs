@@ -52,6 +52,8 @@ const VAGUE_QUESTION = /^(was|is|were|are|did|does|do|has|have|had|can|could|wil
 const MAIN_QUESTION_MAX = 70;
 // A story is resolved after this many days with no update, across at least this many checks.
 const RESOLVED_QUIET_DAYS = 7, RESOLVED_CHECKS = 2;
+// Every story page says first how it was made, then who has not endorsed it.
+const DISCLAIMER_START = "Researched by AI agents from public sources. Not endorsed by ";
 const RESOLVED_UPDATES = new Set(["added", "updated", "label_change", "correction"]);
 const show = (v) => JSON.stringify(v);
 
@@ -203,6 +205,7 @@ export function loadIncident(dir) {
   let head;
   try { head = readJson(headPath); } catch (e) { return { errs: [`incident.json: not valid JSON (${e.message})`], ...empty }; }
   checkJson(INCIDENT_SCHEMA, head, "incident.json", errs);
+  if (typeof head.disclaimer === "string" && !head.disclaimer.startsWith(DISCLAIMER_START)) errs.push(`incident.json.disclaimer: must start ${show(DISCLAIMER_START)}, then name who the page mentions`);
   if (head.slug !== basename(resolve(dir))) errs.push(`incident.json.slug: ${show(head.slug)} must equal the folder name ${show(basename(resolve(dir)))}`);
 
   // tables, then foreign keys between them

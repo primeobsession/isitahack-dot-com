@@ -168,7 +168,7 @@ function renderQuote(lines) {
   // "> **Lead.** text" is a callout.
   const lead = paras[0] && paras[0].match(/^\*\*(.+?)\*\*\s*(.*)$/);
   if (lead) {
-    const kind = /entertainment/i.test(paras.join(" ")) ? "callout disclaimer" : /^STATUS/i.test(lead[1]) ? "callout status" : "callout";
+    const kind = /not endorsed/i.test(paras.join(" ")) ? "callout disclaimer" : /^STATUS/i.test(lead[1]) ? "callout status" : "callout";
     const first = `<p><strong class="callout-lead">${inline(lead[1], { links: false })}</strong> ${inline(lead[2])}</p>`;
     const rest = paras.slice(1).map((p) => `<p>${inline(p)}</p>`);
     return `<aside class="${kind}">\n${[first, ...rest].join("\n")}\n</aside>`;

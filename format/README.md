@@ -42,6 +42,7 @@ Each field has a `description` saying what it is for. Those two files are the fi
 | A number that changes over time, or a comparison | `charts/<id>.csv` plus an entry in `incident.json` `charts` |
 | A key number or time for the top of the page | `incident.json` `figures` |
 | A picture or diagram | `images/` plus an entry in `incident.json` `images` |
+| The line that says how the page was made and who has not endorsed it | `incident.json` `disclaimer`. It starts "Researched by AI agents from public sources. Not endorsed by" and then names the organisations the page mentions (checked) |
 | Who or what the incident is about | `incident.json` `subject` (the build draws the incident's picture from it) |
 | Whether it is an outage, a breach or an attack | `incident.json` `incident_type`, chosen by what happened, not by the suspected cause |
 | Whether the thing that went down is back | `incident.json` `service`: a state (`down`, `partly-back`, `back`) and the Confirmed or Reported claim that says so. Leave it out when nothing went down or no claim says |

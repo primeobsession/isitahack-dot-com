@@ -2,7 +2,7 @@
 
 Public-source fact-checks of security news. Each incident carries a label (Confirmed, Reported, Unverified, Rumor, Debunked, Not established), source links, and a dated update log.
 
-Made for entertainment using AI. Not endorsed by anyone named on the site.
+Researched by AI agents from public sources. A person approves only the final verdict. Not endorsed by anyone named on the site.
 
 ## How it works
 
