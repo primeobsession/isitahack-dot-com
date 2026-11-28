@@ -10,7 +10,7 @@
   "subject": {
     "name": "Equinor",
     "kind": "energy",
-    "about": "Equinor is an international energy company headquartered in Norway, with around 25,000 employees in more than 20 countries. It produces oil, gas and renewable energy and is a major supplier of energy to Europe.",
+    "about": "Equinor is an international energy company headquartered in Norway, with around 25,000 employees and offices in more than 20 countries. It produces oil, gas and renewable energy and is a major supplier of energy to Europe.",
     "about_url": "https://www.equinor.com/about-us"
   },
   "lead_image": "equinor-fornebu",
@@ -20,7 +20,7 @@
       "title": "Equinor's offices at Martin Linges vei 33, Fornebu, Norway",
       "file": "images/equinor-fornebu.jpg",
       "alt": "A large white office building with long blocks stacked across each other, one cantilevered over a paved square, under a clear blue sky.",
-      "caption": "Equinor's head office at Fornebu, outside Oslo, December 2025. Shown to place the story; the building itself is not part of the incident.",
+      "caption": "Equinor's offices at Fornebu, outside Oslo, December 2025. Shown to place the story; the building itself is not part of the incident.",
       "credit": "Ssu, CC BY-SA 4.0, via Wikimedia Commons",
       "rights": "licensed",
       "source_url": "https://commons.wikimedia.org/wiki/File:Equinor,_Martin_Linges_vei_33,_Fornebu_i_B%C3%A6rum.jpg",
@@ -39,7 +39,7 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "Equinor is one of Europe's largest energy suppliers, and Norway's security authority says the same flaw hit several organisations. Equinor says production was not affected, and no effect on energy supply or customers has been reported.",
-  "who_is_affected": "Equinor's own IT systems and staff; Equinor says production, partners and suppliers were not affected, and nobody outside has been asked to act. Organisations that use Microsoft's Azure API Management are told by Norway's security authority to change their stored secrets and tokens.",
+  "who_is_affected": "Equinor's own IT systems and staff. Equinor says production was not affected and it sees no sign of harm to partners or suppliers. Norway's security authority tells organisations using Microsoft's Azure API Management to change their stored secrets and tokens.",
   "known": [
     {
       "text": "Equinor says it detected an ongoing cyber-attack against some of its IT systems on Nov 17, 2026.",
