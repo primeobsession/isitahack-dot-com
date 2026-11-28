@@ -15,7 +15,7 @@
   },
   "lead_image": "dwp-adelphi",
   "incident_type": "outage",
-  "answer_group": "unclear",
+  "answer_group": "hack-stated",
   "service": {
     "state": "down",
     "claim_id": "c002"
@@ -35,7 +35,11 @@
       "claim_id": "c001"
     },
     {
-      "text": "Some DWP online services went offline on Nov 27 and were still down on the morning of Nov 28, with no return time given.",
+      "text": "DWP said on Nov 28 that it was a cyber attack, an attempt to gain unauthorised access to its systems.",
+      "claim_id": "c026"
+    },
+    {
+      "text": "Some DWP online services went offline on Nov 27 and were still down on the afternoon of Nov 28, with no return time given.",
       "claim_id": "c002"
     },
     {
@@ -45,7 +49,7 @@
   ],
   "not_known": [
     {
-      "text": "What kind of cyber incident it was, and whether anyone got into DWP's systems.",
+      "text": "Whether the attackers got into DWP's systems, how, and who they were.",
       "question_id": "q001"
     },
     {
