@@ -1,0 +1,107 @@
+{
+  "format_version": 1,
+  "slug": "2026-11-tfl-oyster-photocard-breach",
+  "title": "TfL Oyster photocard website breach, Nov 2026",
+  "also_called": [
+    "the Oyster photocard breach",
+    "the TfL data breach",
+    "the TfL photocard hack"
+  ],
+  "subject": {
+    "name": "TfL",
+    "kind": "government",
+    "about": "Transport for London (TfL) is London's public transport authority. It runs the Underground, Overground, buses, trams and the Elizabeth line, and issues Oyster photocards that give eligible people, such as children, students and older Londoners, free or discounted travel.",
+    "about_url": "https://www.bleepingcomputer.com/news/security/transport-for-london-breach-exposes-265-000-oyster-card-users-data/"
+  },
+  "lead_image": "oyster-reader-greenland-pier",
+  "images": [
+    {
+      "id": "oyster-reader-greenland-pier",
+      "title": "Oyster card reader at Greenland Pier, London",
+      "file": "images/oyster-reader-greenland-pier.jpg",
+      "alt": "A blue and white Oyster card reader on a post at a river pier, with the River Thames and buildings on the far bank behind it under a grey sky.",
+      "caption": "An Oyster card reader at Greenland Pier on the Thames, January 2025. The breach was on TfL's photocard website; card readers were not part of it.",
+      "credit": "Tom Page, CC BY-SA 2.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Oyster_card_reader_Greenland_Pier_2025-01-16.jpg",
+      "sha256": "7b71e86249997f159a6dd3638e241a8e238f2d5aa1d39dc0064d6bc5bed76153",
+      "width": 1920,
+      "height": 1280
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-11-16",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Transport for London, the Information Commissioner's Office, any news outlet, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "TfL says about 265,000 Oyster photocard customers may have had personal details exposed, among them children, students and Londoners aged 60 and over. Travel was not affected.",
+  "who_is_affected": "Oyster photocard holders whose web accounts were accessed; TfL emailed them on Nov 18. Cards still work for travel. TfL will ask for a new password and security answer when the website returns, and asks you to change them anywhere else you used the same ones.",
+  "known": [
+    {
+      "text": "TfL says suspicious activity on its Oyster photocard website on Nov 16, 2026, led to unauthorised access to personal information in customers' web accounts.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "TfL estimates that about 265,000 photocard customers may have been affected.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Names, email addresses, phone numbers, home addresses, dates of birth and security questions and answers may have been exposed.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "TfL took the photocard website offline on Nov 16; photocards still work for travel.",
+      "claim_id": "c005"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How the attackers got in, and who they were.",
+      "question_id": "q007"
+    },
+    {
+      "text": "Whether the photocard website is back. It was offline with no return date on Nov 20, and TfL's own page could not be read on Nov 28.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Whether the exposed details have been misused. TfL says it has seen no evidence of that so far; that is not a finding."
+    }
+  ],
+  "figures": [
+    {
+      "value": "~265,000",
+      "label": "Customers who may be affected",
+      "detail": "TfL's estimate, Nov 19",
+      "claim_id": "c002"
+    },
+    {
+      "value": "Nov 16",
+      "label": "TfL finds the breach",
+      "detail": "Website taken offline",
+      "claim_id": "c007"
+    },
+    {
+      "value": "Nov 18",
+      "label": "Affected customers emailed",
+      "detail": "TfL also told the ICO",
+      "claim_id": "c008"
+    }
+  ],
+  "sections": [
+    { "type": "claims", "title": "What has TfL said?", "group": "incident", "open": true },
+    { "type": "claims", "title": "What data was exposed?", "group": "data", "open": true },
+    { "type": "claims", "title": "Who is affected?", "group": "users", "open": true },
+    { "type": "claims", "title": "Is the photocard website back?", "group": "service", "open": true },
+    { "type": "claims", "title": "Can people still travel?", "group": "impact", "open": true },
+    { "type": "questions", "title": "Questions people are asking", "open": true },
+    { "type": "claims", "title": "How did the attackers get in?", "group": "cause", "open": true },
+    { "type": "claims", "title": "What has TfL done since?", "group": "response", "open": true },
+    { "type": "claims", "title": "Has TfL been hacked before?", "group": "context", "open": true },
+    { "type": "claims", "title": "About TfL", "group": "about", "open": true },
+    { "type": "timeline", "title": "Timeline of the Oyster photocard breach" }
+  ]
+}
