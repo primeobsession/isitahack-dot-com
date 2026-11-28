@@ -41,7 +41,7 @@
   "who_is_affected": "People who use pCloud Pass. pCloud says a small number of users' email addresses were exposed and those users were sent a notification. It says stored passwords were not compromised. pCloud says it never asks for your Master Password or recovery words by email, phone or chat.",
   "known": [
     {
-      "text": "pCloud says a cyberattack targeted its pCloud Pass password manager and was promptly contained.",
+      "text": "pCloud says, in a statement posted on Reddit that reporters attribute to it, that a cyberattack on pCloud Pass was promptly contained.",
       "claim_id": "c001"
     },
     {
@@ -51,10 +51,6 @@
     {
       "text": "Customers reported emails saying a new device had connected to their pCloud Pass account.",
       "claim_id": "c005"
-    },
-    {
-      "text": "pCloud has not said how the attackers got in, when, or whether any login attempt succeeded.",
-      "claim_id": "c007"
     }
   ],
   "not_known": [
@@ -77,8 +73,8 @@
   "figures": [
     {
       "value": "Nov 27",
-      "label": "pCloud confirms the attack",
-      "detail": "Statement reported by BleepingComputer",
+      "label": "pCloud's statement on Reddit",
+      "detail": "Reported by BleepingComputer and The Hacker News",
       "claim_id": "c001"
     },
     {

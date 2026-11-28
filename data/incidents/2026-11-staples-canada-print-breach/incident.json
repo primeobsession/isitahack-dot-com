@@ -24,24 +24,16 @@
   "who_is_affected": "Customers of staplesprint.ca whom Staples emailed. Their names, emails, addresses, order summaries and encrypted passwords were involved. Staples says no financial information was.",
   "known": [
     {
-      "text": "An unknown party got into staplesprint.ca without permission and reached customer information.",
+      "text": "Staples says an unknown party got into staplesprint.ca without permission and reached customer information.",
       "claim_id": "c001"
     },
     {
-      "text": "The access happened between Nov 1 and Nov 5, 2026.",
+      "text": "Staples says the access happened between Nov 1 and Nov 5, 2026.",
       "claim_id": "c002"
     },
     {
-      "text": "Names, emails, shipping and billing addresses, order summaries and encrypted passwords were involved.",
+      "text": "Staples says names, emails, shipping and billing addresses, order summaries and encrypted passwords were involved.",
       "claim_id": "c003"
-    },
-    {
-      "text": "Staples says no financial information was exposed.",
-      "claim_id": "c004"
-    },
-    {
-      "text": "Staples says it removed the intruder and secured all accounts.",
-      "claim_id": "c012"
     }
   ],
   "not_known": [

@@ -6,7 +6,7 @@
     "name": "OPM",
     "kind": "government"
   },
-  "incident_type": "attack",
+  "incident_type": "breach",
   "answer_group": "unclear",
   "lead_image": "opm-headquarters",
   "also_called": [
@@ -26,10 +26,6 @@
     {
       "text": "USA Staffing is OPM's hiring system for federal agencies.",
       "claim_id": "c005"
-    },
-    {
-      "text": "OPM has published no statement about this as of Nov 21.",
-      "claim_id": "c006"
     }
   ],
   "not_known": [
@@ -46,7 +42,7 @@
       "text": "Whether it has any link to the FAA ground stop or the Microsoft outage. No source gives one."
     },
     {
-      "text": "Whether OPM will make a public statement."
+      "text": "Whether OPM will make a public statement. Its news and cybersecurity pages carried nothing on this when last read, on Nov 25."
     }
   ],
   "figures": [

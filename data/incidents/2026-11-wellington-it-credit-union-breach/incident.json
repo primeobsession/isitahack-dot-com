@@ -1,7 +1,7 @@
 {
   "format_version": 1,
   "slug": "2026-11-wellington-it-credit-union-breach",
-  "title": "Wellington IT credit union breach, Nov 2026",
+  "title": "Wellington IT Irish credit union breach, Nov 2026",
   "subject": {
     "name": "Wellington IT",
     "kind": "finance"
@@ -20,7 +20,7 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "About 40 to 43 Irish credit unions, roughly a quarter of the country's, are affected; outlets say potentially hundreds of thousands of app users. No exact count yet.",
+  "size_basis": "About 40 to 43 Irish credit unions, roughly a quarter of the country's, are affected; outlets say potentially hundreds of thousands of app users. No exact count had been published by Nov 25.",
   "who_is_affected": "Members of about 40 Irish credit unions who use the credit union banking app or online banking. Their saved payees' details were exposed; their own balances and logins were not, per Wellington.",
   "known": [
     {
@@ -34,10 +34,6 @@
     {
       "text": "Payee names, IBANs, BICs, addresses and payment references may have been accessed, per a credit union's own notice.",
       "claim_id": "c003"
-    },
-    {
-      "text": "Wellington IT says the vulnerability is closed.",
-      "claim_id": "c007"
     },
     {
       "text": "The Department of Finance first learned of the incident on Nov 17.",
@@ -82,7 +78,7 @@
     {
       "value": "Oct 6",
       "label": "Vulnerability closed",
-      "detail": "Per the league and credit unions' notices",
+      "detail": "Per Wellington, via the league and credit unions",
       "claim_id": "c007"
     },
     {

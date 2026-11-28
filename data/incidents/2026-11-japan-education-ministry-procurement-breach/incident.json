@@ -22,8 +22,8 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "A national government ministry says up to 163,953 records on companies and their representatives, and up to 1,778 email addresses, may have leaked. It has found no misuse so far. Nothing says the public's use of ministry services was affected.",
-  "who_is_affected": "Companies whose details were held in the ministry's procurement system, which The Record describes as companies eligible to bid for its contracts, and their representatives; and the owners of up to 1,778 email addresses. The ministry has not yet said what they should do.",
+  "size_basis": "A national government ministry says up to 163,953 records on companies and their representatives, and up to 1,778 email addresses, may have leaked. It says it has found no misuse so far. Nothing says the public's use of ministry services was affected.",
+  "who_is_affected": "Companies whose details were held in the ministry's procurement system, which The Record describes as companies eligible to bid for its contracts, and their representatives; and the owners of up to 1,778 email addresses. The ministry's Nov 25 notice does not say what they should do.",
   "known": [
     {
       "text": "MEXT says unauthorised access by a third party was detected on its government procurement system's servers on Oct 1, 2026.",
@@ -36,10 +36,6 @@
     {
       "text": "The ministry has cut off the system's communications in and out.",
       "claim_id": "c003"
-    },
-    {
-      "text": "The ministry has found no publication or misuse of the data so far.",
-      "claim_id": "c004"
     },
     {
       "text": "It has reported the matter to Japan's privacy regulator and is still investigating.",

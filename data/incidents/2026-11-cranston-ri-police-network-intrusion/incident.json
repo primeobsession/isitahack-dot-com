@@ -11,10 +11,6 @@
   "lead_image": "cranston-aerial",
   "incident_type": "attack",
   "answer_group": "hack-reported",
-  "service": {
-    "state": "down",
-    "claim_id": "c002"
-  },
   "also_called": [
     "Cranston police cyber breach",
     "Cranston police ransom refusal"
@@ -43,6 +39,9 @@
     },
     {
       "text": "Whether a second source, such as a police or FBI statement, confirms the account."
+    },
+    {
+      "text": "Whether the network is back. On Nov 22 police said they hoped to restore it over the next several days; no report since says whether they have."
     }
   ],
   "figures": [

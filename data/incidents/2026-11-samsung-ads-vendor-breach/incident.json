@@ -21,14 +21,10 @@
   "verdict_approved_at": null,
   "size": "Regional",
   "size_basis": "About 220MB posted, per Cybernews: roughly 150,000 TV viewing events, 42,600 political ad records and 99,100 AI training records. Samsung has not said how much was affected.",
-  "who_is_affected": "Not yet clear. The dump is said to hold smart TV viewing events with city and ZIP code, and political ad records, from Samsung's North America advertising business. Samsung says scope is still being worked out with the vendor.",
+  "who_is_affected": "It is not clear who is affected. The dump is said to hold smart TV viewing events with city and ZIP code, and political ad records, from Samsung's North America advertising business. Samsung's statement, reported from Nov 15, said the scope was still being worked out with the vendor.",
   "known": [
     {
-      "text": "Samsung says a third-party vendor for Samsung Ads North America was involved.",
-      "claim_id": "c001"
-    },
-    {
-      "text": "Samsung says the vendor's early findings show some Samsung information may have been affected.",
+      "text": "Samsung says a third-party vendor for Samsung Ads North America had a cyber incident, and that the vendor's early findings show some Samsung information may have been affected.",
       "claim_id": "c001"
     }
   ],

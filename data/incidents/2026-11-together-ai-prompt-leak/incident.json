@@ -20,27 +20,27 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Regional",
-  "size_basis": "Together AI has not said how many customers or prompts were affected. The stored samples came from test requests to three models on four main days in June and July. The same week, OpenRouter dropped three providers over related findings.",
-  "who_is_affected": "Together AI customers whose serverless requests to MiniMax M3, GLM-5.2 or Kimi K2.6 were sampled, mainly on Jun 24, Jul 4, Jul 8 and Jul 14. The company says it will contact affected customers directly.",
+  "size_basis": "Together AI has not said how many customers or prompts were affected. The stored samples came from test requests to three models on four main days in June and July. On Nov 22 OpenRouter said it had dropped three providers over related findings.",
+  "who_is_affected": "Together AI customers who sent prompts to three AI models (MiniMax M3, GLM-5.2 and Kimi K2.6) through its shared pay-per-request service, mainly on Jun 24, Jul 4, Jul 8 and Jul 14, 2026, and whose prompts were kept as test samples. Together AI says it will contact them directly.",
   "known": [
     {
-      "text": "An unauthorized party downloaded stored prompt samples from Together AI's serverless service.",
+      "text": "Together AI says an unauthorized party downloaded samples of customers' prompts that it had stored for software testing.",
       "claim_id": "c001"
     },
     {
-      "text": "The way in was a credential for a private repository, committed by an AI coding agent to a public one.",
+      "text": "Together AI says the way in was a credential for a private code repository that an AI coding agent had published in a public one.",
       "claim_id": "c002"
     },
     {
-      "text": "The samples were from requests mainly on Jun 24, Jul 4, Jul 8 and Jul 14, 2026.",
+      "text": "Together AI says the samples were from requests mainly on Jun 24, Jul 4, Jul 8 and Jul 14, 2026.",
       "claim_id": "c003"
     },
     {
-      "text": "The party searched the prompts for credentials and tested them; five were Dragos bait keys.",
+      "text": "It says the party searched the prompts for passwords and keys and tested them; five were fake keys planted as bait by the security firm Dragos.",
       "claim_id": "c004"
     },
     {
-      "text": "OpenRouter dropped three providers and removed 125 endpoints from its zero-data-retention list, and says it was not breached.",
+      "text": "OpenRouter, which passes requests on to AI providers, says it dropped three providers it did not name and stopped listing 125 of their services as keeping no copy of prompts.",
       "claim_id": "c011"
     }
   ],
@@ -74,13 +74,13 @@
     {
       "value": "5",
       "label": "Bait credentials tested",
-      "detail": "Dragos canaries, per Together AI",
+      "detail": "Fake keys planted by Dragos, per Together AI",
       "claim_id": "c004"
     },
     {
       "value": "125",
-      "label": "Endpoints pulled by OpenRouter",
-      "detail": "Removed from its zero-data-retention list",
+      "label": "Services delisted by OpenRouter",
+      "detail": "No longer listed as keeping no copy of prompts",
       "claim_id": "c011"
     }
   ],

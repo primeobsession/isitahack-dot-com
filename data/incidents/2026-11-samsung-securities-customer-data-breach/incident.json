@@ -7,7 +7,7 @@
     "kind": "finance"
   },
   "incident_type": "breach",
-  "answer_group": "hack-reported",
+  "answer_group": "hack-stated",
   "also_called": [
     "Samsung Securities VOC data leak",
     "Samsung Securities hack"
@@ -21,7 +21,16 @@
   "size": "Regional",
   "size_basis": "Samsung Securities says 8,241 clients had data in the affected files. The potential reach is wider if the count or scope changes; the company says other customer systems were not affected and is still checking.",
   "who_is_affected": "Clients who filed a VOC (customer feedback) submission with an attachment. The company says it will notify them one by one and others are not involved.",
-  "known": [],
+  "known": [
+    {
+      "text": "Samsung Securities says an unauthorized outside party got into the customer-feedback system on its website on Nov 21 and took files customers had uploaded.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says data of 8,241 clients was leaked.",
+      "claim_id": "c002"
+    }
+  ],
   "not_known": [
     {
       "text": "How many clients were affected, beyond the company's own count.",

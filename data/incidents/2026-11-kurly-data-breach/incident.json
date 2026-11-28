@@ -1,13 +1,13 @@
 {
   "format_version": 1,
   "slug": "2026-11-kurly-data-breach",
-  "title": "Was Kurly hacked? Curator and employee data breach, Nov 2026",
+  "title": "Kurly curator and employee data breach, Nov 2026",
   "subject": {
     "name": "Kurly",
     "kind": "online-service"
   },
   "incident_type": "breach",
-  "answer_group": "hack-reported",
+  "answer_group": "hack-stated",
   "also_called": [
     "Kurly data leak",
     "Market Kurly personal information leak"
@@ -19,9 +19,22 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Regional",
-  "size_basis": "About 10,900 people, by Kurly's own counts: 10,699 curators, 199 current and former employees and 4 customers. Some curators' bank and ID numbers were included. Revisit if Kurly or a regulator gives new numbers.",
+  "size_basis": "About 10,900 people, by Kurly's own counts: 10,699 curators, 199 current and former employees and 4 customers. Some curators' bank and ID numbers were included.",
   "who_is_affected": "Kurly's 'curators' (people who promote Kurly products on social media for a fee), 199 current and former employees, and 4 ordinary customers. Kurly says it is notifying them. Be wary of calls, texts or emails asking for bank or ID details.",
-  "known": [],
+  "known": [
+    {
+      "text": "Kurly says an outside attacker stole login credentials and used them to get into its internal work systems on Nov 17.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Kurly says data on 10,699 curators was leaked.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Kurly says it reported the breach to the authorities on Nov 18.",
+      "claim_id": "c007"
+    }
+  ],
   "not_known": [
     {
       "text": "Who the attacker was and how the login credentials were stolen.",

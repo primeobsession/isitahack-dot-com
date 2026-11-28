@@ -24,19 +24,19 @@
   "who_is_affected": "Roll20 users who got the company's warning email. Their names, emails and password hashes were involved, and for some the last 4 digits of a saved card.",
   "known": [
     {
-      "text": "An unauthorized third party got into Roll20's system on the evening of Nov 16; Roll20 blocked the access.",
+      "text": "Roll20 says an unauthorized third party got into its system on the evening of Nov 16.",
       "claim_id": "c001"
     },
     {
-      "text": "Fewer than 1% of Roll20 users were affected, and each was emailed.",
+      "text": "Roll20 says fewer than 1% of its users were affected, and that it emailed each of them.",
       "claim_id": "c009"
     },
     {
-      "text": "Names, email addresses and salted bcrypt password hashes were involved.",
+      "text": "Roll20 says names, email addresses and salted bcrypt password hashes were involved.",
       "claim_id": "c011"
     },
     {
-      "text": "Some users with a saved card had the last 4 digits involved; full card numbers were not.",
+      "text": "Roll20 says some users with a saved card had the last 4 digits involved.",
       "claim_id": "c012"
     }
   ],
@@ -66,14 +66,14 @@
     },
     {
       "value": "Nov 16",
-      "label": "Access found and blocked",
+      "label": "Access found",
       "detail": "Evening, per Roll20",
       "claim_id": "c005"
     },
     {
       "value": "Last 4",
       "label": "Card digits, for some",
-      "detail": "No full card numbers",
+      "detail": "Roll20 says full numbers were not involved",
       "claim_id": "c012"
     }
   ],

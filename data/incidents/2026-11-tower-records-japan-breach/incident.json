@@ -28,11 +28,11 @@
   "who_is_affected": "Tower Records members, including some who left within three years. Leaked: email, member ID, password hash, and for some, name, birth date, address or phone. Card data was not, per the company.",
   "known": [
     {
-      "text": "An outside party got into Tower Records Online without authorisation on Nov 19.",
+      "text": "Tower Records says an outside party got into Tower Records Online without authorisation on Nov 19.",
       "claim_id": "c001"
     },
     {
-      "text": "The company stopped the shop at about 5:10 PM JST and it is still offline for checks.",
+      "text": "The company stopped the shop at about 5:10 PM JST on Nov 19; it was still offline for safety checks when its notice was last read, on Nov 27.",
       "claim_id": "c002"
     },
     {
@@ -42,10 +42,6 @@
     {
       "text": "10,214,652 login records: email, member ID and password hash.",
       "claim_id": "c004"
-    },
-    {
-      "text": "No credit card information was included, per the company.",
-      "claim_id": "c007"
     }
   ],
   "not_known": [

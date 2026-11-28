@@ -23,7 +23,7 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "Planzer says shipment data on every parcel sent with Planzer Paket over more than five years was taken, including orders from the online retailer Digitec Galaxus. No number of people has been given.",
-  "who_is_affected": "People who sent or received a parcel through Planzer Paket between January 2018 and February 2023, including Digitec and Galaxus customers. Payment data was not taken. Be wary of messages about parcels that ask for personal or payment details.",
+  "who_is_affected": "People who sent or received a parcel through Planzer Paket between January 2018 and February 2023, including Digitec and Galaxus customers. Planzer says payment data was not taken. Be wary of messages about parcels that ask for personal or payment details.",
   "known": [
     {
       "text": "Planzer says cybercriminals stole data on its customers' transport orders.",
@@ -34,8 +34,8 @@
       "claim_id": "c007"
     },
     {
-      "text": "Planzer says payment and financial data were not affected; shippers' portal logins were taken in encrypted form and reset.",
-      "claim_id": "c004"
+      "text": "Planzer says shippers' portal logins were taken in encrypted form and have been reset.",
+      "claim_id": "c003"
     },
     {
       "text": "Switzerland's cybersecurity office and data protection commissioner have been told.",

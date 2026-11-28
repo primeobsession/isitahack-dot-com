@@ -19,8 +19,8 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Regional",
-  "size_basis": "The hospital says all three of its sites are affected with varying impact, and it has cancelled non-urgent care through Nov 27. It has not given patient numbers.",
-  "who_is_affected": "Patients and staff of the CHU de la Guadeloupe, in Guadeloupe, France. Urgent care continues; scheduled surgery, consultations and imaging are being cancelled through Nov 27, and patients are told to call the emergency dispatch line before coming.",
+  "size_basis": "The hospital says all three of its sites are affected with varying impact. On Nov 22 it cancelled non-urgent care through Nov 27. It has not given patient numbers.",
+  "who_is_affected": "Patients and staff of the CHU de la Guadeloupe, in Guadeloupe, France. On Nov 22 and 23 the hospital said urgent care continued, that scheduled surgery, consultations and imaging would be cancelled through Nov 27, and that patients should call the emergency dispatch line before coming.",
   "known": [
     {
       "text": "The hospital's director says a cyberattack began Saturday evening, Nov 21, and blocked its IT systems and phones.",
@@ -35,7 +35,7 @@
       "claim_id": "c003"
     },
     {
-      "text": "The plan blanc is on and non-urgent care is cancelled through Nov 27.",
+      "text": "The hospital triggered its plan blanc on Nov 22 and cancelled non-urgent care through Nov 27.",
       "claim_id": "c004"
     },
     {
@@ -61,7 +61,7 @@
       "question_id": "q003"
     },
     {
-      "text": "When systems will be fully back; the director says there is no visibility before the end of the week, when a full diagnosis is expected."
+      "text": "When systems will be fully back. On Nov 23 the director said there would be no visibility before the end of that week, when a full diagnosis was expected."
     }
   ],
   "figures": [

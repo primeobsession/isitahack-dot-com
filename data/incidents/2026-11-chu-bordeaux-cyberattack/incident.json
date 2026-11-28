@@ -22,7 +22,7 @@
   "verdict_approved_at": null,
   "size": "Regional",
   "size_basis": "The CHU de Bordeaux is one of France's large university hospitals, with about 16,000 staff and over 311,000 hospital stays a year. It has not said how many people's data may be involved, so the size rests on the hospital's reach, not a count.",
-  "who_is_affected": "Patients and staff of the Bordeaux University Hospital whose data may have been reached; the hospital has not said who or how many. Care continues as normal. Anyone affected will be contacted individually. Treat unexpected emails that seem to come from the hospital with care.",
+  "who_is_affected": "Patients and staff of the Bordeaux University Hospital whose data may have been reached; the hospital has not said who or how many. The hospital says care continues as normal. Anyone affected will be contacted individually. Treat unexpected emails that seem to come from the hospital with care.",
   "known": [
     {
       "text": "The hospital says its investigations confirmed a compromise of its information system.",
@@ -31,10 +31,6 @@
     {
       "text": "It found out after two of its email addresses were used to send mass emails to staff.",
       "claim_id": "c002"
-    },
-    {
-      "text": "It says patient care is not affected; it cut outside access to one server as a precaution.",
-      "claim_id": "c007"
     },
     {
       "text": "ANSSI was informed, the CNIL notified, and a criminal complaint will be filed.",

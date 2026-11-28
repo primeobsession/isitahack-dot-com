@@ -27,11 +27,15 @@
   "verdict_approved_at": null,
   "size": "Regional",
   "size_basis": "Airbyte Cloud moves data between many companies' apps and databases, and every customer lost service for days. Airbyte says fewer than 1% of customers were directly affected. Salesforce also cut access. The full count is unknown.",
-  "who_is_affected": "Companies that use Airbyte Cloud to sync data. API connectors for Salesforce, HubSpot, Intercom, Zendesk and others were still down on Nov 25 pending the partner platforms' reviews, and new Shopify connectors fail for now. Airbyte contacted affected customers.",
+  "who_is_affected": "Companies that use Airbyte Cloud: on Nov 25 Airbyte said the Salesforce, HubSpot, Zendesk and other API connectors were still down pending partners' reviews, and new Shopify connectors would fail. Self-managed users who pulled certain images on Nov 25 should rotate credentials, it says.",
   "known": [
     {
       "text": "Airbyte says a security incident gave an attacker access to its systems; it blocked them and took Cloud offline on Nov 17.",
       "claim_id": "c001"
+    },
+    {
+      "text": "Airbyte says tampered copies of its software on Docker Hub, used by self-managed installs on Nov 25, could send connection credentials to an outside server.",
+      "claim_id": "c020"
     },
     {
       "text": "Airbyte Cloud was offline for days; the service began coming back on Nov 19.",
@@ -67,7 +71,7 @@
       "text": "When the remaining 16 API connectors, Builder and MCP will return; Airbyte says each connector waits on its provider's approval."
     },
     {
-      "text": "Whether self-managed Airbyte installs were affected."
+      "text": "Whether the tampered images Airbyte found on Docker Hub on Nov 25 are linked to the Nov 17 attack on Airbyte Cloud, and who tampered with them."
     }
   ],
   "figures": [
@@ -86,7 +90,7 @@
     {
       "value": "4:09 PM",
       "label": "Security incident announced (ET)",
-      "detail": "Nov 17, on Airbyte's status page",
+      "detail": "Nov 17, on its status page; the words were later removed",
       "claim_id": "c001"
     },
     {

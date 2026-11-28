@@ -25,7 +25,7 @@
     "claim_id": "c002"
   },
   "size": "Nation-level potential",
-  "size_basis": "Potential only. FinCEN holds national financial-crime reports, so a breach of its main databases would be a national matter, but FinCEN says there is no evidence of that so far. Known impact: some FinCEN systems offline and filing deadlines extended.",
+  "size_basis": "Potential only. FinCEN holds national financial-crime reports, so a breach of its main databases would be a national matter, but FinCEN said on Nov 25 that it had no evidence of that. Known impact: some FinCEN systems offline and filing deadlines extended.",
   "who_is_affected": "Banks and others that file Bank Secrecy Act reports with FinCEN, people and companies filing beneficial ownership reports or FinCEN ID updates, and users of its BSA E-Filing website. Some services may not work; certain filers have until Dec 30.",
   "known": [
     {
@@ -47,7 +47,7 @@
       "question_id": "q002"
     },
     {
-      "text": "Whether any financial reports or company-ownership records were taken. FinCEN says it has no evidence of that so far.",
+      "text": "Whether any financial reports or company-ownership records were taken. On Nov 25 FinCEN said it had no evidence of that while its forensic work continued.",
       "question_id": "q003"
     },
     {

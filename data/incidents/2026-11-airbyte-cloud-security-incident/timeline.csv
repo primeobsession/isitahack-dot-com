@@ -6,10 +6,12 @@ t004,2026-11-18T22:08:00-05:00,,,stated,"Airbyte begins 'gradually returning ser
 t006,2026-11-20T02:54:00-05:00,,,stated,"Airbyte says Airbyte Cloud is back online, with Connector Builder and MCP offline until further notice",c009,"07:54 UTC, time of Airbyte's own X post."
 t005,2026-11-20T03:05:00-05:00,,,stated,"Airbyte says most data syncs and database connectors work; API sources, Connector Builder and MCP are unavailable",c009,08:05 UTC.
 t007,2026-11-20T16:33:00-05:00,,,stated,Salesforce posts an advisory that it disabled the Airbyte connected app after suspicious activity,c010,Posted 4:33 pm EST per Salesforce.
+t016,2026-11-20,,By Nov 20,approximate,A newsletter reports Airbyte has removed its statement about an attacker from its status page; it remains on X,c022,
 t008,2026-11-20T23:05:00-05:00,,,stated,Airbyte lists 16 API connectors still down because OAuth is deactivated,c008,Nov 21 04:05 UTC.
 t009,2026-11-21T01:00:00-05:00,,,stated,"Airbyte says Intercom OAuth is fixed; 15 API connectors, Connector Builder and MCP stay down",c008,06:00 UTC. Airbyte said on Nov 23 that the Intercom part was posted in error (t010).
 t010,2026-11-23T12:47:00-05:00,,,stated,"Airbyte says its note that Intercom was fixed was posted in error; 16 API connectors, Connector Builder and MCP stay down",c008,17:47 UTC.
 t011,2026-11-24T14:55:00-05:00,,,stated,Airbyte says the API connectors stay unavailable while its partners complete their own reviews and will return as each provider approves,c008,19:55 UTC. Latest update on the page when we checked.
+t015,2026-11-25T10:02:00-05:00,2026-11-25T16:40:00-05:00,,stated,"Tampered copies of Airbyte's connector and platform images are on Docker Hub until Airbyte replaces them, by Airbyte's account",c020,7:02 AM to about 1:40 PM PT; platform images from 10:35 AM PT.
 t012,2026-11-25T15:06:00-05:00,,,stated,"Airbyte says new Shopify connectors will fail while it reviews last week's incident with Shopify, and that it has rotated Shopify tokens",c015,20:06 UTC.
 t013,2026-11-25T16:17:00-05:00,,,stated,Airbyte pauses all syncs on Airbyte Cloud to investigate an issue,c016,21:17 UTC.
 t014,2026-11-25T21:12:00-05:00,,,stated,Airbyte says Cloud syncs have resumed; the API connectors stay unavailable pending the partners' reviews,c016,02:12 UTC Nov 26. Latest update on the page when we checked.

@@ -21,8 +21,8 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "SAP is one of Germany's largest companies, and organisations use its business software to run their finance, HR and sales. SAP says it has no sign so far that customers' data was reached, so any reach through its customers is not known.",
-  "who_is_affected": "SAP itself, whose code on GitHub was reportedly targeted. SAP says it has found no sign so far that customers' business data was reached, and no organisation has said it was affected. SAP has not asked customers to do anything.",
+  "size_basis": "SAP is one of Germany's largest companies, and organisations use its business software to run their finance, HR and sales. SAP said on Nov 26 it had found no sign that customers' data was reached, so any reach through its customers is not known.",
+  "who_is_affected": "SAP itself, whose code on GitHub was reportedly targeted. SAP said on Nov 26 it had found no sign that customers' business data was reached, and no organisation has said it was affected. SAP has not asked customers to do anything.",
   "known": [
     {
       "text": "SAP says it found suspicious activity and took steps at once to protect its customers.",
@@ -31,10 +31,6 @@
     {
       "text": "The activity was on SAP's GitHub platform, where its developers work on code; staff were asked to check their credentials.",
       "claim_id": "c003"
-    },
-    {
-      "text": "SAP says it has found no sign so far that anyone got into customers' business data.",
-      "claim_id": "c008"
     }
   ],
   "not_known": [
