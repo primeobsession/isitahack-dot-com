@@ -1,0 +1,121 @@
+{
+  "format_version": 1,
+  "slug": "2026-11-united-airlines-tech-outage",
+  "title": "United Airlines technology outage, Nov 16, 2026",
+  "also_called": [
+    "United Airlines down",
+    "the United system outage"
+  ],
+  "subject": {
+    "name": "United Airlines",
+    "kind": "aviation",
+    "about": "United Airlines is a major US airline headquartered in Chicago. It flies across the United States and to six continents, with regional flights run under the United Express name.",
+    "about_url": "https://en.wikipedia.org/wiki/United_Airlines"
+  },
+  "lead_image": "united-737-ohare",
+  "incident_type": "outage",
+  "answer_group": "no-sign-of-hack",
+  "service": {
+    "state": "back",
+    "claim_id": "c004"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-11-16",
+  "disclaimer": "Made for entertainment using AI. Not endorsed by United Airlines, any news outlet, company, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "United is one of the largest US airlines, and the outage delayed its departing flights across its network for about an hour to 90 minutes on Nov 16. United has not said how many flights or passengers were affected.",
+  "who_is_affected": "United passengers whose departures were delayed on the afternoon and evening of Nov 16. United says flights already in the air and United Express flights were not affected, and that the issue was resolved that evening.",
+  "known": [
+    {
+      "text": "A technology issue delayed United's departing flights on the afternoon of Nov 16, United says.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "United said early that evening that it had resolved the issue.",
+      "claim_id": "c004"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What caused the outage. Nobody outside United has said.",
+      "question_id": "q001"
+    },
+    {
+      "text": "Which system failed. United has not confirmed the pilots' account that it was the system that works out a plane's final weight.",
+      "question_id": "q003"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Back",
+      "label": "United departures",
+      "detail": "United said it resolved the issue early on the evening of Nov 16",
+      "claim_id": "c004"
+    },
+    {
+      "value": "60 to 90 min",
+      "label": "How long the outage lasted",
+      "detail": "As CBS News and Skift report it",
+      "claim_id": "c008"
+    },
+    {
+      "value": "418",
+      "label": "United delays late on Nov 16",
+      "detail": "FlightAware, as AP reports; not all from the outage",
+      "claim_id": "c007"
+    }
+  ],
+  "images": [
+    {
+      "id": "united-737-ohare",
+      "title": "United Airlines Boeing 737-900 at Chicago O'Hare",
+      "file": "images/united-737-ohare.jpg",
+      "alt": "A white United Airlines Boeing 737 with a blue tail taxiing past baggage carts at an airport terminal, with two Lufthansa and United jets behind it under a grey sky.",
+      "caption": "A United Boeing 737-900 at Chicago O'Hare in March 2017. Shown to identify the airline; the aircraft is not part of this story.",
+      "credit": "G B_NZ, CC BY-SA 2.0, via Wikimedia Commons (cropped)",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:United_737-900_N39461_at_ORD_(32882372464).jpg",
+      "sha256": "6f46b51a98653ccbb6fe8013c5734dbae26572509c8d48fb98bbcda1e218c754",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What has United said about the outage?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Are United flights back to normal?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How many flights were hit?",
+      "group": "impact",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "About United Airlines",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the United outage"
+    }
+  ]
+}
