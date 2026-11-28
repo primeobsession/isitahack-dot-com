@@ -43,6 +43,13 @@ const QUIET = new Set(["checked_no_change", "presentation"]);
 const listOf = (items) => (items.length < 3 ? items.join(" and ") : `${items.slice(0, -1).join(", ")} and ${items[items.length - 1]}`);
 export const alsoCalled = (head) => (head.also_called?.length ? `Also reported as ${listOf(head.also_called)}.` : "");
 const STATUSES = { monitoring: "Monitoring", resolved: "Resolved", closed: "Closed" };
+// What a main answer's label says about its evidence, in a line. The label alone ("Reported")
+// reads like a second answer beside the first.
+export const EVIDENCE_GLOSS = {
+  Confirmed: "The organization's own statement, an official source, or two independent ones.",
+  Reported: "Sourced reporting or one party's word. Nobody independent has confirmed it.",
+  "Not established": "Nothing public settles it either way.",
+};
 const STANDARD_NOTE = `<strong>Not verified: initial investigation only.</strong> Nothing on this page is absolutely confirmed. It is an early look based only on publicly available sources, and it should not be treated as verified fact. Even items labeled "Confirmed" only mean a public source reports them.`;
 const two = (n) => String(n).padStart(2, "0");
 
@@ -86,6 +93,27 @@ export function nextCheck({ status, service, first_published, last_checked, quie
 // "by 4:12 PM ET, Nov 24" for an hourly check, "by the end of Nov 27, 2026" for the rest.
 export const dueText = (next) => (timedCheck(next) ? fmtDate(next.due) : `the end of ${fmtDay(next.due)}`);
 
+// A timeline in date order. Events are filed as they are found, so a later check can add an
+// earlier day below a later one; the page still reads oldest first. Only the day is compared,
+// and events of one day keep the order they were filed in, because many carry no time.
+export function byDay(events) {
+  let last = "";
+  return events.map((e, n) => ({ e, n, day: (last = String(e.event_time || "").slice(0, 10) || last) }))
+    .sort((a, b) => (a.day < b.day ? -1 : a.day > b.day ? 1 : a.n - b.n)).map((x) => x.e);
+}
+// The update log as the page shows it: three or more checks in a row that found nothing (or
+// that met the same blocked source) are one entry, with how many there were and when. Every
+// row is still in the data and in the Markdown version.
+const FOLDABLE = new Set(["checked_no_change", "blocked_source"]);
+export function foldLog(log) {
+  const out = [];
+  for (const u of log) {
+    const prev = out[out.length - 1];
+    if (prev && FOLDABLE.has(u.change_type) && prev.newest.change_type === u.change_type) { prev.rows.push(u); continue; }
+    out.push({ newest: u, rows: [u] });
+  }
+  return out.flatMap((g) => (g.rows.length >= 3 ? [{ ...g.newest, run: { count: g.rows.length, from: g.rows[g.rows.length - 1].logged_at, ids: g.rows.slice(1).map((r) => r.log_id) } }] : g.rows));
+}
 // Everything other pages need to know about an incident, worked out from its data.
 export const SERVICE_STATES = { down: "Down at our last check", "partly-back": "Partly back at our last check", back: "Back" };
 export function summarize({ head, t }) {
@@ -237,7 +265,7 @@ ${body}
       return fold({ title: s.title, count: list.length, body: `${intro(s)}<div class="rows">\n${rows.join("\n")}\n</div>` });
     },
     timeline(s) {
-      const events = t.timeline; // file order: the order things happened
+      const events = byDay(t.timeline);
       const multiDay = new Set(events.map((e) => e.event_time.slice(0, 10))).size > 1;
       const rows = events.map((e) => {
         const c = claims.get(e.claim_id);
@@ -316,7 +344,12 @@ ${tableHtml(headRow, body)}` });
 
   // A check that found nothing is one line: when, and what was still true. Its working note
   // stays in the data. Every other entry shows its headline and its note.
-  const logRows = t.update_log.map((u) => (u.change_type === "checked_no_change"
+  const logRows = foldLog(t.update_log).map((u) => (u.run
+    ? `<li class="log-row quiet log-brief" id="${esc(u.log_id)}">${u.run.ids.map((id) => `<span id="${esc(id)}"></span>`).join("")}
+<span class="log-when">${timeTag(u.logged_at)}</span>
+<span class="log-what">${esc(u.headline)} <span class="meta">${u.change_type === "blocked_source" ? "A source could not be read at" : "The same at"} ${u.run.count} checks in a row, from ${timeTag(u.run.from)}</span></span>
+</li>`
+    : u.change_type === "checked_no_change"
     ? `<li class="log-row quiet log-brief" id="${esc(u.log_id)}">
 <span class="log-when">${timeTag(u.logged_at)}</span>
 <span class="log-what">${esc(u.headline)} <span class="meta">${esc(CHANGES[u.change_type])}</span></span>
@@ -353,8 +386,9 @@ ${tableHtml(headRow, body)}` });
   const lead = `<section class="answer-box" aria-labelledby="the-question">
 <div class="answer-head"><p class="kicker">Is it a hack? The short answer</p>${answerPill(group, "answer-pill")}</div>
 <p class="answer">${esc(withoutAnswerWords(q.answer, group))}</p>
+<p class="answer-means"><strong>${esc(group.short)}</strong> is one of this site's four answers. ${esc(group.means)} <a href="${root}how-it-works.html#answers">What the four answers mean</a></p>
 <p class="answer-facts">${stateTag}<span class="size-line">${sizeLine}</span></p>
-<p class="answer-refs"><span class="field">How well supported</span> ${pill(q.label)}</p>
+<p class="answer-refs"><span class="field">Strength of the evidence</span> ${pill(q.label)} <span class="meta">${esc(EVIDENCE_GLOSS[q.label] || "")}</span></p>
 <p class="answer-refs"><span class="field">Rests on</span> ${q.claim_ids.map((id) => `<a href="${esc(claimHref(id))}">${esc(claims.get(id).claim_text)}</a>`).join(" · ")}</p>
 ${verdictNote}
 </section>${followCta}
@@ -365,7 +399,7 @@ ${verdictNote}
 
   const facts = `<section class="side-block">
 ${evidenceBar(sum.tally, sum.tally_title)}
-<p><a href="${root}how-it-works.html">What the labels mean</a></p>
+<p><a href="${root}how-it-works.html#answers">What the answers and labels mean</a></p>
 </section>`;
 
   // ---------- the page: the questions a reader asks, in the order they ask them ----------
@@ -451,7 +485,7 @@ export function incidentMarkdown(loaded, { dataPath }) {
       out.push(`## ${s.title}\n\n${tableMd(["Claim", "Label", "What we know", "Why it supports, and more detail", "Sources"], list.map((c) => [c.claim_text, c.label, c.summary, [c.why_it_supports, c.detail].filter(Boolean).join(" "), c.source_ids.map(src).join(", ")]))}`);
     } else if (s.type === "timeline") {
       const when = (e) => `${e.time_text ? `${fmtDay(e.event_time)}, ${e.time_text}` : `${e.time_basis === "approximate" ? "about " : ""}${fmtDate(e.event_time)}`}${e.event_end_time ? ` to ${fmtTime(e.event_end_time)}` : ""}${e.time_basis === "inferred" ? " (inferred)" : ""}`;
-      out.push(`## ${s.title}\n\n${tableMd(["Time", "What happened", "Label", "Evidence", "Sources"], t.timeline.map((e) => { const c = claims.get(e.claim_id); return [when(e), e.event_text, c.label, [c.why_it_supports, c.detail].filter(Boolean).join(" "), c.source_ids.map(src).join(", ")]; }))}`);
+      out.push(`## ${s.title}\n\n${tableMd(["Time", "What happened", "Label", "Evidence", "Sources"], byDay(t.timeline).map((e) => { const c = claims.get(e.claim_id); return [when(e), e.event_text, c.label, [c.why_it_supports, c.detail].filter(Boolean).join(" "), c.source_ids.map(src).join(", ")]; }))}`);
     } else if (s.type === "questions") {
       out.push(`## ${s.title}\n\n${tableMd(["Question", "Answer", "Label"], t.questions.map((q) => [q.question_text, q.answer_text || `Not answered yet. ${q.what_would_settle_it || ""}`, q.label || "Open"]))}`);
     } else if (s.type === "quotes") {

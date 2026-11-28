@@ -10,6 +10,15 @@ export const setCurrent = (file) => { CURRENT = file; };
 export const warn = (file, msg) => warnings.push(`${file}: ${msg}`);
 
 // ---------- escaping ----------
+// Text short enough to be shown whole where space is fixed (a search result, a link preview).
+// It ends at a sentence when one ends in the second half of the room, otherwise at a word.
+export function clip(text, max) {
+  const s = String(text || "").replace(/\s+/g, " ").trim();
+  if (s.length <= max) return s;
+  const head = s.slice(0, max + 1), stop = Math.max(head.lastIndexOf(". "), head.lastIndexOf("? "), head.lastIndexOf("! "));
+  if (stop >= max / 2) return head.slice(0, stop + 1);
+  return `${head.slice(0, head.lastIndexOf(" ", max - 1)).replace(/[,;:\s]+$/, "")}…`;
+}
 export function esc(s) {
   return String(s)
     .replace(/&/g, "&amp;")

@@ -14,7 +14,8 @@ import { fileURLToPath } from "node:url";
 import { execFileSync } from "node:child_process";
 import { validateIncident } from "../validate.mjs";
 import { isBuiltPage } from "../build.mjs";
-import { incidentPicture, nextCheck, cadenceText, quietChecks, dueText } from "../incident.mjs";
+import { incidentPicture, nextCheck, cadenceText, quietChecks, dueText, byDay, foldLog } from "../incident.mjs";
+import { clip } from "../html.mjs";
 import { emptyUpdates } from "../changes.mjs";
 import { renderPlate } from "../plate.mjs";
 
@@ -235,7 +236,8 @@ test("the build is repeatable and writes the pages search engines need", () => {
     // the page reads at three depths, and every depth is in the page itself, so it is all
     // there without the script: the short answer, the full story, the evidence
     assert.match(page, /<div class="answer-head"><p class="kicker">Is it a hack\? The short answer<\/p><span class="pill pill-no-sign ans-no-sign-of-hack answer-pill">No sign of a hack<\/span><\/div>/, "the plain answer leads the answer box");
-    assert.match(page, /<span class="field">How well supported<\/span> <span class="pill pill-reported"/, "the evidence label follows it");
+    assert.match(page, /<span class="field">Strength of the evidence<\/span> <span class="pill pill-reported"/, "the evidence label follows it");
+    assert.match(page, /<p class="answer-means"><strong>No sign of a hack<\/strong> is one of this site's four answers\./, "and the page says what its answer means");
     // the page is one scroll: the questions a reader asks, in the order they ask them
     const at = (id) => page.indexOf(`<section class="q" id="${id}">`);
     const asked = ["what-is-it", "what-happened", "is-it-back", "who-is-affected", "how-big", "glance", "what-has-been-said", "sources", "update-log"];
@@ -316,7 +318,7 @@ test("the build is repeatable and writes the pages search engines need", () => {
 // ---------- built pages stay out of the repository ----------
 test("the check knows a built page from a source", () => {
   const hasData = (slug) => slug === SLUG;
-  for (const f of ["index.html", "status.html", "about.html", "how-it-works.html", "404.html", "sitemap.xml", "index.json", "updates.json", "_site/index.html", `incidents/${SLUG}.html`, `incidents/${SLUG}.md`, "incidents/2026-02-anything.html"])
+  for (const f of ["index.html", "status.html", "about.html", "how-it-works.html", "404.html", "sitemap.xml", "index.json", "updates.json", "feed.xml", "_site/index.html", `incidents/${SLUG}.html`, `incidents/${SLUG}.md`, "incidents/2026-02-anything.html"])
     assert.equal(isBuiltPage(f, hasData), true, `${f} is written by the build and must not be committed`);
   for (const f of ["pages/home.html", "pages/status.html", "llms.txt", "robots.txt", `data/incidents/${SLUG}/incident.json`, "format/README.md", "scripts/partials/head.html", "incidents/2026-02-not-yet-converted.md"])
     assert.equal(isBuiltPage(f, hasData), false, `${f} is a source and belongs in the repository`);
@@ -378,4 +380,27 @@ test("a new log row filed as an update must name a claim the change added or alt
   assert.deepEqual(emptyUpdates(before, after(row("added", "c099"), { claims: (text) => `${text}${c006.replace("c006,", "c099,")}\n` })), [], "a new claim is a change");
   assert.deepEqual(emptyUpdates(before, after(row("label_change", "c001"), { questions: swap(",Reported,", ",Confirmed,") })), [], "a question with a new label is a change to the claims it rests on");
   assert.deepEqual(emptyUpdates({ claims: "", questions: "", update_log: "" }, before), [], "a new story is all change");
+});
+
+// ---------- what the page does with a story's rows ----------
+test("a timeline reads oldest first, whatever order its events were filed in", () => {
+  const ev = (event_id, event_time) => ({ event_id, event_time });
+  const order = (events) => byDay(events).map((e) => e.event_id).join(" ");
+  assert.equal(order([ev("t1", "2026-11-20"), ev("t2", "2026-11-22T09:00:00-05:00"), ev("t3", "2026-11-21T10:00:00-05:00")]), "t1 t3 t2", "an earlier day filed later moves up");
+  assert.equal(order([ev("t1", "2026-11-20T18:00:00-05:00"), ev("t2", "2026-11-20"), ev("t3", "2026-11-20T08:00:00-05:00")]), "t1 t2 t3", "events of one day keep the order they were filed in");
+  assert.equal(order([ev("t1", "2026-11-21"), ev("t2", ""), ev("t3", "2026-11-20")]), "t3 t1 t2", "an event with no date stays after the one it was filed under");
+});
+test("three or more empty checks in a row are one entry in the page's update log", () => {
+  const row = (log_id, change_type) => ({ log_id, change_type, logged_at: `2026-11-2${log_id.slice(-1)}T10:00:00-05:00`, headline: log_id });
+  const folded = foldLog([row("u9", "checked_no_change"), row("u8", "checked_no_change"), row("u7", "checked_no_change"), row("u6", "updated"), row("u5", "checked_no_change"), row("u4", "checked_no_change"), row("u3", "blocked_source"), row("u2", "blocked_source"), row("u1", "blocked_source")]);
+  assert.deepEqual(folded.map((r) => r.log_id), ["u9", "u6", "u5", "u4", "u3"], "a run of three folds into its newest row; a run of two is left alone; an update breaks a run");
+  assert.deepEqual(folded[0].run, { count: 3, from: "2026-11-27T10:00:00-05:00", ids: ["u8", "u7"] }, "the entry says how many checks and since when, and keeps the folded rows' ids");
+  assert.equal(folded[4].run.count, 3, "blocked checks fold on their own, not into the empty checks beside them");
+  assert.equal(folded[1].run, undefined);
+});
+test("share text is cut at a sentence or a word, never mid-word", () => {
+  assert.equal(clip("Short answer.", 160), "Short answer.");
+  assert.equal(clip("Yes, by its own account: the company says an outsider got in. " + "More detail follows here and goes on for a while. ".repeat(4), 100), "Yes, by its own account: the company says an outsider got in.", "ends at the last whole sentence that fits");
+  const cut = clip("word ".repeat(60), 50);
+  assert.ok(cut.length <= 51 && cut.endsWith("…") && !cut.includes("wor…"), "with no sentence end in reach it stops at a word and says so");
 });

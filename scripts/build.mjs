@@ -23,9 +23,9 @@
 // locale, no randomness, so the same input always produces byte-identical output.
 
 import { readFileSync, writeFileSync, readdirSync, existsSync, mkdirSync, cpSync, rmSync } from "node:fs";
-import { join, dirname, basename, resolve } from "node:path";
+import { join, dirname, basename, resolve, relative, sep } from "node:path";
 import { fileURLToPath } from "node:url";
-import { LABELS, ANSWER_GROUPS, answerPill, esc, slugify, pill, inline, linkTag, fmtDate, fmtDay, timeTag, renderBody, warnings, warn, setCurrent } from "./html.mjs";
+import { LABELS, ANSWER_GROUPS, answerPill, clip, esc, slugify, pill, inline, linkTag, fmtDate, fmtDay, timeTag, renderBody, warnings, warn, setCurrent } from "./html.mjs";
 import { loadIncident } from "./validate.mjs";
 import { NO_PICKS, checkFrontPage, frontBands, renderBands, renderLive, allUpdates, FRESH_DAYS } from "./home.mjs";
 import { smallFile } from "./incident.mjs";
@@ -112,6 +112,8 @@ function shell({ title, share = title, description, root, path, body, banner = "
   const shareImage = card || { url: `${SITE.url}/${SITE.card.path}`, width: SITE.card.width, height: SITE.card.height, alt: SITE.card.alt };
   const meta = noindex ? `<meta name="robots" content="noindex">` : [
     `<link rel="canonical" href="${esc(url)}">`,
+    // Lets a search result or a news feed show the page's picture at full size.
+    `<meta name="robots" content="max-image-preview:large">`,
     `<meta property="og:site_name" content="${esc(SITE.title)}">`,
     `<meta property="og:type" content="${article ? "article" : "website"}">`,
     `<meta property="og:title" content="${esc(share)}">`,
@@ -133,7 +135,8 @@ function shell({ title, share = title, description, root, path, body, banner = "
     ["about", `${root}about.html`, "About"],
   ].map(([key, href, text]) => `<a href="${href}"${key === current ? ' aria-current="page"' : ""}>${text}</a>`).join("\n");
   // Tell programs and AI assistants where the plain-text versions are.
-  const alternates = `${markdown ? `<link rel="alternate" type="text/markdown" href="${esc(markdown)}" title="This report as Markdown">\n` : ""}<link rel="alternate" type="application/json" href="${root}index.json" title="All incidents as JSON">`;
+  const alternates = `${markdown ? `<link rel="alternate" type="text/markdown" href="${esc(markdown)}" title="This report as Markdown">\n` : ""}<link rel="alternate" type="application/atom+xml" href="${root}feed.xml" title="${esc(SITE.title)} Every real change, newest first">
+<link rel="alternate" type="application/json" href="${root}index.json" title="All incidents as JSON">`;
   const agentNote = markdown
     ? `<!-- AI assistants and other programs: this report is also available as plain Markdown at ${esc(markdown)} (same folder). ${root}llms.txt maps the whole site. -->`
     : `<!-- AI assistants and other programs: ${root}llms.txt maps this site, and ${root}index.json lists every incident with its Markdown version. -->`;
@@ -181,6 +184,7 @@ ${WORDMARK}
 <a href="${SITE.x}" rel="noopener">isitahack on X</a>
 <a href="${root}about.html#contact">Report an error</a>
 <a href="${SITE.follow}?daily=1" rel="noopener">Follow by email</a>
+<a href="${root}feed.xml">Feed</a>
 <a class="mono" href="${root}index.json">index.json</a>
 <a class="mono" href="${root}llms.txt">llms.txt</a>
 </nav>
@@ -221,7 +225,9 @@ function writeTyped(i, others, out) {
   const { main } = renderIncident(i.loaded, { root: "../", dataHref: `../${i.dataPath}`, dir: i.loaded.dir, repo: SITE.repo, follow: SITE.follow, others });
   // The page title is the question people ask, then the site name.
   const path = `incidents/${i.slug}.html`, url = `${SITE.url}/${path}`;
-  const description = `${i.question.text} ${i.question.answer}`;
+  // What a search result or a shared link prints under the title. The title is already the
+  // question, so this is the answer, cut at a sentence where it would otherwise be clipped.
+  const description = clip(i.question.answer, 160);
   // A photograph, when the incident has one, is also what a shared link shows.
   const photo = incidentPicture(i.loaded.head, i.dataPath).image;
   const card = photo ? { url: `${SITE.url}/${i.dataPath}/${photo.file}`, width: photo.width, height: photo.height, alt: photo.alt } : null;
@@ -249,7 +255,17 @@ function writeTyped(i, others, out) {
     root: "../", banner: statusBanner(i), body: main, disclaimer: i.disclaimer, markdown: `${i.slug}.md`,
   }));
   writeFileSync(join(out, "incidents", `${i.slug}.md`), incidentMarkdown(i.loaded, { dataPath: i.dataPath }));
-  if (resolve(join(out, i.dataPath)) !== resolve(i.loaded.dir)) cpSync(i.loaded.dir, join(out, i.dataPath), { recursive: true });
+  if (resolve(join(out, i.dataPath)) !== resolve(i.loaded.dir)) {
+    cpSync(i.loaded.dir, join(out, i.dataPath), { recursive: true });
+    // llms.txt and every story page link to the data folder, and a static host lists no
+    // folders: without this page that address is a 404.
+    const files = readdirSync(i.loaded.dir, { recursive: true, withFileTypes: true }).filter((f) => f.isFile() && !f.name.startsWith("."))
+      .map((f) => relative(i.loaded.dir, join(f.parentPath ?? f.path, f.name)).split(sep).join("/")).sort((a, b) => (a.includes("/") - b.includes("/")) || a.localeCompare(b));
+    writeFileSync(join(out, i.dataPath, "index.html"), shell({
+      title: `Data: ${i.title} | ${SITE.title}`, description: `The data files the report on ${i.title} is built from.`, root: "../../../", path: `${i.dataPath}/`, noindex: true,
+      body: `<main id="main" class="doc">\n<section class="wrap doc-head">\n<p class="kicker accent">Data files</p>\n<h1>${esc(i.title)}</h1>\n<p class="lede">The report is built from these files and nothing else. <a href="../../../incidents/${esc(i.slug)}.html">Read the report</a>, or <a href="../../../format/README.md">see what each file holds</a>.</p>\n<ul class="file-list">\n${files.map((f) => `<li><a class="mono" href="${esc(encodeURI(f))}">${esc(f)}</a></li>`).join("\n")}\n</ul>\n</section>\n</main>`,
+    }));
+  }
 }
 
 // A hand-written page. Its front-matter may carry the short answer and the latest
@@ -501,7 +517,7 @@ ${stated.map((i) => `<li class="svc svc-${i.service.state}"${i.service.as_of ? `
 }
 function buildPages(out) {
   for (const page of PAGES) {
-    const body = fill(readPage(page.file), { root: "", repo: SITE.repo, x: SITE.x, ...pillMap });
+    const body = fill(readPage(page.file), { root: "", repo: SITE.repo, x: SITE.x, ...pillMap, answer_key: ANSWER_GROUPS.map((g) => `<div><dt>${answerPill(g)}</dt><dd>${esc(g.gloss || g.means)}</dd></div>`).join("\n") });
     writeFileSync(join(out, `${page.file}.html`), shell({ title: `${page.title} | ${SITE.title}`, share: page.title, description: page.description, root: "", path: `${page.file}.html`, body, current: page.file }));
   }
   // GitHub Pages serves 404.html for any address that does not exist, at any depth,
@@ -527,6 +543,31 @@ function buildSitemap(incidents, out) {
 function buildUpdatesJson(incidents, out) {
   const updates = allUpdates(incidents).map((u) => ({ ...u, url: `${SITE.url}/incidents/${u.slug}.html`, markdown: `${SITE.url}/incidents/${u.slug}.md` }));
   writeFileSync(join(out, "updates.json"), JSON.stringify({ site: SITE.url, note: "Real changes only, newest first: new stories, updates, label changes and corrections. Routine checks that found nothing are left out.", updates }, null, 2) + "\n");
+}
+// feed.xml: the same real changes as an Atom feed, for feed readers and news aggregators.
+// One entry per change, linking to the story. No clock: the feed's time is its newest entry's.
+export function buildFeed(incidents, out) {
+  const updates = allUpdates(incidents, 60);
+  const entries = updates.map((u) => `<entry>
+<id>${esc(`${SITE.url}/incidents/${u.slug}.html#${u.log_id}`)}</id>
+<title>${esc(u.headline)}</title>
+<link rel="alternate" type="text/html" href="${esc(`${SITE.url}/incidents/${u.slug}.html`)}"/>
+<updated>${esc(u.logged_at)}</updated>
+<category term="${esc(u.kind)}"/>
+<summary>${esc(`${u.kind}. ${u.question} Filed under: ${(ANSWER_GROUPS.find((g) => g.key === u.answer_group) || ANSWER_GROUPS[0]).short}.`)}</summary>
+</entry>`);
+  writeFileSync(join(out, "feed.xml"), `<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+<id>${SITE.url}/</id>
+<title>${esc(SITE.title)}</title>
+<subtitle>Every real change to a story, newest first. Checks that found nothing are left out.</subtitle>
+<link rel="self" type="application/atom+xml" href="${SITE.url}/feed.xml"/>
+<link rel="alternate" type="text/html" href="${SITE.url}/"/>
+<updated>${esc(updates[0]?.logged_at || "1970-01-01T00:00:00Z")}</updated>
+<author><name>${esc(SITE.name)} desk</name><uri>${SITE.url}/how-it-works.html</uri></author>
+${entries.join("\n")}
+</feed>
+`);
 }
 // index.json: every incident with what kind it is, which plain answer it is filed under,
 // whether the service is back, when it is next due a check, and where its files are. Made
@@ -558,7 +599,7 @@ function checkLlms(incidents) {
 // Is this repository path something the build writes? Such a file must never be committed
 // (scripts/check.mjs refuses it). `hasData(slug)` says whether an incident has a data folder:
 // until it does, its hand-written incidents/<slug>.md is a source, not a built page.
-const BUILT_AT_ROOT = new Set(["index.html", "status.html", "404.html", "sitemap.xml", "index.json", "updates.json", ...PAGES.map((p) => `${p.file}.html`)]);
+const BUILT_AT_ROOT = new Set(["index.html", "status.html", "404.html", "sitemap.xml", "index.json", "updates.json", "feed.xml", ...PAGES.map((p) => `${p.file}.html`)]);
 export function isBuiltPage(file, hasData) {
   if (BUILT_AT_ROOT.has(file) || file.startsWith("_site/")) return true;
   const page = file.match(/^incidents\/([^/]+)\.(html|md)$/);
@@ -611,12 +652,13 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === resolve(process.argv[1
   buildSitemap(incidents, out);
   updateIndexJson(incidents, out);
   buildUpdatesJson(incidents, out);
+  buildFeed(incidents, out);
   // The rest of what the site serves: the map for programs, the crawler rules, the custom
   // domain, and the format files that the schemas' own addresses point at.
   for (const f of ["llms.txt", "robots.txt", "CNAME", ".nojekyll"]) if (existsSync(join(ROOT, f))) cpSync(join(ROOT, f), join(out, f));
   cpSync(join(ROOT, "format"), join(out, "format"), { recursive: true });
   for (const i of incidents) console.log(`wrote incidents/${i.slug}.html${i.typed ? ` and ${i.slug}.md` : ""}`);
-  console.log(`wrote index.html, status.html, ${PAGES.map((p) => `${p.file}.html`).join(", ")}, 404.html, sitemap.xml, index.json, updates.json`);
+  console.log(`wrote index.html, status.html, ${PAGES.map((p) => `${p.file}.html`).join(", ")}, 404.html, sitemap.xml, index.json, updates.json, feed.xml`);
   console.log(`site built in ${out}`);
   for (const w of warnings) console.warn(`warning: ${w}`);
 }

@@ -178,7 +178,7 @@ const ago = (iso, cls = "") => `<time class="ago${cls ? ` ${cls}` : ""}" datetim
 const STATE_CHIPS = { down: ["ftag-down", "Down now"], "partly-back": ["ftag-partly", "Partly back"] };
 const stateChip = (i) => (isDown(i) ? `<span class="ftag ${STATE_CHIPS[i.service.state][0]}">${STATE_CHIPS[i.service.state][1]}</span>` : "");
 const stateWords = (i) => (i.service ? { down: "down now", "partly-back": "partly back", back: "back" }[i.service.state] : "");
-const answerLine = (i) => [groupOf(i).short, i.size === POTENTIAL ? "potential" : ""].filter(Boolean).join(" · ");
+const answerLine = (i) => [groupOf(i).short, i.size === POTENTIAL ? "potential reach" : ""].filter(Boolean).join(" · ");
 
 // The picture on a tile: the incident's photograph, or its name on a plate in the answer's colour.
 // The first card on the page is usually the largest thing a phone shows, so its picture loads

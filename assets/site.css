@@ -193,6 +193,10 @@ p, ul, ol, dl { margin: 0; }
 .finder label { font-size: 0.8rem; font-weight: 700; }
 .finder input { width: 100%; height: 56px; padding: 0 1rem; font: inherit; font-weight: 500; color: var(--ink); background: var(--surface); border: 1.5px solid var(--ink); border-radius: var(--radius); }
 .finder input::placeholder { color: var(--muted); opacity: 1; }
+.find-status { font-size: 0.92rem; font-weight: 600; }
+/* While a search is typed, what sits between the box and its results steps aside, so on a phone the results are on the same screen as the box. */
+.searching .follow-line, .searching .answers-fold, .searching .answers-key, .searching .lede, .searching .board-head > div:first-child { display: none; }
+.searching .board { padding-top: 0.5rem; }
 .newest a { font-weight: 600; }
 /* following by email: a plain link on the home page, a button under a story's short answer */
 .follow-line { font-size: 0.92rem; }
@@ -442,6 +446,20 @@ ol.doc-main, ul.doc-main { list-style: none; padding: 0; }
 .byline { font-size: 0.8rem; line-height: 1.5; color: var(--muted); max-width: 46em; }
 .answer { font-size: clamp(1.1rem, 1.9vw, 1.32rem); line-height: 1.4; font-weight: 600; letter-spacing: -0.01em; max-width: 36em; }
 .answer-refs { font-size: 0.88rem; }
+.answer-refs .meta { display: inline; }
+/* One line under the answer saying what its coloured label means, for a reader arriving cold. */
+.answer-means { font-size: 0.88rem; line-height: 1.5; color: var(--muted); border-left: 3px solid var(--rule); padding-left: 0.7rem; }
+.answer-means strong { color: var(--ink); }
+/* The four answers on a phone, where the key beside the intro is not shown: folded, one tap. */
+/* The files behind a story, at its data folder's address. */
+.file-list { display: grid; gap: 0.15rem; padding-left: 1.2rem; }
+.file-list a { display: inline-block; padding: 0.45rem 0; }
+.answers-fold { display: none; border: 1px solid var(--rule); border-radius: 8px; background: var(--surface); }
+.answers-fold summary { cursor: pointer; padding: 0.75rem 0.9rem; font-weight: 600; font-size: 0.95rem; min-height: 44px; display: flex; align-items: center; }
+.answers-fold dl { display: grid; gap: 0.8rem; padding: 0 0.9rem 0.9rem; margin: 0; }
+.answers-fold dl > div { display: grid; gap: 0.3rem; }
+.answers-fold dd { margin: 0; font-size: 0.88rem; line-height: 1.45; }
+@media (max-width: 699px) { .answers-fold { display: block; } }
 .answer-note, .verdict { font-size: 0.78rem; line-height: 1.5; color: var(--muted); border-top: 1px solid var(--rule-2); padding-top: 0.7rem; }
 .verdict { color: var(--ink); }
 .verdict-badge { display: inline-block; padding: 0.15rem 0.55rem; margin-right: 0.4rem; background: var(--ink); color: var(--bg); border-radius: 4px; font-weight: 800; }
