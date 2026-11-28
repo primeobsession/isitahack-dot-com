@@ -242,6 +242,10 @@ export function loadIncident(dir) {
       if (!q.claim_ids?.length) errs.push(`${at}, claim_ids: required once state is answered`);
       if (!q.answered_at) errs.push(`${at}, answered_at: required once state is answered`);
     }
+    // The page prints the label beside every answer, so an answer starts with the answer
+    // (decided by the owner, Nov 28, 2026): "Yes, by its own account: ...", never "Reported. ...".
+    const opens = q.answer_text && LABELS.find((l) => new RegExp(`^${l}\\s*[.:]`, "i").test(q.answer_text.trim()));
+    if (opens) errs.push(`${at}, answer_text: starts with the label ${show(opens)}; the page shows the label beside the answer, so start with the answer itself`);
     if ((q.state === "open" || q.label === "Not established") && !q.what_would_settle_it) errs.push(`${at}, what_would_settle_it: required while open, and when the label is Not established`);
   }
   const logTimes = t.update_log.map((r) => r.logged_at).filter(Boolean).map((s) => Date.parse(s));

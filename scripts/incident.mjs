@@ -50,29 +50,41 @@ const two = (n) => String(n).padStart(2, "0");
 // while something is down during a story's first three days, and once a day while it is still
 // down after that; otherwise once a day for the first three days, every three days until it is
 // resolved, then weekly. A daily or slower check is due by the end of its day, in the offset
-// the last check was logged with. A closed story is not checked again.
+// the last check was logged with. A closed story is not checked again. Hourly checks slow to
+// every six hours once QUIET_RUN of them in a row have found nothing or met a blocked page, and
+// go back to hourly when a check finds something (decided by the owner, Nov 28, 2026).
 const HOUR = 36e5, DAY = 864e5;
-export const CADENCES = { hour: "every hour while it is down, for the story's first three days", "still down": "once a day while it is still down", day: "once a day for the first three days", "3 days": "every three days until it is resolved", week: "once a week now it is resolved" };
+export const QUIET_RUN = 6;
+const EMPTY_CHECK = new Set(["checked_no_change", "blocked_source"]);
+// How many of the newest checks in a row found nothing. A wording-only row is not a check.
+export function quietChecks(log) {
+  let n = 0;
+  for (const r of log) { if (r.change_type === "presentation") continue; if (!EMPTY_CHECK.has(r.change_type)) break; n++; }
+  return n;
+}
+// A check due at a time of day, not by the end of a day.
+export const timedCheck = (next) => next.every === "hour" || next.every === "6 hours";
+export const CADENCES = { hour: "every hour while it is down, for the story's first three days", "6 hours": "every six hours while it is down and nothing is changing", "still down": "once a day while it is still down", day: "once a day for the first three days", "3 days": "every three days until it is resolved", week: "once a week now it is resolved" };
 // The words for a next check: a daily check on something still down has its own.
 export const cadenceText = (next) => CADENCES[next.down ? "still down" : next.every];
 function atOffset(ms, offset) {
   const mins = offset === "Z" ? 0 : (offset[0] === "-" ? -1 : 1) * (+offset.slice(1, 3) * 60 + +offset.slice(4, 6));
   return `${new Date(ms + mins * 6e4).toISOString().slice(0, 19)}${offset}`;
 }
-export function nextCheck({ status, service, first_published, last_checked }) {
+export function nextCheck({ status, service, first_published, last_checked, quiet_checks = 0 }) {
   const offset = String(last_checked || "").match(/T.*(Z|[+-]\d\d:\d\d)$/)?.[1];
   if (status === "closed" || !offset) return null;
   const dayOf = (iso) => Date.parse(`${atOffset(Date.parse(iso), offset).slice(0, 10)}T00:00:00Z`);
   const day = dayOf(last_checked);
   const early = (day - dayOf(first_published || last_checked)) / DAY < 3;
   const down = Boolean(service) && service.state !== "back";
-  if (down && early) return { every: "hour", due: atOffset(Date.parse(last_checked) + HOUR, offset) };
+  if (down && early) return quiet_checks >= QUIET_RUN ? { every: "6 hours", due: atOffset(Date.parse(last_checked) + 6 * HOUR, offset) } : { every: "hour", due: atOffset(Date.parse(last_checked) + HOUR, offset) };
   const days = down || (early && status !== "resolved") ? 1 : status === "resolved" ? 7 : 3;
   const next = { every: days === 7 ? "week" : days === 1 ? "day" : "3 days", due: `${new Date(day + days * DAY).toISOString().slice(0, 10)}T23:59:00${offset}` };
   return down ? { ...next, down: true } : next;
 }
 // "by 4:12 PM ET, Nov 24" for an hourly check, "by the end of Nov 27, 2026" for the rest.
-export const dueText = (next) => (next.every === "hour" ? fmtDate(next.due) : `the end of ${fmtDay(next.due)}`);
+export const dueText = (next) => (timedCheck(next) ? fmtDate(next.due) : `the end of ${fmtDay(next.due)}`);
 
 // Everything other pages need to know about an incident, worked out from its data.
 export const SERVICE_STATES = { down: "Down at our last check", "partly-back": "Partly back at our last check", back: "Back" };
@@ -88,7 +100,7 @@ export function summarize({ head, t }) {
   return {
     slug: head.slug, title: head.title, status: head.status, incident_date: head.incident_date, disclaimer: head.disclaimer,
     last_updated: latest.logged_at, last_checked: checked.logged_at,
-    next_check: nextCheck({ status: head.status, service: stateClaim && head.service, first_published: first, last_checked: checked.logged_at }),
+    next_check: nextCheck({ status: head.status, service: stateClaim && head.service, first_published: first, last_checked: checked.logged_at, quiet_checks: quietChecks(t.update_log) }),
     first_published: first, also_called: alsoCalled(head),
     latest: { at: latest.logged_at, headline: latest.headline, summary: latest.summary },
     question: { text: main.question_text, answer: main.answer_text, label: main.label, claim_ids: main.claim_ids },

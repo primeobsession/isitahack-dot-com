@@ -14,7 +14,7 @@ import { fileURLToPath } from "node:url";
 import { execFileSync } from "node:child_process";
 import { validateIncident } from "../validate.mjs";
 import { isBuiltPage } from "../build.mjs";
-import { incidentPicture, nextCheck, cadenceText } from "../incident.mjs";
+import { incidentPicture, nextCheck, cadenceText, quietChecks, dueText } from "../incident.mjs";
 import { emptyUpdates } from "../changes.mjs";
 import { renderPlate } from "../plate.mjs";
 
@@ -110,7 +110,7 @@ rule("a dead link with no archived copy", (t) => t.swap("sources.csv", "2026-01-
 rule("a main question that does not name its subject", (t) => t.swap("questions.csv", "Was the Example City water portal outage a hack?", "Was it a hack?"), /the main question must name its subject/);
 rule("a main question with no question mark", (t) => t.swap("questions.csv", "Was the Example City water portal outage a hack?", "The Example City water portal outage"), /must end with a question mark/);
 rule("a main question too long to be a page title", (t) => t.swap("questions.csv", "Was the Example City water portal outage a hack?", "Was the Example City water billing portal outage on January 12 caused by a hack?"), /keep it to 70 characters/);
-rule("an answered question with no answer", (t) => t.swap("questions.csv", "\"No. The utility said no systems were encrypted, and the claim came from one anonymous post.\"", ""), /answer_text: required once state is answered/);
+rule("an answered question with no answer", (t) => t.swap("questions.csv", "\"No, according to the utility: it said no systems were encrypted. The claim came from one anonymous post, and nobody outside the utility has checked.\"", ""), /answer_text: required once state is answered/);
 rule("an open question that does not say what would settle it", (t) => t.swap("questions.csv", "A statement from the utility or its regulator on whether any data was accessed.", ""), /what_would_settle_it: required while open/);
 rule("more than three other names", (t) => t.head((h) => { h.also_called = ["the first name", "the second name", "the third name", "the fourth name"]; }), /also_called: has 4 items, maximum 3/);
 
@@ -126,6 +126,7 @@ rule("a likely verdict named in a note", (t) => t.swap("notes/background.md", "\
 rule("an incident with no answer group", (t) => t.head((h) => { delete h.answer_group; }), /answer_group: missing \(required\)/);
 rule("an incident with no incident type", (t) => t.head((h) => { delete h.incident_type; }), /incident_type: missing \(required\)/);
 rule("an incident type outside the three", (t) => t.head((h) => { h.incident_type = "ransomware"; }), /incident\.json\.incident_type: "ransomware" is not one of/);
+rule("an answer that opens with its label", (t) => t.swap("questions.csv", "answered,Not shown by any public source.", "answered,Reported. Not shown by any public source."), /questions\.csv row 1, answer_text: starts with the label "Reported"; the page shows the label beside the answer/);
 rule("a main answer labelled with a claim-only label", (t) => t.swap("questions.csv", ",Reported,c004;c001", ",Debunked,c004;c001"), /label: the main question is labelled Debunked; a main answer is Confirmed, Reported or Not established/);
 rule("filed as a stated hack while the main answer is not Confirmed", (t) => t.head((h) => { h.answer_group = "hack-stated"; }), /answer_group: "hack-stated" needs the main question to be labelled Confirmed; it is labelled Reported/);
 rule("filed as a reported hack while the main answer is not Reported", (t) => { t.swap("questions.csv", ",Reported,c004;c001", ",Not established,c004;c001"); t.head((h) => { h.answer_group = "hack-reported"; }); }, /answer_group: "hack-reported" needs the main question to be labelled Reported; it is labelled Not established/);
@@ -328,6 +329,14 @@ test("the next check follows the decided cadence", () => {
   assert.deepEqual(due({ last_checked: "2026-11-20T22:10:00-05:00", service: { state: "down" } }), { every: "hour", due: "2026-11-20T23:10:00-05:00" }, "every hour while it is down, in the story's first three days");
   assert.deepEqual(due({ last_checked: "2026-11-20T23:30:00-05:00", service: { state: "partly-back" } }), { every: "hour", due: "2026-11-21T00:30:00-05:00" }, "and while it is only partly back, across midnight");
   assert.deepEqual(due({ last_checked: "2026-11-22T23:30:00-05:00", service: { state: "down" } }), { every: "hour", due: "2026-11-23T00:30:00-05:00" }, "still hourly on the story's third day");
+  assert.deepEqual(due({ last_checked: "2026-11-20T22:10:00-05:00", service: { state: "down" }, quiet_checks: 5 }), { every: "hour", due: "2026-11-20T23:10:00-05:00" }, "five empty checks in a row are still hourly");
+  assert.deepEqual(due({ last_checked: "2026-11-20T22:10:00-05:00", service: { state: "down" }, quiet_checks: 6 }), { every: "6 hours", due: "2026-11-21T04:10:00-05:00" }, "after six empty checks in a row it is checked every six hours");
+  assert.equal(cadenceText(due({ last_checked: "2026-11-20T22:10:00-05:00", service: { state: "down" }, quiet_checks: 9 })), "every six hours while it is down and nothing is changing", "and the page says why");
+  assert.match(dueText(due({ last_checked: "2026-11-20T22:10:00-05:00", service: { state: "down" }, quiet_checks: 9 })), /4:10 AM/, "a six-hour check is due at a time, not by the end of a day");
+  assert.deepEqual(due({ last_checked: "2026-11-21T10:00:00-05:00", quiet_checks: 30 }), { every: "day", due: "2026-11-22T23:59:00-05:00" }, "the slow-down is only for hourly checks");
+  const log = (...types) => types.map((change_type) => ({ change_type }));
+  assert.equal(quietChecks(log("checked_no_change", "blocked_source", "presentation", "checked_no_change", "updated", "checked_no_change")), 3, "empty and blocked checks count, a wording-only row is skipped, and the run stops at a real update");
+  assert.equal(quietChecks(log("updated", "checked_no_change")), 0, "a check that found something sets the story back to hourly");
   assert.deepEqual(due({ last_checked: "2026-11-23T00:20:00-05:00", service: { state: "down" } }), { every: "day", due: "2026-11-24T23:59:00-05:00", down: true }, "after three days something still down is checked once a day, not hourly");
   assert.deepEqual(due({ last_checked: "2026-12-10T15:00:00-05:00", service: { state: "partly-back" } }), { every: "day", due: "2026-12-11T23:59:00-05:00", down: true }, "and stays daily for as long as it is only partly back");
   assert.deepEqual(due({ last_checked: "2026-12-10T15:00:00-05:00", service: { state: "down" }, status: "resolved" }), { every: "day", due: "2026-12-11T23:59:00-05:00", down: true }, "something still down is checked daily whatever the status says");

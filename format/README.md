@@ -123,11 +123,22 @@ The home page groups incidents by a plain answer, so a reader who knows nothing 
 | `answer_group` | The home page says | Use it when | The main question's label |
 |---|---|---|---|
 | `unclear` | Still unclear | Nobody has shown whether it was an attack | Not established |
-| `hack-stated` | Hacked, by its own account | The organisation itself, or an official source, says someone got in | Confirmed |
-| `hack-reported` | Reported as a hack | News outlets or a single official say so, and nothing confirms it | Reported |
+| `hack-stated` | Hacked, by its own account | The organisation itself, or an official source, says someone got in. Its own statement is enough; nobody outside has to have checked it | Confirmed |
+| `hack-reported` | Reported as a hack | News outlets or a single official say so, and nothing confirms it. Also when the organisation's admission is known through one outlet only | Reported |
 | `no-sign-of-hack` | No sign of a hack | The organisation says it was not an attack, or the claim of one was shown false | Reported when it rests on the organisation's word alone; Confirmed when an official or independent source backs it |
 
 **A main answer carries one of three labels: Confirmed, Reported or Not established.** The label says how well the answer shown is supported, whichever way the answer points: "Dropbox says it was not an attack" is Reported, because it is Dropbox's word alone. Unverified, Rumor and Debunked are for individual claims, never for the main answer. The validator enforces this. *Decided by the owner, Nov 24, 2026.*
+
+**What an organisation's own word is worth.** *Decided by the owner, Nov 28, 2026, after the same kind of statement was found labelled differently from story to story.*
+
+- **An admission is taken at its word.** When an organisation says something against its own interest (someone got in, data was taken, an attack took it down), the claim "X says ..." is Confirmed and the story is `hack-stated`. The answer says "by its own account" and names what is still not established.
+- **A reassurance is not.** When it says something in its own favour (not an attack, no data taken, passwords not exposed, contained, the posted data is old), that is Reported, even when its own notice is the source, until an official body or an independent source besides it says the same. It is never Confirmed and never Debunked on the organisation's word alone, in a claim, a question or a rumor row, and it never goes in `known`. One statement often holds both: write two claims.
+- **The statement has to be the organisation's own.** Cite its own page first. Without it, an admission is Confirmed only when two outlets each got it from the organisation (each says the organisation told it or sent it the statement, or quotes a notice it read). Give those outlets separate `independence_group` values; an outlet that credits another outlet shares that outlet's group. With one such outlet the claim is Reported and the story is `hack-reported`.
+- **A post in the organisation's name** on a social platform or forum counts as its statement only when credible outlets report it as that, and the claim says where it was posted.
+- **Unnamed sources** make a report Reported, however many outlets repeat it, unless two outlets each say they have their own.
+- **"No indication" does not debunk.** Debunked needs a source, other than the party it flatters, that shows the claim is false.
+- **An open point is written as one.** A Not established claim reads "Whether customer data was taken". "X has not commented" is a claim only when a source says so; never write "X has confirmed no breach" when X has said nothing.
+- **An answer starts with the answer.** The page prints the label beside it, so no answer opens with "Reported." or "Not established:". The validator enforces this.
 
 It restates the main question's answer and is not a verdict, so it needs no approval. Change it in the same change as the main answer, never let it say more than the answer does, and when in doubt use `unclear`. Once the owner approves a verdict, it must match it.
 
@@ -177,6 +188,8 @@ A log row filed as `added`, `updated` or `label_change` moves the page's "Last u
 ## When the next check is due
 
 The build works out when each story is next due a check, from the cadence the owner decided (Nov 24, 2026): every hour while `service` is `down` or `partly-back` during a story's first three days, and once a day while it is still down after that; otherwise once a day for a story's first three days; every three days until it is resolved; weekly once `status` is `resolved`. A closed story is not checked again. The three days are counted from the day the story was first published. An hourly check is due an hour after the last one; the others are due by the end of the day.
+
+Hourly checks slow down when nothing is changing (decided by the owner, Nov 28, 2026). Once the six newest checks in a row are `checked_no_change` or `blocked_source`, the story is due every six hours (`check_every` is `6 hours`). A `presentation` row is not a check and is skipped in the count; any other row sets the story back to hourly.
 
 "Last checked" is the newest log row that is not `presentation`, so every run must add its row, even an empty one. The due time is on the story's page, in its Markdown version, on the status board (which marks what is overdue and can list the most overdue first) and in `index.json` as `last_checked`, `check_every` and `next_check_due`. Nothing is written by hand.
 

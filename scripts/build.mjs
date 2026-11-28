@@ -29,7 +29,7 @@ import { LABELS, ANSWER_GROUPS, answerPill, esc, slugify, pill, inline, linkTag,
 import { loadIncident } from "./validate.mjs";
 import { NO_PICKS, checkFrontPage, frontBands, renderBands, renderLive, allUpdates, FRESH_DAYS } from "./home.mjs";
 import { smallFile } from "./incident.mjs";
-import { renderIncident, incidentMarkdown, incidentLayout, incidentPicture, evidenceBar, summarize, SERVICE_STATES, cadenceText } from "./incident.mjs";
+import { renderIncident, incidentMarkdown, incidentLayout, incidentPicture, evidenceBar, summarize, SERVICE_STATES, cadenceText, timedCheck } from "./incident.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 
@@ -473,7 +473,7 @@ ${stated.map((i) => `<li class="svc svc-${i.service.state}"${i.service.as_of ? `
 </section>` : "";
   const chart = dayChart(incidents);
   const head = ["Incident", "Answer so far", "How big", "Happened", "Last checked", "Next check"];
-  const EVERY = { hour: "Hourly", day: "Daily", "3 days": "Every 3 days", week: "Weekly" };
+  const EVERY = { hour: "Hourly", "6 hours": "Every 6 hours", day: "Daily", "3 days": "Every 3 days", week: "Weekly" };
   const rows = byDay.map((i) => {
     const g = ANSWER_GROUPS.find((x) => x.key === groupOf(i));
     const kind = [TYPE_NAMES[i.incident_type], SUBJECT_KINDS.find(([k]) => k === i.subject?.kind)?.[1]].filter(Boolean).join(" · ");
@@ -483,7 +483,7 @@ ${stated.map((i) => `<li class="svc svc-${i.service.state}"${i.service.as_of ? `
       esc(i.size || ""),
       i.incident_date ? timeTag(i.incident_date, rowDay(i.incident_date, year)) : "",
       timeTag(checkedOf(i), fmtDay(checkedOf(i))),
-      i.next_check ? `<span class="due">${timeTag(i.next_check.due, i.next_check.every === "hour" ? fmtDate(i.next_check.due) : fmtDay(i.next_check.due))}</span><span class="kind" title="The desk checks ${esc(cadenceText(i.next_check))}">${EVERY[i.next_check.every]}</span>` : "",
+      i.next_check ? `<span class="due">${timeTag(i.next_check.due, timedCheck(i.next_check) ? fmtDate(i.next_check.due) : fmtDay(i.next_check.due))}</span><span class="kind" title="The desk checks ${esc(cadenceText(i.next_check))}">${EVERY[i.next_check.every]}</span>` : "",
     ];
     return `<tr data-group="${g.key}" data-name="${esc(rowName(i).toLowerCase())}" data-happened="${esc(i.incident_date || "")}" data-checked="${esc(checkedOf(i))}"${i.next_check ? ` data-due="${esc(i.next_check.due)}"` : ""}>${cells.map((c, n) => `<td data-label="${head[n]}">${c}</td>`).join("")}</tr>`;
   }).join("\n");
