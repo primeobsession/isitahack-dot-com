@@ -1,0 +1,171 @@
+{
+  "format_version": 1,
+  "slug": "2026-11-college-board-security-incident",
+  "title": "College Board security incident and CSS Profile outage, Nov 2026",
+  "also_called": [
+    "the College Board hack",
+    "the CSS Profile outage",
+    "the College Board data breach"
+  ],
+  "subject": {
+    "name": "College Board",
+    "kind": "other",
+    "about": "College Board is a not-for-profit membership organisation founded more than 120 years ago. It runs the SAT and AP programmes and the BigFuture college planning service, and says it reaches more than 7 million students a year.",
+    "about_url": "https://about.collegeboard.org"
+  },
+  "lead_image": "college-board-reston-office",
+  "images": [
+    {
+      "id": "college-board-reston-office",
+      "title": "College Board office in Reston, Virginia",
+      "file": "images/college-board-reston-office.jpg",
+      "alt": "A bright office lobby with grey tiled floor, a wall of glossy dark blue panels lit from above, lift doors, and a low sign reading College Board at the far end.",
+      "caption": "The lift lobby of College Board's office in Reston, Virginia, June 2023.",
+      "credit": "Dr. Blazer, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:College_Board_(Reston,_VA).png",
+      "sha256": "a9d3169650cef3a8f585a796f90969b91093b5e2afe3273ac3f49f8cbf60a4a2",
+      "width": 1920,
+      "height": 1437
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c005"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-11-27",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by College Board, CBS News, the Washington Examiner, BleepingComputer, Startup Fortune, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "College Board says it reaches more than 7 million students a year, and CSS Profile is used by colleges across the US to award their own financial aid. It says only a small subset of users had account details exposed and has given no number.",
+  "who_is_affected": "Students, families and education professionals with College Board accounts. New accounts and CSS Profile are unavailable; existing accounts work with fewer features. College Board says intruders saw basic details of some users and started some password resets.",
+  "known": [
+    {
+      "text": "College Board says it found unauthorized activity affecting certain user accounts and products, and disclosed it on Nov 27, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says the intruders reached the systems used to create new accounts and to submit CSS Profile financial aid applications.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "It says they could see basic account information for a subset of users and, in some cases, start password resets.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "New accounts cannot be created and CSS Profile is unavailable, with no return date given.",
+      "claim_id": "c005"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many users had their account details exposed.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Who was behind it. No group has claimed it.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Whether financial aid paperwork, such as tax documents, was exposed through the unnamed vendor.",
+      "question_id": "q006"
+    },
+    {
+      "text": "When CSS Profile and new account sign-ups will be back.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Whether test scores were reached. College Board says it has no evidence of that so far; that is not an outside finding.",
+      "question_id": "q002"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Nov 27",
+      "label": "College Board discloses the incident",
+      "detail": "Notice last updated 8:30 PM ET",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Nov 26",
+      "label": "Students see unexpected password changes",
+      "detail": "As reported by BleepingComputer",
+      "claim_id": "c008"
+    },
+    {
+      "value": "Unavailable",
+      "label": "CSS Profile and new accounts",
+      "detail": "No return date given",
+      "claim_id": "c005"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What has College Board said?",
+      "group": "incident",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was exposed?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is CSS Profile working?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How many people are affected?",
+      "group": "users",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Why does CSS Profile matter now?",
+      "group": "impact",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How did the intruders get in?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who was behind it?",
+      "group": "who",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it linked to other recent breaches?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the College Board incident"
+    },
+    {
+      "type": "claims",
+      "title": "How it was first reported",
+      "group": "timeline"
+    }
+  ]
+}
