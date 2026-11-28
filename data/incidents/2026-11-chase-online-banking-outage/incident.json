@@ -1,0 +1,122 @@
+{
+  "format_version": 1,
+  "slug": "2026-11-chase-online-banking-outage",
+  "title": "Chase online banking outage, Nov 16, 2026",
+  "also_called": [
+    "Chase down",
+    "the Chase bank outage",
+    "the Chase and Zelle outage"
+  ],
+  "subject": {
+    "name": "Chase",
+    "kind": "finance",
+    "about": "Chase is the consumer and business banking brand of JPMorganChase, a US financial firm. Millions of people and small businesses in the US use it for bank accounts, cards and payments.",
+    "about_url": "https://www.jpmorganchase.com/about"
+  },
+  "lead_image": "chase-houston-branch",
+  "incident_type": "outage",
+  "answer_group": "no-sign-of-hack",
+  "service": {
+    "state": "back",
+    "claim_id": "c005"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-11-16",
+  "disclaimer": "Made for entertainment using AI. Not endorsed by JPMorganChase, Chase, Zelle, any news outlet, company, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Chase counts about 94 million customer relationships in the US, and customers across the country, and at other banks dealing with Chase, reported problems for most of Nov 16. Chase has not said how many were affected.",
+  "who_is_affected": "Chase customers who could not use online banking, withdraw money or make some branch transactions on Nov 16, and people at other banks or on Zelle whose payments involved Chase. Chase says transactions were posting normally by about 6:30 p.m. ET that day.",
+  "known": [
+    {
+      "text": "Chase customers had trouble getting into their accounts online and withdrawing money on Nov 16, and some branch transactions were affected.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Chase says a software bug in an on-premise hardware system caused the outage.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What the faulty system was, and what the bug was. Nobody outside Chase has said what caused the outage.",
+      "question_id": "q001"
+    },
+    {
+      "text": "How many customers were affected, and whether any payments failed.",
+      "question_id": "q004"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Back",
+      "label": "Chase transactions",
+      "detail": "Posting normally by about 6:30 p.m. ET Nov 16, Chase said",
+      "claim_id": "c005"
+    },
+    {
+      "value": "94 million",
+      "label": "Chase US customer relationships",
+      "detail": "The bank's count, as NBC News reports it",
+      "claim_id": "c009"
+    },
+    {
+      "value": "2 p.m. ET",
+      "label": "Peak of Downdetector reports, Nov 16",
+      "detail": "User reports, not people affected",
+      "claim_id": "c007"
+    }
+  ],
+  "images": [
+    {
+      "id": "chase-houston-branch",
+      "title": "Chase Bank branch on Montrose Boulevard, Houston",
+      "file": "images/chase-houston-branch.jpg",
+      "alt": "A single-storey Chase bank branch in brick and beige stone with a blue CHASE sign above glass doors, trees on each side and an empty car park in front.",
+      "caption": "A Chase branch on Montrose Boulevard in Houston, Texas, in September 2022. Shown to identify the bank; this branch is not part of the story.",
+      "credit": "WhisperToMe, CC0, via Wikimedia Commons (cropped)",
+      "rights": "public-domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chase_Bank,_Montrose_Boulevard,_Houston.jpg",
+      "sha256": "9e732ecde036cd6f441db404d4c75e50cdacaf33f9a7512f42c6a93ea6cc2100",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What has Chase said about the outage?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is Chase online banking back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who was hit, and how widely?",
+      "group": "impact",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "About Chase",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Chase outage"
+    }
+  ]
+}
