@@ -1,0 +1,147 @@
+{
+  "format_version": 1,
+  "slug": "2026-11-kenya-ecitizen-breach-claim",
+  "title": "Kenya eCitizen data breach claim, Nov 2026",
+  "also_called": [
+    "the eCitizen hack",
+    "the eCitizen data leak"
+  ],
+  "subject": {
+    "name": "eCitizen",
+    "kind": "government",
+    "about": "eCitizen is the Kenyan government's online portal, introduced in 2014, through which people reach and pay for more than 20,000 state services. It sits under the Interior Ministry's Department of Immigration and Citizen Services.",
+    "about_url": "https://citizen.digital/article/inside-ecitizen-the-origin-controversies-and-deals-behind-kenyas-govt-service-portal-n362196"
+  },
+  "lead_image": "nyayo-house-nairobi",
+  "images": [
+    {
+      "id": "nyayo-house-nairobi",
+      "title": "Nyayo House, Nairobi, seen from Uhuru Park",
+      "file": "images/nyayo-house-nairobi.jpg",
+      "alt": "A tall government office building rising above trees on the far side of a lake in a city park, under a grey sky.",
+      "caption": "Nyayo House in Nairobi, seen from Uhuru Park, 2025. The building houses Kenya's immigration department; it is shown for place and is not otherwise part of the story.",
+      "credit": "DesiBoy101, CC BY 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Nyayo_House_as_seen_from_Uhuru_Park.jpg",
+      "sha256": "3e83b6c439bb5de2bbdfd4aaec533f0e2b6f75d964b88747aca42acde2960836",
+      "width": 1920,
+      "height": 1440
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "unclear",
+  "status": "monitoring",
+  "incident_date": "2026-11-22",
+  "disclaimer": "Made for entertainment using AI. Not endorsed by the Government of Kenya, any government agency, news outlet, company, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Nation-level potential",
+  "size_basis": "Potential only. eCitizen is Kenya's national portal for government services, so a real breach would reach people across the country. What is known: a group claims it, and the government is investigating without confirming one.",
+  "who_is_affected": "People who use eCitizen. It is still working. The government says eCitizen never asks for passwords or one-time PINs: be wary of calls, texts and links about the breach, and change your password if you used it elsewhere.",
+  "known": [
+    {
+      "text": "Kenya's government says it is investigating reports of unauthorised access to eCitizen user data, and has not confirmed a breach.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The government says eCitizen remains available.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "No agency or company named as possibly exposed has confirmed a breach of its own systems.",
+      "claim_id": "c007"
+    },
+    {
+      "text": "The government has not said whether any personal records were accessed.",
+      "claim_id": "c009"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether eCitizen was actually breached, and whether the published files are genuine.",
+      "question_id": "q001"
+    },
+    {
+      "text": "Whose data, if any, was taken, and how many people it covers.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Whether eCitizen's login system, which other services rely on, was compromised.",
+      "question_id": "q004"
+    }
+  ],
+  "figures": [
+    {
+      "value": "740GB",
+      "label": "Data the group claims it took",
+      "detail": "Unverified claim, Nov 22",
+      "claim_id": "c003"
+    },
+    {
+      "value": "32.1M",
+      "label": "Records in leaked files, per the Nation",
+      "detail": "Not confirmed by the government",
+      "claim_id": "c004"
+    },
+    {
+      "value": "Nov 24",
+      "label": "Government says it is investigating",
+      "detail": "No breach confirmed",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What has the government said?",
+      "group": "incident",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What do the hackers claim?",
+      "group": "claim",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was any data leaked?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How do they say they got in?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Were other agencies affected?",
+      "group": "users",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What should eCitizen users do?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "About eCitizen",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the eCitizen breach claim"
+    }
+  ]
+}
