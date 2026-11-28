@@ -9,6 +9,11 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      announce_all:
+        description: Tell search engines about every page, not only the changed ones
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -24,6 +29,8 @@ jobs:
   build:
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    outputs:
+      changed: ${{ steps.changed.outputs.urls }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -31,6 +38,19 @@ jobs:
           node-version: 22
       - name: Validate, test and build the site
         run: node scripts/check.mjs
+      # Compared with the sitemap that is live now, so this runs before the publish.
+      # A failure here never stops a publish.
+      - name: List the pages this publish changes
+        id: changed
+        continue-on-error: true
+        env:
+          ANNOUNCE: ${{ inputs.announce_all && 'all' || 'changed' }}
+        run: echo "urls=$(node scripts/indexnow.mjs "$ANNOUNCE" _site/sitemap.xml)" >> "$GITHUB_OUTPUT"
+      - name: Add the IndexNow key file
+        continue-on-error: true
+        env:
+          INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}
+        run: node scripts/indexnow.mjs keyfile _site
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
         with:
@@ -47,3 +67,22 @@ jobs:
       - name: Publish to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
+
+  # Tells Bing and the other IndexNow search engines which pages changed, once they are
+  # live. See scripts/indexnow.mjs. A failure here does not fail the publish.
+  announce:
+    needs: [build, deploy]
+    if: needs.build.outputs.changed != '' && needs.build.outputs.changed != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Tell search engines which pages changed
+        env:
+          INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}
+          INDEXNOW_URLS: ${{ needs.build.outputs.changed }}
+        run: node scripts/indexnow.mjs ping

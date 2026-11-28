@@ -32,6 +32,7 @@ It is plain Node with no dependencies. The same command runs on GitHub for every
 - `data/incidents/<slug>/`: an incident's data, and `raw/` for preserved source material with a sha256 `MANIFEST.txt`.
 - `incidents/<slug>.html` and `<slug>.md`: the page and its plain-text version, built from the data.
 - `index.json`, `llms.txt`: machine-readable indexes. `robots.txt` and `sitemap.xml`: for search engines.
+- `scripts/indexnow.mjs`: after each publish, tells Bing and the other IndexNow search engines which pages changed. It needs the repository secret `INDEXNOW_KEY` and sends nothing without it.
 
 ## Status
 
