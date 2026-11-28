@@ -1,0 +1,107 @@
+{
+  "format_version": 1,
+  "slug": "2026-11-equinor-cyberattack",
+  "title": "Equinor cyberattack, Nov 2026",
+  "also_called": [
+    "the Equinor cyber-attack",
+    "the Equinor hack",
+    "the Azure API Management attacks"
+  ],
+  "subject": {
+    "name": "Equinor",
+    "kind": "energy",
+    "about": "Equinor is an international energy company headquartered in Norway, with around 25,000 employees in more than 20 countries. It produces oil, gas and renewable energy and is a major supplier of energy to Europe.",
+    "about_url": "https://www.equinor.com/about-us"
+  },
+  "lead_image": "equinor-fornebu",
+  "images": [
+    {
+      "id": "equinor-fornebu",
+      "title": "Equinor's offices at Martin Linges vei 33, Fornebu, Norway",
+      "file": "images/equinor-fornebu.jpg",
+      "alt": "A large white office building with long blocks stacked across each other, one cantilevered over a paved square, under a clear blue sky.",
+      "caption": "Equinor's head office at Fornebu, outside Oslo, December 2025. Shown to place the story; the building itself is not part of the incident.",
+      "credit": "Ssu, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Equinor,_Martin_Linges_vei_33,_Fornebu_i_B%C3%A6rum.jpg",
+      "sha256": "08bb34fad18480d6141040647b64406e350433b3ddde33b157a7bae933a0d3b0",
+      "width": 1920,
+      "height": 1440
+    }
+  ],
+  "incident_type": "attack",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-11-17",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Equinor, Skagerak Energi, Microsoft, Norway's National Security Authority, any news outlet, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Equinor is one of Europe's largest energy suppliers, and Norway's security authority says the same flaw hit several organisations. Equinor says production was not affected, and no effect on energy supply or customers has been reported.",
+  "who_is_affected": "Equinor's own IT systems and staff; Equinor says production, partners and suppliers were not affected, and nobody outside has been asked to act. Organisations that use Microsoft's Azure API Management are told by Norway's security authority to change their stored secrets and tokens.",
+  "known": [
+    {
+      "text": "Equinor says it detected an ongoing cyber-attack against some of its IT systems on Nov 17, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Norway's National Security Authority says Equinor and Skagerak Energi were among organisations hit through a flaw in Microsoft's Azure API Management.",
+      "claim_id": "c006"
+    },
+    {
+      "text": "Equinor reported the attack to the police and worked with Norway's national security authorities.",
+      "claim_id": "c010"
+    },
+    {
+      "text": "Nobody has said who was behind the attack.",
+      "claim_id": "c008"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether any data was taken. Equinor says it has no indication data was stolen or altered; that is not a finding.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Who carried out the attack.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Which of Equinor's systems were affected, and when staff applications and email were fully restored."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Nov 17",
+      "label": "Equinor detects the attack",
+      "detail": "Equinor's notice",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Nov 20",
+      "label": "Equinor says it was stopped",
+      "detail": "Equinor's own account",
+      "claim_id": "c002"
+    },
+    {
+      "value": "2",
+      "label": "Norwegian energy firms named as hit",
+      "detail": "Equinor and Skagerak Energi, per Norway's security authority",
+      "claim_id": "c006"
+    }
+  ],
+  "sections": [
+    { "type": "claims", "title": "What has Equinor said?", "group": "incident", "open": true },
+    { "type": "claims", "title": "Was production affected?", "group": "impact", "open": true },
+    { "type": "claims", "title": "How did the attackers get in?", "group": "cause", "open": true },
+    { "type": "claims", "title": "Was any data taken?", "group": "data", "open": true },
+    { "type": "claims", "title": "Who was behind it?", "group": "attribution", "open": true },
+    { "type": "questions", "title": "Questions people are asking", "open": true },
+    { "type": "claims", "title": "Was anyone else hit?", "group": "others", "open": true },
+    { "type": "claims", "title": "What has been done since?", "group": "response", "open": true },
+    { "type": "claims", "title": "What are people saying?", "group": "theory", "open": true },
+    { "type": "claims", "title": "About Equinor", "group": "about", "open": true },
+    { "type": "timeline", "title": "Timeline of the Equinor cyberattack" }
+  ]
+}

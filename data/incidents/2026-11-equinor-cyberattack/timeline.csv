@@ -1,0 +1,8 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-11-17T18:55:00+01:00,,,stated,Equinor says it has detected an ongoing cyber-attack against certain IT systems,c001,
+t002,2026-11-18T09:47:00+01:00,,,stated,"Equinor says it has a clearer understanding of the attack, that it is not a virus attack and that production is unaffected",c009,
+t003,2026-11-18,,,stated,Microsoft says it identifies the vulnerability in Azure API Management,c007,
+t004,2026-11-19T11:40:00+01:00,,,stated,"Equinor says the attack is still ongoing, does not appear to target it specifically, and has been reported to the police",c010,
+t005,2026-11-19,,,stated,Microsoft says it closes the access path in Azure API Management,c007,
+t006,2026-11-20T08:55:00+01:00,,,stated,Equinor says the cyber-attack has been stopped,c002,
+t007,2026-11-20T16:25:00+01:00,,,stated,Norway's National Security Authority names Equinor and Skagerak Energi among organisations hit through the Azure flaw,c006,
