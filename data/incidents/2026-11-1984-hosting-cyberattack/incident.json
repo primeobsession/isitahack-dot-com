@@ -22,10 +22,10 @@
   "verdict_approved_at": null,
   "size": "Local",
   "size_basis": "One hosting company and the customers whose websites, email and servers it runs. Its managing director told RÚV the attack affects tens of thousands of customers, and has said most of them are outside Iceland.",
-  "who_is_affected": "1984's customers: their services were suspended on Nov 20. Email is back, about 90% of virtual servers and 85% of hosted websites are online, and the rest are returning. 1984 says their data was not touched except on seven targeted websites. WordPress users must reset their passwords.",
+  "who_is_affected": "1984's customers: their services were suspended on Nov 20. Email is back, and on Nov 28 about 90% of virtual servers and 94% of hosted websites were online, with the rest returning. 1984 says their data was not touched except on seven targeted websites. WordPress users must reset their passwords.",
   "service": {
     "state": "partly-back",
-    "claim_id": "c006"
+    "claim_id": "c018"
   },
   "known": [
     {
@@ -33,8 +33,8 @@
       "claim_id": "c001"
     },
     {
-      "text": "Email is working again, and about 90% of virtual servers and 85% of hosted websites are back online.",
-      "claim_id": "c006"
+      "text": "Email is working again, and on Nov 28 about 90% of virtual servers and 94% of hosted websites were back online.",
+      "claim_id": "c018"
     },
     {
       "text": "Iceland activated its response plan for essential information infrastructure on Nov 25, citing AI-driven attacks.",
@@ -107,6 +107,12 @@
       "type": "claims",
       "title": "What was affected?",
       "group": "impact",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who uses 1984 Hosting, and were they affected?",
+      "group": "users",
       "open": true
     },
     {
