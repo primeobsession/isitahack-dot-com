@@ -37,3 +37,9 @@ It is plain Node with no dependencies. The same command runs on GitHub for every
 
 - The FAA nationwide ground stop (Nov 13, 2026) is the first incident in the typed format: `data/incidents/2026-11-faa-ground-stop/`. It was converted from a hand-written page on Nov 18, 2026; the page's update log says what changed.
 - `format/sample/` holds a made-up incident used to test the format. It is never built into the site.
+
+## License
+
+The code, the format and the desk's own text and data in this repository are released under the [MIT License](LICENSE).
+
+Pictures are the exception. A photograph, logo or screenshot under `data/incidents/<slug>/images/` belongs to whoever made it and keeps its own licence, which is recorded with its credit and source page in that incident's `incident.json` (`lead_image`). The MIT License does not cover them. Quoted statements and source material under `raw/` remain their authors'.
