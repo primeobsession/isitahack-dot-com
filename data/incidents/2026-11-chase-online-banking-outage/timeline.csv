@@ -1,0 +1,6 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-11-16T09:53:00-05:00,,,stated,Downdetector user reports of problems with Chase begin,c007,Time from Downdetector's post as Al Jazeera shows it.
+t002,2026-11-16T12:48:00-05:00,,,stated,Chase's customer service account says it is working to resolve an issue with online banking,c001,As The Washington Sun reports it.
+t003,2026-11-16T14:00:00-05:00,,Around 2 p.m. ET,approximate,Outage reports for Chase peak,c007,
+t004,2026-11-16T16:00:00-05:00,,Around 4 p.m. ET,approximate,Chase blames a software bug in an on-premise hardware system and says the problem is not cyber-related,c002,
+t005,2026-11-16T18:30:00-05:00,,Around 6:30 p.m. ET,approximate,Chase says transactions are posting normally,c005,
