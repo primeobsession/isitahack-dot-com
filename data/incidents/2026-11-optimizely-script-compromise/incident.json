@@ -1,0 +1,180 @@
+{
+  "format_version": 1,
+  "slug": "2026-11-optimizely-script-compromise",
+  "title": "Optimizely Web Experimentation script compromise, Nov 2026",
+  "also_called": [
+    "the Optimizely hack",
+    "the Optimizely supply chain attack",
+    "OPTIMJACK"
+  ],
+  "subject": {
+    "name": "Optimizely",
+    "kind": "online-service",
+    "about": "Optimizely is a software company whose digital experience platform lets marketing and product teams build, test and improve their websites. Its Web Experimentation product runs tests through a line of JavaScript that customers add to their own pages.",
+    "about_url": "https://www.optimizely.com/about/"
+  },
+  "lead_image": "optimizely-notice",
+  "images": [
+    {
+      "id": "optimizely-notice",
+      "title": "Optimizely's notice about the Web Experimentation incident",
+      "file": "images/optimizely-notice.jpg",
+      "alt": "The top of a web page on Optimizely's site, dark green with the Optimizely name at top left, headed Web Experimentation security incident update and dated Nov 25, 2026, above an opening paragraph about the attack on Nov 16.",
+      "caption": "Screenshot of Optimizely's notice, Nov 25, 2026",
+      "credit": "Optimizely, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s002",
+      "sha256": "4cd4f4e1c90756e40b83fde833acfb051f59cfc34b63259f4bfa37b89e62b05e",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "incident_type": "attack",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-11-16",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Optimizely, Report URI, StepSecurity, Mandiant, any organisation named as affected, any news outlet, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Researchers count 178 organisations whose websites carried the code for up to about 16 hours, including national news sites, banks, airlines and big shops visited by millions of people. How many visitors lost card details or cryptocurrency is not known.",
+  "who_is_affected": "People who visited an affected website on Nov 16, 2026, and typed card details into a form on the page or sent cryptocurrency; Optimizely says they are at the highest risk. The code was removed that day. Optimizely says it has told each customer directly whether its site was affected.",
+  "known": [
+    {
+      "text": "Optimizely says an attacker used a flaw in its Web Experimentation product on Nov 16, 2026, to add malicious code to some customers' websites.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "By Optimizely's account, the code swapped cryptocurrency wallet addresses and captured card details typed into forms on those pages.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "Optimizely says it removed the code from every affected project by 22:24 UTC on Nov 16.",
+      "claim_id": "c007"
+    },
+    {
+      "text": "Optimizely says fewer than 5% of its customers were affected.",
+      "claim_id": "c006"
+    },
+    {
+      "text": "Optimizely says it does not know how many cards, wallets or cookies were taken from visitors.",
+      "claim_id": "c010"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who was behind the attack.",
+      "question_id": "q007"
+    },
+    {
+      "text": "How many visitors had card details or cryptocurrency taken.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Whether any iPhone or iPad was actually compromised.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Which organisations were affected, in their own words: only Salesforce and Smartsheet have spoken publicly in the sources found.",
+      "question_id": "q002"
+    }
+  ],
+  "figures": [
+    {
+      "value": "178",
+      "label": "Organisations whose sites had the code",
+      "detail": "Report URI's count",
+      "claim_id": "c005"
+    },
+    {
+      "value": "Nov 16",
+      "label": "Day of the attack",
+      "detail": "Code removed by 22:24 UTC, says Optimizely",
+      "claim_id": "c007"
+    },
+    {
+      "value": "<5%",
+      "label": "Optimizely customers affected",
+      "detail": "Optimizely's figure",
+      "claim_id": "c006"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What has Optimizely said?",
+      "group": "incident",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What did the malicious code do?",
+      "group": "impact",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How many sites carried it?",
+      "group": "scale",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who uses Optimizely, and were they affected?",
+      "group": "users",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was visitors' data taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is the code gone?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How did the attacker get in?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has Optimizely done since?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was there another Optimizely breach?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What people are asking online",
+      "group": "theory",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "About Optimizely",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Optimizely attack"
+    }
+  ]
+}
