@@ -13,18 +13,18 @@
     "about": "OnlineCity.io is a company founded in 1999 that runs messaging platforms, including the text message gateway GatewayAPI. Businesses use it to send text messages such as reminders, notices and marketing to their own customers.",
     "about_url": "https://onlinecity.io/about/"
   },
-  "lead_image": "samsik-notice",
+  "lead_image": "onlinecity-home",
   "images": [
     {
-      "id": "samsik-notice",
-      "title": "The Danish Agency for Civil Protection's statement on the OnlineCity.io breach",
-      "file": "images/samsik-notice.jpg",
-      "alt": "A white web page of Styrelsen for Samfundssikkerhed with the headline, in Danish, that the agency is aware of a security breach at the telecom provider OnlineCity.io, dated 27 November 2026, and the first paragraphs of the statement.",
-      "caption": "Screenshot of the Danish Agency for Civil Protection's statement, Nov 27, 2026. Its press contact details have been cropped out.",
-      "credit": "Styrelsen for Samfundssikkerhed, screenshot by isitahack.com",
+      "id": "onlinecity-home",
+      "title": "OnlineCity.io's home page",
+      "file": "images/onlinecity-home.jpg",
+      "alt": "The top of OnlineCity.io's home page: the company's name, links to its platforms, about and cases pages, and the heading \"We're all about smart platforms\" on a dark background.",
+      "caption": "Screenshot of OnlineCity.io's home page, Nov 28, 2026. The company has published no notice about the breach on its own sites; photographs of people on the page have been hidden.",
+      "credit": "OnlineCity.io, screenshot by isitahack.com",
       "rights": "screenshot",
-      "source_id": "s001",
-      "sha256": "3ad7c85c6fa300e0f32478214d6f2f9736f116d2a975cd1da7ce473533458914",
+      "source_id": "s011",
+      "sha256": "c74a9ca2e811bb7ec56eabb71e2da2372c9b630634a2e1a7b89f8bbdc5b5ce25",
       "width": 1600,
       "height": 800
     }
