@@ -1,0 +1,142 @@
+{
+  "format_version": 1,
+  "slug": "2026-11-onlinecity-sms-breach",
+  "title": "OnlineCity.io text message provider breach, Denmark, Nov 2026",
+  "also_called": [
+    "the OnlineCity SMS leak",
+    "the GatewayAPI breach",
+    "the GymBetaling phone number leak"
+  ],
+  "subject": {
+    "name": "OnlineCity.io",
+    "kind": "telecom",
+    "about": "OnlineCity.io is a company founded in 1999 that runs messaging platforms, including the text message gateway GatewayAPI. Businesses use it to send text messages such as reminders, notices and marketing to their own customers.",
+    "about_url": "https://onlinecity.io/about/"
+  },
+  "lead_image": "samsik-notice",
+  "images": [
+    {
+      "id": "samsik-notice",
+      "title": "The Danish Agency for Civil Protection's statement on the OnlineCity.io breach",
+      "file": "images/samsik-notice.jpg",
+      "alt": "A white web page of Styrelsen for Samfundssikkerhed with the headline, in Danish, that the agency is aware of a security breach at the telecom provider OnlineCity.io, dated 27 November 2026, and the first paragraphs of the statement.",
+      "caption": "Screenshot of the Danish Agency for Civil Protection's statement, Nov 27, 2026. Its press contact details have been cropped out.",
+      "credit": "Styrelsen for Samfundssikkerhed, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "3ad7c85c6fa300e0f32478214d6f2f9736f116d2a975cd1da7ce473533458914",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-11-27",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by OnlineCity.io, GatewayAPI, TDC Brands, YouSee, Telmore, Semler Gruppen, Gymnasiefællesskabet, Det Danske Spejderkorps, Billetten.dk, Styrelsen for Samfundssikkerhed, TV 2, DR, Ritzau, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "The provider sends text messages for many Danish organisations, among them TDC Brands, whose YouSee and Telmore serve customers across Denmark. Known figures add up to more than 105,000 people; the total is not known.",
+  "who_is_affected": "People in Denmark who received automated text messages from organisations using OnlineCity.io, such as some YouSee, Telmore and Semler customers, students and scouts. Those affected are being told. Do not click links in unexpected texts or give out passwords, MitID or payment details.",
+  "known": [
+    {
+      "text": "OnlineCity.io says unauthorized parties got into its systems and extracted data about text message traffic.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The provider told customers the intruders had access to server logs from Oct 22, 2026, and that it found the breach on Nov 21.",
+      "claim_id": "c004"
+    },
+    {
+      "text": "The logs hold recipients' phone numbers and sending times, and by the provider's later account sender names and the first 20 characters of each message.",
+      "claim_id": "c005"
+    },
+    {
+      "text": "TDC Brands says some customers of YouSee, Telmore, TDC Erhverv, TDC Brands Mobile Partners and Relatel are affected.",
+      "claim_id": "c013"
+    },
+    {
+      "text": "15,338 students at 23 upper-secondary schools and 53 scout groups are affected, according to the organisations involved.",
+      "claim_id": "c009"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many people are affected in total. OnlineCity.io says it does not know yet.",
+      "question_id": "q006"
+    },
+    {
+      "text": "Who was behind it and how they got in.",
+      "question_id": "q007"
+    },
+    {
+      "text": "Whether the first 20 characters of messages were in every copied log. One customer found the text fields empty in its copy."
+    },
+    {
+      "text": "OnlineCity.io had published no notice of its own on its websites when this story was opened."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Oct 22-Nov 22",
+      "label": "When intruders had access",
+      "detail": "By the provider's account to customers",
+      "claim_id": "c004"
+    },
+    {
+      "value": "about 90,000",
+      "label": "Semler Gruppen customers",
+      "detail": "As Semler told TV 2",
+      "claim_id": "c010"
+    },
+    {
+      "value": "15,338",
+      "label": "Students' phone numbers",
+      "detail": "At 23 schools, per Gymnasiefællesskabet",
+      "claim_id": "c009"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What has OnlineCity.io said?",
+      "group": "incident",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who uses OnlineCity.io, and were they affected?",
+      "group": "users",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What are the authorities and the affected organisations doing?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who was behind it?",
+      "group": "who",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the OnlineCity.io breach"
+    }
+  ]
+}
