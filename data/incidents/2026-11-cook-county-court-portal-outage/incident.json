@@ -50,8 +50,16 @@
       "claim_id": "c001"
     },
     {
-      "text": "On the afternoon of Nov 29, 2026, the clerk's website still said the CCC Portal and Enterprise Justice (Odyssey) were unavailable.",
+      "text": "On the evening of Nov 29, 2026, the clerk's website still said the CCC Portal and Enterprise Justice (Odyssey) were unavailable.",
       "claim_id": "c002"
+    },
+    {
+      "text": "The clerk's office says it will run on paper from Monday, Nov 30, 2026, while the portal is down: filings can be made in person at any Cook County courthouse, and hearings go ahead as planned.",
+      "claim_id": "c007"
+    },
+    {
+      "text": "The clerk's office says the disruption followed a cybersecurity incident on Thanksgiving Day, Nov 26, 2026.",
+      "claim_id": "c008"
     }
   ],
   "not_known": [
@@ -78,13 +86,13 @@
     {
       "value": "Down",
       "label": "Portal state, Nov 29",
-      "detail": "The clerk's website notice",
+      "detail": "The clerk's website notice, evening of Nov 29",
       "claim_id": "c002"
     },
     {
       "value": "Nov 30",
       "label": "Paper-only operations begin",
-      "detail": "As reported by CBS News Chicago",
+      "detail": "The clerk's office",
       "claim_id": "c007"
     }
   ],
