@@ -1,0 +1,114 @@
+{
+  "format_version": 1,
+  "slug": "2026-11-cook-county-court-portal-outage",
+  "title": "Cook County circuit court clerk portal outage, Nov 2026",
+  "also_called": [
+    "the Cook County court portal outage",
+    "the CCC Portal outage",
+    "the Cook County clerk cyber incident"
+  ],
+  "subject": {
+    "name": "Cook County Clerk",
+    "kind": "government",
+    "about": "The Clerk of the Circuit Court of Cook County keeps the records of the circuit court for Chicago and suburban Cook County, Illinois, collects its filing fees and fines, and runs its e-filing and online case search.",
+    "about_url": "https://www.cookcountyclerkofcourt.org/about"
+  },
+  "lead_image": "clerk-site-notice",
+  "images": [
+    {
+      "id": "clerk-site-notice",
+      "title": "The clerk's website notice that the portal is unavailable",
+      "file": "images/clerk-site-notice.jpg",
+      "alt": "The top of the Cook County circuit court clerk's website: a red notice saying the CCC Portal and Enterprise Justice (Odyssey) are currently unavailable, two yellow notices below it, the office's name and seal, and the heading 'Cook County's Front Door to the Justice System'.",
+      "caption": "Screenshot of the Cook County circuit court clerk's home page notice, Nov 29, 2026. A portrait has been removed.",
+      "credit": "Clerk of the Circuit Court of Cook County, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "9064959023c3e5aefe4144d500b35a0d92880f3ed1797cf0286c6dedf81744f5",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "service": {
+    "state": "down",
+    "claim_id": "c002"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-11-24",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Clerk of the Circuit Court of Cook County, Cook County, ABC7 Chicago, the Chicago Tribune, the Daily Herald, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "The clerk's online portal and case search serve courts across Chicago and suburban Cook County. The clerk's office has not said how many people could not use them.",
+  "who_is_affected": "Lawyers, people with court cases and the public who use the clerk's online portal and case search in Cook County, Illinois. The clerk's website says the CCC Portal and Enterprise Justice (Odyssey) are unavailable, with no date for their return.",
+  "known": [
+    {
+      "text": "The clerk's office says it has identified a cybersecurity incident affecting its online portal.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Early on Nov 29, 2026, the clerk's website still said the CCC Portal and Enterprise Justice (Odyssey) were unavailable.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether the incident was an attack, and whether anyone got into the clerk's systems.",
+      "question_id": "q001"
+    },
+    {
+      "text": "When the portal will be back.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Whether any information was taken; the office's word that personal information was not compromised has not been checked by anyone else.",
+      "question_id": "q003"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Nov 24",
+      "label": "Portal down since at least",
+      "detail": "ABC7 Chicago",
+      "claim_id": "c003"
+    },
+    {
+      "value": "Down",
+      "label": "Portal state, Nov 29",
+      "detail": "The clerk's website notice",
+      "claim_id": "c002"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What has the clerk's office said?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is the portal back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What caused it?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ]
+}
