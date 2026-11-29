@@ -1,0 +1,144 @@
+{
+  "format_version": 1,
+  "slug": "2026-11-bulgaria-government-networks-breach",
+  "title": "Bulgarian government networks breach, 2021 to 2026",
+  "also_called": [
+    "the Bulgaria cyber espionage case",
+    "the Bulgarian government hack",
+    "the 62 million pages breach"
+  ],
+  "subject": {
+    "name": "Bulgarian government",
+    "kind": "government",
+    "about": "Bulgaria is a parliamentary republic. Its Council of Ministers is the executive branch: it decides the country's domestic and foreign policy, runs the state budget and governs state property.",
+    "about_url": "https://www.gov.bg/en/About-Bulgaria/FORM-OF-GOVERNMENT"
+  },
+  "lead_image": "sofia-council-of-ministers",
+  "images": [
+    {
+      "id": "sofia-council-of-ministers",
+      "title": "Council of Ministers building in Sofia",
+      "file": "images/sofia-council-of-ministers.jpg",
+      "alt": "A long neoclassical stone and cream building with rows of windows, a columned central section and arched ground-floor entrances, seen across a cobbled street under a blue sky.",
+      "caption": "The Council of Ministers building, seat of Bulgaria's government, in Sofia, July 2022.",
+      "credit": "Radosław Botev, CC BY 3.0 PL, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Council_of_Ministers_of_Bulgaria_building_Sofia.jpg",
+      "sha256": "e2a5a6dbaecc34b5a180b8f649ce646eefc16c9eb61a5dfc8f0f5b191e95f0b9",
+      "width": 1920,
+      "height": 1394
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-11-18",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Government of Bulgaria, BTA, Reuters, AFP, Anadolu Agency, The Register, Novinite, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Nation-level",
+  "size_basis": "The government says intruders were inside state networks for about five years and took documents from across government. It says there is no evidence so far that citizens' personal data was affected.",
+  "who_is_affected": "Bulgaria's state institutions, whose internal documents were taken. The government says there is no evidence so far that citizens' personal data was affected, and has not asked the public to do anything.",
+  "known": [
+    {
+      "text": "Bulgaria's digital minister said on Nov 18, 2026, that several international hacker groups had access to state systems starting in 2021.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "He said they downloaded at least 130 GB of documents, more than 62 million pages.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "The government says sensitive information about the work of the state was reached.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "A new national monitoring system detected the activity in August 2026.",
+      "claim_id": "c005"
+    },
+    {
+      "text": "The case has been referred to prosecutors.",
+      "claim_id": "c011"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who the hacker groups were, or which country they worked for.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Whether citizens' personal data was taken. The government says it has no evidence of that so far; nobody outside has checked.",
+      "question_id": "q002"
+    },
+    {
+      "text": "How the hackers first got in, and which systems they reached.",
+      "question_id": "q006"
+    },
+    {
+      "text": "Whether the intruders are fully gone. The government says it cut them off and will watch the networks for 90 days.",
+      "question_id": "q005"
+    }
+  ],
+  "figures": [
+    {
+      "value": "130 GB",
+      "label": "Documents taken, by the minister",
+      "detail": "More than 62 million pages",
+      "claim_id": "c002"
+    },
+    {
+      "value": "2021",
+      "label": "Access began, by the minister",
+      "detail": "Found in August 2026",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Nov 18",
+      "label": "The minister discloses the scale",
+      "detail": "First notice of unauthorized access was Aug 5",
+      "claim_id": "c006"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What has Bulgaria's government said?",
+      "group": "incident",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What was taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who was behind it?",
+      "group": "who",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How did it go unnoticed?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has been done about it?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Bulgarian government breach"
+    }
+  ]
+}
