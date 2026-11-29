@@ -1,0 +1,135 @@
+{
+  "format_version": 1,
+  "slug": "2026-11-nvidia-gentlemen-ransomware-claim",
+  "title": "Nvidia ransomware claim by The Gentlemen, Nov 2026",
+  "also_called": [
+    "the Nvidia hack claim",
+    "the Nvidia ransomware countdown",
+    "the Nvidia third-party partner incident"
+  ],
+  "subject": {
+    "name": "Nvidia",
+    "kind": "devices",
+    "about": "Nvidia is a US technology company that designs chips, computer systems and software. Its chips run in many of the data centres used for AI, and its RTX graphics cards are used in gaming PCs.",
+    "about_url": "https://www.nvidia.com/en-us/about-nvidia/"
+  },
+  "lead_image": "nvidia-santa-clara-hq",
+  "images": [
+    {
+      "id": "nvidia-santa-clara-hq",
+      "title": "Nvidia headquarters in Santa Clara, California",
+      "file": "images/nvidia-santa-clara-hq.jpg",
+      "alt": "A large white steel lattice canopy over a modern glass building, behind a low concrete wall and a dark sign with the Nvidia name, under a blue sky.",
+      "caption": "Nvidia's headquarters on San Tomas Expressway in Santa Clara, California, July 2023.",
+      "credit": "Coolcaesar, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2788-2888_San_Tomas_Expwy.jpg",
+      "sha256": "cf6f08b55edec0cff0acedc95f760a92f102b26d62e556f3e6b916fc210bbb7e",
+      "width": 1920,
+      "height": 1292
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "unclear",
+  "status": "monitoring",
+  "incident_date": "2026-11-18",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Nvidia, The Register, SecurityWeek, Newsweek, Cyber Daily, IBTimes UK, Cybernews, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "The claim names Nvidia, a major chipmaker whose chips run in many AI data centres. No harm is established: the group has shown no data, and Nvidia says only that an unnamed partner may have been affected.",
+  "who_is_affected": "No one is known to be affected. Nvidia has not said that any customer, employee or product data was exposed, and nothing suggests Nvidia graphics cards, drivers or services need any action from users.",
+  "known": [
+    {
+      "text": "The Gentlemen ransomware group listed Nvidia on its leak site on Nov 18, 2026, with a countdown ending Nov 28. This shows the claim exists, not that data was taken.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The listing showed no stolen files and did not say what information the group claims to have.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Nvidia says it is investigating an incident that may have affected a third-party partner.",
+      "claim_id": "c003"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether anyone broke into Nvidia's systems or a partner's, and whether any Nvidia information was taken.",
+      "question_id": "q001"
+    },
+    {
+      "text": "Which partner Nvidia means.",
+      "question_id": "q004"
+    },
+    {
+      "text": "What the listing showed after the countdown ended on Nov 28. No outlet had reported on it by early Nov 29.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Whether Nvidia's own systems were affected. Nvidia says it has found no sign of it; nobody outside has checked.",
+      "question_id": "q002"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Nov 18",
+      "label": "Nvidia appears on the group's leak site",
+      "detail": "With a countdown to Nov 28",
+      "claim_id": "c001"
+    },
+    {
+      "value": "None",
+      "label": "Stolen files shown",
+      "detail": "The listing showed no samples",
+      "claim_id": "c002"
+    },
+    {
+      "value": "1,100+",
+      "label": "Victims the group claims overall",
+      "detail": "Its own claims, not confirmed attacks",
+      "claim_id": "c007"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What has Nvidia said?",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What does the group claim?",
+      "group": "claim",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who are The Gentlemen?",
+      "group": "group",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is a supplier involved?",
+      "group": "supplier",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Nvidia claim"
+    },
+    {
+      "type": "claims",
+      "title": "Related, but separate",
+      "group": "related"
+    }
+  ]
+}
