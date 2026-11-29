@@ -1,0 +1,123 @@
+{
+  "format_version": 1,
+  "slug": "2026-11-hong-kong-cic-app-breach",
+  "title": "Hong Kong Construction Industry Council CIC APP breach, Nov 27, 2026",
+  "also_called": [
+    "the CIC APP breach",
+    "the Construction Industry Council hack"
+  ],
+  "subject": {
+    "name": "CIC APP",
+    "kind": "government",
+    "about": "CIC APP is the mobile app of the Construction Industry Council, a Hong Kong statutory body formed in 2007 that trains and registers construction workers. Workers use the app to manage their registration, read safety information and look for jobs.",
+    "about_url": "https://www.cic.hk/content/dam/cic-data/cic/press-release/media/2026/20261128CICAPPPressStatementeFinal.pdf"
+  },
+  "lead_image": "cic-statement",
+  "images": [
+    {
+      "id": "cic-statement",
+      "title": "The Construction Industry Council's press statement on the incident",
+      "file": "images/cic-statement.jpg",
+      "alt": "The top of a press statement from the Construction Industry Council, dated 28 November 2026 and headed 'Construction Industry Council Announces Information Security Incident', describing unauthorised access to personal data on the server of its mobile app, CIC APP.",
+      "caption": "Screenshot of the Construction Industry Council's press statement, Nov 28, 2026.",
+      "credit": "Construction Industry Council, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "9532f632841c93914b57789734344351b71455eb64e731329df103839cc2ed09",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c004"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-11-27",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Construction Industry Council, RTHK, HK01, the Office of the Privacy Commissioner for Personal Data, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "The council says the personal data of around 500,000 registered construction workers in Hong Kong may be involved, including identity document numbers. It is still assessing the scope.",
+  "who_is_affected": "Registered construction workers, around 500,000 of whom may have had their data exposed; the council says it will notify them. The CIC APP is suspended. It urges people not to give personal details, passwords or one-time passwords in reply to suspicious calls, texts, emails or links.",
+  "known": [
+    {
+      "text": "The council says it found unauthorised access to personal data on the CIC APP server on Nov 27, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The council says names, dates of birth, gender, phone numbers and identity document numbers of around 500,000 registered workers may be involved.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "The council has suspended the CIC APP and reported the incident to the police, the privacy commissioner and the Digital Policy Office.",
+      "claim_id": "c006"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How the access happened, and who was behind it.",
+      "question_id": "q006"
+    },
+    {
+      "text": "Exactly how many workers are affected; the council's figure is preliminary.",
+      "question_id": "q002"
+    },
+    {
+      "text": "When the CIC APP will be back.",
+      "question_id": "q004"
+    }
+  ],
+  "figures": [
+    {
+      "value": "About 500,000",
+      "label": "Workers whose data may be involved",
+      "detail": "Council's preliminary figure",
+      "claim_id": "c002"
+    },
+    {
+      "value": "Nov 27",
+      "label": "Unauthorised access found",
+      "detail": "Council's press statement",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What has the council said?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was exposed?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is the CIC APP back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who is investigating?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ]
+}
