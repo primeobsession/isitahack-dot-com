@@ -1,0 +1,141 @@
+{
+  "format_version": 1,
+  "slug": "2026-11-boston-scientific-data-breach",
+  "title": "Boston Scientific data breach, disclosed Nov 2026",
+  "also_called": [
+    "the Boston Scientific vishing breach",
+    "the Boston Scientific hack"
+  ],
+  "subject": {
+    "name": "Boston Scientific",
+    "kind": "health",
+    "about": "Boston Scientific is a US medical technology company. It says it has about 59,000 employees, sells in 127 countries and treats more than 48 million patients a year with its products.",
+    "about_url": "https://www.bostonscientific.com/en-US/about-us.html"
+  },
+  "lead_image": "boston-scientific-yokneam",
+  "images": [
+    {
+      "id": "boston-scientific-yokneam",
+      "title": "Boston Scientific building in Yokneam, Israel",
+      "file": "images/boston-scientific-yokneam.jpg",
+      "alt": "A modern office building of pale stone and blue glass with a Boston Scientific sign on top, a car park in front and green hills behind.",
+      "caption": "A Boston Scientific building in Yokneam, Israel, February 2025. This site is not known to be involved in the incident.",
+      "credit": "Jakednb, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Boston_Scientific_building,_Yokneam,_Israel.jpg",
+      "sha256": "1d2c3a478085746bdd65875a1710012a24863493d351ced8d8b7e2565510b86e",
+      "width": 1920,
+      "height": 1440
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-11-25",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Boston Scientific, the California Attorney General, BleepingComputer, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "BleepingComputer reports about 117,789 people affected, citing a state breach list. Boston Scientific has not published a total, and its devices and operations were not affected, by its own account.",
+  "who_is_affected": "Patients and others whose details Boston Scientific holds and who receive its letter. The company advises watching for identity theft and fraud; some letters may offer free credit monitoring, depending on the data.",
+  "known": [
+    {
+      "text": "Boston Scientific says intruders used voice phishing to get into its cloud business applications and downloaded data between May 7 and May 12, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says the data includes names, contact details, dates of birth and medical device and treatment information, and for a limited number of people ID, Social Security or financial account numbers.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "It determined on Nov 5, 2026, whose information was included, and reported the breach to California on Nov 25.",
+      "claim_id": "c007"
+    },
+    {
+      "text": "It has told law enforcement and is notifying people, regulators and customers.",
+      "claim_id": "c010"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who the intruders were. No group has been named.",
+      "question_id": "q005"
+    },
+    {
+      "text": "How many people were affected in total. The 117,789 figure comes from one outlet's reading of a state list.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Whether device or patient record data was reached. Boston Scientific says not; nobody outside has checked.",
+      "question_id": "q002"
+    }
+  ],
+  "figures": [
+    {
+      "value": "117,789",
+      "label": "People affected, as reported",
+      "detail": "BleepingComputer, citing Texas",
+      "claim_id": "c006"
+    },
+    {
+      "value": "May 7-12",
+      "label": "When data was downloaded",
+      "detail": "By Boston Scientific's account",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Nov 25",
+      "label": "Reported to California",
+      "detail": "California attorney general list",
+      "claim_id": "c008"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What has Boston Scientific said?",
+      "group": "incident",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How many people are affected?",
+      "group": "users",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is Boston Scientific doing?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who was behind it?",
+      "group": "who",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it linked to the August 2026 attack?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Boston Scientific breach"
+    }
+  ]
+}
