@@ -1,0 +1,145 @@
+{
+  "format_version": 1,
+  "slug": "2026-11-baja-california-sur-finance-cyberattack",
+  "title": "Baja California Sur finance department cyberattack, Nov 2026",
+  "also_called": [
+    "the Finanzas BCS cyberattack",
+    "the BCS tax office shutdown"
+  ],
+  "subject": {
+    "name": "BCS finance department",
+    "kind": "government",
+    "about": "The Secretaría de Finanzas y Administración is the finance department of the state government of Baja California Sur, in Mexico. It collects state taxes and fees, such as for vehicle paperwork, at tax offices across the state and online.",
+    "about_url": "https://gringogazette.com/bcs-finance-office-shuts-down-tramites-after-cyberattack/"
+  },
+  "lead_image": "la-paz-casa-de-gobierno",
+  "images": [
+    {
+      "id": "la-paz-casa-de-gobierno",
+      "title": "The Casa de Gobierno in La Paz, Baja California Sur",
+      "file": "images/la-paz-casa-de-gobierno.jpg",
+      "alt": "A white two-storey colonial-style building on a street corner, with tall wooden doors and windows, a small clock tower and a balcony over the entrance, under a blue sky crossed by power lines.",
+      "caption": "The Casa de Gobierno in La Paz, the capital of Baja California Sur, photographed in 2017. It is shown for the state government; it is not known to house the finance department's systems.",
+      "credit": "Heterotrofo, CC BY-SA 4.0, via Wikimedia Commons (cropped)",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Casa_de_Gobierno,_en_La_Paz,_Baja_California_Sur.jpg",
+      "sha256": "fafdf8f1eac443bb5166e676e73b37452628359f592a048982ecf7bfcb66d371",
+      "width": 1920,
+      "height": 1225
+    }
+  ],
+  "incident_type": "attack",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "partly-back",
+    "claim_id": "c004"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-11-23",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Government of Baja California Sur, its Secretaría de Finanzas y Administración, Tribuna, Peninsular Digital, BCS Noticias, 624 Noticias, Gringo Gazette, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "The department collects state taxes and fees across all of Baja California Sur, a Mexican state of about 800,000 people, and pays the state government's bills and payroll. Every tax office in the state and its online services were shut. Whether any data was taken is not known.",
+  "who_is_affected": "People and businesses in Baja California Sur who need to pay state taxes or fees, such as for driving licences and vehicle paperwork, and state government workers whose pay was delayed. The department says the restart will be announced through the state government's official channels.",
+  "known": [
+    {
+      "text": "The state finance department says attempts at unauthorised access and cyberattacks made it take its systems offline.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "From Nov 27, 2026, every tax office in the state and all online procedures were suspended, with no date to reopen.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "The finance secretary says the first alert came on Nov 23 and the attack was clear on Nov 24.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "The department reported the attack to the state cyber police and the federal Agency for Digital Transformation.",
+      "claim_id": "c008"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether anyone got into the department's systems, and whether any taxpayer or government data was taken.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Who was behind it. The finance secretary says she was told it came from China, with no technical detail published.",
+      "question_id": "q004"
+    },
+    {
+      "text": "When the tax offices and online procedures will reopen.",
+      "question_id": "q003"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Nov 23, 2026",
+      "label": "First alert of the attack",
+      "detail": "According to the state finance secretary",
+      "claim_id": "c002"
+    },
+    {
+      "value": "All",
+      "label": "Tax offices in the state closed",
+      "detail": "With all online procedures, from Nov 27, 2026",
+      "claim_id": "c003"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What has the finance department said?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What stopped working, and is it back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was any data taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who was behind it?",
+      "group": "attacker",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Were other places hit?",
+      "group": "scope",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who is dealing with it?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What happened earlier in November?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ]
+}
