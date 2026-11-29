@@ -1,0 +1,130 @@
+{
+  "format_version": 1,
+  "slug": "2026-11-ghana-bank-app-outages",
+  "title": "Ghana bank app and transfer outages, Nov 2026",
+  "also_called": [
+    "the Ghana banking apps outage",
+    "the Fidelity Bank Ghana transfer outage",
+    "the GCB and Stanbic app outage"
+  ],
+  "subject": {
+    "name": "Ghana banking",
+    "kind": "finance",
+    "about": "Ghana's commercial banks, among them GCB Bank, Fidelity Bank Ghana and Stanbic Bank Ghana, are licensed by the Bank of Ghana, the country's central bank. People use their apps, USSD codes and online services to pay, and to move money to other banks and to mobile money wallets.",
+    "about_url": "https://www.bog.gov.gh/supervision-regulation/registered-institutions/banks/"
+  },
+  "lead_image": "gcb-accra-street",
+  "images": [
+    {
+      "id": "gcb-accra-street",
+      "title": "GCB Bank's head office in Accra",
+      "file": "images/gcb-accra-street.jpg",
+      "alt": "A tall blue glass office tower and a low glass-fronted building with white pillars beside a wide, nearly empty street with traffic lights and palm trees in Accra.",
+      "caption": "GCB Bank's head office on Thorpe Road, Accra, photographed in September 2013. GCB is one of the banks whose digital services went down.",
+      "credit": "jbdodane, CC BY 2.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:GCB,_Accra_Street.jpg",
+      "sha256": "a96944d97387717f21932fe2c55104bc6ad351ed405b39651f34b4c3cefa8f5c",
+      "width": 1920,
+      "height": 1080
+    }
+  ],
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "service": {
+    "state": "down",
+    "claim_id": "c011"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-11-25",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by GCB Bank, Fidelity Bank Ghana, Stanbic Bank Ghana, Consolidated Bank Ghana, GTBank, Absa, Ecobank, GhIPSS, the Bank of Ghana, 3News, Graphic Online, MyJoyOnline, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Customers of several Ghanaian banks, including GCB Bank, Fidelity Bank Ghana and Stanbic Bank Ghana, could not use apps or send transfers for one to four days. No bank has said how many customers were affected.",
+  "who_is_affected": "Fidelity Bank Ghana customers have been unable to send instant transfers to other banks, pay by GhQR or move money to mobile money wallets since Nov 25. GCB Bank's digital banking and Stanbic's app were down on Nov 28. Both banks pointed customers to their ATMs.",
+  "known": [
+    {
+      "text": "Fidelity Bank Ghana says instant transfers to other banks, GhQR payments and account-to-wallet transfers are unavailable. Customers say they stopped working on Nov 25.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "By the evening of Nov 28, no bank, GhIPSS or the Bank of Ghana had reported a cyberattack or breach.",
+      "claim_id": "c006"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What caused the failures, and whether a cyberattack played any part.",
+      "question_id": "q001"
+    },
+    {
+      "text": "Whether the failures at different banks share one cause.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Whether services have come back since the evening of Nov 28.",
+      "question_id": "q004"
+    },
+    {
+      "text": "How many customers were affected.",
+      "question_id": "q001"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Nov 25",
+      "label": "Fidelity transfers stop working",
+      "detail": "As customers report it",
+      "claim_id": "c001"
+    },
+    {
+      "value": "3+",
+      "label": "Banks that said services were down",
+      "detail": "Fidelity, GCB and Stanbic",
+      "claim_id": "c002"
+    },
+    {
+      "value": "None",
+      "label": "Attacks reported by banks or regulator",
+      "detail": "As of the evening of Nov 28",
+      "claim_id": "c006"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What have the banks said?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What caused it?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What people are saying",
+      "group": "rumor",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the outages"
+    }
+  ]
+}
