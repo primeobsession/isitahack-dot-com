@@ -1,0 +1,10 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-10-22,,,stated,"Unauthorized access to the provider's server logs begins, by the provider's account to its customers",c004,
+t002,2026-11-21,,,stated,The provider finds the breach,c004,
+t003,2026-11-22,,,stated,The provider stops the unauthorized access,c004,
+t004,2026-11-23,,Evening,stated,The provider emails Gymnasiefællesskabet about the breach,c004,
+t005,2026-11-26,,Afternoon,stated,"Gymnasiefællesskabet publishes its notice; the provider tells it sender IDs and the first 20 characters of messages were also exposed",c006,
+t006,2026-11-27,,,stated,Denmark's Agency for Civil Protection says it expects more organisations to be affected,c015,
+t007,2026-11-27,,,stated,OnlineCity.io confirms to TV 2 and Ritzau that unauthorized parties extracted data from its systems,c001,
+t008,2026-11-27,,,stated,"Det Danske Spejderkorps says 53 scout groups are affected; Semler Gruppen tells TV 2 about 90,000 customers are",c011,
+t009,2026-11-28T15:12:00+01:00,,,stated,"TDC Brands says customers of YouSee, Telmore and three other brands are affected",c013,
