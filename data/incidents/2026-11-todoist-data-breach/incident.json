@@ -21,7 +21,7 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "Todoist says its app is used by tens of millions of people. About 6% of its users had an email address and an old password hash taken; the company has not given a number of accounts.",
-  "who_is_affected": "Todoist users whose account still had a password stored the old way (about 6%), and much smaller groups whose tokens, task text or Outlook email previews were taken. Todoist says it has emailed everyone affected; users who got no email need do nothing.",
+  "who_is_affected": "Todoist users whose password was stored the old way (about 6%), smaller groups whose tokens, task text or Outlook previews were taken, and about 3,600 users of Doist's Twist chat app. Doist says it has emailed everyone affected; users who got no email need do nothing.",
   "known": [
     {
       "text": "Todoist says an attacker got into its production systems on Nov 23, 2026, using a stolen credential.",
@@ -38,6 +38,10 @@
     {
       "text": "Todoist disabled affected passwords and tokens and emailed affected users.",
       "claim_id": "c009"
+    },
+    {
+      "text": "Doist says the same attacker also got into Twist, its team chat app, and took tokens for about 3,600 Twist users.",
+      "claim_id": "c012"
     }
   ],
   "not_known": [
