@@ -43,21 +43,29 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "Customers of several Ghanaian banks, including GCB Bank, Fidelity Bank Ghana, Stanbic Bank Ghana and Access Bank, could not use apps or send transfers for up to five days. No bank has said how many customers were affected.",
-  "who_is_affected": "Fidelity Bank Ghana customers have been unable to send instant transfers to other banks or to mobile money wallets since Nov 25. GCB's and Stanbic's apps were down on Nov 28, and Access Bank's and First Atlantic's digital channels on Nov 29. Banks point customers to ATMs and cards.",
+  "who_is_affected": "Customers of Fidelity (since Nov 25), GCB, Stanbic, Access Bank and First Atlantic, whose apps or instant transfers were down by Nov 29. Banks point customers to ATMs and cards. From Nov 29 daily limits on mobile money wallets and bank accounts are temporarily lower.",
   "known": [
     {
       "text": "Fidelity Bank Ghana says instant transfers to other banks, GhQR payments and account-to-wallet transfers are unavailable. Customers say they stopped working on Nov 25.",
       "claim_id": "c001"
     },
     {
-      "text": "By the morning of Nov 29, no bank, GhIPSS or the Bank of Ghana had reported a cyberattack or breach.",
-      "claim_id": "c006"
+      "text": "The Bank of Ghana said on Nov 29, 2026, that there had been recent cyber attacks on entities in the financial system. It did not say they caused the app outages.",
+      "claim_id": "c015"
+    },
+    {
+      "text": "The Bank of Ghana temporarily reduced daily limits on mobile money wallets and bank accounts on Nov 29, 2026.",
+      "claim_id": "c016"
     }
   ],
   "not_known": [
     {
-      "text": "What caused the failures, and whether a cyberattack played any part.",
+      "text": "What caused the failures, and whether the cyber attacks the Bank of Ghana describes played any part.",
       "question_id": "q001"
+    },
+    {
+      "text": "Which institutions the cyber attacks reached, and who was behind them.",
+      "question_id": "q002"
     },
     {
       "text": "Whether the failures at different banks share one cause.",
@@ -90,10 +98,10 @@
       "claim_id": "c002"
     },
     {
-      "value": "None",
-      "label": "Attacks reported by banks or regulator",
-      "detail": "As of the morning of Nov 29",
-      "claim_id": "c006"
+      "value": "Cut",
+      "label": "Daily transaction limits",
+      "detail": "Temporarily reduced by the Bank of Ghana, Nov 29",
+      "claim_id": "c016"
     }
   ],
   "sections": [
