@@ -1,0 +1,124 @@
+{
+  "format_version": 1,
+  "slug": "2026-11-jagex-runescape-breach",
+  "title": "Jagex RuneScape unauthorised access and login outage, Nov 28, 2026",
+  "also_called": [
+    "the RuneScape login outage",
+    "the Jagex security incident",
+    "the Old School RuneScape downtime"
+  ],
+  "subject": {
+    "name": "RuneScape",
+    "kind": "online-service",
+    "about": "RuneScape and Old School RuneScape are online fantasy games played in a web browser, on a computer or on a phone. They are made by Jagex, a game developer based in Cambridge, England, which says RuneScape has welcomed over 300 million accounts since launch.",
+    "about_url": "https://www.jagex.com/who-we-are"
+  },
+  "lead_image": "runescape-notice",
+  "images": [
+    {
+      "id": "runescape-notice",
+      "title": "Jagex's notice on the November 28 downtime",
+      "file": "images/runescape-notice.jpg",
+      "alt": "The RuneScape news page with the heading 'November 28 Downtime', dated 28 November 2026, a painted game scene of a smith at a forge, and the first line: 'Today, we detected unauthorised access to some of our systems.'",
+      "caption": "Screenshot of Jagex's notice, Nov 28, 2026.",
+      "credit": "Jagex, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "0e47c895282580c69da49051de8e3a1c714cf715c02ffefb1400cce1bc504dde",
+      "width": 1600,
+      "height": 900
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "back",
+    "claim_id": "c005"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-11-28",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Jagex, COGconnected, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Every RuneScape and Old School RuneScape player was locked out while Jagex took its login servers offline, and Jagex reset every player's authentication token. Jagex has not said how many accounts' details were reached.",
+  "who_is_affected": "RuneScape and Old School RuneScape players. Jagex asks them to change their password and any reused passwords, to set up their authenticator app again if they used one, and to watch for phishing. Logins work again; the login code now goes by email.",
+  "known": [
+    {
+      "text": "Jagex says it detected unauthorised access to some of its systems on Nov 28, 2026, and has contained it.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Jagex says email addresses, hashed passwords and authenticator token information may have been accessed.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Jagex took login servers offline and reset all authentication tokens; it says logins are back.",
+      "claim_id": "c005"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How the attackers got in, and who they were.",
+      "question_id": "q005"
+    },
+    {
+      "text": "How many accounts' details were reached.",
+      "question_id": "q001"
+    },
+    {
+      "text": "Whether anything besides what Jagex lists was reached; its own finding that payment details were not is its word alone.",
+      "question_id": "q003"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Nov 28",
+      "label": "Unauthorised access detected",
+      "detail": "Jagex's notice",
+      "claim_id": "c001"
+    },
+    {
+      "value": "3",
+      "label": "Kinds of player data possibly reached",
+      "detail": "Email, hashed password, authenticator token information",
+      "claim_id": "c002"
+    },
+    {
+      "value": "Not given",
+      "label": "Accounts affected",
+      "detail": "As of Nov 29",
+      "claim_id": "c008"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What has Jagex said?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is RuneScape back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How did it happen?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ]
+}
