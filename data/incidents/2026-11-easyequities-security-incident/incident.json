@@ -14,7 +14,7 @@
   },
   "lead_image": "easyequities-notice",
   "incident_type": "outage",
-  "answer_group": "hack-reported",
+  "answer_group": "hack-stated",
   "service": {
     "state": "down",
     "claim_id": "c002"
@@ -34,6 +34,10 @@
       "claim_id": "c001"
     },
     {
+      "text": "EasyEquities told clients it closed the initial access routes to its servers and cut the affected server off from the internet on Nov 25.",
+      "claim_id": "c018"
+    },
+    {
       "text": "Clients have not been able to log in since Nov 26; the company is keeping the platform offline while it completes checks.",
       "claim_id": "c002"
     },
@@ -44,7 +48,7 @@
   ],
   "not_known": [
     {
-      "text": "How the attacker EasyEquities describes got in, and who it was.",
+      "text": "How the intruder got in, when it began, and who it was.",
       "question_id": "q001"
     },
     {
