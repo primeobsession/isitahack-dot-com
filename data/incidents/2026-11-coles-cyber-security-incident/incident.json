@@ -1,0 +1,131 @@
+{
+  "format_version": 1,
+  "slug": "2026-11-coles-cyber-security-incident",
+  "title": "Coles cyber security incident, Nov 2026",
+  "also_called": [
+    "the Coles cyber attack",
+    "the Coles Group cyber incident"
+  ],
+  "subject": {
+    "name": "Coles",
+    "kind": "other",
+    "about": "Coles Group is one of Australia's biggest retailers. It runs more than 840 Coles supermarkets and more than 900 liquor stores, including Liquorland, as well as Coles Online, and co-owns the Flybuys loyalty programme.",
+    "about_url": "https://www.colesgroup.com.au/about-us/"
+  },
+  "lead_image": "coles-manuka",
+  "images": [
+    {
+      "id": "coles-manuka",
+      "title": "A Coles supermarket in Canberra",
+      "file": "images/coles-manuka.jpg",
+      "alt": "The entrance of a Coles supermarket inside a shopping centre, with the red Coles sign above it and buckets of flowers for sale in front of the checkouts.",
+      "caption": "The Coles supermarket in Manuka, Canberra, in August 2026. Coles says its stores kept trading as normal during the incident.",
+      "credit": "Nick-D, CC0, via Wikimedia Commons",
+      "rights": "public-domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Coles_supermarket_in_Manuka_August_2026.jpg",
+      "sha256": "32ec2e871abd494a222100df9e3f41eb9e470a340288a96cc6c66b85676ba430",
+      "width": 1920,
+      "height": 1440
+    }
+  ],
+  "incident_type": "attack",
+  "answer_group": "unclear",
+  "status": "monitoring",
+  "incident_date": "2026-11-16",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Coles Group, Liquorland, Flybuys, Woolworths, Microsoft, the Australian Cyber Security Centre, ABC News, BleepingComputer, Information Age, SBS News, AAP, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Coles is one of Australia's two biggest supermarket groups, with more than 1,800 shops nationally. Coles says its stores and online shopping kept working and it has found no evidence that data was taken; no other effect on customers has been shown beyond some Liquorland click-and-collect problems.",
+  "who_is_affected": "Coles customers, staff and suppliers, though nobody has been shown to be harmed. Coles says shopping continues as normal and it has found no evidence data was taken. Some Liquorland click-and-collect customers had problems. Coles advises care with unexpected messages.",
+  "known": [
+    {
+      "text": "Coles said on Nov 16, 2026, that it is investigating a cyber security incident.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Coles says it is working with the Australian Cyber Security Centre and outside experts to contain and secure its IT environment.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Coles has not said when the incident began, what it involved or which systems were affected, and its page had no later update on Nov 29, 2026.",
+      "claim_id": "c006"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether anyone got into Coles' systems, and how.",
+      "question_id": "q001"
+    },
+    {
+      "text": "Who was behind it. No group had claimed it when reported on Nov 16, 2026.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Whether any data was taken. Coles says it has found no evidence of that, but nobody outside the company has checked.",
+      "question_id": "q002"
+    }
+  ],
+  "figures": [
+    {
+      "value": "1,800+",
+      "label": "Coles shops across Australia",
+      "detail": "Supermarkets, liquor stores and other outlets, by Coles' own count",
+      "claim_id": "c012"
+    },
+    {
+      "value": "Nov 16, 2026",
+      "label": "Coles' only statement so far",
+      "detail": "Still the latest on its page on Nov 29, 2026",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What has Coles said?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was any data taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Can people still shop at Coles?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who is dealing with it?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who was behind it?",
+      "group": "attacker",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What else have people asked about?",
+      "group": "talk",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ]
+}
