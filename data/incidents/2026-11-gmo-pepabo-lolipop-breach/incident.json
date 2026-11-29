@@ -1,0 +1,145 @@
+{
+  "format_version": 1,
+  "slug": "2026-11-gmo-pepabo-lolipop-breach",
+  "title": "GMO Pepabo Lolipop! hosting customer data breach, Nov 2026",
+  "also_called": [
+    "the Lolipop data breach",
+    "the GMO Pepabo unauthorised access"
+  ],
+  "subject": {
+    "name": "Lolipop",
+    "kind": "online-service",
+    "about": "Lolipop! Rental Server is a web-hosting service run by GMO Pepabo in Japan. Individuals and businesses use it to build and run websites, including WordPress sites, and it says 2.5 million people have used it in total.",
+    "about_url": "https://lolipop.jp/"
+  },
+  "lead_image": "pepabo-notice",
+  "images": [
+    {
+      "id": "pepabo-notice",
+      "title": "GMO Pepabo's notice on the leak of customer information",
+      "file": "images/pepabo-notice.jpg",
+      "alt": "GMO Pepabo's news page dated 2026.11.27, headed in Japanese 'On the leak of customer information through unauthorised access to our services', saying unauthorised access by a third party was confirmed at Lolipop! Rental Server and customer information leaked.",
+      "caption": "Screenshot of GMO Pepabo's notice, Nov 29, 2026.",
+      "credit": "GMO Pepabo, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "16acf60e11391a3ca10d6ceea92f8346ca3b83d664c60678a8c30e82094de7ba",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-11-24",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by GMO Pepabo, Lolipop!, Muumuu Domain, INTERNET Watch, Japan's Ministry of Internal Affairs and Communications, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "GMO Pepabo says information on 516,564 customers of Lolipop!, a web-hosting service it says 2.5 million people have used, may have leaked. Whether any customer's website or email was reached is not known.",
+  "who_is_affected": "Customers of four Lolipop! services, including some former customers; GMO Pepabo says it has emailed them. Anyone who used a leaked password elsewhere should change it there. Be wary of messages claiming to be from Lolipop!: it says it never asks for passwords or card details.",
+  "known": [
+    {
+      "text": "GMO Pepabo says a third party got into its internal systems and took customer data out through its data analytics platform, found on Nov 24, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "GMO Pepabo says information on 516,564 customers may have leaked: names, postcodes, prefectures, email addresses and some dates of birth.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "GMO Pepabo says about 118,000 passwords also leaked, all stored in plain text, and that it has reset them.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "GMO Pepabo says it reported the incident to Japan's communications ministry on Nov 25 and is working with investigative authorities.",
+      "claim_id": "c006"
+    },
+    {
+      "text": "GMO Pepabo has not said how the attacker got in.",
+      "claim_id": "c007"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How the attacker got into GMO Pepabo's internal systems, and who was behind it.",
+      "question_id": "q006"
+    },
+    {
+      "text": "Whether website files or email on Lolipop! servers were touched; GMO Pepabo is still checking.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Whether any organisation hosting on Lolipop! was affected.",
+      "question_id": "q007"
+    }
+  ],
+  "figures": [
+    {
+      "value": "516,564",
+      "label": "Customers whose data may have leaked",
+      "detail": "GMO Pepabo's notice, Nov 27",
+      "claim_id": "c002"
+    },
+    {
+      "value": "105,608",
+      "label": "Basic authentication logins leaked",
+      "detail": "Stored in plain text; now disabled",
+      "claim_id": "c003"
+    },
+    {
+      "value": "Nov 24",
+      "label": "Unauthorised access detected",
+      "detail": "GMO Pepabo's notice",
+      "claim_id": "c006"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What has GMO Pepabo said?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What information was leaked?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How did the attacker get in?",
+      "group": "how",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Are Lolipop and GMO Pepabo's other services still working?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has GMO Pepabo done since?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who uses Lolipop, and were they affected?",
+      "group": "users",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ]
+}
