@@ -43,7 +43,7 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "College Board says it reaches more than 7 million students a year, and CSS Profile is used by colleges across the US to award their own financial aid. It says only a small subset of users had account details exposed and has given no number.",
-  "who_is_affected": "Students, families and staff with College Board accounts. New accounts and CSS Profile are unavailable; existing accounts work with fewer features. College Board says it is working on ways to help families meet aid deadlines as early as Dec 1, and will reset some passwords before the Dec 5 SAT.",
+  "who_is_affected": "Students, families and staff with College Board accounts. New accounts and CSS Profile are unavailable; existing accounts work with fewer features and now need a one-time code to sign in. College Board says it is asking colleges to give aid applicants flexibility, some due as early as Dec 1.",
   "known": [
     {
       "text": "College Board says it found unauthorized activity affecting certain user accounts and products, and disclosed it on Nov 27, 2026.",
@@ -88,7 +88,7 @@
     {
       "value": "Nov 27",
       "label": "College Board discloses the incident",
-      "detail": "Notice last updated 8:30 PM ET",
+      "detail": "Notice last updated 2:00 PM ET Nov 29",
       "claim_id": "c001"
     },
     {
