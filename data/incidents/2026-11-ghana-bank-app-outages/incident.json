@@ -37,20 +37,20 @@
   },
   "status": "monitoring",
   "incident_date": "2026-11-25",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by GCB Bank, Fidelity Bank Ghana, Stanbic Bank Ghana, Consolidated Bank Ghana, GTBank, Absa, Ecobank, GhIPSS, the Bank of Ghana, 3News, Graphic Online, MyJoyOnline, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by GCB Bank, Fidelity Bank Ghana, Stanbic Bank Ghana, Access Bank, First Atlantic Bank, Consolidated Bank Ghana, GTBank, Absa, Ecobank, GhIPSS, the Bank of Ghana, 3News, Graphic Online, MyJoyOnline, BBC News Pidgin, Citi Newsroom, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "Customers of several Ghanaian banks, including GCB Bank, Fidelity Bank Ghana and Stanbic Bank Ghana, could not use apps or send transfers for one to four days. No bank has said how many customers were affected.",
-  "who_is_affected": "Fidelity Bank Ghana customers have been unable to send instant transfers to other banks, pay by GhQR or move money to mobile money wallets since Nov 25. GCB Bank's digital banking and Stanbic's app were down on Nov 28. Both banks pointed customers to their ATMs.",
+  "size_basis": "Customers of several Ghanaian banks, including GCB Bank, Fidelity Bank Ghana, Stanbic Bank Ghana and Access Bank, could not use apps or send transfers for up to five days. No bank has said how many customers were affected.",
+  "who_is_affected": "Fidelity Bank Ghana customers have been unable to send instant transfers to other banks or to mobile money wallets since Nov 25. GCB's and Stanbic's apps were down on Nov 28, and Access Bank's and First Atlantic's digital channels on Nov 29. Banks point customers to ATMs and cards.",
   "known": [
     {
       "text": "Fidelity Bank Ghana says instant transfers to other banks, GhQR payments and account-to-wallet transfers are unavailable. Customers say they stopped working on Nov 25.",
       "claim_id": "c001"
     },
     {
-      "text": "By the evening of Nov 28, no bank, GhIPSS or the Bank of Ghana had reported a cyberattack or breach.",
+      "text": "By the morning of Nov 29, no bank, GhIPSS or the Bank of Ghana had reported a cyberattack or breach.",
       "claim_id": "c006"
     }
   ],
@@ -64,12 +64,16 @@
       "question_id": "q003"
     },
     {
-      "text": "Whether services have come back since the evening of Nov 28.",
+      "text": "Whether services have come back since the morning of Nov 29.",
       "question_id": "q004"
     },
     {
       "text": "How many customers were affected.",
       "question_id": "q001"
+    },
+    {
+      "text": "Whether money taken for failed transfers has been returned to customers.",
+      "question_id": "q005"
     }
   ],
   "figures": [
@@ -80,15 +84,15 @@
       "claim_id": "c001"
     },
     {
-      "value": "3+",
+      "value": "5+",
       "label": "Banks that said services were down",
-      "detail": "Fidelity, GCB and Stanbic",
+      "detail": "Fidelity, GCB, Stanbic, Access Bank and First Atlantic",
       "claim_id": "c002"
     },
     {
       "value": "None",
       "label": "Attacks reported by banks or regulator",
-      "detail": "As of the evening of Nov 28",
+      "detail": "As of the morning of Nov 29",
       "claim_id": "c006"
     }
   ],
