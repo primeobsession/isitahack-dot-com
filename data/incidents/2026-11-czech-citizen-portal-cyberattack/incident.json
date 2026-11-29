@@ -1,0 +1,125 @@
+{
+  "format_version": 1,
+  "slug": "2026-11-czech-citizen-portal-cyberattack",
+  "title": "Czech Citizen Portal attempted cyberattack and outage, Nov 29, 2026",
+  "also_called": [
+    "the Portál občana cyberattack",
+    "the Czech government portal outage"
+  ],
+  "subject": {
+    "name": "Citizen Portal",
+    "kind": "government",
+    "about": "The Citizen Portal (Portál občana) is the Czech state's website for dealing with public authorities online. It is run by the Digital and Information Agency, a state agency whose services for citizens also include eDoklady, data boxes, Czech POINT and the Public Administration Portal.",
+    "about_url": "https://www.dia.gov.cz/cs/o-nas"
+  },
+  "lead_image": "dia-notice",
+  "images": [
+    {
+      "id": "dia-notice",
+      "title": "The Digital and Information Agency's notice on the attempted attack",
+      "file": "images/dia-notice.jpg",
+      "alt": "The top of a page on the Czech Digital and Information Agency's website, dated 29 November 2026 and headed 'Pokus o kybernetický útok na Portál občana' (Attempted cyberattack on the Citizen Portal), under a yellow banner repeating the notice.",
+      "caption": "Screenshot of the Digital and Information Agency's notice, Nov 29, 2026.",
+      "credit": "Digital and Information Agency, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "5bf776b2d2ecccf11d8559a0dae7088d396595ffc02b13ac0847e517d43aed6b",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "incident_type": "attack",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c003"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-11-29",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Digital and Information Agency, the National Cyber and Information Security Agency, ČTK, Expats.cz, Svět Androida, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "The Citizen Portal is the Czech state's main website for dealing with public authorities online, with 2.14 million registered users at the end of 2025. Two other national services were taken offline with it. The agency says no data leaked as far as it knows.",
+  "who_is_affected": "Anyone in the Czech Republic who uses the Citizen Portal, the Public Administration Portal or the eDoklady digital documents service, which were all offline on Nov 29, 2026. The agency says no data leaked, according to its information.",
+  "known": [
+    {
+      "text": "The Digital and Information Agency says it detected an attempted cyberattack on the Citizen Portal on the morning of Nov 29, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The agency has taken the Citizen Portal offline, and as a precaution the Public Administration Portal and eDoklady as well, with no date for their return.",
+      "claim_id": "c003"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What kind of attack it was, and whether the attackers got into any system.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Who was behind it. A message naming a group called Gothic Panda was reported, but no official has named an attacker.",
+      "question_id": "q004"
+    },
+    {
+      "text": "When the portals will be back.",
+      "question_id": "q003"
+    }
+  ],
+  "figures": [
+    {
+      "value": "3",
+      "label": "State online services taken offline",
+      "detail": "Citizen Portal, Public Administration Portal, eDoklady",
+      "claim_id": "c003"
+    },
+    {
+      "value": "2.14 million",
+      "label": "Registered Citizen Portal users",
+      "detail": "December 2025, agency's fact sheet",
+      "claim_id": "c007"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What has the agency said?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is the Citizen Portal back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was any data taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who was behind it?",
+      "group": "attacker",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who is investigating?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ]
+}
