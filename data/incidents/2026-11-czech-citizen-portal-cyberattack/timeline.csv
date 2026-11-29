@@ -2,3 +2,4 @@ event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,note
 t001,2026-11-29,,Morning,approximate,The Digital and Information Agency detects an attempted cyberattack on the Citizen Portal,c001,"The agency says ""this morning"" in its notice of Nov 29."
 t002,2026-11-29,,,stated,"The agency takes the Citizen Portal offline and, as a precaution, the Public Administration Portal and eDoklady",c003,
 t003,2026-11-29T11:11:00+01:00,,,stated,"The Czech News Agency reports the attempted attack and a ""HACKED BY GOTHIC PANDA ENTERPRISES"" message shown with the portal's address",c005,Time is the report's publication time.
+t004,2026-11-29T20:24:00+01:00,,Evening,approximate,The agency's spokesman tells the Czech News Agency the services are still offline and it hopes to restart them on the morning of Nov 30,c009,Time is when the Czech News Agency updated its report.

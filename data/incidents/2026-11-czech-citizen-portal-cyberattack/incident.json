@@ -42,7 +42,7 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "The Citizen Portal is the Czech state's main website for dealing with public authorities online, with 2.14 million registered users at the end of 2025. Two other national services were taken offline with it. The agency says no data leaked as far as it knows.",
-  "who_is_affected": "Anyone in the Czech Republic who uses the Citizen Portal, the Public Administration Portal or the eDoklady digital documents service, which were all offline on Nov 29, 2026. The agency says no data leaked, according to its information.",
+  "who_is_affected": "Anyone in the Czech Republic who uses the Citizen Portal, the Public Administration Portal or the eDoklady digital documents service, all offline since Nov 29, 2026. The agency hopes to restart them on the morning of Nov 30. It says no data leaked, according to its information.",
   "known": [
     {
       "text": "The Digital and Information Agency says it detected an attempted cyberattack on the Citizen Portal on the morning of Nov 29, 2026.",
@@ -63,7 +63,7 @@
       "question_id": "q004"
     },
     {
-      "text": "When the portals will be back.",
+      "text": "When the portals will be back. The agency hopes for the morning of Nov 30, 2026, but has given no firm date.",
       "question_id": "q003"
     }
   ],
