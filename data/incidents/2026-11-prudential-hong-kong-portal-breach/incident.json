@@ -1,0 +1,119 @@
+{
+  "format_version": 1,
+  "slug": "2026-11-prudential-hong-kong-portal-breach",
+  "title": "Prudential Hong Kong customer servicing portal breach, Nov 26, 2026",
+  "also_called": [
+    "the Prudential data breach",
+    "the Prudential security incident"
+  ],
+  "subject": {
+    "name": "Prudential Hong Kong",
+    "kind": "finance",
+    "about": "Prudential Hong Kong is the Hong Kong business of Prudential plc, an insurer listed in Hong Kong and London. It sells life, health, savings and general insurance, and says it protects over 1.41 million customers in Hong Kong and also serves customers in Macau.",
+    "about_url": "https://www.prudential.com.hk/en/about-us/our-company/"
+  },
+  "lead_image": "prudential-notice",
+  "images": [
+    {
+      "id": "prudential-notice",
+      "title": "Prudential Hong Kong's notice on the information security incident",
+      "file": "images/prudential-notice.jpg",
+      "alt": "Prudential Hong Kong's website with a notice headed 'Information Security Incident' that begins: 'On 26 November 2026, we identified an information security incident involving unauthorised access to our servicing portal, which resulted in the disclosure of some customer information.'",
+      "caption": "Screenshot of Prudential Hong Kong's notice, Nov 29, 2026. The enquiry phone numbers and email address are removed.",
+      "credit": "Prudential Hong Kong, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "1fbfe5258de52c0f5e3f12120cb6d0b04ee1090a28112857fdcc86cce9007587",
+      "width": 1200,
+      "height": 600
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-11-26",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Prudential, RTHK, The Standard, Dimsum Daily, the Office of the Privacy Commissioner for Personal Data, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Prudential is one of Hong Kong's large insurers and says it protects over 1.41 million customers there. It says only some customers' information was disclosed and has not said how many.",
+  "who_is_affected": "Some Prudential Hong Kong customers, whom Prudential says it is contacting. Prudential asks customers to be wary of unexpected calls, emails and messages, not to give personal information to anyone they cannot identify, and to use a strong, unique password.",
+  "known": [
+    {
+      "text": "Prudential Hong Kong says it found unauthorised access to its customer servicing portal on Nov 26, 2026, which disclosed some customer information.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Prudential says it is notifying the customers affected.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "As of Nov 29, 2026, Prudential had not said how many customers are affected.",
+      "claim_id": "c006"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many customers' information was reached.",
+      "question_id": "q004"
+    },
+    {
+      "text": "How the access happened, and who was behind it.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Exactly which kinds of customer data were involved; Prudential's notice does not list them.",
+      "question_id": "q002"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Nov 26",
+      "label": "Unauthorised access identified",
+      "detail": "Prudential's notice",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Not given",
+      "label": "Customers affected",
+      "detail": "As of Nov 29",
+      "claim_id": "c006"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What has Prudential said?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What information was exposed?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Can customers still use the portal?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is a regulator looking into it?",
+      "group": "regulator",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ]
+}
