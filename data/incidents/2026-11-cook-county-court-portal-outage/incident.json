@@ -37,20 +37,20 @@
   },
   "status": "monitoring",
   "incident_date": "2026-11-24",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Clerk of the Circuit Court of Cook County, Cook County, ABC7 Chicago, the Chicago Tribune, the Daily Herald, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Clerk of the Circuit Court of Cook County, Cook County, ABC7 Chicago, the Chicago Tribune, the Daily Herald, CBS News Chicago, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Regional",
   "size_basis": "The clerk's online portal and case search serve courts across Chicago and suburban Cook County. The clerk's office has not said how many people could not use them.",
-  "who_is_affected": "Lawyers, people with court cases and the public who use the clerk's online portal and case search in Cook County, Illinois. The clerk's website says the CCC Portal and Enterprise Justice (Odyssey) are unavailable, with no date for their return.",
+  "who_is_affected": "Lawyers, people with court cases and the public who use the clerk's online portal and case search in Cook County, Illinois, which are down with no return date. From Nov 30, 2026, the office says filings can be made on paper at any Cook County courthouse; hearings go ahead, with slower processing.",
   "known": [
     {
       "text": "The clerk's office says it has identified a cybersecurity incident affecting its online portal.",
       "claim_id": "c001"
     },
     {
-      "text": "Early on Nov 29, 2026, the clerk's website still said the CCC Portal and Enterprise Justice (Odyssey) were unavailable.",
+      "text": "On the afternoon of Nov 29, 2026, the clerk's website still said the CCC Portal and Enterprise Justice (Odyssey) were unavailable.",
       "claim_id": "c002"
     }
   ],
@@ -80,6 +80,12 @@
       "label": "Portal state, Nov 29",
       "detail": "The clerk's website notice",
       "claim_id": "c002"
+    },
+    {
+      "value": "Nov 30",
+      "label": "Paper-only operations begin",
+      "detail": "As reported by CBS News Chicago",
+      "claim_id": "c007"
     }
   ],
   "sections": [
