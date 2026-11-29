@@ -1,0 +1,6 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-11-24,,,stated,The URBTIX contractor reports illegal access through hacking to the ticketing system,c001,
+t002,2026-11-25T19:35:00+08:00,,,stated,The department announces the URBTIX incident and says about 1.3 million users' data is involved,c002,Time is the press release's issue time.
+t003,2026-11-26,,,stated,The SmartPLAY contractor reports illegal access through hacking to the booking system,c004,
+t004,2026-11-27T19:30:00+08:00,,,stated,"The department announces the SmartPLAY incident, cancels one function and disables password resets",c007,Time is the press release's issue time.
+t005,2026-11-27,,,stated,The privacy commissioner's office says it has opened an investigation into the SmartPLAY incident,c009,As reported by RTHK.
