@@ -26,8 +26,8 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Regional",
-  "size_basis": "A health benefits provider serving about 1.7 million people in British Columbia. How many members are directly affected, and whether any data was reached, has not been said.",
-  "who_is_affected": "Pacific Blue Cross members in British Columbia: its website is down, and some members have had to pay for prescriptions themselves. Keep claims and receipts until services are back. The contact centre lists phone hours. It has not said whether personal information was affected.",
+  "size_basis": "A health benefits provider serving about 1.7 million people in British Columbia and Yukon. How many members are directly affected, and whether any data was reached, has not been said.",
+  "who_is_affected": "Pacific Blue Cross members in British Columbia and Yukon: its website is down, and some members have had to pay for prescriptions themselves. Keep claims and receipts until services are back. The contact centre lists phone hours. It has not said whether personal information was affected.",
   "known": [
     {
       "text": "Pacific Blue Cross says a cyber incident has affected some of its systems.",
@@ -61,7 +61,7 @@
     },
     {
       "value": "1.7 million",
-      "label": "British Columbians served",
+      "label": "People served in BC and Yukon",
       "detail": "How many are affected is not known",
       "claim_id": "c008"
     }
