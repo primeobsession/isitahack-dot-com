@@ -1,0 +1,122 @@
+{
+  "format_version": 1,
+  "slug": "2026-11-hong-kong-urbtix-smartplay-hacks",
+  "title": "Hong Kong URBTIX and SmartPLAY hacks, Nov 2026",
+  "also_called": [
+    "the URBTIX data breach",
+    "the SmartPLAY data breach",
+    "the LCSD data breaches"
+  ],
+  "subject": {
+    "name": "LCSD",
+    "kind": "government",
+    "about": "The Leisure and Cultural Services Department (LCSD) is the Hong Kong government department that runs public sports and recreation services. Its SmartPLAY system, which replaced Leisure Link, is how people book its facilities and enrol in its programmes.",
+    "about_url": "https://www.gov.hk/en/residents/culture/recreation/smartplay/smartplay.htm"
+  },
+  "lead_image": "lcsd-release",
+  "images": [
+    {
+      "id": "lcsd-release",
+      "title": "The Hong Kong government's press release on the SmartPLAY incident",
+      "file": "images/lcsd-release.jpg",
+      "alt": "The top of a Hong Kong government press release headed 'LCSD reports information security incident', describing illegal access through hacking to the SmartPLAY system reported on November 26.",
+      "caption": "Screenshot of the Hong Kong government's press release on SmartPLAY, Nov 27, 2026.",
+      "credit": "Hong Kong Government, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s002",
+      "sha256": "d03b5f0675faa81994572bcf1776ddde76aa9e533afff6a49c63e32e6dd99752",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-11-24",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Leisure and Cultural Services Department, the Hong Kong Government, RTHK, the Office of the Privacy Commissioner for Personal Data, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "The department says the URBTIX incident involves the data of about 1.3 million users and the SmartPLAY incident about 90,000 old accounts, both preliminary figures. Both are public services used across Hong Kong.",
+  "who_is_affected": "People with URBTIX ticketing accounts (about 1.3 million) and about 90,000 holders of old Leisure Link accounts. The department says both systems work, but SmartPLAY passwords can be reset only in person. The department says it will tell those affected; ignore SmartPLAY codes you did not ask for.",
+  "known": [
+    {
+      "text": "The department says hackers got into the URBTIX ticketing system; the contractor reported it on Nov 24, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says the URBTIX incident involves names or usernames, phone numbers and email addresses of about 1.3 million users.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "It says hackers got into SmartPLAY through a function for old Leisure Link accounts; the contractor reported it on Nov 26, 2026.",
+      "claim_id": "c004"
+    },
+    {
+      "text": "It says about 90,000 old Leisure Link accounts are involved, including names of about 1,500 users.",
+      "claim_id": "c005"
+    },
+    {
+      "text": "SmartPLAY's online password reset is switched off; passwords can be reset in person.",
+      "claim_id": "c007"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How the attackers got into either system, and who they were.",
+      "question_id": "q006"
+    },
+    {
+      "text": "Whether the two incidents are linked.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Final counts of people affected; both figures are preliminary.",
+      "question_id": "q002"
+    }
+  ],
+  "figures": [
+    {
+      "value": "1.3 million",
+      "label": "URBTIX users whose data is involved",
+      "detail": "Approximate, preliminary",
+      "claim_id": "c002"
+    },
+    {
+      "value": "90,000",
+      "label": "Old accounts involved in SmartPLAY",
+      "detail": "Approximate, preliminary",
+      "claim_id": "c005"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened at URBTIX?",
+      "group": "urbtix",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What happened at SmartPLAY?",
+      "group": "smartplay",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who is investigating?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ]
+}
