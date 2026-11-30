@@ -1,0 +1,6 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-11-18T10:20:00+09:00,2026-11-18T13:00:00+09:00,About 10:20 AM to 1 PM Japan time,approximate,Traffic that looks like network scanning comes from the system's web server,c004,
+t002,2026-11-18T13:15:00+09:00,,About 1:15 PM Japan time,approximate,An account the operators do not know about is created on the authentication server; attempts to log in to network switches fail,c004,
+t003,2026-11-18T16:30:00+09:00,,By 4:30 PM Japan time,stated,JAXA stops the web server and cuts off the route the attacker used,c005,
+t004,2026-11-18T19:30:00+09:00,,By 7:30 PM Japan time,stated,JAXA stops the FTP server as a precaution,c005,
+t005,2026-11-24,,,stated,"JAXA announces the break-in and that 2,000 users' account details were taken",c002,
