@@ -4,7 +4,9 @@
   "title": "GoFundMe Pro and DonorPerfect breaches, Nov 2026",
   "subject": {
     "name": "GoFundMe, DonorPerfect",
-    "kind": "online-service"
+    "kind": "online-service",
+    "about": "GoFundMe, launched in 2010, runs an online fundraising platform. GoFundMe Pro, formerly Classy, which GoFundMe bought in 2022, is its fundraising software for nonprofit organisations.",
+    "about_url": "https://www.gofundme.com/c/about-us"
   },
   "incident_type": "breach",
   "answer_group": "hack-stated",
@@ -25,7 +27,7 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "DonorPerfect says it serves about 11,000 nonprofit customers, and GoFundMe Pro is used by many more, in the weeks before Giving Tuesday. Neither company has said how many people's information is involved, so size rests on the platforms' reach, not a count.",
+  "size_basis": "DonorPerfect says it serves about 11,000 nonprofit customers, and GoFundMe Pro is used by many more, ahead of Giving Tuesday on Dec 1, 2026. Neither company has said how many people's information is involved, so size rests on the platforms' reach, not a count.",
   "who_is_affected": "People whose information sits in GoFundMe Pro, mainly donors and supporters of nonprofits that use it, and the nonprofits' staff. DonorPerfect's customers lost access to the platform for days; whether their donors' data was taken is not established.",
   "known": [
     {
@@ -41,7 +43,7 @@
       "claim_id": "c003"
     },
     {
-      "text": "GoFundMe's Salesforce connection was cut off from Nov 9; GoFundMe said on Nov 26 it is available again.",
+      "text": "GoFundMe's Salesforce connection was cut off from Nov 9; GoFundMe said on Nov 26 it is available again, and on Nov 28 that organizations are reconnecting.",
       "claim_id": "c006"
     },
     {
