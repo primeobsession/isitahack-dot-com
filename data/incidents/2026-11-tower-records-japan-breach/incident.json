@@ -24,19 +24,19 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "About 11 million records of customer data, from a retailer's online shop, per the company. Counts overlap and the number of distinct people is not published.",
-  "who_is_affected": "Tower Records members, including some who left within three years. Leaked: email, member ID, password hash, and for some, name, birth date, address or phone. Card data was not, per the company.",
+  "size_basis": "About 13.1 million records of customer data, from a retailer's online shop, per the company's corrected count of Nov 30, 2026. The number of distinct people is not published.",
+  "who_is_affected": "Tower Records members, including people who left. Leaked: email, member ID, password hash, and for some, name, birth date, address, phone or point-card number; 2,906 cardholder names but no card numbers, per the company. Change the password if you reused it.",
   "known": [
     {
       "text": "Tower Records says an outside party got into Tower Records Online without authorisation on Nov 19.",
       "claim_id": "c001"
     },
     {
-      "text": "The company stopped the shop at about 5:10 PM JST on Nov 19; it was still offline for safety checks when its notice was last read, on Nov 27.",
+      "text": "The company stopped the shop at about 5:10 PM JST on Nov 19; it was still offline for safety checks when its notice was last read, on Nov 30, 2026.",
       "claim_id": "c002"
     },
     {
-      "text": "About 11 million records leaked, including people who left within three years.",
+      "text": "About 13.1 million records leaked, the company said on Nov 30, correcting its earlier 11 million.",
       "claim_id": "c003"
     },
     {
@@ -60,9 +60,9 @@
   ],
   "figures": [
     {
-      "value": "11M",
+      "value": "13.1M",
       "label": "Records leaked",
-      "detail": "About, per the company; counts overlap",
+      "detail": "About, per the company, corrected Nov 30 from 11M",
       "claim_id": "c003"
     },
     {
@@ -70,18 +70,6 @@
       "label": "Login records",
       "detail": "Email, member ID, password hash",
       "claim_id": "c004"
-    },
-    {
-      "value": "2.78M",
-      "label": "Member profiles",
-      "detail": "Name, birth date, sex, postcode",
-      "claim_id": "c005"
-    },
-    {
-      "value": "777K",
-      "label": "Shipping records",
-      "detail": "Address, name, phone",
-      "claim_id": "c006"
     }
   ],
   "images": [
