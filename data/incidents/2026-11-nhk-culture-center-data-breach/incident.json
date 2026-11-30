@@ -1,0 +1,127 @@
+{
+  "format_version": 1,
+  "slug": "2026-11-nhk-culture-center-data-breach",
+  "title": "NHK Culture Center data breach, Nov 2026",
+  "also_called": [
+    "the NHK Culture data leak",
+    "the NHK文化センター data leak"
+  ],
+  "subject": {
+    "name": "NHK Culture Center",
+    "kind": "other",
+    "about": "NHK Culture Center runs culture classes for the public, such as courses on classic Japanese literature, in the classroom, online and on demand. Its head office is in Shibuya, Tokyo.",
+    "about_url": "https://prtimes.jp/main/html/rd/p/000000736.000071793.html"
+  },
+  "lead_image": "nhk-culture-kyobashi",
+  "images": [
+    {
+      "id": "nhk-culture-kyobashi",
+      "title": "The entrance of an NHK Culture Center classroom in Osaka",
+      "file": "images/nhk-culture-kyobashi.jpg",
+      "alt": "A glass door with the NHK Culture and NHK Culture Center names on it, opening onto a reception area with an orange counter under a sign reading information.",
+      "caption": "The reception of NHK Culture Center's Kyobashi classroom in Osaka, photographed in July 2010 and cropped. The breach was in the company's website, not at this classroom.",
+      "credit": "MASA, CC BY-SA 3.0, via Wikimedia Commons (cropped)",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:NHK_Culture_Kyobashi_Osaka.jpg",
+      "sha256": "1eee70a1516176b49f94f3c85e65325d67cd3acbff85f226b1847561313e7f19",
+      "width": 1920,
+      "height": 1080
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c005"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-11-28",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by NHK Culture Center, NHK, Kyodo News, the Asahi Shimbun, INTERNET Watch, Yahoo! News Japan, PR TIMES, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "NHK Culture Center runs classes at centres across Japan, and the personal data of about 1.21 million people who signed up for its classes leaked, the company says. Bank and card details were not involved, it says.",
+  "who_is_affected": "People who registered on NHK Culture Center's website, or applied for one of its classes by phone or at a centre's counter in the past five years. Be wary of calls, emails, texts or letters that quote your details; do not give passwords or payment details in reply.",
+  "known": [
+    {
+      "text": "NHK Culture Center says its website was hit by a cyberattack and the personal data of about 1.21 million people leaked.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The leaked data includes names, addresses, phone numbers, dates of birth, gender and email addresses.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "The website was taken offline on the night of Nov 28, 2026, and was still closed on Nov 30.",
+      "claim_id": "c005"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How the attackers got in, and who they were.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Whether anyone outside the company has checked that bank and card details were not reached."
+    },
+    {
+      "text": "Whether the company has told the police or Japan's data protection regulator, and how it will contact the people affected."
+    }
+  ],
+  "figures": [
+    {
+      "value": "1.21 million",
+      "label": "People whose data leaked",
+      "detail": "About; everything it held, the company says",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Nov 28",
+      "label": "Website taken offline",
+      "detail": "Before 9 PM Japan time, 2026",
+      "claim_id": "c002"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What has NHK Culture Center said happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data leaked?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is the website back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is the company doing about it?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is NHK Culture Center?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ]
+}
