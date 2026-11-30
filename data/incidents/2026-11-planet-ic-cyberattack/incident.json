@@ -27,7 +27,7 @@
   "verdict_approved_at": null,
   "size": "Regional",
   "size_basis": "One hosting company, but its customers include several city administrations in Mecklenburg-Vorpommern, the regional energy supplier Wemag and a state development bank. How many people's data was reached is not known.",
-  "who_is_affected": "People using the websites of Schwerin, Greifswald, Waren and other local bodies, and Wemag and Wemacom customers, whose online portals were still offline on Nov 29. Power, grid, internet and phone services work. Wemag customers who reused their portal password elsewhere should change it.",
+  "who_is_affected": "People using the websites of Schwerin, Greifswald, Waren and other local bodies, and Wemag and Wemacom customers, whose online portals were still offline on Nov 30. Power, grid, internet and phone services work. Wemag customers who reused their portal password elsewhere should change it.",
   "known": [
     {
       "text": "Planet IC says someone got unauthorised access to servers in its data centre on the evening of Nov 21.",
@@ -96,16 +96,68 @@
     }
   ],
   "sections": [
-    { "type": "claims", "title": "What has Planet IC said happened?", "group": "cause", "open": true },
-    { "type": "claims", "title": "What went down?", "group": "impact", "open": true },
-    { "type": "claims", "title": "Is it back?", "group": "service", "open": true },
-    { "type": "claims", "title": "Was any data taken?", "group": "data", "open": true },
-    { "type": "questions", "title": "Questions people are asking", "open": true },
-    { "type": "claims", "title": "Who uses Planet IC, and were they affected?", "group": "users", "open": true },
-    { "type": "claims", "title": "What has been done about it?", "group": "response", "open": true },
-    { "type": "claims", "title": "Who was behind it?", "group": "attacker", "open": true },
-    { "type": "claims", "title": "What should Wemag customers do?", "group": "advice", "open": true },
-    { "type": "claims", "title": "About Planet IC", "group": "about", "open": true },
-    { "type": "timeline", "title": "Timeline of the Planet IC attack" }
+    {
+      "type": "claims",
+      "title": "What has Planet IC said happened?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What went down?",
+      "group": "impact",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was any data taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who uses Planet IC, and were they affected?",
+      "group": "users",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has been done about it?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who was behind it?",
+      "group": "attacker",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What should Wemag customers do?",
+      "group": "advice",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "About Planet IC",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Planet IC attack"
+    }
   ]
 }
