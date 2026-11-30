@@ -36,13 +36,13 @@
   },
   "status": "monitoring",
   "incident_date": "2026-11-29",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Digital and Information Agency, the National Cyber and Information Security Agency, ČTK, Expats.cz, Svět Androida, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Digital and Information Agency, the National Cyber and Information Security Agency, ČTK, Expats.cz, Svět Androida, Lupa.cz, ČT24, ESET, the Czech police, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "The Citizen Portal is the Czech state's main website for dealing with public authorities online, with 2.14 million registered users at the end of 2025. Two other national services were taken offline with it. The agency says no data leaked as far as it knows.",
-  "who_is_affected": "Anyone in the Czech Republic who uses the Citizen Portal, the Public Administration Portal or the eDoklady digital documents service, all offline since Nov 29, 2026. On Nov 30 the agency said they are technically ready but gave no time for their return.",
+  "who_is_affected": "Anyone in the Czech Republic who uses the Citizen Portal, the Public Administration Portal or eDoklady, all offline since Nov 29, 2026. People must carry physical documents, and gun-licence extracts cannot be issued. No time has been given for the return.",
   "known": [
     {
       "text": "The Digital and Information Agency says it detected an attempted cyberattack on the Citizen Portal on the morning of Nov 29, 2026.",
