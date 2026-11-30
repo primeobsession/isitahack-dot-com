@@ -38,8 +38,8 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "The provider sends text messages for many Danish organisations, among them TDC Brands, whose YouSee and Telmore serve customers across Denmark. Known figures add up to more than 105,000 people; the total is not known.",
-  "who_is_affected": "People in Denmark who received automated text messages from organisations using OnlineCity.io, such as some YouSee, Telmore and Semler customers, students and scouts. Those affected are being told. Do not click links in unexpected texts or give out passwords, MitID or payment details.",
+  "size_basis": "The provider sends text messages for many Danish organisations, among them TDC Brands, whose YouSee and Telmore serve customers across Denmark. Known figures add up to more than 135,000 people, though the lists may overlap; the total is not known.",
+  "who_is_affected": "People in Denmark who received automated text messages from organisations using OnlineCity.io, such as some YouSee, Telmore, Semler and TREFOR customers, students and scouts. Those affected are being told. Do not click links in unexpected texts or give out passwords, MitID or payment details.",
   "known": [
     {
       "text": "OnlineCity.io says unauthorized parties got into its systems and extracted data about text message traffic.",
@@ -72,10 +72,10 @@
       "question_id": "q007"
     },
     {
-      "text": "Whether the first 20 characters of messages were in every copied log. One customer found the text fields empty in its copy."
+      "text": "Whether the first 20 characters of messages were in every copied log. For one customer's 23 schools, the provider said on Nov 29, 2026, that they were not."
     },
     {
-      "text": "OnlineCity.io had published no notice of its own on its websites when this story was opened."
+      "text": "OnlineCity.io had published no notice of its own on its websites by Nov 30, 2026."
     }
   ],
   "figures": [
