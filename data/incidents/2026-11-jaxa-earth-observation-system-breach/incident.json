@@ -1,0 +1,121 @@
+{
+  "format_version": 1,
+  "slug": "2026-11-jaxa-earth-observation-system-breach",
+  "title": "JAXA Earth observation data system breach, Nov 18, 2026",
+  "also_called": [
+    "the JAXA hack",
+    "the JAXA data breach"
+  ],
+  "subject": {
+    "name": "JAXA",
+    "kind": "government",
+    "about": "JAXA, the Japan Aerospace Exploration Agency, is a Japanese national research and development agency. It supports the Japanese government's aerospace development and use, from basic research to operations.",
+    "about_url": "https://global.jaxa.jp/about/jaxa/index.html"
+  },
+  "lead_image": "jaxa-tsukuba",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c005"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-11-18",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by JAXA (Japan Aerospace Exploration Agency), any news outlet, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Local",
+  "size_basis": "One system at one agency, used by people who download its satellite data. JAXA says 2,000 users' account details were taken; it has not said how many people use the system.",
+  "who_is_affected": "People who use JAXA's public system for rain, weather and other Earth observation data: it has been offline since Nov 18. JAXA will contact the 2,000 users whose account details were taken, and warns of fake emails claiming to come from JAXA.",
+  "known": [
+    {
+      "text": "JAXA says an outside party got into a public Earth observation data system on Nov 18.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "JAXA says the account names and encrypted passwords of 2,000 users were taken.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "The attacker used a command-injection flaw in the web application and installed a backdoor, JAXA says.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "The system has been stopped since Nov 18, with no date yet for its return.",
+      "claim_id": "c005"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who carried out the attack.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Whether anything beyond the 2,000 users' account details was reached: JAXA says not, and nobody outside has checked.",
+      "question_id": "q003"
+    },
+    {
+      "text": "When the system will be back.",
+      "question_id": "q002"
+    }
+  ],
+  "figures": [
+    {
+      "value": "2,000",
+      "label": "Users' account details taken",
+      "detail": "Account names and encrypted passwords, per JAXA",
+      "claim_id": "c002"
+    },
+    {
+      "value": "Nov 18",
+      "label": "Break-in found and system stopped",
+      "detail": "Announced by JAXA on Nov 24",
+      "claim_id": "c005"
+    }
+  ],
+  "images": [
+    {
+      "id": "jaxa-tsukuba",
+      "title": "JAXA Tsukuba Space Center, C-1 building",
+      "file": "images/jaxa-tsukuba.jpg",
+      "alt": "A tall white office building with rows of blue-tinted windows and the JAXA logo near the top, beside a glass stair tower marked C-1, under a blue sky with clouds.",
+      "caption": "The C-1 building at JAXA's Tsukuba Space Center, in November 2022. Shown to identify JAXA; the building is not known to be part of this story.",
+      "credit": "SuFlyer, CC0 (public domain dedication), via Wikimedia Commons (cropped)",
+      "rights": "public-domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:JAXA_Tsukuba_Space_Center_C-1_Building_(Nov_2022).jpg",
+      "sha256": "dd09375277eed18dc5507aca15778202641064e15028b1471ff53e84a0f33039",
+      "width": 1280,
+      "height": 640
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What does JAXA say happened?",
+      "group": "attack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is the system back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What should users do?",
+      "group": "impact",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the JAXA break-in"
+    }
+  ]
+}
