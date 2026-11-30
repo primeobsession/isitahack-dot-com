@@ -1,0 +1,128 @@
+{
+  "format_version": 1,
+  "slug": "2026-11-felissimo-customer-data-breach",
+  "title": "Felissimo customer data breach, Nov 2026",
+  "also_called": [
+    "the Felissimo unauthorised access",
+    "the Felissimo email list leak"
+  ],
+  "subject": {
+    "name": "Felissimo",
+    "kind": "other",
+    "about": "Felissimo is a mail-order company based in Kobe, Japan, listed on the Tokyo Stock Exchange. Its main business is a monthly subscription that delivers its own clothing, household goods and craft kits to customers' homes.",
+    "about_url": "https://www.felissimo.co.jp/company/about/about_cy.html"
+  },
+  "lead_image": "stage-felissimo",
+  "images": [
+    {
+      "id": "stage-felissimo",
+      "title": "Stage Felissimo, Felissimo's head office in Kobe",
+      "file": "images/stage-felissimo.jpg",
+      "alt": "The upper floors of a modern office building with a glass front in horizontal bands, a pale stone side and the word FELISSIMO near the top, under a blue sky with clouds.",
+      "caption": "Stage Felissimo, the company's head office in Kobe, photographed in January 2023 (cropped).",
+      "credit": "Tokumeigakarinoaoshima, CC BY-SA 4.0, via Wikimedia Commons (cropped)",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Stage_FELISSIMO.jpg",
+      "sha256": "47520dd4b26e4ae8f6f04979977f6a01b9b66162728d770a8f3cc71c6ac6bf31",
+      "width": 1920,
+      "height": 1440
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-11-23",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Felissimo, Japan's Personal Information Protection Commission, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Felissimo sells by mail order across Japan, and says the email addresses of up to 1,662,210 customers may have leaked. Fuller details are involved for up to 7,478 people who used services it ran from 2005 to 2008. Whether the data was copied or misused is not known.",
+  "who_is_affected": "Customers on Felissimo's email list in late November 2026; people who used its Bookport or summer gift sites in 2005 to 2008, and those they sent gifts to; and current and former staff. Delete suspicious emails using its name without clicking links, and check old card statements.",
+  "known": [
+    {
+      "text": "Felissimo says an outside party got into and compromised systems it uses to send email, from about midnight Nov 23 to 4 PM Nov 24, 2026, Japan time.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The email addresses of up to 1,662,210 customers may have leaked.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "Names, addresses, birth dates and old card numbers of up to 6,818 users of a service it ran from 2005 to 2008 may also have leaked.",
+      "claim_id": "c004"
+    },
+    {
+      "text": "Felissimo cut the systems off its network on Nov 24 and told Japan's data protection regulator on Nov 28.",
+      "claim_id": "c009"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who was behind it. Nobody has named a person or group, and no claim has been reported.",
+      "question_id": "q003"
+    },
+    {
+      "text": "How the attackers got in, and whether they copied the data or only had access to it.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Whether anyone outside Felissimo has checked its statement that its current shopping website was not reached."
+    }
+  ],
+  "figures": [
+    {
+      "value": "1,662,210",
+      "label": "Email addresses that may have leaked",
+      "detail": "Up to this many, according to Felissimo",
+      "claim_id": "c003"
+    },
+    {
+      "value": "Nov 23-24",
+      "label": "When the access took place",
+      "detail": "About midnight Nov 23 to 4 PM Nov 24, 2026, Japan time",
+      "claim_id": "c002"
+    },
+    {
+      "value": "1,149",
+      "label": "Old card numbers involved",
+      "detail": "From services run from 2005 to 2008; all expired, the company says",
+      "claim_id": "c004"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What has Felissimo said happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data may have leaked?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is Felissimo doing about it?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who is Felissimo?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ]
+}

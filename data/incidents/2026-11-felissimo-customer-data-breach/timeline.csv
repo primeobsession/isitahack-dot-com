@@ -1,0 +1,4 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-11-23T00:00:00+09:00,2026-11-24T16:00:00+09:00,,stated,"An outside party has unauthorised access to Felissimo's email-sending and older web service systems, according to the company",c002,
+t002,2026-11-24,,After the access was found,stated,Felissimo finds the unauthorised access and cuts the affected systems off its network,c009,
+t003,2026-11-28,,,stated,Felissimo reports the leak to Japan's Personal Information Protection Commission and publishes its notice,c009,
