@@ -1,0 +1,139 @@
+{
+  "format_version": 1,
+  "slug": "2026-11-sbc-medical-shonan-beauty-clinic-breach",
+  "title": "SBC Medical Group (Shonan Beauty Clinic) data breach, Nov 2026",
+  "also_called": [
+    "the Shonan Beauty Clinic data breach",
+    "the 湘南美容クリニック data leak"
+  ],
+  "subject": {
+    "name": "SBC Medical Group",
+    "kind": "health",
+    "about": "SBC Medical Group Holdings provides management support to clinics in Japan and abroad, in fields from aesthetic medicine and dermatology to dentistry, hair loss treatment, fertility treatment and eye care. Its clinic brands include Shonan Beauty Clinic, and it is listed on Nasdaq.",
+    "about_url": "https://sbc-holdings.com/en/company"
+  },
+  "lead_image": "sbc-notice",
+  "images": [
+    {
+      "id": "sbc-notice",
+      "title": "SBC Medical Group's notice of the data breach",
+      "file": "images/sbc-notice.jpg",
+      "alt": "The top of a web page headed SBC Medical Group Holdings, Inc., with a Japanese title announcing an apology and notice of a personal data leak from unauthorised access (first report), dated 2026.11.19, and the first paragraphs of the notice.",
+      "caption": "Screenshot of SBC Medical Group's notice, Nov 19, 2026.",
+      "credit": "SBC Medical Group, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "475be9d524ddc9479851d0cf7b091ef3040a1d62a1418640b0f77a1dfbacc9db",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-11-16",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by SBC Medical Group, Shonan Beauty Clinic, Tribeau, Business Wire, the US Securities and Exchange Commission, ITmedia, Impress Watch, Infoseek News, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "SBC Medical Group says the basic personal data of about 1.62 million customers of its clinics across Japan was taken, with about 1.09 million more whose data is hard to tie to a person on its own, and about 20,000 staff records.",
+  "who_is_affected": "People who used Shonan Beauty Clinic or another SBC Medical Group clinic in Japan, or booked or wrote to them online, and people who booked those clinics through Tribeau. Change any password you also used with the clinics; do not answer messages that quote your treatment.",
+  "known": [
+    {
+      "text": "SBC Medical Group says an outside attacker got into a customer database on Nov 16, 2026, and took customers' personal data.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Basic personal data of about 1.62 million customers was taken, including passwords the company had stored unencrypted.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "Booking data of about 19,400 people was also taken through the Tribeau booking service, including treatments and fees for 6,804 of them.",
+      "claim_id": "c010"
+    },
+    {
+      "text": "The company reported the breach to Japan's privacy regulator on Nov 16 and is consulting the police.",
+      "claim_id": "c013"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How the attacker got in, and who it was.",
+      "question_id": "q006"
+    },
+    {
+      "text": "Whether anyone outside the company has checked that medical records were not taken."
+    },
+    {
+      "text": "Whether the counts have changed: the company called its Nov 19 notice a first report, and no later report had been published by Nov 30, 2026."
+    }
+  ],
+  "figures": [
+    {
+      "value": "1.62 million",
+      "label": "Customers whose basic data was taken",
+      "detail": "About 1,624,000, from 2010 to 2023, the company says",
+      "claim_id": "c003"
+    },
+    {
+      "value": "Unencrypted",
+      "label": "How the passwords taken were stored",
+      "detail": "The company's own words",
+      "claim_id": "c005"
+    },
+    {
+      "value": "Nov 16",
+      "label": "Breach found",
+      "detail": "2026; announced Nov 19",
+      "claim_id": "c002"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What has SBC Medical Group said happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What was taken through the Tribeau booking service?",
+      "group": "tribeau",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How did the attacker get in?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is the company doing about it?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is SBC Medical Group?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ]
+}
