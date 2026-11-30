@@ -1,0 +1,128 @@
+{
+  "format_version": 1,
+  "slug": "2026-11-daimaru-matsuzakaya-online-store-breach",
+  "title": "Daimaru Matsuzakaya online store data breach, Nov 2026",
+  "also_called": [
+    "the Daimaru Matsuzakaya address leak",
+    "the 大丸松坂屋 data leak"
+  ],
+  "subject": {
+    "name": "Daimaru Matsuzakaya",
+    "kind": "other",
+    "about": "Daimaru Matsuzakaya Department Stores runs 15 department stores across Japan, mainly under the Daimaru and Matsuzakaya names, and sells online through the Daimaru Matsuzakaya Online Store. It belongs to the J. Front Retailing group.",
+    "about_url": "https://www.daimaru-matsuzakaya.com/business/location.html"
+  },
+  "lead_image": "matsuzakaya-nagoya",
+  "images": [
+    {
+      "id": "matsuzakaya-nagoya",
+      "title": "The main building of the Matsuzakaya Nagoya store",
+      "file": "images/matsuzakaya-nagoya.jpg",
+      "alt": "A large pale department store building on a city street corner, with red awnings over the ground-floor windows and a tall vertical sign reading Matsuzakaya in Japanese.",
+      "caption": "The main building of the Matsuzakaya department store in Nagoya, one of the company's stores, photographed in March 2025. The breach was in its online store, not at this building.",
+      "credit": "Asturio Cantabrio, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Matsuzakaya_Nagoya_Main_Building_ac.jpg",
+      "sha256": "f76913695461e27240838f92a5f64b6163496a820c76319a879f6afa9e49dc46",
+      "width": 1920,
+      "height": 1277
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "back",
+    "claim_id": "c004"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-11-27",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Daimaru Matsuzakaya Department Stores, J. Front Retailing, WWDJAPAN, Yahoo! News Japan, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Daimaru Matsuzakaya runs 15 department stores across Japan and a national online store, and 882,519 address book entries from its online store leaked, covering people who sent orders and people who received them. Passwords and card details were not involved, the company says.",
+  "who_is_affected": "People who saved addresses in the Daimaru Matsuzakaya Online Store, including former customers, and the people they saved as gift recipients. The company is emailing those affected. Be wary of calls, emails, texts or letters that quote your details; do not give passwords in reply.",
+  "known": [
+    {
+      "text": "Daimaru Matsuzakaya says an outside party got into its online store's address book download feature.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "882,519 address book entries leaked, with names, addresses, phone numbers and notes of senders and recipients.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "The online store and Smashopi reopened at 9 AM on Nov 29, 2026, Japan time, after the vulnerability was fixed.",
+      "claim_id": "c004"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "When the access happened and how long it went on.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Who was behind it. Nobody has named a person or group, and no claim has been reported.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Whether anyone outside the company has checked that passwords and card details were not reached."
+    }
+  ],
+  "figures": [
+    {
+      "value": "882,519",
+      "label": "Address book entries leaked",
+      "detail": "Senders' and recipients' names, addresses and phone numbers",
+      "claim_id": "c002"
+    },
+    {
+      "value": "Nov 29",
+      "label": "Online store reopened",
+      "detail": "At 9 AM Japan time, 2026",
+      "claim_id": "c004"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What has Daimaru Matsuzakaya said happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data leaked?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is the online store back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is the company doing about it?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who is Daimaru Matsuzakaya?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ]
+}
