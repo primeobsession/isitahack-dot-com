@@ -1,0 +1,6 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-11-27,,,stated,Teachers report missing homework and login problems on BilimClass; the company calls it a technical failure,c008,
+t002,2026-11-29T01:09:00+05:00,,,stated,BilimClass detects a cyberattack and restricts access to the platform,c001,Local time in Kazakhstan.
+t003,2026-11-29T09:00:00+05:00,,By 9 AM,stated,BilimClass says the platform is working again and the attacker had changed some subject names through its translation service,c002,
+t004,2026-11-29,,,stated,BilimClass reports the attack to law enforcement,c004,
+t005,2026-11-30T16:00:00+05:00,,,stated,"BilimClass says its check found no leak of user data, suspects have been identified and the interior ministry is investigating",c004,

@@ -1,0 +1,145 @@
+{
+  "format_version": 1,
+  "slug": "2026-11-bilimclass-cyberattack",
+  "title": "BilimClass school platform cyberattack, Kazakhstan, Nov 29, 2026",
+  "also_called": [
+    "the BilimClass hack",
+    "the BilimClass cyberattack"
+  ],
+  "subject": {
+    "name": "BilimClass",
+    "kind": "online-service",
+    "about": "BilimClass is an online school platform in Kazakhstan, developed by the Kazakh technology company Bilim Group. Schools use it for electronic gradebooks, student planners, learning materials and tracking pupils' progress.",
+    "about_url": "https://therecord.media/kazakhstan-bilimclass-second-breach"
+  },
+  "lead_image": "almaty-school-lyceum-54",
+  "incident_type": "attack",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "back",
+    "claim_id": "c002"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-11-29",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by BilimClass, Bilim Group, Kazakhstan's Ministry of Internal Affairs, any news outlet, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "A national school platform that, by the company's figures, about 2.5 million students and 350,000 teachers in Kazakhstan use. The attack changed some subject names and the platform was restricted for several hours overnight on Nov 29; BilimClass says no user data was taken, which is its word alone.",
+  "who_is_affected": "Students, parents and teachers in Kazakhstan who use BilimClass. Some saw altered subject names, and access was restricted early on Nov 29 until about 9 AM local time. BilimClass says no user data was taken and asks users with questions to contact its support service.",
+  "known": [
+    {
+      "text": "BilimClass says an attacker got into its text translation service at 1:09 AM local time on Nov 29 and changed the names of some school subjects.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "BilimClass says the platform was working again by 9 AM on Nov 29.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "BilimClass says it reported the attack to the police and Kazakhstan's interior ministry has opened a pre-trial investigation.",
+      "claim_id": "c004"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who carried out the attack. BilimClass says suspects have been identified but has not named anyone.",
+      "question_id": "q003"
+    },
+    {
+      "text": "How the attacker got into the translation service.",
+      "question_id": "q006"
+    },
+    {
+      "text": "Whether any data was taken: BilimClass says not, and nobody outside the company has said so.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Whether the technical failure on Nov 27 was linked to the attack.",
+      "question_id": "q005"
+    }
+  ],
+  "figures": [
+    {
+      "value": "2.5 million",
+      "label": "Students using BilimClass",
+      "detail": "Company figures, as of June 2026, with 350,000 teachers",
+      "claim_id": "c011"
+    },
+    {
+      "value": "1:09 AM",
+      "label": "When the attack was detected",
+      "detail": "Nov 29, local time in Kazakhstan",
+      "claim_id": "c001"
+    },
+    {
+      "value": "9 AM",
+      "label": "When the platform was working again",
+      "detail": "Nov 29, local time, by BilimClass's account",
+      "claim_id": "c002"
+    }
+  ],
+  "images": [
+    {
+      "id": "almaty-school-lyceum-54",
+      "title": "School-lyceum No. 54 in Almaty",
+      "file": "images/almaty-school-lyceum-54.jpg",
+      "alt": "A beige three-storey school building behind an iron railing and young fir trees, with snow banks in the foreground under an overcast winter sky.",
+      "caption": "School-lyceum No. 54 in Almaty, photographed in February 2019. Shown as an example of a school in Kazakhstan; it is not known to be part of this story.",
+      "credit": "Vladimir Mazur, CC BY-SA 4.0, via Wikimedia Commons (cropped)",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%D0%A8%D0%BA%D0%BE%D0%BB%D0%B0-%D0%BB%D0%B8%D1%86%D0%B5%D0%B9_54._2019_01.jpg",
+      "sha256": "ea41e5d18d7fdab2476b0b1c092d579a2acd7d798027212ab8783b36ae775470",
+      "width": 1300,
+      "height": 650
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What does BilimClass say happened?",
+      "group": "attack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is BilimClass working again?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was any data taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who is investigating?",
+      "group": "investigation",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What happened on Nov 27?",
+      "group": "earlier",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How many people use BilimClass?",
+      "group": "reach",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the BilimClass attack"
+    }
+  ]
+}
