@@ -1,0 +1,109 @@
+{
+  "format_version": 1,
+  "slug": "2026-11-greece-ministries-cyberattacks",
+  "title": "Greek foreign and justice ministries cyberattacks, reported Nov 30, 2026",
+  "also_called": [
+    "the Greek foreign ministry cyberattack",
+    "the Greek foreign ministry hack"
+  ],
+  "subject": {
+    "name": "Greek Foreign Ministry",
+    "kind": "government",
+    "about": "The Hellenic Ministry of Foreign Affairs is a department of the Greek government, headed by the Minister for Foreign Affairs, with its headquarters in Athens.",
+    "about_url": "https://en.wikipedia.org/wiki/Ministry_of_Foreign_Affairs_(Greece)"
+  },
+  "lead_image": "syggros-mansion",
+  "incident_type": "attack",
+  "answer_group": "hack-reported",
+  "status": "monitoring",
+  "incident_date": "2026-11-30",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Hellenic Ministry of Foreign Affairs, the Greek Ministry of Justice, the Greek government, any news outlet, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Nation-level",
+  "size_basis": "The reports concern two national government ministries, which makes it a matter for the national government. How far the attackers got, and whether anything was taken, has not been made public. The date is the day the attacks were first reported; no source says when they happened.",
+  "who_is_affected": "The Greek foreign and justice ministries, according to the reports. Nobody has said that any member of the public's information or any public service was affected, and no ministry has asked the public to do anything.",
+  "known": [
+    {
+      "text": "A government meeting on cybersecurity, planned beforehand and chaired by the prime minister, was due at Maximos Mansion on Nov 30.",
+      "claim_id": "c007"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether anyone got into either ministry's systems: the government has not confirmed the reports.",
+      "question_id": "q001"
+    },
+    {
+      "text": "Whether any information was taken from the foreign ministry.",
+      "question_id": "q002"
+    },
+    {
+      "text": "What happened at the justice ministry.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Who carried out the attacks, and when they took place.",
+      "question_id": "q004"
+    }
+  ],
+  "figures": [
+    {
+      "value": "2",
+      "label": "Ministries reported targeted",
+      "detail": "Foreign affairs and justice, per Kathimerini",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Nov 30",
+      "label": "First reported",
+      "detail": "Kathimerini, 10:25 Athens time",
+      "claim_id": "c001"
+    }
+  ],
+  "images": [
+    {
+      "id": "syggros-mansion",
+      "title": "Syggros Mansion, Athens, home of the Greek Ministry of Foreign Affairs",
+      "file": "images/syggros-mansion.jpg",
+      "alt": "A white two-storey neoclassical mansion with a columned portico and a Greek flag on a tall pole, behind a row of pruned trees and railings on a wide avenue, under a blue sky.",
+      "caption": "Syggros Mansion in Athens, which houses the Greek Ministry of Foreign Affairs, in February 2016.",
+      "credit": "C messier, CC BY-SA 4.0, via Wikimedia Commons (cropped)",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%CE%9C%CE%AD%CE%B3%CE%B1%CF%81%CE%BF_%CE%91%CE%BD%CE%B4%CF%81%CE%AD%CE%B1_%CE%A3%CF%85%CE%B3%CE%B3%CF%81%CE%BF%CF%8D_6447.jpg",
+      "sha256": "c0dd8132a4e15d7f100da0fbc86efbddeae63e69a95b0482563c462de71a8a46",
+      "width": 1280,
+      "height": 640
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What has been reported about the attacks?",
+      "group": "attack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has the government said?",
+      "group": "officials",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Are cyberattacks on Greece rising?",
+      "group": "background",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the reported attacks"
+    }
+  ]
+}
