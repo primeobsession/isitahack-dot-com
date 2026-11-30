@@ -24,8 +24,8 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Regional",
-  "size_basis": "A major German bookseller with more than 100 stores has its web shop, service center, email and tolino e-book cloud offline for days. Number of affected customers not published.",
-  "who_is_affected": "Hugendubel and ebook.de web shop customers and tolino e-reader owners who buy through them. Books already on a device still open; new downloads, sync and Family Sharing do not work. heise reports that other tolino shops such as Thalia are not affected.",
+  "size_basis": "A major German bookseller with more than 100 stores had its web shop, service center, email and tolino e-book cloud offline for about a week from Nov 19, 2026. Number of affected customers not published.",
+  "who_is_affected": "Hugendubel and ebook.de customers and tolino e-reader owners who buy through them. The company says downloads and sync work again since Nov 27, 2026; ordering for store pickup and phone support were not yet back. heise reports other tolino shops such as Thalia were not affected.",
   "known": [
     {
       "text": "A Hugendubel spokesperson told dpa it was a hacker attack in the night of Nov 18 to 19.",
@@ -36,12 +36,12 @@
       "claim_id": "c018"
     },
     {
-      "text": "The web shop, the tolino cloud and the service center are offline.",
+      "text": "From Nov 19 the web shop, the tolino cloud and the service center were offline.",
       "claim_id": "c004"
     },
     {
-      "text": "Tolino cloud downloads of books not already on a device, reading-progress sync and Family Sharing do not work.",
-      "claim_id": "c005"
+      "text": "On Nov 27 Hugendubel said the tolino cloud, sync and email customer service work again; store pickup orders and phone support were not back yet.",
+      "claim_id": "c021"
     },
     {
       "text": "Free return labels are available again through a link on Hugendubel's help page, and return deadlines are extended.",
@@ -62,8 +62,7 @@
       "question_id": "q006"
     },
     {
-      "text": "When the shop and tolino cloud will be back.",
-      "question_id": "q007"
+      "text": "When ordering for store pickup and phone support will be back, and on which day the web shop returned."
     }
   ],
   "figures": [
