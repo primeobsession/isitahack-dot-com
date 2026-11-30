@@ -4,7 +4,9 @@
   "title": "Samsung Ads North America vendor breach, Nov 2026",
   "subject": {
     "name": "Samsung Ads",
-    "kind": "online-service"
+    "kind": "online-service",
+    "about": "Samsung Ads is Samsung's advertising business. It sells ads shown on Samsung smart TVs in the US, targeted and measured with Samsung's own viewing data.",
+    "about_url": "https://www.samsung.com/us/business/samsungads/"
   },
   "incident_type": "breach",
   "answer_group": "hack-stated",
