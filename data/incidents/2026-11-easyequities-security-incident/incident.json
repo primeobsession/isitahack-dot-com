@@ -26,8 +26,8 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "EasyEquities is one of South Africa's most used investment platforms, and its owner says its brands serve more than 1.3 million people; every client account is locked while the platform is offline. It says a small number of accounts were specifically targeted, without saying how many.",
-  "who_is_affected": "Every EasyEquities client, including child accounts run by a guardian: none can log in or see their accounts for now. The company says funds are accounted for and trades can go through its trading desk; automated withdrawals are paused until checks are done. It warns against unexpected messages.",
+  "size_basis": "EasyEquities is one of South Africa's most used investment platforms, and its owner says its brands serve more than 1.3 million people; every client account is locked. Its owner says about 0.03% of registered client accounts were accessed or targeted, without giving a number.",
+  "who_is_affected": "Every EasyEquities and EasyCrypto client, including child accounts run by a guardian: none can log in, see their accounts or trade, and the trading desk cannot take instructions. The company says funds are accounted for; withdrawals reopen only after payment checks.",
   "known": [
     {
       "text": "EasyEquities says a security incident affected some of its systems and it is investigating with independent specialists.",
@@ -38,12 +38,16 @@
       "claim_id": "c018"
     },
     {
-      "text": "Clients have not been able to log in since Nov 26; the company is keeping the platform offline while it completes checks.",
+      "text": "Clients have not been able to log in since Nov 26; the company began a staged start-up of its systems for internal review on Nov 30 and has given no date for clients.",
       "claim_id": "c002"
     },
     {
-      "text": "Trades can be placed through its trading desk; withdrawals reopen only once payment providers pass a test.",
+      "text": "Trading is unavailable and the trading desk cannot take instructions; withdrawals reopen only once payment providers pass a test.",
       "claim_id": "c007"
+    },
+    {
+      "text": "Its owner says about 0.03% of registered client accounts were accessed or targeted.",
+      "claim_id": "c023"
     }
   ],
   "not_known": [
@@ -52,7 +56,7 @@
       "question_id": "q001"
     },
     {
-      "text": "Whether any personal information was taken, and how many clients' accounts were targeted.",
+      "text": "Whether any personal information was taken, and how many accounts the 0.03% is.",
       "question_id": "q004"
     },
     {
@@ -66,6 +70,12 @@
       "label": "Client logins, since Nov 26",
       "detail": "All accounts, no return date given",
       "claim_id": "c002"
+    },
+    {
+      "value": "About 0.03%",
+      "label": "Client accounts accessed or targeted",
+      "detail": "Purple Group's figure, Nov 30",
+      "claim_id": "c023"
     },
     {
       "value": "1.3 million+",
