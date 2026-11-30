@@ -16,13 +16,13 @@
   ],
   "status": "monitoring",
   "incident_date": "2026-11-24",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Deichmann, Snipes, any news outlet, company, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Deichmann, Snipes, vanHaren, Dosenbach, any news outlet, company, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "Deichmann is one of Europe's largest shoe retailers, and notices cover its German, UK and Austrian online shops. It calls the scope limited and has given no count.",
-  "who_is_affected": "Some customers who bought from Deichmann's online shops in Germany, the UK and Austria, and, dpa reports, some Snipes customers. Those affected are being emailed. Watch for fake messages that quote real orders; Deichmann never asks for passwords or payment data.",
+  "size_basis": "Deichmann is one of Europe's largest shoe retailers, and notices cover seven of its group's online shops in six countries. It calls the scope limited and has given no count.",
+  "who_is_affected": "Some customers of Deichmann group online shops in Germany, the UK, Austria, France, Italy, the Netherlands (vanHaren) and Switzerland (Dosenbach), and, dpa reports, Snipes. Those affected are being emailed. Watch for fake messages that quote real orders.",
   "known": [
     {
       "text": "Deichmann says unauthorised persons got into selected customer data from purchases in its online shop.",
@@ -55,10 +55,10 @@
       "claim_id": "c001"
     },
     {
-      "value": "3 shops",
+      "value": "7 shops",
       "label": "Country shops with a notice",
-      "detail": "Germany, UK, Austria",
-      "claim_id": "c001"
+      "detail": "Germany, UK, Austria, France, Italy, Netherlands, Switzerland",
+      "claim_id": "c011"
     }
   ],
   "lead_image": "deichmann-store-leer",
