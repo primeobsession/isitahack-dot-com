@@ -1,0 +1,113 @@
+{
+  "format_version": 1,
+  "slug": "2026-11-jera-cyberattack",
+  "title": "JERA unauthorised access and information leak, Nov 28, 2026",
+  "also_called": [
+    "the JERA hack",
+    "the JERA data leak"
+  ],
+  "subject": {
+    "name": "JERA",
+    "kind": "energy",
+    "about": "JERA is Japan's largest power generation company, owned in equal halves by TEPCO Fuel & Power and Chubu Electric Power. It runs thermal power stations across Japan and works across the fuel supply chain, from buying fuel such as liquefied natural gas to generating electricity.",
+    "about_url": "https://www.jera.co.jp/en/corporate/about/com_outline"
+  },
+  "lead_image": "jera-nishi-nagoya",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-11-28",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by JERA, TEPCO, Chubu Electric Power, Arara, any news outlet, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Local",
+  "size_basis": "One company, though a large one. JERA says 428 items of its information leaked and that power supply was not affected; it has not said how many people or companies the information concerns.",
+  "who_is_affected": "JERA's business partners and people whose email addresses JERA holds may be among those whose information leaked; JERA is still checking and says it will report what it finds. JERA says the electricity supply was not affected.",
+  "known": [
+    {
+      "text": "JERA says unauthorised access to a system it uses leaked 428 items of its information, found at about 11 PM Japan time on Nov 28.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "JERA says the leaked information may include email addresses and details of its business partners.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What the 428 items are, and how many people or companies they concern.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Which system was accessed and how the attacker got in.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Who was behind it. No group has claimed it.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Whether power supply was ever at risk: JERA says not, and nobody outside JERA has said so.",
+      "question_id": "q002"
+    }
+  ],
+  "figures": [
+    {
+      "value": "428",
+      "label": "Items of information leaked",
+      "detail": "JERA's count; it has not said what the items are",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Nov 28, 11 PM",
+      "label": "When JERA confirmed the leak",
+      "detail": "Japan time; announced on Nov 29",
+      "claim_id": "c001"
+    }
+  ],
+  "images": [
+    {
+      "id": "jera-nishi-nagoya",
+      "title": "JERA's Nishi-Nagoya thermal power station",
+      "file": "images/jera-nishi-nagoya.jpg",
+      "alt": "Aerial view of a large white power station building with a blue stripe and two tall white exhaust stacks, beside a harbour with container cranes, stacked shipping containers and a cable-stayed bridge under a clear blue sky.",
+      "caption": "JERA's Nishi-Nagoya thermal power station on Nagoya's harbour, photographed in 2019. Shown to identify JERA; the station is not known to be part of this story.",
+      "credit": "Jihara19, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:JERA_Nishi-Nagoya_thermal_power_plant.jpg",
+      "sha256": "80718a98e188b5ac9d56ef1397d4805dd8003c13690f386dcf57c6bd230aa4e3",
+      "width": 1920,
+      "height": 1080
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What does JERA say happened?",
+      "group": "attack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was the power supply affected?",
+      "group": "power",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is this the same as JERA's October email leak?",
+      "group": "earlier",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the JERA leak"
+    }
+  ]
+}
