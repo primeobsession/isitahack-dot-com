@@ -26,7 +26,7 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "A free library of tens of thousands of public-domain books, used worldwide. The site has been down since Nov 15-16 and was still down at the Nov 27 check, but the foundation says the book files appear clear. Volunteers run recovery.",
+  "size_basis": "A free library of tens of thousands of public-domain books, used worldwide. The site has been down since Nov 15-16 and was still down at the Nov 30 check, but the foundation says the book files appear clear. Volunteers run recovery.",
   "who_is_affected": "Readers who use gutenberg.org, and sites and tools that link to or load books from it. Contributors who use ibiblio logins cannot upload. The books appear unaffected.",
   "known": [
     {
@@ -34,7 +34,7 @@
       "claim_id": "c001"
     },
     {
-      "text": "Early on Nov 27, gutenberg.org still showed a 503 maintenance page.",
+      "text": "Early on Nov 30, gutenberg.org still showed a 503 maintenance page.",
       "claim_id": "c007"
     },
     {
@@ -58,9 +58,9 @@
   ],
   "figures": [
     {
-      "value": "11+ days",
+      "value": "14+ days",
       "label": "Offline at the last check",
-      "detail": "Down since Nov 16; still down early on Nov 27",
+      "detail": "Down since Nov 16; still down early on Nov 30",
       "claim_id": "c007"
     },
     {
