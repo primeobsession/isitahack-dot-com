@@ -1,0 +1,5 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-11-30T01:00:00+02:00,,About 1 AM Israel time,approximate,"A firm that uses 019's services sees a suspicious attempt to log in to its online phone exchange, ice reports",c007,No link to the outage has been shown.
+t002,2026-11-30T02:35:00+02:00,,,stated,"Monitoring data show the 019 network starting to fail, ice reports",c008,
+t003,2026-11-30T08:03:00+02:00,,,stated,"Reports of the outage from 019 customers spread; first reports published around 8:03 AM, Maariv says",c001,
+t004,2026-11-30T09:30:00+02:00,,,stated,"The fault is fixed and calls and mobile data start to return, according to the Ministry of Communications citing Telzar; ynet gives 9:30 AM",c004,

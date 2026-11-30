@@ -1,0 +1,128 @@
+{
+  "format_version": 1,
+  "slug": "2026-11-019-mobile-israel-outage",
+  "title": "019 Mobile network outage in Israel, Nov 30, 2026",
+  "also_called": [
+    "the 019 outage",
+    "the Telzar network outage"
+  ],
+  "subject": {
+    "name": "019 Mobile",
+    "kind": "telecom",
+    "about": "019 Mobile is an Israeli phone company, run by Telzar 019. It sells mobile phone service as a virtual operator, international calls under the 019 prefix, and home internet.",
+    "about_url": "https://he.wikipedia.org/wiki/%D7%98%D7%9C%D7%96%D7%A8"
+  },
+  "lead_image": "jerusalem-cell-antenna",
+  "incident_type": "outage",
+  "answer_group": "no-sign-of-hack",
+  "service": {
+    "state": "back",
+    "claim_id": "c004"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-11-30",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by 019 Mobile, Telzar, Israel's Ministry of Communications, Ogen, GeoCables, any news outlet, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "A mobile network used across Israel: 019 Mobile customers nationwide lost calls and mobile data for several hours on the morning of Nov 30. The company has not said how many customers were affected.",
+  "who_is_affected": "019 Mobile customers across Israel, who could not make or receive calls or use mobile data from the early hours of Nov 30 until about 9:30 AM Israel time. Service is back. Nothing published says customers' accounts or data were affected.",
+  "known": [
+    {
+      "text": "019 Mobile customers across Israel could not make or receive calls or use mobile data on the morning of Nov 30, and the company's website went down.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Service came back that morning: the Ministry of Communications said the fault was fixed, and ynet gives 9:30 AM Israel time.",
+      "claim_id": "c004"
+    },
+    {
+      "text": "The Ministry of Communications says it will receive a full investigation of the outage.",
+      "claim_id": "c005"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether the cause was as the company says: the switch fault in Rosh HaAyin rests on the company's account, passed on by the ministry.",
+      "question_id": "q001"
+    },
+    {
+      "text": "Whether the suspicious login attempt reported at a business using 019 that night had anything to do with the outage.",
+      "question_id": "q004"
+    },
+    {
+      "text": "How many customers were affected. 019 has not said."
+    }
+  ],
+  "figures": [
+    {
+      "value": "9:30 AM",
+      "label": "When service came back",
+      "detail": "Israel time, Nov 30, per ynet; customers had lost service from the early hours",
+      "claim_id": "c004"
+    },
+    {
+      "value": "Rosh HaAyin",
+      "label": "Where the switch failed",
+      "detail": "According to the company, as passed on by the Ministry of Communications",
+      "claim_id": "c003"
+    }
+  ],
+  "images": [
+    {
+      "id": "jerusalem-cell-antenna",
+      "title": "A mobile antenna site on a rooftop in Jerusalem",
+      "file": "images/jerusalem-cell-antenna.jpg",
+      "alt": "Mobile phone antennas and a mast on the roof of a stone apartment building in Jerusalem, under a clear evening sky, with the city in the distance.",
+      "caption": "A mobile antenna site on a rooftop in Jerusalem, photographed in 2025. Shown to illustrate a mobile network in Israel; this site is not known to be part of the 019 outage.",
+      "credit": "Danielrosehill, CC BY 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cellular_antenna_site,_Jerusalem.jpg",
+      "sha256": "8ac3626fae5697be911e2949948b6663169a60c84127132e9598c1be565aad11",
+      "width": 1920,
+      "height": 1080
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What caused the 019 outage?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What went down?",
+      "group": "outage",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is 019 back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How were people affected?",
+      "group": "impact",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was there a hacking attempt the same night?",
+      "group": "theory",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the 019 outage"
+    }
+  ]
+}
