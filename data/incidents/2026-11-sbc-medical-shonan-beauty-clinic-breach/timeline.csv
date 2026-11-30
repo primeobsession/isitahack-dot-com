@@ -1,0 +1,5 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-11-16,,Monday Nov 16,stated,"SBC Medical Group's monitoring detects unusual activity; it confirms unauthorised access to a customer database and cuts the server off from its network",c002,
+t002,2026-11-16,,,stated,"Tribeau's monitoring flags suspected unauthorised logins to the Shonan Beauty Clinic and Ritz Beauty Surgery Tokyo accounts on its booking service; the accounts are disabled the same day",c010,
+t003,2026-11-16,,,stated,"SBC Medical Group reports the breach to Japan's Personal Information Protection Commission",c013,
+t004,2026-11-19,,,stated,"SBC Medical Group and Tribeau announce the breaches; SBC files a report with the US SEC",c001,
