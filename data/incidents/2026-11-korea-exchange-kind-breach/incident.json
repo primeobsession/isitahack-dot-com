@@ -1,0 +1,121 @@
+{
+  "format_version": 1,
+  "slug": "2026-11-korea-exchange-kind-breach",
+  "title": "Korea Exchange disclosure system breach, Nov 2026",
+  "also_called": [
+    "the KRX hack",
+    "the KIND disclosure system breach"
+  ],
+  "subject": {
+    "name": "Korea Exchange",
+    "kind": "finance",
+    "about": "Korea Exchange (KRX) is South Korea's sole securities exchange operator, headquartered in Busan. It runs the country's stock and derivatives markets, including KOSPI and KOSDAQ, and the KIND system where listed companies publish their disclosures.",
+    "about_url": "https://en.wikipedia.org/wiki/Korea_Exchange"
+  },
+  "lead_image": "krx-busan",
+  "images": [
+    {
+      "id": "krx-busan",
+      "title": "Korea Exchange building in Busan",
+      "file": "images/krx-busan.jpg",
+      "alt": "A tall pale curved office tower with the blue letters KRX and the Korean name of the Korea Exchange running down its side, beside other buildings and a busy street with overhead wires.",
+      "caption": "The Korea Exchange building in Dong-gu, Busan, in 2012. Shown for who runs the system; the photograph is not part of the incident.",
+      "credit": "hyolee2, CC BY-SA 3.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Korea_exchange.JPG",
+      "sha256": "926607d89c53295bffb6e647eb94acc0aedd8434365f1dc1e1e60de5d620b7e8",
+      "width": 1920,
+      "height": 1440
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-11-27",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Korea Exchange, the Korea Internet & Security Agency, the Financial Services Commission, the Financial Supervisory Service, the Financial Security Institute, the Korea Financial Investment Association, FnGuide, Yonhap, Korea JoongAng Daily, Edaily, ZDNet Korea, BoanNews, Newspim, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Local",
+  "size_basis": "Korea Exchange runs South Korea's stock markets, but what it says leaked is the names and work phone numbers of 138 people. Nothing reported says trading, investors' accounts or company disclosures were affected.",
+  "who_is_affected": "138 people whose details were in KRX's disclosure system, who KRX says it is telling one by one. They should be wary of calls, texts and emails that use their name or workplace. Investors are not reported to be affected.",
+  "known": [
+    {
+      "text": "Korea Exchange says malicious code was planted in its KIND disclosure system and that some personal information leaked.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "KRX says the names and company phone numbers of 138 people leaked; it found this around Nov 27, 2026.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "KRX says it blocked the access route, fixed weaknesses in the system and is notifying the people affected.",
+      "claim_id": "c005"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How the malicious code got in, when it was planted and who planted it.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Whether it is linked to the intrusions at other Korean financial bodies the same weekend.",
+      "question_id": "q004"
+    }
+  ],
+  "figures": [
+    {
+      "value": "138",
+      "label": "People whose details leaked",
+      "detail": "Names and company phone numbers, according to KRX",
+      "claim_id": "c002"
+    },
+    {
+      "value": "Nov 27",
+      "label": "KRX confirms the malicious code",
+      "detail": "2026, approximately",
+      "claim_id": "c004"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What has Korea Exchange said?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is KRX doing about it?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What are regulators doing?",
+      "group": "officials",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it part of a wider wave of attacks?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is Korea Exchange?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ]
+}
