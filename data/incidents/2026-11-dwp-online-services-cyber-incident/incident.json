@@ -28,23 +28,27 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "DWP serves around 20 million claimants and customers across the UK, and some of its online services are offline. It says regular benefit and pension payments are not affected, and it has not said how many people the outage reaches or whether any data was taken.",
-  "who_is_affected": "Users of DWP online services, such as pensions, Universal Credit, PIP and Tell Us Once; NHS Healthy Start applicants; and drivers taxing a vehicle in the disabled tax class with a DWP certificate. DWP says payments are made as normal. Nobody will be sanctioned over missed updates.",
+  "who_is_affected": "Users of DWP online services, such as pensions, Universal Credit, PIP and Tell Us Once; NHS Healthy Start applicants; and drivers using a DWP certificate to tax a vehicle. DWP says payments are made as normal, nobody is sanctioned over missed updates and new claims can be backdated.",
   "known": [
     {
       "text": "DWP says it identified a cyber incident affecting its systems and took some online services offline as a precaution.",
       "claim_id": "c001"
     },
     {
-      "text": "DWP said on Nov 28 that it was a cyber attack, an attempt to gain unauthorised access to its systems.",
+      "text": "DWP said on Nov 28 that it was a cyber attack, an attempt to gain unauthorised access to its systems, and on Nov 29 that its investigation had confirmed it was not accidental.",
       "claim_id": "c026"
     },
     {
-      "text": "Some DWP online services went offline on Nov 27 and were still down on the evening of Nov 28, with no return time given.",
+      "text": "Some DWP online services went offline on Nov 27 and were still down on Nov 29, with no return date given.",
       "claim_id": "c002"
     },
     {
       "text": "DWP is working with the National Cyber Security Centre to investigate.",
       "claim_id": "c004"
+    },
+    {
+      "text": "DWP says it notified the Information Commissioner on Nov 27, because some of the unavailable systems hold personal data.",
+      "claim_id": "c031"
     }
   ],
   "not_known": [
@@ -53,7 +57,7 @@
       "question_id": "q001"
     },
     {
-      "text": "Whether any personal data was accessed or taken. On Nov 27 the government said it did not believe any had been lost or stolen; that is not a finding.",
+      "text": "Whether any personal data was accessed or taken. DWP says it is still investigating this and that at present there is no evidence of customer data loss; that is not a finding.",
       "question_id": "q005"
     },
     {
