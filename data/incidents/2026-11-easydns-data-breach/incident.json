@@ -41,7 +41,7 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Regional",
-  "size_basis": "easyDNS says customer data was exposed, and BleepingComputer reports it notified about 100,000 active users, many of them businesses running their domains and email with it. Its domains, DNS and email kept working, and no customer organisation has said it was affected.",
+  "size_basis": "easyDNS says customer data was exposed, and BleepingComputer reports it notified about 100,000 active users. easyDNS says its domains, DNS and email kept working, and no customer organisation has said it was affected.",
   "who_is_affected": "easyDNS customers. If you use easyMail, change your mailbox password now; if you stored AWS keys with easyDNS for easyRoute53, replace them in your AWS account. Everyone must reset the easyDNS password at next login and should watch for phishing that uses their contact details.",
   "known": [
     {
