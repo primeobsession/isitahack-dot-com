@@ -1,0 +1,141 @@
+{
+  "format_version": 1,
+  "slug": "2026-11-easydns-data-breach",
+  "title": "easyDNS data breach, Nov 2026",
+  "also_called": [
+    "the easyDNS AWS breach",
+    "the easyMail password hash leak"
+  ],
+  "subject": {
+    "name": "easyDNS",
+    "kind": "online-service",
+    "about": "easyDNS is a domain name registrar and DNS provider founded in 1998. Its customers use it to register domain names and run their DNS, and many also use its easyMail email and easyWeb hosting services.",
+    "about_url": "https://easydns.com/about/"
+  },
+  "lead_image": "easydns-notice",
+  "images": [
+    {
+      "id": "easydns-notice",
+      "title": "easyDNS's notice on the November 2026 data breach",
+      "file": "images/easydns-notice.jpg",
+      "alt": "The easyDNS website, with its green and blue logo and menu, showing a blog post titled 'easyDNS Data Breach', dated November 27, 2026, which begins by describing an unauthorised login to the company's AWS account on the morning of November 26.",
+      "caption": "Screenshot of easyDNS's notice, Nov 27, 2026. A phone number and the author line have been removed.",
+      "credit": "easyDNS, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "b30d49b87059faa33d653811d411461d79235413eacd5bc09d64c32f0e8b4af6",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-11-26",
+  "service": {
+    "state": "down",
+    "claim_id": "c010"
+  },
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by easyDNS, Amazon Web Services, BleepingComputer, the National Vulnerability Database, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "easyDNS says customer data was exposed, and BleepingComputer reports it notified about 100,000 active users, many of them businesses running their domains and email with it. Its domains, DNS and email kept working, and no customer organisation has said it was affected.",
+  "who_is_affected": "easyDNS customers. If you use easyMail, change your mailbox password now; if you stored AWS keys with easyDNS for easyRoute53, replace them in your AWS account. Everyone must reset the easyDNS password at next login and should watch for phishing that uses their contact details.",
+  "known": [
+    {
+      "text": "easyDNS says it found an unauthorised login to its AWS account on the morning of Nov 26, 2026, and that customers' AWS keys stored with it were misused.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "easyDNS says customer names, contact details and limited billing data were exposed, and so were easyMail password hashes, which were not salted.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "easyDNS switched off its easyRoute53 service on Nov 26 and had not announced its return by Nov 30.",
+      "claim_id": "c010"
+    },
+    {
+      "text": "easyDNS is forcing all customers to reset their control panel password and promises a fuller post-mortem.",
+      "claim_id": "c011"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who was behind it.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Which organisations use easyDNS and whether any of them was affected.",
+      "question_id": "q005"
+    }
+  ],
+  "figures": [
+    {
+      "value": "About 100,000",
+      "label": "Active users notified",
+      "detail": "As reported by BleepingComputer; easyDNS's notice gives no number",
+      "claim_id": "c006"
+    },
+    {
+      "value": "28,941",
+      "label": "easyMail mailbox password hashes exposed",
+      "detail": "Unsalted SHA256, as reported by BleepingComputer",
+      "claim_id": "c007"
+    },
+    {
+      "value": "Nov 26",
+      "label": "easyDNS finds the break-in",
+      "detail": "2026; the chief executive told BleepingComputer access began Nov 25",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What has easyDNS said?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How many people were affected?",
+      "group": "figures",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How did the attackers get in?",
+      "group": "how",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is everything working?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is easyDNS doing about it?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is easyDNS?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ]
+}
