@@ -1,0 +1,131 @@
+{
+  "format_version": 1,
+  "slug": "2026-11-joyride-app-data-breach",
+  "title": "JoyRide app data breach claim, Nov 2026",
+  "also_called": [
+    "the JoyRide data breach",
+    "the JoyRide PH hack"
+  ],
+  "subject": {
+    "name": "JoyRide",
+    "kind": "online-service",
+    "about": "JoyRide is a Philippine app that calls itself the country's leading homegrown mobility superapp. People use it to book motorcycle taxis, private cars and metered taxis, send parcels and food, and buy bus tickets.",
+    "about_url": "https://joyride.com.ph/"
+  },
+  "lead_image": "joyride-riders",
+  "images": [
+    {
+      "id": "joyride-riders",
+      "title": "JoyRide motorcycle taxi riders in the Philippines",
+      "file": "images/joyride-riders.jpg",
+      "alt": "Riders in blue JoyRide jackets with their motorcycles parked at the kerb of a city street, one sitting astride a black scooter with a blue helmet on its seat.",
+      "caption": "JoyRide motorcycle taxi riders waiting at the kerb in the Philippines, 2023 (cropped). Shown for what the service looks like; the photograph is not part of the incident.",
+      "credit": "FJoseVF, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Motorcycle_taxis_in_the_Philippines_04.jpg",
+      "sha256": "20dad67c8143be9879b0cd28bf298afb509af32b52c2eecd7c74fea7f67f882b",
+      "width": 1680,
+      "height": 840
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-reported",
+  "status": "monitoring",
+  "incident_date": "2026-11-18",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by JoyRide, the Philippine Department of Transportation, the Department of Information and Communications Technology, Lawyers for Commuters Safety and Protection, Deep Web Konek, Daily Tribune, Bilyonaryo News Channel, PhilNews, ManilaShaker, Bombo Radyo, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "JoyRide is a ride-booking app used across the Philippines, and a group claims it took 20.5 million customer profiles and 420,567 driver registrations. JoyRide has not confirmed those figures or said how many people were affected.",
+  "who_is_affected": "People who have used JoyRide as passengers, and drivers and riders who signed up with it, if the group's claim is true. The app is still working. Never share a one-time password, and be wary of texts, calls or messages about the breach.",
+  "known": [
+    {
+      "text": "JoyRide says it was the target of a cybersecurity incident that may have compromised certain data, and is investigating.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "JoyRide says it is working with government authorities and cybersecurity experts, and will notify everyone affected directly once its investigation is complete.",
+      "claim_id": "c006"
+    },
+    {
+      "text": "By Nov 28, 2026, JoyRide had not said how many people were affected or what data, if any, was exposed.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether anyone got into JoyRide's systems, and how.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Whether the 20.5 million customer profiles and 420,567 driver registrations the group claims are genuine and came from JoyRide.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Whether drivers' ID cards, clearances and licences were taken.",
+      "question_id": "q003"
+    }
+  ],
+  "figures": [
+    {
+      "value": "20.5 million",
+      "label": "Customer profiles the group claims",
+      "detail": "Unconfirmed claim; JoyRide has not given a number",
+      "claim_id": "c003"
+    },
+    {
+      "value": "420,567",
+      "label": "Driver records the group claims",
+      "detail": "Unconfirmed claim",
+      "claim_id": "c003"
+    },
+    {
+      "value": "Nov 19",
+      "label": "JoyRide confirms an incident",
+      "detail": "2026; it says data may have been compromised",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What has JoyRide said?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What does the hacking group claim?",
+      "group": "claim",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is JoyRide doing about it?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What have officials and commuter groups said?",
+      "group": "officials",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is JoyRide?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ]
+}
