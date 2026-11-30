@@ -26,7 +26,7 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "South Korea's national postal service. At least 113,855 people's names, addresses and phone numbers were viewed in one day's records alone; seven more days are still being analysed, so the total is not known.",
+  "size_basis": "South Korea's national postal service. Korea Post says the names, addresses and phone numbers of about 730,000 registered-mail recipients were viewed over eight days, Nov 17 to 24, 2026.",
   "who_is_affected": "People and companies in South Korea who had registered mail in delivery between Nov 17 and 24. SBS reports Korea Post began telling those affected by text message and mail on Nov 28. Be wary of texts or calls claiming to be the post office, asking you to change an address or pay a delivery fee.",
   "known": [
     {
@@ -38,8 +38,8 @@
       "claim_id": "c002"
     },
     {
-      "text": "At least 113,855 people are affected in one day's records alone.",
-      "claim_id": "c003"
+      "text": "Korea Post says about 730,000 were affected across the eight days of records.",
+      "claim_id": "c014"
     },
     {
       "text": "The service is suspended and overseas access to the mobile site is blocked.",
@@ -47,10 +47,6 @@
     }
   ],
   "not_known": [
-    {
-      "text": "How many people are affected in total. Korea Post was expected to give the eight-day total on Nov 30, 2026; none had been published by that evening in Korea.",
-      "question_id": "q003"
-    },
     {
       "text": "Whether mail contents or financial information were taken.",
       "question_id": "q002"
@@ -66,10 +62,10 @@
   ],
   "figures": [
     {
-      "value": "113,855",
-      "label": "People affected in one day's records",
-      "detail": "Seven more days still being analysed",
-      "claim_id": "c003"
+      "value": "About 730,000",
+      "label": "Affected, by Korea Post's count",
+      "detail": "Registered mail in delivery, Nov 17 to 24",
+      "claim_id": "c014"
     },
     {
       "value": "Nov 17-24",
