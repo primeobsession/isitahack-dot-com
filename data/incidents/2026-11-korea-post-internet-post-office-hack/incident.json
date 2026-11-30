@@ -26,16 +26,16 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "South Korea's national postal service. Korea Post says the names, addresses and phone numbers of about 730,000 registered-mail recipients were viewed over eight days, Nov 17 to 24, 2026.",
-  "who_is_affected": "People and companies in South Korea who had registered mail in delivery between Nov 17 and 24. SBS reports Korea Post began telling those affected by text message and mail on Nov 28. Be wary of texts or calls claiming to be the post office, asking you to change an address or pay a delivery fee.",
+  "size_basis": "South Korea's national postal service. Korea Post says the names, addresses and phone numbers of senders and recipients of registered mail, about 730,000 in all, were viewed over eight days, Nov 17 to 24, 2026.",
+  "who_is_affected": "People and firms in South Korea who sent or received registered mail in delivery from Nov 17 to 24, 2026. SBS reports Korea Post began telling those affected by text and mail on Nov 28. Be wary of texts or calls claiming to be the post office that ask you to change an address or pay a delivery fee.",
   "known": [
     {
       "text": "Korea Post says hackers using overseas IP addresses got into a mobile Internet Post Office service.",
       "claim_id": "c001"
     },
     {
-      "text": "Names, addresses and phone numbers of registered-mail recipients for Nov 17 to 24 were viewed.",
-      "claim_id": "c002"
+      "text": "Names, addresses and phone numbers of the senders and recipients of registered mail in delivery from Nov 17 to 24 were viewed.",
+      "claim_id": "c016"
     },
     {
       "text": "Korea Post says about 730,000 were affected across the eight days of records.",
@@ -48,7 +48,7 @@
   ],
   "not_known": [
     {
-      "text": "Whether mail contents or financial information were taken.",
+      "text": "Whether anything about the mail itself was reached. Korea Post says no financial information was; nobody outside it has checked.",
       "question_id": "q002"
     },
     {
