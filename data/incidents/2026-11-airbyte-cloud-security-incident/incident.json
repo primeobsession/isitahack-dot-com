@@ -27,7 +27,7 @@
   "verdict_approved_at": null,
   "size": "Regional",
   "size_basis": "Airbyte Cloud moves data between many companies' apps and databases, and every customer lost service for days. Airbyte says fewer than 1% of customers were directly affected. Salesforce also cut access. The full count is unknown.",
-  "who_is_affected": "Companies that use Airbyte Cloud: on Nov 25 Airbyte said the Salesforce, HubSpot, Zendesk and other API connectors were still down pending partners' reviews, and new Shopify connectors would fail. Self-managed users who pulled certain images on Nov 25 should rotate credentials, it says.",
+  "who_is_affected": "Companies that use Airbyte Cloud: on Nov 29 Airbyte said 11 connectors, including Salesforce, HubSpot, Zendesk and new Shopify connectors, were still down pending partners' reviews. Self-managed users who pulled certain images on Nov 25 should rotate credentials, it says.",
   "known": [
     {
       "text": "Airbyte says a security incident gave an attacker access to its systems; it blocked them and took Cloud offline on Nov 17.",
@@ -46,7 +46,7 @@
       "claim_id": "c004"
     },
     {
-      "text": "As of 9:12 PM ET Nov 25, the API connectors were still down while the partner platforms finish their own reviews.",
+      "text": "As of Nov 29, 2026, 11 API connectors were still down while the partner platforms finish their own reviews.",
       "claim_id": "c008"
     },
     {
@@ -68,7 +68,7 @@
       "text": "Whether Salesforce or other platforms' customer data was reached through Airbyte."
     },
     {
-      "text": "When the remaining 16 API connectors, Builder and MCP will return; Airbyte says each connector waits on its provider's approval."
+      "text": "When the remaining 11 API connectors, Builder and MCP will return; Airbyte says each connector waits on its provider's approval."
     },
     {
       "text": "Whether the tampered images Airbyte found on Docker Hub on Nov 25 are linked to the Nov 17 attack on Airbyte Cloud, and who tampered with them."
@@ -82,9 +82,9 @@
       "claim_id": "c004"
     },
     {
-      "value": "16",
+      "value": "11",
       "label": "API connectors still down",
-      "detail": "Last listed Nov 23; still down Nov 25, per Airbyte",
+      "detail": "As of Nov 29, per Airbyte; 16 on Nov 23",
       "claim_id": "c008"
     },
     {
