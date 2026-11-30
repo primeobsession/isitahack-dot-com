@@ -1,0 +1,131 @@
+{
+  "format_version": 1,
+  "slug": "2026-11-bazaarvoice-dm-customer-data-breach",
+  "title": "Bazaarvoice breach exposing dm customer data, Nov 2026",
+  "also_called": [
+    "the dm data leak",
+    "the dm Datenleck"
+  ],
+  "subject": {
+    "name": "Bazaarvoice",
+    "kind": "online-service",
+    "about": "Bazaarvoice is a company based in Austin, Texas, that runs ratings, reviews and other content written by shoppers on the websites of brands and retailers. It says its network covers more than 12,000 brand and retail websites.",
+    "about_url": "https://www.bazaarvoice.com/company/"
+  },
+  "lead_image": "dm-wustermark",
+  "images": [
+    {
+      "id": "dm-wustermark",
+      "title": "dm-drogerie markt's distribution centre at Wustermark, Germany",
+      "file": "images/dm-wustermark.jpg",
+      "alt": "A large warehouse with a tall section painted in horizontal stripes from blue to red to orange, and a long low orange building beside it, under a grey winter sky with snow on the ground.",
+      "caption": "dm-drogerie markt's distribution centre at Wustermark, near Berlin, in January 2024, cropped. The breach was at dm's reviews provider Bazaarvoice, not at this building.",
+      "credit": "Hans G. Oberlack, CC BY-SA 4.0, via Wikimedia Commons (cropped)",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Logistik-Zentrum_dm-drogerie_markt_Wustermark_2024_NNW.jpg",
+      "sha256": "4f7df1ba4cee17b3f76abad2f16be0802415e9ef1a4214a5a748a6d8b61fd3a4",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-11-29",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Bazaarvoice, dm-drogerie markt, Berliner Kurier, Sephora, Academy Sports + Outdoors, River Island, Kiehl's, Lancôme, Castrol, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "dm runs 4,240 drugstores in 14 European countries and says online customers in several of them are affected; it has not said how many. Bazaarvoice serves thousands of brands and retailers, but how far the breach reaches beyond dm is not known.",
+  "who_is_affected": "People who ordered online from dm in Germany, Austria and other dm countries; dm is emailing those affected. Expect fake emails that look like dm's: dm never asks for passwords or payment details by email. Other retailers that use Bazaarvoice have not said whether they were affected.",
+  "known": [
+    {
+      "text": "dm says its product reviews provider Bazaarvoice was hit by a cyberattack, and data including dm customers' details was accessed.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The access lasted from Oct 15 to Oct 22, 2026, dm says.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "First names, email addresses, order numbers and order values were accessed, with surnames too in Austria.",
+      "claim_id": "c003"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many dm customers are affected, and in which countries.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Which other retailers and brands were affected. Bazaarvoice has published no statement that could be found.",
+      "question_id": "q004"
+    },
+    {
+      "text": "How the attackers got in, and who they were.",
+      "question_id": "q006"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Oct 15-22",
+      "label": "When the data was accessed",
+      "detail": "2026, dm says",
+      "claim_id": "c002"
+    },
+    {
+      "value": "4",
+      "label": "Kinds of data accessed",
+      "detail": "First name, email, order number, order value",
+      "claim_id": "c003"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What has dm said happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who is affected?",
+      "group": "who",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What are dm and Bazaarvoice doing about it?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who uses Bazaarvoice, and were they affected?",
+      "group": "users",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What are Bazaarvoice and dm?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ]
+}
