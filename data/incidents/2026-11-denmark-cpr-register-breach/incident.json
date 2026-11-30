@@ -17,7 +17,7 @@
   "answer_group": "hack-stated",
   "status": "monitoring",
   "incident_date": "2026-11-23",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Danish government, the CPR administration, any news outlet, company, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Danish government, the CPR administration, the Danish police, any news outlet, company, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
@@ -36,6 +36,10 @@
     {
       "text": "The police are investigating both the October and November incidents.",
       "claim_id": "c005"
+    },
+    {
+      "text": "Police say they charged an 18-year-old man on Nov 24, 2026, with unlawfully getting access to the 11,000 CPR numbers; he has not been named.",
+      "claim_id": "c015"
     }
   ],
   "not_known": [
@@ -44,7 +48,7 @@
       "question_id": "q002"
     },
     {
-      "text": "Who was behind it.",
+      "text": "Whether the man charged is behind it, how he got access, and whether anyone else was involved.",
       "question_id": "q003"
     },
     {
