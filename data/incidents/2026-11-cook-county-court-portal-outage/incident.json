@@ -50,8 +50,12 @@
       "claim_id": "c001"
     },
     {
-      "text": "On the morning of Nov 30, 2026, the clerk's website still said the CCC Portal and Enterprise Justice (Odyssey) were unavailable.",
+      "text": "At about noon on Nov 30, 2026, the clerk's website still said the CCC Portal and Enterprise Justice (Odyssey) were unavailable.",
       "claim_id": "c002"
+    },
+    {
+      "text": "The court's Chief Judge says every Cook County courthouse is open in the week of Nov 30, 2026, with delays expected while court users and staff work on paper.",
+      "claim_id": "c010"
     },
     {
       "text": "The clerk's office says it will run on paper from Monday, Nov 30, 2026, while the portal is down: filings can be made in person at any Cook County courthouse, and hearings go ahead as planned.",
@@ -86,7 +90,7 @@
     {
       "value": "Down",
       "label": "Portal state, Nov 30",
-      "detail": "The clerk's website notice, early on Nov 30",
+      "detail": "The clerk's website notice, about noon Chicago time on Nov 30",
       "claim_id": "c002"
     },
     {
