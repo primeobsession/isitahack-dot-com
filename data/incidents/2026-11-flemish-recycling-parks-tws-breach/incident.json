@@ -1,0 +1,139 @@
+{
+  "format_version": 1,
+  "slug": "2026-11-flemish-recycling-parks-tws-breach",
+  "title": "Flemish recycling parks data theft via Total Waste Solutions, Nov 2026",
+  "also_called": [
+    "the recycling park data leak",
+    "the Total Waste Solutions data breach",
+    "the containerpark hack"
+  ],
+  "subject": {
+    "name": "a recycling park",
+    "kind": "government",
+    "about": "A recycling park (recyclagepark or containerpark) is a site where residents bring their sorted household and bulky waste for recycling. In Belgium every municipality has one.",
+    "about_url": "https://nl.wikipedia.org/wiki/Milieupark"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "lead_image": "intradura-notice",
+  "images": [
+    {
+      "id": "intradura-notice",
+      "title": "Intradura's notice about the data leak at its recycling-park software supplier",
+      "file": "images/intradura-notice.jpg",
+      "alt": "The top of a web page of the waste association Intradura, headed 'Onderzoek naar datalek bij leverancier van recyclageparken', with an update dated 30 November 17.00 saying it received the Centre for Cybersecurity Belgium's report and assumes data shared with TWS was probably stolen.",
+      "caption": "Screenshot of Intradura's notice, updated Nov 30, 2026.",
+      "credit": "Intradura, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s002",
+      "sha256": "3b68d4dd293c4ca98382543e3995808563ce80b27709fafee67e532171eaf8db",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "status": "monitoring",
+  "incident_date": "2026-11-25",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Total Waste Solutions, the Centre for Cybersecurity Belgium, Digitaal Vlaanderen, Intradura, the City of Halle, the Municipality of Dilbeek, the Municipality of Kuurne, the Association of Flemish Cities and Municipalities (VVSG), Secutec, SOCRadar, VRT, Persinfo, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "The Centre for Cybersecurity Belgium lists 142 municipalities in all five Flemish provinces whose residents' data was stolen. The security firms that found the theft say more than 1 million people; no official count has been given.",
+  "who_is_affected": "People who have used a recycling park in one of the listed Flemish municipalities, older records included. Officials ask them to watch for scam messages that use their real details and never to give ID numbers or bank codes by email or text. The parks stayed open.",
+  "known": [
+    {
+      "text": "A server of Total Waste Solutions, a company that stores visitor data for recycling parks in Flanders, was hacked.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Personal data of residents of Flemish municipalities was stolen, according to Belgium's national cybersecurity centre.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "The centre's list of Nov 30 names 142 municipalities in all five Flemish provinces.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "The waste association Intradura assumes, as a precaution, that all data it shared with the supplier was probably stolen.",
+      "claim_id": "c010"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many people's data was taken; only the security firms have given a number.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Exactly which data was taken from whom.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Who broke in, how, and whether an AI tool was used, beyond the security firms' and the hacker's own accounts.",
+      "question_id": "q005"
+    },
+    {
+      "text": "What Total Waste Solutions says happened; no statement from it could be found."
+    }
+  ],
+  "figures": [
+    {
+      "value": "142",
+      "label": "Municipalities on the official list",
+      "detail": "Centre for Cybersecurity Belgium, Nov 30, 3 PM; work in progress",
+      "claim_id": "c003"
+    },
+    {
+      "value": "Over 1 million",
+      "label": "People affected, per security firms",
+      "detail": "Not confirmed by any official body",
+      "claim_id": "c005"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was it a hack?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Which municipalities, and how many people?",
+      "group": "scope",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who did it, and how?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who uses Total Waste Solutions, and were they affected?",
+      "group": "users",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What should residents do?",
+      "group": "advice",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the recycling park data theft"
+    }
+  ]
+}
