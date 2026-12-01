@@ -1,0 +1,5 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-12-01T17:30:00+01:00,,,approximate,"Reports of problems with Vodafone's mobile network start rising sharply on Downdetector, outlets report",c006,Czech time.
+t002,2026-12-01,,Late afternoon Czech time,approximate,"Vodafone posts a notice on its outage page that mobile services may not be working, without a cause",c002,
+t003,2026-12-01T19:00:00+01:00,,After 7 PM Czech time,approximate,"Vodafone tells reporters the technical problem is fixed and services are fully restored",c005,
+t004,2026-12-01T20:00:00+01:00,,,approximate,"Vodafone's outage notice comes down and reports of problems fall away, outlets report",c005,Czech time.
