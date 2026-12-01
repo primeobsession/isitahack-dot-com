@@ -56,6 +56,10 @@
     {
       "text": "Jagex took login servers offline and reset all authentication tokens; it says logins are back.",
       "claim_id": "c005"
+    },
+    {
+      "text": "Jagex says players' email addresses were exposed.",
+      "claim_id": "c010"
     }
   ],
   "not_known": [
@@ -88,8 +92,14 @@
     {
       "value": "Not given",
       "label": "Accounts affected",
-      "detail": "As of Nov 29",
+      "detail": "As of Dec 1",
       "claim_id": "c008"
+    },
+    {
+      "value": "About 16 hours",
+      "label": "Logins offline",
+      "detail": "Jagex's own figure; patchy for hours after",
+      "claim_id": "c009"
     }
   ],
   "sections": [
