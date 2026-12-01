@@ -1,0 +1,4 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-11-30,,Early on Monday Nov 30,approximate,RSA identifies an attempted cyberattack on its Member Online Services portal; thousands of members get account lockout notices,c001,RSA has said only that it was early Monday morning; the hour is not stated.
+t002,2026-11-30T09:59:04-06:00,,By 9:59 AM Central,stated,"An RSA spokesperson tells WSFA the member website has been taken down temporarily, and RSA posts a security notice",c002,Time is WSFA's publication time.
+t003,2026-11-30T16:15:00-06:00,,4:15 PM Central,stated,"RSA says its security controls worked as designed, member information does not appear compromised and the portal is still unavailable",c004,Time is Yellowhammer News's update stamp; the time zone is taken to be Central.

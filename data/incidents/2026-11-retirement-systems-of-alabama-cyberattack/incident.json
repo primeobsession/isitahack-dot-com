@@ -1,0 +1,109 @@
+{
+  "format_version": 1,
+  "slug": "2026-11-retirement-systems-of-alabama-cyberattack",
+  "title": "Retirement Systems of Alabama attempted cyberattack, Nov 30, 2026",
+  "also_called": [
+    "the RSA cyberattack",
+    "the RSA member portal outage"
+  ],
+  "subject": {
+    "name": "RSA",
+    "kind": "finance",
+    "about": "The Retirement Systems of Alabama (RSA) is the state's public pension administrator, based in Montgomery. It runs the retirement funds for Alabama's public school employees, state and local government employees and judges.",
+    "about_url": "https://en.wikipedia.org/wiki/Retirement_Systems_of_Alabama"
+  },
+  "incident_type": "attack",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c002"
+  },
+  "lead_image": "rsa-building-montgomery",
+  "images": [
+    {
+      "id": "rsa-building-montgomery",
+      "title": "Retirement Systems of Alabama building, Montgomery",
+      "file": "images/rsa-building-montgomery.jpg",
+      "alt": "A tall white and dark-glass office building with columns of windows, a lawn and wide steps in front, under a grey sky.",
+      "caption": "The Retirement Systems of Alabama building in Montgomery, photographed in December 2018. Shown to identify the organisation.",
+      "credit": "Michael Barera, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Montgomery_December_2018_70_(Retirement_Systems_of_Alabama).jpg",
+      "sha256": "071de00142eae7d0055a5d0d7ec8f6cc89e0fb142a24da86754154774fd5a0ac",
+      "width": 1920,
+      "height": 1280
+    }
+  ],
+  "status": "monitoring",
+  "incident_date": "2026-11-30",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Retirement Systems of Alabama, the State of Alabama, any news outlet, company, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "One statewide pension system, whose members are public school, state and local government employees and judges across Alabama. Thousands of members were locked out of the online portal; RSA has not said how many in all.",
+  "who_is_affected": "Members and retirees of the Retirement Systems of Alabama who use its Member Online Services portal, which is offline. RSA says benefit payments are not affected and members need not do anything now; it asks them not to answer emails or texts asking them to reset a password or click a link.",
+  "known": [
+    {
+      "text": "RSA says it identified an attempted cyberattack on its member portal early on Monday Nov 30, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "An unusually high number of failed logins locked thousands of members out of their accounts.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "RSA took its Member Online Services portal offline and has given no date for its return.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Calls from locked-out members temporarily disrupted RSA's phone lines.",
+      "claim_id": "c006"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether anyone got into members' accounts or information. RSA says it appears not; nobody outside RSA has said so.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Who was behind the attempted attack.",
+      "question_id": "q006"
+    },
+    {
+      "text": "When the member portal will be back.",
+      "question_id": "q004"
+    },
+    {
+      "text": "How many members were locked out in all."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Offline",
+      "label": "RSA Member Online Services portal",
+      "detail": "RSA's statement, afternoon of Nov 30",
+      "claim_id": "c002"
+    },
+    {
+      "value": "Thousands",
+      "label": "Members sent lockout notices",
+      "detail": "RSA has not given an exact count",
+      "claim_id": "c003"
+    },
+    {
+      "value": "164,000+",
+      "label": "RSA retirees",
+      "detail": "RSA's 2023 annual report, as cited by Yellowhammer News",
+      "claim_id": "c009"
+    }
+  ],
+  "sections": [
+    { "type": "claims", "title": "What has RSA said happened?", "group": "cause", "open": true },
+    { "type": "questions", "title": "Questions people are asking", "open": true },
+    { "type": "claims", "title": "Is the RSA portal back?", "group": "service", "open": true },
+    { "type": "claims", "title": "What does it mean for members?", "group": "impact", "open": true },
+    { "type": "claims", "title": "About the Retirement Systems of Alabama", "group": "about", "open": true },
+    { "type": "timeline", "title": "Timeline of the RSA attempted cyberattack" }
+  ]
+}
