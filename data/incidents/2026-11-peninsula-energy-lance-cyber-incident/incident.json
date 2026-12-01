@@ -26,19 +26,23 @@
   },
   "size": "Local",
   "size_basis": "One uranium recovery operation in northeast Wyoming, shut down while the company checks its control systems. Peninsula says its corporate systems were not affected, and nothing public shows any effect beyond the site and the company's shares.",
-  "who_is_affected": "The Lance uranium operation in Crook County, Wyoming, which has stopped working, and Peninsula Energy's shareholders, whose shares cannot be traded until Nov 30 at the latest. The company has not said whether anyone's data was affected. Nothing it has said affects the public directly.",
+  "who_is_affected": "The Lance uranium operation in Crook County, Wyoming, which stopped on Nov 20 and which Peninsula expects to restart in early December, and Peninsula Energy's shareholders, whose shares were suspended from Nov 25 to Nov 30. Nothing the company has said affects the public directly.",
   "known": [
     {
       "text": "Peninsula Energy says a cybersecurity incident hit the plant and wellfield control systems at its Lance uranium project on Nov 20.",
       "claim_id": "c001"
     },
     {
-      "text": "Operations at Lance are suspended until the company's recovery and safety checks are finished. No restart date has been given.",
+      "text": "Operations at Lance stopped on Nov 20. On Nov 30 Peninsula said it had restored the affected control software from backups and was preparing a staged restart.",
       "claim_id": "c003"
     },
     {
       "text": "Peninsula says it has told the relevant US authorities and hired outside cyber security, forensic and legal advisers.",
       "claim_id": "c006"
+    },
+    {
+      "text": "Peninsula says it reported the incident to US federal law enforcement.",
+      "claim_id": "c016"
     }
   ],
   "not_known": [
@@ -47,11 +51,11 @@
       "question_id": "q002"
     },
     {
-      "text": "Whether any data was taken. The company is still checking.",
+      "text": "Whether any data was taken. Peninsula says it has found no evidence of it so far; its investigation is still going on.",
       "question_id": "q003"
     },
     {
-      "text": "When the Lance operation will restart.",
+      "text": "Whether the restart goes to plan: Peninsula expects extraction to restart within three to five days of Nov 30 and full operations in four to six weeks.",
       "question_id": "q004"
     }
   ],
@@ -65,14 +69,14 @@
     {
       "value": "Suspended",
       "label": "Operations at Lance",
-      "detail": "No restart date yet",
-      "claim_id": "c003"
+      "detail": "Restart expected within 3-5 days of Nov 30",
+      "claim_id": "c013"
     },
     {
       "value": "Nov 30",
-      "label": "Shares suspended until, at the latest",
-      "detail": "Or until a restart is announced",
-      "claim_id": "c009"
+      "label": "Share trading resumed",
+      "detail": "After a suspension from Nov 25",
+      "claim_id": "c017"
     }
   ],
   "lead_image": "willow-creek-isr-site",
