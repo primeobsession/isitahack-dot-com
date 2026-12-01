@@ -279,6 +279,8 @@
 - [Pacific Blue Cross cyber incident and outage, Nov 2026 (HTML)](https://isitahack.com/incidents/2026-11-pacific-blue-cross-cyber-incident.html): the same report as a web page.
 - [Retirement Systems of Alabama attempted cyberattack, Nov 30, 2026](https://isitahack.com/incidents/2026-11-retirement-systems-of-alabama-cyberattack.md): the report as Markdown (still monitored). Built from its data folder.
 - [Retirement Systems of Alabama attempted cyberattack, Nov 30, 2026 (HTML)](https://isitahack.com/incidents/2026-11-retirement-systems-of-alabama-cyberattack.html): the same report as a web page.
+- [Chunghwa Telecom data breach, Nov 30, 2026](https://isitahack.com/incidents/2026-11-chunghwa-telecom-data-breach.md): the report as Markdown (still monitored). Built from its data folder.
+- [Chunghwa Telecom data breach, Nov 30, 2026 (HTML)](https://isitahack.com/incidents/2026-11-chunghwa-telecom-data-breach.html): the same report as a web page.
 
 ## Data (typed incident format: UTF-8, RFC 4180 CSV with a header row; see Format below)
 - [data/incidents/2026-11-microsoft-365-outage/](https://isitahack.com/data/incidents/2026-11-microsoft-365-outage/): the folder the Microsoft 365 report is built from: incident.json, claims.csv, sources.csv, timeline.csv, questions.csv, update_log.csv and notes/.
@@ -423,6 +425,7 @@
 - [data/incidents/2026-11-korea-post-internet-post-office-hack/](https://isitahack.com/data/incidents/2026-11-korea-post-internet-post-office-hack/): the folder the Korea Post Internet Post Office hack, Nov 2026 report is built from.
 - [data/incidents/2026-11-pacific-blue-cross-cyber-incident/](https://isitahack.com/data/incidents/2026-11-pacific-blue-cross-cyber-incident/): the folder the Pacific Blue Cross cyber incident and outage, Nov 2026 report is built from.
 - [data/incidents/2026-11-retirement-systems-of-alabama-cyberattack/](https://isitahack.com/data/incidents/2026-11-retirement-systems-of-alabama-cyberattack/): the folder the Retirement Systems of Alabama attempted cyberattack, Nov 30, 2026 report is built from.
+- [data/incidents/2026-11-chunghwa-telecom-data-breach/](https://isitahack.com/data/incidents/2026-11-chunghwa-telecom-data-breach/): the folder the Chunghwa Telecom data breach, Nov 30, 2026 report is built from.
 
 ## For search engines
 - [sitemap.xml](https://isitahack.com/sitemap.xml): every page, with each incident's last update.
