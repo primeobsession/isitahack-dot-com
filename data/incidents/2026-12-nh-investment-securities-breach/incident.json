@@ -1,0 +1,119 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-nh-investment-securities-breach",
+  "title": "NH Investment & Securities data breach, Dec 2026",
+  "also_called": [
+    "the NH Investment & Securities hack",
+    "the NH I&S data leak"
+  ],
+  "subject": {
+    "name": "NH Investment",
+    "kind": "finance",
+    "about": "NH Investment & Securities is one of South Korea's largest securities firms and part of NongHyup Financial Group. It offers share dealing, wealth management and investment banking through branches across Korea and subsidiaries abroad.",
+    "about_url": "https://en.wikipedia.org/wiki/NH_Investment_%26_Securities"
+  },
+  "lead_image": "yeouido-skyline",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-11-28",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by NH Investment & Securities, NongHyup Financial Group, Yonhap, DigitalToday, Insight Korea, any Korean government agency, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Local",
+  "size_basis": "One company. NH says data on 5,102 people leaked, 5,042 of them its own or its contractors' staff and about 60 customers. It says customers' financial systems were not breached; nobody outside the company has said so.",
+  "who_is_affected": "About 60 NH Investment & Securities customers, whose names and internal customer numbers NH says leaked; the company says it is contacting each of them. Its staff and contractor staff. Korean regulators advise checking for a leak only through the firm's official website, app or main customer number.",
+  "known": [
+    {
+      "text": "NH Investment & Securities says abnormal outside access leaked data on 5,102 people: 5,042 employees and contractor staff, and about 60 customers.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "NH says the leaked items were staff names, employee numbers and departments, and customers' names and internal customer numbers.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "NH says it blocked the access, reported it to the regulators and is contacting the customers affected.",
+      "claim_id": "c005"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who was behind it and how they got in.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Whether resident registration numbers, account numbers and contact details were really untouched: that rests on NH's word alone.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Whether AI tools were used, and whether it is linked to the other recent breaches at Korean financial firms.",
+      "question_id": "q004"
+    }
+  ],
+  "figures": [
+    {
+      "value": "5,102",
+      "label": "People whose data NH says leaked",
+      "detail": "5,042 staff and contractor staff, about 60 customers",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Nov 28-30",
+      "label": "When the outside access happened",
+      "detail": "Two rounds, Korean dates, as reported citing the industry",
+      "claim_id": "c004"
+    }
+  ],
+  "images": [
+    {
+      "id": "yeouido-skyline",
+      "title": "Yeouido, Seoul's financial district, from the Han River",
+      "file": "images/yeouido.jpg",
+      "alt": "Office towers on Yeouido island in Seoul, two of them still under construction with cranes on top, seen across the Han River with a bridge and moored boats in front.",
+      "caption": "Yeouido, the island in Seoul where many Korean securities firms have their offices, photographed in 2019. Shown to illustrate the setting; nothing pictured is known to be part of this breach.",
+      "credit": "Ox1997cow, CC BY 3.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Yeouido_Skyscrapers_2019.jpg",
+      "sha256": "a0cb0ee9b4e19bad8ca46dc4c7e6dd68f4d97cf0f5399c76bed6ef661921ab25",
+      "width": 1920,
+      "height": 933
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened at NH Investment & Securities?",
+      "group": "breach",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has NH done since?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it part of a wider wave?",
+      "group": "related",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the NH Investment & Securities breach"
+    }
+  ]
+}
