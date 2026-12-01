@@ -22,7 +22,7 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Nation-level potential",
-  "size_basis": "Potential only: it would be nation-level if the worst case were true, since Cloud One hosts Air Force personnel, pay and logistics systems. The known impact is reported disruption to parts of it; what was reached or taken is not known.",
+  "size_basis": "Potential only: it would be nation-level if the worst case were true, since Cloud One hosts Air Force personnel, pay and logistics systems. Known: reported disruption to parts of it; a source told the AP no mission-critical or classified system was hit. What was reached or taken is not known.",
   "who_is_affected": "Air Force and Space Force units and staff whose applications run on Cloud One, where some updates and administrator access have reportedly been held back. Nobody has said personal data was taken, and members of the public need do nothing.",
   "known": [
     {
@@ -60,9 +60,9 @@
       "claim_id": "c001"
     },
     {
-      "value": "3",
+      "value": "4",
       "label": "Outlets with own sources",
-      "detail": "Reuters, NBC News, Federal News Network",
+      "detail": "Reuters, NBC News, Federal News Network, AP",
       "claim_id": "c001"
     },
     {
