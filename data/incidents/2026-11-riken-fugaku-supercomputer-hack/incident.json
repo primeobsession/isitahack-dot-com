@@ -4,7 +4,9 @@
   "title": "RIKEN Fugaku supercomputer break-in, Nov 2026",
   "subject": {
     "name": "Fugaku",
-    "kind": "government"
+    "kind": "government",
+    "about": "Fugaku is a Japanese supercomputer developed by the RIKEN Center for Computational Science, part of the national research institute RIKEN. It succeeded the K computer, which research institutes, universities and industry used for simulations, and went into full operation in March 2021.",
+    "about_url": "https://www.r-ccs.riken.jp/en/about/mission/"
   },
   "incident_type": "attack",
   "answer_group": "hack-stated",
@@ -44,7 +46,7 @@
       "claim_id": "c014"
     },
     {
-      "text": "Fugaku was suspended on Nov 14; RIKEN had given no restart date by Nov 27.",
+      "text": "Fugaku was suspended on Nov 14; RIKEN had given no restart date by Dec 1.",
       "claim_id": "c011"
     },
     {
