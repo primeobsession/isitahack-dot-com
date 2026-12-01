@@ -1,0 +1,5 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-11-28T14:00:00+09:00,,About 2 PM Japan time,approximate,"The check-in system fails for some airlines in Narita's Terminals 1 and 2, mainly on international routes; counters switch to manual check-in",c001,Time is the airport company's as reported by TBS.
+t002,2026-11-28T17:45:00+09:00,,By 5:45 PM,stated,"Japan Airlines says several airlines using the same system are affected, and that the supplier says the fault is already fixed",c003,Time is ANN's publication time.
+t003,2026-11-28T18:30:00+09:00,,About 6:30 PM,approximate,The check-in system is working again,c004,
+t004,2026-11-28T19:44:00+09:00,,7:44 PM,stated,"TBS reports that the cause is still under investigation and no signs of a cyberattack have been confirmed so far",c006,Time is TBS's publication time.
