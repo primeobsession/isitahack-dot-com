@@ -1,0 +1,118 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-vodafone-czech-mobile-outage",
+  "title": "Vodafone mobile network outage in Czechia, Dec 1, 2026",
+  "also_called": [
+    "the Vodafone outage",
+    "the Vodafone Czech Republic outage"
+  ],
+  "subject": {
+    "name": "Vodafone CZ",
+    "kind": "telecom",
+    "about": "Vodafone Czech Republic is one of the Czech Republic's mobile phone networks and part of the international Vodafone group. It provides mobile service, internet connections and digital TV, and says it has more than 5 million customers.",
+    "about_url": "https://www.vodafone.cz/o-vodafonu/"
+  },
+  "lead_image": "vodafone-centrum-vinice",
+  "incident_type": "outage",
+  "answer_group": "no-sign-of-hack",
+  "service": {
+    "state": "back",
+    "claim_id": "c005"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-01",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Vodafone Czech Republic, the Vodafone group, Downdetector, Vypadky24, any news outlet, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "One of the Czech Republic's national mobile networks, which says it has more than 5 million customers: customers across the country lost calls, texts and mobile data on the evening of Dec 1. Vodafone has not said how many were affected.",
+  "who_is_affected": "Vodafone mobile customers across the Czech Republic, who could not call, text or use mobile data on the evening of Dec 1, from about 5:30 PM Czech time. Service is back; anyone still without signal is advised to restart their phone. Nothing published says customers' accounts or data were affected.",
+  "known": [
+    {
+      "text": "Vodafone customers across Czechia lost calls, texts and mobile data on the evening of Dec 1, and many phones offered only emergency calls. Vodafone confirmed the problems.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Vodafone said after 7 PM that services were fully restored, and its outage notice came down around 8 PM Czech time.",
+      "claim_id": "c005"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What the technical problem was. Vodafone has not said.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Whether the cause was as Vodafone says: that it was a technical problem and not an attack rests on the company's word alone.",
+      "question_id": "q001"
+    },
+    {
+      "text": "How many customers lost service. Vodafone has not said."
+    }
+  ],
+  "figures": [
+    {
+      "value": "3,194",
+      "label": "Peak problem reports on Downdetector",
+      "detail": "User reports, not a count of customers; rising from about 5:30 PM",
+      "claim_id": "c006"
+    },
+    {
+      "value": "About 8 PM",
+      "label": "When Vodafone's outage notice came down",
+      "detail": "Czech time, Dec 1; Vodafone says the outage itself lasted under half an hour",
+      "claim_id": "c005"
+    }
+  ],
+  "images": [
+    {
+      "id": "vodafone-centrum-vinice",
+      "title": "The Vodafone Centrum Vinice towers in Prague",
+      "file": "images/vodafone-centrum-vinice.jpg",
+      "alt": "Two tall red and grey tower blocks of the Vodafone Centrum Vinice complex in Prague-Strašnice, seen between trees under a pale sky.",
+      "caption": "The towers of the Vodafone Centrum Vinice complex in Prague-Strašnice, photographed in 2011. Shown to illustrate Vodafone in the Czech Republic; the building is not known to be part of this outage.",
+      "credit": "ŠJů, CC BY-SA 3.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Vodafone_Centrum_Vinice,_od_severu.jpg",
+      "sha256": "d066463660ce5184cf2e067173f674e2a7fff3bea004b37bb6188ed17b5392fc",
+      "width": 1280,
+      "height": 960
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What caused the Vodafone outage?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What went down?",
+      "group": "outage",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is Vodafone back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How many people were affected, and for how long?",
+      "group": "impact",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Vodafone outage"
+    }
+  ]
+}
