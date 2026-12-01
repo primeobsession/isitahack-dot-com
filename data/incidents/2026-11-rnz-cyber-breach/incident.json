@@ -22,8 +22,8 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "RNZ is New Zealand's national public broadcaster. What is known is that its staff lost access to wi-fi, editorial systems and the VPN on Nov 25; nothing published says listeners' data was affected or broadcasts stopped.",
-  "who_is_affected": "RNZ staff, who lost access to internal systems on Nov 25. RNZ has not said that listeners or other outside people are affected or need to do anything. Separately, readers of the Otago Daily Times, Greymouth Star and Hokitika Guardian saw their papers disrupted by an attack on Allied Media.",
+  "size_basis": "RNZ is New Zealand's national public broadcaster. What is known is that its staff lost access to wi-fi, editorial systems and the VPN on Nov 25, and that on Nov 27 RNZ said publishing and broadcasting of some pre-recorded audio was disrupted; nothing published says listeners' data was affected.",
+  "who_is_affected": "RNZ staff, who lost access to internal systems on Nov 25, and listeners, as RNZ said some pre-recorded audio was disrupted on Nov 27. RNZ has not said anyone outside needs to do anything. Separately, an attack on Allied Media disrupted the Otago Daily Times and two smaller papers.",
   "known": [
     {
       "text": "On Nov 25 RNZ said it was investigating what it understood at that stage to be a cyber breach, after unusual activity in one of its systems.",
@@ -36,6 +36,10 @@
     {
       "text": "RNZ notified New Zealand's National Cyber Security Centre.",
       "claim_id": "c004"
+    },
+    {
+      "text": "On Nov 26 RNZ said it was still managing the incident and that remediation work was ongoing.",
+      "claim_id": "c011"
     },
     {
       "text": "Newspaper publisher Allied Media was hit by an attack the day before, disrupting the Otago Daily Times and two smaller papers.",
