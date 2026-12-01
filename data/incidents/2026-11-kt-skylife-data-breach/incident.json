@@ -1,0 +1,130 @@
+{
+  "format_version": 1,
+  "slug": "2026-11-kt-skylife-data-breach",
+  "title": "KT SkyLife customer data breach, Nov 2026",
+  "also_called": [
+    "the KT SkyLife hack",
+    "the SkyLife personal data leak"
+  ],
+  "subject": {
+    "name": "KT SkyLife",
+    "kind": "telecom",
+    "about": "KT SkyLife is a satellite broadcasting provider in South Korea and a subsidiary of KT Corporation. It sells satellite and pay TV services to households.",
+    "about_url": "https://en.wikipedia.org/wiki/KT_SkyLife"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "lead_image": "kt-skylife-notice",
+  "images": [
+    {
+      "id": "kt-skylife-notice",
+      "title": "KT SkyLife's notice about the leak of customers' personal information",
+      "file": "images/kt-skylife-notice.jpg",
+      "alt": "The top of KT SkyLife's customer support notice dated 2026.11.30, headed in Korean 'Apology and notice about the leak of customers' personal information', saying unauthorised outside access to its business system occurred on November 27, 2026, and listing the leaked items.",
+      "caption": "Screenshot of KT SkyLife's notice, Nov 30, 2026.",
+      "credit": "KT SkyLife, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "2970fbf8de04ddd2561b1cfeb3d05147664c12da0c0c1d50fb4f90d170d003b6",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "status": "monitoring",
+  "incident_date": "2026-11-27",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by KT SkyLife, KT Corporation, the Personal Information Protection Commission, Seoul Economic Daily, Etoday, Asia Economy, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "A national satellite and pay-TV provider. The company says about 70,000 customer numbers and phone numbers were leaked, with partly masked names and addresses for about 50 customers.",
+  "who_is_affected": "KT SkyLife customers whose customer number and mobile phone number were in the leak; for about 50 of them, a partly masked name and address too. Customers can check on KT SkyLife's website whether they are affected, and should be wary of calls and texts asking for details or money.",
+  "known": [
+    {
+      "text": "KT SkyLife says an outsider got into its business system on Nov 27, 2026 and some customers' personal information was leaked.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "By the company's count, about 70,000 customer numbers and mobile phone numbers were leaked, plus partly masked names and addresses for about 50 customers.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "The company says it has reported the leak to South Korea's privacy regulator.",
+      "claim_id": "c005"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How the attacker got in and who it was.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Whether the leak has anything to do with the record-keeping failings the privacy regulator penalised on Nov 11.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Whether the leaked numbers have been misused."
+    }
+  ],
+  "figures": [
+    {
+      "value": "About 70,000",
+      "label": "Customer and phone numbers leaked",
+      "detail": "Per the company",
+      "claim_id": "c003"
+    },
+    {
+      "value": "Nov 27",
+      "label": "Day of the break-in",
+      "detail": "Announced Nov 30",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was KT SkyLife hacked?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How many customers are affected?",
+      "group": "scope",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was leaked?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How did it happen?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Had the regulator raised concerns before?",
+      "group": "background",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What should customers do?",
+      "group": "advice",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the KT SkyLife data breach"
+    }
+  ]
+}
