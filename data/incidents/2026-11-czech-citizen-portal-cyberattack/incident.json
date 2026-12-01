@@ -31,8 +31,8 @@
   "incident_type": "attack",
   "answer_group": "hack-stated",
   "service": {
-    "state": "down",
-    "claim_id": "c011"
+    "state": "back",
+    "claim_id": "c023"
   },
   "status": "monitoring",
   "incident_date": "2026-11-29",
@@ -42,15 +42,19 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "The Citizen Portal is the Czech state's main website for dealing with public authorities online, with 2.14 million registered users at the end of 2025. Two other national services were taken offline with it. The agency says no data leaked as far as it knows.",
-  "who_is_affected": "Anyone in the Czech Republic who uses the Citizen Portal, the Public Administration Portal or eDoklady, all offline since Nov 29, 2026. People must carry physical documents, and gun-licence extracts cannot be issued. On Nov 30 the agency said they should return within days; it gave no date.",
+  "who_is_affected": "Anyone in the Czech Republic who uses the Citizen Portal, the Public Administration Portal or eDoklady. All three were offline from Nov 29 to the morning of Dec 1, 2026, when the agency said they were back. Be wary of emails and texts that use the outage to ask for login or payment details.",
   "known": [
     {
       "text": "The Digital and Information Agency says it detected an attempted cyberattack on the Citizen Portal on the morning of Nov 29, 2026.",
       "claim_id": "c001"
     },
     {
-      "text": "The agency has taken the Citizen Portal offline, and as a precaution the Public Administration Portal and eDoklady as well, with no date yet for their return.",
+      "text": "The agency took the Citizen Portal offline, and as a precaution the Public Administration Portal and eDoklady as well.",
       "claim_id": "c003"
+    },
+    {
+      "text": "The agency says all three services were accessible again from shortly after 9 a.m. Prague time on Dec 1, 2026.",
+      "claim_id": "c023"
     }
   ],
   "not_known": [
@@ -61,16 +65,12 @@
     {
       "text": "Who was behind it. A message naming a group called Gothic Panda was reported, but no official has named an attacker.",
       "question_id": "q004"
-    },
-    {
-      "text": "When the portals will be back. On the evening of Nov 30, 2026, the agency said within days at most, after security testing, but it has given no date.",
-      "question_id": "q003"
     }
   ],
   "figures": [
     {
       "value": "3",
-      "label": "State online services taken offline",
+      "label": "State services offline, Nov 29 to Dec 1",
       "detail": "Citizen Portal, Public Administration Portal, eDoklady",
       "claim_id": "c003"
     },
