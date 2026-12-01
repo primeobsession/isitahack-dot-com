@@ -27,7 +27,7 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "South Korea's national postal service. Korea Post says the names, addresses and phone numbers of senders and recipients of registered mail, about 730,000 in all, were viewed over eight days, Nov 17 to 24, 2026.",
-  "who_is_affected": "People and firms in South Korea who sent or received registered mail in delivery from Nov 17 to 24, 2026. SBS reports Korea Post began telling those affected by text and mail on Nov 28. Be wary of texts or calls claiming to be the post office that ask you to change an address or pay a delivery fee.",
+  "who_is_affected": "People and firms in South Korea who sent or received registered mail in delivery from Nov 17 to 24, 2026. Korea Post is telling them by text and mail, and since Dec 1 takes reports of harm at its customer centre. Be wary of texts or calls claiming to be the post office.",
   "known": [
     {
       "text": "Korea Post says hackers using overseas IP addresses got into a mobile Internet Post Office service.",
@@ -44,6 +44,10 @@
     {
       "text": "The service is suspended and overseas access to the mobile site is blocked.",
       "claim_id": "c005"
+    },
+    {
+      "text": "Korea Post says it will pay damages under the law where customers suffer actual harm from the leak.",
+      "claim_id": "c020"
     }
   ],
   "not_known": [
