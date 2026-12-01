@@ -1,0 +1,124 @@
+{
+  "format_version": 1,
+  "slug": "2026-11-cj-olive-young-data-breach",
+  "title": "CJ Olive Young data breach, Nov 2026",
+  "also_called": [
+    "the Olive Young hack",
+    "the Olive Young personal data leak"
+  ],
+  "subject": {
+    "name": "Olive Young",
+    "kind": "other",
+    "about": "Olive Young is a South Korean health and beauty store chain run by CJ Olive Young. It opened Korea's first health and beauty store in 1999 and sells both in stores and online.",
+    "about_url": "https://corp.oliveyoung.com/ko/about/main"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "lead_image": "olive-young-notice",
+  "images": [
+    {
+      "id": "olive-young-notice",
+      "title": "CJ Olive Young's notice about the leak of personal information",
+      "file": "images/olive-young-notice.jpg",
+      "alt": "The top of CJ Olive Young's newsroom page, a press release dated 2026.11.26 headed in Korean 'Apology and notice about the leak of customers' personal information', saying unauthorised outside access to its business systems occurred on November 23, 2026, with the steps it took.",
+      "caption": "Screenshot of CJ Olive Young's notice, Nov 26, 2026.",
+      "credit": "CJ Olive Young, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "27380d4c84812fa8e7d1113ecc7aa24e8a6209398be72e1051b56dca86c32555",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "status": "monitoring",
+  "incident_date": "2026-11-23",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by CJ Olive Young, the Korea Internet & Security Agency, the Personal Information Protection Commission, TheElec, Ajunews, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "A major retailer used across South Korea. The company says 790 people's personal details were leaked, most of them staff, plus 2.34 million records holding only an internal membership number.",
+  "who_is_affected": "Mainly Olive Young staff and partner staff, plus 45 customers whose names, contact details or dates of birth were leaked. Members whose membership number was in the leaked records. Olive Young asks everyone to watch for messages pretending to be from it.",
+  "known": [
+    {
+      "text": "Olive Young says an outsider got into its business systems on Nov 23, 2026 and personal data was leaked.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "By the company's count, 790 people's personal details were leaked: 639 staff, 106 partner staff and 45 customers.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "It also says 2,344,549 records holding only a membership number were leaked.",
+      "claim_id": "c004"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How the attacker got in and who it was.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Whether payment details and passwords were really untouched; only the company has said so.",
+      "question_id": "q003"
+    },
+    {
+      "text": "How many members the leaked membership numbers belong to."
+    }
+  ],
+  "figures": [
+    {
+      "value": "790",
+      "label": "People whose details leaked",
+      "detail": "639 staff, 106 partner staff, 45 customers",
+      "claim_id": "c003"
+    },
+    {
+      "value": "2,344,549",
+      "label": "Membership-number records leaked",
+      "detail": "Number only, per the company",
+      "claim_id": "c004"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Olive Young hacked?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How many people are affected?",
+      "group": "scope",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was leaked?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How did it happen?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What should members do?",
+      "group": "advice",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Olive Young data breach"
+    }
+  ]
+}
