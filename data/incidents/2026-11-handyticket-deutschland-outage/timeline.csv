@@ -1,5 +1,5 @@
 event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
-t001,2026-11-25,,,stated,"INIT Cloud Solutions finds irregularities in its systems and takes them offline, according to heise online",c012,
+t001,2026-11-25,,,stated,INIT Cloud Solutions says its monitoring finds irregularities in its IT systems and it isolates the affected areas,c012,
 t002,2026-11-26,,,stated,"moBiel says its app, the HandyTicket Deutschland app and the Deutschlandticket app cannot be reached",c011,
 t003,2026-11-27,,,stated,StadtBus Dormagen says the HandyTicket Deutschland app has been switched off as a precaution and data protection informed,c007,
 t004,2026-11-29,,,stated,INIT Cloud Solutions says it found irregularities on a subsystem in Germany and isolated the affected systems,c001,
@@ -7,3 +7,4 @@ t005,2026-11-30,,,stated,Mainzer Mobilität sets out an interim arrangement for 
 t006,2026-12-01T10:05:00+01:00,,,stated,init SE says it has engaged its cyber insurance and that data forensics specialists are assessing the impact,c002,
 t007,2026-12-01,,,stated,Dresden's transit company says it cannot yet provide digital December tickets and subscriptions,c008,
 t008,2026-12-01,,,stated,moBiel says the platform will be switched back on only after a thorough check and that it cannot say how long the disruption will last,c015,
+t009,2026-12-01,,,stated,INIT Cloud Solutions calls the incident an IT security incident and says it cannot yet say when the platform can safely restart,c019,
