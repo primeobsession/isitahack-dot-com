@@ -50,7 +50,7 @@
       "claim_id": "c001"
     },
     {
-      "text": "At about 1:10 a.m. Chicago time on Dec 1, 2026, the clerk's website still said the CCC Portal and Enterprise Justice (Odyssey) were unavailable.",
+      "text": "At about 7:10 a.m. Chicago time on Dec 1, 2026, the clerk's website still said the CCC Portal and Enterprise Justice (Odyssey) were unavailable.",
       "claim_id": "c002"
     },
     {
@@ -64,6 +64,10 @@
     {
       "text": "The clerk's office says the disruption followed a cybersecurity incident on Thanksgiving Day, Nov 26, 2026.",
       "claim_id": "c008"
+    },
+    {
+      "text": "The clerk says her office is working out how the incident occurred and what vulnerability allowed it.",
+      "claim_id": "c011"
     }
   ],
   "not_known": [
@@ -72,7 +76,7 @@
       "question_id": "q001"
     },
     {
-      "text": "What the FBI is looking into: CBS News Chicago reports that county officials are working with it, but no official has said so on the record.",
+      "text": "What the FBI is looking into: CBS News Chicago and ABC7 Chicago report that it is involved, but no official has said so on the record.",
       "question_id": "q004"
     },
     {
@@ -94,7 +98,7 @@
     {
       "value": "Down",
       "label": "Portal state, Dec 1",
-      "detail": "The clerk's website notice, about 1:10 a.m. Chicago time on Dec 1",
+      "detail": "The clerk's website notice, about 7:10 a.m. Chicago time on Dec 1",
       "claim_id": "c002"
     },
     {
