@@ -21,7 +21,7 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "Allstate is a major US insurer, and outlets report customers across the country unable to use its website and app since Nov 23. Nobody has reported customer data being affected.",
-  "who_is_affected": "Allstate customers and agents using its website, app or online services since Nov 23. On Nov 28 one report said sign-in was back for more people, with full service unclear. Allstate says phone and local offices work and missed payments won't cost coverage. It has not said if data was affected.",
+  "who_is_affected": "Allstate customers and agents using its website, app or online services since Nov 23. On Nov 30 TechCrunch found website sign-in working, while staff said some agent systems were still down. Allstate says phone and local offices work. It has not said if data was affected.",
   "known": [
     {
       "text": "Allstate's home page showed no outage notice when we read it on Nov 25 at about 5:25 PM ET.",
@@ -52,7 +52,7 @@
     {
       "value": "None",
       "label": "Cause given by Allstate",
-      "detail": "As of Nov 25",
+      "detail": "As of Nov 30",
       "claim_id": "c004"
     }
   ],
@@ -102,6 +102,6 @@
   "lead_image": "allstate-agency-office",
   "service": {
     "state": "partly-back",
-    "claim_id": "c009"
+    "claim_id": "c010"
   }
 }
