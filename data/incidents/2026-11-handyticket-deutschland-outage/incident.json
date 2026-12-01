@@ -1,0 +1,149 @@
+{
+  "format_version": 1,
+  "slug": "2026-11-handyticket-deutschland-outage",
+  "title": "HandyTicket Deutschland and transit ticket app outage, Germany, Nov 2026",
+  "also_called": [
+    "the Deutschlandticket app outage",
+    "the handyticket.de outage",
+    "the INIT ticketing outage"
+  ],
+  "subject": {
+    "name": "HandyTicket",
+    "kind": "online-service",
+    "about": "HandyTicket Deutschland is a mobile ticketing platform for German buses and trains, run by INIT Cloud Solutions, part of the init group. People buy tickets in its own app or through transit companies' apps that build in its ticket shop; INIT says more than a million people use it.",
+    "about_url": "https://cs.initse.com/loesungen/ticketing/handyticket.html"
+  },
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "service": {
+    "state": "down",
+    "claim_id": "c008"
+  },
+  "lead_image": "dresden-tram",
+  "images": [
+    {
+      "id": "dresden-tram",
+      "title": "A Dresden tram of the Dresdner Verkehrsbetriebe",
+      "file": "images/dresden-tram.jpg",
+      "alt": "The side of a long yellow low-floor Dresden tram standing indoors under a hall roof, its doors closed.",
+      "caption": "A Dresden tram. Dresden's transit company, DVB, is one of those whose ticket apps rely on the affected platform; the tram itself is not part of the story. Photographed in 2022.",
+      "credit": "Christian Gebhardt, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20210917.NGT_DXDD_(Dresden).-015.jpg",
+      "sha256": "b61aecfc991121235c3a2ab5c1e4a713c6d67a1f35c5922de9892dbdcfbc7633",
+      "width": 1920,
+      "height": 1080
+    }
+  ],
+  "status": "monitoring",
+  "incident_date": "2026-11-26",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by INIT Cloud Solutions, init innovation in traffic systems SE, Dresdner Verkehrsbetriebe, Mainzer Mobilität, moBiel, StadtBus Dormagen, heise online, Dr. Web, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "A ticketing platform used across Germany: INIT says more than a million people buy tickets through it, and the Deutschlandticket app and transit apps in several cities are affected. How many people could not use their tickets is not known.",
+  "who_is_affected": "People with tickets in the HandyTicket Deutschland or Deutschlandticket apps, or in transit apps in Dresden, Bielefeld, Mainz, Dormagen and elsewhere that use INIT's ticket shop. Chip cards and ticket machines still work. Carry your purchase confirmation.",
+  "known": [
+    {
+      "text": "Since Nov 26, 2026, the HandyTicket Deutschland and Deutschlandticket apps and several cities' transit apps have been unable to show or sell digital tickets.",
+      "claim_id": "c011"
+    },
+    {
+      "text": "INIT Cloud Solutions, which runs the platform, says it found irregularities in part of its systems in Germany and isolated them.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Its parent company says it has engaged its cyber insurance and that data forensics specialists are assessing the impact; it puts the damage at a low six-figure sum.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Digital tickets were still unavailable in Dresden and elsewhere on Dec 1.",
+      "claim_id": "c008"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What caused the irregularities, and whether it was a cyberattack.",
+      "question_id": "q001"
+    },
+    {
+      "text": "Whether customers' personal data was accessed or taken.",
+      "question_id": "q002"
+    },
+    {
+      "text": "When digital tickets will work again.",
+      "question_id": "q003"
+    },
+    {
+      "text": "How many people and transit companies are affected in all."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Nov 26",
+      "label": "Ticket apps down since",
+      "detail": "Still down on Dec 1",
+      "claim_id": "c011"
+    },
+    {
+      "value": "Over 1 million",
+      "label": "People who use the platform",
+      "detail": "INIT's own figure for the whole platform, not a count of those affected",
+      "claim_id": "c010"
+    },
+    {
+      "value": "Low 6 figures",
+      "label": "Damage estimate in euros",
+      "detail": "Per init SE, including restoration",
+      "claim_id": "c002"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened to HandyTicket Deutschland?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was it a cyberattack?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was customer data affected?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Are the apps working again?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Which apps and cities are affected?",
+      "group": "scope",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What should passengers do?",
+      "group": "advice",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the HandyTicket Deutschland outage"
+    }
+  ]
+}
