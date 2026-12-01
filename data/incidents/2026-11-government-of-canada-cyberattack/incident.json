@@ -1,0 +1,152 @@
+{
+  "format_version": 1,
+  "slug": "2026-11-government-of-canada-cyberattack",
+  "title": "Government of Canada networks cyberattack and NEXCOL breach, Nov 2026",
+  "also_called": [
+    "the Canada AI cyberattack",
+    "the NEXCOL breach"
+  ],
+  "subject": {
+    "name": "Government of Canada",
+    "kind": "government",
+    "about": "The Government of Canada is Canada's federal executive: its ministers and the federal public service, in more than 100 departments and agencies. They carry out the programs and enforce the laws set by the Parliament of Canada.",
+    "about_url": "https://en.wikipedia.org/wiki/Government_of_Canada"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "back",
+    "claim_id": "c005"
+  },
+  "lead_image": "pearson-building",
+  "images": [
+    {
+      "id": "pearson-building",
+      "title": "The Lester B. Pearson Building in Ottawa, home of Global Affairs Canada",
+      "file": "images/pearson-building.jpg",
+      "alt": "The dark upper storey of the Lester B. Pearson Building against a blue sky with clouds, with a Canadian flag on the roof and a banner for the 2018 G7 summit on its front.",
+      "caption": "The Lester B. Pearson Building in Ottawa, headquarters of Global Affairs Canada, which runs NEXCOL. Photographed in 2018; the banner is for that year's G7 summit.",
+      "credit": "Ryan Sharpe, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lester_B._Pearson_Building_%E2%80%93_Ottawa,_ON_%E2%80%93_(2018-05-27).jpeg",
+      "sha256": "b8eea03c960d5dc0511ec90aff56624f883060834f7bad0d3bc16e06638174fe",
+      "width": 1920,
+      "height": 1265
+    }
+  ],
+  "status": "monitoring",
+  "incident_date": "2026-11-25",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Government of Canada, the Treasury Board of Canada Secretariat, Global Affairs Canada, the Canadian Centre for Cyber Security, NBC News, AFP, RTÉ, The Hacker News, Wikipedia, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Nation-level",
+  "size_basis": "Canada's federal government says unauthorized activity reached its networks over several weeks. One system, Global Affairs Canada's NEXCOL export permit portal, is confirmed breached; how much else was reached, and what was taken, is not known.",
+  "who_is_affected": "Users of NEXCOL, Canada's online export permit system, which was offline until Nov 28, 2026; Global Affairs Canada is contacting affected users. Other federal web pages and services may go offline for a time; the government has not said which.",
+  "known": [
+    {
+      "text": "The Government of Canada says it has detected unauthorized activity within its networks over the past several weeks.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says the activity appears to come from attackers using AI-enabled tools.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Global Affairs Canada says its NEXCOL export permit system was breached; it found the breach on Nov 25, 2026.",
+      "claim_id": "c004"
+    },
+    {
+      "text": "NEXCOL was offline and all its services were restored on Nov 28, 2026.",
+      "claim_id": "c005"
+    },
+    {
+      "text": "The government says it may take some public web pages and services offline for a time while patches are applied.",
+      "claim_id": "c003"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether any personal or business information was taken.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Which other systems were reached, and which services, if any, have been taken offline.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Who is behind it, and what evidence points to AI tools.",
+      "question_id": "q006"
+    },
+    {
+      "text": "How many NEXCOL users are affected."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Nov 25",
+      "label": "NEXCOL breach found",
+      "detail": "Global Affairs Canada",
+      "claim_id": "c004"
+    },
+    {
+      "value": "Nov 28",
+      "label": "NEXCOL restored",
+      "detail": "Global Affairs Canada",
+      "claim_id": "c005"
+    },
+    {
+      "value": "Several weeks",
+      "label": "Unauthorized activity detected over",
+      "detail": "Statement of Nov 30, 2026",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What has the Government of Canada said?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What happened to NEXCOL?",
+      "group": "nexcol",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Which services are affected?",
+      "group": "services",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was any information taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who is behind it?",
+      "group": "who",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it linked to other recent attacks?",
+      "group": "links",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Government of Canada cyberattack"
+    }
+  ]
+}
