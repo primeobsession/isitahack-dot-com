@@ -50,7 +50,7 @@
       "claim_id": "c001"
     },
     {
-      "text": "At about 6 p.m. Chicago time on Nov 30, 2026, the clerk's website still said the CCC Portal and Enterprise Justice (Odyssey) were unavailable.",
+      "text": "At about 7 p.m. Chicago time on Nov 30, 2026, the clerk's website still said the CCC Portal and Enterprise Justice (Odyssey) were unavailable.",
       "claim_id": "c002"
     },
     {
@@ -72,6 +72,10 @@
       "question_id": "q001"
     },
     {
+      "text": "What the FBI is looking into: CBS News Chicago reports that county officials are working with it, but no official has said so on the record.",
+      "question_id": "q004"
+    },
+    {
       "text": "When the portal will be back.",
       "question_id": "q002"
     },
@@ -90,7 +94,7 @@
     {
       "value": "Down",
       "label": "Portal state, Nov 30",
-      "detail": "The clerk's website notice, about 6 p.m. Chicago time on Nov 30",
+      "detail": "The clerk's website notice, about 7 p.m. Chicago time on Nov 30",
       "claim_id": "c002"
     },
     {
