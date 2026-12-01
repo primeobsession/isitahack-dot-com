@@ -1,0 +1,4 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-11-17T09:15:00-05:00,,,approximate,"Complaints about signing in to Marriott.com and the Bonvoy app begin on Downdetector, Skift reports",c003,
+t002,2026-11-17T14:00:00-05:00,,By 2 PM Eastern,approximate,Skift's tests find log-ins working again,c003,Skift gives no time zone for 2 PM; its other times are Eastern.
+t003,2026-11-17,,Later on Nov 17,approximate,Marriott says it has resolved a technical issue and found no sign it was cybersecurity-related,c005,
