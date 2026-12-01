@@ -294,7 +294,9 @@
 - [HandyTicket Deutschland and transit ticket app outage, Germany, Nov 2026](https://isitahack.com/incidents/2026-11-handyticket-deutschland-outage.md): the report as Markdown (still monitored). Built from its data folder.
 - [HandyTicket Deutschland and transit ticket app outage, Germany, Nov 2026 (HTML)](https://isitahack.com/incidents/2026-11-handyticket-deutschland-outage.html): the same report as a web page.
 - [Vodafone mobile network outage in Czechia, Dec 1, 2026](https://isitahack.com/incidents/2026-12-vodafone-czech-mobile-outage.md): the report as Markdown (still monitored). Built from its data folder.
+- [Marriott Bonvoy sign-in outage, Nov 17, 2026](https://isitahack.com/incidents/2026-11-marriott-bonvoy-sign-in-outage.md): the report as Markdown (still monitored). Built from its data folder.
 - [Vodafone mobile network outage in Czechia, Dec 1, 2026 (HTML)](https://isitahack.com/incidents/2026-12-vodafone-czech-mobile-outage.html): the same report as a web page.
+- [Marriott Bonvoy sign-in outage, Nov 17, 2026 (HTML)](https://isitahack.com/incidents/2026-11-marriott-bonvoy-sign-in-outage.html): the same report as a web page.
 
 ## Data (typed incident format: UTF-8, RFC 4180 CSV with a header row; see Format below)
 - [data/incidents/2026-11-microsoft-365-outage/](https://isitahack.com/data/incidents/2026-11-microsoft-365-outage/): the folder the Microsoft 365 report is built from: incident.json, claims.csv, sources.csv, timeline.csv, questions.csv, update_log.csv and notes/.
@@ -447,6 +449,7 @@
 - [data/incidents/2026-11-government-of-canada-cyberattack/](https://isitahack.com/data/incidents/2026-11-government-of-canada-cyberattack/): the folder the Government of Canada networks cyberattack and NEXCOL breach, Nov 2026 report is built from.
 - [data/incidents/2026-11-handyticket-deutschland-outage/](https://isitahack.com/data/incidents/2026-11-handyticket-deutschland-outage/): the folder the HandyTicket Deutschland and transit ticket app outage, Germany, Nov 2026 report is built from.
 - [data/incidents/2026-12-vodafone-czech-mobile-outage/](https://isitahack.com/data/incidents/2026-12-vodafone-czech-mobile-outage/): the folder the Vodafone mobile network outage in Czechia, Dec 1, 2026 report is built from.
+- [data/incidents/2026-11-marriott-bonvoy-sign-in-outage/](https://isitahack.com/data/incidents/2026-11-marriott-bonvoy-sign-in-outage/): the folder the Marriott Bonvoy sign-in outage, Nov 17, 2026 report is built from.
 
 ## For search engines
 - [sitemap.xml](https://isitahack.com/sitemap.xml): every page, with each incident's last update.

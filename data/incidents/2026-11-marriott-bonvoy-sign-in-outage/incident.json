@@ -1,0 +1,124 @@
+{
+  "format_version": 1,
+  "slug": "2026-11-marriott-bonvoy-sign-in-outage",
+  "title": "Marriott Bonvoy sign-in outage, Nov 17, 2026",
+  "also_called": [
+    "the Marriott outage",
+    "the Marriott Bonvoy app outage"
+  ],
+  "subject": {
+    "name": "Marriott Bonvoy",
+    "kind": "online-service",
+    "about": "Marriott International runs hotels under 30 brands, with more than 10,000 properties in 148 countries and territories. Marriott Bonvoy is its loyalty programme, which Marriott says has 309 million members.",
+    "about_url": "https://www.hotel-development.marriott.com/amp"
+  },
+  "lead_image": "marriott-hq",
+  "incident_type": "outage",
+  "answer_group": "no-sign-of-hack",
+  "service": {
+    "state": "back",
+    "claim_id": "c005"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-11-17",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Marriott International, Apple, the NSA, Downdetector, any news outlet, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Sign-in failed for several hours on Marriott.com and the app of Marriott Bonvoy, the loyalty programme of a hotel company that says it has 309 million members. Marriott has not said how many members were affected; outage trackers showed hundreds of reports.",
+  "who_is_affected": "Marriott Bonvoy members who tried to sign in on Marriott.com or the Bonvoy app on Nov 17, 2026, including guests relying on mobile check-in or digital room keys. Sign-in works again. Nothing published says members' accounts or data were affected.",
+  "known": [
+    {
+      "text": "Marriott Bonvoy members could not sign in to Marriott.com or the Bonvoy app for several hours on Nov 17; Marriott confirmed a technical issue.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Marriott says it resolved the problem the same day, working with its technology partners.",
+      "claim_id": "c005"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What the technical issue was. Marriott has not said.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Whether the cause was as Marriott says: that it was not cybersecurity-related rests on the company's word alone.",
+      "question_id": "q001"
+    },
+    {
+      "text": "How many members could not sign in. Marriott has not said."
+    }
+  ],
+  "figures": [
+    {
+      "value": "About 9:15 AM",
+      "label": "When sign-in complaints began",
+      "detail": "Eastern time, Nov 17, as reported from Downdetector",
+      "claim_id": "c003"
+    },
+    {
+      "value": "By about 2 PM",
+      "label": "When log-ins worked again, Skift found",
+      "detail": "Nov 17",
+      "claim_id": "c003"
+    }
+  ],
+  "images": [
+    {
+      "id": "marriott-hq",
+      "title": "Marriott International headquarters in Bethesda, Maryland",
+      "file": "images/marriott-hq.jpg",
+      "alt": "The glass front of an office building with the words Marriott International above a white-framed entrance numbered 7750, and three flags on poles beside it.",
+      "caption": "Marriott International's headquarters in Bethesda, Maryland, photographed in May 2024. Shown to illustrate the company; the building is not known to be part of this outage.",
+      "credit": "Tony Webster, CC BY 2.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Marriott_International_-_Headquarters_Office.jpg",
+      "sha256": "d83a42c409f6af8ab39c9411b78aa1f79929686fbf920585896db05ea7c2deb0",
+      "width": 1920,
+      "height": 1252
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What caused the Marriott outage?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What went down?",
+      "group": "outage",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is Marriott Bonvoy back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "When did it start, and how long did it last?",
+      "group": "impact",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was it linked to the other outages that day?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Marriott outage"
+    }
+  ]
+}
