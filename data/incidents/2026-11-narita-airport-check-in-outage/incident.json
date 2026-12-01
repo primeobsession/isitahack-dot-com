@@ -1,0 +1,94 @@
+{
+  "format_version": 1,
+  "slug": "2026-11-narita-airport-check-in-outage",
+  "title": "Narita Airport check-in system outage, Nov 28, 2026",
+  "also_called": [
+    "the Narita Airport system failure",
+    "the Narita check-in outage"
+  ],
+  "subject": {
+    "name": "Narita Airport",
+    "kind": "aviation",
+    "about": "Narita International Airport is an international airport serving the Greater Tokyo Area. It is about 60 kilometres east of central Tokyo, in Narita, Chiba.",
+    "about_url": "https://en.wikipedia.org/wiki/Narita_International_Airport"
+  },
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "service": {
+    "state": "back",
+    "claim_id": "c004"
+  },
+  "lead_image": "narita-terminal-1-departure-hall",
+  "images": [
+    {
+      "id": "narita-terminal-1-departure-hall",
+      "title": "Narita Airport Terminal 1 departure hall",
+      "file": "images/narita-terminal-1-departure-hall.jpg",
+      "alt": "A wide airport departure hall with a white lattice ceiling, rows of check-in counters with screens on both sides and a hanging sign marked F.",
+      "caption": "Check-in counters in the south wing departure hall of Narita Airport Terminal 1, photographed in December 2006. Shown to identify the place; not taken during this outage.",
+      "credit": "Terence Ong, CC BY 2.5, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Narita_International_Airport,_Terminal_1,_Departure_Hall.JPG",
+      "sha256": "604c5d415e44bbaae57fda2c1641462b1b09c43ff6d96054f2b5d869dea08175",
+      "width": 1600,
+      "height": 1200
+    }
+  ],
+  "status": "monitoring",
+  "incident_date": "2026-11-28",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Narita International Airport Corporation, Japan Airlines, any other airline, any news outlet, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "Several airlines at Narita, Tokyo's main international airport, for about four and a half hours on Saturday Nov 28. No outlet has said how many passengers or flights were affected.",
+  "who_is_affected": "Passengers checking in with some airlines at Narita Terminals 1 and 2 on the afternoon of Nov 28, who were checked in by hand. Check-in was working again by about 6:30 PM that day; nothing is reported to be needed from passengers now.",
+  "known": [
+    {
+      "text": "From about 2 PM on Nov 28, 2026, the check-in system for some airlines in Narita's Terminals 1 and 2, mainly international, failed.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Airlines checked passengers in by hand, and the terminals were crowded for a time.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "The system was working again by about 6:30 PM the same day.",
+      "claim_id": "c004"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What caused the failure, and whether it was a cyberattack.",
+      "question_id": "q001"
+    },
+    {
+      "text": "Which airlines and which system were affected, and who supplies it.",
+      "question_id": "q003"
+    },
+    {
+      "text": "How many passengers or flights were affected."
+    }
+  ],
+  "figures": [
+    {
+      "value": "About 2 PM",
+      "label": "Check-in system failed, Nov 28",
+      "detail": "Japan time, per the airport company",
+      "claim_id": "c001"
+    },
+    {
+      "value": "About 6:30 PM",
+      "label": "Working again",
+      "detail": "About four and a half hours later",
+      "claim_id": "c004"
+    }
+  ],
+  "sections": [
+    { "type": "claims", "title": "Was it a cyberattack?", "group": "cause", "open": true },
+    { "type": "questions", "title": "Questions people are asking", "open": true },
+    { "type": "claims", "title": "What happened at Narita?", "group": "what", "open": true },
+    { "type": "claims", "title": "Is check-in back?", "group": "service", "open": true },
+    { "type": "timeline", "title": "Timeline of the Narita check-in outage" }
+  ]
+}
