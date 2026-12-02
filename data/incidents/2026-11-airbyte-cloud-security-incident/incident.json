@@ -26,27 +26,27 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Regional",
-  "size_basis": "Airbyte Cloud moves data between many companies' apps and databases, and every customer lost service for days. Airbyte says fewer than 1% of customers were directly affected. Salesforce also cut access. The full count is unknown.",
-  "who_is_affected": "Companies that use Airbyte Cloud: on Nov 29 Airbyte said 11 connectors, including Salesforce, HubSpot, Zendesk and new Shopify connectors, were still down pending partners' reviews. Self-managed users who pulled certain images on Nov 25 should rotate credentials, it says.",
+  "size_basis": "Airbyte Cloud moves data between many companies' apps and databases, and every customer lost service for days. Airbyte says about 20% of Cloud customers had credentials read or not ruled out. How many that is, and whether any was misused, is not known.",
+  "who_is_affected": "Airbyte Cloud customers. Airbyte says about 20% had stored credentials read or not ruled out and were contacted; they should revoke and replace them. Five connectors were still down on Dec 2. Self-managed users who pulled certain Nov 25 images should upgrade and rotate.",
   "known": [
     {
-      "text": "Airbyte says a security incident gave an attacker access to its systems; it blocked them and took Cloud offline on Nov 17.",
-      "claim_id": "c001"
+      "text": "Airbyte says an attacker got into Airbyte Cloud on Nov 16 through two weak public endpoints, an MCP server and its Connector Builder; it took Cloud offline on Nov 17.",
+      "claim_id": "c007"
     },
     {
-      "text": "Airbyte says tampered copies of its software on Docker Hub, used by self-managed installs on Nov 25, could send connection credentials to an outside server.",
-      "claim_id": "c020"
+      "text": "Airbyte says the attacker read some customers' stored connection credentials and sync metadata, and that for about 20% of Cloud customers it confirmed this or could not rule it out.",
+      "claim_id": "c023"
+    },
+    {
+      "text": "Airbyte says the same attacker published tampered copies of its software on Docker Hub on Nov 25, which could send credentials to an outside server for a few hours.",
+      "claim_id": "c026"
     },
     {
       "text": "Airbyte Cloud was offline for days; the service began coming back on Nov 19.",
       "claim_id": "c009"
     },
     {
-      "text": "Airbyte says fewer than 1% of its customers were affected and that it contacted them.",
-      "claim_id": "c004"
-    },
-    {
-      "text": "As of Nov 29, 2026, 11 API connectors were still down while the partner platforms finish their own reviews.",
+      "text": "As of Dec 2, 2026 (1:39 AM UTC), 5 connectors, including Gong, Intercom and Mailchimp, were still down while the partner platforms finish their own reviews; Salesforce and HubSpot are back.",
       "claim_id": "c008"
     },
     {
@@ -56,35 +56,33 @@
   ],
   "not_known": [
     {
-      "text": "Whether customer data, credentials or metadata were accessed or taken."
+      "text": "Whether customers' synced data was taken. Airbyte says it found no evidence of it; that is its word and that of the firm it hired.",
+      "question_id": "q002"
     },
     {
-      "text": "How the attacker got in. Airbyte says a full incident report is coming."
+      "text": "Whether any stolen credential was used against a customer's own systems. No customer has said."
     },
     {
-      "text": "Who is behind it, and what 'broader, global cyberattack' Airbyte means."
+      "text": "Who is behind it. Airbyte says only that it believes this was one of a wave of attacks using autonomous AI agents."
     },
     {
       "text": "Whether Salesforce or other platforms' customer data was reached through Airbyte."
     },
     {
-      "text": "When the remaining 11 API connectors, Builder and MCP will return; Airbyte says each connector waits on its provider's approval."
-    },
-    {
-      "text": "Whether the tampered images Airbyte found on Docker Hub on Nov 25 are linked to the Nov 17 attack on Airbyte Cloud, and who tampered with them."
+      "text": "When the remaining 5 connectors and Airbyte's MCP server will return; Airbyte says each connector waits on its provider's approval."
     }
   ],
   "figures": [
     {
-      "value": "<1%",
-      "label": "Customers affected, per Airbyte",
-      "detail": "Airbyte's own figure; not checked by anyone else",
-      "claim_id": "c004"
+      "value": "About 20%",
+      "label": "Cloud customers exposed, per Airbyte",
+      "detail": "Credentials read or not ruled out; on Nov 17 it said fewer than 1%",
+      "claim_id": "c023"
     },
     {
-      "value": "11",
-      "label": "API connectors still down",
-      "detail": "As of Nov 29, per Airbyte; 16 on Nov 23",
+      "value": "5",
+      "label": "Connectors still down",
+      "detail": "As of Dec 2 (1:39 AM UTC), per Airbyte; 16 on Nov 23",
       "claim_id": "c008"
     },
     {

@@ -1,5 +1,5 @@
 source_id,source_url,source_name,source_tier,independence_group,source_date,retrieved_at,archive_url,link_status,last_checked
-s001,https://status.airbyte.com/cmwklryol00620wpc0n44i9hn,"Airbyte Status (official incident page, Tier 1)",1,airbyte,2026-11-29,2026-11-30T01:16:32-05:00,,ok,2026-11-30T01:16:32-05:00
+s001,https://status.airbyte.com/cmwklryol00620wpc0n44i9hn,"Airbyte Status (official incident page, Tier 1)",1,airbyte,2026-11-29,2026-12-01T22:13:00-05:00,,ok,2026-12-01T22:13:00-05:00
 s002,https://status.salesforce.com/generalmessages/20000278,"Salesforce Trust Status: Security Advisory, Airbyte Connected Applications",1,salesforce,2026-11-20,2026-11-21T16:35:26-05:00,,ok,2026-11-23T20:40:52-05:00
 s003,https://x.com/AirbyteHQ,"Airbyte's own posts on X (no longer cited; first read through a copy of X, which is not used)",4,airbyte,2026-11-20,,,blocked,2026-11-28T07:42:24-05:00
 s004,https://cybersixt.com/originals/airbyte-cloud-security-incident,"CyberSIXT: Airbyte Cloud taken offline after cyberattack, syncs halted",3,cybersixt,2026-11-18,,,blocked,2026-11-21T16:16:05-05:00
@@ -10,4 +10,5 @@ s008,https://x.com/AirbyteHQ/status/2122797250275578017,Airbyte's own post on X:
 s009,https://x.com/AirbyteHQ/status/2123686439942857087,"Airbyte's own post on X: Airbyte Cloud back online, full report to follow (Nov 20)",4,airbyte,2026-11-20,2026-11-21T16:35:26-05:00,,ok,2026-11-23T20:40:52-05:00
 s010,https://airbyte.com/company/about-us,Airbyte: About us (company page naming customers),1,airbyte,,2026-11-28T00:10:06-05:00,,ok,2026-11-28T00:10:06-05:00
 s011,https://andrewrjones.substack.com/p/the-airbyte-incident-and-depending,Newsletter post: The Airbyte incident and depending on SaaS,3,saas-newsletter,2026-11-20,2026-11-28T07:42:24-05:00,,ok,2026-11-28T07:42:24-05:00
-s012,https://airbyte.com/blog/advisory-for-open-source,Airbyte blog: Security advisory for open-source users: Java4Shell fix & compromised images,1,airbyte,2026-11-26,2026-11-28T07:42:24-05:00,,ok,2026-11-28T07:42:24-05:00
+s012,https://airbyte.com/blog/advisory-for-open-source,Airbyte blog: Security advisory for open-source users: Java4Shell fix & compromised images,1,airbyte,2026-11-26,2026-11-28T07:42:24-05:00,,ok,2026-12-01T22:13:00-05:00
+s013,https://airbyte.com/blog/what-happened-in-november,Airbyte blog: What happened in our November cybersecurity incident (Dec 1),1,airbyte,2026-12-01,2026-12-01T22:13:00-05:00,,ok,2026-12-01T22:13:00-05:00
