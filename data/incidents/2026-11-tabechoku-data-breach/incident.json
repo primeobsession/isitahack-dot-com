@@ -1,0 +1,138 @@
+{
+  "format_version": 1,
+  "slug": "2026-11-tabechoku-data-breach",
+  "title": "Tabechoku data breach, Nov 2026",
+  "also_called": [
+    "the Tabechoku leak",
+    "the Vivid Garden data breach"
+  ],
+  "subject": {
+    "name": "Tabechoku",
+    "kind": "online-service",
+    "about": "Tabechoku is a Japanese online marketplace where farmers, fishers and other producers sell food and flowers directly to consumers, run by Vivid Garden Inc. It lists more than 50,000 items and also takes hometown tax donations.",
+    "about_url": "https://vivid-garden.co.jp/service"
+  },
+  "lead_image": "tabechoku-notice",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "partly-back",
+    "claim_id": "c009"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-11-27",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Vivid Garden, Tabechoku, atone, Saitama Prefecture, Japan's Personal Information Protection Commission, ITmedia, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "A nationwide shopping site in Japan: the leak covers its members, former members, buyers without accounts, gift recipients, hometown tax donors and producers. The company has not yet said how many people that is.",
+  "who_is_affected": "Anyone who bought, received a gift, donated or sold through Tabechoku, including former members. Purchases are stopped; logging in and order history work. Change reused passwords, watch for fake messages and check card and atone statements.",
+  "known": [
+    {
+      "text": "Vivid Garden says an outsider exploited a software vulnerability and got into Tabechoku's servers from 4:57 PM Japan time on Nov 27.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says personal data of customers and producers leaked, including producers' bank payout details and hashed passwords.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Purchases have been stopped since Nov 27, with no restart date; logging in and checking orders work.",
+      "claim_id": "c009"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many people are affected. Vivid Garden says it is still counting.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Who was behind the attack.",
+      "question_id": "q006"
+    },
+    {
+      "text": "Which software vulnerability was used."
+    },
+    {
+      "text": "That no card details leaked rests on the company's word alone.",
+      "question_id": "q004"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Nov 27",
+      "label": "When the break-in began",
+      "detail": "4:57 PM Japan time; cut off by 11:50 PM",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Not yet given",
+      "label": "People affected",
+      "detail": "Vivid Garden says the count is under review",
+      "claim_id": "c010"
+    }
+  ],
+  "images": [
+    {
+      "id": "tabechoku-notice",
+      "title": "Vivid Garden's notice on the Tabechoku data leak",
+      "file": "images/tabechoku-notice.jpg",
+      "alt": "A white web page from Vivid Garden dated Nov 30, 2026, headed in Japanese 'Notice and apology regarding the leak of personal information due to unauthorized access', with a boxed Dec 1 update below it.",
+      "caption": "Screenshot of Vivid Garden's notice, Nov 30, 2026, showing its Dec 1 update.",
+      "credit": "Vivid Garden, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "1b0f1bc5973a8dd24eb7db9fae2d4b67114e8d5ac30eb6923ef986f8545297e7",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "How did someone get into Tabechoku?",
+      "group": "attack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data leaked?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is Tabechoku working again?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who else is affected?",
+      "group": "impact",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who has been told?",
+      "group": "investigation",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What should users do?",
+      "group": "advice",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Tabechoku breach"
+    }
+  ]
+}
