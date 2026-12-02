@@ -1,0 +1,131 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-proximus-email-outage",
+  "title": "Proximus email outage, Belgium, Dec 2, 2026",
+  "also_called": [
+    "the Skynet email outage",
+    "the Proximus mail outage"
+  ],
+  "subject": {
+    "name": "Proximus",
+    "kind": "telecom",
+    "about": "Proximus is a Belgian group that provides internet, phone and IT services in the Benelux. It says it serves more than 2.8 million home customers through its Proximus, Mobile Vikings and Scarlet brands.",
+    "about_url": "https://www.proximus.com/mailing-tool/boilerplate-proximus-group.html"
+  },
+  "lead_image": "proximus-towers",
+  "incident_type": "outage",
+  "answer_group": "no-sign-of-hack",
+  "service": {
+    "state": "down",
+    "claim_id": "c005"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-02",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Proximus, Scarlet, any news outlet, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Proximus says up to 400,000 mailboxes, every user of its email service, could not receive new email. The reports name no other Proximus service as affected.",
+  "who_is_affected": "People with email addresses ending in skynet.be or proximus.be, and according to one outlet Scarlet addresses too. New emails stopped arriving from about 1 p.m. on Dec 2, 2026. Proximus has not said whether mail sent during the outage will be delivered later.",
+  "known": [
+    {
+      "text": "Proximus says a technical incident is disrupting its email platform; skynet.be and proximus.be mailboxes stopped receiving new email from about 1 p.m. on Dec 2, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Proximus says up to 400,000 mailboxes are affected.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "At the last reports, on the evening of Dec 2, the fault was still being repaired and no time for a fix had been given.",
+      "claim_id": "c005"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Which supplier's component failed, and why. The cause, and that it was not an attack, rest on Proximus's own word.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Whether emails sent during the outage will still arrive.",
+      "question_id": "q004"
+    }
+  ],
+  "figures": [
+    {
+      "value": "400,000",
+      "label": "Mailboxes affected",
+      "detail": "Up to, by Proximus's count",
+      "claim_id": "c002"
+    },
+    {
+      "value": "About 1 p.m.",
+      "label": "New email stopped arriving",
+      "detail": "Dec 2, 2026, Belgian time",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Not fixed",
+      "label": "At the last reports",
+      "detail": "Evening of Dec 2, 2026",
+      "claim_id": "c005"
+    }
+  ],
+  "images": [
+    {
+      "id": "proximus-towers",
+      "title": "Proximus Towers, Brussels",
+      "file": "images/proximus-towers.jpg",
+      "alt": "Looking up at a tall glass office tower against a clear blue sky, with a glass footbridge joining it to a darker tower on the right and a curved metal canopy in the foreground.",
+      "caption": "The Proximus Towers in Brussels's North Quarter, photographed in June 2015, when they were still called the Belgacom Towers.",
+      "credit": "Fred Romero, CC BY 2.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bruxelles_-_ING_Belgacom_Towers_(1).jpg",
+      "sha256": "c83c875a191b6b4b5dd0396108241c243c1cd045df2532a0837ae3285de64ee2",
+      "width": 1920,
+      "height": 1280
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was the Proximus email outage a cyberattack? What has been said",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What went wrong with Proximus email?",
+      "group": "outage",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What does Proximus say caused it?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Has Proximus had other outages lately?",
+      "group": "history",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "About Proximus",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Proximus email outage"
+    }
+  ]
+}

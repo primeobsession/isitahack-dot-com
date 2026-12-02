@@ -1,0 +1,5 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-11-20T09:45:00+01:00,,,stated,Calls on Proximus's mobile network are impossible for half an hour; Proximus later puts it down to a software error,c008,
+t002,2026-12-02T12:00:00+01:00,,Around midday,approximate,First problems with Proximus email reported,c001,
+t003,2026-12-02T13:00:00+01:00,,About 1 p.m.,approximate,"New emails stop arriving in skynet.be and proximus.be mailboxes, customers report",c001,
+t004,2026-12-02T17:17:00+01:00,,,stated,La Libre's update: Proximus says the faulty component is still being repaired and that there was no cyberattack,c005,
