@@ -1,0 +1,113 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-dtek-kyiv-website-cyberattack",
+  "title": "DTEK Kyiv Electric Networks website cyberattack, Dec 2, 2026",
+  "also_called": [
+    "the DTEK website hack",
+    "the DTEK Kyiv website defacement"
+  ],
+  "subject": {
+    "name": "DTEK Kyiv",
+    "kind": "energy",
+    "about": "DTEK Kyiv Electric Networks runs the electricity distribution grid in Kyiv. It is part of DTEK, Ukraine's largest private investor in energy, whose grid business distributes electricity in Kyiv and the Dnipro, Donetsk and Odesa regions.",
+    "about_url": "https://en.wikipedia.org/wiki/DTEK"
+  },
+  "lead_image": "kyiv-substation",
+  "incident_type": "attack",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c004"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-02",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by DTEK, DTEK Kyiv Electric Networks, Ukraine's Center for Countering Disinformation, YASNO, any news outlet, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "The website of the company that distributes electricity across Kyiv, which residents use for power outage schedules, was defaced and taken offline. Nothing public says the electricity supply itself was affected.",
+  "who_is_affected": "People in Kyiv who use the DTEK website to check power outage schedules or report a cut. DTEK says to use its chatbot, the Kyiv Digital app, or the YASNO website and app instead. Ukraine's disinformation center warns not to open the link the defaced page showed.",
+  "known": [
+    {
+      "text": "DTEK Kyiv Electric Networks says its website was hit by a cyberattack on Dec 2, 2026 and is temporarily unavailable.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "DTEK says outage schedules can be found in its chatbot, the Kyiv Digital app and YASNO's website and app.",
+      "claim_id": "c005"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How the attackers got in, and who they are; Ukraine's disinformation center blames Russian hackers, and no investigation finding has been published.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Whether any customer data was reached.",
+      "question_id": "q006"
+    },
+    {
+      "text": "Whether any system beyond the website was affected.",
+      "question_id": "q004"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 2",
+      "label": "Website attacked",
+      "detail": "2026, by DTEK's account",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Unavailable",
+      "label": "DTEK Kyiv website",
+      "detail": "As of the afternoon of Dec 2, Kyiv time",
+      "claim_id": "c004"
+    }
+  ],
+  "images": [
+    {
+      "id": "kyiv-substation",
+      "title": "Electricity substation on Andriivska Street, Kyiv",
+      "file": "images/kyiv-substation.jpg",
+      "alt": "A pale green historic building with louvred doors behind an iron fence and trees, on a sunny street in Kyiv, with parked cars in front.",
+      "caption": "A historic electricity distribution substation on Andriivska Street in Kyiv, in September 2014. It shows the kind of grid DTEK runs in the city; this building is not part of the incident.",
+      "credit": "DmitrOst, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%D0%9F%D1%96%D0%B4%D1%81%D1%82%D0%B0%D0%BD%D1%86%D1%96%D1%8F_%D1%80%D0%BE%D0%B7%D0%BF%D0%BE%D0%B4%D1%96%D0%BB%D1%8C%D1%87%D0%B0.JPG",
+      "sha256": "9ba2346905aeb4bdfb3e20ac90317d9392c83f69dbff35e2e4f0b89e442a717d",
+      "width": 1280,
+      "height": 960
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was the DTEK Kyiv website hacked? What has been said",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is the DTEK Kyiv website back, and where are the outage schedules?",
+      "group": "outage",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Did it affect the power supply?",
+      "group": "impact",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the DTEK Kyiv website attack"
+    }
+  ]
+}
