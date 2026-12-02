@@ -1,0 +1,124 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-bred-banque-populaire-cyberattack",
+  "title": "BRED Banque Populaire cyberattack and online banking shutdown, Dec 2026",
+  "also_called": [
+    "the BRED cyberattack",
+    "the BRED app outage",
+    "the BRED data leak"
+  ],
+  "subject": {
+    "name": "BRED",
+    "kind": "finance",
+    "about": "BRED Banque Populaire is a French cooperative bank, part of the Banque Populaire network, whose customers can hold shares in it. It does commercial banking in the Paris region, Normandy and France's overseas territories, and says it has more than 1.7 million customers.",
+    "about_url": "https://www.bred.fr/"
+  },
+  "lead_image": "bred-paris",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c002"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-01",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by BRED Banque Populaire, Groupe BPCE, Wero, any news outlet, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "A bank with more than 1.7 million customers, by its own count, suspended its online banking and app for all of them after the attack. How many customers' data leaked is not known.",
+  "who_is_affected": "BRED Banque Populaire customers, who cannot use online banking, the BRED app or Wero payments for now. The bank has set up a phone line and says customers can contact their adviser. After a data leak, be wary of calls, texts or emails claiming to be from the bank, and never give out codes.",
+  "known": [
+    {
+      "text": "BRED says it was the target of a cyberattack on Dec 1, 2026 that led to a data leak.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It has temporarily suspended its online banking portal and app, and some operations and transactions.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "It says it has contacted the CNIL, France's data protection authority, about personal data.",
+      "claim_id": "c004"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What data was taken, and how many customers it concerns.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Who was behind the attack, and how they got in.",
+      "question_id": "q005"
+    },
+    {
+      "text": "When online banking and the app will be back.",
+      "question_id": "q002"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 1",
+      "label": "Attack",
+      "detail": "2026, by the bank's account",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Suspended",
+      "label": "Online banking and app",
+      "detail": "As of the bank's Dec 2 notice",
+      "claim_id": "c002"
+    }
+  ],
+  "images": [
+    {
+      "id": "bred-paris",
+      "title": "BRED head office, Paris",
+      "file": "images/bred-paris.jpg",
+      "alt": "A tall office block with the word BRED on its roof, seen across the river Seine from beside a moored barge.",
+      "caption": "BRED Banque Populaire's head office on the Quai de la Rapée in Paris, seen across the Seine. The photograph is undated.",
+      "credit": "Ji-Elle, public domain, via Wikimedia Commons",
+      "rights": "public-domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:BRED-Paris.JPG",
+      "sha256": "8d4465846c2607a4daf05c008dc49b4fdbac547fb0dc6c6674ccb89edf0cebf9",
+      "width": 1280,
+      "height": 960
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was BRED hacked? What the bank has said",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Why can't I use BRED online banking or the app?",
+      "group": "outage",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was money or data taken?",
+      "group": "impact",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is the bank doing about it?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the BRED cyberattack"
+    }
+  ]
+}
