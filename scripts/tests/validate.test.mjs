@@ -19,6 +19,7 @@ import { clip } from "../html.mjs";
 import { emptyUpdates } from "../changes.mjs";
 import { renderPlate } from "../plate.mjs";
 import { blockedSources, blockedList } from "../blocked.mjs";
+import { parseLeads, leadOpen } from "../due.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
 const SLUG = "2026-01-example-city-water-portal";
@@ -518,4 +519,17 @@ test("the blocked list puts first what an answer rests on with nothing else read
     for (const s of loaded.t.sources) s.link_status = "ok";
     assert.deepEqual(blockedSources(loaded), [], "nothing is listed when nothing is blocked");
   } finally { rmSync(base, { recursive: true, force: true }); }
+});
+
+// ---------- what a story-checks run has to do ----------
+test("a lead is one line naming the story, when it was written and what is new", () => {
+  const leads = parseLeads("# Leads\n\n- `2026-01-example-city-water-portal` · 2026-01-13T09:00:00-05:00 · The utility posted a cause. https://water.example.org\n- not a lead\n");
+  assert.deepEqual(leads, [{ slug: "2026-01-example-city-water-portal", at: "2026-01-13T09:00:00-05:00", text: "The utility posted a cause. https://water.example.org" }]);
+});
+test("a lead stays open until a check or update is filed after it", () => {
+  const lead = { slug: "x", at: "2026-01-13T09:00:00-05:00", text: "" };
+  assert.equal(leadOpen(lead, [{ change_type: "checked_no_change", logged_at: "2026-01-13T08:00:00-05:00" }]), true, "a row from before the lead leaves it open");
+  assert.equal(leadOpen(lead, [{ change_type: "presentation", logged_at: "2026-01-13T10:00:00-05:00" }]), true, "a wording-only row leaves it open");
+  assert.equal(leadOpen(lead, [{ change_type: "updated", logged_at: "2026-01-13T10:00:00-05:00" }]), false, "an update after it closes it");
+  assert.equal(leadOpen(lead, [{ change_type: "checked_no_change", logged_at: "2026-01-13T10:00:00-05:00" }]), false, "so does a check that found nothing");
 });
