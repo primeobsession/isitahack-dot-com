@@ -1,0 +1,161 @@
+{
+  "format_version": 1,
+  "slug": "2026-11-medical-note-data-breach",
+  "title": "Medical Note data breach, Nov 2026",
+  "also_called": [
+    "the Medical Note unauthorized access",
+    "the Hospital Manager breach"
+  ],
+  "subject": {
+    "name": "Medical Note",
+    "kind": "health",
+    "about": "Medical Note is a Japanese medical information service run by MedicalNote, Inc. of Tokyo. Its website for patients, written with more than 4,000 doctors, has about 12 million users a month, and the company also sells services to hospitals, drug makers and insurers.",
+    "about_url": "https://medicalnote.co.jp/businessmodel"
+  },
+  "lead_image": "medical-note-notice",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c010"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-11-25",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by MedicalNote, Inc., Atsugi City, Atsugi City Hospital, Toyama Red Cross Hospital, Kuma Hospital, Sapporo Hakuyokai Hospital, Sapporo Shuyukai Hospital, the Tokyo Metropolitan Police Department, the Personal Information Protection Commission, ITmedia, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "A nationwide medical information service in Japan: about 577,000 member records, 12,428 hospital booking records and 5,858 private consultations leaked or may have leaked, and all its services are down. The counts overlap.",
+  "who_is_affected": "Medical Note members; patients who booked hospital appointments through its Hospital Manager system, including at Atsugi City Hospital and Toyama Red Cross Hospital; users of its online consultations; and people who emailed it. Ignore messages asking for passwords or payment in its name.",
+  "known": [
+    {
+      "text": "Medical Note says a third party got into the systems behind its services on Nov 25 and 26, 2026, and took information.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says about 577,000 member records, mostly email addresses, leaked or may have leaked.",
+      "claim_id": "c006"
+    },
+    {
+      "text": "It says names, contact details and booking details from 12,428 hospital appointments, and the content of 5,858 private medical consultations, leaked or may have leaked.",
+      "claim_id": "c004"
+    },
+    {
+      "text": "The intruder changed the passwords of some member accounts, the company says.",
+      "claim_id": "c009"
+    },
+    {
+      "text": "All of Medical Note's services have been suspended since midnight on Dec 1, Japan time, with no date to resume.",
+      "claim_id": "c010"
+    },
+    {
+      "text": "Atsugi City Hospital and Toyama Red Cross Hospital say their patients' details may have leaked through the booking system.",
+      "claim_id": "c014"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How the intruder got in.",
+      "question_id": "q006"
+    },
+    {
+      "text": "Who was behind it.",
+      "question_id": "q007"
+    },
+    {
+      "text": "How many people in all are affected: the company's counts overlap and may change.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Which other hospitals' patients are affected: Medical Note has not published a list.",
+      "question_id": "q004"
+    },
+    {
+      "text": "When the services will return.",
+      "question_id": "q003"
+    }
+  ],
+  "figures": [
+    {
+      "value": "577,000",
+      "label": "Member records",
+      "detail": "Medical Note ID records, mostly email addresses, the company says, as of Nov 30",
+      "claim_id": "c006"
+    },
+    {
+      "value": "12,428",
+      "label": "Hospital booking records",
+      "detail": "Names, contact details and booking details from Hospital Manager",
+      "claim_id": "c004"
+    },
+    {
+      "value": "5,858",
+      "label": "Private consultations",
+      "detail": "From 3,684 people, without names or contact details, the company says",
+      "claim_id": "c005"
+    },
+    {
+      "value": "Nov 25-26",
+      "label": "When the intruder got in",
+      "detail": "Japan time, according to the company",
+      "claim_id": "c001"
+    }
+  ],
+  "images": [
+    {
+      "id": "medical-note-notice",
+      "title": "Medical Note's notice on the data leak",
+      "file": "images/medical-note-notice.jpg",
+      "alt": "The top of MedicalNote, Inc.'s news release page dated Dec 1, 2026, with a photo banner of a stethoscope on papers, headed in Japanese 'Apology and notice regarding the leak of personal information due to unauthorized access to our services'.",
+      "caption": "Screenshot of Medical Note's notice, Dec 1, 2026.",
+      "credit": "MedicalNote, Inc., screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "e76e14f928500db803657e1036a7feb03a4a56778e44423345ead6fa951a8a40",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Who got into Medical Note's systems?",
+      "group": "attack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What information leaked?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who uses Medical Note's Hospital Manager, and were they affected?",
+      "group": "users",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is Medical Note working?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who is investigating?",
+      "group": "investigation",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Medical Note breach"
+    }
+  ]
+}
