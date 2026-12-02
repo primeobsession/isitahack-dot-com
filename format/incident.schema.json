@@ -168,6 +168,7 @@
         }
       }
     },
+    "sectionPlace": { "enum": ["what-happened", "said", "research"], "description": "Where the section appears: under \"What happened?\" (the timeline's default), under \"Everything that has been said\" (the default for everything else), or on the story's research page, a second page linked from the story that holds side lines of inquiry. Nothing is folded away on either page." },
     "sectionClaims": {
       "type": "object", "additionalProperties": false, "required": ["type", "title", "group"],
       "properties": {
@@ -175,36 +176,37 @@
         "title": { "$ref": "#/$defs/title", "description": "Section heading." },
         "group": { "$ref": "#/$defs/id", "description": "Which group of claims.csv rows to show." },
         "intro": { "type": "string", "maxLength": 300, "description": "A sentence or two above the rows." },
-        "open": { "type": "boolean", "description": "true to show the section expanded when the page loads." }
+        "open": { "type": "boolean", "description": "true to show the section expanded when the page loads." },
+        "in": { "$ref": "#/$defs/sectionPlace" }
       }
     },
     "sectionTimeline": {
       "type": "object", "additionalProperties": false, "required": ["type", "title"],
-      "properties": { "type": { "const": "timeline" }, "title": { "$ref": "#/$defs/title" }, "intro": { "type": "string", "maxLength": 300 }, "open": { "type": "boolean" } }
+      "properties": { "type": { "const": "timeline" }, "title": { "$ref": "#/$defs/title" }, "intro": { "type": "string", "maxLength": 300 }, "open": { "type": "boolean" }, "in": { "$ref": "#/$defs/sectionPlace" } }
     },
     "sectionQuestions": {
       "type": "object", "additionalProperties": false, "required": ["type", "title"],
-      "properties": { "type": { "const": "questions" }, "title": { "$ref": "#/$defs/title" }, "intro": { "type": "string", "maxLength": 300 }, "open": { "type": "boolean" } }
+      "properties": { "type": { "const": "questions" }, "title": { "$ref": "#/$defs/title" }, "intro": { "type": "string", "maxLength": 300 }, "open": { "type": "boolean" }, "in": { "$ref": "#/$defs/sectionPlace" } }
     },
     "sectionQuotes": {
       "type": "object", "additionalProperties": false, "required": ["type", "title", "group"],
-      "properties": { "type": { "const": "quotes" }, "title": { "$ref": "#/$defs/title" }, "group": { "$ref": "#/$defs/id", "description": "Which group of quotes.csv rows to show." }, "intro": { "type": "string", "maxLength": 300 }, "open": { "type": "boolean" } }
+      "properties": { "type": { "const": "quotes" }, "title": { "$ref": "#/$defs/title" }, "group": { "$ref": "#/$defs/id", "description": "Which group of quotes.csv rows to show." }, "intro": { "type": "string", "maxLength": 300 }, "open": { "type": "boolean" }, "in": { "$ref": "#/$defs/sectionPlace" } }
     },
     "sectionChart": {
       "type": "object", "additionalProperties": false, "required": ["type", "id"],
-      "properties": { "type": { "const": "chart" }, "id": { "$ref": "#/$defs/id", "description": "A chart defined in 'charts'." }, "open": { "type": "boolean" } }
+      "properties": { "type": { "const": "chart" }, "id": { "$ref": "#/$defs/id", "description": "A chart defined in 'charts'." }, "open": { "type": "boolean" }, "in": { "$ref": "#/$defs/sectionPlace" } }
     },
     "sectionImage": {
       "type": "object", "additionalProperties": false, "required": ["type", "id"],
-      "properties": { "type": { "const": "image" }, "id": { "$ref": "#/$defs/id", "description": "An image defined in 'images'." }, "open": { "type": "boolean" } }
+      "properties": { "type": { "const": "image" }, "id": { "$ref": "#/$defs/id", "description": "An image defined in 'images'." }, "open": { "type": "boolean" }, "in": { "$ref": "#/$defs/sectionPlace" } }
     },
     "sectionTable": {
       "type": "object", "additionalProperties": false, "required": ["type", "id"],
-      "properties": { "type": { "const": "table" }, "id": { "$ref": "#/$defs/id", "description": "A table defined in 'tables'." }, "open": { "type": "boolean" } }
+      "properties": { "type": { "const": "table" }, "id": { "$ref": "#/$defs/id", "description": "A table defined in 'tables'." }, "open": { "type": "boolean" }, "in": { "$ref": "#/$defs/sectionPlace" } }
     },
     "sectionNote": {
       "type": "object", "additionalProperties": false, "required": ["type", "title", "file"],
-      "properties": { "type": { "const": "note" }, "title": { "$ref": "#/$defs/title" }, "file": { "type": "string", "pattern": "^notes/[a-z0-9-]+\\.md$", "description": "A Markdown file of free narrative. Use sparingly: anything with a label belongs in claims.csv." }, "open": { "type": "boolean" } }
+      "properties": { "type": { "const": "note" }, "title": { "$ref": "#/$defs/title" }, "file": { "type": "string", "pattern": "^notes/[a-z0-9-]+\\.md$", "description": "A Markdown file of free narrative. Use sparingly: anything with a label belongs in claims.csv." }, "open": { "type": "boolean" }, "in": { "$ref": "#/$defs/sectionPlace" } }
     }
   }
 }

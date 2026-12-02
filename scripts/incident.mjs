@@ -50,7 +50,11 @@ export const EVIDENCE_GLOSS = {
   Reported: "Sourced reporting or one party's word. Nobody independent has confirmed it.",
   "Not established": "Nothing public settles it either way.",
 };
-const STANDARD_NOTE = `<strong>Not verified: initial investigation only.</strong> Nothing on this page is absolutely confirmed. It is an early look based only on publicly available sources, and it should not be treated as verified fact. Even items labeled "Confirmed" only mean a public source reports them.`;
+// Said once on every story, beside what is known: what the page is, and what its labels mean.
+// It must agree with the label rules (manual section 2.5) and with EVIDENCE_GLOSS above.
+const NOTE_LEAD = "Not a final verdict.";
+const NOTE_TEXT = "This page rests only on public sources: the desk has no inside access and does not investigate, so new facts can change it. Confirmed means the organization's own statement, an official source or two independent sources say it. Reported means sourced reporting or one party's word that nobody independent has confirmed. When an organization says it was not hacked, that stays Reported until someone else says the same.";
+const STANDARD_NOTE = `<strong>${NOTE_LEAD}</strong> ${NOTE_TEXT}`;
 const two = (n) => String(n).padStart(2, "0");
 
 // When the next check is due, by the decided cadence (operations manual section 3): every hour
@@ -71,14 +75,18 @@ export function quietChecks(log) {
 }
 // A check due at a time of day, not by the end of a day.
 export const timedCheck = (next) => next.every === "hour" || next.every === "6 hours";
-export const CADENCES = { hour: "every hour while it is down, for the story's first three days", "6 hours": "every six hours while it is down and nothing is changing", "still down": "once a day while it is still down", day: "once a day for the first three days", "3 days": "every three days until it is resolved", week: "once a week now it is resolved" };
+export const CADENCES = { hour: "every hour while it is down, for the story's first three days", "6 hours": "every six hours while it is down and nothing is changing", "still down": "once a day while it is still down", day: "once a day for the first three days", "3 days": "every three days until it is resolved", unsettled: "once a day while a story this big has no answer", week: "once a week now it is resolved" };
 // The words for a next check: a daily check on something still down has its own.
-export const cadenceText = (next) => CADENCES[next.down ? "still down" : next.every];
+export const cadenceText = (next) => CADENCES[next.down ? "still down" : next.unsettled ? "unsettled" : next.every];
+// A story sized Large or Nation-level whose main answer is still Not established is checked daily
+// until it has one, so the news that settles it is not missed between checks three days apart.
+// Added Dec 1, 2026, after the FAA's root cause came out between two such checks.
+export const BIG = new Set(["Large", "Nation-level", "Nation-level potential"]);
 function atOffset(ms, offset) {
   const mins = offset === "Z" ? 0 : (offset[0] === "-" ? -1 : 1) * (+offset.slice(1, 3) * 60 + +offset.slice(4, 6));
   return `${new Date(ms + mins * 6e4).toISOString().slice(0, 19)}${offset}`;
 }
-export function nextCheck({ status, service, first_published, last_checked, quiet_checks = 0 }) {
+export function nextCheck({ status, service, first_published, last_checked, quiet_checks = 0, unsettled_big = false }) {
   const offset = String(last_checked || "").match(/T.*(Z|[+-]\d\d:\d\d)$/)?.[1];
   if (status === "closed" || !offset) return null;
   const dayOf = (iso) => Date.parse(`${atOffset(Date.parse(iso), offset).slice(0, 10)}T00:00:00Z`);
@@ -86,9 +94,10 @@ export function nextCheck({ status, service, first_published, last_checked, quie
   const early = (day - dayOf(first_published || last_checked)) / DAY < 3;
   const down = Boolean(service) && service.state !== "back";
   if (down && early) return quiet_checks >= QUIET_RUN ? { every: "6 hours", due: atOffset(Date.parse(last_checked) + 6 * HOUR, offset) } : { every: "hour", due: atOffset(Date.parse(last_checked) + HOUR, offset) };
-  const days = down || (early && status !== "resolved") ? 1 : status === "resolved" ? 7 : 3;
+  const unsettled = !down && !early && status !== "resolved" && unsettled_big;
+  const days = down || unsettled || (early && status !== "resolved") ? 1 : status === "resolved" ? 7 : 3;
   const next = { every: days === 7 ? "week" : days === 1 ? "day" : "3 days", due: `${new Date(day + days * DAY).toISOString().slice(0, 10)}T23:59:00${offset}` };
-  return down ? { ...next, down: true } : next;
+  return down ? { ...next, down: true } : unsettled ? { ...next, unsettled: true } : next;
 }
 // "by 4:12 PM ET, Nov 24" for an hourly check, "by the end of Nov 27, 2026" for the rest.
 export const dueText = (next) => (timedCheck(next) ? fmtDate(next.due) : `the end of ${fmtDay(next.due)}`);
@@ -128,7 +137,7 @@ export function summarize({ head, t }) {
   return {
     slug: head.slug, title: head.title, status: head.status, incident_date: head.incident_date, disclaimer: head.disclaimer,
     last_updated: latest.logged_at, last_checked: checked.logged_at,
-    next_check: nextCheck({ status: head.status, service: stateClaim && head.service, first_published: first, last_checked: checked.logged_at, quiet_checks: quietChecks(t.update_log) }),
+    next_check: nextCheck({ status: head.status, service: stateClaim && head.service, first_published: first, last_checked: checked.logged_at, quiet_checks: quietChecks(t.update_log), unsettled_big: BIG.has(head.size) && main?.label === "Not established" }),
     first_published: first, also_called: alsoCalled(head),
     latest: { at: latest.logged_at, headline: latest.headline, summary: latest.summary },
     question: { text: main.question_text, answer: main.answer_text, label: main.label, claim_ids: main.claim_ids },
@@ -217,8 +226,19 @@ export function renderIncident(loaded, { root, dataHref, dir, repo, follow = "",
   const sum = summarize(loaded);
   const claims = new Map(t.claims.map((c) => [c.claim_id, c]));
   const sources = new Map(t.sources.map((s) => [s.source_id, s]));
-  const shownGroups = new Set(head.sections.filter((s) => s.type === "claims").map((s) => s.group));
+  // A section sits under "what happened", under "everything that has been said" (the default),
+  // or on the story's research page, a second page for side lines of inquiry. Nothing on either
+  // page is folded away; the research page is linked from the story.
+  const placeOf = (s) => s.in || (s.type === "timeline" ? "what-happened" : "said");
+  const pageOf = (s) => (placeOf(s) === "research" ? "research" : "story");
+  const FILES = { story: `${head.slug}.html`, research: `${head.slug}-research.html` };
+  const groupPage = new Map(head.sections.filter((s) => s.type === "claims").map((s) => [s.group, pageOf(s)]));
+  const timelineSection = head.sections.find((s) => s.type === "timeline");
+  const timelinePage = timelineSection ? pageOf(timelineSection) : null;
   const eventByClaim = new Map(t.timeline.map((e) => [e.claim_id, e]));
+  // The page being written, so a link to the other page names its file.
+  let page = "story";
+  const at = (target, anchor) => `${target === page ? "" : FILES[target]}#${anchor}`;
 
   const sourceLink = (id) => { const s = sources.get(id); return linkTag(s.source_url, esc(s.source_name)); };
   const sourceLine = (id) => {
@@ -230,8 +250,8 @@ export function renderIncident(loaded, { root, dataHref, dir, repo, follow = "",
   // Where a mention of a claim should link: its row, its timeline event, or its primary source.
   const claimHref = (id) => {
     const c = claims.get(id);
-    if (shownGroups.has(c.group)) return `#${id}`;
-    if (eventByClaim.has(id)) return `#${eventByClaim.get(id).event_id}`;
+    if (groupPage.has(c.group)) return at(groupPage.get(c.group), id);
+    if (timelinePage && eventByClaim.has(id)) return at(timelinePage, eventByClaim.get(id).event_id);
     return sources.get(c.source_ids[0]).source_url;
   };
   const claimBody = (c) => `<p><span class="field">Why it supports</span> ${esc(c.why_it_supports)}</p>${c.detail ? `\n<p>${inline(c.detail)}</p>` : ""}
@@ -245,10 +265,12 @@ ${c.source_ids.map(sourceLine).join("\n")}
   for (const reserved of ["glance", "update-log", "sources", "main", "the-question", "what-is-it", "what-happened", "is-it-back", "who-is-affected", "how-big", "what-has-been-said", "numbers", "raw-files"]) ids.set(reserved, 1);
   // The page is one scroll: the questions a reader asks, in the order they ask them. Nothing is
   // folded away. A block is one titled part inside a question; `sub` says which question.
-  const subToc = [];
-  const fold = ({ title, count = "", body, id, sub = "what-has-been-said" }) => {
+  const plural = (n, one, many) => `${n} ${n === 1 ? one : many}`;
+  const subToc = [], researchToc = [];
+  let tocSink = subToc, defaultSub = "what-has-been-said";
+  const fold = ({ title, count = "", body, id, sub = defaultSub }) => {
     const sid = id || uniqueId(title);
-    subToc.push({ id: sid, name: title, count, sub });
+    tocSink.push({ id: sid, name: title, count, sub });
     return `<section class="block" id="${esc(sid)}">
 <div class="block-head"><h3>${esc(title)}</h3>${count !== "" ? `<span class="count">${esc(count)}</span>` : ""}</div>
 <div class="fold-body">
@@ -276,13 +298,13 @@ ${body}
         const repeats = c.why_it_supports.startsWith(c.summary) || c.summary.startsWith(c.why_it_supports);
         // The claim's full evidence is listed once, under "everything that has been said"; the
         // timeline points to it. A claim shown nowhere else keeps its evidence here.
-        const body = shownGroups.has(c.group)
-          ? `${basis}<p class="meta"><a class="ref" href="#${esc(c.claim_id)}">Evidence and sources</a></p>`
+        const body = groupPage.has(c.group)
+          ? `${basis}<p class="meta"><a class="ref" href="${esc(claimHref(c.claim_id))}">Evidence and sources</a></p>`
           : `${repeats ? "" : `<p>${esc(c.summary)}</p>\n`}${basis}${claimBody(c)}`;
         return row({ id: e.event_id, lead: when, title: esc(e.event_text), trail: pill(c.label), body });
       });
       const zone = events.length ? fmtDate(events[0].event_time).split(" ").pop() : "";
-      return fold({ title: s.title, count: events.length, sub: "what-happened", body: `${intro(s)}<p class="meta">Times are ${zone === "ET" ? "Eastern" : esc(zone)}.</p>\n<div class="rows rows-timeline">\n${rows.join("\n")}\n</div>` });
+      return fold({ title: s.title, count: events.length, body: `${intro(s)}<p class="meta">Times are ${zone === "ET" ? "Eastern" : esc(zone)}.</p>\n<div class="rows rows-timeline">\n${rows.join("\n")}\n</div>` });
     },
     questions(s) {
       const rows = t.questions.map((q) => {
@@ -336,11 +358,26 @@ ${tableHtml(headRow, body)}` });
       return fold({ title: s.title, body: `<div class="prose">\n${blocks.join("\n")}\n</div>` });
     },
   };
-  // The timeline answers "what happened", so it sits there; every other section is part of
-  // "everything that has been said", in the order the incident lists them.
-  const timelineSection = head.sections.find((s) => s.type === "timeline");
-  const timelineHtml = timelineSection ? renderers.timeline(timelineSection) : "";
-  const sectionsHtml = head.sections.filter((s) => s.type !== "timeline").map((s) => renderers[s.type](s)).join("\n\n");
+  // The timeline answers "what happened", so it sits there unless the incident moves it; every
+  // other section is part of "everything that has been said", in the order the incident lists
+  // them, unless it says otherwise.
+  const renderAt = (place) => head.sections.filter((s) => placeOf(s) === place).map((s) => renderers[s.type](s)).join("\n\n");
+  defaultSub = "what-happened";
+  const timelineHtml = renderAt("what-happened");
+  defaultSub = "what-has-been-said";
+  const sectionsHtml = renderAt("said");
+  const researchSections = head.sections.filter((s) => placeOf(s) === "research");
+  page = "research"; tocSink = researchToc;
+  const researchHtml = renderAt("research");
+  page = "story"; tocSink = subToc;
+  const researchTitles = researchToc.map((x) => `${esc(x.name)}${x.count !== "" ? ` (${esc(x.count)})` : ""}`);
+  const researchLink = researchSections.length
+    ? fold({ title: "The research file", id: "research-file", body: `<p>The side lines of inquiry behind this story have a page of their own: ${listOf(researchTitles)}. Everything there is labelled and sourced the same way.</p>
+<p><a class="button secondary" href="${esc(FILES.research)}">Open the research file</a></p>` })
+    : "";
+  const timelineElsewhere = timelinePage === "research"
+    ? `<p class="meta">The full timeline, ${plural(t.timeline.length, "event", "events")}, is in the <a href="${esc(FILES.research)}#${esc(researchToc.find((x) => x.name === timelineSection.title)?.id || "")}">research file</a>.</p>`
+    : "";
 
   // A check that found nothing is one line: when, and what was still true. Its working note
   // stays in the data. Every other entry shows its headline and its note.
@@ -377,18 +414,21 @@ ${tableHtml(headRow, body)}` });
   const SIZE_BARS = { Local: 1, Regional: 2, Large: 3, "Nation-level": 4, "Nation-level potential": 4 };
   const potential = head.size === "Nation-level potential";
   const sizeLine = `${sizeBars(SIZE_BARS[head.size], { potential, label: `Size: ${head.size}` })}<strong>${esc(potential ? "Nation-level, but only if the worst case were true" : head.size)}</strong>`;
-  const STATE_TAGS = { down: ["ftag-down", "Down now"], "partly-back": ["ftag-partly", "Partly back"], back: ["ftag-kind", "Back"] };
+  // The tags sit beside the answer, so each says what it is about.
+  const STATE_TAGS = { down: ["ftag-down", "Service down now"], "partly-back": ["ftag-partly", "Service partly back"], back: ["ftag-kind", "Service back"] };
   const stateTag = sum.service ? `<span class="ftag ${STATE_TAGS[sum.service.state][0]}">${STATE_TAGS[sum.service.state][1]}</span>` : "";
   // Following by email: one message when the story changes. A closed story is not checked again.
   const followCta = follow && head.status !== "closed"
     ? `\n<p class="follow-cta"><a class="button secondary" href="${esc(`${follow}?story=${encodeURIComponent(head.slug)}`)}" rel="noopener">Follow this story by email</a><span class="meta">An email when the answer or the facts change. No account, and you can stop any time.</span></p>`
     : "";
+  // "Still unclear" is always Not established, so there the strength line would only repeat it.
+  const strengthLine = group.key === "unclear" ? "" : `<p class="answer-refs"><span class="field">Strength of the evidence</span> ${pill(q.label)} <span class="meta">${esc(EVIDENCE_GLOSS[q.label] || "")}</span></p>`;
   const lead = `<section class="answer-box" aria-labelledby="the-question">
 <div class="answer-head"><p class="kicker">Is it a hack? The short answer</p>${answerPill(group, "answer-pill")}</div>
 <p class="answer">${esc(withoutAnswerWords(q.answer, group))}</p>
 <p class="answer-means"><strong>${esc(group.short)}</strong> is one of this site's four answers. ${esc(group.means)} <a href="${root}how-it-works.html#answers">What the four answers mean</a></p>
-<p class="answer-facts">${stateTag}<span class="size-line">${sizeLine}</span></p>
-<p class="answer-refs"><span class="field">Strength of the evidence</span> ${pill(q.label)} <span class="meta">${esc(EVIDENCE_GLOSS[q.label] || "")}</span></p>
+<p class="answer-facts">${stateTag}<span class="size-line"><span class="field">Reach</span>${sizeLine}</span></p>
+${strengthLine}
 <p class="answer-refs"><span class="field">Rests on</span> ${q.claim_ids.map((id) => `<a href="${esc(claimHref(id))}">${esc(claims.get(id).claim_text)}</a>`).join(" · ")}</p>
 ${verdictNote}
 </section>${followCta}
@@ -403,13 +443,24 @@ ${evidenceBar(sum.tally, sum.tally_title)}
 </section>`;
 
   // ---------- the page: the questions a reader asks, in the order they ask them ----------
-  const plural = (n, one, many) => `${n} ${n === 1 ? one : many}`;
-  const allTally = Object.fromEntries(LABELS.map((l) => [l, t.claims.filter((c) => c.label === l).length]));
+  // Which claims the story page itself shows; the rest are on the research page.
+  const onStory = (c) => (groupPage.has(c.group) ? groupPage.get(c.group) === "story" : timelinePage === "story" && eventByClaim.has(c.claim_id));
+  const storyClaims = researchSections.length ? t.claims.filter(onStory) : t.claims;
+  const researchCount = t.claims.length - storyClaims.length;
+  // With a research page, the story lists the sources its own claims, charts and pictures rest
+  // on; the research page lists them all.
+  const cited = new Set([...storyClaims.flatMap((c) => c.source_ids), ...(head.charts || []).flatMap((c) => c.source_ids || []), ...(head.images || []).map((i) => i.source_id).filter(Boolean)]);
+  const storySources = researchSections.length ? t.sources.filter((s) => cited.has(s.source_id)) : t.sources;
+  const moreSources = t.sources.length - storySources.length;
+  const storySourcesHtml = researchSections.length
+    ? `<ol class="source-lines numbered">\n${storySources.map((s) => sourceLine(s.source_id)).join("\n")}\n</ol>${moreSources ? `\n<p class="meta">${plural(moreSources, "more source is", "more sources are")} listed in the <a href="${esc(FILES.research)}#sources">research file</a>.</p>` : ""}`
+    : sourcesHtml;
+  const allTally = Object.fromEntries(LABELS.map((l) => [l, storyClaims.filter((c) => c.label === l).length]));
   const about = head.subject.about;
   const hostOf = (url) => new URL(url).hostname.replace(/^www\./, "");
   const parts = [
     about && { id: "what-is-it", name: `What is ${head.subject.name}?`, html: `<p class="q-lede">${esc(about)}</p>\n<p class="meta">From ${linkTag(head.subject.about_url, esc(hostOf(head.subject.about_url)))}</p>` },
-    { id: "what-happened", name: "What happened?", html: `<div class="latest-box"><p class="kicker accent">The latest · ${timeTag(sum.latest.at)}</p><p class="latest-headline">${esc(sum.latest.headline)}</p></div>${tiles ? `\n<ul class="tiles" id="numbers">\n${tiles}\n</ul>` : ""}${timelineHtml ? `\n${timelineHtml}` : ""}` },
+    { id: "what-happened", name: "What happened?", html: `<div class="latest-box"><p class="kicker accent">The latest · ${timeTag(sum.latest.at)}</p><p class="latest-headline">${esc(sum.latest.headline)}</p></div>${tiles ? `\n<ul class="tiles" id="numbers">\n${tiles}\n</ul>` : ""}${timelineHtml ? `\n${timelineHtml}` : ""}${timelineElsewhere ? `\n${timelineElsewhere}` : ""}` },
     sum.service && { id: "is-it-back", name: sum.service.state === "back" ? "Is it back?" : "Is it still down?", html: `<p class="q-lede"><strong>${esc(SERVICE_STATES[sum.service.state])}.</strong> ${esc(sum.service.text.replace(/[.\s]+$/, ""))}. <a class="ref" href="${esc(claimHref(sum.service.claim_id))}">evidence</a></p>${sum.service.as_of ? `\n<p class="meta">Checked ${timeTag(sum.service.as_of)}</p>` : ""}` },
     { id: "who-is-affected", name: "Does it affect me?", html: `<p class="q-lede">${esc(head.who_is_affected)}</p>` },
     { id: "how-big", name: "How big is it?", html: `<p class="size-line">${sizeLine}</p>\n<p class="q-lede">${esc(head.size_basis)}</p>` },
@@ -421,10 +472,10 @@ ${evidenceBar(sum.tally, sum.tally_title)}
 <p>${STANDARD_NOTE}</p>
 <p>${esc(head.disclaimer)}</p>
 </aside>` },
-    { id: "what-has-been-said", name: "Everything that has been said", count: t.claims.length, html: `<p class="meta">${plural(t.claims.length, "claim", "claims")}, each with a label saying how well it is supported and the sources it rests on.</p>
+    { id: "what-has-been-said", name: "Everything that has been said", count: storyClaims.length, html: `<p class="meta">${plural(storyClaims.length, "claim", "claims")}, each with a label saying how well it is supported and the sources it rests on.${researchCount ? ` ${plural(researchCount, "more is", "more are")} in the research file.` : ""}</p>
 ${evidenceBar(allTally, "Every claim on this page, by label")}
-${sectionsHtml}` },
-    { id: "sources", name: "Where this comes from", count: t.sources.length, html: sourcesHtml },
+${sectionsHtml}${researchLink ? `\n\n${researchLink}` : ""}` },
+    { id: "sources", name: "Where this comes from", count: storySources.length, html: storySourcesHtml },
     { id: "update-log", name: "Every update", count: t.update_log.length, html: logHtml },
   ].filter(Boolean);
   const main = `${parts.map((p) => `<section class="q" id="${p.id}">\n<h2>${esc(p.name)}</h2>\n${p.html}\n</section>`).join("\n\n")}
@@ -448,7 +499,31 @@ ${sectionsHtml}` },
     crumb: `<a href="${root}#incidents">Incidents</a> / ${esc(TYPES[head.incident_type])} · ${timeTag(head.incident_date)}`,
     title: esc(q.text), titleId: "the-question", historyPath: `data/incidents/${head.slug}`,
   });
-  return { main: html, sum };
+  // The research page: the sections the incident moves off the story, then the same sources.
+  let research = null;
+  if (researchSections.length) {
+    const rToc = [{ id: "the-question", name: "What this page is", n: "01" }, ...researchToc.map((x) => ({ ...x, sub: undefined }))];
+    rToc.push({ id: "sources", name: "Where this comes from", n: two(rToc.length + 1), count: t.sources.length });
+    const rLead = `<section class="answer-box" aria-labelledby="the-question">
+<div class="answer-head"><p class="kicker">The research file</p>${answerPill(group, "answer-pill")}</div>
+<p class="answer">The side lines of inquiry behind <a href="${esc(FILES.story)}">${esc(q.text)}</a> The answer, what happened and the evidence that decides it are on the story page. Nothing here changes that answer.</p>
+</section>`;
+    const rMain = `<section class="q" id="research">
+<h2>Side lines of inquiry</h2>
+${researchHtml}
+</section>
+
+<section class="q" id="sources">
+<h2>Where this comes from</h2>
+${sourcesHtml}
+</section>`;
+    research = incidentLayout({
+      root, slug: head.slug, repo, others, toc: rToc, lead: rLead, main: rMain, facts: "", media: "",
+      crumb: `<a href="${root}#incidents">Incidents</a> / <a href="${esc(FILES.story)}">${esc(head.title)}</a> / Research file`,
+      title: `Research file: ${esc(head.title)}`, titleId: "the-question", historyPath: `data/incidents/${head.slug}`,
+    });
+  }
+  return { main: html, sum, research };
 }
 
 // ---------- Markdown export ----------
@@ -471,7 +546,7 @@ export function incidentMarkdown(loaded, { dataPath }) {
   out.push(`Incident: ${head.title}.${sum.also_called ? ` ${sum.also_called}` : ""} First published ${fmtDay(sum.first_published)}; last updated ${fmtDate(sum.last_updated)}.`);
   const lead = head.lead_image && (head.images || []).find((x) => x.id === head.lead_image);
   if (lead) out.push(`Picture: ${lead.caption ? `${lead.caption} ` : ""}Image: ${lead.credit}${lead.source_url ? ` (${lead.source_url})` : ""}.`);
-  out.push(`> **Not verified: initial investigation only.** Nothing on this page is absolutely confirmed. It is an early look based only on publicly available sources, and it should not be treated as verified fact. Even items labeled "Confirmed" only mean a public source reports them. ${head.disclaimer}`);
+  out.push(`> **${NOTE_LEAD}** ${NOTE_TEXT}`);
   if (head.subject.about) out.push(`## What is ${head.subject.name}?\n\n${head.subject.about} (${head.subject.about_url})`);
   out.push(sum.verdict ? `Final verdict: **${sum.verdict}**, approved by the site's owner on ${fmtDay(sum.verdict_approved_at)}.` : `This is the current answer, not a final verdict.`);
   out.push(`## The latest\n\n${fmtDate(sum.latest.at)}: **${sum.latest.headline}** ${sum.latest.summary}`);

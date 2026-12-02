@@ -222,7 +222,7 @@ function loadTyped(dir) {
   return { ...sum, typed: true, loaded, dataPath, anatomy: { claim: first, source }, files: { page: `incidents/${sum.slug}.md`, html: `incidents/${sum.slug}.html`, data: `${dataPath}/` } };
 }
 function writeTyped(i, others, out) {
-  const { main } = renderIncident(i.loaded, { root: "../", dataHref: `../${i.dataPath}`, dir: i.loaded.dir, repo: SITE.repo, follow: SITE.follow, others });
+  const { main, research } = renderIncident(i.loaded, { root: "../", dataHref: `../${i.dataPath}`, dir: i.loaded.dir, repo: SITE.repo, follow: SITE.follow, others });
   // The page title is the question people ask, then the site name.
   const path = `incidents/${i.slug}.html`, url = `${SITE.url}/${path}`;
   // What a search result or a shared link prints under the title. The title is already the
@@ -255,6 +255,12 @@ function writeTyped(i, others, out) {
     root: "../", banner: statusBanner(i), body: main, disclaimer: i.disclaimer, markdown: `${i.slug}.md`,
   }));
   writeFileSync(join(out, "incidents", `${i.slug}.md`), incidentMarkdown(i.loaded, { dataPath: i.dataPath }));
+  // The research page holds the side lines of inquiry the story moves off its own page. It is
+  // a companion to the story, so search engines are pointed at the story instead.
+  if (research) writeFileSync(join(out, "incidents", `${i.slug}-research.html`), shell({
+    title: `Research file: ${i.title} | ${SITE.title}`, share: `Research file: ${i.title}`, description: `The side lines of inquiry behind "${i.question.text}"`,
+    path: `incidents/${i.slug}-research.html`, root: "../", banner: statusBanner(i), body: research, disclaimer: i.disclaimer, markdown: `${i.slug}.md`, noindex: true,
+  }));
   if (resolve(join(out, i.dataPath)) !== resolve(i.loaded.dir)) {
     cpSync(i.loaded.dir, join(out, i.dataPath), { recursive: true });
     // llms.txt and every story page link to the data folder, and a static host lists no

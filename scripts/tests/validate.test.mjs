@@ -12,9 +12,9 @@ import { tmpdir } from "node:os";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { execFileSync } from "node:child_process";
-import { validateIncident } from "../validate.mjs";
+import { validateIncident, loadIncident } from "../validate.mjs";
 import { isBuiltPage } from "../build.mjs";
-import { incidentPicture, nextCheck, cadenceText, quietChecks, dueText, byDay, foldLog } from "../incident.mjs";
+import { incidentPicture, nextCheck, cadenceText, quietChecks, dueText, byDay, foldLog, renderIncident, incidentMarkdown } from "../incident.mjs";
 import { clip } from "../html.mjs";
 import { emptyUpdates } from "../changes.mjs";
 import { renderPlate } from "../plate.mjs";
@@ -348,6 +348,9 @@ test("the next check follows the decided cadence", () => {
   assert.deepEqual(due({ last_checked: "2026-11-20T09:00:00-05:00", service: { state: "back" } }), { every: "day", due: "2026-11-21T23:59:00-05:00" }, "once it is back, the story's own cadence applies");
   assert.deepEqual(due({ last_checked: "2026-11-22T23:50:00-05:00" }), { every: "day", due: "2026-11-23T23:59:00-05:00" }, "once a day for the first three days, due by the end of the next day");
   assert.deepEqual(due({ last_checked: "2026-11-23T00:05:00-05:00" }), { every: "3 days", due: "2026-11-26T23:59:00-05:00" }, "every three days after that");
+  assert.deepEqual(due({ last_checked: "2026-11-28T00:05:00-05:00", service: { state: "back" }, unsettled_big: true }), { every: "day", due: "2026-11-29T23:59:00-05:00", unsettled: true }, "a big story with no answer yet stays daily after its first three days");
+  assert.equal(cadenceText(due({ last_checked: "2026-11-28T00:05:00-05:00", unsettled_big: true })), "once a day while a story this big has no answer", "and the page says why");
+  assert.deepEqual(due({ last_checked: "2026-11-28T00:05:00-05:00", unsettled_big: true, status: "resolved" }), { every: "week", due: "2026-12-05T23:59:00-05:00" }, "a resolved story is weekly even without an answer");
   assert.deepEqual(due({ last_checked: "2026-11-29T10:00:00-05:00" }), { every: "3 days", due: "2026-12-02T23:59:00-05:00" }, "across the end of a month");
   assert.deepEqual(due({ last_checked: "2026-11-21T10:00:00-05:00", status: "resolved" }), { every: "week", due: "2026-11-28T23:59:00-05:00" }, "weekly once it is resolved");
   assert.deepEqual(due({ last_checked: "2026-11-21T03:30:00Z" }), { every: "day", due: "2026-11-22T23:59:00Z" }, "the day is counted in the offset the check was logged with");
@@ -404,4 +407,85 @@ test("share text is cut at a sentence or a word, never mid-word", () => {
   assert.equal(clip("Yes, by its own account: the company says an outsider got in. " + "More detail follows here and goes on for a while. ".repeat(4), 100), "Yes, by its own account: the company says an outsider got in.", "ends at the last whole sentence that fits");
   const cut = clip("word ".repeat(60), 50);
   assert.ok(cut.length <= 51 && cut.endsWith("…") && !cut.includes("wor…"), "with no sentence end in reach it stops at a word and says so");
+});
+
+// ---------- the story page and its research page ----------
+// Renders a copy of the sample after `change`, the way the build does.
+function rendered(change = () => {}) {
+  const base = mkdtempSync(join(tmpdir(), "isitahack-render-"));
+  const dir = join(base, SLUG);
+  try {
+    cpSync(SAMPLE, dir, { recursive: true });
+    const path = join(dir, "incident.json");
+    const head = JSON.parse(readFileSync(path, "utf8"));
+    change(head, dir);
+    writeFileSync(path, JSON.stringify(head, null, 2) + "\n");
+    const loaded = loadIncident(dir);
+    assert.deepEqual(loaded.errs, [], "the changed sample still passes every check");
+    loaded.dir = dir;
+    const out = renderIncident(loaded, { root: "../", dataHref: `../data/incidents/${SLUG}`, dir, repo: "https://github.com/example/repo", others: [] });
+    return { ...out, markdown: incidentMarkdown(loaded, { dataPath: `data/incidents/${SLUG}` }) };
+  } finally {
+    rmSync(base, { recursive: true, force: true });
+  }
+}
+const toResearch = (head) => { for (const s of head.sections) if (s.type === "timeline" || s.type === "table") s.in = "research"; };
+
+test("a story with no research sections has no research page", () => {
+  const { main, research } = rendered();
+  assert.equal(research, null);
+  assert.doesNotMatch(main, /research file/i);
+});
+
+test("sections marked for research move to a second page that the story links to", () => {
+  const { main, research } = rendered(toResearch);
+  assert.ok(research, "a research page is written");
+  assert.match(research, /<article class="row" id="t001">/, "the timeline is on the research page");
+  assert.doesNotMatch(main, /<article class="row" id="t001">/, "and not on the story page");
+  assert.match(main, /<a class="button secondary" href="2026-01-example-city-water-portal-research\.html">Open the research file<\/a>/, "the story links to it");
+  assert.match(main, /The full timeline, \d+ events?, is in the <a href="2026-01-example-city-water-portal-research\.html#/, "what happened says where the timeline went");
+  assert.match(research, /<a href="2026-01-example-city-water-portal\.html">Was the Example City water portal outage a hack\?<\/a>/, "the research page links back to the story");
+  assert.doesNotMatch(main, /<details/, "nothing on the story page is folded away");
+});
+
+test("a link to a claim on the other page names that page", () => {
+  const { main, research } = rendered((head) => { toResearch(head); head.sections.find((s) => s.type === "claims").in = "research"; });
+  assert.match(main, /href="2026-01-example-city-water-portal-research\.html#c00\d"/, "the story points to claims on the research page");
+  assert.doesNotMatch(research, /href="2026-01-example-city-water-portal-research\.html#/, "the research page links to its own claims without its file name");
+});
+
+test("a section can be placed under what happened", () => {
+  const { main } = rendered((head) => { toResearch(head); head.sections.find((s) => s.type === "table").in = "what-happened"; });
+  const whatHappened = main.slice(main.indexOf('<section class="q" id="what-happened">'), main.indexOf('<section class="q" id="is-it-back">'));
+  assert.match(whatHappened, /<section class="block" id="services">/);
+});
+
+test("the story lists the sources its own page rests on, and the research page lists them all", () => {
+  const { main, research } = rendered((head) => { toResearch(head); });
+  const count = (page) => (page.slice(page.indexOf('id="sources"')).match(/<li><a href=/g) || []).length;
+  assert.ok(count(research) >= count(main));
+  if (count(research) > count(main)) assert.match(main, /more sources? (is|are) listed in the <a href="2026-01-example-city-water-portal-research\.html#sources">research file<\/a>/);
+});
+
+test("the note beside what is known agrees with the label rules", () => {
+  const { main, markdown } = rendered();
+  assert.match(main, /<strong>Not a final verdict\.<\/strong> /);
+  assert.doesNotMatch(main + markdown, /Not verified: initial investigation only|only mean a public source reports them/, "the old note said Confirmed meant only that a source reports it");
+  assert.match(main, /When an organization says it was not hacked, that stays Reported until someone else says the same\./);
+});
+
+test("the answer box says what each tag beside the answer is about", () => {
+  const { main } = rendered();
+  assert.match(main, /<span class="ftag ftag-kind">Service back<\/span>/);
+  assert.match(main, /<span class="field">Reach<\/span>/);
+});
+
+test("a still-unclear answer does not repeat itself as a strength line", () => {
+  const unclear = rendered((head, dir) => {
+    head.answer_group = "unclear";
+    const q = join(dir, "questions.csv");
+    writeFileSync(q, readFileSync(q, "utf8").replace(",Reported,c004;c001,,,", ",Not established,c004;c001,,A written finding from the utility or the city.,"));
+  });
+  assert.doesNotMatch(unclear.main, /Strength of the evidence/);
+  assert.match(rendered().main, /Strength of the evidence/, "other answers keep it");
 });

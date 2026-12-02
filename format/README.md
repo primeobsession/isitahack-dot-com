@@ -73,6 +73,8 @@ If something carries a label, it is a claim. Do not put labelled statements in a
 
 An incident page is read from top to bottom. It asks the questions a reader has, in the order they have them, and nothing is folded away: someone who wants more scrolls further. You do not place anything: the build puts each part of the data where it belongs.
 
+A story that grows past what a reader can follow can move side lines of inquiry to a **research page**, a second page linked from the story (`incidents/<slug>-research.html`). Mark a section `"in": "research"` in `sections`; the timeline can go there too when it runs to many entries, and a shorter summary, such as a table of key events, can be marked `"in": "what-happened"` to stand in its place. Nothing on either page is folded away. Keep on the story page what decides the answer: the claims the main answer rests on, the cause, and what is and is not known. The story page then lists the sources its own claims rest on, and the research page lists them all. Use it only for a story that needs it; most stories are short enough to stay on one page.
+
 | The question on the page | What answers it | Comes from |
 |---|---|---|
 | The main question, at the top | The plain answer, how well it is supported, whether it is still down and how big it is | The main question, `answer_group`, `service`, `size` |
