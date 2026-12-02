@@ -4,7 +4,9 @@
   "title": "Workday HR and payroll outage, Nov 13-14, 2026",
   "subject": {
     "name": "Workday",
-    "kind": "online-service"
+    "kind": "online-service",
+    "about": "Workday is a US software company that sells cloud applications for human resources and finance, which employers use to run payroll, staffing and accounts.",
+    "about_url": "https://www.workday.com/en-us/company/about-workday/our-story.html"
   },
   "incident_type": "outage",
   "answer_group": "no-sign-of-hack",

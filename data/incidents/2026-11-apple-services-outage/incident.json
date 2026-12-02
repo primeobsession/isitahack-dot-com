@@ -2,7 +2,12 @@
   "format_version": 1,
   "slug": "2026-11-apple-services-outage",
   "title": "Apple services outage, Nov 17, 2026",
-  "subject": { "name": "Apple", "kind": "devices" },
+  "subject": {
+    "name": "Apple",
+    "kind": "devices",
+    "about": "Apple is the US company that makes the iPhone, iPad, Mac, Apple Watch and AirPods, and runs online services including the App Store, iCloud, Apple Music and Apple Pay.",
+    "about_url": "https://www.apple.com/newsroom/2026/11/apple-unveils-all-new-red-collection-of-products/"
+  },
   "incident_type": "outage",
   "answer_group": "no-sign-of-hack",
   "service": {
@@ -10,7 +15,9 @@
     "claim_id": "c003"
   },
   "lead_image": "apple-park",
-  "also_called": ["the Apple outage"],
+  "also_called": [
+    "the Apple outage"
+  ],
   "status": "monitoring",
   "incident_date": "2026-11-17",
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by Apple, any government agency, news outlet, company, or anyone else named.",
