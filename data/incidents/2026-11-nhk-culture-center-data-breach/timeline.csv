@@ -1,4 +1,5 @@
 event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
-t001,2026-11-28T20:30:00+09:00,,About 8:30 PM Japan time,stated,"NHK Culture Center's system maintenance contractor tells it the website is under cyberattack",c002,
-t002,2026-11-28T21:00:00+09:00,,Before 9 PM Japan time,stated,"NHK Culture Center takes its website offline",c002,
+t001,2026-11-28T20:30:00+09:00,,About 8:30 PM Japan time,stated,NHK Culture Center's system maintenance contractor tells it the website is under cyberattack,c002,
+t002,2026-11-28T21:00:00+09:00,,Before 9 PM Japan time,stated,NHK Culture Center takes its website offline,c002,
 t003,2026-11-29,,,stated,"NHK Culture Center finds that all the personal data it held had been downloaded, and announces a leak affecting about 1.21 million people",c001,
+t004,2026-12-02,,,stated,"NHK Culture Center publishes a second report: outside specialists are investigating, and it will email affected people on its mailing list on Dec 2 and 3",c008,
