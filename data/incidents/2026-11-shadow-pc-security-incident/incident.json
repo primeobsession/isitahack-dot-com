@@ -16,7 +16,7 @@
   "incident_type": "outage",
   "answer_group": "hack-stated",
   "service": {
-    "state": "down",
+    "state": "partly-back",
     "claim_id": "c006"
   },
   "status": "monitoring",
@@ -27,7 +27,7 @@
   "verdict_approved_at": null,
   "size": "Regional",
   "size_basis": "Shadow PC's customers in Europe and North America, served from six data centres in France, Germany, Canada and the US, lost their cloud computers. Shadow says it has tens of thousands of users; it has not said how many were affected.",
-  "who_is_affected": "Shadow PC subscribers, who have not been able to use their cloud computers since the night of Nov 29, 2026. On Dec 2 Shadow said it would reopen its data centres one by one by the morning of Dec 3. It says no customer data was accessed, taken or lost, which is its own word.",
+  "who_is_affected": "Shadow PC subscribers, who have not been able to use their cloud computers since the night of Nov 29, 2026. On Dec 2 Shadow said Frankfurt was coming back and its other data centres would follow by the morning of Dec 3. It says no customer data was accessed, taken or lost, which is its own word.",
   "known": [
     {
       "text": "Shadow says it suspended Shadow PC on the night of Nov 29, 2026, because of a security incident affecting its systems.",
@@ -38,7 +38,7 @@
       "claim_id": "c002"
     },
     {
-      "text": "At 8:09 PM UTC on Dec 2, all six of Shadow's data centres were still shown as disrupted; Shadow said it would reopen them one by one by the morning of Dec 3.",
+      "text": "On the evening of Dec 2, Shadow said its Frankfurt data centre was slowly coming back; at 9:08 PM UTC its other five data centres were still shown as disrupted.",
       "claim_id": "c006"
     }
   ],
@@ -57,9 +57,9 @@
   ],
   "figures": [
     {
-      "value": "6",
-      "label": "Data centres disrupted",
-      "detail": "In France, Germany, Canada and the US, at 8:09 PM UTC on Dec 2",
+      "value": "5 of 6",
+      "label": "Data centres still disrupted",
+      "detail": "At 9:08 PM UTC on Dec 2; Frankfurt was slowly coming back",
       "claim_id": "c006"
     },
     {
