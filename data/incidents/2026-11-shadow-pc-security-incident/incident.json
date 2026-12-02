@@ -1,0 +1,128 @@
+{
+  "format_version": 1,
+  "slug": "2026-11-shadow-pc-security-incident",
+  "title": "Shadow PC outage after a security incident, Nov 29, 2026",
+  "also_called": [
+    "the Shadow PC outage",
+    "the Shadow cyberattack"
+  ],
+  "subject": {
+    "name": "Shadow",
+    "kind": "online-service",
+    "about": "Shadow is a cloud computing company, chaired by OVHcloud's founder, whose main service, Shadow PC, streams a high-end Windows computer from its data centres to people's own devices. It says its service has tens of thousands of users.",
+    "about_url": "https://shadow.tech/us/about-us/"
+  },
+  "lead_image": "shadow-status",
+  "incident_type": "outage",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c006"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-11-29",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Shadow, OVHcloud, any news outlet, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "Shadow PC's customers in Europe and North America, served from six data centres in France, Germany, Canada and the US, lost their cloud computers. Shadow says it has tens of thousands of users; it has not said how many were affected.",
+  "who_is_affected": "Shadow PC subscribers, who have not been able to use their cloud computers since the night of Nov 29, 2026. Shadow says it is reopening one data centre at a time. It says no unauthorized access to customer data has been detected so far, which is its own word.",
+  "known": [
+    {
+      "text": "Shadow says it suspended Shadow PC on the night of Nov 29, 2026, because of a security incident affecting its systems.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Shadow says its teams were blocking attacks, and still saw intermittent attack attempts on Dec 1.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "At 10:42 AM UTC on Dec 2, all six of Shadow's data centres were still shown as disrupted, with a reopening expected one at a time.",
+      "claim_id": "c006"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether the attackers got into any of Shadow's servers or customers' cloud PCs.",
+      "question_id": "q003"
+    },
+    {
+      "text": "What the attackers were after. Shadow's word that they targeted its GPU servers with the help of AI is known through one outlet.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Who was behind the attacks, and how many subscribers were affected."
+    }
+  ],
+  "figures": [
+    {
+      "value": "6",
+      "label": "Data centres disrupted",
+      "detail": "In France, Germany, Canada and the US, at 10:42 AM UTC on Dec 2",
+      "claim_id": "c006"
+    },
+    {
+      "value": "Nov 29",
+      "label": "Shadow PC suspended",
+      "detail": "Overnight into Nov 30, by Shadow's account",
+      "claim_id": "c001"
+    }
+  ],
+  "images": [
+    {
+      "id": "shadow-status",
+      "title": "Shadow's status page during the outage",
+      "file": "images/shadow-status.jpg",
+      "alt": "Shadow's status page with a red 'Active Incident' banner, one active incident, and Shadow PC shown as 'Service Disruption' in the Dunkerque, Strasbourg, Frankfurt, Montréal, Washington DC and Portland data centres, while sign-in, shop, account and landing pages are operational.",
+      "caption": "Screenshot of Shadow's notice, Dec 2, 2026: its status page during the outage.",
+      "credit": "Shadow, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "f3f928123ac50b0f725c6724ec96a00141b3f02a805729dd7eaaf9e654f6f6f6",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was the Shadow outage a cyberattack?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What went down?",
+      "group": "outage",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is Shadow PC back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was customer data affected?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is Shadow doing about it?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Shadow outage"
+    }
+  ]
+}
