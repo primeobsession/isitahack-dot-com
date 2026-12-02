@@ -1,0 +1,130 @@
+{
+  "format_version": 1,
+  "slug": "2026-11-okinawa-general-bureau-email-breach",
+  "title": "Okinawa General Bureau Microsoft 365 email breach, Nov 2026",
+  "also_called": [
+    "the Okinawa bureau email leak"
+  ],
+  "subject": {
+    "name": "Okinawa General Bureau",
+    "kind": "government",
+    "about": "The Okinawa General Bureau is a regional office of Japan's national government, set up in 1972 when Okinawa returned to Japan and part of the Cabinet Office since 2001. It runs public works such as dams, roads, ports and airports in Okinawa and does the local work of several ministries there.",
+    "about_url": "https://www.ogb.go.jp/Soshiki/about"
+  },
+  "lead_image": "naha-government-office",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-11-27",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Okinawa General Bureau, Japan's Cabinet Office, Microsoft, Okinawa Times, Security NEXT, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "A national government office covering all of Okinawa says up to 7,900 names and other contact details, mostly people's work details, may have leaked from 15 mailboxes. No service went down.",
+  "who_is_affected": "People who exchanged email with the bureau's staff between June 2024 and July 2026. The bureau is notifying those it can reach. It asks everyone to watch for suspicious calls and emails; nobody needs to do anything else.",
+  "known": [
+    {
+      "text": "The bureau says someone misused its Microsoft 365 sign-in details and got into the mailboxes of 15 accounts.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Personal details in 68,091 emails from June 2024 to July 2026 may have leaked, including 7,900 names and 9,567 email addresses.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "The bureau says an outside specialist body investigated, its security work is finished, and it is notifying the people it can reach.",
+      "claim_id": "c005"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How the sign-in details were obtained, and when the access was found.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Who was behind it.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Whether any of the details have been misused; the bureau says it has seen no harm so far.",
+      "question_id": "q004"
+    }
+  ],
+  "figures": [
+    {
+      "value": "15",
+      "label": "Email accounts accessed",
+      "detail": "Microsoft 365 mailboxes",
+      "claim_id": "c001"
+    },
+    {
+      "value": "68,091",
+      "label": "Emails whose details may have leaked",
+      "detail": "Sent and received June 2024 to July 2026",
+      "claim_id": "c002"
+    },
+    {
+      "value": "7,900",
+      "label": "Names among them",
+      "detail": "Plus 9,567 email addresses and 1,343 phone numbers",
+      "claim_id": "c002"
+    }
+  ],
+  "images": [
+    {
+      "id": "naha-government-office",
+      "title": "Naha 2nd Regional Common Government Office, Naha, Okinawa",
+      "file": "images/naha-government-office.jpg",
+      "alt": "Two grey multi-storey office buildings, one with a tall antenna mast on its roof, behind a plaza with trees, beside a road under a partly cloudy sky.",
+      "caption": "The Naha 2nd Regional Common Government Office in Naha, Okinawa, where the Okinawa General Bureau has its address, in May 2025.",
+      "credit": "TurnOnTheNight, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Naha_2nd_Regional_Common_Government_Office_20250505154715.jpg",
+      "sha256": "e20b11caf57073ab6bb61a4657bd9d44d7a2feda56fac0c554d189393177459f",
+      "width": 1920,
+      "height": 1280
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was the bureau's email hacked? What it says",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What personal details may have leaked?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Has the data been misused?",
+      "group": "impact",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is the bureau doing?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "About the Okinawa General Bureau",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Okinawa General Bureau email breach"
+    }
+  ]
+}
