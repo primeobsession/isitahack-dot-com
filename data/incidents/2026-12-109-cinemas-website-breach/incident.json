@@ -1,0 +1,129 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-109-cinemas-website-breach",
+  "title": "109 Cinemas website breach and ticketing shutdown, Dec 2026",
+  "also_called": [
+    "the 109 Cinemas unauthorized access",
+    "the 109 Cinemas online ticket outage"
+  ],
+  "subject": {
+    "name": "109 Cinemas",
+    "kind": "other",
+    "about": "109 Cinemas is a chain of cinemas in Japan run by Tokyu Recreation, a Tokyo company that operates cinemas, bowling alleys and hotels.",
+    "about_url": "https://www.tokyu-rec.co.jp/"
+  },
+  "lead_image": "cinemas-tomiya",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c006"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-01",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Tokyu Recreation, 109 Cinemas, any news outlet, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "Up to 91,364 people's details may have leaked, by the company's count, and online ticketing is stopped for 109 Cinemas' 19 cinemas across Japan. Whether ticket buyers' data was affected is still being investigated.",
+  "who_is_affected": "People who entered some 109 Cinemas web campaigns between Aug 3, 2014 and Feb 22, 2024, and anyone wanting to buy 109 Cinemas tickets online. Buy tickets at the cinema for now, and be wary of emails or calls claiming to be from 109 Cinemas.",
+  "known": [
+    {
+      "text": "Tokyu Recreation says a third party got into and compromised the film information pages of the 109 Cinemas website early on Dec 1, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says names, email addresses, phone numbers, addresses, occupations, ages and Cinema Point member numbers of up to 91,364 people who entered some web campaigns between 2014 and 2024 may have leaked.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "All 109 Cinemas web services, including online ticket sales, have been stopped since the evening of Dec 1; tickets are sold at cinemas only.",
+      "claim_id": "c006"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether the ticket-sales pages, and the details of people who bought tickets online, were affected.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Who got in, and how.",
+      "question_id": "q005"
+    },
+    {
+      "text": "When online ticket sales will restart.",
+      "question_id": "q002"
+    }
+  ],
+  "figures": [
+    {
+      "value": "91,364",
+      "label": "Records that may have leaked",
+      "detail": "The most, by the company's count",
+      "claim_id": "c003"
+    },
+    {
+      "value": "Dec 1",
+      "label": "Intrusion found",
+      "detail": "2026, early morning",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Stopped",
+      "label": "Online ticket sales",
+      "detail": "Since the evening of Dec 1, 2026",
+      "claim_id": "c006"
+    }
+  ],
+  "images": [
+    {
+      "id": "cinemas-tomiya",
+      "title": "109 Cinemas Tomiya",
+      "file": "images/cinemas-tomiya.jpg",
+      "alt": "The front of a cinema in a shopping mall, with a large red and blue panel reading '109 CINEMAS TOMIYA, We Smile, For Smile' above a car park.",
+      "caption": "109 Cinemas Tomiya, in Miyagi Prefecture, one of the chain's cinemas, in August 2025.",
+      "credit": "Pooh456, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:109_Cinemas_Tomiya.jpg",
+      "sha256": "c2065d754dc675ee4695e00935d3a018dc6fad486dcb0e4a4ce9d8512758c43d",
+      "width": 1280,
+      "height": 848
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was the 109 Cinemas website hacked? What has been said",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Why can't I buy 109 Cinemas tickets online?",
+      "group": "outage",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What information may have leaked?",
+      "group": "impact",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is the company doing about it?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the 109 Cinemas incident"
+    }
+  ]
+}
