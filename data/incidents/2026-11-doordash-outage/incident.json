@@ -4,7 +4,9 @@
   "title": "DoorDash app and website outage, Nov 21, 2026",
   "subject": {
     "name": "DoorDash",
-    "kind": "online-service"
+    "kind": "online-service",
+    "about": "DoorDash is an on-demand delivery platform that connects customers with local restaurants, grocery stores and retailers. People order food, groceries and other items through its website or app.",
+    "about_url": "https://about.doordash.com/"
   },
   "incident_type": "outage",
   "answer_group": "unclear",
