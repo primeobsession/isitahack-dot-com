@@ -1,0 +1,129 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-viewcard-views-net-breach",
+  "title": "VIEW Card member site VIEW's NET breach, Dec 2026",
+  "also_called": [
+    "the Viewcard data leak",
+    "the VIEW's NET outage"
+  ],
+  "subject": {
+    "name": "VIEW Card",
+    "kind": "finance",
+    "about": "Viewcard Co., Ltd. is a credit card company wholly owned by East Japan Railway Company (JR East). It issues the VIEW Card credit cards and runs cash machines that lend and withdraw money.",
+    "about_url": "https://www.viewcard.co.jp/company.html"
+  },
+  "lead_image": "viewcard-site",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c005"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-11-30",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Viewcard, East Japan Railway Company, any news outlet, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "4,838 records of customers' personal details leaked, by Viewcard's count, and the member site and app used by VIEW Card holders in Japan are stopped. Card payments and station cash machines are not affected, it says.",
+  "who_is_affected": "VIEW Card holders in Japan, who cannot use the VIEW's NET member site or the VIEW Card app for now. Cards and VIEW ALTTE cash machines still work. Watch for a letter from Viewcard and be wary of unexpected calls, texts or post.",
+  "known": [
+    {
+      "text": "Viewcard says its member site VIEW's NET was accessed without authorization from outside and customers' personal information leaked.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says 4,838 records of names, sex, dates of birth, phone numbers and addresses leaked.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "VIEW's NET and the VIEW Card app are stopped; card payments and VIEW ALTTE cash machines work as normal.",
+      "claim_id": "c005"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How the intruder got in, and who it was.",
+      "question_id": "q004"
+    },
+    {
+      "text": "When VIEW's NET and the app will be back.",
+      "question_id": "q006"
+    },
+    {
+      "text": "Whether anything beyond the 4,838 records was taken. Viewcard says no card-number leak has been confirmed; that is its own word.",
+      "question_id": "q003"
+    }
+  ],
+  "figures": [
+    {
+      "value": "4,838",
+      "label": "Records leaked",
+      "detail": "Names, sex, birth dates, phone numbers, addresses",
+      "claim_id": "c003"
+    },
+    {
+      "value": "Dec 1",
+      "label": "Leak found",
+      "detail": "2026; the access was on Nov 30, ITmedia reports",
+      "claim_id": "c002"
+    },
+    {
+      "value": "Stopped",
+      "label": "VIEW's NET and app",
+      "detail": "Card payments still work",
+      "claim_id": "c005"
+    }
+  ],
+  "images": [
+    {
+      "id": "viewcard-site",
+      "title": "Viewcard's company information page",
+      "file": "images/viewcard-site.jpg",
+      "alt": "The top of a web page with the blue 'VIEW CARD' logo, a menu in Japanese and the heading 'Company information' in Japanese, with a green JR East group mark in the corner.",
+      "caption": "Screenshot of Viewcard's company information page, Dec 2, 2026. Its notice about the breach is published on JR East's website.",
+      "credit": "Viewcard, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s004",
+      "sha256": "41cde84f0e4eca4a61ca5022c53915559a9b09a361e2698c304560320647cb0d",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was VIEW's NET hacked? What has been said",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What information leaked?",
+      "group": "impact",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is stopped, and what still works?",
+      "group": "outage",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is Viewcard doing about it?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the VIEW's NET breach"
+    }
+  ]
+}
