@@ -18,6 +18,7 @@ import { incidentPicture, nextCheck, cadenceText, quietChecks, dueText, byDay, f
 import { clip } from "../html.mjs";
 import { emptyUpdates } from "../changes.mjs";
 import { renderPlate } from "../plate.mjs";
+import { blockedSources, blockedList } from "../blocked.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
 const SLUG = "2026-01-example-city-water-portal";
@@ -488,4 +489,28 @@ test("a still-unclear answer does not repeat itself as a strength line", () => {
   });
   assert.doesNotMatch(unclear.main, /Strength of the evidence/);
   assert.match(rendered().main, /Strength of the evidence/, "other answers keep it");
+});
+
+// ---------- the list of pages the desk cannot read ----------
+const blockS = (status, at = "") => (t) => { const f = join(t.dir, "sources.csv"); const lines = readFileSync(f, "utf8").split("\n"); const cells = lines[1].split(","); cells[8] = status; cells[6] = at; lines[1] = cells.join(","); writeFileSync(f, lines.join("\n")); };
+rule("a page a person read needs the time it was read", blockS("checked_by_person"), /retrieved_at: required when link_status is checked_by_person/);
+test("a page a person read passes with its time", () => { assert.deepEqual(problems(blockS("checked_by_person", "2026-01-13T10:00:00-05:00")), []); });
+test("the blocked list puts first what an answer rests on with nothing else readable", () => {
+  const base = mkdtempSync(join(tmpdir(), "isitahack-blocked-"));
+  const dir = join(base, SLUG);
+  try {
+    cpSync(SAMPLE, dir, { recursive: true });
+    const loaded = loadIncident(dir);
+    const first = loaded.t.claims.find((c) => c.claim_id === loaded.t.questions[0].claim_ids[0]);
+    for (const s of loaded.t.sources) if (first.source_ids.includes(s.source_id)) s.link_status = "blocked";
+    const items = blockedSources(loaded);
+    assert.ok(items.length >= 1);
+    assert.ok(items.every((b) => b.top), "each blocked source backs a claim the answer rests on");
+    assert.ok(items.some((b) => b.decides), "and with every one blocked, nothing readable backs it");
+    const md = blockedList([{ slug: SLUG, title: loaded.head.title, items }]);
+    assert.match(md, /## 1\. An answer rests on it, with no other readable source \([1-9]/);
+    assert.match(md, /- \[ \] \*\*/, "each line is a box to tick");
+    for (const s of loaded.t.sources) s.link_status = "ok";
+    assert.deepEqual(blockedSources(loaded), [], "nothing is listed when nothing is blocked");
+  } finally { rmSync(base, { recursive: true, force: true }); }
 });

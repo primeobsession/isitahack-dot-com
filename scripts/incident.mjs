@@ -244,6 +244,7 @@ export function renderIncident(loaded, { root, dataHref, dir, repo, follow = "",
   const sourceLine = (id) => {
     const s = sources.get(id);
     const status = s.link_status === "ok" ? "" : s.link_status === "blocked" ? " · not re-checked: site blocks automated access"
+      : s.link_status === "checked_by_person" ? ` · site blocks automated access; read by a person on ${esc(fmtDay(s.retrieved_at))}`
       : ` · link ${esc(s.link_status)}${s.archive_url ? `; ${linkTag(s.archive_url, "archived copy")}` : ""}`;
     return `<li>${sourceLink(id)} <span class="meta">${esc(TIERS[s.source_tier])}${s.source_date ? ` · ${esc(fmtDate(s.source_date))}` : ""}${status}</span></li>`;
   };
