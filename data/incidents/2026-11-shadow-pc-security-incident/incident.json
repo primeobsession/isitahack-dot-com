@@ -27,7 +27,7 @@
   "verdict_approved_at": null,
   "size": "Regional",
   "size_basis": "Shadow PC's customers in Europe and North America, served from six data centres in France, Germany, Canada and the US, lost their cloud computers. Shadow says it has tens of thousands of users; it has not said how many were affected.",
-  "who_is_affected": "Shadow PC subscribers, who have not been able to use their cloud computers since the night of Nov 29, 2026. Shadow says it is reopening one data centre at a time. It says no unauthorized access to customer data has been detected so far, which is its own word.",
+  "who_is_affected": "Shadow PC subscribers, who have not been able to use their cloud computers since the night of Nov 29, 2026. At 2:49 PM UTC on Dec 2 Shadow said it expected service back within two to five hours. It says no customer data was accessed, taken or lost, which is its own word.",
   "known": [
     {
       "text": "Shadow says it suspended Shadow PC on the night of Nov 29, 2026, because of a security incident affecting its systems.",
@@ -38,7 +38,7 @@
       "claim_id": "c002"
     },
     {
-      "text": "At 10:42 AM UTC on Dec 2, all six of Shadow's data centres were still shown as disrupted, with a reopening expected one at a time.",
+      "text": "At 2:49 PM UTC on Dec 2, all six of Shadow's data centres were still shown as disrupted; Shadow said all its servers were up and estimated two to five hours.",
       "claim_id": "c006"
     }
   ],
@@ -48,7 +48,7 @@
       "question_id": "q003"
     },
     {
-      "text": "What the attackers were after. Shadow's word that they targeted its GPU servers with the help of AI is known through one outlet.",
+      "text": "Whether mining cryptocurrency was the attackers' only aim, and whether they used any of Shadow's servers. Shadow's word on their aim is known through one outlet.",
       "question_id": "q004"
     },
     {
@@ -59,7 +59,7 @@
     {
       "value": "6",
       "label": "Data centres disrupted",
-      "detail": "In France, Germany, Canada and the US, at 10:42 AM UTC on Dec 2",
+      "detail": "In France, Germany, Canada and the US, at 2:49 PM UTC on Dec 2",
       "claim_id": "c006"
     },
     {
