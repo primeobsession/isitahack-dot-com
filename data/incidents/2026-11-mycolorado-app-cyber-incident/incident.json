@@ -26,10 +26,10 @@
   },
   "size": "Regional",
   "size_basis": "One statewide app with about 2.1 million users, offline for everyone. The state estimates roughly 100,000 users' data was involved, mainly uploaded documents; the count is still being refined.",
-  "who_is_affected": "Everyone who uses the myColorado app for a digital driver license, digital ID or state services. Carry your physical ID, including for holiday flights. The state said on Nov 28 that notices to people whose documents were involved would begin on Monday, Nov 30.",
+  "who_is_affected": "Everyone who uses the myColorado app for a digital driver license, digital ID or state services. Carry your physical ID. People whose documents were involved will get a letter by mail from Experian, which the state expects to begin in the week of Nov 30.",
   "known": [
     {
-      "text": "The state says an unauthorized user accessed myColorado platform data, found late on Nov 18.",
+      "text": "The state said an unauthorized user accessed myColorado platform data, found late on Nov 18; its page now calls it what appeared to be unauthorized activity.",
       "claim_id": "c001"
     },
     {
@@ -55,7 +55,7 @@
   ],
   "not_known": [
     {
-      "text": "Exactly whose documents were involved: the state is still matching them to users.",
+      "text": "Exactly whose documents were involved: letters from Experian are expected from the week of Nov 30.",
       "question_id": "q007"
     },
     {
