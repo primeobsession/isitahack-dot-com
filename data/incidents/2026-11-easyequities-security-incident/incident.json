@@ -16,7 +16,7 @@
   "incident_type": "outage",
   "answer_group": "hack-stated",
   "service": {
-    "state": "down",
+    "state": "partly-back",
     "claim_id": "c002"
   },
   "status": "monitoring",
@@ -26,8 +26,8 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "EasyEquities is one of South Africa's most used investment platforms, with 3.2 million registered client accounts by its own count; every client account is locked. It says about 0.03% of them, roughly 960, were looked up or targeted.",
-  "who_is_affected": "Every EasyEquities and EasyCrypto client, including child accounts run by a guardian: none could log in or see their accounts as of early Dec 2. The trading desk takes instructions by email. The company says funds are accounted for; withdrawals reopen only after payment checks.",
+  "size_basis": "EasyEquities is one of South Africa's most used investment platforms, with 3.2 million registered client accounts by its own count; every client account was locked from Nov 26 until its Dec 2 restoration. It now estimates about 0.015% of them, roughly 480, were potentially affected.",
+  "who_is_affected": "Every EasyEquities and EasyCrypto client was locked out from Nov 26. The company says clients can log in and trade again since Dec 2, though some services return in stages and withdrawals await payment checks. It estimates about 0.015% of accounts were potentially affected.",
   "known": [
     {
       "text": "EasyEquities says it found unauthorised access to its cloud environment on Nov 25 and is investigating with independent specialists.",
@@ -38,16 +38,16 @@
       "claim_id": "c018"
     },
     {
-      "text": "Clients have not been able to log in since Nov 26. On Dec 1 the owner estimated core services back after 20:00 South African time; by early Dec 2 it had not said they were.",
+      "text": "Clients could not log in from Nov 26. On Dec 2 EasyEquities said its core platforms had been restored and services were available, with some services returning in stages.",
       "claim_id": "c002"
     },
     {
-      "text": "Online trading is unavailable; the trading desk takes instructions by email; withdrawals reopen only once payment providers pass a test.",
+      "text": "Online trading is available again; withdrawals reopen only once payment providers pass a test.",
       "claim_id": "c007"
     },
     {
-      "text": "Its owner says about 0.03% of registered client accounts were accessed or targeted.",
-      "claim_id": "c023"
+      "text": "EasyEquities now estimates about 0.015% of registered client accounts were potentially affected, down from its earlier 0.03%.",
+      "claim_id": "c029"
     }
   ],
   "not_known": [
@@ -56,26 +56,22 @@
       "question_id": "q001"
     },
     {
-      "text": "Whether any personal information was taken. About 0.03% of 3.2 million accounts is roughly 960; the company has not given a number.",
+      "text": "Whether any personal information was taken. About 0.015% of 3.2 million accounts is roughly 480; the company has not given a number.",
       "question_id": "q004"
-    },
-    {
-      "text": "When clients will be able to log in again: the Dec 1 estimate of after 20:00 that day had not been confirmed by early Dec 2.",
-      "question_id": "q003"
     }
   ],
   "figures": [
     {
-      "value": "Offline",
-      "label": "Client logins, since Nov 26",
-      "detail": "All accounts; estimated back after 20:00 SAST Dec 1, not yet confirmed",
+      "value": "Restored",
+      "label": "Client logins, since Dec 2",
+      "detail": "Offline from Nov 26; core platforms restored per the company's Dec 2 page",
       "claim_id": "c002"
     },
     {
-      "value": "About 0.03%",
-      "label": "Client accounts accessed or targeted",
-      "detail": "Of 3.2 million registered accounts, per the company",
-      "claim_id": "c023"
+      "value": "About 0.015%",
+      "label": "Client accounts potentially affected",
+      "detail": "Of 3.2 million registered accounts, per the company; earlier estimate 0.03%",
+      "claim_id": "c029"
     },
     {
       "value": "1.3 million+",
