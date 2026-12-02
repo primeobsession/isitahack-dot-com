@@ -9,7 +9,7 @@
     "about_url": "https://en.wikipedia.org/wiki/Federal_Aviation_Administration"
   },
   "incident_type": "outage",
-  "answer_group": "unclear",
+  "answer_group": "no-sign-of-hack",
   "service": {
     "state": "back",
     "claim_id": "c077"
@@ -39,30 +39,27 @@
       "claim_id": "c077"
     },
     {
-      "text": "Officials' account: legacy telecom switches and routers were overloaded with data. That is what officials said, not an independent finding.",
-      "claim_id": "c001"
+      "text": "The FAA administrator told Congress on Dec. 1 that a bad router installation at a radio site in El Dorado, Ark., is the preliminary root cause. That is the FAA's account, not an independent finding.",
+      "claim_id": "c164"
     },
     {
-      "text": "The FAA's written Q&A names two sites: a radio site in El Dorado, Ark., and a radar site in Amarillo, Texas.",
-      "claim_id": "c120"
+      "text": "L3Harris, which runs the network, says an incompatibility between two kinds of router, made worse by a copper-to-fiber upgrade, flooded it with messages.",
+      "claim_id": "c165"
     },
     {
-      "text": "A White House release on Nov 18 says the administration sees no indication of a cyberattack behind the recent outages, the FAA's among them.",
+      "text": "The FAA says it has no indication of a cyberattack, and the White House said on Nov 18 that the recent outages, the FAA's among them, were not a cyberattack.",
       "claim_id": "c144"
     }
   ],
   "not_known": [
     {
-      "text": "The root cause. Investigators recreated the overload in a lab. The FAA chief said on Nov. 19 that an announcement was expected that week; none had been published by Nov. 28."
+      "text": "A written root cause. The FAA calls its Dec. 1 account preliminary, and lawmakers at the hearing said they are still waiting for the root-cause analysis."
     },
     {
-      "text": "Which equipment, site or upgrade set off the overload, and whether the router was faulty or the installation was."
+      "text": "Who is at fault. L3Harris points to an incompatibility between routers; the router maker, HPE, says its device worked as the installer set it up and it has not been asked to change its software."
     },
     {
-      "text": "Which specific frequencies or channels went down. None has been named publicly."
-    },
-    {
-      "text": "Whether a written finding from the FBI, CISA, the DOT Inspector General or the NTSB will follow. None had been published by Nov. 28."
+      "text": "Whether the FBI, CISA, the DOT Inspector General or the NTSB will publish a finding of its own. None had by Dec. 1."
     }
   ],
   "figures": [
@@ -410,7 +407,7 @@
     },
     {
       "type": "claims",
-      "title": "What caused it? Leading theories",
+      "title": "What caused it?",
       "group": "theory",
       "open": true
     },
@@ -433,7 +430,8 @@
     },
     {
       "type": "table",
-      "id": "key-events"
+      "id": "key-events",
+      "in": "what-happened"
     },
     {
       "type": "table",
@@ -442,34 +440,47 @@
     {
       "type": "timeline",
       "title": "Timeline of the FAA ground stop",
-      "open": true
+      "open": true,
+      "in": "research"
+    },
+    {
+      "type": "note",
+      "title": "Working notes from the first two weeks",
+      "file": "notes/working-read.md",
+      "in": "research"
     },
     {
       "type": "table",
-      "id": "thread-results"
+      "id": "thread-results",
+      "in": "research"
     },
     {
       "type": "claims",
       "title": "Side questions: SMART, Air Current, D.C. National",
-      "group": "side-thread"
+      "group": "side-thread",
+      "in": "research"
     },
     {
       "type": "table",
-      "id": "community-search"
+      "id": "community-search",
+      "in": "research"
     },
     {
       "type": "note",
       "title": "Radio exchanges recovered",
-      "file": "notes/radio-exchanges.md"
+      "file": "notes/radio-exchanges.md",
+      "in": "research"
     },
     {
       "type": "note",
       "title": "What officials have said",
-      "file": "notes/official-statements.md"
+      "file": "notes/official-statements.md",
+      "in": "research"
     },
     {
       "type": "table",
-      "id": "network-and-carriers"
+      "id": "network-and-carriers",
+      "in": "research"
     },
     {
       "type": "table",
@@ -477,27 +488,32 @@
     },
     {
       "type": "note",
-      "title": "What is still being checked?",
-      "file": "notes/still-in-flight.md"
+      "title": "What was still being checked, to Nov. 28",
+      "file": "notes/still-in-flight.md",
+      "in": "research"
     },
     {
       "type": "table",
-      "id": "smart-docs"
+      "id": "smart-docs",
+      "in": "research"
     },
     {
       "type": "claims",
       "title": "SMART procurement record",
       "group": "smart-procurement",
-      "intro": "Public contract, notice and press records only. Items not found are stated plainly."
+      "intro": "Public contract, notice and press records only. Items not found are stated plainly.",
+      "in": "research"
     },
     {
       "type": "table",
-      "id": "smart-not-found"
+      "id": "smart-not-found",
+      "in": "research"
     },
     {
       "type": "note",
       "title": "Items not carried over as labelled claims",
-      "file": "notes/not-carried-over.md"
+      "file": "notes/not-carried-over.md",
+      "in": "research"
     }
   ]
 }
