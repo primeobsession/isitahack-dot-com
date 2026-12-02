@@ -1,0 +1,123 @@
+{
+  "format_version": 1,
+  "slug": "2026-11-eneos-app-unauthorized-access",
+  "title": "ENEOS official app unauthorized access, Nov 2026",
+  "also_called": [
+    "the ENEOS app outage",
+    "the ENEOS app suspension"
+  ],
+  "subject": {
+    "name": "ENEOS",
+    "kind": "energy",
+    "about": "ENEOS is Japan's largest seller of fuel, with about half of the country's fuel sales and more than 11,000 filling stations under its brand, the most in Japan.",
+    "about_url": "https://www.eneos.co.jp/company/glance/"
+  },
+  "lead_image": "eneos-station",
+  "incident_type": "attack",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "back",
+    "claim_id": "c003"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-11-25",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by ENEOS, ENEOS Holdings, Nikkei, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "A nationwide app with more than 21 million members, all of whom lost it for about 28 hours. Filling stations stayed open, and ENEOS says no personal information leaked; that is its own word.",
+  "who_is_affected": "Users of the ENEOS official app in Japan, who could not use mobile EneKey payments or app coupons from about 4 PM on Nov 25 to about 8 PM on Nov 26. The app works again. ENEOS advises care with messages claiming to be from it.",
+  "known": [
+    {
+      "text": "ENEOS says it detected unauthorized access by a third party to the systems of its official app on Nov 25, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It stopped every function of the app from about 4 PM on Nov 25, Japan time; filling stations stayed open.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "The app came back at about 8 PM on Nov 26, after about 28 hours.",
+      "claim_id": "c003"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether any customer data was taken rests on ENEOS's word alone: it says its investigation found no leak, but has not said who investigated or what the intruder reached.",
+      "question_id": "q002"
+    },
+    {
+      "text": "How the intruder got in.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Who was behind it.",
+      "question_id": "q005"
+    }
+  ],
+  "figures": [
+    {
+      "value": "About 28 hours",
+      "label": "App out of service",
+      "detail": "From about 4 PM Nov 25 to about 8 PM Nov 26, Japan time",
+      "claim_id": "c003"
+    },
+    {
+      "value": "21 million",
+      "label": "App members",
+      "detail": "ENEOS's own figure for June 2026",
+      "claim_id": "c007"
+    }
+  ],
+  "images": [
+    {
+      "id": "eneos-station",
+      "title": "An ENEOS filling station near Mount Fuji",
+      "file": "images/eneos-station.jpg",
+      "alt": "An ENEOS filling station with an orange canopy over the pumps, a small shop and a car wash, beside an empty road under a cloudy sky.",
+      "caption": "An ENEOS filling station in Fujikawaguchiko, Yamanashi, photographed in 2007; it closed in 2014. Shown to illustrate where the app is used; the station is not part of this incident.",
+      "credit": "KDashy, public domain, via Wikimedia Commons",
+      "rights": "public-domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:EneosGasStation.JPG",
+      "sha256": "4110c078d6a9575dcd54c920e0bbe7fc682b85dbd19193dddb16411b2ffebed2",
+      "width": 1920,
+      "height": 1440
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Who got into the ENEOS app's systems?",
+      "group": "attack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was any customer data taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is the app back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who uses the app, and what should they do?",
+      "group": "users",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the ENEOS app suspension"
+    }
+  ]
+}

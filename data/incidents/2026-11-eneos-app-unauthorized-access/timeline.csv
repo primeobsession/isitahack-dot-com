@@ -1,0 +1,3 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-11-25T16:00:00+09:00,,About 4 PM Nov 25,approximate,"ENEOS stops all functions of its official app after detecting unauthorized access by a third party",c002,Japan time.
+t002,2026-11-26T20:00:00+09:00,,About 8 PM Nov 26,approximate,"The app comes back after about 28 hours; ENEOS says it found no leak of customers' personal information",c003,Japan time.

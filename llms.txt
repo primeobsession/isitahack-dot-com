@@ -303,6 +303,8 @@
 - [Tabechoku data breach, Nov 2026 (HTML)](https://isitahack.com/incidents/2026-11-tabechoku-data-breach.html): the same report as a web page.
 - [Waterbury Public Schools cyberattack, Nov 2026](https://isitahack.com/incidents/2026-11-waterbury-public-schools-cyberattack.md): the report as Markdown (still monitored). Built from its data folder.
 - [Waterbury Public Schools cyberattack, Nov 2026 (HTML)](https://isitahack.com/incidents/2026-11-waterbury-public-schools-cyberattack.html): the same report as a web page.
+- [ENEOS official app unauthorized access, Nov 2026](https://isitahack.com/incidents/2026-11-eneos-app-unauthorized-access.md): the report as Markdown (still monitored). Built from its data folder.
+- [ENEOS official app unauthorized access, Nov 2026 (HTML)](https://isitahack.com/incidents/2026-11-eneos-app-unauthorized-access.html): the same report as a web page.
 
 ## Data (typed incident format: UTF-8, RFC 4180 CSV with a header row; see Format below)
 - [data/incidents/2026-11-microsoft-365-outage/](https://isitahack.com/data/incidents/2026-11-microsoft-365-outage/): the folder the Microsoft 365 report is built from: incident.json, claims.csv, sources.csv, timeline.csv, questions.csv, update_log.csv and notes/.
@@ -459,6 +461,7 @@
 - [data/incidents/2026-11-marriott-bonvoy-sign-in-outage/](https://isitahack.com/data/incidents/2026-11-marriott-bonvoy-sign-in-outage/): the folder the Marriott Bonvoy sign-in outage, Nov 17, 2026 report is built from.
 - [data/incidents/2026-11-tabechoku-data-breach/](https://isitahack.com/data/incidents/2026-11-tabechoku-data-breach/): the folder the Tabechoku data breach, Nov 2026 report is built from.
 - [data/incidents/2026-11-waterbury-public-schools-cyberattack/](https://isitahack.com/data/incidents/2026-11-waterbury-public-schools-cyberattack/): the folder the Waterbury Public Schools cyberattack, Nov 2026 report is built from.
+- [data/incidents/2026-11-eneos-app-unauthorized-access/](https://isitahack.com/data/incidents/2026-11-eneos-app-unauthorized-access/): the folder the ENEOS official app unauthorized access, Nov 2026 report is built from.
 
 ## For search engines
 - [sitemap.xml](https://isitahack.com/sitemap.xml): every page, with each incident's last update.
