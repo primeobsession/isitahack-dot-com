@@ -1,11 +1,10 @@
-We looked for these and did not find them as of the time of this update on Nov 24, 2026. The root cause has not been published, so this page stays open.
+We looked for these and did not find them as of Dec 2, 2026. The page stays open because the flaws and the number of people affected are not published.
 
-- Any statement from Turnitin beyond its Nov 23 letter to customers, such as a list of affected systems or data.
-- A notice from a school, college or university telling students or staff that their data was involved.
+- A list of the vulnerabilities exploited, or what the intruders did once inside. Turnitin's Nov 30 letter names only the products and the kind of weakness.
+- A count of the people or institutions affected. Turnitin says each affected institution will hear from Kroll by Dec 14.
 - A regulator filing or a state attorney general data-breach notice naming Turnitin.
-- Any word on how the intruders got in, when, or how many people are affected.
-- A claim of responsibility. BleepingComputer reports that no ransomware group had claimed the attack as of its report.
-- An outage. Turnitin's status page showed all systems operational and no incident logged for November 2026.
-- Coverage from other outlets that does more than repeat Turnitin's letter. We checked news searches and Hacker News.
+- A claim of responsibility. We did not check leak sites and will not.
+- Any outside confirmation of Turnitin's statement that it has no indication submitted papers were accessed.
+- An outage. Turnitin's status page showed no incident logged for November 2026.
 
-We did not visit any leak, ransomware or dark-web site, forum or channel, and we did not download any data. We did not scan, probe or log in to any system. Everything here comes from Turnitin's public letter and status page and from press reports.
+We did not visit any leak, ransomware or dark-web site, forum or channel, and we did not download any data. We did not scan, probe or log in to any system. Everything here comes from Turnitin's public letters and status page and from press reports.
