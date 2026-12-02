@@ -4,7 +4,9 @@
   "title": "Expedia third-party vendor breach, Nov 2026",
   "subject": {
     "name": "Expedia",
-    "kind": "online-service"
+    "kind": "online-service",
+    "about": "Expedia Group is a US travel company that runs booking sites and apps including Expedia, Hotels.com and Vrbo, and supplies booking technology to travel businesses.",
+    "about_url": "https://www.expediagroup.com/about"
   },
   "incident_type": "breach",
   "answer_group": "hack-stated",
