@@ -235,7 +235,7 @@ export function loadIncident(dir) {
   for (const s of t.sources) {
     if (s.source_url && isSocial(s.source_url) && s.source_tier < 4) errs.push(`sources.csv row ${s._row}, source_tier: a post on a social platform is Tier 4 or 5, whoever posted it (operations manual 2.2)`);
     if (s.link_status === "dead" && !s.archive_url) errs.push(`sources.csv row ${s._row}, archive_url: required when link_status is dead`);
-    if ((s.link_status === "ok" || s.link_status === "archived" || s.link_status === "checked_by_person") && !s.retrieved_at) errs.push(`sources.csv row ${s._row}, retrieved_at: required when link_status is ${s.link_status}`);
+    if ((s.link_status === "ok" || s.link_status === "archived" || s.link_status === "read_in_browser") && !s.retrieved_at) errs.push(`sources.csv row ${s._row}, retrieved_at: required when link_status is ${s.link_status}`);
   }
   for (const q of t.questions) {
     const at = `questions.csv row ${q._row}`;

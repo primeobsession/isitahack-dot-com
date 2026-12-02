@@ -493,8 +493,8 @@ test("a still-unclear answer does not repeat itself as a strength line", () => {
 
 // ---------- the list of pages the desk cannot read ----------
 const blockS = (status, at = "") => (t) => { const f = join(t.dir, "sources.csv"); const lines = readFileSync(f, "utf8").split("\n"); const cells = lines[1].split(","); cells[8] = status; cells[6] = at; lines[1] = cells.join(","); writeFileSync(f, lines.join("\n")); };
-rule("a page a person read needs the time it was read", blockS("checked_by_person"), /retrieved_at: required when link_status is checked_by_person/);
-test("a page a person read passes with its time", () => { assert.deepEqual(problems(blockS("checked_by_person", "2026-01-13T10:00:00-05:00")), []); });
+rule("a page read in a browser needs the time it was read", blockS("read_in_browser"), /retrieved_at: required when link_status is read_in_browser/);
+test("a page read in a browser passes with its time", () => { assert.deepEqual(problems(blockS("read_in_browser", "2026-01-13T10:00:00-05:00")), []); });
 test("the blocked list puts first what an answer rests on with nothing else readable", () => {
   const base = mkdtempSync(join(tmpdir(), "isitahack-blocked-"));
   const dir = join(base, SLUG);

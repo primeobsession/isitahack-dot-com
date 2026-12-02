@@ -6,8 +6,8 @@
 //   node scripts/blocked.mjs <file>     write it to <file>, keeping that file's
 //                                       "Not yet a source" section
 //
-// A source is listed while its link_status is "blocked". Once a person has read it, the desk
-// sets link_status to "checked_by_person" with the time in retrieved_at, and it drops off.
+// A source is listed while its link_status is "blocked". Once it has been read in an ordinary browser on Justin's own connection, the desk
+// sets link_status to "read_in_browser" with the time in retrieved_at, and it drops off.
 import { readFileSync, writeFileSync, existsSync, readdirSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
@@ -23,7 +23,7 @@ export function blockedSources({ head, t }) {
   const sources = new Map(t.sources.map((s) => [s.source_id, s]));
   const main = t.questions.find((q) => q.question_id === head.main_question_id);
   const top = new Set([...(main?.claim_ids || []), ...(head.known || []).map((k) => k.claim_id), head.service?.claim_id].filter(Boolean));
-  const readable = (id) => ["ok", "archived", "checked_by_person"].includes(sources.get(id)?.link_status);
+  const readable = (id) => ["ok", "archived", "read_in_browser"].includes(sources.get(id)?.link_status);
   return t.sources.filter((s) => s.link_status === "blocked").map((s) => {
     const claims = t.claims.filter((c) => c.source_ids.includes(s.source_id));
     const decides = claims.filter((c) => top.has(c.claim_id) && !c.source_ids.some((id) => id !== s.source_id && readable(id)));
@@ -44,9 +44,9 @@ export function blockedList(stories) {
   const section = (name, intro, list) => `## ${name} (${list.length})\n\n${intro}\n\n${list.length ? list.map((r) => line(r.slug, r.title, r.b)).join("\n") : "None."}\n`;
   return `# Pages the desk cannot read
 
-Sources the desk marked \`blocked\`: the site refused automated access, so the desk could not read them again. Open each from your own browser and check it still says what the story says.
+Sources the desk marked \`blocked\`: the site refused automated access, so the desk could not read them again. Open each in an ordinary browser on your own connection, or have it opened there for you, and check it still says what the story says.
 
-**How to record a check:** tick the box and add what you found after the line, for example \`(checked Dec 2: still says "unauthorised access")\` or \`(checked Dec 2: page now says something else: ...)\`. The Editor-in-Chief run applies ticked lines to the stories: \`link_status\` becomes \`checked_by_person\`, \`retrieved_at\` becomes your check time, and anything that changed is filed as an update. The line then drops off this list.
+**How to record a check:** tick the box and add what you found after the line, for example \`(checked Dec 2: still says "unauthorised access")\` or \`(checked Dec 2: page now says something else: ...)\`. The Editor-in-Chief run applies ticked lines to the stories: \`link_status\` becomes \`read_in_browser\`, \`retrieved_at\` becomes your check time, and anything that changed is filed as an update. The line then drops off this list.
 
 This file is written by \`node scripts/blocked.mjs\` in the site repository from every story's \`sources.csv\`. Only the last section is kept by hand.
 
