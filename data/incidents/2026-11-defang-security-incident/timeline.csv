@@ -5,3 +5,5 @@ t003,2026-11-12T02:57:00-05:00,2026-11-12T03:10:00-05:00,,stated,Defang's main d
 t004,2026-11-15,,,stated,Defang installs an update for a dependency it was told had a security issue; it does not say whether this is connected,c010,
 t005,2026-11-23,,,stated,"A routine scan finds suspicious activity; Defang confirms the database copy, replaces its production credentials and emails affected users",c010,
 t006,2026-11-24,,,stated,Defang publishes its incident post,c001,
+t007,2026-11-11,,,stated,"Newly created, linked GitHub accounts install the Defang app and probe its build system and API for tokens; Defang says every attempt failed",c014,Defang says 'the day before' the attack.
+t008,2026-12-01,,,stated,Defang updates its post: it found no sign the copied GitHub App credentials were used against users' repositories,c015,
