@@ -384,6 +384,11 @@ test("a new log row filed as an update must name a claim the change added or alt
   assert.deepEqual(emptyUpdates(before, after(row("updated", "c006"), { claims: swap(c006, c006.replace(",Confirmed,", ",Reported,")) })), [], "a claim whose label changed is a change");
   assert.deepEqual(emptyUpdates(before, after(row("added", "c099"), { claims: (text) => `${text}${c006.replace("c006,", "c099,")}\n` })), [], "a new claim is a change");
   assert.deepEqual(emptyUpdates(before, after(row("label_change", "c001"), { questions: swap(",Reported,", ",Confirmed,") })), [], "a question with a new label is a change to the claims it rests on");
+  const head = JSON.parse(readFileSync(join(SAMPLE, "incident.json"), "utf8"));
+  const closed = JSON.stringify({ ...head, verdict: "Confirmed not a hack", verdict_approved_at: "2026-01-20T09:00:00-05:00", status: "closed" });
+  const mainIds = before.questions.split("\n").find((l) => l.startsWith("q001,")).split(",").find((c) => /^c\d{3}(;c\d{3})*$/.test(c));
+  assert.deepEqual(emptyUpdates({ ...before, incident: JSON.stringify(head) }, { ...after(row("updated", mainIds)), incident: closed }), [], "an approved verdict is a change to the claims the main answer rests on");
+  assert.match(emptyUpdates({ ...before, incident: JSON.stringify(head) }, { ...after(row("updated", mainIds)), incident: JSON.stringify(head) })[0] || "", /is the same as on main|are the same as on main/, "without the verdict, the same row is refused");
   assert.deepEqual(emptyUpdates({ claims: "", questions: "", update_log: "" }, before), [], "a new story is all change");
 });
 

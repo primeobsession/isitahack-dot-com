@@ -27,16 +27,23 @@ function records(text) {
 const ids = (cell) => String(cell || "").split(";").map((s) => s.trim()).filter(Boolean);
 const differs = (a, b) => Object.keys({ ...a, ...b }).some((k) => !CHECK_DATES.has(k) && (a[k] ?? "") !== (b[k] ?? ""));
 
-// before and after are { claims, questions, update_log }: the text of each file, or "" where
-// there is none. Returns one problem per new update row that names no claim this change added
-// or altered. A claim also counts when a question that rests on it is new, or has a new answer
-// or label: answering an open question from what the story already holds is a real update.
+// before and after are { claims, questions, update_log, incident }: the text of each file, or ""
+// where there is none. Returns one problem per new update row that names no claim this change
+// added or altered. A claim also counts when a question that rests on it is new, or has a new
+// answer or label: answering an open question from what the story already holds is a real
+// update. So does a final verdict newly approved: the claims the main answer rests on count.
 export function emptyUpdates(before, after) {
   const logged = new Set(records(before.update_log).map((r) => r.log_id));
   const was = new Map(records(before.claims).map((c) => [c.claim_id, c]));
   const asked = new Map(records(before.questions).map((q) => [q.question_id, q]));
   const changed = new Set(records(after.claims).filter((c) => !was.has(c.claim_id) || differs(c, was.get(c.claim_id))).map((c) => c.claim_id));
   for (const q of records(after.questions)) if (!asked.has(q.question_id) || differs(q, asked.get(q.question_id))) ids(q.claim_ids).forEach((id) => changed.add(id));
+  const head = (text) => { try { return text ? JSON.parse(text) : {}; } catch { return {}; } };
+  const was_head = head(before.incident), now_head = head(after.incident);
+  if (now_head.verdict && now_head.verdict !== was_head.verdict) {
+    const main = records(after.questions).find((q) => q.question_id === now_head.main_question_id);
+    if (main) ids(main.claim_ids).forEach((id) => changed.add(id));
+  }
   const problems = [];
   for (const r of records(after.update_log)) {
     if (logged.has(r.log_id) || !UPDATES.has(r.change_type)) continue;
@@ -75,7 +82,7 @@ export function checkUpdates(root, base = baseCommit(root)) {
   for (const slug of slugs) {
     const now = (file) => { const p = join(root, dir, slug, file); return existsSync(p) ? readFileSync(p, "utf8") : ""; };
     const then = (file) => { const r = git(root, ["show", `${base}:${dir}/${slug}/${file}`]); return r.status === 0 ? r.stdout : ""; };
-    const files = (read) => ({ claims: read("claims.csv"), questions: read("questions.csv"), update_log: read("update_log.csv") });
+    const files = (read) => ({ claims: read("claims.csv"), questions: read("questions.csv"), update_log: read("update_log.csv"), incident: read("incident.json") });
     const found = emptyUpdates(files(then), files(now));
     problems.push(...found.map((p) => `${dir}/${slug}/${p}`));
   }
