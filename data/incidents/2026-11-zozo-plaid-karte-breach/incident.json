@@ -4,7 +4,9 @@
   "title": "ZOZO customer data leak via PLAID KARTE, Nov 2026",
   "subject": {
     "name": "ZOZO",
-    "kind": "online-service"
+    "kind": "online-service",
+    "about": "ZOZO is a Japanese company that runs ZOZOTOWN, a fashion shopping website, and WEAR by ZOZO, an app for sharing outfits. It also runs its own customer support and logistics centre.",
+    "about_url": "https://corp.zozo.com/about/"
   },
   "incident_type": "breach",
   "answer_group": "hack-stated",
@@ -21,7 +23,7 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "About 15.18 million ZOZOTOWN users and 13.93 million WEAR users, per ZOZO. The two groups overlap by an unpublished amount. The same vendor breach hit hundreds of other companies.",
+  "size_basis": "About 15.18 million ZOZOTOWN users and 13.93 million WEAR users, per ZOZO. The two groups overlap by an unpublished amount. The same vendor breach hit hundreds of other companies. Separately, up to about 5.94 million people's order data may have leaked from ZOZO's own systems.",
   "who_is_affected": "ZOZOTOWN and WEAR by ZOZO users, including former ZOZOTOWN members, and current and former staff of brands on ZOZOTOWN. Leaked: member ID, age, gender, postal code; for about 47,000, also display name, email and phone. Passwords were not, per ZOZO. Expect fake emails and texts.",
   "known": [
     {
@@ -39,6 +41,10 @@
     {
       "text": "PLAID says the intrusion hit many other companies, and KARTE has been off since Nov 13.",
       "claim_id": "c011"
+    },
+    {
+      "text": "Separately, ZOZO says an intruder got into its own development systems and part of its live systems, found after an alert on Oct 21.",
+      "claim_id": "c014"
     }
   ],
   "not_known": [
@@ -53,6 +59,9 @@
     {
       "text": "Whether PLAID's account of the method holds up to independent review.",
       "question_id": "q005"
+    },
+    {
+      "text": "Who got into ZOZO's own systems, and whether it is linked to the KARTE intrusion. ZOZO has not said."
     }
   ],
   "figures": [
@@ -107,6 +116,12 @@
       "type": "claims",
       "title": "How did they get in?",
       "group": "cause",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What happened at ZOZO's own systems?",
+      "group": "own-systems",
       "open": true
     },
     {
