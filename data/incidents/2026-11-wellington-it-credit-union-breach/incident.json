@@ -4,7 +4,9 @@
   "title": "Wellington IT Irish credit union breach, Nov 2026",
   "subject": {
     "name": "Wellington IT",
-    "kind": "finance"
+    "kind": "finance",
+    "about": "Wellington IT is a software company with offices in Belfast and Dublin that supplies banking systems, online banking and mobile apps to credit unions in Ireland. It is part of Vencora, a group of financial services software businesses.",
+    "about_url": "https://well-it.com/our-company/"
   },
   "incident_type": "breach",
   "answer_group": "hack-stated",
