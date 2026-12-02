@@ -1,0 +1,7 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-11-01,,Nov 1 to Nov 9,stated,"An unauthorized party has access to the Osaic systems involved, Osaic's investigation later finds",c001,
+t002,2026-11-09,,,stated,Osaic finds evidence of a potential incident involving unauthorized access and calls in outside cybersecurity specialists,c002,
+t003,2026-11-11,,,stated,Osaic finds evidence that certain client data was reached,c002,
+t004,2026-11-15,,,stated,"Osaic determines that the records include names, Social Security numbers and account numbers",c003,
+t005,2026-11-25,,,stated,Osaic's notice letters to the people affected are dated,c008,
+t006,2026-11-30,,,stated,"Osaic reports the breach to the Oregon Department of Justice, listing 3,336,120 people affected",c004,
