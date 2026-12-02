@@ -4,7 +4,9 @@
   "title": "Premise Health patient data taken by an employee, 2026",
   "subject": {
     "name": "Premise Health",
-    "kind": "health"
+    "kind": "health",
+    "about": "Premise Health is a US healthcare provider that runs more than 800 health and wellness centres in 46 states, working with employers, unions and health plans to care for their people.",
+    "about_url": "https://www.premisehealth.com/about-us/"
   },
   "incident_type": "breach",
   "answer_group": "no-sign-of-hack",
