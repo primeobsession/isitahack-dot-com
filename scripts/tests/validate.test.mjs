@@ -19,7 +19,7 @@ import { clip } from "../html.mjs";
 import { emptyUpdates } from "../changes.mjs";
 import { renderPlate } from "../plate.mjs";
 import { blockedSources, blockedList } from "../blocked.mjs";
-import { parseLeads, leadOpen } from "../due.mjs";
+import { parseLeads, leadOpen, badLeads } from "../due.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
 const SLUG = "2026-01-example-city-water-portal";
@@ -532,4 +532,19 @@ test("a lead stays open until a check or update is filed after it", () => {
   assert.equal(leadOpen(lead, [{ change_type: "presentation", logged_at: "2026-01-13T10:00:00-05:00" }]), true, "a wording-only row leaves it open");
   assert.equal(leadOpen(lead, [{ change_type: "updated", logged_at: "2026-01-13T10:00:00-05:00" }]), false, "an update after it closes it");
   assert.equal(leadOpen(lead, [{ change_type: "checked_no_change", logged_at: "2026-01-13T10:00:00-05:00" }]), false, "so does a check that found nothing");
+});
+
+test("a lead line that cannot be read is flagged, not skipped", () => {
+  const text = [
+    "- `2026-01-example-city-water-portal` · 2026-01-13T09:00:00-05:00 · Fine.",
+    "- `2026-01-example-city-water-portal`: no time and the wrong separator",
+    "- `2026-01-example-city-water-portal` · Dec 2 · a time in words",
+    "- `2026-01-no-such-story` · 2026-01-13T09:00:00-05:00 · a typo in the slug",
+    "- The new-stories run writes leads.",
+    "    - `<story slug>` · <ISO time> · <text>",
+  ].join("\n");
+  const bad = badLeads(text, new Set(["2026-01-example-city-water-portal"]));
+  assert.deepEqual(bad.map((b) => b.n), [2, 3, 4], "the three broken leads, and not the prose line or the indented example");
+  assert.match(bad[2].why, /no story has the slug 2026-01-no-such-story/);
+  assert.equal(parseLeads(text).length, 2, "only lines in the format are read as leads");
 });
