@@ -1,3 +1,5 @@
 event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t000,2026-10-01T00:00:00-04:00,2026-11-23T00:00:00-05:00,"Oct 1 to Nov 23, 2026",stated,Period in which Turnitin says there was unauthorised access to systems behind its integrity products,c010,Dates from Turnitin's Nov 30 letter; no time of day given.
 t001,2026-11-23T00:00:00-05:00,,"Nov 23, 2026",approximate,Turnitin posts a letter from its CEO to customers saying it found unauthorized activity in some customer-facing systems,c001,"Date on the help-center letter; the time shown there has no time zone, so only the date is used."
 t002,2026-11-24T13:59:00-05:00,,"1:59 PM ET, Nov 24, 2026",stated,BleepingComputer reports the attack and says Turnitin had no more details to share,c003,Time shown on the article.
+t003,2026-11-30T00:00:00-05:00,,"Nov 30, 2026",approximate,"Turnitin posts a second letter to customers saying there was unauthorised access, through exploited vulnerabilities, and that names and email addresses for a subset of users may have been involved",c010,Date on the help-center letter.
