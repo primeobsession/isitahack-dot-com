@@ -1,0 +1,133 @@
+{
+  "format_version": 1,
+  "slug": "2026-11-iij-isp-mail-service-breach",
+  "title": "IIJ email system for internet providers breach, Nov 2026",
+  "also_called": [
+    "the IIJ MailSaaS breach",
+    "the IIJ email password leak"
+  ],
+  "subject": {
+    "name": "IIJ",
+    "kind": "telecom",
+    "about": "Internet Initiative Japan (IIJ) is one of Japan's leading internet access and network services companies, founded in 1992. It provides internet connectivity, cloud, security and mobile services, mainly to businesses, and runs one of Japan's largest internet backbone networks.",
+    "about_url": "https://www.iij.ad.jp/en/news/pressrelease/2026/1130.html"
+  },
+  "lead_image": "iij-notice",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-11-26",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Internet Initiative Japan, Ehime CATV, Cosmos Network, Shikoku Chuo Television, any news outlet, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "Up to 309,342 email accounts at up to 13 Japanese internet providers and cable TV operators, by IIJ's count. IIJ's other services, including its consumer service IIJmio, are not involved by its own account.",
+  "who_is_affected": "People in Japan whose email comes from one of the up to 13 providers that use IIJ's mail system, such as Ehime CATV's e-catv.ne.jp addresses. Change your email password on your provider's official site, not through an emailed link, and anywhere you reuse it.",
+  "known": [
+    {
+      "text": "IIJ says a third party got into one server of its email system for internet providers, and that information on it was viewed from outside.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "IIJ found the intrusion and cut the server off the network on Nov 26, 2026, a week after a provider reported suspicious activity.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Up to 309,342 email addresses with their mail passwords, at up to 13 providers, may have leaked.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "Ehime CATV says its email service runs on the IIJ system and has asked its users to change their passwords.",
+      "claim_id": "c007"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Which providers are involved, apart from Ehime CATV and Cosmos Network. IIJ has not named them.",
+      "question_id": "q003"
+    },
+    {
+      "text": "How the intruder got in, who it was, and how many records were actually taken.",
+      "question_id": "q008"
+    },
+    {
+      "text": "Whether the passwords were stored in a readable form.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Whether the contents of emails were taken, as Nikkei reports may have happened.",
+      "question_id": "q006"
+    }
+  ],
+  "figures": [
+    {
+      "value": "309,342",
+      "label": "Email addresses and passwords",
+      "detail": "The most that may have leaked, by IIJ's count",
+      "claim_id": "c003"
+    },
+    {
+      "value": "Up to 13",
+      "label": "Providers involved",
+      "detail": "Internet providers and cable TV operators",
+      "claim_id": "c003"
+    },
+    {
+      "value": "Nov 26",
+      "label": "Intrusion found",
+      "detail": "2026; the server was cut off the network",
+      "claim_id": "c002"
+    }
+  ],
+  "images": [
+    {
+      "id": "iij-notice",
+      "title": "IIJ's notice on unauthorized access to its mail service for ISPs",
+      "file": "images/iij-notice.jpg",
+      "alt": "The top of a page on IIJ's website, with a grey banner headed, in Japanese, 'Regarding unauthorized access to the MailSaaS Solution for ISPs', dated November 30, 2026.",
+      "caption": "Screenshot of IIJ's notice, Nov 30, 2026.",
+      "credit": "Internet Initiative Japan, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "1c16521ff858f1e36bae1c1987eb9c523411e3a7ac8f06337cdd7142aaef24c4",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was IIJ's email system hacked? What has been said",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What information was involved, and how much?",
+      "group": "impact",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Which organisations use IIJ's MailSaaS service, and were they affected?",
+      "group": "users",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What are IIJ and the providers doing about it?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the IIJ breach"
+    }
+  ]
+}
