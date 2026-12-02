@@ -17,8 +17,8 @@
   "incident_type": "outage",
   "answer_group": "hack-stated",
   "service": {
-    "state": "down",
-    "claim_id": "c002"
+    "state": "partly-back",
+    "claim_id": "c039"
   },
   "status": "monitoring",
   "incident_date": "2026-11-27",
@@ -27,8 +27,8 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "DWP serves around 20 million claimants and customers across the UK, and some of its online services are offline. It says regular benefit and pension payments are not affected, and it has not said how many people the outage reaches or whether any data was taken.",
-  "who_is_affected": "Users of DWP online services (pensions, Universal Credit, PIP, Tell Us Once) and Northern Ireland's online benefits; Healthy Start applicants; drivers taxing a vehicle with a DWP certificate. DWP says payments go out as normal, nobody is sanctioned over missed updates and claims can be backdated.",
+  "size_basis": "DWP serves around 20 million claimants and customers in the UK, and its online services went offline on Nov 27; Universal Credit's is back since Dec 2. It says regular benefit and pension payments are not affected, and it has not said how many people the outage reaches or whether any data was taken.",
+  "who_is_affected": "Users of DWP online services (pensions, PIP, Tell Us Once; Universal Credit's is back since Dec 2) and Northern Ireland's online benefits; Healthy Start applicants; drivers taxing with a DWP certificate. DWP says payments go out as normal and nobody is sanctioned over missed updates.",
   "known": [
     {
       "text": "DWP says it identified a cyber incident affecting its systems and took some online services offline as a precaution.",
@@ -39,8 +39,8 @@
       "claim_id": "c026"
     },
     {
-      "text": "Some DWP online services went offline on Nov 27 and were still down on the evening of Dec 1, with no return date given.",
-      "claim_id": "c002"
+      "text": "Some DWP online services went offline on Nov 27. On Dec 2 DWP said Universal Credit's online platform was back, and gave no date for the rest.",
+      "claim_id": "c039"
     },
     {
       "text": "DWP is working with the National Cyber Security Centre to investigate.",
@@ -49,11 +49,15 @@
     {
       "text": "DWP says it notified the Information Commissioner on Nov 27, because some of the unavailable systems hold personal data.",
       "claim_id": "c031"
+    },
+    {
+      "text": "The Work and Pensions Secretary told MPs on Nov 30 that the government believes it was a deliberate and malicious attack enabled by AI tools, and announced three reviews.",
+      "claim_id": "c040"
     }
   ],
   "not_known": [
     {
-      "text": "Whether the attackers got into DWP's systems, how, and who they were.",
+      "text": "Whether and how the attacker got in, how AI tools were used, and who it was.",
       "question_id": "q001"
     },
     {
@@ -61,16 +65,16 @@
       "question_id": "q005"
     },
     {
-      "text": "When the online services will be back.",
+      "text": "When DWP's other online services will be back.",
       "question_id": "q004"
     }
   ],
   "figures": [
     {
-      "value": "Offline",
-      "label": "Some DWP online services, since Nov 27",
-      "detail": "No return time given",
-      "claim_id": "c002"
+      "value": "Partly back",
+      "label": "DWP online services, down from Nov 27",
+      "detail": "Universal Credit back online Dec 2; no date for the rest",
+      "claim_id": "c039"
     },
     {
       "value": "Not affected",
