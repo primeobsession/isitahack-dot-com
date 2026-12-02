@@ -26,23 +26,23 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "EasyEquities is one of South Africa's most used investment platforms, and its owner says its brands serve more than 1.3 million people; every client account is locked. Its owner says about 0.03% of registered client accounts were accessed or targeted, without giving a number.",
-  "who_is_affected": "Every EasyEquities and EasyCrypto client, including child accounts run by a guardian: none can log in, see their accounts or trade, and the trading desk cannot take instructions. The company says funds are accounted for; withdrawals reopen only after payment checks.",
+  "size_basis": "EasyEquities is one of South Africa's most used investment platforms, with 3.2 million registered client accounts by its own count; every client account is locked. It says about 0.03% of them, roughly 960, were looked up or targeted.",
+  "who_is_affected": "Every EasyEquities and EasyCrypto client, including child accounts run by a guardian: none could log in or see their accounts as of early Dec 2. The trading desk takes instructions by email. The company says funds are accounted for; withdrawals reopen only after payment checks.",
   "known": [
     {
-      "text": "EasyEquities says a security incident affected some of its systems and it is investigating with independent specialists.",
-      "claim_id": "c001"
+      "text": "EasyEquities says it found unauthorised access to its cloud environment on Nov 25 and is investigating with independent specialists.",
+      "claim_id": "c026"
     },
     {
       "text": "EasyEquities told clients it closed the initial access routes to its servers and cut the affected server off from the internet on Nov 25.",
       "claim_id": "c018"
     },
     {
-      "text": "Clients have not been able to log in since Nov 26; the company began a staged start-up of its systems for internal review on Nov 30 and has given no date for clients.",
+      "text": "Clients have not been able to log in since Nov 26. On Dec 1 the owner estimated core services back after 20:00 South African time; by early Dec 2 it had not said they were.",
       "claim_id": "c002"
     },
     {
-      "text": "Trading is unavailable and the trading desk cannot take instructions; withdrawals reopen only once payment providers pass a test.",
+      "text": "Online trading is unavailable; the trading desk takes instructions by email; withdrawals reopen only once payment providers pass a test.",
       "claim_id": "c007"
     },
     {
@@ -56,11 +56,11 @@
       "question_id": "q001"
     },
     {
-      "text": "Whether any personal information was taken, and how many accounts the 0.03% is.",
+      "text": "Whether any personal information was taken. About 0.03% of 3.2 million accounts is roughly 960; the company has not given a number.",
       "question_id": "q004"
     },
     {
-      "text": "When clients will be able to log in again.",
+      "text": "When clients will be able to log in again: the Dec 1 estimate of after 20:00 that day had not been confirmed by early Dec 2.",
       "question_id": "q003"
     }
   ],
@@ -68,13 +68,13 @@
     {
       "value": "Offline",
       "label": "Client logins, since Nov 26",
-      "detail": "All accounts, no return date given",
+      "detail": "All accounts; estimated back after 20:00 SAST Dec 1, not yet confirmed",
       "claim_id": "c002"
     },
     {
       "value": "About 0.03%",
       "label": "Client accounts accessed or targeted",
-      "detail": "Purple Group's figure, Nov 30",
+      "detail": "Of 3.2 million registered accounts, per the company",
       "claim_id": "c023"
     },
     {
