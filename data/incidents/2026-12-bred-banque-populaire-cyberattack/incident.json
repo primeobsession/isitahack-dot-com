@@ -27,7 +27,7 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "A bank with more than 1.7 million customers, by its own count, suspended its online banking and app for all of them after the attack. How many customers' data leaked is not known.",
+  "size_basis": "A bank with more than 1.7 million customers, by its own count, suspended its online banking and app for all of them after the attack. The bank told AFP the leak concerns fewer than 3% of its customers; it has not given a number.",
   "who_is_affected": "BRED Banque Populaire customers, who cannot use online banking, the BRED app or Wero payments for now. The bank has set up a phone line and says customers can contact their adviser. After a data leak, be wary of calls, texts or emails claiming to be from the bank, and never give out codes.",
   "known": [
     {
@@ -45,7 +45,7 @@
   ],
   "not_known": [
     {
-      "text": "What data was taken, and how many customers it concerns.",
+      "text": "What data was taken, and exactly how many customers it concerns; the bank has told AFP only that it is fewer than 3% of them.",
       "question_id": "q004"
     },
     {
