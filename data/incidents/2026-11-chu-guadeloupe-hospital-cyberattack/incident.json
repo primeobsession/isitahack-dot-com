@@ -4,7 +4,9 @@
   "title": "CHU de la Guadeloupe hospital cyberattack, Nov 21, 2026",
   "subject": {
     "name": "CHU de la Guadeloupe",
-    "kind": "health"
+    "kind": "health",
+    "about": "The CHU de la Guadeloupe is the university hospital centre of Guadeloupe, the French overseas region in the Caribbean. It is in Les Abymes, beside Pointe-à-Pitre.",
+    "about_url": "https://fr.wikipedia.org/wiki/Centre_hospitalier_universitaire_de_Pointe-%C3%A0-Pitre"
   },
   "incident_type": "outage",
   "answer_group": "hack-stated",
