@@ -1,0 +1,5 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-11-19,,,stated,A provider using the service asks IIJ about suspicious activity in its mail service logs,c002,
+t002,2026-11-26,,,stated,IIJ finds evidence of unauthorized access on one server and cuts it off from the network,c002,
+t003,2026-11-30,,,stated,"IIJ announces the breach: up to 13 providers and up to 309,342 email addresses and passwords",c003,
+t004,2026-11-30T17:19:00+09:00,,,stated,Ehime CATV asks its email users to change their passwords,c007,
