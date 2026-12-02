@@ -23,28 +23,32 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "Turnitin's plagiarism and AI-writing checks are used by schools and universities worldwide; it says more than 16,000 institutions and 71 million students. Turnitin has not said how many people are affected, so size rests on its reach, not a count.",
-  "who_is_affected": "Possibly students, teachers and schools that use Turnitin. Turnitin has not said whether anyone's data was taken. It says the service is working and safe to use and has not asked users to do anything. Watch for word from your school, and be wary of messages that only claim to be from Turnitin.",
+  "who_is_affected": "Possibly some students and teachers at schools using Turnitin's plagiarism and feedback products: Turnitin says some users' names and emails may be involved, and schools will be told by Dec 14, 2026. Be wary of messages that only claim to be from Turnitin.",
   "known": [
     {
-      "text": "Turnitin says it found unauthorized activity in some of its customer-facing systems.",
-      "claim_id": "c001"
+      "text": "Turnitin says there was unauthorized access to some of its systems from Oct 1 to Nov 23, 2026, through flaws in some of its software.",
+      "claim_id": "c010"
+    },
+    {
+      "text": "Turnitin says names and email addresses of a subset of users of its plagiarism-checking products may be involved.",
+      "claim_id": "c011"
     },
     {
       "text": "Turnitin says it called in outside cybersecurity specialists and notified police and cyber regulators.",
       "claim_id": "c002"
     },
     {
-      "text": "Turnitin said on Nov 23 that its investigation was continuing and that it was watching for more unauthorized activity.",
-      "claim_id": "c003"
+      "text": "Turnitin says each affected school will get a formal notice by Dec 14, 2026.",
+      "claim_id": "c013"
     }
   ],
   "not_known": [
     {
-      "text": "Whether students' or teachers' data was accessed or taken.",
+      "text": "Whether any user's data was actually taken, and how many students, teachers and schools are affected.",
       "question_id": "q002"
     },
     {
-      "text": "How the intruders got in and which systems they reached. The root cause is not published.",
+      "text": "Which flaws the attackers exploited.",
       "question_id": "q004"
     },
     {
@@ -52,15 +56,22 @@
       "question_id": "q005"
     },
     {
-      "text": "When it happened and how many people are affected."
+      "text": "Which schools were affected. None has said its users' data was taken.",
+      "question_id": "q006"
     }
   ],
   "figures": [
     {
-      "value": "Nov 23",
-      "label": "Turnitin's letter to customers",
-      "detail": "Posted on its help center",
-      "claim_id": "c001"
+      "value": "Oct 1 – Nov 23",
+      "label": "Unauthorized access, per Turnitin",
+      "detail": "In its Nov 30 letter",
+      "claim_id": "c010"
+    },
+    {
+      "value": "Dec 14",
+      "label": "Affected schools to be notified by",
+      "detail": "By the firm Kroll, Turnitin says",
+      "claim_id": "c013"
     }
   ],
   "images": [
@@ -100,6 +111,12 @@
       "type": "claims",
       "title": "Can I keep using Turnitin?",
       "group": "using-it",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Which schools use Turnitin, and were they affected?",
+      "group": "users",
       "open": true
     },
     {
