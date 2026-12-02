@@ -13,12 +13,12 @@
   "also_called": [
     "the Todoist security incident"
   ],
-  "status": "monitoring",
+  "status": "closed",
   "incident_date": "2026-11-23",
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by Todoist, any news outlet, company, or anyone else named.",
   "main_question_id": "q001",
-  "verdict": null,
-  "verdict_approved_at": null,
+  "verdict": "Confirmed hack",
+  "verdict_approved_at": "2026-12-01T22:25:00-05:00",
   "size": "Large",
   "size_basis": "Todoist says its app is used by tens of millions of people. About 6% of its users had an email address and an old password hash taken; the company has not given a number of accounts.",
   "who_is_affected": "Todoist users whose password was stored the old way (about 6%), smaller groups whose tokens, task text or Outlook previews were taken, and about 3,600 users of Doist's Twist chat app. Doist says it has emailed everyone affected; users who got no email need do nothing.",
