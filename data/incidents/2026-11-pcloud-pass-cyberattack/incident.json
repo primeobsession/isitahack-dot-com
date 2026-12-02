@@ -38,7 +38,7 @@
   "verdict_approved_at": null,
   "size": "Local",
   "size_basis": "One company's password manager and the people who use it. pCloud says only a small number of users' email addresses were exposed and has not given a number.",
-  "who_is_affected": "People who use pCloud Pass. pCloud says a small number of users' email addresses were exposed and those users were sent a notification. It says stored passwords were not compromised. pCloud says it never asks for your Master Password or recovery words by email, phone or chat.",
+  "who_is_affected": "People who use pCloud Pass. pCloud told affected users the attackers could see their email address and an encrypted copy of their Pass data, and says passwords stay safe without the Master Password. Turn on two-factor authentication; pCloud never asks for your Master Password by email.",
   "known": [
     {
       "text": "pCloud says, in a statement posted on Reddit that reporters attribute to it, that a cyberattack on pCloud Pass was promptly contained.",
@@ -55,19 +55,19 @@
   ],
   "not_known": [
     {
-      "text": "Whether any encrypted password vaults were reached or copied.",
-      "question_id": "q002"
+      "text": "How many users were affected; pCloud says only some."
     },
     {
-      "text": "How the attackers got in, and when.",
+      "text": "Which flaw the attackers used; pCloud says it is patched.",
       "question_id": "q006"
     },
     {
-      "text": "Whether two-factor authentication was bypassed.",
+      "text": "Whether any login attempt succeeded or two-factor authentication was bypassed.",
       "question_id": "q004"
     },
     {
-      "text": "How many users were affected."
+      "text": "That the encrypted copy of Pass data cannot be read rests on pCloud's word.",
+      "question_id": "q002"
     }
   ],
   "figures": [
