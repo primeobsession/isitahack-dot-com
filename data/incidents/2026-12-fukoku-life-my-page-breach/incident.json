@@ -1,0 +1,141 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-fukoku-life-my-page-breach",
+  "title": "Fukoku Life customer My Page breach, Dec 2026",
+  "also_called": [
+    "the Fukoku Mutual Life data leak",
+    "the Fukoku Seimei unauthorised access"
+  ],
+  "subject": {
+    "name": "Fukoku Life",
+    "kind": "finance",
+    "about": "Fukoku Mutual Life Insurance Company (Fukoku Life) is a Japanese mutual life insurer founded in 1923, with its head office in Tokyo. It sells insurance to individuals and companies and has about 13,000 employees.",
+    "about_url": "https://www.fukoku-life.co.jp/about/profile/outline/"
+  },
+  "lead_image": "fukoku-building",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c006"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-01",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Fukoku Mutual Life Insurance, Kyodo News, any news outlet, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "One of Japan's life insurers says about 520,000 customers' details, including bank account details for some, may be involved, and its customer website is stopped. It says the full scale is still being investigated.",
+  "who_is_affected": "Fukoku Life's individual customers: about 520,000 may be affected, possibly including people who never used My Page. Customers cannot use My Page for now. The company will contact those whose data leaked and warns of fake emails, texts and calls in its name.",
+  "known": [
+    {
+      "text": "Fukoku Life says a third party got unauthorised access to its customer My Page and customers' personal data leaked.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It found the intrusion on Dec 1, 2026, after a large amount of unusual access, and stopped My Page that day.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "About 520,000 customers may be affected; the data may include names, dates of birth, addresses, phone numbers, policy numbers and bank account details.",
+      "claim_id": "c003"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who got in, and how.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Exactly whose data leaked and how much; the company is still investigating.",
+      "question_id": "q002"
+    },
+    {
+      "text": "When My Page will be back.",
+      "question_id": "q005"
+    }
+  ],
+  "figures": [
+    {
+      "value": "520,000",
+      "label": "Customers who may be affected",
+      "detail": "About, by the company's count so far",
+      "claim_id": "c003"
+    },
+    {
+      "value": "Dec 1",
+      "label": "Intrusion found",
+      "detail": "2026; announced Dec 2",
+      "claim_id": "c002"
+    },
+    {
+      "value": "Stopped",
+      "label": "Customer My Page",
+      "detail": "Since Dec 1, 2026",
+      "claim_id": "c006"
+    }
+  ],
+  "images": [
+    {
+      "id": "fukoku-building",
+      "title": "Fukoku Seimei Building, Tokyo",
+      "file": "images/fukoku-building.jpg",
+      "alt": "A tall grey office tower with a regular grid of square windows rising against a blue sky, with other office buildings on either side.",
+      "caption": "The Fukoku Seimei (Fukoku Life) Building in Uchisaiwaicho, Tokyo, in May 2018.",
+      "credit": "Lombroso, CC BY-SA 4.0, via Wikimedia Commons (cropped)",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Fukoku_Seimei_Building_(2018-05-04)_01.jpg",
+      "sha256": "89768012d7f36bda61e9bfc47f39061aeecb32bd4f8b137e0092fc85a1babca8",
+      "width": 1920,
+      "height": 1200
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Fukoku Life hacked? What the company says",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data may have leaked?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Can customers use My Page?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Has the data been misused?",
+      "group": "impact",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is the company doing?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "About Fukoku Life",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Fukoku Life breach"
+    }
+  ]
+}
