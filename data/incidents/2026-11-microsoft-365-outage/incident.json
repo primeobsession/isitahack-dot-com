@@ -2,11 +2,18 @@
   "format_version": 1,
   "slug": "2026-11-microsoft-365-outage",
   "title": "Microsoft 365 outage, Nov 12-13, 2026",
-  "subject": { "name": "Microsoft 365", "kind": "online-service" },
+  "subject": {
+    "name": "Microsoft 365",
+    "kind": "online-service",
+    "about": "Microsoft 365 is Microsoft's subscription service that brings together its Office apps, such as Word, Excel and PowerPoint, with OneDrive cloud storage and security features, for use on any device.",
+    "about_url": "https://support.microsoft.com/en-us/office/introducing-microsoft-365-7f9d07cf-2225-3d2f-f8f7-d0b06e1f95c0"
+  },
   "incident_type": "outage",
   "answer_group": "no-sign-of-hack",
   "lead_image": "microsoft-building-92",
-  "also_called": ["the Microsoft outage"],
+  "also_called": [
+    "the Microsoft outage"
+  ],
   "status": "monitoring",
   "incident_date": "2026-11-12",
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by Microsoft, any government agency, news outlet, company, or anyone else named.",
