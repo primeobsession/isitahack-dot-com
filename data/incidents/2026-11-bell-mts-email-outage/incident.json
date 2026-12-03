@@ -4,8 +4,26 @@
   "title": "Bell MTS email outage, Nov 2026",
   "subject": {
     "name": "Bell MTS",
-    "kind": "telecom"
+    "kind": "telecom",
+    "about": "Bell MTS is the Bell brand for TV, internet, mobile and business services in Manitoba, Canada. It was formed after Bell's parent company, BCE, bought Manitoba Telecom Services, and launched in Winnipeg in March 2017.",
+    "about_url": "https://www.bce.ca/bell-mts-an-early-history-of-bell-in-manitoba"
   },
+  "lead_image": "bell-mts-logo",
+  "images": [
+    {
+      "id": "bell-mts-logo",
+      "title": "Bell MTS logo",
+      "file": "images/bell-mts-logo.png",
+      "alt": "The Bell MTS logo, the word Bell in bold blue letters followed by MTS in thin blue capitals, on a white background.",
+      "caption": "Bell MTS logo (used for identification; not affiliated with isitahack.com).",
+      "credit": "Bell MTS logo, trademark of Bell MTS, from Wikimedia Commons (public domain)",
+      "rights": "logo",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bell_MTS_logo.svg",
+      "sha256": "3bac3ad8bf774dbb72eab05fcf27b4bfec2dfff55c97c51d639de34dba58a5ee",
+      "width": 1600,
+      "height": 800
+    }
+  ],
   "incident_type": "outage",
   "answer_group": "hack-reported",
   "service": {
