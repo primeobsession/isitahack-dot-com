@@ -26,7 +26,7 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "The executive of the European Union, with internal systems disrupted for days, and an online learning platform whose users' personal data is involved. The number of users affected is not known.",
-  "who_is_affected": "Commission staff, whose HR and reimbursement systems were disrupted, and who on Dec 3, 2026 could not work after internal systems went down, Euronews reports. EU Academy users' names and email addresses were among the data taken, the Commission says; it tells them to watch for suspicious emails.",
+  "who_is_affected": "Commission staff, whose HR and reimbursement systems were disrupted and who could not work for hours on Dec 3, 2026, in an outage the Commission blames on network maintenance. EU Academy users' names and emails were taken, the Commission says; it tells them to watch for suspicious emails.",
   "known": [
     {
       "text": "The Commission confirms a cyberattack, first detected on Oct 22, carried out with AI tools.",
@@ -49,10 +49,6 @@
     {
       "text": "How many EU Academy users are affected, and exactly what was taken.",
       "question_id": "q002"
-    },
-    {
-      "text": "What caused the Commission's internal IT outage of Dec 3, 2026, and whether it is linked to the attack.",
-      "question_id": "q007"
     },
     {
       "text": "Who was behind it.",
