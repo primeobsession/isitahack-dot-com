@@ -33,12 +33,12 @@
   "answer_group": "unclear",
   "status": "monitoring",
   "incident_date": "2026-11-18",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Nvidia, The Register, SecurityWeek, Newsweek, Cyber Daily, IBTimes UK, Cybernews, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Nvidia, The Register, SecurityWeek, Newsweek, Cyber Daily, IBTimes UK, Cybernews, Oracle, Meta, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "Potential only. The claim names Nvidia, a major chipmaker whose chips run in many AI data centres. No harm is established: the group has shown no data, and Nvidia says only that an unnamed partner may have been affected.",
+  "size_basis": "Potential only. Two ransomware groups claim to have data from Nvidia, a major chipmaker whose chips run in many AI data centres. No harm is established: no outlet has verified either claim, and Nvidia says only that an unnamed partner may have been affected.",
   "who_is_affected": "No one is known to be affected. Nvidia has not said that any customer, employee or product data was exposed, and nothing suggests Nvidia graphics cards, drivers or services need any action from users.",
   "known": [
     {
@@ -46,7 +46,7 @@
       "claim_id": "c001"
     },
     {
-      "text": "The listing showed no stolen files and did not say what information the group claims to have.",
+      "text": "When it was posted on Nov 18, 2026, the listing showed no stolen files and did not say what information the group claims to have.",
       "claim_id": "c002"
     },
     {
@@ -64,8 +64,12 @@
       "question_id": "q004"
     },
     {
-      "text": "What the listing showed after the countdown ended on Nov 28. No outlet we could read had reported on it by Dec 2.",
+      "text": "Whether the samples The Gentlemen released after Nov 28, 2026, or the files INC Ransom claims on Dec 3, are real Nvidia data. No outlet has said it verified them.",
       "question_id": "q003"
+    },
+    {
+      "text": "Whether INC Ransom's files are separate from The Gentlemen's or the same.",
+      "question_id": "q006"
     },
     {
       "text": "Whether Nvidia's own systems were affected. Nvidia says it has found no sign of it; nobody outside has checked.",
@@ -80,10 +84,10 @@
       "claim_id": "c001"
     },
     {
-      "value": "None",
-      "label": "Stolen files shown",
-      "detail": "The listing showed no samples",
-      "claim_id": "c002"
+      "value": "650 GB",
+      "label": "Data INC Ransom claims to have",
+      "detail": "Its own claim of Dec 3, not verified",
+      "claim_id": "c011"
     },
     {
       "value": "1,100+",
@@ -101,7 +105,7 @@
     },
     {
       "type": "claims",
-      "title": "What does the group claim?",
+      "title": "What do the groups claim?",
       "group": "claim",
       "open": true
     },
