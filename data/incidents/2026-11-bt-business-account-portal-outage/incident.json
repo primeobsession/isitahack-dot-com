@@ -1,0 +1,114 @@
+{
+  "format_version": 1,
+  "slug": "2026-11-bt-business-account-portal-outage",
+  "title": "BT Business online account and payments portal outage, Nov-Dec 2026",
+  "also_called": [
+    "the BT payments site outage",
+    "the BT Business bill payment outage"
+  ],
+  "subject": {
+    "name": "BT Business",
+    "kind": "telecom",
+    "about": "BT Group describes itself as the UK's leading provider of fixed and mobile telecoms. Its Business unit serves companies and public services in the UK.",
+    "about_url": "https://newsroom.bt.com/bt-launches-airbornerf-accelerating-the-path-to-safe-routine-drone-operations/"
+  },
+  "lead_image": "bt-centre",
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "status": "monitoring",
+  "incident_date": "2026-11-28",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by BT, the Department for Work and Pensions, any news outlet, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "BT is one of the UK's biggest telecoms companies, and the portal is how its small and medium business customers across the UK manage their accounts and pay online. BT has not said how many customers were affected.",
+  "who_is_affected": "Small and medium business customers of BT in the UK who manage their accounts or pay their bills online. ISPreview reports that large corporate customers are not affected. BT says customers can still reach account services by phone or Live Chat. Home customers are not reported as affected.",
+  "known": [
+    {
+      "text": "BT Business's online account and payment pages could not be used on Dec 1, 2026, after being offline for several days.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "BT has given no cause beyond technical issues.",
+      "claim_id": "c004"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What caused the outage, and whether it had anything to do with an attack. BT has not said.",
+      "question_id": "q001"
+    },
+    {
+      "text": "Whether the portal is working again. No report after the afternoon of Dec 1, 2026 was found.",
+      "question_id": "q002"
+    },
+    {
+      "text": "The day it began, and how many customers were affected."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Several days",
+      "label": "Offline",
+      "detail": "From the week before Dec 1, 2026, through the weekend",
+      "claim_id": "c003"
+    },
+    {
+      "value": "Dec 1",
+      "label": "Still offline",
+      "detail": "At the latest reports, 2026",
+      "claim_id": "c008"
+    }
+  ],
+  "images": [
+    {
+      "id": "bt-centre",
+      "title": "BT Centre, London",
+      "file": "images/bt-centre.jpg",
+      "alt": "A pale stone office block with rows of curved windows on either side of a tall glass atrium, with a BT sign near the entrance and a black taxi on the street in front.",
+      "caption": "BT Centre on Newgate Street in the City of London, BT's former head office, photographed in 2011. The building is not known to be involved in this outage.",
+      "credit": "Gryffindor, CC BY-SA 3.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:BT_Centre_3194.JPG",
+      "sha256": "716e1f86418f39928f29967d1b9752639f6f1dc4c8a4469156cf3733e800e150",
+      "width": 1280,
+      "height": 960
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was the BT Business outage a cyberattack? What has been said",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What went down at BT Business?",
+      "group": "outage",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What does BT say caused it?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "About BT",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the BT Business portal outage"
+    }
+  ]
+}

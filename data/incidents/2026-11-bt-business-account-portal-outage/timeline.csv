@@ -1,0 +1,5 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-11-23,,Week of Nov 23,approximate,"BT Business's online account and payment portal goes offline some time this week, The Register understands",c003,No source gives the day. The incident date is set to the weekend it is first known to have been down.
+t002,2026-11-28,,Weekend of Nov 28-29,approximate,The portal stays offline over the weekend,c003,
+t003,2026-12-01T15:27:00+00:00,,,stated,"The Register reports the outage; BT says small and medium business customers cannot use its online portal and declines to say whether it was like the DWP cyberattack",c002,
+t004,2026-12-01T17:16:00+00:00,,,stated,ISPreview reports the portal is still offline,c008,
