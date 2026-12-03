@@ -30,14 +30,14 @@
     }
   ],
   "incident_type": "outage",
-  "answer_group": "unclear",
+  "answer_group": "hack-stated",
   "service": {
     "state": "down",
     "claim_id": "c002"
   },
   "status": "monitoring",
   "incident_date": "2026-11-24",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Clerk of the Circuit Court of Cook County, Cook County, ABC7 Chicago, the Chicago Tribune, the Daily Herald, CBS News Chicago, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Clerk of the Circuit Court of Cook County, Cook County, ABC7 Chicago, the Chicago Tribune, the Daily Herald, CBS News Chicago, WBBM Newsradio, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
@@ -46,11 +46,15 @@
   "who_is_affected": "Lawyers, people with court cases and the public who use the clerk's online portal and case search in Cook County, Illinois, down with no return date. From Nov 30, 2026, filings are made on paper, in person at a courthouse or by certified mail; hearings go ahead, with slower processing.",
   "known": [
     {
+      "text": "The clerk says ransomware was found in the attack on the court's systems, first discovered on Thanksgiving Day, Nov 26, 2026, and that her office is working with the FBI.",
+      "claim_id": "c020"
+    },
+    {
       "text": "The clerk's office says it has identified a cybersecurity incident affecting its online portal.",
       "claim_id": "c001"
     },
     {
-      "text": "At about 8:10 p.m. Chicago time on Dec 1, 2026, the clerk's website still said the CCC Portal and Enterprise Justice (Odyssey) were unavailable.",
+      "text": "At about 11:10 p.m. Chicago time on Dec 2, 2026, the clerk's website still said the CCC Portal and Enterprise Justice (Odyssey) were unavailable.",
       "claim_id": "c002"
     },
     {
@@ -62,18 +66,14 @@
       "claim_id": "c007"
     },
     {
-      "text": "The clerk's office says the disruption followed a cybersecurity incident on Thanksgiving Day, Nov 26, 2026.",
-      "claim_id": "c008"
-    },
-    {
       "text": "The clerk says her office is working out how the incident occurred and what vulnerability allowed it.",
       "claim_id": "c011"
     }
   ],
   "not_known": [
     {
-      "text": "Whether the incident was an attack, and whether anyone got into the clerk's systems.",
-      "question_id": "q001"
+      "text": "How the attackers got into the clerk's systems, and who they are.",
+      "question_id": "q004"
     },
     {
       "text": "Whether the FBI is investigating: its Chicago office says only that it is aware of the incident and in contact with the appropriate parties.",
@@ -97,8 +97,8 @@
     },
     {
       "value": "Down",
-      "label": "Portal state, Dec 1",
-      "detail": "The clerk's website notice, about 8:10 p.m. Chicago time on Dec 1",
+      "label": "Portal state, Dec 2",
+      "detail": "The clerk's website notice, about 11:10 p.m. Chicago time on Dec 2",
       "claim_id": "c002"
     },
     {
