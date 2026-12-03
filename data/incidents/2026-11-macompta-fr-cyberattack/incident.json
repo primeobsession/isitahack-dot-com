@@ -1,0 +1,143 @@
+{
+  "format_version": 1,
+  "slug": "2026-11-macompta-fr-cyberattack",
+  "title": "MaCompta.fr cyberattack and platform shutdown, Nov-Dec 2026",
+  "also_called": [
+    "the macompta.fr outage",
+    "the MaCompta.fr data breach claim"
+  ],
+  "subject": {
+    "name": "MaCompta.fr",
+    "kind": "online-service",
+    "about": "MaCompta.fr is a French company, founded in 2007, that sells online accounting, invoicing, payroll and tax software to entrepreneurs, associations, small businesses and accountants. It says more than 100,000 users have used its tools.",
+    "about_url": "https://www.macompta.fr/investisseurs/fr/"
+  },
+  "lead_image": "macompta-notice",
+  "incident_type": "attack",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "partly-back",
+    "claim_id": "c013"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-11-30",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by MaCompta.fr, Euronext, any news outlet, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "MaCompta.fr says more than 100,000 users across France have used its accounting, invoicing and payroll tools, and its whole platform was closed. It has not said how many customers it has now or how many were affected.",
+  "who_is_affected": "Businesses, associations, self-employed people and accounting firms in France that use MaCompta.fr for invoicing, bookkeeping, payroll or tax returns. They could not reach their accounts from Nov 30, 2026; the app's sign-in page was back on Dec 3. Whether their data was taken is not known.",
+  "known": [
+    {
+      "text": "MaCompta.fr says it detected a cyberattack on its information systems at 9 p.m. on Nov 30, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It suspended access to its platform as a precaution.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "It expected access back on the morning of Dec 3. Its app showed a maintenance message at 11:29 a.m. Paris time that day, and its sign-in page again at 11:42 a.m.",
+      "claim_id": "c013"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether any customer data was taken, and whether the data a forum seller is offering really comes from MaCompta.fr.",
+      "question_id": "q003"
+    },
+    {
+      "text": "How the attackers got in, and whether it was ransomware. The company has not said."
+    },
+    {
+      "text": "Whether electronic invoices could still be sent and received through MaCompta.fr while the platform was closed.",
+      "question_id": "q004"
+    },
+    {
+      "text": "How many customers were affected, and whether the CNIL has been told."
+    }
+  ],
+  "figures": [
+    {
+      "value": "9 p.m., Nov 30",
+      "label": "Attack detected",
+      "detail": "Paris time, 2026, according to MaCompta.fr",
+      "claim_id": "c001"
+    },
+    {
+      "value": "100,000+",
+      "label": "Users, by the company's count",
+      "detail": "Since it was founded in 2007",
+      "claim_id": "c011"
+    },
+    {
+      "value": "25 GB",
+      "label": "Data a forum seller claims to have",
+      "detail": "The seller's own figure; no proof has been made public",
+      "claim_id": "c006"
+    }
+  ],
+  "images": [
+    {
+      "id": "macompta-notice",
+      "title": "MaCompta.fr's announcement of the cyberattack",
+      "file": "images/macompta-notice.jpg",
+      "alt": "A Euronext web page headed: MACOMPTA.FR informe le marché d'une cyberattaque ayant entraîné une interruption temporaire de ses services, dated 2 Dec 2026 18:00 CET, issuer MACOMPTA.FR S.A., with the first lines of the announcement below.",
+      "caption": "Screenshot of MaCompta.fr's notice, Dec 3, 2026",
+      "credit": "MaCompta.fr, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "2121242453cdb972d61ba9f904dfbf300900c15c7e38fed6797e6c0c8d31d4b0",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was MaCompta.fr hacked? What the company says",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What went down, and is it back?",
+      "group": "outage",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was customer data taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What does the forum seller claim?",
+      "group": "claim",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How did the attackers get in?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "About MaCompta.fr",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the MaCompta.fr cyberattack"
+    }
+  ]
+}
