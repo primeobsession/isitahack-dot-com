@@ -1,0 +1,8 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-12-01T17:15:00+01:00,,,stated,Deployteq posts on its status page that it is dealing with a cyberattack on its platform,c001,
+t002,2026-12-01T17:30:00+01:00,,,stated,"Deployteq cuts all traffic to and from the platform; campaigns and automatic emails stop",c002,
+t003,2026-12-02T11:40:00+01:00,,,stated,Deployteq says the servers involved have been removed and rebuilt and outside forensic specialists are checking its systems,c005,
+t004,2026-12-02T16:05:00+01:00,,,stated,"Deployteq asks customers to replace passwords, tokens and credentials for systems it connects to",c006,
+t005,2026-12-02T21:00:00+01:00,,,stated,Deployteq says the platform will not be back that day,c003,
+t006,2026-12-03,,,stated,"Transavia and Schiphol say emails and app messages to travellers are disrupted; Transavia boarding passes are not being emailed",c007,
+t007,2026-12-03T20:15:00+01:00,,,stated,"Deployteq says restoration has made progress but gives no date for the platform's return",c003,

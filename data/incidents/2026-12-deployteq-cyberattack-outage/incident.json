@@ -1,0 +1,153 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-deployteq-cyberattack-outage",
+  "title": "Deployteq cyberattack and platform outage hitting Transavia and Schiphol emails, Dec 2026",
+  "also_called": [
+    "the Transavia email outage",
+    "the Schiphol app message outage"
+  ],
+  "subject": {
+    "name": "Deployteq",
+    "kind": "online-service",
+    "about": "Deployteq is a Dutch marketing automation company founded in 2000 and part of Inspired Thinking Group. Businesses use its platform to send marketing and transactional emails, text and WhatsApp messages and app notifications to their customers.",
+    "about_url": "https://deployteq.com/about-us/"
+  },
+  "incident_type": "outage",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-01",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Deployteq, Inspired Thinking Group, Transavia, Amsterdam Airport Schiphol, Wickes, Virgin Media, Marston's, the Van Gogh Museum, Luchtvaartnieuws, Security.nl, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "Several organisations that send messages through Deployteq, mostly in the Netherlands, among them Transavia and Schiphol. How many businesses and customers are affected through it is not known.",
+  "who_is_affected": "Customers of businesses that use Deployteq may not get confirmation emails or app messages. Transavia travellers can open boarding passes in Mijn Transavia or the app; Schiphol advises screenshotting the QR code for a booked security time slot. Beware of emails pretending to be Deployteq.",
+  "known": [
+    {
+      "text": "Deployteq says it has been dealing with a cyberattack on its platform since Dec 1, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It took the whole platform offline at 17:30 Dutch time on Dec 1, so its customers' automatic emails stopped.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "At its update of 20:15 on Dec 3 it was still offline, with no date for its return.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "It has asked its business customers to change passwords and tokens for systems it connects to.",
+      "claim_id": "c006"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether any customer data was viewed or taken.",
+      "question_id": "q003"
+    },
+    {
+      "text": "How the attacker got in, and who it was.",
+      "question_id": "q006"
+    },
+    {
+      "text": "How many businesses, and how many of their customers, are affected."
+    },
+    {
+      "text": "When the platform will be back."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 1, 17:30",
+      "label": "Platform taken offline",
+      "detail": "Dutch time",
+      "claim_id": "c002"
+    },
+    {
+      "value": "Offline",
+      "label": "At the Dec 3, 20:15 update",
+      "detail": "No date for its return",
+      "claim_id": "c003"
+    },
+    {
+      "value": "5,000",
+      "label": "Active users, Deployteq says",
+      "detail": "From its About page",
+      "claim_id": "c015"
+    }
+  ],
+  "service": {
+    "state": "down",
+    "claim_id": "c003"
+  },
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was it a cyberattack? What Deployteq says",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is Deployteq back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has Deployteq done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who uses Deployteq, and were they affected?",
+      "group": "users",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was any data taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What should businesses and travellers do?",
+      "group": "advice",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is Deployteq?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Deployteq outage"
+    }
+  ],
+  "images": [
+    {
+      "id": "deployteq-status",
+      "title": "Deployteq's status updates page, Dec 3, 2026",
+      "file": "images/deployteq-status.jpg",
+      "alt": "Deployteq's website: the heading 'Deployteq status updates' and the update of 03.12.2026, 20:15, saying the forensic investigation continues and progress has been made in restoring the platform.",
+      "caption": "Screenshot of Deployteq's notice, Dec 3, 2026.",
+      "credit": "Deployteq, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "279b0f2be7d23a7abb19c6397bca86874328630710fd1011bf48681306a475cb",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "lead_image": "deployteq-status"
+}
