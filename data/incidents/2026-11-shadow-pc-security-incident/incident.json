@@ -27,7 +27,7 @@
   "verdict_approved_at": null,
   "size": "Regional",
   "size_basis": "Shadow PC's customers in Europe and North America, served from six data centres in France, Germany, Canada and the US, lost their cloud computers. Shadow says it has tens of thousands of users; it has not said how many were affected.",
-  "who_is_affected": "Shadow PC subscribers, who could not use their cloud computers from the night of Nov 29, 2026. On Dec 3 three of Shadow's six data centres were back with degraded performance; three were still disrupted. Shadow says no customer data was accessed, taken or lost, which is its own word.",
+  "who_is_affected": "Shadow PC subscribers, who could not use their cloud computers from the night of Nov 29, 2026. On Dec 3 three of Shadow's six data centres were back with degraded performance and three were not; the web version stays down until all six are. Shadow says no customer data was accessed or lost.",
   "known": [
     {
       "text": "Shadow says it suspended Shadow PC on the night of Nov 29, 2026, because of a security incident affecting its systems.",
@@ -38,7 +38,7 @@
       "claim_id": "c002"
     },
     {
-      "text": "On the morning of Dec 3, 2026, Shadow's status page showed three of its six data centres, Dunkerque, Frankfurt and Washington DC, back with degraded performance, and the other three still disrupted.",
+      "text": "On Dec 3, 2026, Shadow said three of its six data centres, Dunkerque, Frankfurt and Washington DC, were back, and the other three, Strasbourg, Montréal and Portland, were being worked on.",
       "claim_id": "c006"
     }
   ],
@@ -59,7 +59,7 @@
     {
       "value": "3 of 6",
       "label": "Data centres still disrupted",
-      "detail": "At 10:09 AM UTC on Dec 3; the other three were back with degraded performance",
+      "detail": "About 11:10 AM UTC, Dec 3; the other three were back with degraded performance",
       "claim_id": "c006"
     },
     {
