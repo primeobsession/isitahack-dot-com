@@ -1,0 +1,156 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-uob-kay-hian-data-breach",
+  "title": "UOB Kay Hian data breach affecting about 85,000 clients, Dec 2026",
+  "also_called": [
+    "the UOBKH cybersecurity incident",
+    "the UOB-Kay Hian data breach"
+  ],
+  "subject": {
+    "name": "UOB Kay Hian",
+    "kind": "finance",
+    "about": "UOB Kay Hian is an investment and brokerage firm based in Singapore, with businesses in Hong Kong, Indonesia, Malaysia and Thailand. People use it to buy and sell shares and for wealth management.",
+    "about_url": "https://www.uobkh.com/en/about-us"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-11-30",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by UOB Kay Hian, the Monetary Authority of Singapore, the Personal Data Protection Commission, the Singapore Police Force, Azalea Investment Management, AsiaOne, Reuters, The Star, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Local",
+  "size_basis": "One firm and its clients: about 85,000 people, mostly UOB Kay Hian e-Statement clients and account applicants, by its preliminary count. The firm says trading and settlement run normally; that is its own word.",
+  "who_is_affected": "About 82,600 UOB Kay Hian e-Statement clients and 2,400 people who applied to open an account. The firm says it will contact them directly. Watch for emails, calls or messages pretending to be the firm, a bank or a government agency.",
+  "known": [
+    {
+      "text": "UOB Kay Hian says an unauthorised party got into some of its systems; it found this on Nov 30, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says personal data was taken from systems behind its account opening and e-Statement services.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "About 85,000 people may be affected, by its preliminary count.",
+      "claim_id": "c004"
+    },
+    {
+      "text": "It has told Singapore's central bank, data protection commission and police; the central bank has put the financial sector on heightened alert.",
+      "claim_id": "c007"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How the attacker got in, who it was, and whether ransomware was involved.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Whether it is linked to the breach Azalea Investment Management reported on Dec 1, 2026.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Whether anyone outside the firm has confirmed that logins and client assets are safe.",
+      "question_id": "q002"
+    },
+    {
+      "text": "When online account opening will be back, and whether its outage is connected."
+    }
+  ],
+  "figures": [
+    {
+      "value": "About 85,000",
+      "label": "People who may be affected",
+      "detail": "Preliminary count",
+      "claim_id": "c004"
+    },
+    {
+      "value": "Nov 30",
+      "label": "Incident identified",
+      "detail": "Announced Dec 3, 2026",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was it a hack? What UOB Kay Hian says",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How many people are affected?",
+      "group": "scale",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Are client accounts and money safe?",
+      "group": "accounts",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What are the firm and the regulator doing?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What should clients watch for?",
+      "group": "advice",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is anything down?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was another Singapore firm hit?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is UOB Kay Hian?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the UOB Kay Hian breach"
+    }
+  ],
+  "images": [
+    {
+      "id": "uobkh-notice",
+      "title": "UOB Kay Hian's notice regarding the cybersecurity incident, Dec 3, 2026",
+      "file": "images/uobkh-notice.jpg",
+      "alt": "UOB Kay Hian's website: a grey banner about account opening maintenance, the site's menu, and a page headed 'Notice Regarding Cybersecurity Incident', dated 3 December 2026, saying an unauthorised party accessed certain of its systems and that about 85,000 individuals may have been affected.",
+      "caption": "Screenshot of UOB Kay Hian's notice, Dec 3, 2026.",
+      "credit": "UOB Kay Hian, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "d601563a42d4b236df9adf17a28181b1ee2f3ddf6918fdbf0a65b65ebff73518",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "lead_image": "uobkh-notice"
+}
