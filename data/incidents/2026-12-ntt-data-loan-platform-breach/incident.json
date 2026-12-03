@@ -1,0 +1,138 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-ntt-data-loan-platform-breach",
+  "title": "NTT Data Loan Digital Platform breach at the Bank of Kyoto, Nov-Dec 2026",
+  "also_called": [
+    "the Bank of Kyoto data leak",
+    "the NTT Data loan platform leak"
+  ],
+  "subject": {
+    "name": "NTT Data",
+    "kind": "finance",
+    "about": "NTT DATA, part of Japan's NTT Group, is an IT and business services company headquartered in Tokyo. It provides consulting, industry systems, business process services and managed IT services to clients in more than 70 countries.",
+    "about_url": "https://www.nttdata.com/global/en/about-us/profile"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c007"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-11-30",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by NTT Data, the Bank of Kyoto, SMBC Consumer Finance, Ehime Bank, 33 Bank, Hokuyo Bank, Nikkei, ITmedia, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "A platform that several Japanese banks use for online personal loan applications. One bank's applicants are affected: 10,638 people's details leaked. The platform is paused at every bank that uses it.",
+  "who_is_affected": "People who applied online for a Bank of Kyoto consumer loan from June 1, 2026 and used the site's message box; the bank is emailing them. Online loan applications at the bank, and at other banks on the platform, are paused. Beware calls or emails pretending to be from either company.",
+  "known": [
+    {
+      "text": "NTT Data and the Bank of Kyoto say an outside party got unauthorised access to the loan application site NTT Data runs for the bank.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "NTT Data detected the access on Nov 30, 2026 and cut off outside access that day.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Names, addresses, phone numbers and application details of 10,638 applicants leaked, and identity document images of 26.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "The platform is paused at every bank that uses it, and the Bank of Kyoto has stopped online applications for seven consumer loans.",
+      "claim_id": "c007"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How the attacker got in, and who was behind it.",
+      "question_id": "q003"
+    },
+    {
+      "text": "When the platform and the bank's online loan applications will restart.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Which other financial institutions had their service paused; NTT Data has not named them."
+    }
+  ],
+  "figures": [
+    {
+      "value": "10,638",
+      "label": "Applicants whose details leaked",
+      "detail": "Names, addresses, phone numbers and application details",
+      "claim_id": "c003"
+    },
+    {
+      "value": "26",
+      "label": "Identity document images leaked",
+      "detail": "Driver's licences, My Number cards, health insurance certificates",
+      "claim_id": "c004"
+    },
+    {
+      "value": "Nov 30",
+      "label": "Unauthorised access detected",
+      "detail": "2026, according to NTT Data",
+      "claim_id": "c002"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was it a hack? What NTT Data and the bank say",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What information leaked?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is down?",
+      "group": "outage",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who uses NTT Data's Loan Digital Platform, and were they affected?",
+      "group": "users",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is the Loan Digital Platform?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the loan platform breach"
+    }
+  ],
+  "images": [
+    {
+      "id": "bank-of-kyoto-yamashina-branch",
+      "title": "Bank of Kyoto, Yamashina branch",
+      "file": "images/bank-of-kyoto-yamashina-branch.jpg",
+      "alt": "A grey two-storey bank building on a street corner, with red Bank of Kyoto signs on its roofline and a tall vertical sign, under overhead power lines and a blue sky.",
+      "caption": "A Bank of Kyoto branch in Yamashina, Kyoto, photographed in 2019. The breach was in an online loan application system NTT Data runs for the bank, not at this branch.",
+      "credit": "Suikotei, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bank_of_Kyoto_Yamashina_Branch.jpg",
+      "sha256": "5689493067562b5f34277902a95587848b0bdd31216a0aeb042d418ab9671d1b",
+      "width": 1920,
+      "height": 1440
+    }
+  ],
+  "lead_image": "bank-of-kyoto-yamashina-branch"
+}
