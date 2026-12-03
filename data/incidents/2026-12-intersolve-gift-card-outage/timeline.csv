@@ -1,0 +1,9 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-12-02T17:52:00+01:00,,,stated,"Intersolve makes its Webterminal unavailable as a precaution, after what it calls a security incident involving one of its partners",c004,
+t002,2026-12-02T18:32:00+01:00,,,stated,Intersolve says it has switched off its SFTP file-transfer service as well,c004,
+t003,2026-12-02T22:00:00+01:00,,About 10 p.m.,approximate,Intersolve takes its whole platform offline over a critical security incident; gift cards processed through it stop working,c001,
+t004,2026-12-02T22:45:00+01:00,,,stated,Intersolve posts on its status page that it is dealing with a critical security incident and has blocked all traffic to its platform,c001,
+t005,2026-12-03T00:26:00+01:00,,,stated,Intersolve says it does not expect the platform back online the next day,c007,
+t006,2026-12-03T10:38:00+01:00,,,stated,NOS reports that most Dutch gift cards cannot be used; bol says it has switched off gift card payments,c010,
+t007,2026-12-03T14:00:00+01:00,,,stated,"Intersolve says its platform is still out of service and it cannot yet give a date for its return",c006,
+t008,2026-12-03T15:00:00+01:00,,,stated,"HEMA says its gift cards, vouchers, HEMA card and advent calendar are not working",c009,

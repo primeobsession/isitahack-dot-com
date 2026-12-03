@@ -1,0 +1,154 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-intersolve-gift-card-outage",
+  "title": "Intersolve gift card platform outage after a security incident, Netherlands, Dec 2026",
+  "also_called": [
+    "the Dutch gift card outage",
+    "the HEMA and bol gift card outage",
+    "the Intersolve hack"
+  ],
+  "subject": {
+    "name": "Intersolve",
+    "kind": "finance",
+    "about": "Intersolve is a Dutch company, based in Woudenberg, that runs the systems behind gift cards, loyalty programmes, digital wallets and municipal benefit cards. Its clients include retailers, brands with their own gift cards, suppliers of shop tills and local governments.",
+    "about_url": "https://www.intersolve.com/about-us"
+  },
+  "incident_type": "outage",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c006"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-02",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Intersolve, HEMA, Albert Heijn, bol, Hunkemöller, the City of Utrecht, the City of Rotterdam, NOS, ANP, Bright, RTV Utrecht, Security.nl, BNNVARA, RTL Nieuws, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Intersolve says more than 80% of Dutch gift card transactions go through its platform, so cards from many well-known shops cannot be bought or used anywhere in the Netherlands, days before Sinterklaas. Whether any personal data was taken, and from whom, is not known.",
+  "who_is_affected": "People in the Netherlands holding or buying gift cards whose payments run through Intersolve, including HEMA, Albert Heijn and bol gift cards, and some city benefit passes such as Utrecht's U-pas. The shops themselves are open. HEMA says balances remain customers' own.",
+  "known": [
+    {
+      "text": "Intersolve says a critical security incident made it take its platform offline at about 10 p.m. on Dec 2, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "At 2 p.m. on Dec 3 the platform was still out of service, and Intersolve could not give a date for its return.",
+      "claim_id": "c006"
+    },
+    {
+      "text": "Intersolve says more than 80% of Dutch gift card transactions go through its platform.",
+      "claim_id": "c008"
+    },
+    {
+      "text": "HEMA says its gift cards, vouchers, HEMA card and advent calendar are not working.",
+      "claim_id": "c009"
+    },
+    {
+      "text": "Earlier on Dec 2, Intersolve switched off two smaller services after what it called a security incident at one of its partners.",
+      "claim_id": "c004"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What kind of incident it was, how it happened and who was behind it.",
+      "question_id": "q006"
+    },
+    {
+      "text": "Whether any personal data was taken.",
+      "question_id": "q004"
+    },
+    {
+      "text": "When gift cards will work again.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Whether the incident at an Intersolve partner earlier on Dec 2 is connected.",
+      "question_id": "q007"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Over 80%",
+      "label": "Dutch gift card transactions it handles",
+      "detail": "Intersolve's own figure",
+      "claim_id": "c008"
+    },
+    {
+      "value": "About 10 p.m.",
+      "label": "Platform taken offline",
+      "detail": "Dec 2, 2026, Dutch time, according to Intersolve",
+      "claim_id": "c001"
+    },
+    {
+      "value": "No date",
+      "label": "For the platform's return",
+      "detail": "Intersolve, 2 p.m. Dec 3",
+      "claim_id": "c006"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was it a hack? What Intersolve says",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is down?",
+      "group": "outage",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who uses Intersolve, and were they affected?",
+      "group": "users",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is my gift card money safe?",
+      "group": "money",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was personal data taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How much of the Dutch gift card market runs through Intersolve?",
+      "group": "scale",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Intersolve outage"
+    }
+  ],
+  "images": [
+    {
+      "id": "intersolve-notice",
+      "title": "Intersolve's notice on its website, Dec 3, 2026",
+      "file": "images/intersolve-notice.jpg",
+      "alt": "Intersolve's website with the heading 'Intersolve has temporarily taken its platform offline following a cybersecurity incident', dated Woudenberg, 3 December 2026, followed by sections headed 'What does this mean for you?', 'Investigation' and 'Recovery'.",
+      "caption": "Screenshot of Intersolve's notice, Dec 3, 2026.",
+      "credit": "Intersolve, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "c450f3f133f337461889d5ee5fdf7eebb8eb98216597150df5377c4c9ae79aa8",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "lead_image": "intersolve-notice"
+}
