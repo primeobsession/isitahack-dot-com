@@ -1,0 +1,129 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-lifestance-health-data-breach",
+  "title": "LifeStance Health patient data breach, Dec 2026",
+  "also_called": [
+    "the Redwire LifeStance breach",
+    "the LifeStance hacker emails"
+  ],
+  "subject": {
+    "name": "LifeStance Health",
+    "kind": "health",
+    "about": "LifeStance Health is a US mental healthcare company founded in 2017. Its psychiatrists, psychologists, nurse practitioners and therapists treat children and adults in outpatient clinics across the country and by telehealth.",
+    "about_url": "https://lifestance.com/about-us/"
+  },
+  "lead_image": "lifestance-patient-notice",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-02",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by LifeStance Health, TechCrunch, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "LifeStance is a national mental healthcare provider, and its patients across the country received the emails. How many patients are in the data is not established: the 2.1 million figure is the hackers' claim, and LifeStance has not given a number.",
+  "who_is_affected": "LifeStance patients whose names, phone numbers and email addresses were in the data; LifeStance has not said how many. If a message offers your LifeStance data, LifeStance asks you not to click its links or download anything.",
+  "known": [
+    {
+      "text": "LifeStance says a third party gained unauthorized access to certain LifeStance data.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says the data appears to have been accessed through one of its marketing vendors.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "It says the data includes patient names, phone numbers and email addresses.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "Patients have been sent messages with links offering their data.",
+      "claim_id": "c006"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many patients are affected; the 2.1 million figure is the hackers' claim.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Which marketing vendor the data was taken through, and when.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Whether insurers and appointment dates were taken, as the group claims.",
+      "question_id": "q002"
+    }
+  ],
+  "figures": [
+    {
+      "value": "2.1 million",
+      "label": "People the group claims are in the data",
+      "detail": "Its claim, as reported by TechCrunch; LifeStance has not given a number",
+      "claim_id": "c007"
+    },
+    {
+      "value": "Dec 2",
+      "label": "LifeStance tells patients",
+      "detail": "2026, in a message also posted on its website",
+      "claim_id": "c001"
+    }
+  ],
+  "images": [
+    {
+      "id": "lifestance-patient-notice",
+      "title": "LifeStance Health's notice to patients, Dec 2, 2026",
+      "file": "images/lifestance-patient-notice.jpg",
+      "alt": "A web page with the LifeStance Health logo and menu on a dark blue band, headed 'Information for LifeStance Patients', saying the message was shared with patients on December 2, 2026 and that a third party gained unauthorized access to certain LifeStance data.",
+      "caption": "Screenshot of LifeStance Health's notice, Dec 2, 2026.",
+      "credit": "LifeStance Health, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "cddcf261d35568d65e57f394f120238b8ac753db2333a9c0edde5a450dee86f7",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was LifeStance hacked? What the company says",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What do the hackers claim?",
+      "group": "claim",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What should patients do?",
+      "group": "advice",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "About LifeStance Health",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the LifeStance data breach"
+    }
+  ]
+}
