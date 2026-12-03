@@ -1,0 +1,129 @@
+{
+  "format_version": 1,
+  "slug": "2026-11-east-greenwich-ri-cyberattack",
+  "title": "East Greenwich, Rhode Island town cyberattack, Nov 2026",
+  "also_called": [
+    "the East Greenwich ransomware attack",
+    "the East Greenwich town IT shutdown"
+  ],
+  "subject": {
+    "name": "East Greenwich, RI",
+    "kind": "government",
+    "about": "East Greenwich is a town in Rhode Island, incorporated on October 13, 1677, and the eighth-oldest town in the state. Its businesses and restaurants are centred on Main Street and Water Street.",
+    "about_url": "https://www.eastgreenwichri.gov/148/Visitors"
+  },
+  "lead_image": "east-greenwich-town-hall",
+  "incident_type": "attack",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "partly-back",
+    "claim_id": "c005"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-11-25",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Town of East Greenwich, the Rhode Island State Police, WPRI 12, NBC 10 WJAR, Focal News, East Greenwich News, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Local",
+  "size_basis": "One town government and the people who deal with it: town computer systems, payroll, payments and permitting were disrupted. East Greenwich has about 14,000 residents; the town has not said how many people's information, if any, is involved.",
+  "who_is_affected": "Town employees, whose payroll was disrupted, and people who pay the town or apply for permits. The town says 911 kept working. It will notify anyone whose information was involved, and asks residents to be wary of calls, emails and texts claiming to be from the town.",
+  "known": [
+    {
+      "text": "East Greenwich's town manager says the town's computer systems were hit by a cyberattack detected on Nov 25, 2026, and were taken offline at once.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Payroll and taking payments from the public were disrupted.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "The town is working with cybersecurity specialists and state and federal officials, and told the Rhode Island State Police.",
+      "claim_id": "c008"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether anyone's personal information was taken.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Who was behind the attack; no group has been named publicly.",
+      "question_id": "q006"
+    },
+    {
+      "text": "When all town services will be back.",
+      "question_id": "q005"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Nov 25",
+      "label": "Attack detected",
+      "detail": "2026; systems taken offline the same day, according to the town",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Weeks",
+      "label": "Possible time to full restoration",
+      "detail": "the town manager's estimate on Dec 1, 2026",
+      "claim_id": "c005"
+    }
+  ],
+  "images": [
+    {
+      "id": "east-greenwich-town-hall",
+      "title": "East Greenwich Town Hall",
+      "file": "images/east-greenwich-town-hall.jpg",
+      "alt": "A yellow two-storey clapboard building with a clock tower, behind a flagpole, a small lawn with a statue and a stone wall, beside a sloping street. A blue sign reads Town Hall.",
+      "caption": "East Greenwich Town Hall, a historic former courthouse on Main Street, in 2017.",
+      "credit": "Kenneth C. Zirkel, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:East_Greenwich_Town_Hall,_East_Greenwich,_Rhode_Island.jpg",
+      "sha256": "3dc305f1a787b95d0afa532c67a683dac8ec2eeb86e15d44e6881471ded02ff1",
+      "width": 1920,
+      "height": 1280
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was it a cyberattack? What the town says",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What stopped working, and is it back?",
+      "group": "outage",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was any personal information taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who is investigating, and what should residents do?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Has this happened before?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the East Greenwich cyberattack"
+    }
+  ]
+}
