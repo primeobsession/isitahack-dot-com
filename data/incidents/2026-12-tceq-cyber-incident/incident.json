@@ -12,7 +12,6 @@
     "about": "The Texas Commission on Environmental Quality (TCEQ) is the state of Texas's environmental agency. It says it works to protect the state's public health and natural resources, with the goal of clean air, clean water and the safe management of waste.",
     "about_url": "https://blog.tceq.texas.gov/about"
   },
-  "no_photo": "Wikimedia Commons had only scanned documents for the agency and its Austin offices, no photograph. The agency's website would not open on Dec 3, 2026, so no notice or home page could be captured; its only statement is a post on X.",
   "incident_type": "outage",
   "answer_group": "hack-reported",
   "service": {
@@ -36,6 +35,10 @@
     {
       "text": "Its website would not load and many of its phone lines appeared to be down that afternoon.",
       "claim_id": "c004"
+    },
+    {
+      "text": "TCEQ told the Texas Attorney General that its telephone, internet and VPN services have connectivity problems, and suspended public records deadlines from Dec 2 to Dec 8, 2026.",
+      "claim_id": "c011"
     }
   ],
   "not_known": [
@@ -99,5 +102,21 @@
       "type": "timeline",
       "title": "Timeline of the TCEQ outage"
     }
-  ]
+  ],
+  "images": [
+    {
+      "id": "tceq-building-c",
+      "title": "TCEQ headquarters, Building C, Austin",
+      "file": "images/tceq-building-c.jpg",
+      "alt": "A three-storey office building with long bands of windows and the words Texas Commission on Environmental Quality on its corner, behind a grassy slope and a street in Austin.",
+      "caption": "Building C of the Texas Commission on Environmental Quality's headquarters complex in Austin, photographed in 2009.",
+      "credit": "WhisperToMe, public domain, via Wikimedia Commons",
+      "rights": "public-domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:TXEnvironQualBuil.JPG",
+      "sha256": "3690c76f0ee5f116b77edd4dd8b1df127ca4a09516d3cc003cf2d3ab9a1b6aa2",
+      "width": 1920,
+      "height": 1046
+    }
+  ],
+  "lead_image": "tceq-building-c"
 }
