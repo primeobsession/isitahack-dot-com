@@ -1,0 +1,151 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-azalea-investment-data-breach",
+  "title": "Azalea Investment Management data breach affecting about 87,000 investors, Nov 2026",
+  "also_called": [
+    "the Azalea cybersecurity incident",
+    "the Astrea bondholder data breach"
+  ],
+  "subject": {
+    "name": "Azalea",
+    "kind": "finance",
+    "about": "Azalea Investment Management is a Singapore investment firm set up in 2015, owned through Seviora by Temasek Holdings. It invests in private equity funds and offers them to a wider group of investors through products such as the Astrea bonds and the Altrium funds.",
+    "about_url": "https://www.azalea.com.sg/about"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-11-26",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Azalea Investment Management, Seviora, Temasek, the Monetary Authority of Singapore, the Personal Data Protection Commission, the Singapore Police Force, UOB Kay Hian, AsiaOne, The Straits Times, Yahoo, Reuters, The Star, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Local",
+  "size_basis": "One firm and the people whose records it holds: about 87,000 investors and bondholders, by its current count. The firm says investments and payments are unaffected; that is its own word.",
+  "who_is_affected": "About 87,000 people who hold Astrea bonds or have invested in funds Azalea manages. Azalea says it will contact those affected directly within 30 days. Watch for emails, calls or messages pretending to be Azalea, other investors, a bank or a government agency.",
+  "known": [
+    {
+      "text": "Azalea says an unauthorised party got into some of its systems; it became aware of this on Nov 26, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says personal information held on its systems was accessed, including names, contact details and NRIC/FIN or passport numbers.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "About 87,000 investors and bondholders have been affected, by its current count.",
+      "claim_id": "c004"
+    },
+    {
+      "text": "Singapore's central bank is following up with Azalea and has put the financial sector on heightened alert.",
+      "claim_id": "c007"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How the attacker got in and who it was.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Whether any data from the incident has been published or offered online.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Whether anyone outside the firm has confirmed that investments and bond payments are unaffected.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Whether it is linked to the UOB Kay Hian breach announced on Dec 3, 2026.",
+      "question_id": "q006"
+    }
+  ],
+  "figures": [
+    {
+      "value": "About 87,000",
+      "label": "Investors and bondholders affected",
+      "detail": "Azalea's count so far",
+      "claim_id": "c004"
+    },
+    {
+      "value": "Nov 26",
+      "label": "Azalea became aware",
+      "detail": "Announced Dec 1, 2026",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was it a hack? What Azalea says",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was accessed?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How many people are affected?",
+      "group": "scale",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Are investments and bond payments safe?",
+      "group": "accounts",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What are the firm and the regulator doing?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What should investors watch for?",
+      "group": "advice",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was another Singapore firm hit?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is Azalea?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Azalea breach"
+    }
+  ],
+  "images": [
+    {
+      "id": "raffles-place-skyline",
+      "title": "Singapore's Central Business District at Raffles Place, across Marina Bay",
+      "file": "images/raffles-place-skyline.jpg",
+      "alt": "Office towers of Singapore's Central Business District lit up at night, with the Fullerton Hotel in front and floating lights on Marina Bay in the foreground.",
+      "caption": "Singapore's Central Business District at Raffles Place, seen across Marina Bay on Dec 31, 2006. A general view of the city's financial district; the buildings shown are not involved in this incident.",
+      "credit": "Calvin Teo, CC BY-SA 3.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Singapore_Skyline_Raffles_Place.jpg",
+      "sha256": "577b4a2dee89e3e065c3cf0a51c9b8fa482da7e4dcd90a7e9cd75a58586295f6",
+      "width": 1920,
+      "height": 1200
+    }
+  ],
+  "lead_image": "raffles-place-skyline"
+}
