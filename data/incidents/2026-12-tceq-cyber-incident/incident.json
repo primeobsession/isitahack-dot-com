@@ -1,0 +1,103 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-tceq-cyber-incident",
+  "title": "Texas Commission on Environmental Quality cyber incident and outage, Dec 2026",
+  "also_called": [
+    "the TCEQ outage",
+    "the TCEQ IT outage"
+  ],
+  "subject": {
+    "name": "TCEQ",
+    "kind": "government",
+    "about": "The Texas Commission on Environmental Quality (TCEQ) is the state of Texas's environmental agency. It says it works to protect the state's public health and natural resources, with the goal of clean air, clean water and the safe management of waste.",
+    "about_url": "https://blog.tceq.texas.gov/about"
+  },
+  "no_photo": "Wikimedia Commons had only scanned documents for the agency and its Austin offices, no photograph. The agency's website would not open on Dec 3, 2026, so no notice or home page could be captured; its only statement is a post on X.",
+  "incident_type": "outage",
+  "answer_group": "hack-reported",
+  "service": {
+    "state": "down",
+    "claim_id": "c004"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-02",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Texas Commission on Environmental Quality, Texas Cyber Command, the Texas Department of Information Resources, the Texas Tribune, FOX 4, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Local",
+  "size_basis": "One state agency and the people and businesses who deal with it: its website, phones and email were out. The agency has not said how many people or which services are affected.",
+  "who_is_affected": "People and businesses who deal with the Texas Commission on Environmental Quality, such as permit applicants and anyone using its website, phone lines or email. The agency says some services may be delayed. It has not said whether anyone's information was involved.",
+  "known": [
+    {
+      "text": "TCEQ said on Dec 2, 2026 that it was having an IT outage that may delay some of its work.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "Its website would not load and many of its phone lines appeared to be down that afternoon.",
+      "claim_id": "c004"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What kind of cyber incident it was and who was behind it.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Whether any information was taken.",
+      "question_id": "q002"
+    },
+    {
+      "text": "When the website, phones and email will be back."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 2",
+      "label": "Cyber incident and outage",
+      "detail": "2026, in the morning, according to the agency",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was it a cyberattack? What the agency says",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What went down?",
+      "group": "outage",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was any information taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it linked to November's other outages?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "About TCEQ",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the TCEQ outage"
+    }
+  ]
+}
