@@ -28,7 +28,7 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "A bank with more than 1.7 million customers, by its own count, suspended its online banking and app for all of them after the attack. It says the leak concerns fewer than 3% of its customers; it has not given a number.",
-  "who_is_affected": "BRED customers. The bank says its app and customer area are gradually reopening and card payments work; transfers needing the app and Wero may not yet. Under 3% of customers had identity data, some with their IBAN, leaked, and were told. Be wary of calls or texts claiming to be the bank.",
+  "who_is_affected": "BRED customers. The bank says its app and customer area are available again since Dec 3, 2026, card payments work and other services are returning gradually. Under 3% of customers had identity data, some with their IBAN, leaked, and were told. Be wary of calls or texts claiming to be the bank.",
   "known": [
     {
       "text": "BRED says it was the target of a cyberattack on Dec 1, 2026 that led to a data leak.",
@@ -43,7 +43,7 @@
       "claim_id": "c002"
     },
     {
-      "text": "It says its BRED Connect app and customer area are now gradually reopening.",
+      "text": "It says its BRED Connect app and customer area have been available again since Dec 3, 2026, and that its other banking services are coming back gradually.",
       "claim_id": "c008"
     },
     {
@@ -83,9 +83,9 @@
       "claim_id": "c006"
     },
     {
-      "value": "Reopening",
-      "label": "Online banking and app",
-      "detail": "Gradually, the bank said when its page was read on Dec 3, 2026",
+      "value": "Back",
+      "label": "App and customer area",
+      "detail": "Since Dec 3, 2026, the bank says; other services returning gradually",
       "claim_id": "c008"
     }
   ],
