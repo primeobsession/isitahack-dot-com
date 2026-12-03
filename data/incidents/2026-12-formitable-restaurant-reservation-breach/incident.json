@@ -1,0 +1,152 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-formitable-restaurant-reservation-breach",
+  "title": "Formitable restaurant reservation breach and WhatsApp deposit scam, Dec 2026",
+  "also_called": [
+    "the Zenchef Formitable hack",
+    "the restaurant reservation hack",
+    "the WhatsApp deposit scam"
+  ],
+  "subject": {
+    "name": "Formitable",
+    "kind": "online-service",
+    "about": "Formitable is an Amsterdam-based reservation and guest platform for restaurants. It joined the Paris-based restaurant technology company Zenchef in 2023, when it served more than 3,500 restaurants in 22 European countries.",
+    "about_url": "https://formitable.com/en/formitablezenchefpressrelease"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-02",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Zenchef, Formitable, Guestplan, Meet Frank, De Librije, Parkheuvel, Zarzo, the Efteling, NOS, Omroep Brabant, Rijnmond, Security.nl, RTL Nieuws, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "Guests of many restaurants across the Netherlands that use or used Formitable, from Zwolle to Rotterdam and Brabant. How many restaurants and guests are affected has not been published; Formitable served more than 3,500 restaurants in 22 countries in 2023.",
+  "who_is_affected": "People who booked at a restaurant that uses or used Formitable, mostly in the Netherlands. Some get WhatsApp messages in the restaurant's name, with their real booking details, asking for a deposit. Do not click or pay; call your bank if you paid.",
+  "known": [
+    {
+      "text": "Zenchef, which owns Formitable, says a security incident on the Formitable platform affected reservation data.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "By Dec 2, 2026, guests of restaurants across the Netherlands were getting WhatsApp messages in a restaurant's name asking for a deposit through a link.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "The messages carry the guest's name, the restaurant and the real date of the booking.",
+      "claim_id": "c004"
+    },
+    {
+      "text": "Restaurants tell guests not to click or pay, and to contact their bank if they did.",
+      "claim_id": "c017"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How the attackers got in, when, and who they are.",
+      "question_id": "q004"
+    },
+    {
+      "text": "What data was taken beyond names, booking dates and phone numbers.",
+      "question_id": "q004"
+    },
+    {
+      "text": "How many restaurants and guests are affected, and how many people paid.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Whether Formitable still held data for restaurants that had moved to other systems.",
+      "question_id": "q007"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 2",
+      "label": "Restaurants warn guests",
+      "detail": "2026, across the Netherlands",
+      "claim_id": "c003"
+    },
+    {
+      "value": "200 euros",
+      "label": "Deposit the messages ask for",
+      "detail": "Within 24 hours, in messages to Rotterdam guests",
+      "claim_id": "c003"
+    },
+    {
+      "value": "3,500+",
+      "label": "Restaurants on Formitable in 2023",
+      "detail": "How many are affected is not known",
+      "claim_id": "c013"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was it a hack? What Zenchef says",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What are the WhatsApp messages?",
+      "group": "phishing",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who uses Formitable, and were they affected?",
+      "group": "users",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How many people are affected?",
+      "group": "scale",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What are people asking?",
+      "group": "theories",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is Formitable?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Formitable breach"
+    }
+  ],
+  "images": [
+    {
+      "id": "zenchef-notice",
+      "title": "Zenchef's security notice on its Dutch home page, Dec 3, 2026",
+      "file": "images/zenchef-notice.jpg",
+      "alt": "The top of Zenchef's Dutch website: a blue banner headed 'Beveiligingsmelding' saying a security incident on the Formitable platform affected reservation data and that the Zenchef platform was not affected, above the site's menu and the heading 'Zet reserveringen om in vaste gasten'.",
+      "caption": "Screenshot of Zenchef's notice, Dec 3, 2026. Marketing photographs on the page are left out.",
+      "credit": "Zenchef, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "60f1da003100a01e490ea4362ce383c0d854b12e29e5c3387e5e27fef582fbda",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "lead_image": "zenchef-notice"
+}
