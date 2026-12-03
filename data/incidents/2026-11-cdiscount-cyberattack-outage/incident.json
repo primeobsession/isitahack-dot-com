@@ -1,0 +1,132 @@
+{
+  "format_version": 1,
+  "slug": "2026-11-cdiscount-cyberattack-outage",
+  "title": "Cdiscount website shutdown after a cyberattack, Nov 30-Dec 1, 2026",
+  "also_called": [
+    "the Cdiscount outage",
+    "Cdiscount en panne"
+  ],
+  "subject": {
+    "name": "Cdiscount",
+    "kind": "online-service",
+    "about": "Cdiscount is a French online shop based in Bordeaux, part of the Casino retail group since 2000. People use it to buy electronics, household appliances, food and other goods.",
+    "about_url": "https://en.wikipedia.org/wiki/Cdiscount"
+  },
+  "incident_type": "outage",
+  "answer_group": "hack-reported",
+  "status": "monitoring",
+  "incident_date": "2026-11-30",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Cdiscount, the Casino group, Tom's Guide, EmarketerZ, Rotek, Downdetector, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "One of France's biggest online shops was closed for about half a day at the start of the Christmas shopping season. No figure for affected customers has been given, and whether any data was taken is not known.",
+  "who_is_affected": "People in France who tried to shop on Cdiscount from the evening of Nov 30 to late morning on Dec 1, 2026. Cdiscount says orders already placed are still being delivered and no bank data was compromised. Beware of emails or texts that use the outage to ask for card details.",
+  "known": [
+    {
+      "text": "The Cdiscount website could not be reached from the evening of Nov 30, 2026 until late morning on Dec 1; visitors saw a notice that it was temporarily closed.",
+      "claim_id": "c003"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What kind of attack it was, and who was behind it.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Whether any customer data was taken.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Whether Cdiscount has published a statement of its own; none was found on a public page."
+    },
+    {
+      "text": "How many customers were affected."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Nov 30",
+      "label": "Site went down",
+      "detail": "Cyber Monday evening",
+      "claim_id": "c003"
+    },
+    {
+      "value": "Dec 1",
+      "label": "Back, Cdiscount says",
+      "detail": "Late morning, Paris time",
+      "claim_id": "c004"
+    },
+    {
+      "value": "300+",
+      "label": "Problem reports on Nov 30",
+      "detail": "Downdetector, as reported by Rotek",
+      "claim_id": "c009"
+    }
+  ],
+  "service": {
+    "state": "back",
+    "claim_id": "c004"
+  },
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was it a cyberattack? What Cdiscount says",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What went down, and for how long?",
+      "group": "outage",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What did Cdiscount do?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was any data taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What about orders already placed?",
+      "group": "orders",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was it just Cyber Monday crowds?",
+      "group": "theory",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is Cdiscount?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Cdiscount shutdown"
+    }
+  ],
+  "no_photo": "Looked on Wikimedia Commons (Cdiscount, its Bordeaux offices, warehouses): only logos and a small slogan image. Cdiscount has published no notice we could find, and its site refused the browser (403), so no screenshot."
+}
