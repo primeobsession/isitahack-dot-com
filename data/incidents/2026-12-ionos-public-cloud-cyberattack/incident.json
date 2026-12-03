@@ -14,7 +14,7 @@
   },
   "lead_image": "montabaur-united-internet",
   "incident_type": "attack",
-  "answer_group": "hack-reported",
+  "answer_group": "hack-stated",
   "service": {
     "state": "partly-back",
     "claim_id": "c006"
@@ -29,6 +29,10 @@
   "size_basis": "IONOS is one of Europe's largest web hosts, and the disruption hit its cloud products in five countries. How many customers were affected, and whose data, is not established; the reach through its customers is not known.",
   "who_is_affected": "Businesses and organisations that run cloud servers, VPS, Kubernetes clusters or VPN connections on IONOS's cloud. IONOS says it has told affected customers. Ordinary IONOS websites and email are not shown as down.",
   "known": [
+    {
+      "text": "IONOS says its security systems found unauthorized access to its public cloud, and that it restricted some services as a precaution.",
+      "claim_id": "c001"
+    },
     {
       "text": "IONOS Cloud's VPN gateways have been down since Nov 29, 2026.",
       "claim_id": "c003"
@@ -62,7 +66,7 @@
     {
       "value": "Dec 2",
       "label": "IONOS confirms unauthorized access",
-      "detail": "2026, in a statement to heise online",
+      "detail": "2026, to heise online; posted on its own cloud status page on Dec 3",
       "claim_id": "c001"
     },
     {
