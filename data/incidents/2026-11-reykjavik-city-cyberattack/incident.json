@@ -23,11 +23,11 @@
   "verdict_approved_at": null,
   "service": {
     "state": "partly-back",
-    "claim_id": "c024"
+    "claim_id": "c027"
   },
   "size": "Local",
   "size_basis": "One city government, Iceland's capital, and the people who use its online services. The city has not said how many people's data, if any, was reached.",
-  "who_is_affected": "People who use Reykjavík City's online services. On Nov 30 the city said many systems were back. Online applications for financial assistance were off that day; by that evening the aid site no longer said so, but the city warned of delays. Whether personal data was taken is not established.",
+  "who_is_affected": "People who use Reykjavík City's online services. On Dec 2, 2026, the city said nearly all of its service systems were back in operation. Online applications for financial assistance were off for a time and the city warned of delays. Whether personal data was taken is not established.",
   "known": [
     {
       "text": "Reykjavík City says it suffered a cyberattack on several of its computer systems on Nov 25 and took many online services offline.",
@@ -38,8 +38,8 @@
       "claim_id": "c002"
     },
     {
-      "text": "On Nov 30 the city said a considerable number of its online systems were back and the rest would return one by one.",
-      "claim_id": "c024"
+      "text": "On Dec 2 the city said nearly all of its service systems were back in operation.",
+      "claim_id": "c027"
     },
     {
       "text": "The city is working with the security firm Syndis and CERT-IS, and is resetting all passwords and access keys.",
@@ -48,7 +48,7 @@
   ],
   "not_known": [
     {
-      "text": "Whether personal data was taken, and whose.",
+      "text": "Whether personal data was taken, and whose. The city says its analysis so far has found no sign of it; nobody outside the city has said the same.",
       "question_id": "q003"
     },
     {
@@ -68,10 +68,10 @@
       "claim_id": "c001"
     },
     {
-      "value": "Nov 30",
-      "label": "Many systems back",
-      "detail": "The city says a considerable number are back; the rest will follow one by one",
-      "claim_id": "c024"
+      "value": "Dec 2",
+      "label": "Nearly all systems back",
+      "detail": "The city says it is working to bring all online services back to normal",
+      "claim_id": "c027"
     }
   ],
   "images": [
@@ -90,14 +90,56 @@
     }
   ],
   "sections": [
-    { "type": "claims", "title": "What has Reykjavík City said?", "group": "incident", "open": true },
-    { "type": "claims", "title": "Are the city's services back?", "group": "service", "open": true },
-    { "type": "claims", "title": "Was any data taken?", "group": "data", "open": true },
-    { "type": "claims", "title": "What caused it, and who was behind it?", "group": "cause", "open": true },
-    { "type": "questions", "title": "Questions people are asking", "open": true },
-    { "type": "claims", "title": "What is being done about it?", "group": "response", "open": true },
-    { "type": "claims", "title": "What else is happening in Iceland?", "group": "context", "open": true },
-    { "type": "claims", "title": "About Reykjavík City", "group": "about", "open": true },
-    { "type": "timeline", "title": "Timeline of the Reykjavík City cyberattack" }
+    {
+      "type": "claims",
+      "title": "What has Reykjavík City said?",
+      "group": "incident",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Are the city's services back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was any data taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What caused it, and who was behind it?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is being done about it?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What else is happening in Iceland?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "About Reykjavík City",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Reykjavík City cyberattack"
+    }
   ]
 }
