@@ -20,13 +20,13 @@
   },
   "status": "monitoring",
   "incident_date": "2026-12-02",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Texas Commission on Environmental Quality, Texas Cyber Command, the Texas Department of Information Resources, the Texas Tribune, FOX 4, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Texas Commission on Environmental Quality, Texas Cyber Command, the Texas Department of Information Resources, the Employees Retirement System of Texas, the Texas Tribune, FOX 4, the Fort Worth Star-Telegram, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Local",
   "size_basis": "One state agency and the people and businesses who deal with it: its website, phones and email were out. The agency has not said how many people or which services are affected.",
-  "who_is_affected": "People and businesses who deal with the Texas Commission on Environmental Quality, such as permit applicants and anyone using its website, phone lines or email. The agency says some services may be delayed. It has not said whether anyone's information was involved.",
+  "who_is_affected": "People and businesses who deal with the Texas Commission on Environmental Quality: permit applicants and users of its website, phones or email. On Dec 3, 2026 it could not take new online license applications, though renewals were accepted. It has not said whether anyone's information was involved.",
   "known": [
     {
       "text": "TCEQ said on Dec 2, 2026 that it was having an IT outage that may delay some of its work.",
@@ -43,7 +43,7 @@
   ],
   "not_known": [
     {
-      "text": "What kind of cyber incident it was and who was behind it.",
+      "text": "What kind of cyber incident it was and who was behind it. Texas Cyber Command said on Dec 3, 2026 that it is still investigating.",
       "question_id": "q003"
     },
     {
@@ -52,6 +52,10 @@
     },
     {
       "text": "When the website, phones and email will be back."
+    },
+    {
+      "text": "Whether the outage of the state employees' benefits portal, ERS OnLine, on Dec 3 has anything to do with TCEQ's incident.",
+      "question_id": "q006"
     }
   ],
   "figures": [
@@ -88,7 +92,7 @@
     },
     {
       "type": "claims",
-      "title": "Is it linked to November's other outages?",
+      "title": "Is it linked to other outages?",
       "group": "context",
       "open": true
     },
