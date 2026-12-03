@@ -4,7 +4,9 @@
   "title": "West Virginia Legislature cyberattack, Nov 19, 2026",
   "subject": {
     "name": "WV Legislature",
-    "kind": "government"
+    "kind": "government",
+    "about": "The West Virginia Legislature is the state's part-time lawmaking body. It has two chambers, a Senate of 34 members and a House of Delegates of 100 members, elected by district.",
+    "about_url": "https://home.wvlegislature.gov/the-legislative-process/"
   },
   "incident_type": "attack",
   "answer_group": "hack-reported",
@@ -20,7 +22,7 @@
   "verdict_approved_at": null,
   "size": "Local",
   "size_basis": "One body, the state legislature's IT systems and website. The Legislature says other state agencies do not appear to be affected, and legislative work continued.",
-  "who_is_affected": "Legislative staff and lawmakers, and anyone trying to use the Legislature's website. Whether anyone's personal information was involved is still being reviewed; the Legislature says it will meet any notification obligations.",
+  "who_is_affected": "Legislative staff and lawmakers, and people who used the Legislature's website while it was down (it opened again by Dec 3, 2026). Whether anyone's personal information was involved is still being reviewed; the Legislature says it will meet any notification obligations.",
   "known": [
     {
       "text": "The Legislature says it identified a cybersecurity incident affecting its IT systems on Nov 19.",
@@ -41,8 +43,7 @@
       "question_id": "q003"
     },
     {
-      "text": "Whether the website and systems are back.",
-      "question_id": "q004"
+      "text": "Whether the Legislature's internal systems, such as email, are fully back."
     }
   ],
   "figures": [
@@ -102,5 +103,9 @@
       "title": "What we checked and did not find",
       "file": "notes/checked-not-found.md"
     }
-  ]
+  ],
+  "service": {
+    "state": "back",
+    "claim_id": "c011"
+  }
 }
