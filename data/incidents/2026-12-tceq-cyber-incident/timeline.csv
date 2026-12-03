@@ -1,4 +1,5 @@
 event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
 t001,2026-12-02,,Morning,stated,"A cyber incident at the Texas Commission on Environmental Quality causes an IT outage, according to the agency",c001,
-t002,2026-12-02,,Morning,stated,"TCEQ says on social media that it is experiencing an IT outage that may delay some of its work",c003,
-t003,2026-12-02,,Afternoon,stated,"TCEQ's website will not load and many of its phone lines appear to be down",c004,
+t002,2026-12-02,,Morning,stated,TCEQ says on social media that it is experiencing an IT outage that may delay some of its work,c003,
+t003,2026-12-02,,Afternoon,stated,TCEQ's website will not load and many of its phone lines appear to be down,c004,
+t004,2026-12-03,,,stated,Texas Cyber Command says it is still investigating; TCEQ says it cannot take new online license applications,c013,
