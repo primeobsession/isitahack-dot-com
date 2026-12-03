@@ -21,13 +21,13 @@
   },
   "status": "monitoring",
   "incident_date": "2026-11-25",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by MedicalNote, Inc., Atsugi City, Atsugi City Hospital, Toyama Red Cross Hospital, Kuma Hospital, Sapporo Hakuyokai Hospital, Sapporo Shuyukai Hospital, the Tokyo Metropolitan Police Department, the Personal Information Protection Commission, ITmedia, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by MedicalNote, Inc., Atsugi City, Atsugi City Hospital, Toyama Red Cross Hospital, Kuma Hospital, Sapporo Hakuyokai Hospital, Sapporo Shuyukai Hospital, Teine Keijinkai Hospital, the Tokyo Metropolitan Police Department, the Personal Information Protection Commission, ITmedia, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "A nationwide medical information service in Japan: about 577,000 member records, 12,428 hospital booking records and 5,858 private consultations leaked or may have leaked, and all its services are down. The counts overlap.",
-  "who_is_affected": "Medical Note members; patients who booked hospital appointments through its Hospital Manager system, including at Atsugi City, Toyama Red Cross and Kuma hospitals; users of its online consultations; and people who emailed it. Ignore messages asking for passwords or payment in its name.",
+  "who_is_affected": "Medical Note members; patients who booked hospital appointments through its Hospital Manager system, including at Atsugi City, Toyama Red Cross, Kuma and Teine Keijinkai hospitals; online consultation users; and people who emailed it. Ignore messages in its name asking for passwords or payment.",
   "known": [
     {
       "text": "Medical Note says a third party got into the systems behind its services on Nov 25 and 26, 2026, and took information.",
@@ -50,7 +50,7 @@
       "claim_id": "c010"
     },
     {
-      "text": "Atsugi City Hospital, Toyama Red Cross Hospital and Kuma Hospital in Kobe say their patients' details leaked or may have leaked through the booking system.",
+      "text": "Atsugi City Hospital, Toyama Red Cross Hospital, Kuma Hospital in Kobe and Teine Keijinkai Hospital in Sapporo say their patients' details leaked or may have leaked through the booking system.",
       "claim_id": "c014"
     }
   ],
