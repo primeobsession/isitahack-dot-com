@@ -1,0 +1,123 @@
+{
+  "format_version": 1,
+  "slug": "2026-11-port-of-rotterdam-authority-cyber-incident",
+  "title": "Port of Rotterdam Authority cyber incident and employee data access, Nov 2026",
+  "also_called": [
+    "the Havenbedrijf Rotterdam incident",
+    "the Port of Rotterdam data breach"
+  ],
+  "subject": {
+    "name": "Port of Rotterdam",
+    "kind": "government",
+    "about": "The Port of Rotterdam Authority (Havenbedrijf Rotterdam) manages, operates and develops the port and industrial area of Rotterdam. It is a company owned by the city of Rotterdam and the Dutch state, with about 1,440 employees.",
+    "about_url": "https://www.portofrotterdam.com/en/about-port-authority"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-11-30",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Port of Rotterdam Authority, the City of Rotterdam, the Dutch government, Security.nl, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Local",
+  "size_basis": "One organisation: the employees of the Port of Rotterdam Authority, whose work contact details and job titles were accessed. The Authority says shipping is not affected and has no indication that other firms or customers were hit; that is its own word.",
+  "who_is_affected": "Employees of the Port of Rotterdam Authority, whose names, job titles, work phone numbers and email addresses were accessed; the Authority says it has informed them. The Authority says shipping in the port is not affected.",
+  "known": [
+    {
+      "text": "The Port of Rotterdam Authority says a cyber incident let someone access employees' personal data; it announced this on Nov 30, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The data was employees' names, job titles, work phone numbers and email addresses.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "The Authority took steps to protect its internal systems and is investigating with outside specialists.",
+      "claim_id": "c003"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What kind of incident it was, how the attacker got in and who was behind it.",
+      "question_id": "q004"
+    },
+    {
+      "text": "How many employees' details were accessed."
+    },
+    {
+      "text": "When the incident started and when it was found."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Nov 30",
+      "label": "Incident announced",
+      "detail": "2026, by the Port Authority",
+      "claim_id": "c001"
+    },
+    {
+      "value": "About 1,440",
+      "label": "Port Authority employees",
+      "detail": "How many were affected is not stated",
+      "claim_id": "c007"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was it a hack? What the Port Authority says",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was accessed?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was shipping or anyone else affected?",
+      "group": "shipping",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What are people asking?",
+      "group": "theories",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is the Port of Rotterdam Authority?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Port Authority cyber incident"
+    }
+  ],
+  "images": [
+    {
+      "id": "world-port-center-kop-van-zuid",
+      "title": "The World Port Center on the Kop van Zuid, Rotterdam",
+      "file": "images/world-port-center-kop-van-zuid.jpg",
+      "alt": "A waterfront in Rotterdam under a blue sky: a rounded, glass-banded office tower on the left, a tall red-brick residential tower in the middle, more towers on the right, and a footbridge and quayside in front.",
+      "caption": "The World Port Center (the rounded tower at left), the Port of Rotterdam Authority's office building on the Kop van Zuid, photographed in March 2018.",
+      "credit": "Michielverbeek, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rotterdam,_de_Kop_van_Zuid_vanaf_de_Rijnhavenbrug_met_Hotel_New_York,_de_Port_of_Rotterdam,_de_Montevideo_en_de_Rotterdam_IMG_1804_2018-03-18_10.55.jpg",
+      "sha256": "16ecece37e1368e314073eac133e6f954e0302d9f81dd770bf6c9476a32eaff2",
+      "width": 1280,
+      "height": 960
+    }
+  ],
+  "lead_image": "world-port-center-kop-van-zuid"
+}
