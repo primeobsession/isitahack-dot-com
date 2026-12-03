@@ -17,7 +17,7 @@
   "answer_group": "hack-stated",
   "service": {
     "state": "partly-back",
-    "claim_id": "c006"
+    "claim_id": "c013"
   },
   "status": "monitoring",
   "incident_date": "2026-11-29",
@@ -27,7 +27,7 @@
   "verdict_approved_at": null,
   "size": "Regional",
   "size_basis": "Shadow PC's customers in Europe and North America, served from six data centres in France, Germany, Canada and the US, lost their cloud computers. Shadow says it has tens of thousands of users; it has not said how many were affected.",
-  "who_is_affected": "Shadow PC subscribers, who lost their cloud computers from the night of Nov 29, 2026. By 3:32 PM UTC on Dec 3 all six data centres were open again; some users still met errors and the web version was not back. Shadow says no customer data was accessed or lost.",
+  "who_is_affected": "Shadow PC subscribers, who lost their cloud computers from the night of Nov 29, 2026. All six data centres reopened by Dec 3, but some Strasbourg users could not reach their PCs that night until storage was rebuilt, and the web version was not back. Shadow says no customer data was lost.",
   "known": [
     {
       "text": "Shadow says it suspended Shadow PC on the night of Nov 29, 2026, because of a security incident affecting its systems.",
@@ -40,6 +40,10 @@
     {
       "text": "Shadow said at 3:32 PM UTC on Dec 3, 2026, that all six of its data centres were open and users could reach their accounts; the web version was not yet back.",
       "claim_id": "c006"
+    },
+    {
+      "text": "Shadow said at 9:14 PM UTC on Dec 3, 2026 that some users of its Strasbourg data centre could not reach their Shadow PC until storage servers were rebuilt, not before Dec 4.",
+      "claim_id": "c013"
     }
   ],
   "not_known": [
