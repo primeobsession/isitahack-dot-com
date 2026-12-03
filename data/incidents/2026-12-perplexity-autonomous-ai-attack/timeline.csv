@@ -1,0 +1,6 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-10-24,,Oct 24 to Oct 28,stated,"The attacker creates its first throwaway accounts and starts low-volume probing, Perplexity says",c004,
+t002,2026-11-02,,,stated,"Probing peaks at about 48,000 requests in 13 minutes, and Perplexity's monitoring alerts its security team",c003,
+t003,2026-11-04,,,stated,Perplexity says it warned two other companies the attacker had got into,c007,
+t004,2026-11-06,,Nov 6 to Nov 8,stated,"The attacker creates its last accounts on Nov 6 and the probing stops, Perplexity says",c005,
+t005,2026-12-02,,,stated,Perplexity publishes its account of the attack,c001,

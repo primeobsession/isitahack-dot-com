@@ -1,0 +1,111 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-perplexity-autonomous-ai-attack",
+  "title": "Perplexity autonomous AI agent attack, Oct-Nov 2026",
+  "also_called": [
+    "the autonomous AI attack on Perplexity"
+  ],
+  "subject": {
+    "name": "Perplexity",
+    "kind": "online-service",
+    "about": "Perplexity is an American software company, founded in 2022, that runs an AI search engine: it answers questions in plain language and cites the web pages it drew on. A free version is open to anyone, with a paid Pro plan.",
+    "about_url": "https://en.wikipedia.org/wiki/Perplexity_AI"
+  },
+  "incident_type": "attack",
+  "answer_group": "no-sign-of-hack",
+  "lead_image": "perplexity-notice",
+  "images": [
+    {
+      "id": "perplexity-notice",
+      "title": "Perplexity's report on the attack",
+      "file": "images/perplexity-notice.jpg",
+      "alt": "The top of a Perplexity blog page titled \"How Perplexity defended against an autonomous AI attacker\", dated Dec 2, 2026, with the line \"Perplexity detected and contained an autonomous AI agent probing its systems for cloud and AI-service credentials.\"",
+      "caption": "Screenshot of Perplexity's notice, Dec 2, 2026",
+      "credit": "Perplexity, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "06e756cb41c22f388f10875d7955501e50f6f6b58627175dc472afafe9eee1dc",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "status": "monitoring",
+  "incident_date": "2026-10-24",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Perplexity, Amazon, any news outlet, company, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Local",
+  "size_basis": "One company's systems. By Perplexity's own account the attacker reached nothing inside them and no user data; nobody outside Perplexity has checked that. The two other companies it says were broken into are not named.",
+  "who_is_affected": "Perplexity says no user's data was reached, and its Dec 2, 2026 report does not ask users to do anything. The two other companies it says the attacker got into have not been named.",
+  "known": [
+    {
+      "text": "Perplexity says an attacker ran an autonomous AI agent against its systems in late October and early November 2026 to try to steal cloud and AI-service credentials.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Perplexity says the probing peaked on Nov 2, 2026, at about 48,000 requests in 13 minutes, and its monitoring flagged it that day.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "Perplexity says the probing stopped between Nov 6 and Nov 8, 2026.",
+      "claim_id": "c005"
+    },
+    {
+      "text": "Perplexity says the attacker wanted credentials able to run two of the newest AI models through Amazon's Bedrock service.",
+      "claim_id": "c006"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether anyone outside Perplexity has checked its account that nothing was reached.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Who ran the attack.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Which two other companies the attacker got into, and what was taken from them.",
+      "question_id": "q004"
+    }
+  ],
+  "figures": [
+    {
+      "value": "~48,000",
+      "label": "Requests in 13 minutes at the peak",
+      "detail": "Nov 2, 2026, per Perplexity",
+      "claim_id": "c003"
+    },
+    {
+      "value": "Oct 24-Nov 8",
+      "label": "When the probing ran",
+      "detail": "Perplexity's report",
+      "claim_id": "c004"
+    },
+    {
+      "value": "2",
+      "label": "Other companies broken into",
+      "detail": "Per Perplexity; not named",
+      "claim_id": "c007"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What does Perplexity say happened?",
+      "group": "what-happened",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "What people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "When did it happen?",
+      "open": true
+    }
+  ]
+}
