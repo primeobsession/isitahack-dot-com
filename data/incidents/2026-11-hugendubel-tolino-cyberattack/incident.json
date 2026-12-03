@@ -4,7 +4,9 @@
   "title": "Hugendubel tolino cyberattack, Nov 2026",
   "subject": {
     "name": "Hugendubel",
-    "kind": "online-service"
+    "kind": "online-service",
+    "about": "Hugendubel is one of Germany's largest bookshop chains, a family business based in Munich. It sells books in more than 100 shops and online.",
+    "about_url": "https://www.hugendubel.com/unternehmen/"
   },
   "incident_type": "outage",
   "answer_group": "hack-stated",
