@@ -1,0 +1,117 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-american-bar-association-website-outage",
+  "title": "American Bar Association website outage, Nov-Dec 2026",
+  "also_called": [
+    "the ABA website outage",
+    "the americanbar.org outage"
+  ],
+  "subject": {
+    "name": "ABA",
+    "kind": "other",
+    "about": "The American Bar Association (ABA) is a voluntary national association of lawyers and law students in the United States, based in Chicago. It sets academic standards for law schools and writes model ethics rules for the legal profession.",
+    "about_url": "https://en.wikipedia.org/wiki/American_Bar_Association"
+  },
+  "incident_type": "outage",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c003"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-11-24",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the American Bar Association, BleepingComputer, LawSites, Wikipedia, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "The ABA is a national association of US lawyers, and its whole public website has been offline since Nov 24, 2026. It has not said whether any member data was involved, so the number of people affected beyond losing the site is not known.",
+  "who_is_affected": "ABA members, law students and anyone who uses americanbar.org for its publications and services. Members cannot renew online for now; the ABA says no membership will be suspended until the site is back, and event registration still works through its outside registration pages.",
+  "known": [
+    {
+      "text": "The ABA says its website is unavailable because of a high volume of AI-powered malicious activity.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The site was still down on Dec 3, 2026, with no date given for its return.",
+      "claim_id": "c003"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether anyone got into the ABA's systems, and whether any member or customer data was accessed."
+    },
+    {
+      "text": "What the malicious activity was, and who was behind it."
+    },
+    {
+      "text": "Whether the ABA received an extortion demand, as one unnamed source claims."
+    },
+    {
+      "text": "When the website will be back."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Nov 24",
+      "label": "Website taken offline (2026)",
+      "detail": "By the ABA itself, according to its statement to BleepingComputer",
+      "claim_id": "c002"
+    },
+    {
+      "value": "Down",
+      "label": "americanbar.org on Dec 3, 2026",
+      "detail": "No date given for its return",
+      "claim_id": "c003"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was the ABA website attacked? What the ABA has said",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What happened to the website?",
+      "group": "what-happened",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was any data taken?",
+      "group": "data"
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the ABA website outage"
+    },
+    {
+      "type": "claims",
+      "title": "Is it connected to anything else?",
+      "group": "related"
+    }
+  ],
+  "images": [
+    {
+      "id": "aba-washington-office",
+      "title": "American Bar Association building, 740 15th Street NW, Washington, DC",
+      "file": "images/aba-washington-office.jpg",
+      "alt": "The stone front of a downtown office building with arched entrances, ornate lamps and the words American Bar Association carved above the doors, beside a tree-lined pavement.",
+      "caption": "The American Bar Association's Washington, DC office building in June 2014. The outage is of the ABA's website; nothing says this building was involved.",
+      "credit": "Tony Webster, CC BY 2.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:American_Bar_Association_(14325372612).jpg",
+      "sha256": "461687b6b26873bf77a50b9dcf2af9e05b48c79e63da27efd05cfc20646eca35",
+      "width": 1920,
+      "height": 1280
+    }
+  ],
+  "lead_image": "aba-washington-office"
+}
