@@ -21,20 +21,20 @@
   "verdict": null,
   "verdict_approved_at": null,
   "service": {
-    "state": "down",
-    "claim_id": "c003"
+    "state": "partly-back",
+    "claim_id": "c017"
   },
   "size": "Regional",
-  "size_basis": "One statewide app with about 2.1 million users, offline for everyone. The state estimates roughly 100,000 users' data was involved, mainly uploaded documents; the count is still being refined.",
-  "who_is_affected": "Everyone who uses the myColorado app for a digital driver license, digital ID or state services. Carry your physical ID. People whose documents were involved will get a letter by mail from Experian, which the state expects to begin in the week of Nov 30.",
+  "size_basis": "One statewide app with about 2.1 million users, offline for everyone from Nov 18 until the Digital ID returned for existing users on Dec 3. The state estimates roughly 100,000 users' data was involved, mainly uploaded documents; the count is still being refined.",
+  "who_is_affected": "Everyone who uses the myColorado app. Since Dec 3 the Digital ID works again for existing users; the mobile driver license and other features are still off, so carry your physical ID. People whose documents were involved will get a letter from Experian, expected the week of Nov 30.",
   "known": [
     {
       "text": "The state said an unauthorized user accessed myColorado platform data, found late on Nov 18; its page now calls it what appeared to be unauthorized activity.",
       "claim_id": "c001"
     },
     {
-      "text": "The state shut the app down and it is still unavailable, with no restoration date.",
-      "claim_id": "c003"
+      "text": "The state restored the Colorado Digital ID for existing users on Dec 3; new accounts and the app's other features are still unavailable, with no date.",
+      "claim_id": "c017"
     },
     {
       "text": "The state has engaged an outside firm to test the app's security before it returns.",
@@ -55,7 +55,7 @@
   ],
   "not_known": [
     {
-      "text": "Exactly whose documents were involved: letters from Experian are expected from the week of Nov 30.",
+      "text": "Exactly whose documents were involved: the state said on Dec 3 that Experian's letters were expected to go out that week.",
       "question_id": "q007"
     },
     {
@@ -63,7 +63,7 @@
       "question_id": "q003"
     },
     {
-      "text": "When the app will be back.",
+      "text": "When new accounts, the mobile driver license and the app's other features will be back.",
       "question_id": "q004"
     }
   ],
