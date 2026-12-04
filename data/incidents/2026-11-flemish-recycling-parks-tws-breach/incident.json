@@ -56,6 +56,10 @@
     {
       "text": "The waste association Intradura assumes, as a precaution, that all data it shared with the supplier was probably stolen.",
       "claim_id": "c010"
+    },
+    {
+      "text": "Digitaal Vlaanderen says a server was hacked through an unpatched critical vulnerability, and its login details were used to reach the supplier's storage server.",
+      "claim_id": "c020"
     }
   ],
   "not_known": [
@@ -68,7 +72,7 @@
       "question_id": "q004"
     },
     {
-      "text": "Who broke in, how, and whether an AI tool was used, beyond the security firms' and the hacker's own accounts.",
+      "text": "Who broke in and whether an AI tool was used. Officials have said only how: through an unpatched vulnerability on a server, whose login details reached the supplier's storage.",
       "question_id": "q005"
     },
     {
