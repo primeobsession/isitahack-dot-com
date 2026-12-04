@@ -21,12 +21,12 @@
   "verdict": null,
   "verdict_approved_at": null,
   "service": {
-    "state": "down",
-    "claim_id": "c003"
+    "state": "back",
+    "claim_id": "c014"
   },
   "size": "Local",
   "size_basis": "One organisation's public websites and the database of one discount scheme for Defence Force families. The NZDF has not said how many people are in it, and nothing we read says its military systems were affected.",
-  "who_is_affected": "People registered with the NZDF's Force4Families Defence Discounts scheme, whose names and email addresses were in the database; the NZDF says it has contacted them. Anyone looking for NZDF information online, since its website is offline.",
+  "who_is_affected": "People registered with the NZDF's Force4Families Defence Discounts scheme, whose names and email addresses were in the database; the NZDF says it has contacted them. People who used the NZDF website, which was offline from at least Nov 23 until early December 2026.",
   "known": [
     {
       "text": "The NZDF says its website provider told it on Nov 20 of unauthorised access to its website systems.",
@@ -37,8 +37,8 @@
       "claim_id": "c002"
     },
     {
-      "text": "The NZDF website was still offline when last checked on Dec 2.",
-      "claim_id": "c003"
+      "text": "The NZDF website was back by Dec 4, 2026, after being offline since at least Nov 23.",
+      "claim_id": "c014"
     },
     {
       "text": "The NZDF has contacted people who may be affected and told the Privacy Commissioner.",
@@ -52,6 +52,9 @@
     },
     {
       "text": "Whether anything beyond the discount database was reached."
+    },
+    {
+      "text": "Whether Force4Families discount registrations have resumed now the website is back."
     },
     {
       "text": "Which website provider was breached, and how.",
