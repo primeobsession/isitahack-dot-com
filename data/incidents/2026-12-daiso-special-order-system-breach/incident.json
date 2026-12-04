@@ -1,0 +1,154 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-daiso-special-order-system-breach",
+  "title": "Daiso special-order system data breach, Dec 2026",
+  "also_called": [
+    "the Daiso data leak",
+    "the Daiso customer information leak"
+  ],
+  "subject": {
+    "name": "Daiso",
+    "kind": "other",
+    "about": "Daiso Industries, based in Higashihiroshima, Japan, runs DAISO, a chain of 100-yen shops. It says it had 4,784 stores in Japan and 1,107 abroad at the end of February 2026.",
+    "about_url": "https://www.daiso-sangyo.co.jp/company/prof_hist"
+  },
+  "lead_image": "daiso-namerikawa",
+  "images": [
+    {
+      "id": "daiso-namerikawa",
+      "title": "A DAISO store in Namerikawa, Japan",
+      "file": "images/daiso-namerikawa.jpg",
+      "alt": "A low white DAISO store building with round signs reading The Daiso in Japanese and a tall DAISO sign, beside an empty car park under a blue sky.",
+      "caption": "A DAISO store in Namerikawa, Toyama Prefecture, in August 2026. The leak involves special orders placed at DAISO stores across Japan.",
+      "credit": "Oq10pass, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Daiso_Namerikawa_Store_2026-08-23.jpeg",
+      "sha256": "4324131177f00832f4d3819d7163af4e62b1869494a09c597c3dad58e3095ff5",
+      "width": 1920,
+      "height": 1080
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c007"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-01",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Daiso Industries, the Personal Information Protection Commission, any news outlet, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Daiso, which has about 4,800 stores in Japan, says about 266,080 customer records were leaked from orders placed at its stores over almost six years, and it has stopped special orders at every store. The records hold names and phone numbers but, it says, no payment details.",
+  "who_is_affected": "Customers who asked a DAISO store in Japan to order in an item between Feb 18, 2021 and Nov 30, 2026. Daiso is contacting them by text, phone or email. It warns of unexpected messages that mention items you ordered, and says it never asks for card numbers, PINs or passwords.",
+  "known": [
+    {
+      "text": "Daiso says an outsider illegally obtained administrator rights to its in-store special-order system and viewed and took customer data.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "About 266,080 records from special orders placed between Feb 18, 2021 and Nov 30, 2026 are involved, Daiso says.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "The data includes names, phone numbers, order details and some email addresses.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "Daiso shut the system on Dec 1, 2026, and has stopped taking special orders at all stores.",
+      "claim_id": "c007"
+    },
+    {
+      "text": "Daiso reported the leak to Japan's privacy regulator and contacted the police on Dec 3, 2026.",
+      "claim_id": "c006"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How the attacker got administrator rights. Daiso is investigating with an outside firm and the system's contractor.",
+      "question_id": "q006"
+    },
+    {
+      "text": "Who was behind it. No group's claim has been reported.",
+      "question_id": "q007"
+    },
+    {
+      "text": "How many people the 266,080 records belong to. Daiso counts records, not people."
+    },
+    {
+      "text": "When special orders will restart."
+    },
+    {
+      "text": "Whether any of the data has been published or misused. Daiso says it has found no misuse so far."
+    }
+  ],
+  "figures": [
+    {
+      "value": "266,080",
+      "label": "Customer records leaked",
+      "detail": "Special orders from Feb 2021 to Nov 2026, Daiso says",
+      "claim_id": "c002"
+    },
+    {
+      "value": "Dec 1",
+      "label": "System shut, special orders stopped",
+      "detail": "6 p.m. Japan time, 2026",
+      "claim_id": "c005"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Daiso hacked? What it has said",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was leaked?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How many customers are affected?",
+      "group": "scale",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Can I still place a special order?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How did the attacker get in?",
+      "group": "how",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who was behind it?",
+      "group": "who",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has Daiso done, and what does it advise?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Daiso data leak"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-11-30,,,stated,"A temporary access failure hits Daiso's special-order system; Daiso starts investigating and changes administrator IDs",c005,
+t002,2026-12-01T18:00:00+09:00,,,stated,Daiso detects possible unauthorised access and shuts the special-order system; new special orders stop at all stores,c005,"Daiso then found access logs showing customer data viewed and taken, it says."
+t003,2026-12-03,,,stated,Daiso reports the leak to the Personal Information Protection Commission and contacts the police,c006,
+t004,2026-12-04,,,stated,"Daiso publishes a notice saying about 266,080 customer records were leaked, and begins contacting the customers affected",c001,
