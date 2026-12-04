@@ -1,0 +1,124 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-verivox-customer-data-breach",
+  "title": "Verivox customer data breach, Oct-Dec 2026",
+  "also_called": [
+    "the Verivox data leak",
+    "the Verivox cyberattack"
+  ],
+  "subject": {
+    "name": "Verivox",
+    "kind": "online-service",
+    "about": "Verivox is a German company, part of Italy's Moltiply group, that runs price-comparison websites for electricity, gas, phone and internet, insurance and banking products. It is paid commissions on the contracts people take out through it.",
+    "about_url": "https://de.wikipedia.org/wiki/Verivox"
+  },
+  "no_photo": "Looked on Wikimedia Commons (Verivox, its Heidelberg offices): only its logo and unrelated sponsorship photos. The logo file and Verivox's own website refused our requests, and no notice of its own could be read.",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-10-29",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Verivox, Moltiply, any news outlet, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Verivox is one of Germany's largest tariff-comparison sites, used across the country. It has not said how many customers are affected and calls the scope limited, so the number may be small.",
+  "who_is_affected": "Some Verivox customers in Germany, whom Verivox says it is now telling personally. If your IBAN was among the data, Verivox advises checking your bank account for debits you did not authorise and being wary of calls and messages about the breach. Verivox says account logins were not affected.",
+  "known": [
+    {
+      "text": "Verivox says outsiders took customer data in a cyberattack from the evening of Oct 29 to the early morning of Oct 31, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The data includes names, addresses and email addresses, and in some cases bank account numbers (IBANs).",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Verivox is informing affected customers personally and has told the data protection authority.",
+      "claim_id": "c009"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many customers are affected, and how much data was taken.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Who carried out the attack, and which weakness in the website they used.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Whether any of the data has been misused. Verivox says it has seen no sign of it, on its own word."
+    },
+    {
+      "text": "When Verivox began notifying customers. It has published no notice of its own that we could read."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Oct 29-31",
+      "label": "When attackers had access",
+      "detail": "2026, Verivox says",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Not given",
+      "label": "Customers affected",
+      "detail": "Verivox calls the scope limited",
+      "claim_id": "c007"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Verivox hacked? What has been said",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How did the attackers get in?",
+      "group": "how",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How many customers are affected?",
+      "group": "scale",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who was behind it?",
+      "group": "who",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has Verivox done, and what does it advise?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "About Verivox",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Verivox breach"
+    }
+  ]
+}
