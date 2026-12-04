@@ -1,0 +1,144 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-thailand-prime-ministers-office-breach",
+  "title": "Thai Prime Minister's Office data breach, Dec 2026",
+  "also_called": [
+    "the Government House data leak",
+    "the Thai government data breach"
+  ],
+  "subject": {
+    "name": "Thai PM's Office",
+    "kind": "government",
+    "about": "The Office of the Prime Minister is the central executive agency of Thailand's government. It is led by a permanent secretary and supports the prime minister as head of government and chair of the cabinet.",
+    "about_url": "https://en.wikipedia.org/wiki/Office_of_the_Prime_Minister_(Thailand)"
+  },
+  "lead_image": "government-house",
+  "images": [
+    {
+      "id": "government-house",
+      "title": "Phakdi Bodin Building, Government House, Bangkok",
+      "file": "images/government-house.jpg",
+      "alt": "A white and gold domed Gothic-style building with an arched entrance at Government House in Bangkok, under a blue sky.",
+      "caption": "The Phakdi Bodin Building at Government House in Bangkok, the seat of Thailand's government, in 2023.",
+      "credit": "Photo released into the public domain (CC0), via Wikimedia Commons",
+      "rights": "public-domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Phakdi_Bodin_Building,_Thai_Government_House.jpg",
+      "sha256": "63f6dcce970912cf2d911cc842e70db9794d5ea77fa674faa7220665c734341d",
+      "width": 1920,
+      "height": 1440
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-01",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Government of Thailand, the Office of the Prime Minister, the Ministry of Foreign Affairs, the National Cyber Security Agency, S2W, any news outlet, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "The office at the centre of Thailand's national government says an intruder got into one of its document systems, and a minister says consular data was affected too. How much was taken, and whether any personal data of the public is involved, is not known.",
+  "who_is_affected": "Staff of the Prime Minister's Office, people named in its correspondence, and possibly people whose data the Department of Consular Affairs holds; the government has not said whose. Officials ask the public not to share the posted documents.",
+  "known": [
+    {
+      "text": "Thailand's government says an intruder broke into a staff member's computer and used the password saved on it to log in to a Prime Minister's Office document system.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "The Minister attached to the Prime Minister's Office says data of the Department of Consular Affairs was affected too, and has ordered the National Cyber Security Agency to investigate.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "An opposition MP raised the leak publicly on Dec 3, 2026.",
+      "claim_id": "c011"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Which files were taken. The office says it is still checking.",
+      "question_id": "q002"
+    },
+    {
+      "text": "What consular data was affected, and whether it includes personal data of people who used consular or passport services.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Who was behind it.",
+      "question_id": "q006"
+    },
+    {
+      "text": "Whether the 9.5 GB posted on a hacking forum is genuine and all from this intrusion. No official has confirmed its contents."
+    },
+    {
+      "text": "Whether secret documents were exposed. The government says the system held none; nobody independent has checked.",
+      "question_id": "q004"
+    }
+  ],
+  "figures": [
+    {
+      "value": "9.5 GB",
+      "label": "Data claimed on a hacking forum",
+      "detail": "18,128 files, per security firm S2W; not confirmed",
+      "claim_id": "c005"
+    },
+    {
+      "value": "Dec 3",
+      "label": "Government says data was accessed",
+      "detail": "2026, minister and spokesperson",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Not given",
+      "label": "People affected",
+      "detail": "The government has not said",
+      "claim_id": "c013"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was the Prime Minister's Office hacked? What officials have said",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How did the intruder get in?",
+      "group": "how",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who was behind it?",
+      "group": "who",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has the government done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How did the leak come to light?",
+      "group": "background",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Prime Minister's Office breach"
+    }
+  ]
+}
