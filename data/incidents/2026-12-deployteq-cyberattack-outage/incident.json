@@ -33,12 +33,16 @@
       "claim_id": "c002"
     },
     {
-      "text": "At its update of 20:15 on Dec 3 it was still offline, with no date for its return.",
+      "text": "At its update of 17:45 on Dec 4, 2026 it said the platform would not be back online that day, and gave no date for its return.",
       "claim_id": "c003"
     },
     {
       "text": "It has asked its business customers to change passwords and tokens for systems it connects to.",
       "claim_id": "c006"
+    },
+    {
+      "text": "On Dec 4, 2026 it started issuing new tokens to its business customers.",
+      "claim_id": "c016"
     }
   ],
   "not_known": [
@@ -66,7 +70,7 @@
     },
     {
       "value": "Offline",
-      "label": "At the Dec 3, 20:15 update",
+      "label": "At the Dec 4, 17:45 update",
       "detail": "No date for its return",
       "claim_id": "c003"
     },
