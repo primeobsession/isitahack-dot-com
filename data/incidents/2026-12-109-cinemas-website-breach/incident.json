@@ -27,7 +27,7 @@
   "verdict_approved_at": null,
   "size": "Regional",
   "size_basis": "Up to 91,364 people's details may have leaked, by the company's count, and online ticketing is stopped for 109 Cinemas' 19 cinemas across Japan. Whether ticket buyers' data was affected is still being investigated.",
-  "who_is_affected": "People who entered some 109 Cinemas web campaigns between Aug 3, 2014 and Feb 22, 2024, and anyone wanting 109 Cinemas tickets: new sales for Dec 4 to 6, 2026 screenings are stopped, outlets say at counters too. Tickets already bought still work. Be wary of emails claiming to be from 109 Cinemas.",
+  "who_is_affected": "People who entered some 109 Cinemas web campaigns between Aug 3, 2014 and Feb 22, 2024, and anyone wanting 109 Cinemas tickets: no new tickets are sold for Dec 4 to 6, 2026, and cinemas close on Dec 7 but for one event. Bought tickets still work. Beware emails claiming to be 109 Cinemas.",
   "known": [
     {
       "text": "Tokyu Recreation says a third party got into and compromised the film information pages of the 109 Cinemas website early on Dec 1, 2026.",
@@ -42,8 +42,12 @@
       "claim_id": "c006"
     },
     {
-      "text": "New ticket sales for screenings on Dec 4 to 6, 2026 are stopped; sales from Dec 7 are to be announced.",
+      "text": "No new tickets are sold for screenings on Dec 4 to 6, 2026, online, at counters or at ticket machines.",
       "claim_id": "c010"
+    },
+    {
+      "text": "The cinemas close on Dec 7, 2026 except one screening already sold; plans from Dec 8 are to be announced.",
+      "claim_id": "c012"
     }
   ],
   "not_known": [
@@ -56,7 +60,7 @@
       "question_id": "q005"
     },
     {
-      "text": "When ticket sales will restart, online or for screenings from Dec 7.",
+      "text": "When ticket sales will restart, online or at the cinemas, and whether they open from Dec 8.",
       "question_id": "q002"
     }
   ],
