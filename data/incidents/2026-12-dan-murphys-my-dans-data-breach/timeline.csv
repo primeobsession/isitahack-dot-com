@@ -1,0 +1,4 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-12-02,,,stated,Dan Murphy's identifies unauthorised access to some customers' data and says it secures the affected system,c001,
+t002,2026-12-02,,,approximate,Dan Murphy's emails affected My Dan's members to tell them their personal information was accessed,c006,ABC News on Dec 3 says the emails were sent the day before.
+t003,2026-12-03T10:35:24+00:00,,,stated,ABC News publishes Dan Murphy's statement on the breach,c001,Time is the article's publication time.
