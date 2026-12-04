@@ -1,0 +1,157 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-chubu-electric-miraiz-katene-breach",
+  "title": "Chubu Electric Power Miraiz Katene breach and web service shutdown, Dec 2026",
+  "also_called": [
+    "the Katene unauthorised access",
+    "the Chubu Electric cyberattack"
+  ],
+  "subject": {
+    "name": "Chubu Electric Miraiz",
+    "kind": "energy",
+    "about": "Chubu Electric Power Miraiz, based in Nagoya, Japan, is the Chubu Electric Power group's company that sells electricity and gas to homes and businesses. It was founded in April 2020; Katene is its web service for household customers.",
+    "about_url": "https://miraiz.chuden.co.jp/company/about/"
+  },
+  "lead_image": "chubu-toyokawa",
+  "images": [
+    {
+      "id": "chubu-toyokawa",
+      "title": "A Chubu Electric Power sales office in Toyokawa, Japan",
+      "file": "images/chubu-toyokawa.jpg",
+      "alt": "A pale four-storey office building with a tall white sign reading Chubu Electric Power in Japanese, behind a car park under a clear blue sky.",
+      "caption": "A Chubu Electric Power sales office in Toyokawa, Aichi Prefecture, in October 2015. The building is not involved in this incident.",
+      "credit": "Lombroso, CC0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chubu_Electric_Power_Toyokawa_Sales_Office_(2015-10-25)_02.JPG",
+      "sha256": "264c7ec88625d7d0bd822bb8694a030a5ee3551aa22bb3b927cded21faac5476",
+      "width": 1920,
+      "height": 1440
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c004"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-03",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Chubu Electric Power Miraiz, Chubu Electric Power, Hokuriku Electric Power, Osaka Gas, the Personal Information Protection Commission, any news outlet, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Katene, the web service for household electricity and gas customers of Chubu Electric Power's retail company, and Bizene, its business service, are partly down. So far only 14 email addresses are said to have possibly leaked.",
+  "who_is_affected": "Household and business customers of Chubu Electric Power Miraiz cannot use parts of Katene or Bizene, or apply for electricity or gas online, for now; usage, bills and applications are handled by phone. The company says power and gas supply is not affected.",
+  "known": [
+    {
+      "text": "Chubu Electric Power Miraiz says it detected what appears to be a third party's unauthorised access to systems behind Katene on Dec 3, 2026, and new unauthorised access on Dec 4.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says information was sent out from some servers and 14 Katene email addresses may have leaked.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Parts of Katene and Bizene and online electricity and gas applications are stopped, with no restart date.",
+      "claim_id": "c004"
+    },
+    {
+      "text": "It has reported the incident to the authorities and Japan's privacy regulator.",
+      "claim_id": "c006"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether more customer data than the 14 email addresses was taken. The company is still investigating."
+    },
+    {
+      "text": "How the attacker got in.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Who was behind it. No group's claim has been reported.",
+      "question_id": "q006"
+    },
+    {
+      "text": "When the stopped services will restart."
+    },
+    {
+      "text": "Whether it is connected to the unauthorised access announced the same day by Hokuriku Electric Power and Osaka Gas.",
+      "question_id": "q007"
+    }
+  ],
+  "figures": [
+    {
+      "value": "14",
+      "label": "Email addresses that may have leaked",
+      "detail": "Registered with Katene, the company says",
+      "claim_id": "c002"
+    },
+    {
+      "value": "Dec 3",
+      "label": "Suspicious traffic detected",
+      "detail": "5:42 a.m. Japan time, 2026",
+      "claim_id": "c003"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Katene hacked? What the company has said",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was leaked?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Which services are down?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is power and gas supply affected?",
+      "group": "supply",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How did the attacker get in?",
+      "group": "how",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who was behind it?",
+      "group": "who",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has the company done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Were other energy companies hit?",
+      "group": "related",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Katene unauthorised access"
+    }
+  ]
+}
