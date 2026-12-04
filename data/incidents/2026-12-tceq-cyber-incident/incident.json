@@ -13,14 +13,14 @@
     "about_url": "https://blog.tceq.texas.gov/about"
   },
   "incident_type": "outage",
-  "answer_group": "hack-reported",
+  "answer_group": "hack-stated",
   "service": {
     "state": "down",
     "claim_id": "c004"
   },
   "status": "monitoring",
   "incident_date": "2026-12-02",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Texas Commission on Environmental Quality, Texas Cyber Command, the Texas Department of Information Resources, the Employees Retirement System of Texas, the Texas Tribune, FOX 4, the Fort Worth Star-Telegram, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Texas Commission on Environmental Quality, Texas Cyber Command, the Texas Department of Information Resources, the Employees Retirement System of Texas, the Texas Tribune, FOX 4, the Fort Worth Star-Telegram, FOX 7 Austin, The Record, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
@@ -28,6 +28,10 @@
   "size_basis": "One state agency and the people and businesses who deal with it: its website, phones and email were out. The agency has not said how many people or which services are affected.",
   "who_is_affected": "People and businesses who deal with TCEQ: permit applicants and users of its website, phones or email. It cannot take new online license applications, and is giving seven extra days for public comments due Nov 30 to Dec 6, 2026. It has not said whether anyone's information was involved.",
   "known": [
+    {
+      "text": "TCEQ says a \"cyber incident\" caused the outage that began on the morning of Dec 2, 2026, and that it is working on it with Texas Cyber Command and the governor's office.",
+      "claim_id": "c001"
+    },
     {
       "text": "TCEQ said on Dec 2, 2026 that it was having an IT outage that may delay some of its work.",
       "claim_id": "c003"
@@ -43,7 +47,7 @@
   ],
   "not_known": [
     {
-      "text": "What kind of cyber incident it was and who was behind it. Texas Cyber Command said on Dec 3, 2026 that it is still investigating.",
+      "text": "What kind of cyber incident it was and who was behind it. Texas Cyber Command said on Dec 4, 2026 that it is working with the agency, but would not say whether it was ransomware.",
       "question_id": "q003"
     },
     {
