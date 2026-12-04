@@ -36,13 +36,13 @@
   ],
   "status": "monitoring",
   "incident_date": "2026-11-25",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Government of Canada, the Treasury Board of Canada Secretariat, Global Affairs Canada, the Canadian Centre for Cyber Security, NBC News, AFP, RTÉ, The Hacker News, The Canadian Press, CBC News, CTV News, Global News, Wikipedia, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Government of Canada, the Treasury Board of Canada Secretariat, Global Affairs Canada, the Canadian Centre for Cyber Security, NBC News, AFP, RTÉ, The Hacker News, The Communications Security Establishment, The Canadian Press, Postmedia, Yahoo News Canada, CBC News, CTV News, Global News, Wikipedia, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Nation-level",
   "size_basis": "Canada's government says unauthorized activity reached its networks over several weeks, in a few departments including National Defence. In Global Affairs Canada's NEXCOL export permit system, about 4,600 people and organisations and 125,000 documents were affected.",
-  "who_is_affected": "About 4,600 people and organisations with information in NEXCOL, Canada's online export permit system; Global Affairs Canada says it has contacted all of them. NEXCOL was offline until Nov 28, 2026. Other federal pages, including a Defence recruitment website, went offline for a time.",
+  "who_is_affected": "About 4,600 people and organisations with information in NEXCOL, Canada's online export permit system; Global Affairs Canada says it has contacted all of them. NEXCOL was offline until Nov 28, 2026. Other federal pages, including Defence recruitment and cadet portals, went offline for a time.",
   "known": [
     {
       "text": "The Government of Canada says it has detected unauthorized activity within its networks over the past several weeks.",
@@ -75,7 +75,7 @@
       "question_id": "q005"
     },
     {
-      "text": "Which other systems were reached, and which services, if any, have been taken offline.",
+      "text": "Which other systems were reached, and which services have been taken offline. The government's cyber agency has named only the cadet program portal, taken offline as a precaution.",
       "question_id": "q004"
     },
     {
