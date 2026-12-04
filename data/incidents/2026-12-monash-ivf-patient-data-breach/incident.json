@@ -1,0 +1,122 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-monash-ivf-patient-data-breach",
+  "title": "Monash IVF patient data breach, Dec 2026",
+  "also_called": [
+    "the Monash IVF data breach",
+    "the Monash IVF hack"
+  ],
+  "subject": {
+    "name": "Monash IVF",
+    "kind": "health",
+    "about": "Monash IVF Group is an Australian fertility company listed on the Australian Securities Exchange. It provides IVF and other assisted reproduction treatment and prenatal diagnostic services, and says it has helped bring more than 70,000 babies into the world.",
+    "about_url": "https://www.monashivfgroup.com.au/"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-01",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Monash IVF Group, the Australian Securities Exchange, iTnews, ABC News, AAP, Genea, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Monash IVF is Australia's second-largest fertility provider, with 23 clinics and about 20,000 IVF treatments in 2025/26, according to AAP. It has not said how many people's data was copied.",
+  "who_is_affected": "Some Monash IVF patients and others who have been in contact with it. It says it will contact affected people once it knows who they are. Treatment continues as scheduled, it says. Watch for emails, calls or texts claiming to be from Monash IVF.",
+  "known": [
+    {
+      "text": "Monash IVF says attackers got into its IT environment through a social engineering attempt and a website vulnerability.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Monash IVF says health and treatment information for some people was accessed and copied.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Monash IVF says it does not yet know how many people are affected.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "It has notified the privacy regulator and the Australian Cyber Security Centre.",
+      "claim_id": "c007"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many people's information was copied."
+    },
+    {
+      "text": "Who was behind the attack, and whether one attacker used both routes in."
+    },
+    {
+      "text": "Whether anyone outside Monash IVF has checked its statement that treatment and stored embryos were not affected."
+    },
+    {
+      "text": "Whether the copied data will be published or used."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 1-2",
+      "label": "Unauthorised access found (2026)",
+      "detail": "By Monash IVF's own account",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Not known",
+      "label": "People affected",
+      "detail": "Investigation at an early stage",
+      "claim_id": "c003"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Monash IVF hacked? What Monash IVF has said",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What happened, and is treatment affected?",
+      "group": "what-happened",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Monash IVF breach"
+    },
+    {
+      "type": "claims",
+      "title": "Is it connected to anything else?",
+      "group": "related"
+    }
+  ],
+  "images": [
+    {
+      "id": "monash-asx-notice",
+      "title": "Monash IVF's announcement to the stock exchange, Dec 4, 2026",
+      "file": "images/monash-asx-notice.jpg",
+      "alt": "The top of a Monash IVF Group document headed ASX Announcement, dated 4 December 2026, titled Material unauthorised data access, with its first paragraph.",
+      "caption": "Screenshot of Monash IVF's notice, Dec 4, 2026",
+      "credit": "Monash IVF Group, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "1bd555314bdccc0576f8c25f1cbf9fa88fb052597e7672256547ba89a6e3a6f4",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "lead_image": "monash-asx-notice"
+}
