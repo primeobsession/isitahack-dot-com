@@ -1,0 +1,4 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-12-01,,,approximate,The INC ransomware group adds Accenture to its leak website and claims to have more than 35 GB of data,c001,Some reports give Dec 2 as the date of the listing.
+t002,2026-12-02,,,approximate,"Accenture tells Recorded Future News the matter is limited to a single environment, with no evidence of widespread impact",c004,
+t003,2026-12-03T07:01:00-05:00,,,stated,"SecurityWeek publishes Accenture's statement that the matter relates solely to a service delivery environment for one client",c004,Time is the article's publication time.
