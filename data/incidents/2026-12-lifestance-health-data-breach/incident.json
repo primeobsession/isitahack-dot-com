@@ -22,15 +22,15 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "LifeStance is a national mental healthcare provider, and its patients across the country received the emails. How many patients are in the data is not established: the 2.1 million figure is the hackers' claim, and LifeStance has not given a number.",
+  "size_basis": "LifeStance is a national mental healthcare provider, and patients across the country received the emails. How many patients are in the data is not established: the group claims 2.1 million, and Have I Been Pwned counts 1.7 million email addresses.",
   "who_is_affected": "LifeStance patients whose names, phone numbers and email addresses were in the data; LifeStance has not said how many. If a message offers your LifeStance data, LifeStance asks you not to click its links or download anything.",
   "known": [
     {
-      "text": "LifeStance says a third party gained unauthorized access to certain LifeStance data.",
+      "text": "LifeStance says an outside vendor's cybersecurity incident led to unauthorized access to certain LifeStance data.",
       "claim_id": "c001"
     },
     {
-      "text": "It says the data appears to have been accessed through one of its marketing vendors.",
+      "text": "It says the data was accessed through an external patient engagement vendor that has no access to its health records system.",
       "claim_id": "c002"
     },
     {
@@ -44,11 +44,11 @@
   ],
   "not_known": [
     {
-      "text": "How many patients are affected; the 2.1 million figure is the hackers' claim.",
+      "text": "How many patients are affected: the 2.1 million figure is the hackers' claim, and Have I Been Pwned counts 1.7 million email addresses of patients and staff.",
       "question_id": "q002"
     },
     {
-      "text": "Which marketing vendor the data was taken through, and when.",
+      "text": "Which vendor the data was taken through, and when.",
       "question_id": "q004"
     },
     {
@@ -62,6 +62,12 @@
       "label": "People the group claims are in the data",
       "detail": "Its claim, as reported by TechCrunch; LifeStance has not given a number",
       "claim_id": "c007"
+    },
+    {
+      "value": "1.7 million",
+      "label": "Email addresses in the published data",
+      "detail": "Patients and staff, by Have I Been Pwned's count; not confirmed by LifeStance",
+      "claim_id": "c013"
     },
     {
       "value": "Dec 2",
