@@ -26,8 +26,8 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "A national school platform that, by the company's figures, about 2.5 million students and 350,000 teachers in Kazakhstan use. The attack changed some subject names and the platform was restricted for several hours overnight on Nov 29; BilimClass says no user data was taken, which is its word alone.",
-  "who_is_affected": "Students, parents and teachers in Kazakhstan who use BilimClass. Some saw altered subject names, and access was restricted early on Nov 29 until about 9 AM local time. BilimClass says no user data was taken and asks users with questions to contact its support service.",
+  "size_basis": "A national school platform that, by the company's figures, about 2.5 million students and 350,000 teachers in Kazakhstan use. The attack changed some subject names and the platform was restricted for several hours overnight on Nov 29; on Dec 2 BilimClass said user data may have leaked.",
+  "who_is_affected": "Students, parents and teachers in Kazakhstan who use BilimClass. Some saw altered subject names, and access was restricted early on Nov 29 until about 9 AM local time. On Dec 2 BilimClass said user data may have leaked; its check is still under way.",
   "known": [
     {
       "text": "BilimClass says an attacker got into its text translation service at 1:09 AM local time on Nov 29 and changed the names of some school subjects.",
@@ -40,11 +40,15 @@
     {
       "text": "BilimClass says it reported the attack to the police and Kazakhstan's interior ministry has opened a pre-trial investigation.",
       "claim_id": "c004"
+    },
+    {
+      "text": "On Dec 2, 2026 BilimClass told users of a possible leak of user data and said an internal check is under way.",
+      "claim_id": "c012"
     }
   ],
   "not_known": [
     {
-      "text": "Who carried out the attack. BilimClass says suspects have been identified but has not named anyone.",
+      "text": "Who carried out the attack. On Dec 3 the interior ministry said it detained a pupil over attacks on education platforms, without naming BilimClass.",
       "question_id": "q003"
     },
     {
@@ -52,7 +56,7 @@
       "question_id": "q006"
     },
     {
-      "text": "Whether any data was taken: BilimClass says not, and nobody outside the company has said so.",
+      "text": "Whether any data was taken, and what: on Dec 2 BilimClass said a leak is possible and that it is checking.",
       "question_id": "q002"
     },
     {
