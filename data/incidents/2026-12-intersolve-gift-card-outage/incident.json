@@ -14,10 +14,10 @@
     "about_url": "https://www.intersolve.com/about-us"
   },
   "incident_type": "outage",
-  "answer_group": "unclear",
+  "answer_group": "hack-stated",
   "service": {
     "state": "down",
-    "claim_id": "c006"
+    "claim_id": "c025"
   },
   "status": "monitoring",
   "incident_date": "2026-12-02",
@@ -26,7 +26,7 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "Intersolve says more than 80% of Dutch gift card transactions go through its platform, so cards from many well-known shops cannot be bought or used anywhere in the Netherlands, days before Sinterklaas. Whether any personal data was taken, and from whom, is not known.",
+  "size_basis": "Intersolve says more than 80% of Dutch gift card transactions go through its platform, so cards from many well-known shops cannot be bought or used anywhere in the Netherlands, days before Sinterklaas. Which data the intruders took, and whose, is not known.",
   "who_is_affected": "People in the Netherlands holding or buying gift cards run through Intersolve, including HEMA, Albert Heijn and bol cards; city passes for low-income residents in Amsterdam, The Hague and other cities; and Red Cross grocery and school meal cards. Shops are open.",
   "known": [
     {
@@ -34,8 +34,12 @@
       "claim_id": "c001"
     },
     {
-      "text": "At 7:52 p.m. on Dec 3, 2026, Dutch time, the platform was still offline, and Intersolve could not give a date for its return.",
-      "claim_id": "c006"
+      "text": "Intersolve said on Dec 4, 2026 that unauthorised parties obtained datasets from its environment, and that it has reported the incident to the Dutch Data Protection Authority and the police.",
+      "claim_id": "c022"
+    },
+    {
+      "text": "On Dec 4, 2026 the platform was still offline, and Intersolve said it does not expect its services back that weekend.",
+      "claim_id": "c025"
     },
     {
       "text": "Intersolve says more than 80% of Dutch gift card transactions go through its platform.",
@@ -46,25 +50,21 @@
       "claim_id": "c009"
     },
     {
-      "text": "Earlier on Dec 2, Intersolve switched off two smaller services after what it called a security incident at one of its partners.",
-      "claim_id": "c004"
-    },
-    {
       "text": "Amsterdam says its Stadspas, a city pass for residents on low incomes, does not work because of an outage at its partner Intersolve.",
       "claim_id": "c018"
     }
   ],
   "not_known": [
     {
-      "text": "What kind of incident it was, how it happened and who was behind it.",
+      "text": "How the intruders got in and who they were.",
       "question_id": "q006"
     },
     {
-      "text": "Whether any personal data was taken.",
+      "text": "Which data the intruders took, and whose: Intersolve says it is still investigating and will tell the customers involved.",
       "question_id": "q004"
     },
     {
-      "text": "When gift cards will work again.",
+      "text": "When gift cards will work again: Intersolve said on Dec 4, 2026 that it does not expect its services back that weekend.",
       "question_id": "q003"
     },
     {
@@ -86,10 +86,10 @@
       "claim_id": "c001"
     },
     {
-      "value": "No date",
-      "label": "For the platform's return",
-      "detail": "Intersolve, 7:52 p.m. Dec 3",
-      "claim_id": "c006"
+      "value": "Not by Dec 6",
+      "label": "Expected return of services",
+      "detail": "Intersolve does not expect services back this weekend (Dec 4, 2026)",
+      "claim_id": "c025"
     }
   ],
   "sections": [
