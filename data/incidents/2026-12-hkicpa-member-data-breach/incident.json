@@ -1,0 +1,133 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-hkicpa-member-data-breach",
+  "title": "HKICPA member data breach, Dec 2026",
+  "also_called": [
+    "the HKICPA data leak",
+    "the Hong Kong accountants' body hack"
+  ],
+  "subject": {
+    "name": "HKICPA",
+    "kind": "finance",
+    "about": "The Hong Kong Institute of Certified Public Accountants is the statutory body that registers, trains and develops certified public accountants in Hong Kong and sets the local accounting standards. It has over 47,000 members and about 12,000 registered students.",
+    "about_url": "https://www.hkicpa.org.hk/en/About-us/Organization/Overview"
+  },
+  "lead_image": "wu-chung-house",
+  "images": [
+    {
+      "id": "wu-chung-house",
+      "title": "Wu Chung House, Wan Chai, Hong Kong",
+      "file": "images/wu-chung-house.jpg",
+      "alt": "A tall white office tower with narrow vertical windows, seen from the street between other buildings in Wan Chai, Hong Kong.",
+      "caption": "Wu Chung House in Wan Chai, Hong Kong, where HKICPA has its library, in 2015.",
+      "credit": "Pp0912, CC BY-SA 3.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Wu_Chung_House_2015.jpg",
+      "sha256": "88bb85e8e1057e52fe38378512097b4121f7b051510835cdc6eddac8f5909534",
+      "width": 1920,
+      "height": 1440
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-04",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Hong Kong Institute of Certified Public Accountants, the Privacy Commissioner for Personal Data, the Accounting and Financial Reporting Council, the Hong Kong Police Force, any news outlet, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "HKICPA says data of about 110,000 current, former and student members was taken, including identity document numbers. It is Hong Kong's statutory body for accountants, and says the full scope is still being investigated.",
+  "who_is_affected": "About 110,000 current and former HKICPA members and student members, HKICPA says. It will email those affected in batches. It advises caution with calls, emails, texts or links claiming to be from it, and never giving personal or account details to them.",
+  "known": [
+    {
+      "text": "HKICPA says hackers broke into some of its systems and took data of about 110,000 current, former and student members.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The data includes names, identity document numbers, addresses, phone numbers and email addresses.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "HKICPA found out on Dec 4, 2026, and has told the privacy commissioner, the accounting regulator and the police.",
+      "claim_id": "c005"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who was behind it. No group's claim has been reported.",
+      "question_id": "q004"
+    },
+    {
+      "text": "How the hackers got in, and when they first did.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Whether the final number of people affected will differ from about 110,000. HKICPA says the full scope is still being investigated."
+    },
+    {
+      "text": "Whether any of the data has been published or misused."
+    }
+  ],
+  "figures": [
+    {
+      "value": "~110,000",
+      "label": "People whose data was taken",
+      "detail": "Current, former and student members, HKICPA says",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Dec 4",
+      "label": "HKICPA became aware",
+      "detail": "2026",
+      "claim_id": "c003"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was HKICPA hacked? What it has said",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How many people are affected?",
+      "group": "scale",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How did the hackers get in?",
+      "group": "how",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who was behind it?",
+      "group": "who",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has HKICPA done, and what does it advise?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the HKICPA breach"
+    }
+  ]
+}
