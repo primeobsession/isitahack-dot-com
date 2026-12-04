@@ -1,0 +1,130 @@
+{
+  "format_version": 1,
+  "slug": "2026-11-jackson-madison-county-schools-cyber-incident",
+  "title": "Jackson-Madison County School System cyber incident, Tennessee, Nov-Dec 2026",
+  "also_called": [
+    "the JMCSS cybersecurity incident",
+    "the Jackson-Madison Schools outage"
+  ],
+  "subject": {
+    "name": "JMCSS",
+    "kind": "government",
+    "about": "The Jackson-Madison County School System (JMCSS) is the school system based in Jackson, Tennessee. Families use its website to enrol their children, find their zoned school and apply to schools outside their zone.",
+    "about_url": "https://www.jmcss.org/o/jmcs/page/enrollment"
+  },
+  "lead_image": "mahs-building",
+  "images": [
+    {
+      "id": "mahs-building",
+      "title": "Madison Academic Magnet High School in Jackson, Tennessee",
+      "file": "images/mahs-building.jpg",
+      "alt": "A three-storey brick school building with large windows and a white-clad entrance, behind a ramp with railings, landscaping and a tree with yellow autumn leaves.",
+      "caption": "Madison Academic Magnet High School, one of the district's schools in Jackson, Tennessee. Shown to illustrate the school system; the building is not known to be singled out in the incident.",
+      "credit": "T.revor72657924, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:MAHS_Building_at_575_Lambuth.jpg",
+      "sha256": "643513366bab2b46a87fbccef916533d78d887224898b6040df582e451f23225",
+      "width": 1920,
+      "height": 1440
+    }
+  ],
+  "incident_type": "outage",
+  "answer_group": "hack-reported",
+  "service": {
+    "state": "down",
+    "claim_id": "c002"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-11-29",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Jackson-Madison County School System, the Tennessee Bureau of Investigation, WBBJ, 39 News, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Local",
+  "size_basis": "One school system in West Tennessee. WBBJ reports roughly 13,000 students, and the district's staff, are affected. Classes continue, and the district's cloud services still work.",
+  "who_is_affected": "Students, families and staff of the Jackson-Madison County School System. Schools are open and cloud services work, but the local network, internet access and locally hosted services are disrupted. The district says it will contact anyone whose personal information it finds was affected.",
+  "known": [
+    {
+      "text": "Since about Nov 30, 2026 the district's local network, internet access and locally hosted services have been disrupted; cloud services work and classes go on.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "The district says it will contact people directly if it finds their personal information was affected.",
+      "claim_id": "c004"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What kind of cybersecurity incident it was and who was behind it.",
+      "question_id": "q001"
+    },
+    {
+      "text": "Whether any student, family or staff data was taken. The district has not answered that question.",
+      "question_id": "q002"
+    },
+    {
+      "text": "When the network and internet access will be back.",
+      "question_id": "q003"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Nov 29, 2026",
+      "label": "First reports of devices not working",
+      "claim_id": "c008"
+    },
+    {
+      "value": "About 13,000",
+      "label": "Students affected",
+      "detail": "WBBJ's figure",
+      "claim_id": "c007"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What has the school system said?",
+      "group": "district",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is down?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What caused it?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was any data taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has been done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How many people are affected?",
+      "group": "scale",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Jackson-Madison County Schools incident"
+    }
+  ]
+}
