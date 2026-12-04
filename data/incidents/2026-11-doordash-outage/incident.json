@@ -47,6 +47,10 @@
   ],
   "not_known": [
     {
+      "text": "Whether the data breach DoorDash disclosed on Dec 3, 2026, with access between Oct 22 and Nov 25, had anything to do with the outage.",
+      "question_id": "q006"
+    },
+    {
       "text": "What made the database connection fail, and whether the separate Drive incident had the same cause. DoorDash had not posted the Drive post mortem by Dec 2."
     },
     {
