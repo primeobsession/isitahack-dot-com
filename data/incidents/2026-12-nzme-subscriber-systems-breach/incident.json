@@ -1,0 +1,122 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-nzme-subscriber-systems-breach",
+  "title": "NZME (New Zealand Herald owner) subscriber systems breach, Dec 2026",
+  "also_called": [
+    "the NZ Herald hack",
+    "the NZME cyber attack"
+  ],
+  "subject": {
+    "name": "NZME",
+    "kind": "other",
+    "about": "New Zealand Media and Entertainment (NZME) describes itself as New Zealand's largest multi-media company, with brands across audio, publishing and digital that reach almost 3.5 million New Zealanders.",
+    "about_url": "https://www.nzme.co.nz/about-nzme"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c003"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-03",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by NZME, the New Zealand Herald, RNZ, Chris Lynch Media, Allied Media, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "NZME is one of New Zealand's biggest media companies and owns the New Zealand Herald, read across the country. It says the access touched a limited number of subscriber systems and has not said how many people are affected.",
+  "who_is_affected": "New Zealand Herald subscribers and people who use its online comments, which are switched off for now. NZME has not said whose information, if anyone's, was reached. Subscribers with concerns have been told to contact the Herald's subscriptions team.",
+  "known": [
+    {
+      "text": "NZME says it is investigating unauthorised access to a limited number of subscriber systems, including its online commenting feature.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "NZME has temporarily switched off commenting on the New Zealand Herald.",
+      "claim_id": "c003"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether any personal information was taken, and how many subscribers are affected."
+    },
+    {
+      "text": "When the access began, how it happened and who was behind it."
+    },
+    {
+      "text": "Whether it is linked to the cyber incidents at RNZ and Allied Media in the previous 11 days."
+    },
+    {
+      "text": "When comments will be back."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 3",
+      "label": "Disclosed (2026)",
+      "detail": "Statement by NZME's chief executive",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Off",
+      "label": "NZ Herald online comments",
+      "detail": "Switched off as a precaution",
+      "claim_id": "c003"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was NZME hacked? What it has said",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was any data taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What happened to the Herald's comments?",
+      "group": "what-happened"
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the NZME breach"
+    },
+    {
+      "type": "claims",
+      "title": "What has NZME done?",
+      "group": "response"
+    },
+    {
+      "type": "claims",
+      "title": "Is it connected to the other New Zealand media attacks?",
+      "group": "related"
+    }
+  ],
+  "images": [
+    {
+      "id": "nzme-dunedin-office",
+      "title": "NZME's Dunedin office, Moray Place",
+      "file": "images/nzme-dunedin-office.jpg",
+      "alt": "A white multi-storey office building on a city street corner with a black NZME sign on its front, under a grey sky, with parked cars in the street.",
+      "caption": "NZME's Dunedin office on Moray Place, in June 2026. Nothing says this office was involved in the incident.",
+      "credit": "Andykatib, CC0, via Wikimedia Commons",
+      "rights": "public-domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:NZME_Dunedin_office,_14_Jun_2026.jpg",
+      "sha256": "60030d6782ca0161de0da1b697b60a64019c343713a627375da688e691ec7b45",
+      "width": 1540,
+      "height": 869
+    }
+  ],
+  "lead_image": "nzme-dunedin-office"
+}
