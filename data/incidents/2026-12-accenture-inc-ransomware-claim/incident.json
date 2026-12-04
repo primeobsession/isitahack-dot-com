@@ -1,0 +1,118 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-accenture-inc-ransomware-claim",
+  "title": "Accenture INC ransomware data theft claim, Dec 2026",
+  "also_called": [
+    "the Accenture ransomware claim",
+    "the Accenture data breach"
+  ],
+  "subject": {
+    "name": "Accenture",
+    "kind": "other",
+    "about": "Accenture is a large professional services company that provides consulting, technology and operations services to businesses and governments. It says it has about 814,000 employees and serves more than 9,000 clients in over 120 countries.",
+    "about_url": "https://www.accenture.com/us-en/about/company-index"
+  },
+  "lead_image": "accenture-gachibowli-office",
+  "images": [
+    {
+      "id": "accenture-gachibowli-office",
+      "title": "An Accenture office building in Gachibowli, Hyderabad",
+      "file": "images/accenture-gachibowli-office.jpg",
+      "alt": "A tall modern office building with a glass and concrete facade among other buildings and trees, seen from a hill under a hazy sky.",
+      "caption": "An Accenture office building in Gachibowli, Hyderabad, India, August 2019. Shown to illustrate Accenture; the building is not known to be part of this incident.",
+      "credit": "iMahesh, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Accenture_office_building_in_Gachibowli_(August_2019).jpg",
+      "sha256": "959ab4d063d3e7b8e42d71bd61e69f587ffbaacfa3e142f8f0d428df5d84c2fc",
+      "width": 1920,
+      "height": 1280
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-reported",
+  "status": "monitoring",
+  "incident_date": "2026-12-01",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Accenture, SecurityWeek, Recorded Future News, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Accenture is one of the world's largest consulting and technology services companies, but it says the matter is limited to one environment used for a single client. The client has not been named, and how many people or organisations are affected is not known.",
+  "who_is_affected": "Accenture says one client's service environment is involved, and that client has not been named. No one has said that members of the public need to do anything. If the client is a public agency, as one outlet suggests, any notices to people affected would come from that client or from Accenture.",
+  "known": [
+    {
+      "text": "Accenture says it is aware of the INC ransomware group's claims and is investigating with the client involved.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "Accenture says the matter is limited to one environment it uses to deliver services to a single client, which it has not named.",
+      "claim_id": "c004"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What happened in that environment, and whether and how anyone got in. Accenture has not said.",
+      "question_id": "q001"
+    },
+    {
+      "text": "Which client is involved. Accenture has not named it, and no organisation has said it was affected.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Whether any personal information was taken, and whether files were encrypted.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Whether Accenture's own systems and other clients are unaffected, as it says. Nobody outside Accenture has said so."
+    }
+  ],
+  "figures": [
+    {
+      "value": "35 GB",
+      "label": "Data the INC group claims to have taken",
+      "detail": "The group's claim; not verified",
+      "claim_id": "c001"
+    },
+    {
+      "value": "1",
+      "label": "Client environment involved",
+      "detail": "The client has not been named",
+      "claim_id": "c004"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What does the ransomware group claim?",
+      "group": "claim",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has Accenture said?",
+      "group": "accenture",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who uses Accenture, and were they affected?",
+      "group": "client",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was any data taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Accenture claim"
+    }
+  ]
+}
