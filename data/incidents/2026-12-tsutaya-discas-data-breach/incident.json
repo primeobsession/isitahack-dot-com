@@ -1,0 +1,142 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-tsutaya-discas-data-breach",
+  "title": "TSUTAYA data centre break-in and TSUTAYA DISCAS member data leak, Nov-Dec 2026",
+  "also_called": [
+    "the TSUTAYA DISCAS data leak",
+    "the TSUTAYA data breach"
+  ],
+  "subject": {
+    "name": "TSUTAYA DISCAS",
+    "kind": "online-service",
+    "about": "TSUTAYA DISCAS is a Japanese rental-by-post service for DVDs, CDs and comics, run by Culture Entertainment. Members order titles on a computer or phone, receive them at home and send them back through the post.",
+    "about_url": "https://ceg.co.jp/business/movie/"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "partly-back",
+    "claim_id": "c006"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-11-09",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Culture Experience, Culture Entertainment, TSUTAYA, TSUTAYA DISCAS, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "The companies say up to 744,616 member records of a nationwide Japanese rental service may have leaked, and the system shutdown delayed stock at some TSUTAYA stores. The records date from 2002 to 2008.",
+  "who_is_affected": "People who joined TSUTAYA DISCAS between October 2002 and March 2008, whose name, email, address and phone number may have leaked. The companies are emailing them. Be wary of unexpected emails or calls about this; the companies say they will not ask for passwords by email.",
+  "known": [
+    {
+      "text": "Culture Experience says it found unauthorized access by a third party to systems in a data centre it uses on Nov 9, 2026, and cut them off.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "On Dec 3 the companies said up to 744,616 TSUTAYA DISCAS member records from 2002 to 2008 may have leaked: names, email and postal addresses and phone numbers.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Culture Experience's first notice, on Nov 20, said no customer personal information was held in the data centre; it corrected this on Dec 3.",
+      "claim_id": "c005"
+    },
+    {
+      "text": "The shutdown delayed stock at some TSUTAYA stores, and Culture Experience had no date for full restoration on Dec 3.",
+      "claim_id": "c006"
+    },
+    {
+      "text": "The incident was reported to Japan's Personal Information Protection Commission on Nov 30.",
+      "claim_id": "c007"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether the member records were actually taken; the companies say they may have leaked."
+    },
+    {
+      "text": "Who was behind it and how they got in."
+    },
+    {
+      "text": "Which TSUTAYA stores and systems are still affected, and when they will be fully back."
+    }
+  ],
+  "figures": [
+    {
+      "value": "744,616",
+      "label": "Member records that may have leaked",
+      "detail": "At most; members who joined 2002-2008",
+      "claim_id": "c002"
+    },
+    {
+      "value": "Nov 9",
+      "label": "Unauthorized access found (2026)",
+      "detail": "Per Culture Experience",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Dec 3",
+      "label": "Member data disclosed",
+      "detail": "Second notice, correcting the first",
+      "claim_id": "c005"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was TSUTAYA hacked? What the companies have said",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data may have leaked?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What happened, and when?",
+      "group": "what-happened"
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the TSUTAYA data centre break-in"
+    },
+    {
+      "type": "claims",
+      "title": "Who was behind it?",
+      "group": "attacker"
+    },
+    {
+      "type": "claims",
+      "title": "What have the companies done?",
+      "group": "response"
+    },
+    {
+      "type": "claims",
+      "title": "What should members do?",
+      "group": "advice"
+    }
+  ],
+  "images": [
+    {
+      "id": "tsutaya-notice",
+      "title": "Culture Experience's notice on TSUTAYA's site, Dec 3, 2026",
+      "file": "images/tsutaya-notice.jpg",
+      "alt": "TSUTAYA web page dated 2026/12/3, in Japanese, headed as the second report on the possible leak of TSUTAYA DISCAS member information through unauthorized access to the company's systems.",
+      "caption": "Screenshot of Culture Experience's notice on TSUTAYA's site, Dec 3, 2026.",
+      "credit": "Culture Experience, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "e13e844a2803d7f6f115cc6a24e3245dd5656cb5c3d8d4f5cf1c101c4e1b575c",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "lead_image": "tsutaya-notice"
+}
