@@ -22,8 +22,8 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Local",
-  "size_basis": "One company. NH says data on 5,102 people leaked, 5,042 of them its own or its contractors' staff and about 60 customers. It says customers' financial systems were not breached; nobody outside the company has said so.",
-  "who_is_affected": "About 60 NH Investment & Securities customers, whose names and internal customer numbers NH says leaked; the company says it is contacting each of them. Its staff and contractor staff. Korean regulators advise checking for a leak only through the firm's official website, app or main customer number.",
+  "size_basis": "One company. NH says data on 5,042 of its own or contractors' staff and on about 2,900 customers leaked. It says the leaked details cannot be used to withdraw or trade; nobody outside the company has said so.",
+  "who_is_affected": "NH Investment & Securities customers: about 60 whose names and internal numbers leaked, and 2,859 more whose names, account numbers and account types leaked, NH says. It is telling each by text and phone. Its staff and contractor staff.",
   "known": [
     {
       "text": "NH Investment & Securities says abnormal outside access leaked data on 5,102 people: 5,042 employees and contractor staff, and about 60 customers.",
@@ -32,6 +32,10 @@
     {
       "text": "NH says the leaked items were staff names, employee numbers and departments, and customers' names and internal customer numbers.",
       "claim_id": "c002"
+    },
+    {
+      "text": "NH says on Dec 4 that names, account numbers and account types of 2,859 more customers leaked.",
+      "claim_id": "c009"
     },
     {
       "text": "NH says it blocked the access, reported it to the regulators and is contacting the customers affected.",
@@ -44,7 +48,7 @@
       "question_id": "q003"
     },
     {
-      "text": "Whether resident registration numbers, account numbers and contact details were really untouched: that rests on NH's word alone.",
+      "text": "Whether resident registration numbers and the details needed to withdraw or trade were really untouched: that rests on NH's word alone.",
       "question_id": "q002"
     },
     {
@@ -58,6 +62,12 @@
       "label": "People whose data NH says leaked",
       "detail": "5,042 staff and contractor staff, about 60 customers",
       "claim_id": "c001"
+    },
+    {
+      "value": "2,859",
+      "label": "More customers whose data NH says leaked",
+      "detail": "Names, account numbers and account types; disclosed Dec 4, 2026",
+      "claim_id": "c009"
     },
     {
       "value": "Nov 28-30",
