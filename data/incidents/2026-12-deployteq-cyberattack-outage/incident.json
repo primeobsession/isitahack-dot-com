@@ -16,12 +16,12 @@
   "answer_group": "hack-stated",
   "status": "monitoring",
   "incident_date": "2026-12-01",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Deployteq, Inspired Thinking Group, Transavia, Amsterdam Airport Schiphol, Wickes, Virgin Media, Marston's, the Van Gogh Museum, Luchtvaartnieuws, Security.nl, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Deployteq, Inspired Thinking Group, Transavia, Amsterdam Airport Schiphol, Wickes, Virgin Media, Marston's, the Van Gogh Museum, Luchtvaartnieuws, Security.nl, the Museumkaart, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Regional",
-  "size_basis": "Several organisations that send messages through Deployteq, mostly in the Netherlands, among them Transavia and Schiphol. How many businesses and customers are affected through it is not known.",
+  "size_basis": "Several organisations that send messages through Deployteq, mostly in the Netherlands, among them Transavia, Schiphol and the Museumkaart. How many businesses and customers are affected through it is not known.",
   "who_is_affected": "Customers of businesses that use Deployteq may not get confirmation emails or app messages. Transavia travellers can open boarding passes in Mijn Transavia or the app; Schiphol advises screenshotting the QR code for a booked security time slot. Beware of emails pretending to be Deployteq.",
   "known": [
     {
