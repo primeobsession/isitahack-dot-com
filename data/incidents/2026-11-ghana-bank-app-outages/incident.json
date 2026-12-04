@@ -32,8 +32,8 @@
   "incident_type": "outage",
   "answer_group": "unclear",
   "service": {
-    "state": "down",
-    "claim_id": "c011"
+    "state": "partly-back",
+    "claim_id": "c037"
   },
   "status": "monitoring",
   "incident_date": "2026-11-25",
@@ -42,8 +42,8 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "Customers of several Ghanaian banks, including GCB Bank, Fidelity Bank Ghana, Stanbic Bank Ghana and Access Bank, could not use apps or send transfers at times from Nov 25, and some services were still patchy on Dec 1, 2026. No bank has said how many customers were affected.",
-  "who_is_affected": "Customers of Fidelity (since Nov 25), GCB, Stanbic, Access Bank and First Atlantic, whose apps or instant transfers were down. Banks point customers to ATMs and branches; some may open on Dec 4 and 5. Daily limits on mobile money and bank accounts are temporarily lower from Nov 29.",
+  "size_basis": "Customers of several Ghanaian banks, including GCB Bank, Fidelity Bank Ghana, Stanbic Bank Ghana and Access Bank, could not use apps or send transfers at times from Nov 25; eight banks were still not fully back on Dec 3, 2026. No count of customers affected.",
+  "who_is_affected": "Customers of Fidelity, GCB, Stanbic, Access Bank and First Atlantic, whose apps or instant transfers were down; eight unnamed banks were still not fully back online on Dec 3, 2026. Banks point customers to ATMs and branches. Daily transaction limits are lower from Nov 29, with no end date.",
   "known": [
     {
       "text": "Fidelity Bank Ghana says instant transfers to other banks, GhQR payments and account-to-wallet transfers are unavailable. Customers say they stopped working on Nov 25.",
@@ -76,7 +76,7 @@
       "question_id": "q003"
     },
     {
-      "text": "When every bank's app and transfers will be fully working again.",
+      "text": "When every bank's app and transfers will be fully working again, and which eight banks were still not back on Dec 3, 2026.",
       "question_id": "q004"
     },
     {
@@ -106,6 +106,12 @@
       "label": "Daily transaction limits",
       "detail": "Temporarily reduced by the Bank of Ghana, Nov 29",
       "claim_id": "c016"
+    },
+    {
+      "value": "8",
+      "label": "Banks not fully back online",
+      "detail": "Per the communications minister, Dec 3, 2026; not named",
+      "claim_id": "c037"
     }
   ],
   "sections": [
