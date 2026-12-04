@@ -17,7 +17,7 @@
   "answer_group": "hack-stated",
   "service": {
     "state": "partly-back",
-    "claim_id": "c006"
+    "claim_id": "c020"
   },
   "status": "monitoring",
   "incident_date": "2026-11-29",
@@ -27,19 +27,27 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "IONOS is one of Europe's largest web hosts, and the disruption hit its cloud products in five countries. How many customers were affected, and whose data, is not established; the reach through its customers is not known.",
-  "who_is_affected": "Businesses and organisations that run cloud servers, VPS, Kubernetes clusters or VPN connections on IONOS's cloud. IONOS says it has told affected customers. Ordinary IONOS websites and email are not shown as down.",
+  "who_is_affected": "Businesses that run cloud servers, VPS, Kubernetes or VPN connections on IONOS's cloud, and some bare-metal and VPS customers. IONOS says it found access to some customers' own systems and told them directly. Ordinary IONOS websites and email are not shown as down.",
   "known": [
     {
-      "text": "IONOS says its security systems found unauthorized access to its public cloud.",
-      "claim_id": "c001"
+      "text": "IONOS says attackers got unauthorized access to access and configuration data in parts of its platform, and to some customers' own systems.",
+      "claim_id": "c016"
     },
     {
-      "text": "IONOS Cloud's VPN gateways have been down since Nov 29, 2026.",
-      "claim_id": "c003"
+      "text": "IONOS says it detected the access in the second half of November 2026.",
+      "claim_id": "c019"
+    },
+    {
+      "text": "IONOS Cloud's VPN gateways have been down since Nov 29, 2026, and were still unavailable on Dec 4.",
+      "claim_id": "c020"
     },
     {
       "text": "Its cloud servers, VPS, Cloud Panel and managed Kubernetes have been disrupted since Nov 30.",
       "claim_id": "c005"
+    },
+    {
+      "text": "IONOS says it has filed a criminal complaint and informed the data protection authorities.",
+      "claim_id": "c018"
     }
   ],
   "not_known": [
@@ -48,7 +56,7 @@
       "question_id": "q002"
     },
     {
-      "text": "When and how the attackers got in, and who they are.",
+      "text": "When the attackers first got in, how, and who they are. IONOS says it is still working out when the access began.",
       "question_id": "q004"
     },
     {
