@@ -1,0 +1,5 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-10-29T19:35:00+01:00,,"7:35 p.m. to Oct 31, 3:23 a.m.",stated,"Attackers have access to Verivox systems, according to the company's message to an affected customer",c001,Times as Verivox gives them; German time.
+t002,2026-10-30,,,stated,Verivox's security systems notice irregularities; it takes the affected systems offline,c003,
+t003,2026-12-03T11:25:09+01:00,,,stated,Finanztip reports the breach after a reader receives a notice from Verivox; Verivox confirms it on request,c009,
+t004,2026-12-04T14:27:00+01:00,,,stated,"heise online reports that Verivox confirmed the attack and that bank account numbers were among the data taken",c002,
