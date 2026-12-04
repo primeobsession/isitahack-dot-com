@@ -1,0 +1,135 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-pzh-public-health-institute-cyber-incident",
+  "title": "Polish National Institute of Public Health cyber incident, Nov-Dec 2026",
+  "also_called": [
+    "the PZH cyberattack",
+    "the NIZP PZH-PIB cybersecurity incident"
+  ],
+  "subject": {
+    "name": "PZH",
+    "kind": "health",
+    "about": "The National Institute of Public Health PZH is a Polish state research institute based in Warsaw. It does scientific research and testing on hygiene, epidemiology, bacteriology, immunology and parasitology.",
+    "about_url": "https://pl.wikipedia.org/wiki/Narodowy_Instytut_Zdrowia_Publicznego_PZH_%E2%80%93_Pa%C5%84stwowy_Instytut_Badawczy"
+  },
+  "lead_image": "pzh-chocimska",
+  "images": [
+    {
+      "id": "pzh-chocimska",
+      "title": "The National Institute of Public Health's building on Chocimska Street, Warsaw",
+      "file": "images/pzh-chocimska.jpg",
+      "alt": "A grey five-storey stone building from the 1920s on a street corner, with rows of tall white windows, dormer windows in a red-tiled roof, a young tree and parked cars in front.",
+      "caption": "The institute's historic building at ul. Chocimska 24 in Warsaw, where it has its seat, photographed in 2011.",
+      "credit": "Jolanta Dyr, CC BY-SA 3.0 PL, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mokot%C3%B3w_-_Pa%C5%84stwowy_Zak%C5%82ad_Epidemiologiczny_-_5.jpg",
+      "sha256": "68cb38c5e93d298843f379e5a85d22c03e4320d5317d8f71a9d0e75a77e106e1",
+      "width": 1920,
+      "height": 1440
+    }
+  ],
+  "incident_type": "attack",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c004"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-11-30",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the National Institute of Public Health PZH, the Polish government, any news outlet, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "The institute is Poland's national public health research body, overseen by the health ministry, and the digital affairs minister has spoken about the incident. The known effect so far is on the links between its systems and outside institutions; no service for the public is known to be down.",
+  "who_is_affected": "Institutions whose systems are linked to the institute's, whose links have been cut; the institute says it will contact them directly. The institute says its websites and its online dietary centre for patients still work. It has given no advice to the public.",
+  "known": [
+    {
+      "text": "The institute says it detected a cybersecurity incident affecting its IT infrastructure on Nov 30, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It has reported a possible crime to Poland's Central Cybercrime Bureau and notified the data protection office.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "It has cut its systems' links to outside institutions, so access to its systems is limited.",
+      "claim_id": "c004"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What kind of incident it was, and whether any data was accessed or taken.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Who was behind it.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Which outside institutions and systems lost their links, and when the links will be restored.",
+      "question_id": "q005"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Nov 30",
+      "label": "Incident detected",
+      "detail": "2026, the institute says",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Dec 4",
+      "label": "Institute's notice published",
+      "detail": "2026",
+      "claim_id": "c004"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was the institute hacked? What has been said",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is down, and what still works?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was any data taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who was behind it?",
+      "group": "who",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has been done about it?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "About the institute",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the incident"
+    }
+  ]
+}

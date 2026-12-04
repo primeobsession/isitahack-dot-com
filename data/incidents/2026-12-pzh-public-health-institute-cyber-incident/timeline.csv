@@ -1,0 +1,4 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-11-30,,,stated,"The institute detects a cybersecurity incident affecting its IT infrastructure and starts securing its systems",c001,
+t002,2026-12-04T07:53:36+01:00,,,stated,"The institute publishes a notice on the incident: it has disconnected its links to outside institutions' systems and reported the incident to the cybercrime police and the data protection office",c004,Time from the notice page's publication data; Polish time.
+t003,2026-12-04,,Morning,approximate,"Poland's digital affairs minister says there is no threat to the continuity of key services, including patient care",c009,"Posted on X, as reported by The Record and Polish outlets."
