@@ -27,11 +27,15 @@
   "verdict_approved_at": null,
   "size": "Regional",
   "size_basis": "One hosting company, but its customers include several city administrations in Mecklenburg-Vorpommern, the regional energy supplier Wemag and a state development bank. How many people's data was reached is not known.",
-  "who_is_affected": "People using the websites of Schwerin, Greifswald, Waren and other local bodies, and Wemag and Wemacom customers, whose online portals were still offline on Nov 30. Power, grid, internet and phone services work. Wemag customers who reused their portal password elsewhere should change it.",
+  "who_is_affected": "People using the websites of Schwerin, Greifswald, Waren and other local bodies, and Wemag and Wemacom customers, whose online portals were still offline on Dec 4, 2026. Power, grid, internet and phone services work. Wemag customers who reused their portal password elsewhere should change it.",
   "known": [
     {
       "text": "Planet IC says someone got unauthorised access to servers in its data centre on the evening of Nov 21.",
       "claim_id": "c001"
+    },
+    {
+      "text": "On Dec 2 it said its forensic analysis had found unauthorised access to systems of individual customers, which it is informing.",
+      "claim_id": "c029"
     },
     {
       "text": "It took servers offline, and the websites it hosts went down with them, among them several city websites.",
@@ -48,7 +52,7 @@
   ],
   "not_known": [
     {
-      "text": "Whether data was taken, and whose. Planet IC said on Nov 27 its analysis had so far found no sign personal data got out, and Rostock prosecutors say they have no finding yet; neither is a finding.",
+      "text": "Whether data was taken, and whose. Planet IC said on Dec 2 its analysis had so far found no sign personal data got out, and Rostock prosecutors say they have no finding yet; neither is a finding.",
       "question_id": "q002"
     },
     {
@@ -56,7 +60,7 @@
       "question_id": "q005"
     },
     {
-      "text": "When the websites and portals will be fully back.",
+      "text": "When the websites and portals will be fully back. Planet IC is preparing a new system environment for a restart but has given no date.",
       "question_id": "q006"
     }
   ],
