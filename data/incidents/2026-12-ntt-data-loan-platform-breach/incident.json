@@ -26,7 +26,7 @@
   "verdict_approved_at": null,
   "size": "Regional",
   "size_basis": "A platform that several Japanese banks use for online personal loan applications. One bank's applicants are affected: 10,638 people's details leaked. The platform is paused at every bank that uses it.",
-  "who_is_affected": "People who applied online for a Bank of Kyoto consumer loan from June 1, 2026 and used the site's message box; the bank is emailing them. Online loan applications at the bank, and at other banks on the platform, are paused. Beware calls or emails pretending to be from either company.",
+  "who_is_affected": "People who applied online for a Bank of Kyoto consumer loan from June 1, 2026 and used the site's message box; the bank is emailing them. Loan applications through the platform are paused at eight financial institutions. Beware calls or emails pretending to be from either company.",
   "known": [
     {
       "text": "NTT Data and the Bank of Kyoto say an outside party got unauthorised access to the loan application site NTT Data runs for the bank.",
@@ -55,7 +55,7 @@
       "question_id": "q004"
     },
     {
-      "text": "Which other financial institutions had their service paused; NTT Data has not named them."
+      "text": "Which eight financial institutions have stopped taking loan applications: NTT Data gave the number on Dec 4, 2026 but not the names."
     }
   ],
   "figures": [
