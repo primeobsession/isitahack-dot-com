@@ -1,0 +1,4 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-11-24,,,stated,The ABA takes its website offline,c002,Date from the ABA's statement to BleepingComputer.
+t002,2026-12-02,,,stated,"The ABA's notice is updated to say the site is unavailable because of a high volume of AI-powered malicious activity",c001,BleepingComputer gives the FAQ's date as Dec 2; LawSites says the notice was posted the day before its Dec 3 report.
+t003,2026-12-03,,,stated,"BleepingComputer and LawSites report the site still down, with no date for its return",c003,
