@@ -1,0 +1,128 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-dan-murphys-my-dans-data-breach",
+  "title": "Dan Murphy's My Dan's member data breach, Dec 2026",
+  "also_called": [
+    "the Dan Murphy's data breach",
+    "the My Dan's breach"
+  ],
+  "subject": {
+    "name": "Dan Murphy's",
+    "kind": "other",
+    "about": "Dan Murphy's is an Australian chain of liquor stores owned by Endeavour Group, which says it runs Australia's largest retail drinks network under the Dan Murphy's and BWS brands. Shoppers can join its My Dan's membership program, which Endeavour says has over 5.6 million active members.",
+    "about_url": "https://www.endeavourgroup.com.au/about"
+  },
+  "lead_image": "dan-murphys-alexandria",
+  "images": [
+    {
+      "id": "dan-murphys-alexandria",
+      "title": "The Dan Murphy's store in Alexandria, Sydney",
+      "file": "images/dan-murphys-alexandria.jpg",
+      "alt": "The front of a Dan Murphy's liquor store with a dark green facade, the store's name in large white letters and a sign reading Lowest Liquor Price Guarantee, behind an empty car park under a cloudy sky.",
+      "caption": "The Dan Murphy's store in Alexandria, Sydney, April 2026. Shown to illustrate Dan Murphy's; the breach concerns its online membership platform, not this store.",
+      "credit": "Nick-D, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dan_Murphy%27s_Alexandria_April_2026.jpg",
+      "sha256": "1c76f9940d4e313080851ced852bf8ace44543208b6e1c253d800b27b62006da",
+      "width": 1920,
+      "height": 1440
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-02",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Dan Murphy's, Endeavour Group, ABC News, Cyber Daily, Inside FMCG, Inside Retail, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Dan Murphy's is one of Australia's best-known retailers, and its My Dan's program has over 5.6 million active members. The company says fewer than 0.5% of them may have had personal information accessed, and has not given a number of people.",
+  "who_is_affected": "Some members of Dan Murphy's My Dan's program: fewer than 0.5% of them, the company says. It says it has contacted affected members directly, and that payment details and passwords were not compromised; nobody outside the company has checked that.",
+  "known": [
+    {
+      "text": "Dan Murphy's says it found unauthorised access to some of its customers' data on Dec 2, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says fewer than 0.5% of My Dan's members may have had personal information accessed, and that it has contacted them directly.",
+      "claim_id": "c003"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How the access happened, which system was involved and who was behind it.",
+      "question_id": "q003"
+    },
+    {
+      "text": "How many people are affected in number. Dan Murphy's has given only a share of its members.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Whether payment details and passwords were really untouched, as Dan Murphy's says. Nobody outside the company has said so."
+    },
+    {
+      "text": "Whether the privacy regulator will say anything about the breach."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Under 0.5%",
+      "label": "My Dan's members who may be affected",
+      "detail": "Dan Murphy's own estimate; no number given",
+      "claim_id": "c003"
+    },
+    {
+      "value": "5.6 million",
+      "label": "Active My Dan's members",
+      "detail": "Endeavour Group's figure",
+      "claim_id": "c010"
+    },
+    {
+      "value": "Dec 2, 2026",
+      "label": "Day Dan Murphy's found the access",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What has Dan Murphy's said?",
+      "group": "statement",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How many people are affected?",
+      "group": "scale",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What information was accessed?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How did it happen?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who has been told?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Dan Murphy's breach"
+    }
+  ]
+}
