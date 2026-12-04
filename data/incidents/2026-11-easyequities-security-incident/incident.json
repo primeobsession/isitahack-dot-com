@@ -27,7 +27,7 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "EasyEquities is one of South Africa's most used investment platforms, with 3.2 million registered client accounts by its own count; every client account was locked from Nov 26 until its Dec 2 restoration. It now estimates about 0.015% of them, roughly 480, were potentially affected.",
-  "who_is_affected": "Every EasyEquities and EasyCrypto client was locked out from Nov 26. The company says clients can log in and trade again since Dec 2, though some services return in stages and withdrawals await payment checks. It estimates about 0.015% of accounts were potentially affected.",
+  "who_is_affected": "Every EasyEquities and EasyCrypto client was locked out from Nov 26. The company says clients can log in and trade again since Dec 2, with some services returning in stages; withdrawals resumed on Dec 3. It estimates about 0.015% of accounts were potentially affected.",
   "known": [
     {
       "text": "EasyEquities says it found unauthorised access to its cloud environment on Nov 25 and is investigating with independent specialists.",
@@ -42,7 +42,7 @@
       "claim_id": "c002"
     },
     {
-      "text": "Online trading is available again; withdrawals reopen only once payment providers pass a test.",
+      "text": "Online trading is available again, and from Dec 3 withdrawals are being processed again.",
       "claim_id": "c007"
     },
     {
@@ -52,7 +52,7 @@
   ],
   "not_known": [
     {
-      "text": "How the intruder got in, when it began, and who it was.",
+      "text": "Which access point was exposed and how, when the intrusion began, and who it was. The company says only that an internet-facing access point was exposed.",
       "question_id": "q001"
     },
     {
