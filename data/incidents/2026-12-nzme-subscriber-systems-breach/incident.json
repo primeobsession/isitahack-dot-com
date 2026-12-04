@@ -26,7 +26,7 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "NZME is one of New Zealand's biggest media companies and owns the New Zealand Herald, read across the country. It says the access touched a limited number of subscriber systems and has not said how many people are affected.",
-  "who_is_affected": "New Zealand Herald subscribers and people who use its online comments, which are switched off for now. NZME has not said whose information, if anyone's, was reached. Subscribers with concerns have been told to contact the Herald's subscriptions team.",
+  "who_is_affected": "New Zealand Herald subscribers and people who use its online comments, which are switched off for now. NZME says, the Herald reports, that a limited number of email addresses and usernames were accessed. Subscribers with concerns have been told to contact the Herald's subscriptions team.",
   "known": [
     {
       "text": "NZME says it is investigating unauthorised access to a limited number of subscriber systems, including its online commenting feature.",
@@ -39,7 +39,8 @@
   ],
   "not_known": [
     {
-      "text": "Whether any personal information was taken, and how many subscribers are affected."
+      "text": "How many subscribers are affected, and whether any information was copied out.",
+      "question_id": "q002"
     },
     {
       "text": "When the access began, how it happened and who was behind it."
