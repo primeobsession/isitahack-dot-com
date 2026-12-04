@@ -1,0 +1,143 @@
+{
+  "format_version": 1,
+  "slug": "2026-11-allied-media-cyberattack",
+  "title": "Allied Media cyberattack and Otago Daily Times subscriber data breach, Nov 2026",
+  "also_called": [
+    "the Otago Daily Times hack",
+    "the ODT cyber attack",
+    "the Allied Press cyber attack"
+  ],
+  "subject": {
+    "name": "Allied Media",
+    "kind": "other",
+    "about": "Allied Media is a locally owned New Zealand media company based in Dunedin. It publishes the Otago Daily Times, the country's oldest daily newspaper, along with more than 20 community newspapers and several magazines across the South Island.",
+    "about_url": "https://www.odt.co.nz/about-us"
+  },
+  "incident_type": "attack",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-11-24",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Allied Media, the Otago Daily Times, 1News, Cyber Daily, RNZ, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "Allied Media's newspapers and magazines are read across New Zealand's South Island, and the accessed records cover current and former subscribers, advertisers and retailers going back several years. It has not said how many people.",
+  "who_is_affected": "Current and former subscribers to the Otago Daily Times, ODT.co.nz, Kiwi Gardener, Rugby News and Classic Driver, and advertisers and retailers. Allied Media is emailing them. Direct-debit payers should check bank statements; be wary of messages asking for payment or bank details.",
+  "known": [
+    {
+      "text": "Allied Media says a cyber attack on Nov 24, 2026 disrupted several of its production systems.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "On Dec 3 it said files with subscriber, advertiser and retailer records were accessed, including an older backup of its subscriber system.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "It says the records include names, addresses, emails, phone numbers, account and payment details, and bank account numbers of direct-debit subscribers.",
+      "claim_id": "c004"
+    },
+    {
+      "text": "It has notified the Office of the Privacy Commissioner and is working with outside cyber security specialists.",
+      "claim_id": "c007"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many people's records were accessed."
+    },
+    {
+      "text": "Who did it. The Play ransomware group claims it, according to Cyber Daily; nobody has confirmed that."
+    },
+    {
+      "text": "How the attackers got in, and whether all of Allied Media's production systems are back to normal."
+    },
+    {
+      "text": "Whether it is linked to the RNZ breach reported the next day."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Nov 24",
+      "label": "Attack on production systems (2026)",
+      "detail": "Per Allied Media",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Dec 3",
+      "label": "Data access disclosed",
+      "detail": "Subscriber, advertiser and retailer records",
+      "claim_id": "c002"
+    },
+    {
+      "value": "Not disclosed",
+      "label": "People affected",
+      "detail": "Allied Media has not given a number",
+      "claim_id": "c006"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Allied Media hacked? What it has said",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What happened to the newspapers?",
+      "group": "what-happened"
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Allied Media attack"
+    },
+    {
+      "type": "claims",
+      "title": "Who was affected?",
+      "group": "impact"
+    },
+    {
+      "type": "claims",
+      "title": "Who was behind it?",
+      "group": "attacker"
+    },
+    {
+      "type": "claims",
+      "title": "What has Allied Media done?",
+      "group": "response"
+    },
+    {
+      "type": "claims",
+      "title": "What should readers do?",
+      "group": "advice"
+    }
+  ],
+  "images": [
+    {
+      "id": "allied-press-building",
+      "title": "The Allied Press building, Dunedin",
+      "file": "images/allied-press-building.jpg",
+      "alt": "A large red-brick and cream corner building with a domed turret, flags on the roof and an Otago Daily Times sign over the entrance, on Lower Stuart Street in Dunedin.",
+      "caption": "The Allied Press building on Lower Stuart Street, Dunedin, home of the Otago Daily Times, in 2015.",
+      "credit": "Bernard Spragg, CC0, via Wikimedia Commons",
+      "rights": "public-domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Allied_Press_building._Dunedin._(15905502623).jpg",
+      "sha256": "d89f7b3f714a39623d6ec363dd050095a77e000e6e17201f25d3e0df2f0952e2",
+      "width": 1920,
+      "height": 1351
+    }
+  ],
+  "lead_image": "allied-press-building"
+}
