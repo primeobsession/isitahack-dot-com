@@ -1,0 +1,131 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-woolworths-customer-database-breach",
+  "title": "Woolworths customer database breach and Everyday Rewards restrictions, Dec 2026",
+  "also_called": [
+    "the Woolworths data breach",
+    "the Everyday Rewards breach",
+    "the Woolies hack"
+  ],
+  "subject": {
+    "name": "Woolworths",
+    "kind": "other",
+    "about": "Woolworths Group is an Australian retail company based in Bella Vista, Sydney. It runs the Woolworths supermarket chain and Big W department stores, and owns Everyday Rewards, the loyalty program shoppers use to collect points.",
+    "about_url": "https://en.wikipedia.org/wiki/Woolworths_Group"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c005"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-04",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Woolworths Group, Everyday Rewards, Endeavour Group, Dan Murphy's, ABC News, AAP, Yahoo Finance, Insurance Business, Wikipedia, Hacker News, Wikimedia Commons, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Woolworths is Australia's largest supermarket group, and the database that was accessed holds about 14 million Australian member and customer records. Woolworths has not yet said how many of those people were affected.",
+  "who_is_affected": "Everyday Rewards members and Woolworths customers in Australia. The rewards app and website are restricted, but shopping and card scanning work. Woolworths is notifying customers and warns of scam emails, texts and calls in its name and says it never asks for passwords.",
+  "known": [
+    {
+      "text": "Woolworths says cyber criminals got unauthorised access to its customer database.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The database holds about 14 million Australian member and customer records, according to Woolworths.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Woolworths says the data accessed included names, dates of birth, addresses, emails, phone numbers and Everyday Rewards card numbers.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "The Everyday Rewards app and website were restricted on Dec 4, 2026; shopping and card scanning carry on.",
+      "claim_id": "c005"
+    },
+    {
+      "text": "Woolworths has notified the Australian Cyber Security Centre and the privacy regulator.",
+      "claim_id": "c010"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many of the roughly 14 million people in the database were affected."
+    },
+    {
+      "text": "How the attackers got in, when it started, and who they are."
+    },
+    {
+      "text": "Whether anyone outside Woolworths has checked its statement that card details, bank details and passwords were not affected."
+    },
+    {
+      "text": "When the Everyday Rewards app and website will be back."
+    }
+  ],
+  "figures": [
+    {
+      "value": "14 million",
+      "label": "Records in the database (approx.)",
+      "detail": "How many were affected is still being assessed",
+      "claim_id": "c002"
+    },
+    {
+      "value": "Restricted",
+      "label": "Everyday Rewards app and site, Dec 4",
+      "detail": "Shopping and card scanning carry on",
+      "claim_id": "c005"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Woolworths hacked? What Woolworths has said",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What happened, and what still works?",
+      "group": "what-happened",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was accessed?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Woolworths breach"
+    },
+    {
+      "type": "claims",
+      "title": "Is it connected to anything else?",
+      "group": "related"
+    }
+  ],
+  "images": [
+    {
+      "id": "woolworths-booragoon",
+      "title": "Woolworths supermarket, Booragoon, Western Australia",
+      "file": "images/woolworths-booragoon.jpg",
+      "alt": "The entrance of a Woolworths supermarket inside a shopping centre, with a large red Woolworths sign over the doorway, checkouts and shelves inside and a few shoppers in the distance.",
+      "caption": "A Woolworths supermarket in Booragoon, Western Australia, in February 2026. The breach is of a customer database; nothing says this store was involved.",
+      "credit": "Bahnfrend, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Woolworths_Booragoon,_2026_(01).jpg",
+      "sha256": "40f35a748b417f4b8249443b3125d8fe40663c2541142dfc43f2d980abe0a1fd",
+      "width": 1920,
+      "height": 1056
+    }
+  ],
+  "lead_image": "woolworths-booragoon"
+}
