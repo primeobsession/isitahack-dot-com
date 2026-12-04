@@ -1,3 +1,4 @@
 event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
 t001,2026-12-02,,Overnight,stated,"LifeStance patients receive emails from a group calling itself Redwire claiming to have their data, with a link to it",c006,
 t002,2026-12-02,,,stated,"LifeStance tells patients that a third party gained unauthorized access to certain LifeStance data, apparently through a marketing vendor",c001,
+t003,2026-12-03T09:32:00-05:00,,9:32 AM ET,stated,LifeStance issues a press release saying one of its vendors had a cybersecurity incident; that evening it updates its patient notice,c001,The notice says it was last updated at 9:24 PM ET.
