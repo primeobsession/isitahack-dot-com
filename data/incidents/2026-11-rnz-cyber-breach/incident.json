@@ -17,13 +17,13 @@
   "answer_group": "hack-stated",
   "status": "monitoring",
   "incident_date": "2026-11-25",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by RNZ, Allied Media, any news outlet, company, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by RNZ, Allied Media, Cyber Daily, any news outlet, company, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "RNZ is New Zealand's national public broadcaster. What is known is that its staff lost access to wi-fi, editorial systems and the VPN on Nov 25, and that on Nov 26 RNZ said remediation work was still going on; RNZ has not said publicly whether listeners' data was affected.",
-  "who_is_affected": "RNZ staff, who lost access to internal systems on Nov 25. RNZ has not said that listeners or other outside people are affected or need to do anything. Separately, an attack on Allied Media disrupted the Otago Daily Times and two smaller papers.",
+  "who_is_affected": "RNZ staff, who lost access to internal systems on Nov 25. RNZ has not said that listeners or others are affected or need to act. Separately, Allied Media's Nov 24 attack disrupted the Otago Daily Times; on Dec 3, 2026 Allied said its subscriber and other customer records were accessed.",
   "known": [
     {
       "text": "On Nov 25 RNZ said it was investigating what it understood at that stage to be a cyber breach, after unusual activity in one of its systems.",
@@ -40,6 +40,10 @@
     {
       "text": "Newspaper publisher Allied Media was hit by an attack the day before, disrupting the Otago Daily Times and two smaller papers.",
       "claim_id": "c008"
+    },
+    {
+      "text": "On Dec 3, 2026 Allied Media said subscriber, advertiser and retailer records were accessed in its attack. Nothing published links that attack to RNZ's breach.",
+      "claim_id": "c012"
     }
   ],
   "not_known": [
