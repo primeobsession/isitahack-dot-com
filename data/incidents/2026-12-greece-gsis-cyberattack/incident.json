@@ -1,0 +1,144 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-greece-gsis-cyberattack",
+  "title": "Greek government IT secretariat (GSIS) cyberattack, Dec 2026",
+  "also_called": [
+    "the GSIS cyberattack",
+    "the Pothen Esches outage",
+    "the Greek gov.gr cyberattack"
+  ],
+  "subject": {
+    "name": "GSIS",
+    "kind": "government",
+    "about": "The General Secretariat for Information Systems and Digital Governance is part of Greece's Ministry of Digital Governance; until 2019 it belonged to the finance ministry. It hosts the information systems of the digital governance and finance ministries, the tax authority (AADE) and most other public services.",
+    "about_url": "https://el.wikipedia.org/wiki/%CE%93%CE%B5%CE%BD%CE%B9%CE%BA%CE%AE_%CE%93%CF%81%CE%B1%CE%BC%CE%BC%CE%B1%CF%84%CE%B5%CE%AF%CE%B1_%CE%A0%CE%BB%CE%B7%CF%81%CE%BF%CF%86%CE%BF%CF%81%CE%B9%CE%B1%CE%BA%CF%8E%CE%BD_%CE%A3%CF%85%CF%83%CF%84%CE%B7%CE%BC%CE%AC%CF%84%CF%89%CE%BD_%CE%BA%CE%B1%CE%B9_%CE%A8%CE%B7%CF%86%CE%B9%CE%B1%CE%BA%CE%AE%CF%82_%CE%94%CE%B9%CE%B1%CE%BA%CF%85%CE%B2%CE%AD%CF%81%CE%BD%CE%B7%CF%83%CE%B7%CF%82"
+  },
+  "lead_image": "greek-parliament",
+  "images": [
+    {
+      "id": "greek-parliament",
+      "title": "The Greek Parliament building, Syntagma Square, Athens",
+      "file": "images/greek-parliament.jpg",
+      "alt": "A long pale neoclassical building with a Greek flag on its roof, seen across a wide street and a square with a few people.",
+      "caption": "The Greek Parliament building on Syntagma Square in Athens, in 2009. Shown for the Greek government; the Parliament is not involved in this incident.",
+      "credit": "Юкатан, CC BY-SA 3.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Vouli_building.jpg",
+      "sha256": "3d24fe7626c47ae6b02145f6c28b87894edf17ce91b48de255464fd40d6dbe46",
+      "width": 1920,
+      "height": 1440
+    }
+  ],
+  "incident_type": "attack",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c007"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-04",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Government of Greece, the Ministry of Digital Governance, the General Secretariat for Information Systems and Digital Governance, the National Cybersecurity Authority, the National Intelligence Service, any news outlet, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "The government confirms an attack on systems run by the secretariat that hosts most of Greece's public digital services. Which systems were hit is not known; the only service reported down is the asset-declaration platform, and whether that is linked is unclear.",
+  "who_is_affected": "Not yet clear. People filing asset declarations could not reach the online platform on Dec 4, 2026. The government has not said whether citizens' data or any other public service was affected.",
+  "known": [
+    {
+      "text": "Greece's Ministry of Digital Governance says its General Secretariat for Information Systems detected a cyberattack on systems it runs.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It is investigating the nature and extent of the incident with the National Cybersecurity Authority.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "The online asset-declaration platform could not be reached on Dec 4, 2026.",
+      "claim_id": "c007"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Which systems were hit, and whether any data was taken. Officials say they have seen no sign of a sensitive data leak so far.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Whether the asset-declaration outage was caused by the attack.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Who was behind it. Reports of North Korean hackers rest on unnamed sources.",
+      "question_id": "q004"
+    },
+    {
+      "text": "How the attackers got in.",
+      "question_id": "q006"
+    },
+    {
+      "text": "Whether it is linked to the attacks reported on the foreign and justice ministries in late November 2026.",
+      "question_id": "q007"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 4",
+      "label": "Ministry confirms the attack",
+      "detail": "2026",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was the GSIS hit by a cyberattack? What the government has said",
+      "group": "attack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is anything down?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was any data taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How big is it?",
+      "group": "scale",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who was behind it?",
+      "group": "who",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How did the attackers get in?",
+      "group": "how",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it linked to the attacks on other ministries?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the GSIS cyberattack"
+    }
+  ]
+}
