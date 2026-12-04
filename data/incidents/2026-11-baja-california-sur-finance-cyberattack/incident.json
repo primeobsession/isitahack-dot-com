@@ -32,7 +32,7 @@
   "answer_group": "hack-stated",
   "service": {
     "state": "partly-back",
-    "claim_id": "c004"
+    "claim_id": "c013"
   },
   "status": "monitoring",
   "incident_date": "2026-11-23",
@@ -42,14 +42,14 @@
   "verdict_approved_at": null,
   "size": "Regional",
   "size_basis": "The department collects state taxes and fees across all of Baja California Sur, a Mexican state of about 800,000 people, and pays the state government's bills and payroll. Every tax office in the state and its online services were shut. Whether any data was taken is not known.",
-  "who_is_affected": "People and businesses in Baja California Sur who need to pay state taxes or fees, such as for driving licences and vehicle paperwork, and state government workers whose pay was delayed. The department says the restart will be announced through the state government's official channels.",
+  "who_is_affected": "People and businesses in Baja California Sur who need to pay state taxes or fees, such as for driving licences and vehicle paperwork, and state government workers whose pay was delayed. Five service centres began reopening on Dec 2, 2026; no date for the rest.",
   "known": [
     {
       "text": "The state finance department says attempts at unauthorised access and cyberattacks made it take its systems offline.",
       "claim_id": "c001"
     },
     {
-      "text": "From Nov 27, 2026, every tax office in the state and all online procedures were suspended, with no date to reopen.",
+      "text": "From Nov 27, 2026, every tax office in the state and all online procedures were suspended.",
       "claim_id": "c003"
     },
     {
@@ -71,7 +71,7 @@
       "question_id": "q004"
     },
     {
-      "text": "When the tax offices and online procedures will reopen.",
+      "text": "When the remaining tax offices and online procedures will be fully back; the department has given no date.",
       "question_id": "q003"
     }
   ],
@@ -85,7 +85,7 @@
     {
       "value": "All",
       "label": "Tax offices in the state closed",
-      "detail": "With all online procedures, from Nov 27, 2026",
+      "detail": "From Nov 27, 2026; five service centres began reopening on Dec 2",
       "claim_id": "c003"
     }
   ],
