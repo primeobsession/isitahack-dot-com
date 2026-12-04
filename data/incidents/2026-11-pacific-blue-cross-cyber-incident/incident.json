@@ -16,8 +16,8 @@
   "incident_type": "outage",
   "answer_group": "unclear",
   "service": {
-    "state": "down",
-    "claim_id": "c002"
+    "state": "partly-back",
+    "claim_id": "c014"
   },
   "status": "monitoring",
   "incident_date": "2026-11-25",
@@ -27,7 +27,7 @@
   "verdict_approved_at": null,
   "size": "Regional",
   "size_basis": "A health benefits provider serving about 1.7 million people in British Columbia and Yukon. How many members are directly affected, and whether any data was reached, has not been said.",
-  "who_is_affected": "Pacific Blue Cross members in British Columbia and Yukon, and the health-care providers who bill it: its website and direct billing are down, and some members have paid for prescriptions themselves. Keep claims and receipts until services are back.",
+  "who_is_affected": "Pacific Blue Cross members in British Columbia and Yukon, and the health-care providers who bill it. Dentists and pharmacies can bill it directly again since Dec 2 and 3, 2026; other providers cannot yet. Members should keep claims and receipts until services are back.",
   "known": [
     {
       "text": "Pacific Blue Cross says a cyber incident has affected some of its systems.",
@@ -36,6 +36,10 @@
     {
       "text": "Members' coverage has not changed; claims and receipts are to be held until services resume.",
       "claim_id": "c009"
+    },
+    {
+      "text": "Direct billing resumed for dental offices on Dec 2, 2026, and for pharmacies on Dec 3, it says.",
+      "claim_id": "c014"
     }
   ],
   "not_known": [
@@ -48,7 +52,7 @@
       "question_id": "q002"
     },
     {
-      "text": "When services will be back.",
+      "text": "When the rest of its services, including its website and direct billing for other providers, will be back.",
       "question_id": "q003"
     }
   ],
