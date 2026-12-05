@@ -1,0 +1,161 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-hokkoku-bank-reservation-system-breach",
+  "title": "Hokkoku Bank branch reservation system breach, Dec 2026",
+  "also_called": [
+    "the Hokkoku Bank data leak",
+    "the Hokkoku Bank customer data leak"
+  ],
+  "subject": {
+    "name": "Hokkoku Bank",
+    "kind": "finance",
+    "about": "Hokkoku Bank is a regional bank with its head office in Kanazawa, Ishikawa Prefecture, Japan. It says it has 104 branches and 11 Money Plaza advice centres.",
+    "about_url": "https://www.hokkokubank.co.jp/company/about/outline/"
+  },
+  "lead_image": "hokkoku-bank-head-office",
+  "images": [
+    {
+      "id": "hokkoku-bank-head-office",
+      "title": "Hokkoku Bank's former head office building in Kanazawa, 2009",
+      "file": "images/hokkoku-bank-head-office.jpg",
+      "alt": "A pale stone office building of five storeys with tall vertical columns on a street corner, with the bank's name in gold characters on its corner and cars at a crossing in front.",
+      "caption": "Hokkoku Bank's head office building in Kanazawa as photographed in 2009; the bank's head office has since moved to a new address in the city. The leak involves its online branch-booking system.",
+      "credit": "Hirorinmasa, CC BY-SA 3.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hokkoku_Bank_Honten.jpg",
+      "sha256": "7468c344d3d959f5f669294b298074d472e0599d3ff89cf8947e8bd2a39a9983",
+      "width": 1920,
+      "height": 1443
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c007"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-01",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Hokkoku Bank, Hokkoku General Lease, PLAID, any news outlet, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Local",
+  "size_basis": "One regional bank: it says the details of 10,368 customers who booked branch visits online leaked. The bank says the data alone cannot be used to move money, and only the online booking system is stopped.",
+  "who_is_affected": "Hokkoku Bank customers who booked a branch or Money Plaza visit online for a date from Oct 21, 2026 to Feb 28, 2027. The bank is emailing those who gave an address, and warns of fake calls, texts and emails that pretend to be from it.",
+  "known": [
+    {
+      "text": "Hokkoku Bank says an outsider got into the website system customers use to book branch visits, and customer data leaked.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The access happened between the night of Dec 1 and the morning of Dec 2, 2026; the bank stopped the system at 2:50 p.m. on Dec 2.",
+      "claim_id": "c004"
+    },
+    {
+      "text": "The details of 10,368 customers with visits booked from Oct 21, 2026 to Feb 28, 2027 leaked, the bank says.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "The data includes names, addresses, phone numbers, email addresses, booking details and, where entered, account numbers.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "The online booking system is stopped until security work is done; visits can be booked by phone.",
+      "claim_id": "c007"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How the intruder got in. The bank is investigating.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Who was behind it. No group's claim has been reported.",
+      "question_id": "q006"
+    },
+    {
+      "text": "When online booking will restart."
+    },
+    {
+      "text": "Whether any of the data has been misused. The bank says no harm had been found as of Dec 3, 2026."
+    },
+    {
+      "text": "Whether the leaks announced by other companies in the same group share a cause.",
+      "question_id": "q007"
+    }
+  ],
+  "figures": [
+    {
+      "value": "10,368",
+      "label": "Customers whose details leaked",
+      "detail": "Visits booked for Oct 21, 2026 to Feb 28, 2027, the bank says",
+      "claim_id": "c002"
+    },
+    {
+      "value": "Dec 2",
+      "label": "Booking system stopped",
+      "detail": "2:50 p.m. Japan time, 2026",
+      "claim_id": "c004"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Hokkoku Bank hacked? What it has said",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was leaked?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How many customers are affected?",
+      "group": "scale",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Can I still book a visit online?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How did the intruder get in?",
+      "group": "how",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who was behind it?",
+      "group": "who",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has the bank done, and what does it advise?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it linked to the other leaks in the group?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Hokkoku Bank data leak"
+    }
+  ]
+}
