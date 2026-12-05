@@ -1,0 +1,139 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-moncucco-santa-chiara-clinics-ransomware",
+  "title": "Ransomware attack on the Moncucco and Santa Chiara clinics, Ticino, Dec 2026",
+  "also_called": [
+    "the Clinica Moncucco cyberattack",
+    "the Santa Chiara clinic hack"
+  ],
+  "subject": {
+    "name": "Gruppo Moncucco",
+    "kind": "health",
+    "about": "Gruppo Ospedaliero Moncucco runs two private hospitals in the Swiss canton of Ticino: the Clinica Moncucco in Lugano and the Clinica Santa Chiara in Locarno. Owned by two foundations, it has about 280 beds and about 1,000 staff, and offers emergency care, surgery, internal medicine, oncology and other specialties.",
+    "about_url": "https://www.moncucco.ch/gruppo-ospedaliero-moncucco.php"
+  },
+  "lead_image": "moncucco-notice",
+  "images": [
+    {
+      "id": "moncucco-notice",
+      "title": "Gruppo Ospedaliero Moncucco's notice about the cyberattack",
+      "file": "images/moncucco-notice.jpg",
+      "alt": "The top of a hospital group's web page: the name Gruppo Ospedaliero Moncucco, a dark blue banner with the page title 'Attacco informatico alle cliniche Moncucco e Santa Chiara', a photograph of a clinic building and the first paragraph of the notice in Italian.",
+      "caption": "Screenshot of Gruppo Ospedaliero Moncucco's notice, Dec 3, 2026. Phone numbers in the page header are covered.",
+      "credit": "Gruppo Ospedaliero Moncucco, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "be102007c9b53e20d139bf825a6ad574aaeb21bb9a45b66421e05434c7a666d6",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "incident_type": "attack",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-03",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Gruppo Ospedaliero Moncucco, the Clinica Moncucco, the Clinica Santa Chiara, the Swiss Federal Office for Cybersecurity, laRegione, RSI, Ticinonline, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "Two hospitals in two Ticino cities, Lugano and Locarno, which together see about 45,000 patient cases a year. The group has not said whether any patient data was taken or how many people could be affected.",
+  "who_is_affected": "People who have been patients at the Clinica Moncucco in Lugano or the Clinica Santa Chiara in Locarno. The group asks them to be wary of unexpected emails, calls and messages, and says it will contact people individually if their data turns out to have been exposed.",
+  "known": [
+    {
+      "text": "Gruppo Ospedaliero Moncucco says both its clinics were hit by a ransomware attack by an international group of hackers in the days before Dec 3, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says the attack presumably aimed to lock the clinics' computer systems and then demand a ransom.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "It is working with the police, cybersecurity specialists and the supervisory authorities.",
+      "claim_id": "c005"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether any patient data was taken.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Who carried out the attack.",
+      "question_id": "q003"
+    },
+    {
+      "text": "When exactly the attack happened, and whether a ransom was demanded or paid."
+    },
+    {
+      "text": "Whether anyone outside the group has checked its statement that the clinics kept working."
+    }
+  ],
+  "figures": [
+    {
+      "value": "2",
+      "label": "Clinics hit",
+      "detail": "Moncucco in Lugano and Santa Chiara in Locarno",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Dec 3",
+      "label": "Attack announced",
+      "detail": "2026, by Gruppo Ospedaliero Moncucco",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Were the clinics hacked? What the group has said",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was patient data taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Did the clinics keep working?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who is behind it?",
+      "group": "who",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "When did it happen?",
+      "group": "when",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has the group done, and what does it advise patients?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Has this happened before?",
+      "group": "background",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the attack on the Moncucco and Santa Chiara clinics"
+    }
+  ]
+}
