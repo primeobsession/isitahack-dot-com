@@ -1,0 +1,142 @@
+{
+  "format_version": 1,
+  "slug": "2026-11-mizuno-biz-manager-breach",
+  "title": "Mizuno sports facility system (BIZ MANAGER) data breach, Nov 2026",
+  "also_called": [
+    "the BIZ MANAGER data leak"
+  ],
+  "subject": {
+    "name": "Mizuno",
+    "kind": "other",
+    "about": "Mizuno is a Japanese sports company. Since 2006 it has also run public sports facilities for local governments across Japan, and it says it managed 169 locations as of March 2026.",
+    "about_url": "https://corp.mizuno.com/en/sustainability/sports-society/community"
+  },
+  "lead_image": "nikkan-arena-tochigi",
+  "images": [
+    {
+      "id": "nikkan-arena-tochigi",
+      "title": "The main arena of Nikkan Arena Tochigi in Utsunomiya, Japan",
+      "file": "images/nikkan-arena-tochigi.jpg",
+      "alt": "The tall pale-grey wall panels and glass entrance of a large modern sports arena under a blue sky.",
+      "caption": "Nikkan Arena Tochigi in Utsunomiya, photographed in May 2021. It is one of the two facilities Mizuno named first; members' records there were viewed.",
+      "credit": "Miyuki Meinaka, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Exterior_of_Main_Arena,_Nikkan_Arena_Tochigi.jpg",
+      "sha256": "e8c5b16945015b92091f6fa1a086249c2c83ac6dd144ff4d39ace89290e9aa4a",
+      "width": 1920,
+      "height": 1440
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-11-25",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Mizuno, Mizuno Sports Service, Tochigi Prefecture, Himeji City, the Personal Information Protection Commission, any news outlet, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "Mizuno says about 55,000 member records from 80 public sports facilities it runs for local governments across Japan were leaked or may have been. The records hold contact details and, for children, guardians' and school names, but Mizuno says no payment details.",
+  "who_is_affected": "Members, class participants and group representatives at public sports facilities Mizuno runs in Japan, including Nikkan Arena Tochigi, Koryo Arena in Numazu and Yamato Kogyo Arena Himeji. Mizuno is contacting them and warns of fake emails, texts and calls.",
+  "known": [
+    {
+      "text": "Mizuno says an outsider got into the admin screens of BIZ MANAGER, the system used at sports facilities it runs, on Nov 25, 2026, viewing member data and downloading files.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "About 55,000 records from 80 facilities were leaked or may have been, Mizuno said on Dec 2, 2026.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "The data includes names, birth dates, addresses, phone numbers, email addresses, guardians' and school names and facility use history.",
+      "claim_id": "c004"
+    },
+    {
+      "text": "Mizuno reported the leak to Japan's privacy regulator and has added extra authentication and logged everyone out.",
+      "claim_id": "c008"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How the outsider got into the system.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Who was behind it. No group's claim has been reported.",
+      "question_id": "q006"
+    },
+    {
+      "text": "The full list of the 80 facilities. Mizuno has not published it."
+    },
+    {
+      "text": "How many people the 55,000 records belong to. Mizuno's second report counts records, not people."
+    }
+  ],
+  "figures": [
+    {
+      "value": "About 55,000",
+      "label": "Member records leaked or possibly leaked",
+      "detail": "Mizuno's second report, Dec 2, 2026",
+      "claim_id": "c002"
+    },
+    {
+      "value": "80",
+      "label": "Sports facilities affected",
+      "detail": "Run by Mizuno for local governments",
+      "claim_id": "c002"
+    },
+    {
+      "value": "Nov 25",
+      "label": "Unauthorised access",
+      "detail": "2026, Mizuno says",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Mizuno's system hacked? What it has said",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was leaked?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How many people and facilities are affected?",
+      "group": "scale",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How did the outsider get in?",
+      "group": "how",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who was behind it?",
+      "group": "who",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has Mizuno done, and what does it advise?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Mizuno data leak"
+    }
+  ]
+}
