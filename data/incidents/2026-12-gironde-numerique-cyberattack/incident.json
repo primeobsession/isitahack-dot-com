@@ -1,0 +1,148 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-gironde-numerique-cyberattack",
+  "title": "Gironde Numérique cyberattack and data theft, Dec 2026",
+  "also_called": [
+    "the Gironde Numérique data leak",
+    "the Gironde Numérique hack"
+  ],
+  "subject": {
+    "name": "Gironde Numérique",
+    "kind": "government",
+    "about": "Gironde Numérique is a public body in the Gironde département of south-west France, jointly run by local authorities. Its two main jobs are high-speed broadband and digital services for councils. Its members include the Gironde council, local groupings of communes, the Nouvelle-Aquitaine region and Bordeaux Métropole.",
+    "about_url": "https://aides-territoires.beta.gouv.fr/partenaires/699-gironde-numerique/"
+  },
+  "lead_image": "gironde-hotel-du-departement",
+  "images": [
+    {
+      "id": "gironde-hotel-du-departement",
+      "title": "The Hôtel du Département in Bordeaux",
+      "file": "images/gironde-hotel-du-departement.jpg",
+      "alt": "A large glass office building with French flags, behind pine trees and a wide pool with fountains, under a clear blue sky.",
+      "caption": "The Gironde council's headquarters in Bordeaux's Mériadeck district, in 2011. The council is a member of Gironde Numérique; the building is not involved in this incident.",
+      "credit": "CG33, CC BY-SA 3.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:L%27h%C3%B4tel_du_d%C3%A9partement_-_Bordeaux,_MERIADECK.jpg",
+      "sha256": "9dfaa9b2af94c0b6753d97331a12d8f4aa7527dbd3da14609349edd37644362d",
+      "width": 1920,
+      "height": 1249
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "service": {
+    "state": "down",
+    "claim_id": "c003"
+  },
+  "incident_date": "2026-12-04",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Gironde Numérique, the Gironde council, the CNIL, ANSSI, the Gendarmerie nationale, Campus Cyber, Rue89Bordeaux, France 3, ICI, Fuites Infos, FrenchBreaches, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "Gironde Numérique provides online services to councils across the Gironde département. It has given no number of people affected; one site's analysis of files the group published counts about 55,000 people on mailing lists and 2,623 user accounts, mostly council staff.",
+  "who_is_affected": "Council staff and members of the public who used Gironde Numérique's file-transfer, document-approval, e-signature and messaging services, or were on its newsletters. It says it will contact those affected and asks users to be wary of unusual emails asking for personal details.",
+  "known": [
+    {
+      "text": "Gironde Numérique says an intrusion was detected on four of its services at 11:40 on Dec 4, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says data or files of some users were taken from its file-transfer platform.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Podoc, Visa, SignClic and ComClic were suspended, with no date given for their return.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "It reported the incident to the gendarmerie, the CNIL, ANSSI and Campus Cyber.",
+      "claim_id": "c005"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What exactly was taken, and from how many people.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Whether any passwords were taken.",
+      "question_id": "q004"
+    },
+    {
+      "text": "How the intruders got in.",
+      "question_id": "q007"
+    },
+    {
+      "text": "When the suspended services will be back."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 4, 11:40",
+      "label": "Intrusion detected",
+      "detail": "2026, Gironde Numérique says",
+      "claim_id": "c001"
+    },
+    {
+      "value": "4",
+      "label": "Services suspended",
+      "detail": "Podoc, Visa, SignClic and ComClic",
+      "claim_id": "c003"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Gironde Numérique hacked? What it has said",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Are its services back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How many people are affected?",
+      "group": "scale",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who is behind it?",
+      "group": "who",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How did the intruders get in?",
+      "group": "how",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has Gironde Numérique done, and what does it advise?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Gironde Numérique attack"
+    }
+  ]
+}
