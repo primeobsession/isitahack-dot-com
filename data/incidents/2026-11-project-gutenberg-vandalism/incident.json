@@ -11,8 +11,8 @@
   "incident_type": "attack",
   "answer_group": "hack-stated",
   "service": {
-    "state": "down",
-    "claim_id": "c007"
+    "state": "back",
+    "claim_id": "c018"
   },
   "lead_image": "project-gutenberg-logo",
   "also_called": [
@@ -34,8 +34,8 @@
       "claim_id": "c001"
     },
     {
-      "text": "Early on Dec 3, gutenberg.org still showed a 503 maintenance page.",
-      "claim_id": "c007"
+      "text": "gutenberg.org was down from about Nov 16, 2026 and was loading normally again on Dec 5.",
+      "claim_id": "c018"
     },
     {
       "text": "ibiblio, which hosts Gutenberg services, reports its own unplanned outage that began on Nov 15.",
@@ -50,18 +50,18 @@
       "text": "Whether any user data was exposed."
     },
     {
-      "text": "When the site will return."
+      "text": "Whether the ibiblio outage is the same incident."
     },
     {
-      "text": "Whether the ibiblio outage is the same incident."
+      "text": "What exactly happened; the project says details will come in its next newsletter."
     }
   ],
   "figures": [
     {
-      "value": "17+ days",
-      "label": "Offline at the last check",
-      "detail": "Down since Nov 16; still down early on Dec 3",
-      "claim_id": "c007"
+      "value": "Back",
+      "label": "gutenberg.org",
+      "detail": "Down from about Nov 16; loading again on Dec 5, 2026",
+      "claim_id": "c018"
     },
     {
       "value": "~140",
