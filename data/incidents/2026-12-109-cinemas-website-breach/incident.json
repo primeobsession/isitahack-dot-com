@@ -17,7 +17,7 @@
   "answer_group": "hack-stated",
   "service": {
     "state": "down",
-    "claim_id": "c006"
+    "claim_id": "c015"
   },
   "status": "monitoring",
   "incident_date": "2026-12-01",
@@ -25,9 +25,9 @@
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
-  "size": "Regional",
-  "size_basis": "Up to 91,364 people's details may have leaked, by the company's count, and online ticketing is stopped for 109 Cinemas' 19 cinemas across Japan. Whether ticket buyers' data was affected is still being investigated.",
-  "who_is_affected": "People who entered some 109 Cinemas web campaigns between Aug 3, 2014 and Feb 22, 2024, and anyone wanting 109 Cinemas tickets: no new tickets are sold for Dec 4 to 6, 2026, and cinemas close on Dec 7 but for one event. Bought tickets still work. Beware emails claiming to be 109 Cinemas.",
+  "size": "Large",
+  "size_basis": "About 1.7 million Cinema Point card members' details very likely leaked, by the company's count, besides up to 91,364 campaign entrants'. All 19 of 109 Cinemas' cinemas across Japan are closed on Dec 7 to 9, 2026.",
+  "who_is_affected": "109 Cinemas Cinema Point card members, whose details and passwords the company says very likely leaked, and people who entered some of its web campaigns from 2014 to 2024. Cinemas close Dec 7 to 9, 2026 except one Dec 7 screening. Beware emails claiming to be 109 Cinemas.",
   "known": [
     {
       "text": "Tokyu Recreation says a third party got into and compromised the film information pages of the 109 Cinemas website early on Dec 1, 2026.",
@@ -38,6 +38,10 @@
       "claim_id": "c003"
     },
     {
+      "text": "It says about 1.7 million Cinema Point card members' details, including passwords, have very likely leaked; the 91,364 announced on Dec 2 are not counted in that.",
+      "claim_id": "c013"
+    },
+    {
       "text": "All 109 Cinemas web services, including online ticket sales, have been stopped since the evening of Dec 1; on Dec 2 and 3 tickets were sold at cinemas only.",
       "claim_id": "c006"
     },
@@ -46,8 +50,8 @@
       "claim_id": "c010"
     },
     {
-      "text": "The cinemas close on Dec 7, 2026 except one screening already sold; plans from Dec 8 are to be announced.",
-      "claim_id": "c012"
+      "text": "All 109 Cinemas cinemas close on Dec 8 and 9, 2026, after closing on Dec 7 except one screening; sales for screenings from Dec 10 are on hold.",
+      "claim_id": "c015"
     }
   ],
   "not_known": [
@@ -60,15 +64,21 @@
       "question_id": "q005"
     },
     {
-      "text": "When ticket sales will restart, online or at the cinemas, and whether they open from Dec 8.",
+      "text": "When the cinemas reopen and ticket sales restart; the company says plans from Dec 10 will be announced once decided.",
       "question_id": "q002"
     }
   ],
   "figures": [
     {
+      "value": "About 1.7M",
+      "label": "Cinema Point member records",
+      "detail": "Very likely leaked, by the company's count, Dec 5, 2026",
+      "claim_id": "c013"
+    },
+    {
       "value": "91,364",
-      "label": "Records that may have leaked",
-      "detail": "The most, by the company's count",
+      "label": "Campaign entrant records",
+      "detail": "May have leaked, the most by the company's count",
       "claim_id": "c003"
     },
     {
