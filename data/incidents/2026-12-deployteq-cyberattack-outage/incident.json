@@ -22,7 +22,7 @@
   "verdict_approved_at": null,
   "size": "Regional",
   "size_basis": "Several organisations that send messages through Deployteq, mostly in the Netherlands, among them Transavia, Schiphol and the Museumkaart. How many businesses and customers are affected through it is not known.",
-  "who_is_affected": "Customers of businesses that use Deployteq may not get confirmation emails or app messages. Transavia travellers can open boarding passes in Mijn Transavia or the app; Schiphol advises screenshotting the QR code for a booked security time slot. Beware of emails pretending to be Deployteq.",
+  "who_is_affected": "Customers of businesses that use Deployteq may not get confirmation emails or app messages; those businesses must restart stopped campaigns once it is back. Transavia travellers can open boarding passes in the app; Schiphol advises screenshotting security slot QR codes.",
   "known": [
     {
       "text": "Deployteq says it has been dealing with a cyberattack on its platform since Dec 1, 2026.",
@@ -33,7 +33,7 @@
       "claim_id": "c002"
     },
     {
-      "text": "At its update of 17:45 on Dec 4, 2026 it said the platform would not be back online that day, and gave no date for its return.",
+      "text": "At its update of 11:45 on Dec 5, 2026 it said the platform was still offline, and gave no date for its return.",
       "claim_id": "c003"
     },
     {
@@ -43,6 +43,10 @@
     {
       "text": "On Dec 4, 2026 it started issuing new tokens to its business customers.",
       "claim_id": "c016"
+    },
+    {
+      "text": "It says customers' campaigns have been stopped and must be restarted once it is back, and scheduled quickmails will not be sent.",
+      "claim_id": "c019"
     }
   ],
   "not_known": [
@@ -70,7 +74,7 @@
     },
     {
       "value": "Offline",
-      "label": "At the Dec 4, 17:45 update",
+      "label": "At the Dec 5, 11:45 update",
       "detail": "No date for its return",
       "claim_id": "c003"
     },
