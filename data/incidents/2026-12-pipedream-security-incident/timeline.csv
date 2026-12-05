@@ -1,0 +1,8 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-12-03,,"Night of Thu Dec 3, 2026",stated,Perplexity detects malicious activity from API keys stored on Pipedream's platform and tells Pipedream,c005,
+t002,2026-12-03,,,stated,Pipedream says it became aware of a cybersecurity incident affecting its workspaces,c001,
+t003,2026-12-04T17:27:00+00:00,,,stated,Pipedream posts that it is investigating a cybersecurity incident and has temporarily disabled its service,c003,
+t004,2026-12-04T18:40:00+00:00,,,stated,Perplexity says it has disabled its Pipedream-powered connectors as a precaution,c006,
+t005,2026-12-04T21:37:51+00:00,,,stated,Pipedream says API keys belonging to end users of some of its customers were compromised,c002,
+t006,2026-12-04T23:59:19+00:00,,,stated,Perplexity says attackers reached a small number of its customers' Slack API keys through the Pipedream hack,c007,
+t007,2026-12-05T02:03:50+00:00,,,stated,Perplexity says it has contacted all customers with affected credentials,c006,

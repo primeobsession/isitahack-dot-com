@@ -1,0 +1,141 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-pipedream-security-incident",
+  "title": "Pipedream security incident and outage, Dec 2026",
+  "also_called": [
+    "the Pipedream hack",
+    "the Pipedream API key breach"
+  ],
+  "subject": {
+    "name": "Pipedream",
+    "kind": "online-service",
+    "about": "Pipedream is an online integration platform that businesses use to connect AI agents and automated workflows to other business applications, through more than 3,000 ready-made connectors. It is owned by Workday, the US business-software company.",
+    "about_url": "https://www.sec.gov/Archives/edgar/data/1327811/000132781126000010/wday-01312026x991.htm"
+  },
+  "lead_image": "pipedream-status-notice",
+  "images": [
+    {
+      "id": "pipedream-status-notice",
+      "title": "Pipedream's incident report on its status page",
+      "file": "images/pipedream-status-notice.jpg",
+      "alt": "The top of a status page headed 'Outage' and 'Incident Report for Pipedream', with an update saying the company became aware of a cybersecurity incident on December 3, took the service down and found that some customers' end-user API keys were compromised.",
+      "caption": "Screenshot of Pipedream's notice, Dec 4, 2026, on its status page.",
+      "credit": "Pipedream, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "71d39ca8981a4270dd88f051f4f522a7041df1b1b9c41b7c07b496cf4a1fb114",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-03",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Pipedream, Workday, Perplexity, Slack, the US Securities and Exchange Commission, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "Pipedream is a business tool used by many organisations, and it says end users of several of its customers had API keys compromised; Perplexity is the only one that has said so publicly. How many organisations and people are affected further down the line is not known.",
+  "who_is_affected": "Businesses that run workflows or app connections on Pipedream, which has been offline since Dec 4, 2026, and people whose API keys those businesses stored there. Perplexity users who connected static API keys through Pipedream are told to rotate them.",
+  "known": [
+    {
+      "text": "Pipedream says it found a cybersecurity incident affecting its workspaces on Dec 3, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Pipedream says API keys belonging to end users of some of its customers were compromised.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Pipedream took its whole service offline on Dec 4, 2026, and it was still down on the morning of Dec 5.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "Perplexity says attackers reached a small number of its customers' Slack API keys through the Pipedream hack.",
+      "claim_id": "c007"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How the attackers got in, and who they were.",
+      "question_id": "q003"
+    },
+    {
+      "text": "How many Pipedream customers and end users are affected, and which other companies.",
+      "question_id": "q006"
+    },
+    {
+      "text": "Whether anything besides API keys, such as workflows, stored data or sign-in tokens, was reached."
+    },
+    {
+      "text": "When Pipedream's service will be back."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 3",
+      "label": "Incident found, Pipedream says",
+      "detail": "2026",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Dec 4",
+      "label": "Whole service taken offline",
+      "detail": "17:27 UTC, 2026",
+      "claim_id": "c003"
+    },
+    {
+      "value": "3,000+",
+      "label": "Connectors on the platform",
+      "detail": "Workday's figure, not the number affected",
+      "claim_id": "c010"
+    }
+  ],
+  "service": {
+    "state": "down",
+    "claim_id": "c003"
+  },
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Pipedream hacked? What it has said",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is Pipedream back online?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who uses Pipedream, and were they affected?",
+      "group": "users",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How did the attackers get in?",
+      "group": "how",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who owns Pipedream?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Pipedream security incident"
+    }
+  ]
+}
