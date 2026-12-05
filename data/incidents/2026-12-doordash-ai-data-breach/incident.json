@@ -22,7 +22,7 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "DoorDash is a delivery service that many people use daily in the US, Canada, Australia and New Zealand. It has not said how many users were affected.",
-  "who_is_affected": "DoorDash users whose contact details were reached; DoorDash says it has notified them directly. Passwords need not be changed, it says, but be wary of unexpected emails, texts or calls asking for a link click, a password or a sign-in code.",
+  "who_is_affected": "DoorDash users whose contact details were reached, and some Dashers whose delivery and referral bonus details may have been; DoorDash says it has notified them. Passwords need not be changed, it says, but be wary of unexpected messages asking for a link click, a password or a code.",
   "known": [
     {
       "text": "DoorDash says unauthorized actors used AI tools to gain access to information about its users, which it discovered in November 2026.",
@@ -35,6 +35,10 @@
     {
       "text": "DoorDash says most of what was reached was contact details: names, email addresses, phone numbers and delivery addresses or drop-off locations.",
       "claim_id": "c004"
+    },
+    {
+      "text": "DoorDash says that for a small number of Dashers, delivery counts, the date of their first delivery and some referral bonus amounts may also have been accessed.",
+      "claim_id": "c013"
     },
     {
       "text": "DoorDash says it closed the weakness, contacted law enforcement and hired an outside cybersecurity firm.",
@@ -56,7 +60,7 @@
       "text": "Who was behind it. DoorDash says it does not know, and no one has claimed it in any report we found."
     },
     {
-      "text": "Whether anything beyond contact details was reached for Dashers or merchants. DoorDash's reassurance on ID numbers covers customers."
+      "text": "How many Dashers were affected, and whether anything beyond contact details was reached for merchants. DoorDash's reassurance on ID numbers covers customers."
     },
     {
       "text": "Whether it is linked to DoorDash's app outage of Nov 21, 2026. DoorDash has not said."
