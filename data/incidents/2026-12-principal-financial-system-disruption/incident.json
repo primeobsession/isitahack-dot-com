@@ -1,0 +1,106 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-principal-financial-system-disruption",
+  "title": "Principal Financial Group system disruption, Dec 2026",
+  "also_called": [
+    "the Principal outage",
+    "Principal.com down"
+  ],
+  "subject": {
+    "name": "Principal Financial",
+    "kind": "finance",
+    "about": "Principal Financial Group is a financial company based in Des Moines, Iowa. It offers retirement plans, employee benefits, insurance and investments to people and businesses, and has nearly 20,000 employees.",
+    "about_url": "https://www.principal.com/about-us"
+  },
+  "lead_image": "principal-corporate-one",
+  "images": [
+    {
+      "id": "principal-corporate-one",
+      "title": "Principal Financial Group's Corporate One building in Des Moines, 2022",
+      "file": "images/principal-corporate-one.jpg",
+      "alt": "A tall pale stone office building with vertical bands of windows and a dark granite base, at a street corner with traffic lights, trees and a glass skywalk joining it on the left, under a blue sky.",
+      "caption": "Principal Financial Group's Corporate One building, part of the company's campus in downtown Des Moines, Iowa, photographed in August 2022.",
+      "credit": "Farragutful, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Principal_Financial_Group_Corporate_One.jpg",
+      "sha256": "794153b6bdeb85818fd7a22142aee95d706bdc1d1f57c7c39ecc2cd2960fe5c1",
+      "width": 1920,
+      "height": 1264
+    }
+  ],
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "service": {
+    "state": "down",
+    "claim_id": "c002"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-04",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Principal Financial Group, KCCI, Business Record, any news outlet, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "A major US financial company's website, online customer portals and call centres, which retirement savers, policyholders and employers use to reach their accounts. Principal has not said how many customers are affected.",
+  "who_is_affected": "Principal customers, including people with retirement accounts, insurance or investments, and employers that run plans with Principal. Its website, online portals and call centres are disrupted, so they may not be able to log in or get through by phone.",
+  "known": [
+    {
+      "text": "Principal says a system disruption is affecting Principal.com, its online customer portals and its call centres, and that it is working to resolve it.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What caused the disruption, and whether it was a cyberattack. Principal has not said.",
+      "question_id": "q001"
+    },
+    {
+      "text": "Whether any customer data is involved.",
+      "question_id": "q003"
+    },
+    {
+      "text": "When the disruption began, and when the website, portals and call centres will work again.",
+      "question_id": "q004"
+    },
+    {
+      "text": "How many customers are affected."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 4",
+      "label": "Principal posted its disruption notice",
+      "detail": "2026, on the morning of that Friday, according to Business Record",
+      "claim_id": "c003"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Principal hacked? What is known about the cause",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is down, and since when?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has Principal said?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Principal disruption"
+    }
+  ]
+}
