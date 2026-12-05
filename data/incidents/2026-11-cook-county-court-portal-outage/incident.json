@@ -43,18 +43,22 @@
   "verdict_approved_at": null,
   "size": "Regional",
   "size_basis": "The clerk's online portal and case search serve courts across Chicago and suburban Cook County. The clerk's office has not said how many people could not use them.",
-  "who_is_affected": "Lawyers, people with court cases and the public who use the clerk's online portal and case search in Cook County, Illinois, down with no return date. From Nov 30, 2026, filings are made on paper, in person at a courthouse or by certified mail; hearings go ahead, with slower processing.",
+  "who_is_affected": "Lawyers, people with court cases and the public who use the clerk's online portal, case search and e-filing in Cook County, Illinois. E-filing and the portal stay down with no return date; filings are made on paper, in person at a courthouse, and hearings go ahead.",
   "known": [
     {
       "text": "The clerk says ransomware was found in the attack on the court's systems, first discovered on Thanksgiving Day, Nov 26, 2026, and that her office is working with the FBI.",
       "claim_id": "c020"
     },
     {
+      "text": "The clerk says Odyssey, its case management system, will be restored at 8 a.m. on Saturday, Dec 5, 2026, while e-filing and the CCC Portal stay offline until further notice.",
+      "claim_id": "c021"
+    },
+    {
       "text": "The clerk's office says it has identified a cybersecurity incident affecting its online portal.",
       "claim_id": "c001"
     },
     {
-      "text": "At about 11:10 p.m. Chicago time on Dec 2, 2026, the clerk's website still said the CCC Portal and Enterprise Justice (Odyssey) were unavailable.",
+      "text": "At about 11:08 p.m. Chicago time on Dec 4, 2026, the clerk's website still said the CCC Portal and Enterprise Justice (Odyssey) were unavailable.",
       "claim_id": "c002"
     },
     {
@@ -64,10 +68,6 @@
     {
       "text": "The clerk's office says it will run on paper from Monday, Nov 30, 2026, while the portal is down: filings can be made in person at any Cook County courthouse, and hearings go ahead as planned.",
       "claim_id": "c007"
-    },
-    {
-      "text": "The clerk says her office is working out how the incident occurred and what vulnerability allowed it.",
-      "claim_id": "c011"
     }
   ],
   "not_known": [
@@ -80,7 +80,7 @@
       "question_id": "q004"
     },
     {
-      "text": "When the portal will be back.",
+      "text": "When e-filing and the CCC Portal will be back; the clerk says the timeline is unknown.",
       "question_id": "q002"
     },
     {
@@ -97,8 +97,8 @@
     },
     {
       "value": "Down",
-      "label": "Portal state, Dec 2",
-      "detail": "The clerk's website notice, about 11:10 p.m. Chicago time on Dec 2",
+      "label": "Portal state, Dec 4",
+      "detail": "The clerk's website notice, about 11:08 p.m. Chicago time on Dec 4",
       "claim_id": "c002"
     },
     {
@@ -106,6 +106,12 @@
       "label": "Paper-only operations begin",
       "detail": "The clerk's office",
       "claim_id": "c007"
+    },
+    {
+      "value": "Dec 5, 8 a.m.",
+      "label": "Planned Odyssey restart",
+      "detail": "The clerk's office; e-filing and the portal stay offline",
+      "claim_id": "c021"
     }
   ],
   "sections": [
