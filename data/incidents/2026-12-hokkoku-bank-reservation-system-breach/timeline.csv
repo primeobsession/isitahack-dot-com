@@ -1,0 +1,6 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-11-27,,,stated,"Hokkoku Bank says user IDs of its digital local currency may have leaked through an outside analytics service, a separate incident",c014,
+t002,2026-12-01,,Night of Dec 1 to morning of Dec 2,stated,Suspicious access from outside reaches the bank's online branch-visit reservation system,c004,
+t003,2026-12-02,,,stated,"The bank notices unusual bookings, about ten under the same name, and starts investigating",c004,The detail of about ten bookings comes from Hokkoku Shimbun.
+t004,2026-12-02T14:50:00+09:00,,,stated,Hokkoku Bank stops the reservation system,c004,
+t005,2026-12-03,,,stated,"Hokkoku Bank announces that the data of 10,368 customers leaked",c001,
