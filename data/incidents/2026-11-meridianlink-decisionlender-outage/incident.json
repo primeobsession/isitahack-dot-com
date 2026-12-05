@@ -27,7 +27,7 @@
   "verdict_approved_at": null,
   "size": "Regional",
   "size_basis": "One software system used by banks and credit unions across the US to approve car loans made at dealers. MeridianLink has not said how many lenders or borrowers were affected, so the reach through its customers is not known.",
-  "who_is_affected": "Banks and credit unions that use DecisionLender to approve car loans at dealerships, and car buyers financing through them, during Nov 23 to Dec 2, 2026. Whether any borrower's data was involved is not known; affected lenders were asked to rotate integration credentials.",
+  "who_is_affected": "Banks and credit unions that use DecisionLender to approve car loans at dealerships, and car buyers financing through them from Nov 23 to Dec 2, 2026; the Consumer Portal was still down on Dec 5. Whether borrowers' data was involved is not known. Lenders were asked to rotate integration credentials.",
   "known": [
     {
       "text": "MeridianLink says a security incident is behind the DecisionLender outage.",
