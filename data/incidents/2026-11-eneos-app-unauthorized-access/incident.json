@@ -54,6 +54,10 @@
     {
       "text": "Who was behind it.",
       "question_id": "q005"
+    },
+    {
+      "text": "Whether the leak from ENEOS's file servers, which it confirmed on Nov 27, 2026, is connected to the app intrusion.",
+      "question_id": "q006"
     }
   ],
   "figures": [
@@ -113,6 +117,12 @@
       "type": "claims",
       "title": "Who uses the app, and what should they do?",
       "group": "users",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is this connected to ENEOS's file server leak?",
+      "group": "related",
       "open": true
     },
     {
