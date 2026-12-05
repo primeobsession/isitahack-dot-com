@@ -1,0 +1,115 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-alsbach-haehnlein-municipal-cyberattack",
+  "title": "Alsbach-Hähnlein municipal administration cyberattack, Dec 2026",
+  "also_called": [
+    "the Alsbach-Hähnlein cyberattack"
+  ],
+  "subject": {
+    "name": "Alsbach-Hähnlein",
+    "kind": "government",
+    "about": "Alsbach-Hähnlein is a municipality (Gemeinde) in the Darmstadt-Dieburg district of southern Hesse, Germany, on the Bergstraße.",
+    "about_url": "https://de.wikipedia.org/wiki/Alsbach-H%C3%A4hnlein"
+  },
+  "lead_image": "alsbach-town-hall",
+  "images": [
+    {
+      "id": "alsbach-town-hall",
+      "title": "The town hall in Alsbach, Alsbach-Hähnlein, 2009",
+      "file": "images/alsbach-town-hall.jpg",
+      "alt": "A white two-storey building with a red tiled roof, dormer windows and a small tower, with flags on poles in front and a modern timber-clad building to its left, under a clear blue sky.",
+      "caption": "The town hall in Alsbach, home of the Alsbach-Hähnlein municipal administration, photographed in April 2009.",
+      "credit": "Thomas Pusch, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Alsbach_urbodomo.jpg",
+      "sha256": "b22b9bd56a9c12b8a9b6111001c53ca34d82ae9c7b0274647c8a58d6b274d515",
+      "width": 1920,
+      "height": 1440
+    }
+  ],
+  "incident_type": "attack",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c002"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-02",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the municipality of Alsbach-Hähnlein, hessenschau, any news outlet, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Local",
+  "size_basis": "One small German municipality's administration and the residents who rely on it. The municipality has not said whether anyone's personal data is affected.",
+  "who_is_affected": "Residents of Alsbach-Hähnlein who need the town administration: many requests cannot be handled for now, or only in part. The municipality has not said whether residents' personal data is affected or whether they need to do anything.",
+  "known": [
+    {
+      "text": "The municipality says a cyberattack hit its administration and some of its data was encrypted.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says nearly all of its regular administrative work is disrupted.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "It says it is working with its IT provider, the data protection authorities and the police.",
+      "claim_id": "c005"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether any data, including residents' personal data, was taken.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Who carried out the attack, and whether a ransom was demanded.",
+      "question_id": "q004"
+    },
+    {
+      "text": "When the administration will work normally again."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 2",
+      "label": "Disruptions began",
+      "detail": "2026; called a cyberattack on Dec 3",
+      "claim_id": "c006"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Alsbach-Hähnlein hacked? What it has said",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is working?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was data taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who is handling it?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Alsbach-Hähnlein cyberattack"
+    }
+  ]
+}
