@@ -16,8 +16,8 @@
   "incident_type": "attack",
   "answer_group": "hack-stated",
   "service": {
-    "state": "back",
-    "claim_id": "c002"
+    "state": "partly-back",
+    "claim_id": "c014"
   },
   "status": "monitoring",
   "incident_date": "2026-11-29",
@@ -27,7 +27,7 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "A national school platform that, by the company's figures, about 2.5 million students and 350,000 teachers in Kazakhstan use. The attack changed some subject names and the platform was restricted for several hours overnight on Nov 29; on Dec 2 BilimClass said user data may have leaked.",
-  "who_is_affected": "Students, parents and teachers in Kazakhstan who use BilimClass. Some saw altered subject names, and access was restricted early on Nov 29 until about 9 AM local time. On Dec 2 BilimClass said user data may have leaked; its check is still under way.",
+  "who_is_affected": "Students, parents and teachers in Kazakhstan who use BilimClass. Some saw altered subject names, and access was restricted early on Nov 29 until about 9 AM local time; some functions were still off on Dec 3. On Dec 2 BilimClass said user data may have leaked; its check is still under way.",
   "known": [
     {
       "text": "BilimClass says an attacker got into its text translation service at 1:09 AM local time on Nov 29 and changed the names of some school subjects.",
@@ -44,11 +44,15 @@
     {
       "text": "On Dec 2, 2026 BilimClass told users of a possible leak of user data and said an internal check is under way.",
       "claim_id": "c012"
+    },
+    {
+      "text": "BilimClass said on Dec 3, 2026 that it had restored several functions, but some, including cashback for grades, were still unavailable.",
+      "claim_id": "c014"
     }
   ],
   "not_known": [
     {
-      "text": "Who carried out the attack. On Dec 3 the interior ministry said it detained a pupil over attacks on education platforms, without naming BilimClass.",
+      "text": "Who carried out the attack. On Dec 4 the education minister said a pupil was detained in the BilimClass investigation; police have not said if the pupil acted alone.",
       "question_id": "q003"
     },
     {
@@ -139,6 +143,12 @@
       "type": "claims",
       "title": "How many people use BilimClass?",
       "group": "reach",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Were other education platforms hit?",
+      "group": "related",
       "open": true
     },
     {
