@@ -1,0 +1,148 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-hokuriku-electric-hokurink-unauthorized-access",
+  "title": "Hokuriku Electric Power Hokurink suspected unauthorised access, Dec 2026",
+  "also_called": [
+    "the Hokurink points problem",
+    "the Hokuriku Electric Hokurink outage"
+  ],
+  "subject": {
+    "name": "Hokuriku Electric",
+    "kind": "energy",
+    "about": "Hokuriku Electric Power Company, founded in 1951 and based in Toyama, Japan, generates and sells electricity. Hokurink is its free member website and app for checking electricity bills and usage and collecting points.",
+    "about_url": "https://www.rikuden.co.jp/company/index.html"
+  },
+  "lead_image": "hokuriku-electric-head-office",
+  "images": [
+    {
+      "id": "hokuriku-electric-head-office",
+      "title": "Hokuriku Electric Power's head office in Toyama, Japan",
+      "file": "images/hokuriku-electric-head-office.jpg",
+      "alt": "A tall pale office tower with a glass atrium in its centre and the company's name in blue characters near the top, behind trees and a lawn under a blue sky.",
+      "caption": "Hokuriku Electric Power's head office building in Toyama, photographed in April 2017. The company set up its response headquarters for the Hokurink problem there.",
+      "credit": "RESPITE, CC0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hokuden_Building.jpg",
+      "sha256": "18459ec9e3c9433e854243b8bd4cc3aab395ebb656439f80dfa204509b5ce598",
+      "width": 1920,
+      "height": 1451
+    }
+  ],
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "service": {
+    "state": "down",
+    "claim_id": "c004"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-03",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Hokuriku Electric Power, any news outlet, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "Hokurink has about 676,000 members across the Hokuriku region, and its website and app are stopped for all of them. Points were lost in nine accounts; whether any personal data was taken is not known.",
+  "who_is_affected": "Hokuriku Electric customers who use Hokurink: they cannot check bills or usage or exchange points online until it restarts. Members who get a point-exchange email they do not recognise are asked to contact the company. Electricity supply is not affected, it says.",
+  "known": [
+    {
+      "text": "Hokuriku Electric says it suspects a third party got into the systems behind Hokurink, and has stopped them.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Points fell in nine members' accounts with no real use, 18,000 points in all, as of noon on Dec 4, 2026 Japan time.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Members began receiving emails for point exchanges they had not made at about 4 p.m. on Dec 3; the company stopped the systems at about 6 p.m.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "The Hokurink website and app are stopped, with no restart date.",
+      "claim_id": "c004"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether anyone actually got into the company's systems, or how the points were taken.",
+      "question_id": "q001"
+    },
+    {
+      "text": "Whether members' personal data was taken. The company is investigating.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Who was behind it. No group's claim has been reported.",
+      "question_id": "q006"
+    },
+    {
+      "text": "When Hokurink will be back."
+    }
+  ],
+  "figures": [
+    {
+      "value": "9",
+      "label": "Accounts with points lost",
+      "detail": "18,000 points in all, as of noon Dec 4, 2026 Japan time",
+      "claim_id": "c002"
+    },
+    {
+      "value": "676,000",
+      "label": "Hokurink members",
+      "detail": "Individuals and businesses, end of September 2026, per Hokkoku Shimbun",
+      "claim_id": "c010"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Hokurink hacked? What Hokuriku Electric has said",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Can I use Hokurink now?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was personal data taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How were the points taken?",
+      "group": "how",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who was behind it?",
+      "group": "who",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has Hokuriku Electric done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is Hokurink, and what happened to it in November?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Hokurink problem"
+    }
+  ]
+}
