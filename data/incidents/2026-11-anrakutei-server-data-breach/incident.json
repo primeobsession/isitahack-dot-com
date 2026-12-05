@@ -1,0 +1,140 @@
+{
+  "format_version": 1,
+  "slug": "2026-11-anrakutei-server-data-breach",
+  "title": "Anrakutei restaurant group data breach, Nov 2026",
+  "also_called": [
+    "the Anrakutei data leak"
+  ],
+  "subject": {
+    "name": "Anrakutei",
+    "kind": "other",
+    "about": "Anrakutei is a Japanese restaurant company based in Saitama that runs chains centred on yakiniku, or grilled meat. Its group had 294 restaurants at the end of March 2026, including Anrakutei, Steak Don and Volks.",
+    "about_url": "https://www.anrakutei.co.jp/company/profile.html"
+  },
+  "lead_image": "anrakutei-restaurant",
+  "images": [
+    {
+      "id": "anrakutei-restaurant",
+      "title": "An Anrakutei yakiniku restaurant in Japan",
+      "file": "images/anrakutei-restaurant.jpg",
+      "alt": "A roadside restaurant with a tall orange sign reading Anrakutei in Japanese, banners along the pavement and a car park, at dusk.",
+      "caption": "An Anrakutei restaurant in Japan, photographed in October 2006. The data was taken from a company server, not from a restaurant.",
+      "credit": "Public domain, via Wikimedia Commons",
+      "rights": "public-domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Anrakutei_Restaurant_01.jpg",
+      "sha256": "3380a10ca7bd21e9a20d3891c432d70bbdd9aeb0d65f6df6d250f7de7720f1bd",
+      "width": 1280,
+      "height": 948
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-11-27",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Anrakutei, Arc Meal, the Personal Information Protection Commission, any news outlet, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Anrakutei, a listed restaurant group with 294 restaurants in Japan, says about 560,000 records of customers' and employees' personal data were taken. It says no bank or card details were among them.",
+  "who_is_affected": "Customers who booked a table at Anrakutei's restaurants, bought takeout on their websites, used the app to check in, or contacted the company; newsletter members of its subsidiary Arc Meal; and current and former staff. Anrakutei is emailing those affected.",
+  "known": [
+    {
+      "text": "Anrakutei says an outsider got into one of its servers on Nov 27, 2026 and took personal data stored on it.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "About 560,000 records were leaked, Anrakutei says.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "Customers' names, phone numbers, email addresses and booking or takeout details were among them.",
+      "claim_id": "c004"
+    },
+    {
+      "text": "Current and former employees' names, birth dates, addresses and phone numbers were also leaked.",
+      "claim_id": "c005"
+    },
+    {
+      "text": "Anrakutei reported the leak to Japan's privacy regulator and the police.",
+      "claim_id": "c008"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How the outsider got into the server.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Who was behind it. No group's claim has been reported.",
+      "question_id": "q006"
+    },
+    {
+      "text": "How many people the 560,000 records belong to. Anrakutei counts records, not people."
+    },
+    {
+      "text": "What the leak will cost the company. Anrakutei says it is still assessing the effect on its results."
+    }
+  ],
+  "figures": [
+    {
+      "value": "About 560,000",
+      "label": "Records leaked",
+      "detail": "Customers and employees, Anrakutei says",
+      "claim_id": "c003"
+    },
+    {
+      "value": "Nov 27",
+      "label": "Server accessed",
+      "detail": "2026, found the next day",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Anrakutei hacked? What it has said",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was leaked?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How many people are affected?",
+      "group": "scale",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How did the outsider get in?",
+      "group": "how",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who was behind it?",
+      "group": "who",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has Anrakutei done, and what does it advise?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Anrakutei data leak"
+    }
+  ]
+}
