@@ -37,13 +37,13 @@
   },
   "status": "monitoring",
   "incident_date": "2026-12-04",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Government of Greece, the Ministry of Digital Governance, the General Secretariat for Information Systems and Digital Governance, the National Cybersecurity Authority, the National Intelligence Service, any news outlet, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Government of Greece, the Ministry of Digital Governance, the General Secretariat for Information Systems and Digital Governance, the National Cybersecurity Authority, the National Intelligence Service, the Independent Authority for Public Revenue, any news outlet, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "The government confirms an attack on systems run by the secretariat that hosts most of Greece's public digital services. Which systems were hit is not known; the only service reported down is the asset-declaration platform, and whether that is linked is unclear.",
-  "who_is_affected": "Not yet clear. People filing asset declarations have not been able to use the online platform since Dec 4, 2026; on Dec 5 it showed a notice saying it is unavailable because of an upgrade. The government has not said whether citizens' data or any other public service was affected.",
+  "who_is_affected": "Not yet clear. The online asset-declaration platform has been down since Dec 4, 2026, showing an upgrade notice. The tax authority's myAADE platform was announced as down for upgrade work on Dec 5 from 12:45 to 15:30 Athens time. The government has not said whether citizens' data was affected.",
   "known": [
     {
       "text": "Greece's Ministry of Digital Governance says its General Secretariat for Information Systems detected a cyberattack on systems it runs.",
