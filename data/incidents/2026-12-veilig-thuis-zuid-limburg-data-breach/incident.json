@@ -1,0 +1,158 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-veilig-thuis-zuid-limburg-data-breach",
+  "title": "Veilig Thuis Zuid-Limburg data breach, Dec 2026",
+  "also_called": [
+    "the Veilig Thuis datalek",
+    "the Veilig Thuis Zuid-Limburg hack"
+  ],
+  "subject": {
+    "name": "Veilig Thuis ZL",
+    "kind": "health",
+    "about": "Veilig Thuis Zuid-Limburg is the advice and reporting centre for domestic violence and child abuse in South Limburg, the Netherlands, and part of the regional public health service GGD Zuid-Limburg. People and professionals contact it for advice and to report worries about unsafe situations at home.",
+    "about_url": "https://veiligthuiszl.nl/"
+  },
+  "lead_image": "veilig-thuis-envelope",
+  "images": [
+    {
+      "id": "veilig-thuis-envelope",
+      "title": "An envelope from a Veilig Thuis organisation",
+      "file": "images/veilig-thuis-envelope.jpg",
+      "alt": "A white window envelope on a grey cloth, printed with the blue Veilig Thuis logo and the words Rotterdam Rijnmond, and a PostNL postage mark.",
+      "caption": "An envelope from Veilig Thuis Rotterdam-Rijnmond, another of the country's regional Veilig Thuis organisations, in 2021. It is not involved in this incident.",
+      "credit": "Donald Trung Quoc Don, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Veilig_Thuis_Rotterdam-Rijnmond_envelope,_Hillegersberg,_Rotterdam_(2021)_01.jpg",
+      "sha256": "7c10c29eb15451a4523e2f1d43f0ac049640f37caea9de5089657fa1823dc5e6",
+      "width": 1920,
+      "height": 1080
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "service": {
+    "state": "down",
+    "claim_id": "c006"
+  },
+  "incident_date": "2026-12-01",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Veilig Thuis Zuid-Limburg, GGD Zuid-Limburg, the national Veilig Thuis network, the Autoriteit Persoonsgegevens, the Dutch police, L1, Security.NL, Hart van Nederland, ANP, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "One organisation serving South Limburg. Its director told L1 the names and dates of birth of about 6,500 people were viewed and more sensitive data of about 30 families was taken; its own pages say only 'a large group' and that it is still counting.",
+  "who_is_affected": "People whose details Veilig Thuis Zuid-Limburg holds, such as people who contacted it or whose families it worked with. Those with more than a name and birth date exposed are being contacted personally. Others are asked to watch for suspicious messages and to contact it if worried for their safety.",
+  "known": [
+    {
+      "text": "Veilig Thuis Zuid-Limburg says unauthorised people got into an application it uses and viewed personal data.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says names and dates of birth of a large group were viewed, and more data of a smaller group was viewed or obtained.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "It cannot rule out that information about people's contacts with it reached unauthorised people.",
+      "claim_id": "c009"
+    },
+    {
+      "text": "It reported the breach to the Dutch data protection authority and is filing a police report.",
+      "claim_id": "c007"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who is behind the breach.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Exactly how many people are affected; the organisation is still counting."
+    },
+    {
+      "text": "What the more sensitive data taken from the smaller group includes, beyond what the director told L1."
+    },
+    {
+      "text": "When the online form will be back."
+    }
+  ],
+  "figures": [
+    {
+      "value": "About 6,500",
+      "label": "Names and birth dates viewed",
+      "detail": "Director to L1; not on its own pages",
+      "claim_id": "c003"
+    },
+    {
+      "value": "About 30",
+      "label": "Families with more data taken",
+      "detail": "Director to L1",
+      "claim_id": "c003"
+    },
+    {
+      "value": "Dec 4",
+      "label": "Breach announced",
+      "detail": "2026, by Veilig Thuis Zuid-Limburg",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Veilig Thuis Zuid-Limburg hacked? What it has said",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was viewed or taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How many people are affected?",
+      "group": "scale",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is the online form back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How did the intruders get in?",
+      "group": "how",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "When did it happen?",
+      "group": "when",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who is behind it?",
+      "group": "who",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has Veilig Thuis done, and what does it advise?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Veilig Thuis Zuid-Limburg breach"
+    }
+  ]
+}
