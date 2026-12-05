@@ -67,6 +67,10 @@
       "question_id": "q003"
     },
     {
+      "text": "Which councils' staff or residents are affected; none has said so publicly.",
+      "question_id": "q008"
+    },
+    {
       "text": "Whether any passwords were taken.",
       "question_id": "q004"
     },
@@ -120,6 +124,12 @@
       "type": "claims",
       "title": "How many people are affected?",
       "group": "scale",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Which councils use Gironde Numérique, and were they affected?",
+      "group": "users",
       "open": true
     },
     {
