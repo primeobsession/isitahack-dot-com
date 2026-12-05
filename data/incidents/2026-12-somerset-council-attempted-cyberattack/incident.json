@@ -1,0 +1,127 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-somerset-council-attempted-cyberattack",
+  "title": "Somerset Council attempted cyberattack, Dec 2026",
+  "also_called": [
+    "the Somerset Council cyber attack"
+  ],
+  "subject": {
+    "name": "Somerset Council",
+    "kind": "government",
+    "about": "Somerset Council is the single council that runs local government services across Somerset in England. It was formed on April 1, 2023, taking over the services of Somerset County Council and the county's four district councils, and has 110 elected councillors.",
+    "about_url": "https://www.somerset.gov.uk/about-the-council/"
+  },
+  "lead_image": "county-hall-taunton",
+  "images": [
+    {
+      "id": "county-hall-taunton",
+      "title": "County Hall, Taunton",
+      "file": "images/county-hall-taunton.jpg",
+      "alt": "A long, curved three-storey brick building with a tall chimney, rows of white-framed windows and arched doorways at ground level, behind a lawn, hedges and a council sign, with large trees at either side under a cloudy sky.",
+      "caption": "County Hall in Taunton, Somerset Council's postal address, photographed in June 2013. The council has not said which of its buildings or systems were involved.",
+      "credit": "Lewis Clarke, CC BY-SA 2.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Taunton_,_County_Hall_-_geograph.org.uk_-_3543389.jpg",
+      "sha256": "ac69df00e7a6ae1da2a5f7744a08b39ba5d420cddc0305dd4fd0d66327f1dc2a",
+      "width": 1920,
+      "height": 1275
+    }
+  ],
+  "incident_type": "attack",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c002"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-11-30",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Somerset Council, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "The council that runs local services across the county of Somerset in England took a small number of systems offline, disrupting a limited number of services. It says most services work as normal and has not named the affected ones.",
+  "who_is_affected": "People in Somerset who use council services. The council says residents can use its services as normal unless they are told otherwise, and that it will say through its usual channels if a service is affected.",
+  "known": [
+    {
+      "text": "Somerset Council says its security systems detected an attempted cyberattack on its network in the week of Nov 30, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It took a small number of systems offline as a precaution, which disrupted a limited number of services.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "It is working with specialist partners, and says residents can use its services as normal unless told otherwise.",
+      "claim_id": "c007"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What kind of attack it was, which systems it reached and on which day it happened.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Who was behind it.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Which services are disrupted, and when they will be fully back."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 4",
+      "label": "Council's notice",
+      "detail": "2026; it says the attempted attack was earlier that week",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Somerset Council attacked? What it has said",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Which services are affected?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was personal data taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What kind of attack was it?",
+      "group": "how",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who was behind it?",
+      "group": "who",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is the council doing?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Somerset Council attempted cyberattack"
+    }
+  ]
+}
