@@ -1,6 +1,6 @@
 event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
 t001,2026-11-23T11:16:00-08:00,,,stated,MeridianLink reports a service disruption affecting DecisionLender 4,c004,
-t002,2026-11-24T07:47:00-08:00,,,stated,"MeridianLink says it is investigating a potential security incident, has paused the service and will ask customers to rotate integration credentials",c001,
+t002,2026-11-24T13:10:00-08:00,,,stated,"MeridianLink says it is investigating a potential security incident, has paused the service and will ask customers to rotate integration credentials",c001,
 t003,2026-11-25,,,stated,MeridianLink says it has quarantined the DecisionLender environment and is remediating the security incident,c003,
 t004,2026-12-02T08:20:00-08:00,,,stated,MeridianLink says DecisionLender services and partner integrations are restored; the Consumer Portal is still to come,c005,
 t005,2026-12-04T09:59:00-08:00,,,stated,MeridianLink says all DecisionLender integrations are active and targets restoring the Consumer Portal within 48 hours,c005,
