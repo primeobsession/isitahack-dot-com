@@ -1,0 +1,130 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-texas-ers-online-cyber-incident",
+  "title": "Employees Retirement System of Texas cyber incident and ERS OnLine outage, Dec 2026",
+  "also_called": [
+    "the ERS OnLine outage",
+    "the Texas ERS cyber incident"
+  ],
+  "subject": {
+    "name": "Texas ERS",
+    "kind": "government",
+    "about": "The Employees Retirement System of Texas (ERS) is the state agency that manages benefits for employees and retirees of State of Texas agencies and some higher education institutions.",
+    "about_url": "https://ers.texas.gov/About-ERS"
+  },
+  "lead_image": "ers-building-austin",
+  "images": [
+    {
+      "id": "ers-building-austin",
+      "title": "The Employees Retirement System of Texas building in Austin, 2026",
+      "file": "images/ers-building-austin.jpg",
+      "alt": "A pinkish granite office building of several storeys with deep horizontal bands and recessed windows, behind a low wall carrying the letters ERS and a sign reading The Employees Retirement System of Texas, with glass towers on either side.",
+      "caption": "The Employees Retirement System of Texas building in downtown Austin, photographed in April 2026.",
+      "credit": "ZhaoFJx, CC BY 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Employees_Retirement_System_of_Texas_Building.jpg",
+      "sha256": "83b2bd76eb340233e804b815a677e5aa3e9e3f346195299faacaa8db84e76cee",
+      "width": 1920,
+      "height": 1280
+    }
+  ],
+  "incident_type": "outage",
+  "answer_group": "hack-reported",
+  "service": {
+    "state": "down",
+    "claim_id": "c003"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-03",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Employees Retirement System of Texas, the Texas Commission on Environmental Quality, the Office of the Texas Governor, Texas Cyber Command, any news outlet, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "One Texas state agency's online member portal, used by current and former state employees across Texas. ERS says it provides health insurance for more than 552,500 people; how many of them the incident affects beyond losing the portal is not known.",
+  "who_is_affected": "Current and former Texas state employees and retirees who use ERS OnLine to manage their health and retirement benefits. The portal is down, and ERS asks members to phone it for help. ERS says pension payments and benefits have not been interrupted.",
+  "known": [
+    {
+      "text": "ERS OnLine, the portal state employees and retirees use to manage their benefits, is unavailable, and ERS has no estimate of when it will be back.",
+      "claim_id": "c003"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What kind of cyber incident it was, and whether anyone got into ERS's systems. ERS has declined to give a cause.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Whether any member data was taken. ERS says member data was not accessed, but nobody outside the agency has said the same.",
+      "question_id": "q003"
+    },
+    {
+      "text": "When ERS OnLine will be back."
+    },
+    {
+      "text": "Whether the incident is linked to the cyber incident reported by the Texas Commission on Environmental Quality the day before.",
+      "question_id": "q006"
+    }
+  ],
+  "figures": [
+    {
+      "value": "552,500+",
+      "label": "People ERS provides health insurance for",
+      "detail": "The agency's figure for everyone it covers, not a count of people affected",
+      "claim_id": "c008"
+    },
+    {
+      "value": "Dec 3",
+      "label": "ERS reported a cyber incident",
+      "detail": "2026; ERS OnLine suspended",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was ERS hacked? What it has said",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is ERS OnLine working, and are benefits paid?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was member data taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How many people does ERS serve?",
+      "group": "scale",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who is handling it?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it linked to the TCEQ incident?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the ERS OnLine outage"
+    }
+  ]
+}
