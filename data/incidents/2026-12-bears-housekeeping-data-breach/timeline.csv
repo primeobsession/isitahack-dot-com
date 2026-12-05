@@ -1,0 +1,6 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-11-17,,,stated,"Bears announces a separate customer-data leak through a breach at PLAID, the provider of its KARTE web tool",c011,
+t002,2026-12-01,,,stated,A third party takes customers' and staff members' personal data from Bears' core system,c001,
+t003,2026-12-02,,,stated,"Bears detects the anomaly, cuts off the access route and changes login credentials",c002,
+t004,2026-12-03,,,stated,Bears confirms that personal data was taken,c002,
+t005,2026-12-04,,,stated,"Bears announces that the data of 183,886 customers and staff was leaked and that it has told the privacy regulator and police",c003,
