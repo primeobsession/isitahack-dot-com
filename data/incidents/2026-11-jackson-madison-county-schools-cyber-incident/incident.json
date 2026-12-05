@@ -29,7 +29,7 @@
     }
   ],
   "incident_type": "outage",
-  "answer_group": "hack-reported",
+  "answer_group": "hack-stated",
   "service": {
     "state": "down",
     "claim_id": "c002"
@@ -42,28 +42,36 @@
   "verdict_approved_at": null,
   "size": "Local",
   "size_basis": "One school system in West Tennessee. WBBJ reports roughly 13,000 students, and the district's staff, are affected. Classes continue, and the district's cloud services still work.",
-  "who_is_affected": "Students, families and staff of the Jackson-Madison County School System. Schools are open and cloud services work, but the local network, internet access and locally hosted services are disrupted. The district says it will contact anyone whose personal information it finds was affected.",
+  "who_is_affected": "Students, families and staff of the Jackson-Madison County School System. Schools are open and cloud services work; the local network and internet access are disrupted, and the district aims to restore them by Dec 7, 2026. It says it will notify anyone whose data was compromised.",
   "known": [
+    {
+      "text": "The district says cyberattacks hit the school system and that it learned on Dec 4, 2026 that the attack resulted in the unauthorized release of confidential data.",
+      "claim_id": "c012"
+    },
     {
       "text": "Since about Nov 30, 2026 the district's local network, internet access and locally hosted services have been disrupted; cloud services work and classes go on.",
       "claim_id": "c002"
     },
     {
-      "text": "The district says it will contact people directly if it finds their personal information was affected.",
-      "claim_id": "c004"
+      "text": "The district says it will notify people whose information is found to have been compromised, as the law requires.",
+      "claim_id": "c014"
+    },
+    {
+      "text": "The district says its goal is to have its systems fully restored by Monday, Dec 7, 2026.",
+      "claim_id": "c015"
     }
   ],
   "not_known": [
     {
-      "text": "What kind of cybersecurity incident it was and who was behind it. The board chairman called it a ransom attack; the district has not said so.",
+      "text": "Who was behind the attack and how they got in. The board chairman called it a ransom attack; the district has not said so.",
       "question_id": "q001"
     },
     {
-      "text": "Whether any student, family or staff data was taken. The district has not answered that question.",
+      "text": "What confidential data was released and whose. The district says its investigation will determine this.",
       "question_id": "q002"
     },
     {
-      "text": "When the network and internet access will be back.",
+      "text": "Whether the district's systems will be fully back by its goal of Monday, Dec 7, 2026.",
       "question_id": "q003"
     }
   ],
