@@ -1,0 +1,141 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-bears-housekeeping-data-breach",
+  "title": "Bears housekeeping service data breach, Dec 2026",
+  "also_called": [
+    "the Bears data leak",
+    "the Bears key information leak"
+  ],
+  "subject": {
+    "name": "Bears",
+    "kind": "other",
+    "about": "Bears is a Tokyo company founded in 1999 that sends staff into people's homes for housekeeping, house cleaning, cooking, babysitting and help for older people. It also cleans offices and hotels.",
+    "about_url": "https://www.happy-bears.com/company/info"
+  },
+  "lead_image": "bears-notice",
+  "images": [
+    {
+      "id": "bears-notice",
+      "title": "Bears' notice of the December 2026 data leak",
+      "file": "images/bears-notice.jpg",
+      "alt": "A white web page with the Bears bear logo, headed News, showing a notice dated 2026.12.04 titled in Japanese as an apology and notice about a personal data leak caused by unauthorised access, with the count of 183,886 people and the list of leaked items.",
+      "caption": "Screenshot of Bears' notice, Dec 4, 2026. A contact phone number has been removed.",
+      "credit": "Bears, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "001570d8abb33fbb40ee469eda6dbe1688d9e36e373958fe9f35cb0fb070851c",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-01",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Bears, PLAID, the Personal Information Protection Commission, Nikkei, Cybersecurity.com, Teleport, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "Bears, a housekeeping company with about 66,000 registered staff, says the personal data of 183,886 customers and staff was taken, including bank account and key-management details. It says no card details were leaked.",
+  "who_is_affected": "People who use or used Bears' housekeeping and cleaning services, and people who work or worked for it. Bears is emailing those affected. It warns of fake emails posing as the company; customers who left a key with Bears may want to ask it what the leaked key information covers.",
+  "known": [
+    {
+      "text": "Bears says a third party got into its core system and took personal data on Dec 1, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "183,886 people are affected: 97,572 customers and 86,314 staff, Bears says.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "Names, addresses, phone numbers, emails, dates of birth, bank account details, key-management information and staff logins were among the data.",
+      "claim_id": "c004"
+    },
+    {
+      "text": "Bears reported the leak to Japan's privacy regulator and the police.",
+      "claim_id": "c006"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How the attacker got into Bears' core system.",
+      "question_id": "q007"
+    },
+    {
+      "text": "Who was behind it. No group's claim has been reported.",
+      "question_id": "q008"
+    },
+    {
+      "text": "What the leaked key-management information contains, and whether any customer's key or entry code is at risk.",
+      "question_id": "q004"
+    }
+  ],
+  "figures": [
+    {
+      "value": "183,886",
+      "label": "People affected",
+      "detail": "97,572 customers and 86,314 staff, Bears says",
+      "claim_id": "c003"
+    },
+    {
+      "value": "Dec 1",
+      "label": "Data taken",
+      "detail": "2026, detected Dec 2",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Bears hacked? What it has said",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was leaked?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is the key information a risk to homes?",
+      "group": "key",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How many people are affected?",
+      "group": "scale",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How did the attacker get in?",
+      "group": "how",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who was behind it?",
+      "group": "who",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has Bears done, and what does it advise?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Bears data leak"
+    }
+  ]
+}
