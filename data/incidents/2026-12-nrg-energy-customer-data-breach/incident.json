@@ -1,0 +1,118 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-nrg-energy-customer-data-breach",
+  "title": "NRG Energy customer data breach, Dec 2026",
+  "also_called": [
+    "the NRG data breach",
+    "the NRG Energy cyberattack"
+  ],
+  "subject": {
+    "name": "NRG Energy",
+    "kind": "energy",
+    "about": "NRG Energy is an American energy company headquartered in Houston, Texas. It generates electricity and sells it as a retail supplier to more than seven million customers in US states and Canadian provinces.",
+    "about_url": "https://en.wikipedia.org/wiki/NRG_Energy"
+  },
+  "lead_image": "nrg-stadium",
+  "images": [
+    {
+      "id": "nrg-stadium",
+      "title": "NRG Stadium in Houston at dusk, 2024",
+      "file": "images/nrg-stadium.jpg",
+      "alt": "A large lit-up stadium with a curved roof and a glass front at dusk, with the words nrg stadium on its facade, a busy car park in front and city buildings behind.",
+      "caption": "NRG Stadium in Houston, which carries NRG Energy's name, photographed in February 2024. The stadium is not involved in this incident.",
+      "credit": "Carlos.dkfi, CC0, via Wikimedia Commons",
+      "rights": "public-domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Nrg_stadium.jpg",
+      "sha256": "3781891bc2242d29b7ad138b1b86a95738d783792f345f84b7ed92dbbd79a0f6",
+      "width": 1920,
+      "height": 1280
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-03",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by NRG Energy, WFAA, the US Securities and Exchange Commission, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "NRG is one of the biggest US electricity retailers; WFAA reports it serves more than 8 million customers. NRG has not said how many customers or prospective customers had their information taken, so the number actually affected is not known.",
+  "who_is_affected": "Some NRG Energy customers and prospective customers, whose names, addresses and dates of birth NRG says were taken. NRG has not said how many people or which brands, and says it will make the notifications the law requires. NRG says electricity supply is not affected.",
+  "known": [
+    {
+      "text": "NRG Energy says an unauthorised third party obtained company data, including some customer information.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "NRG says the data appears to be mainly customers' and prospective customers' names, addresses and dates of birth.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "NRG says outside cybersecurity experts are investigating and it has told law enforcement and regulators.",
+      "claim_id": "c005"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many people's information was taken, and customers of which NRG brands.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Who took the data, how they got in and when.",
+      "question_id": "q005"
+    },
+    {
+      "text": "When affected customers will be told, and what NRG will offer them."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 4",
+      "label": "NRG's filing",
+      "detail": "2026; earliest event reported Dec 3",
+      "claim_id": "c008"
+    },
+    {
+      "value": "8 million+",
+      "label": "NRG customers",
+      "detail": "WFAA's figure for NRG's whole customer base, not the number affected",
+      "claim_id": "c011"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was NRG Energy hacked? What it has said",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was taken, and whose?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was electricity supply affected?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What NRG is doing about it",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the NRG Energy data breach"
+    }
+  ]
+}
