@@ -15,8 +15,8 @@
   "incident_type": "outage",
   "answer_group": "hack-stated",
   "service": {
-    "state": "down",
-    "claim_id": "c004"
+    "state": "partly-back",
+    "claim_id": "c023"
   },
   "status": "monitoring",
   "incident_date": "2026-12-02",
@@ -41,6 +41,10 @@
       "claim_id": "c004"
     },
     {
+      "text": "On Dec 5, 2026 the website showed only a temporary home page, saying TCEQ is responding to a cyber incident and some systems and services may be temporarily unavailable.",
+      "claim_id": "c023"
+    },
+    {
       "text": "TCEQ told the Texas Attorney General that its telephone, internet and VPN services have connectivity problems, and suspended public records deadlines from Dec 2 to Dec 8, 2026.",
       "claim_id": "c011"
     }
@@ -55,7 +59,7 @@
       "question_id": "q002"
     },
     {
-      "text": "When the website, phones and email will be back."
+      "text": "When the full website, phones and email will be back; the temporary home page of Dec 5, 2026 gives no date."
     },
     {
       "text": "Whether the cyber incident that took down the state employees' benefits portal, ERS OnLine, on Dec 3, 2026 has anything to do with TCEQ's.",
