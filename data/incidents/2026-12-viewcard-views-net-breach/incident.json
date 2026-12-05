@@ -16,7 +16,7 @@
   "incident_type": "breach",
   "answer_group": "hack-stated",
   "service": {
-    "state": "down",
+    "state": "back",
     "claim_id": "c005"
   },
   "status": "monitoring",
@@ -27,7 +27,7 @@
   "verdict_approved_at": null,
   "size": "Regional",
   "size_basis": "4,838 records of customers' personal details leaked, by Viewcard's count, and the member site and app used by VIEW Card holders in Japan are stopped. Card payments and station cash machines are not affected, it says.",
-  "who_is_affected": "VIEW Card holders in Japan, who cannot use the VIEW's NET member site or the VIEW Card app for now; Viewcard asks them to check their next bill by phone. Cards and VIEW ALTTE cash machines still work. Watch for a letter from Viewcard and be wary of unexpected calls, texts or post.",
+  "who_is_affected": "VIEW Card holders in Japan. VIEW's NET and the VIEW Card app were unavailable from Dec 1 to early Dec 5, 2026 and are back, Viewcard says; cards and VIEW ALTTE cash machines kept working. Watch for a letter from Viewcard and be wary of unexpected calls, texts or post.",
   "known": [
     {
       "text": "Viewcard says its member site VIEW's NET was accessed without authorization from outside and customers' personal information leaked.",
@@ -38,7 +38,7 @@
       "claim_id": "c003"
     },
     {
-      "text": "VIEW's NET and the VIEW Card app are stopped; card payments and VIEW ALTTE cash machines work as normal.",
+      "text": "Viewcard says VIEW's NET and the VIEW Card app, stopped from Dec 1, 2026, were restarted early on Dec 5, Japan time.",
       "claim_id": "c005"
     }
   ],
@@ -46,10 +46,6 @@
     {
       "text": "How the intruder got in, and who it was.",
       "question_id": "q004"
-    },
-    {
-      "text": "When VIEW's NET and the app will be back.",
-      "question_id": "q006"
     },
     {
       "text": "Whether anything beyond the 4,838 records was taken. Viewcard says no card-number leak has been confirmed; that is its own word.",
@@ -70,9 +66,9 @@
       "claim_id": "c002"
     },
     {
-      "value": "Stopped",
+      "value": "Back",
       "label": "VIEW's NET and app",
-      "detail": "Card payments still work",
+      "detail": "Restarted early on Dec 5, 2026, Viewcard says",
       "claim_id": "c005"
     }
   ],
