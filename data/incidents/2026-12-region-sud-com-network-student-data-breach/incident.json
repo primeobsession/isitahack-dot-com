@@ -1,0 +1,133 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-region-sud-com-network-student-data-breach",
+  "title": "COM Network breach exposing Région Sud lycée students' data, Dec 2026",
+  "also_called": [
+    "the Région Sud tablet data leak",
+    "the PACA lycée student data leak"
+  ],
+  "subject": {
+    "name": "Région Sud",
+    "kind": "government",
+    "about": "The Région Sud is the Provence-Alpes-Côte d'Azur Region, a French regional authority with its seat in Marseille. Its responsibilities include regional transport and lycées (upper secondary schools).",
+    "about_url": "https://www.maregionsud.fr/presse"
+  },
+  "lead_image": "lycee-vauvenargues-aix",
+  "images": [
+    {
+      "id": "lycee-vauvenargues-aix",
+      "title": "Lycée Vauvenargues in Aix-en-Provence, 2015",
+      "file": "images/lycee-vauvenargues-aix.jpg",
+      "alt": "A long pale-grey school building with a curved glass and metal roof, French and European flags over the entrance and a sign reading Lycée Vauvenargues, seen from a tree-lined street.",
+      "caption": "Lycée Vauvenargues, a state upper secondary school in Aix-en-Provence, photographed in 2015. The leak is at the contractor that manages the region's student tablets, not at any school's own systems.",
+      "credit": "Odejea, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aix-en-Provence_-_lyc%C3%A9e_Vauvenargues.JPG",
+      "sha256": "e4d2f8e23a76e18ebf4c5bb778d321dea1719a5e2e3019bbfca0f32ad640d50a",
+      "width": 1280,
+      "height": 960
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-reported",
+  "status": "monitoring",
+  "incident_date": "2026-12-01",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Région Sud, COM Network, the CNIL, CNRS, Inserm, Eiffage, FrenchBreaches, any news outlet, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "Lycée students, and possibly teachers and staff, across the Provence-Alpes-Côte d'Azur region. A hacker claims about 488,000 records; the Région has given no number and says the scale is still being established.",
+  "who_is_affected": "Lycée students in the Région Sud who were given a tablet, and possibly their teachers and school staff. The Région says the tablets still work normally and it will contact the people affected. Be wary of unexpected emails, texts or calls that mention your school.",
+  "known": [],
+  "not_known": [
+    {
+      "text": "How many people's data was taken. A hacker claims about 488,000 records; the Région has given no number.",
+      "question_id": "q003"
+    },
+    {
+      "text": "How the attacker got into COM Network's system.",
+      "question_id": "q006"
+    },
+    {
+      "text": "Who was behind the attack.",
+      "question_id": "q007"
+    },
+    {
+      "text": "What period the data covers, and whether passwords were taken."
+    }
+  ],
+  "figures": [
+    {
+      "value": "488,000",
+      "label": "Records the hacker claims to hold",
+      "detail": "Not verified; records, not people",
+      "claim_id": "c004"
+    },
+    {
+      "value": "Dec 1",
+      "label": "Région told of the attack",
+      "detail": "2026; leak confirmed Dec 2",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was COM Network hacked? What the Région has said",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How many people are affected?",
+      "group": "scale",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Do the tablets still work?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who uses COM Network, and were they affected?",
+      "group": "users",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How did the hacker get in?",
+      "group": "how",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who was behind it?",
+      "group": "who",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is being done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Région Sud data leak"
+    }
+  ]
+}
