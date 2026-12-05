@@ -1,0 +1,137 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-kontist-banking-platform-offline",
+  "title": "Kontist banking platform offline, Dec 2026",
+  "also_called": [
+    "the Kontist outage",
+    "the Kontist incident"
+  ],
+  "subject": {
+    "name": "Kontist",
+    "kind": "finance",
+    "about": "Kontist offers business bank accounts with automatic tax estimates to self-employed people, freelancers and small businesses in Germany. It has been part of the Ageras group since 2022, whose brands now go by the name Shine.",
+    "about_url": "https://kontist.com/about/"
+  },
+  "lead_image": "kontist-statement",
+  "images": [
+    {
+      "id": "kontist-statement",
+      "title": "Kontist's statement on the December 2026 incident",
+      "file": "images/kontist-statement.jpg",
+      "alt": "A white web page under a dark green banner saying, in German, that Kontist has taken its platform temporarily offline because of an incident. Below the Kontist by Shine logo and a login button reading 'Login - pausiert' is the heading 'Statement zum aktuellen Kontist Vorfall'.",
+      "caption": "Screenshot of Kontist's notice, Dec 5, 2026.",
+      "credit": "Kontist, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "d45d5113d1ca4647d1287c3fcaed7b09a9f97a06cfa2627e0c435b78d4b70942",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "service": {
+    "state": "down",
+    "claim_id": "c001"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-05",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Kontist, Shine, Solaris, Whitebox, Finanz-Szene, WinFuture, Caschys Blog, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "A German online business account used by self-employed people and small businesses is offline, so its customers cannot reach their accounts or make banking transactions through it. Kontist has not said how many customers it has or how many are affected.",
+  "who_is_affected": "Kontist customers, mostly self-employed people, freelancers and small businesses in Germany, cannot use the Kontist app or online banking while the platform is offline. Kontist asks them to be wary of unexpected messages claiming to be from it and to report any transaction they did not make.",
+  "known": [
+    {
+      "text": "Kontist took its app and online banking offline on Dec 5, 2026, as a precaution after finding an incident affecting some of its systems.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Kontist says it is working with outside experts to assess the incident and cannot yet say when service will be back.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Kontist warns customers about fake emails, texts and calls, and says it will never ask for a password, PIN, TAN or full card details.",
+      "claim_id": "c008"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What the incident was, and whether it was a cyberattack.",
+      "question_id": "q001"
+    },
+    {
+      "text": "Whether any customer's personal data was accessed or taken.",
+      "question_id": "q004"
+    },
+    {
+      "text": "When the app and online banking will work again."
+    },
+    {
+      "text": "How many customers are affected."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 5",
+      "label": "Platform taken offline",
+      "detail": "2026, from early on that Saturday, according to Finanz-Szene",
+      "claim_id": "c004"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Is Kontist working again?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What caused it?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is my money safe?",
+      "group": "money",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was personal data affected?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What should customers do?",
+      "group": "advice",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How did the outage unfold?",
+      "group": "timeline",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it linked to the Whitebox attack?",
+      "group": "whitebox",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Kontist outage"
+    }
+  ]
+}
