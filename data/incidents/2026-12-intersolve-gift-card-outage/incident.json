@@ -17,7 +17,7 @@
   "answer_group": "hack-stated",
   "service": {
     "state": "down",
-    "claim_id": "c025"
+    "claim_id": "c033"
   },
   "status": "monitoring",
   "incident_date": "2026-12-02",
@@ -26,7 +26,7 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "Intersolve says more than 80% of Dutch gift card transactions go through its platform, so cards from many well-known shops cannot be bought or used anywhere in the Netherlands, days before Sinterklaas. Which data the intruders took, and whose, is not known.",
+  "size_basis": "Intersolve says more than 80% of Dutch gift card transactions go through its platform, so cards from many well-known shops cannot be bought or used anywhere in the Netherlands, days before Sinterklaas. Intersolve says some personal data leaked; which data, and whose, it has not said.",
   "who_is_affected": "People in the Netherlands holding or buying gift cards run through Intersolve, including HEMA, Albert Heijn, bol, Primera and VVV gift cards; city passes for low-income residents in Amsterdam, The Hague and other cities; and Red Cross grocery and school meal cards. Shops are open.",
   "known": [
     {
@@ -38,16 +38,16 @@
       "claim_id": "c022"
     },
     {
-      "text": "On Dec 4, 2026 the platform was still offline, and Intersolve said it does not expect its services back that weekend.",
-      "claim_id": "c025"
+      "text": "Intersolve says it told customers directly on Dec 5, 2026 when it found their personal data had leaked.",
+      "claim_id": "c005"
+    },
+    {
+      "text": "On Dec 5, 2026 Intersolve said its services will stay unavailable until at least the end of Monday, Dec 7.",
+      "claim_id": "c033"
     },
     {
       "text": "Intersolve says more than 80% of Dutch gift card transactions go through its platform.",
       "claim_id": "c008"
-    },
-    {
-      "text": "HEMA says its gift cards, vouchers, HEMA card and advent calendar are not working.",
-      "claim_id": "c009"
     },
     {
       "text": "Amsterdam says its Stadspas, a city pass for residents on low incomes, does not work because of an outage at its partner Intersolve.",
@@ -60,11 +60,11 @@
       "question_id": "q006"
     },
     {
-      "text": "Which data the intruders took, and whose: Intersolve says it is still investigating and will tell the customers involved.",
+      "text": "Which personal data leaked, whose, and how many people: Intersolve says it has told the customers involved but has not said publicly.",
       "question_id": "q004"
     },
     {
-      "text": "When gift cards will work again: Intersolve said on Dec 4, 2026 that it does not expect its services back that weekend.",
+      "text": "When gift cards will work again: Intersolve said on Dec 5, 2026 that its services stay unavailable until at least the end of Monday, Dec 7.",
       "question_id": "q003"
     },
     {
@@ -86,10 +86,10 @@
       "claim_id": "c001"
     },
     {
-      "value": "Not by Dec 6",
+      "value": "After Dec 7",
       "label": "Expected return of services",
-      "detail": "Intersolve does not expect services back this weekend (Dec 4, 2026)",
-      "claim_id": "c025"
+      "detail": "Intersolve: down until at least the end of Monday, Dec 7 (said Dec 5)",
+      "claim_id": "c033"
     }
   ],
   "sections": [
