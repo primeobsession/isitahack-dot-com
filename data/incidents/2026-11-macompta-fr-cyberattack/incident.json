@@ -16,8 +16,8 @@
   "incident_type": "attack",
   "answer_group": "hack-stated",
   "service": {
-    "state": "partly-back",
-    "claim_id": "c013"
+    "state": "back",
+    "claim_id": "c014"
   },
   "status": "monitoring",
   "incident_date": "2026-11-30",
@@ -27,7 +27,7 @@
   "verdict_approved_at": null,
   "size": "Regional",
   "size_basis": "MaCompta.fr says more than 100,000 users across France have used its accounting, invoicing and payroll tools, and its whole platform was closed. It has not said how many customers it has now or how many were affected.",
-  "who_is_affected": "Businesses, associations, self-employed people and accounting firms in France that use MaCompta.fr for invoicing, bookkeeping, payroll or tax returns. They could not reach their accounts from Nov 30, 2026; the app's sign-in page was back on Dec 3. Whether their data was taken is not known.",
+  "who_is_affected": "Businesses, associations, self-employed people and accounting firms in France that use MaCompta.fr for invoicing, bookkeeping, payroll or tax returns. They could not reach their accounts from Nov 30, 2026; the company says access has been back since Dec 3. Whether their data was taken is not known.",
   "known": [
     {
       "text": "MaCompta.fr says it detected a cyberattack on its information systems at 9 p.m. on Nov 30, 2026.",
@@ -51,11 +51,11 @@
       "text": "How the attackers got in, and whether it was ransomware. The company has not said."
     },
     {
-      "text": "Whether electronic invoices could still be sent and received through MaCompta.fr while the platform was closed.",
-      "question_id": "q004"
+      "text": "How many customers were affected, and whether the CNIL has been told."
     },
     {
-      "text": "How many customers were affected, and whether the CNIL has been told."
+      "text": "Whether the company's account that its e-invoicing platform was never compromised holds; nobody outside it has said so.",
+      "question_id": "q004"
     }
   ],
   "figures": [
