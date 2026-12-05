@@ -19,7 +19,7 @@
   "incident_date": "2026-11-30",
   "service": {
     "state": "back",
-    "claim_id": "c011"
+    "claim_id": "c012"
   },
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by the State Bar of Texas, the Texas Attorney General, any news outlet, or anyone else named.",
   "main_question_id": "q001",
@@ -27,19 +27,19 @@
   "verdict_approved_at": null,
   "size": "Regional",
   "size_basis": "The main website of the body every Texas lawyer must belong to was offline from about Nov 30 to Dec 3, 2026. The separate course-site breach affected 3,439 Texans, by the Bar's filing. No public source says attorney data was taken.",
-  "who_is_affected": "Texas lawyers, who use texasbar.com for membership and continuing legal education reporting; the site is back, and the Bar says revised reporting deadlines will be announced. 3,439 TexasBarCLE customers should watch for the Bar's notice and check card and bank statements.",
+  "who_is_affected": "Texas lawyers, who use texasbar.com for membership and continuing legal education reporting; the site is back, and the Bar is giving a 30-day extension for deadlines affected by the outage. 3,439 TexasBarCLE customers should watch for the Bar's notice and check card and bank statements.",
   "known": [
     {
-      "text": "texasbar.com was offline from about Nov 30 and was loading normally again on the morning of Dec 3, 2026.",
-      "claim_id": "c011"
+      "text": "texasbar.com was offline from about Nov 30, 2026; the Bar said on Dec 3 that its website and services are back online.",
+      "claim_id": "c012"
     },
     {
       "text": "The State Bar of Texas reported a breach of names and financial information of 3,439 Texans to the Texas Attorney General, listed Nov 23, 2026.",
       "claim_id": "c005"
     },
     {
-      "text": "Continuing legal education reporting deadlines are extended during the outage.",
-      "claim_id": "c008"
+      "text": "The Bar is giving a 30-day extension for deadlines, and relief from some fees, affected by the outage.",
+      "claim_id": "c013"
     }
   ],
   "not_known": [
@@ -48,7 +48,7 @@
       "question_id": "q001"
     },
     {
-      "text": "When exactly texasbar.com went offline and came back, and when revised reporting deadlines will be set."
+      "text": "When exactly texasbar.com went offline, and which deadlines and fees the 30-day extension covers."
     },
     {
       "text": "Which outside vendor runs TexasBarCLE, and how its site was breached."
