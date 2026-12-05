@@ -60,11 +60,11 @@
   ],
   "not_known": [
     {
-      "text": "Which systems were hit, and whether any data was taken. Officials say they have seen no sign of a sensitive data leak so far.",
+      "text": "Which systems were hit, and whether any data was taken. Officials say they have seen no sign of a sensitive data leak so far and are still checking.",
       "question_id": "q002"
     },
     {
-      "text": "Whether the asset-declaration outage was caused by the attack.",
+      "text": "Why the asset-declaration platform went down: because of the attack, for upgrade work, or taken down by officials to harden it.",
       "question_id": "q003"
     },
     {
