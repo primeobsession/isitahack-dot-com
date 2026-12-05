@@ -1,0 +1,119 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-11st-personal-data-leak",
+  "title": "11st personal data leak, South Korea, Dec 2026",
+  "also_called": [
+    "the 11번가 data leak",
+    "the 11st seller data breach"
+  ],
+  "subject": {
+    "name": "11st",
+    "kind": "online-service",
+    "about": "11st (11번가) is a South Korean online marketplace that began in February 2008, where sellers list goods for shoppers to buy. It is run by 11st Co., Ltd., part of the SK Group.",
+    "about_url": "https://ko.wikipedia.org/wiki/11번가"
+  },
+  "no_photo": "Looked on Wikimedia Commons for 11st and its offices and found no photograph of either. 11st's own site served an empty page to the headless browser, so no screenshot of a notice could be taken.",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-03",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by 11st, SK Group, the Personal Information Protection Commission, the Korea Internet and Security Agency, ZDNet Korea, Hankyung, Electronic Times, Etoday, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Local",
+  "size_basis": "One company and 7,485 of the sellers and customers who use it, according to 11st. Most of the data was sellers' contact details that were already shown on product pages.",
+  "who_is_affected": "7,485 people who sell or shop on 11st, most of them sellers. 11st says it has told each of them by text and email. Anyone affected should be wary of unexpected calls, texts and emails that use their name or number.",
+  "known": [
+    {
+      "text": "11st says an abnormal outside access to its systems exposed the personal data of 7,485 people.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says it found the access on Dec 3, 2026, blocked it, and fixed weaknesses in its website.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "11st says most of those affected are sellers, whose names, mobile numbers and emails were shown on product pages; for customers it was mostly mobile numbers.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "11st reported the leak to the Personal Information Protection Commission and KISA on Dec 4 and told those affected on Dec 5.",
+      "claim_id": "c005"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How the outside access happened, and who was behind it.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Whether anyone outside 11st has checked its statement that passwords and card details were not taken.",
+      "question_id": "q002"
+    },
+    {
+      "text": "What 11st's own notice says word for word: its website could not be read on Dec 5, 2026."
+    }
+  ],
+  "figures": [
+    {
+      "value": "7,485",
+      "label": "People whose data leaked",
+      "detail": "mostly sellers, according to 11st",
+      "claim_id": "c001"
+    },
+    {
+      "value": "61",
+      "label": "Name and number leaked together",
+      "detail": "customer cases, according to 11st",
+      "claim_id": "c003"
+    },
+    {
+      "value": "Dec 3",
+      "label": "Access found and blocked",
+      "detail": "2026, according to 11st",
+      "claim_id": "c002"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was 11st hacked? What the company has said",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was exposed?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "When did it happen?",
+      "group": "when",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How did it happen, and who was behind it?",
+      "group": "who",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has 11st done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the 11st data leak"
+    }
+  ]
+}
