@@ -1,0 +1,5 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-12-02,,"Wed Dec 2, 2026",stated,WFAA sends NRG questions about a possible cyberattack,c009,
+t002,2026-12-03,,,stated,"Date of the earliest event reported in NRG's filing",c008,
+t003,2026-12-04,,,stated,"NRG files a Form 8-K saying an unauthorised third party obtained company data, including some customer information",c001,
+t004,2026-12-04T21:44:00-06:00,,,stated,WFAA reports the breach and says the filing gives no count of the customers affected,c006,
