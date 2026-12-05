@@ -33,7 +33,7 @@
   "answer_group": "hack-stated",
   "service": {
     "state": "down",
-    "claim_id": "c007"
+    "claim_id": "c019"
   },
   "status": "monitoring",
   "incident_date": "2026-12-04",
@@ -43,7 +43,7 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "The government confirms an attack on systems run by the secretariat that hosts most of Greece's public digital services. Which systems were hit is not known; the only service reported down is the asset-declaration platform, and whether that is linked is unclear.",
-  "who_is_affected": "Not yet clear. People filing asset declarations could not reach the online platform on Dec 4, 2026. The government has not said whether citizens' data or any other public service was affected.",
+  "who_is_affected": "Not yet clear. People filing asset declarations have not been able to use the online platform since Dec 4, 2026; on Dec 5 it showed a notice saying it is unavailable because of an upgrade. The government has not said whether citizens' data or any other public service was affected.",
   "known": [
     {
       "text": "Greece's Ministry of Digital Governance says its General Secretariat for Information Systems detected a cyberattack on systems it runs.",
@@ -64,7 +64,7 @@
       "question_id": "q002"
     },
     {
-      "text": "Why the asset-declaration platform went down: because of the attack, for upgrade work, or taken down by officials to harden it.",
+      "text": "Why the asset-declaration platform went down. Secretariat sources quoted by a newspaper say it is upgrade work unrelated to the attack; no official has said so on the record.",
       "question_id": "q003"
     },
     {
