@@ -1,0 +1,137 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-autobacs-autostyle-breach",
+  "title": "Autobacs Seven Autostyle web shop breach, Dec 2026",
+  "also_called": [
+    "the Autobacs data breach",
+    "the Autostyle breach"
+  ],
+  "subject": {
+    "name": "Autobacs",
+    "kind": "other",
+    "about": "Autobacs Seven is a Japanese company that runs the AUTOBACS chain of car-supplies and car-service stores, founded in Osaka in 1974, with about 500 stores across Japan selling tyres, car electronics and accessories and doing inspections and repairs. It also sells car products through its own online shops.",
+    "about_url": "https://www.autobacs.co.jp/en/company/company_guide/gyoutai/autobacs.html"
+  },
+  "lead_image": "autobacs-higashi-osaka",
+  "images": [
+    {
+      "id": "autobacs-higashi-osaka",
+      "title": "The AUTOBACS store in Higashi-Osaka, 2019",
+      "file": "images/autobacs-higashi-osaka.jpg",
+      "alt": "A roadside AUTOBACS car-supplies store with a tall orange AUTOBACS sign on two white posts, banners for tyres and vehicle inspections, and a beige building beside it under a grey sky.",
+      "caption": "An AUTOBACS store in Higashi-Osaka, Japan, photographed in 2019. The breach was at Autobacs Seven's Autostyle online shop, not at this store.",
+      "credit": "Tokumeigakarinoaoshima, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:AUTOBACS_SEVEN_Higashi-Osaka_store.jpg",
+      "sha256": "7af395a003c335fbbdb6d35b8f2e25371be264d4f916250076664650150b1942",
+      "width": 1920,
+      "height": 1440
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c006"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-11-28",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Autobacs Seven, PLAID, NHK, MOTA, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Local",
+  "size_basis": "One company's specialist online shop for car parts: up to 38,510 members, plus 117,170 delivery-address entries, by Autobacs Seven's count. Its stores and main shopping site are not named as affected.",
+  "who_is_affected": "Autostyle members and people whose addresses were on past orders. Autobacs is emailing them from Dec 4, 2026. It asks people to delete unexpected Autostyle emails without opening links and to beware of scam emails, texts or calls. The shop is closed for now.",
+  "known": [
+    {
+      "text": "Autobacs Seven says an outsider exploited a vulnerability in its Autostyle web shop between Nov 28 and Nov 30, 2026.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "It says names, email addresses, postal addresses and phone numbers of up to 38,510 members, and 117,170 delivery-address entries, may have been taken.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "It says the intruder used the shop's own email system to send about 32,700 notification emails to customers.",
+      "claim_id": "c005"
+    },
+    {
+      "text": "The shop is shut, with no date given for reopening.",
+      "claim_id": "c006"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who was behind the intrusion.",
+      "question_id": "q006"
+    },
+    {
+      "text": "Whether the data has been misused."
+    },
+    {
+      "text": "Which vulnerability was exploited, and when the shop will reopen."
+    }
+  ],
+  "figures": [
+    {
+      "value": "38,510",
+      "label": "Members whose data may have been taken",
+      "detail": "plus 117,170 delivery-address entries",
+      "claim_id": "c003"
+    },
+    {
+      "value": "32,700",
+      "label": "Emails sent by the intruder",
+      "detail": "about; Nov 28-30, 2026",
+      "claim_id": "c005"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Autostyle hacked? What Autobacs has said",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What were the emails?",
+      "group": "emails",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is the shop working?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has Autobacs done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it linked to the earlier KARTE leak?",
+      "group": "related",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Autostyle breach"
+    }
+  ]
+}

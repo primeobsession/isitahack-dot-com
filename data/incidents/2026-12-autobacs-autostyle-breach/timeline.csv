@@ -1,0 +1,5 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-11-28,,Nov 28 to Nov 30,stated,"An outsider has unauthorised access to the Autostyle web shop and uses its email system to send about 32,700 notification emails to customers",c001,
+t002,2026-11-30,,,stated,"Autobacs Seven detects the intrusion, cuts the server's outside connection and stops the Autostyle service",c007,
+t003,2026-12-04,,,stated,"Autobacs Seven announces the intrusion: data on up to 38,510 members may have been taken; it begins notifying affected customers",c003,
+t004,2026-12-04T16:57:00+09:00,,,stated,NHK reports the announcement,c001,
