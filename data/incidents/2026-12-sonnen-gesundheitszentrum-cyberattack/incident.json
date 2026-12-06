@@ -1,0 +1,138 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-sonnen-gesundheitszentrum-cyberattack",
+  "title": "Sonnen-Gesundheitszentrum cyberattack and patient data theft, Munich, Nov-Dec 2026",
+  "also_called": [
+    "the Munich doctors' practices hack",
+    "the Bavaria patient data theft"
+  ],
+  "subject": {
+    "name": "SOGZ (Munich)",
+    "kind": "health",
+    "about": "SOGZ, the Sonnen-Gesundheitszentrum GmbH, is a Munich-based network of doctors' practices of different specialties in Bavaria, which it provides with central services. It grew from a single specialist practice started in 2013.",
+    "about_url": "https://www.sonnen-gesundheitszentrum.de/"
+  },
+  "lead_image": "sogz-notice",
+  "images": [
+    {
+      "id": "sogz-notice",
+      "title": "Sonnen-Gesundheitszentrum's notice on the cyberattack, updated Dec 1, 2026",
+      "file": "images/sogz-notice.jpg",
+      "alt": "The Sonnen-Gesundheitszentrum website header above its notice 'Aktuelle Informationen zum Praxisbetrieb', updated on December 1, 2026, saying the practice is open with limits after a cyberattack in which unknown parties reached part of its IT and some patient data.",
+      "caption": "Screenshot of Sonnen-Gesundheitszentrum's notice, Dec 1, 2026.",
+      "credit": "Sonnen-Gesundheitszentrum, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "9d278d209ec0b2263701b7ea239693c03ee85dd236049493e2975cfa243e6679",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "incident_type": "attack",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "partly-back",
+    "claim_id": "c003"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-11-18",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Sonnen-Gesundheitszentrum, its practices, the Bavarian prosecutors, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "A network of 41 practices and care centres in Munich and southern Bavaria, according to the Süddeutsche Zeitung. Prosecutors put the patients affected at up to 225,000; the centre gives no number.",
+  "who_is_affected": "Patients of practices in the Sonnen-Gesundheitszentrum network in Munich and southern Bavaria, up to 225,000 people according to prosecutors. The centre says it has told those affected personally; patients are advised to be wary of unexpected emails, calls and texts.",
+  "known": [
+    {
+      "text": "Sonnen-Gesundheitszentrum says unknown attackers got into part of its IT in a cyberattack and had access to patient data.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It first told patients about the cyberattack on Nov 18, 2026, and shut down its systems when the attack became known.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Its practice is open but cannot be reached by phone or email, and new appointments cannot be booked online or by phone.",
+      "claim_id": "c003"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether the stolen patient data has been published.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Who is behind the attack and the extortion attempt.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Exactly how many patients, and which of the network's practices, are affected: prosecutors say up to 225,000, the centre says a small part of its data.",
+      "question_id": "q006"
+    },
+    {
+      "text": "When the attackers got in, and how."
+    }
+  ],
+  "figures": [
+    {
+      "value": "225,000",
+      "label": "Patients affected, at most",
+      "detail": "Bavarian cybercrime prosecutors, via dpa",
+      "claim_id": "c006"
+    },
+    {
+      "value": "41",
+      "label": "Practices and care centres linked to it",
+      "detail": "According to the Süddeutsche Zeitung",
+      "claim_id": "c009"
+    },
+    {
+      "value": "Nov 18",
+      "label": "First notice of the attack",
+      "detail": "On the centre's website",
+      "claim_id": "c002"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Sonnen-Gesundheitszentrum hacked? What it has said",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Whose data was taken, and how much?",
+      "group": "scale",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Can patients reach their practice?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has the centre done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is Sonnen-Gesundheitszentrum?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Sonnen-Gesundheitszentrum attack"
+    }
+  ]
+}
