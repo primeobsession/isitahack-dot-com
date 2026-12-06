@@ -32,7 +32,7 @@
   "answer_group": "unclear",
   "service": {
     "state": "partly-back",
-    "claim_id": "c011"
+    "claim_id": "c013"
   },
   "status": "monitoring",
   "incident_date": "2026-12-05",
@@ -41,7 +41,7 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "Standard Chartered has suspended internet and mobile banking in countries it has not named. Its pages show notices in Malaysia and Taiwan, and earlier Hong Kong; Singapore was down on Dec 6; one report adds India, Pakistan, Kenya and Botswana. Customer numbers are not given.",
+  "size_basis": "Standard Chartered has suspended internet and mobile banking in countries it has not named. Its pages show notices in Hong Kong, Malaysia and Taiwan; Singapore was down on Dec 6; one report adds India, Pakistan, Kenya and Botswana. Customer numbers are not given.",
   "who_is_affected": "Standard Chartered's personal and business customers who bank online or through the SC Mobile app in the markets where it has suspended those services. The bank says they can still call its contact centres, use its automated banking services or visit a branch.",
   "known": [
     {
@@ -65,8 +65,8 @@
       "claim_id": "c012"
     },
     {
-      "text": "Its Hong Kong home page said early on Dec 6, 2026 that Online Banking remained unavailable while it added security measures; that notice was gone by about 5 a.m. UTC the same day.",
-      "claim_id": "c008"
+      "text": "Its Hong Kong home page says mobile banking there resumed on Dec 6, 2026, and that it is testing added security measures before restoring online banking as soon as possible.",
+      "claim_id": "c013"
     }
   ],
   "not_known": [
@@ -79,7 +79,7 @@
       "question_id": "q002"
     },
     {
-      "text": "When online banking will be back. Singapore's mobile app returned on Dec 6, 2026; online banking there, and online and mobile banking in Malaysia, were still down.",
+      "text": "When online banking will be back. By Dec 6, 2026 mobile banking was back in Hong Kong, Taiwan and Singapore; online banking there, and both services in Malaysia, were still down.",
       "question_id": "q003"
     },
     {
