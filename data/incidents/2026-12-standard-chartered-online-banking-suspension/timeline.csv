@@ -1,5 +1,6 @@
 event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
 t001,2026-12-05T07:00:00+08:00,,About 7 am Singapore time,approximate,"Reports of problems with Standard Chartered Singapore start to appear on an outage tracker, The Straits Times reports",c007,
 t002,2026-12-05T14:00:00+08:00,,About 2 pm Singapore time,approximate,"Standard Chartered Singapore says on Facebook that it is working to restore normal services, The Straits Times reports",c005,
-t003,2026-12-06,,,stated,"Standard Chartered's group website says internet and mobile banking are suspended in a number of markets as a precaution while it adds security controls",c001,"The notice is undated; it was read on the bank's group and Hong Kong sites on Dec 6, 2026 (Singapore time)."
+t003,2026-12-06,,,stated,Standard Chartered's group website says internet and mobile banking are suspended in a number of markets as a precaution while it adds security controls,c001,"The notice is undated; it was read on the bank's group and Hong Kong sites on Dec 6, 2026 (Singapore time)."
 t004,2026-12-06T08:00:00+08:00,,Morning of Dec 6 Singapore time,approximate,"Online and mobile banking in Singapore are still unavailable, more than 18 hours after the disruption began, The Straits Times reports",c005,
+t005,2026-12-06T04:00:00+00:00,,By about 4 a.m. UTC,approximate,"Standard Chartered's group website no longer carries its suspension notice; its Hong Kong page says Online Banking remains unavailable while it adds security measures, with SC Mobile open",c008,

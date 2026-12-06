@@ -32,7 +32,7 @@
   "answer_group": "unclear",
   "service": {
     "state": "down",
-    "claim_id": "c003"
+    "claim_id": "c008"
   },
   "status": "monitoring",
   "incident_date": "2026-12-05",
@@ -55,6 +55,10 @@
     {
       "text": "Its Malaysian home page says Online Banking and SC Mobile are currently unavailable.",
       "claim_id": "c004"
+    },
+    {
+      "text": "Its Hong Kong home page said on Dec 6, 2026 that Online Banking remains unavailable while it adds security measures, and that SC Mobile and its hotline remain open.",
+      "claim_id": "c008"
     }
   ],
   "not_known": [
