@@ -1,0 +1,121 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-standard-chartered-online-banking-suspension",
+  "title": "Standard Chartered online and mobile banking suspension, Dec 2026",
+  "also_called": [
+    "the Standard Chartered outage",
+    "the StanChart online banking outage"
+  ],
+  "subject": {
+    "name": "Standard Chartered",
+    "kind": "finance",
+    "about": "Standard Chartered is an international bank serving clients across Asia, Africa and the Middle East. It runs local banks, with online banking and the SC Mobile app, in markets such as Hong Kong, Singapore, India, Malaysia, Kenya and the United Arab Emirates.",
+    "about_url": "https://www.sc.com/en/about/"
+  },
+  "lead_image": "sc-hong-kong-entrance",
+  "images": [
+    {
+      "id": "sc-hong-kong-entrance",
+      "title": "An entrance to the Standard Chartered Bank Building in Hong Kong",
+      "file": "images/sc-hong-kong-entrance.jpg",
+      "alt": "A wide indoor walkway with green floor mats and pale panelled walls, with a lit Standard Chartered sign on the right wall and people walking away from the camera down a corridor.",
+      "caption": "An entrance to the Standard Chartered Bank Building in Central, Hong Kong, photographed in July 2022.",
+      "credit": "NAU JAG 202 HWOAM, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:HK_%E4%B8%AD%E7%92%B0_Central_%E6%B8%A3%E6%89%93%E9%8A%80%E8%A1%8C%E5%A4%A7%E5%BB%88_Standard_Chartered_Bank_Building_Queen%27s_Road_Central_July_2022_Px3_02.jpg",
+      "sha256": "48d91b5195954a5d16c97d71cf068f8acc133a79f18be1d1252ed338414f83c2",
+      "width": 1920,
+      "height": 1440
+    }
+  ],
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "service": {
+    "state": "down",
+    "claim_id": "c003"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-05",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Standard Chartered, The Straits Times, Zhitong, Goody Feed, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Standard Chartered has suspended internet and mobile banking in a number of countries it has not named. Its own pages show notices in Hong Kong and Malaysia, Singapore was still down on Dec 6, and one report adds India, Pakistan, Kenya and Botswana. It has not said how many customers are affected.",
+  "who_is_affected": "Standard Chartered's personal and business customers who bank online or through the SC Mobile app in the markets where it has suspended those services. The bank says they can still call its contact centres, use its automated banking services or visit a branch.",
+  "known": [
+    {
+      "text": "Standard Chartered says it has temporarily suspended internet and mobile banking in a number of markets as a precaution while it adds security controls.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says customers can call its contact centres, use automated banking or visit a branch in the meantime.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "Its Malaysian home page says Online Banking and SC Mobile are currently unavailable.",
+      "claim_id": "c004"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether anyone attacked or got into Standard Chartered's systems.",
+      "question_id": "q001"
+    },
+    {
+      "text": "Which markets are affected; the bank has not named them.",
+      "question_id": "q002"
+    },
+    {
+      "text": "When online and mobile banking will be back.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Whether any customer data or money was affected.",
+      "question_id": "q005"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 5",
+      "label": "Trouble began",
+      "detail": "about 7 am in Singapore, by outage-tracker reports",
+      "claim_id": "c007"
+    },
+    {
+      "value": "18+ hours",
+      "label": "Down in Singapore",
+      "detail": "as of the morning of Dec 6",
+      "claim_id": "c005"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was it a cyberattack? What Standard Chartered has said",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Where is it down?",
+      "group": "where",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Standard Chartered outage"
+    }
+  ]
+}
