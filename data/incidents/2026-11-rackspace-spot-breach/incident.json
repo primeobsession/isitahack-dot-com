@@ -4,7 +4,9 @@
   "title": "Rackspace Spot breach, Nov 2026",
   "subject": {
     "name": "Rackspace Spot",
-    "kind": "online-service"
+    "kind": "online-service",
+    "about": "Rackspace Spot is a managed Kubernetes service run by the cloud company Rackspace. It rents out spare cloud computing capacity through a market, at prices Rackspace says can be up to 90% below fixed-rate servers.",
+    "about_url": "https://spot.rackspace.com/docs/en/what-is-spot"
   },
   "incident_type": "breach",
   "answer_group": "hack-stated",
