@@ -1,7 +1,7 @@
 source_id,source_url,source_name,source_tier,independence_group,source_date,retrieved_at,archive_url,link_status,last_checked
-s001,https://status.pipedream.com/incidents/b0z0nrj3gdk9,"Pipedream status page: Outage, incident report (updates of Dec 4, 2026)",1,pipedream,2026-12-04,2026-12-05T05:26:06-05:00,,ok,2026-12-05T14:12:06-05:00
-s002,https://status.pipedream.com/,Pipedream status page: current state of its services,1,pipedream,2026-12-05,2026-12-05T05:26:06-05:00,,ok,2026-12-05T14:12:06-05:00
-s003,https://pipedream.com/,Pipedream home page: notice that the service is disabled,1,pipedream,,2026-12-05T05:26:06-05:00,,ok,2026-12-05T14:12:06-05:00
+s001,https://status.pipedream.com/incidents/b0z0nrj3gdk9,"Pipedream status page: Outage, incident report (updates of Dec 4 and 5, 2026)",1,pipedream,2026-12-05,2026-12-05T20:10:00-05:00,,ok,2026-12-05T20:10:00-05:00
+s002,https://status.pipedream.com/,Pipedream status page: current state of its services,1,pipedream,2026-12-06,2026-12-05T20:10:00-05:00,,ok,2026-12-05T20:10:00-05:00
+s003,https://pipedream.com/,Pipedream home page: notice that the service is disabled,1,pipedream,,2026-12-05T20:10:00-05:00,,ok,2026-12-05T20:10:00-05:00
 s004,https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE,Perplexity status page: Third-party Computer connectors unavailable,1,perplexity,2026-12-04,2026-12-05T05:26:06-05:00,,ok,2026-12-05T08:12:56-05:00
 s005,https://status.perplexity.com/incidents/01M910J9KVFNZVQ1SESSS2VFZF,Perplexity status page: Slack integrations unavailable,1,perplexity,2026-12-04,2026-12-05T05:26:06-05:00,,ok,2026-12-05T08:12:56-05:00
 s006,https://www.sec.gov/Archives/edgar/data/1327811/000132781126000010/wday-01312026x991.htm,"Workday, Inc.: fourth-quarter fiscal 2026 results, exhibit 99.1 to Form 8-K filed with the US SEC, Feb 24, 2026",1,workday,2026-02-24,2026-12-05T05:26:06-05:00,,ok,2026-12-05T05:26:06-05:00
