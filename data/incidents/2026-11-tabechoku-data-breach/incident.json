@@ -17,7 +17,7 @@
   "answer_group": "hack-stated",
   "service": {
     "state": "partly-back",
-    "claim_id": "c009"
+    "claim_id": "c022"
   },
   "status": "monitoring",
   "incident_date": "2026-11-27",
@@ -27,19 +27,19 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "A nationwide shopping site in Japan: the leak covers its members, former members, buyers without accounts, gift recipients, hometown tax donors and producers. The company has not yet said how many people that is.",
-  "who_is_affected": "Anyone who bought, received a gift, donated or sold through Tabechoku, including former members. Purchases are stopped; logging in and order history work. Change reused passwords, watch for fake messages and check card and atone statements.",
+  "who_is_affected": "Anyone who bought, received a gift, donated or sold through Tabechoku, including former members. The site restarted on Dec 6, 2026; buyers must reset their password at first login. Change reused passwords and watch for fake messages.",
   "known": [
     {
       "text": "Vivid Garden says an outsider exploited a software vulnerability and got into Tabechoku's servers from 4:57 PM Japan time on Nov 27.",
       "claim_id": "c001"
     },
     {
-      "text": "It says personal data of customers and producers leaked, and lists producers' bank payout details and hashed passwords among the data that may have leaked; not every item leaked for everyone, it says.",
+      "text": "It says personal data of customers and producers leaked, with hashed passwords among the data that may have leaked; not every item leaked for everyone, it says.",
       "claim_id": "c002"
     },
     {
-      "text": "Purchases have been stopped since Nov 27, with no restart date; logging in and checking orders work.",
-      "claim_id": "c009"
+      "text": "Tabechoku restarted on Dec 6, 2026, after purchases had been stopped since Nov 27; some subscription and fruit-selection deliveries are to restart later.",
+      "claim_id": "c022"
     }
   ],
   "not_known": [
