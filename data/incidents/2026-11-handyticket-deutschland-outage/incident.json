@@ -17,7 +17,7 @@
   "answer_group": "unclear",
   "service": {
     "state": "down",
-    "claim_id": "c008"
+    "claim_id": "c024"
   },
   "lead_image": "dresden-tram",
   "images": [
@@ -62,8 +62,8 @@
       "claim_id": "c002"
     },
     {
-      "text": "Digital tickets were still unavailable in Dresden and elsewhere at about 6 a.m. German time on Dec 3, 2026.",
-      "claim_id": "c008"
+      "text": "INIT said on Dec 4, 2026 that tickets still cannot be bought or shown in the affected apps and that it has begun rebuilding its systems, with no date for their return.",
+      "claim_id": "c024"
     }
   ],
   "not_known": [
@@ -72,11 +72,11 @@
       "question_id": "q001"
     },
     {
-      "text": "Whether customers' personal data was accessed or taken.",
+      "text": "Whether customers' personal data was accessed or taken. INIT said on Dec 4 that, so far, it has no indications that personal data left its systems; no authority has said the same.",
       "question_id": "q002"
     },
     {
-      "text": "When digital tickets will work again.",
+      "text": "When digital tickets will work again. INIT said on Dec 4 that rebuilding has begun but gave no date.",
       "question_id": "q003"
     },
     {
@@ -87,7 +87,7 @@
     {
       "value": "Nov 26",
       "label": "Ticket apps down since",
-      "detail": "Still down at about 6 a.m. German time on Dec 3",
+      "detail": "Still down in INIT's Dec 4 update and Dresden's notice read Dec 6",
       "claim_id": "c011"
     },
     {
