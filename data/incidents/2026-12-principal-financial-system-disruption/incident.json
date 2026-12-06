@@ -42,16 +42,20 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "A major US financial company's website, online customer portals and call centres, which retirement savers, policyholders and employers use to reach their accounts. Principal has not said how many customers are affected.",
-  "who_is_affected": "Principal customers, including people with retirement accounts, insurance or investments, and employers that run plans with Principal. Its website, online portals and call centres are disrupted, so they may not be able to log in or get through by phone.",
+  "who_is_affected": "Principal customers, including people with retirement accounts, insurance or investments, and employers that run plans with Principal. Principal has taken some systems offline, so they may not be able to log in to its website or portals or get through by phone.",
   "known": [
     {
-      "text": "Principal says a system disruption is affecting Principal.com, its online customer portals and its call centres, and that it is working to resolve it.",
+      "text": "Principal says it found issues across its systems and took certain systems offline as a protective measure.",
+      "claim_id": "c005"
+    },
+    {
+      "text": "Principal says some customers may face delays on Principal.com, its online customer portals and its call centres while it works to bring systems back online.",
       "claim_id": "c002"
     }
   ],
   "not_known": [
     {
-      "text": "What caused the disruption, and whether it was a cyberattack. Principal has not said.",
+      "text": "What the issues with Principal's systems were, and whether it was a cyberattack. Principal has not said.",
       "question_id": "q001"
     },
     {
