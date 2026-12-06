@@ -1,0 +1,123 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-instarem-amaze-service-suspension",
+  "title": "Instarem and amaze card service suspension, Dec 2026",
+  "also_called": [
+    "the Instarem outage",
+    "the amaze card outage"
+  ],
+  "subject": {
+    "name": "Instarem",
+    "kind": "finance",
+    "about": "Instarem is the consumer money transfer service with which the payments company Nium began in 2014. Nium, co-headquartered in Singapore and San Francisco, holds a Major Payment Institution licence from the Monetary Authority of Singapore.",
+    "about_url": "https://www.nium.com/about-us"
+  },
+  "lead_image": "instarem-notice",
+  "images": [
+    {
+      "id": "instarem-notice",
+      "title": "Instarem's notice that its services are unavailable, Dec 2026",
+      "file": "images/instarem-notice.jpg",
+      "alt": "A white web page with the Instarem name at the top and a box headed We'll be back soon, saying all Instarem and amaze services are temporarily unavailable, including logging in, making transfers and using the amaze card.",
+      "caption": "Screenshot of Instarem's notice, Dec 6, 2026 (Singapore time).",
+      "credit": "Instarem, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "0da0c8205005d0e80342aeef96f1d2a89bcba125ee9dedd8d5c86669a3ef56f2",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "service": {
+    "state": "down",
+    "claim_id": "c004"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-03",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Instarem, Nium, the Monetary Authority of Singapore, The Straits Times, Goody Feed, Lianhe Zaobao, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Every Instarem and amaze service is suspended, so customers cannot log in, send money or pay with the amaze card, which The Straits Times says is widely used by Singapore residents for spending abroad. Instarem has not said how many customers it has.",
+  "who_is_affected": "Instarem customers who send money abroad through its app or website, and people who pay with the amaze card. They cannot log in, make transfers or use the card until services return; Instarem asks them to use another way to pay meanwhile.",
+  "known": [
+    {
+      "text": "Instarem told customers on Dec 5, 2026 that it suspended all its services as a precaution after detecting irregular activity in its systems.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Its website says all Instarem and amaze services are temporarily unavailable, including logging in, transfers and the amaze card.",
+      "claim_id": "c004"
+    },
+    {
+      "text": "It first cited maintenance on Dec 3 and suspended amaze card payments on the morning of Dec 4.",
+      "claim_id": "c005"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What the irregular activity was, and whether anyone got into Instarem's systems.",
+      "question_id": "q001"
+    },
+    {
+      "text": "Whether any customer data was taken.",
+      "question_id": "q004"
+    },
+    {
+      "text": "When services will return.",
+      "question_id": "q003"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 3",
+      "label": "App and website down",
+      "detail": "first described as maintenance",
+      "claim_id": "c005"
+    },
+    {
+      "value": "Dec 5",
+      "label": "Irregular activity disclosed",
+      "detail": "in an email to customers",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Instarem hacked? What it has said",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How did the shutdown unfold?",
+      "group": "timeline",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What are regulators doing?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Instarem shutdown"
+    }
+  ]
+}
