@@ -37,11 +37,15 @@
     {
       "text": "Chase says a software bug in an on-premise hardware system caused the outage.",
       "claim_id": "c002"
+    },
+    {
+      "text": "The FBI told reporters it saw no sign of malicious or outside activity and linked the outage to a software release.",
+      "claim_id": "c015"
     }
   ],
   "not_known": [
     {
-      "text": "What the faulty system was, and what the bug was. Nobody outside Chase has said what caused the outage.",
+      "text": "What exactly the faulty software release and bug were. Neither Chase nor the FBI has published a review.",
       "question_id": "q001"
     },
     {
@@ -87,7 +91,7 @@
   "sections": [
     {
       "type": "claims",
-      "title": "What has Chase said about the outage?",
+      "title": "What caused the outage?",
       "group": "cause",
       "open": true
     },
