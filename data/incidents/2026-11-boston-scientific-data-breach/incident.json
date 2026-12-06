@@ -37,7 +37,7 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "BleepingComputer reports about 117,789 people affected, citing a state breach list. Boston Scientific has not published a total, and its devices and operations were not affected, by its own account.",
+  "size_basis": "Outlets report between 117,789 and 177,789 people affected, and Boston Scientific's Texas filing reportedly counts 12,269 Texans. Boston Scientific has not published a total, and its devices and operations were not affected, by its own account.",
   "who_is_affected": "Patients and others whose details Boston Scientific holds and who receive its letter. The company advises watching for identity theft and fraud; some letters may offer free credit monitoring, depending on the data.",
   "known": [
     {
@@ -63,7 +63,7 @@
       "question_id": "q005"
     },
     {
-      "text": "How many people were affected in total. The 117,789 figure comes from one outlet's reading of a state list.",
+      "text": "How many people were affected in total. Two outlets give different totals, 117,789 and 177,789, and Boston Scientific has published none.",
       "question_id": "q003"
     },
     {
@@ -73,10 +73,10 @@
   ],
   "figures": [
     {
-      "value": "117,789",
-      "label": "People affected, as reported",
-      "detail": "BleepingComputer, citing Texas",
-      "claim_id": "c006"
+      "value": "12,269",
+      "label": "Texans affected, as reported",
+      "detail": "Its Texas filing, according to Help Net Security",
+      "claim_id": "c015"
     },
     {
       "value": "May 7-12",
