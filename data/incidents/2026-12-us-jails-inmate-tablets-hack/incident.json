@@ -1,0 +1,138 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-us-jails-inmate-tablets-hack",
+  "title": "Bomb threats on inmate tablets and inmate data theft claim at US jails, Nov-Dec 2026",
+  "also_called": [
+    "the Handala jail hack",
+    "the Iran-linked jail tablet threats"
+  ],
+  "subject": {
+    "name": "US county jails",
+    "kind": "government",
+    "about": "In the US, jails are run by counties and cities, usually under a sheriff. They hold people awaiting trial or sentencing and people serving sentences of under a year, unlike state and federal prisons.",
+    "about_url": "https://bjs.ojp.gov/faq/list?subtopic=23561"
+  },
+  "lead_image": "wapello-courthouse",
+  "images": [
+    {
+      "id": "wapello-courthouse",
+      "title": "Wapello County Courthouse, Ottumwa, Iowa",
+      "file": "images/wapello-courthouse.jpg",
+      "alt": "A four-storey sandstone courthouse with a corner tower and arched windows, on a street corner under a clear blue sky.",
+      "caption": "The Wapello County Courthouse in Ottumwa, Iowa, photographed in 2007. The county's jail, one of the three named, is a separate building and is not pictured.",
+      "credit": "Cburnett, CC BY-SA 3.0 or GFDL, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Wapello_County,_Iowa_Courthouse.jpg",
+      "sha256": "1cd938af1bec5421de317af01ffd34010957147d51d020c8daf32b72fafaeb5c",
+      "width": 1200,
+      "height": 900
+    }
+  ],
+  "incident_type": "attack",
+  "answer_group": "hack-reported",
+  "status": "monitoring",
+  "incident_date": "2026-11-16",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Prodigy Solutions, Tech Friends, Wapello, Canadian or Zapata County, the FBI, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "Officials confirmed the threat at three county jails in Texas, Oklahoma and Iowa. How many jails had data taken is not known; the group says its sample is part of a larger set.",
+  "who_is_affected": "People held at, and people who message or call, jails served by the affected technology: Reuters found inmates' names, messages and call recordings in the data. Which jails and how many people is not known.",
+  "known": [
+    {
+      "text": "A bomb threat appeared on inmate tablets at the Wapello County Jail in Iowa, one of several jails to receive it, its sheriff confirmed.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many jails had data taken or received the threat.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Whether Prodigy Solutions' systems were breached; the company will neither confirm nor deny it.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Who is behind it: the group is one US officials have linked to Iran, but nobody has attributed these attacks.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Which other jails use Prodigy Solutions; no list of its customers could be found."
+    }
+  ],
+  "figures": [
+    {
+      "value": "3",
+      "label": "Jails where the threat was confirmed",
+      "detail": "Texas, Oklahoma and Iowa, per Reuters",
+      "claim_id": "c003"
+    },
+    {
+      "value": "~130 GB",
+      "label": "Data the group sent Reuters as proof",
+      "detail": "Only partly verified",
+      "claim_id": "c004"
+    },
+    {
+      "value": "1,644",
+      "label": "Active warrants on a list in the data",
+      "detail": "From one county's list",
+      "claim_id": "c005"
+    },
+    {
+      "value": "Nov 16",
+      "label": "Supplier tells jails of an incident",
+      "detail": "According to jail officials",
+      "claim_id": "c007"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Were the jails hacked? What officials have said",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was taken?",
+      "group": "scale",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Which supplier is involved, and what has it said?",
+      "group": "supplier",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who is behind it?",
+      "group": "who",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who is investigating?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is a US jail?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the jail tablet threats"
+    }
+  ]
+}
