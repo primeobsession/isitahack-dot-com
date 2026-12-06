@@ -1,0 +1,112 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-mooney-cyberattack-data-theft",
+  "title": "Mooney cyberattack and data theft, Italy, Dec 2026",
+  "also_called": [
+    "the Mooney data breach",
+    "the MyMooney data theft"
+  ],
+  "subject": {
+    "name": "Mooney",
+    "kind": "finance",
+    "about": "Mooney is an Italian payment services company. People use its app, its website and affiliated shops to pay utility bills and pagoPA public-service notices and to top up phones, and it issues prepaid cards.",
+    "about_url": "https://www.lastampa.it/tech/2026/12/06/news/mooney_conferma_il_furto_di_dati_cosa_devono_fare_i_clienti-15820046/"
+  },
+  "no_photo": "Commons search for Mooney found only its logo, aircraft and an Australian place; later Commons searches were refused (429). Mooney's site refused us (403), so no screenshot of its notice.",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-05",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Mooney, Mooney Servizi, Cybersecurity360, La Stampa, Bismark, Fanpage, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "A payments company used across Italy for bills, public-service payments, phone top-ups and prepaid cards. How many customers and shops are affected is not known; the group that claims the attack says more than 100,000 people and merchants, which Mooney has not confirmed.",
+  "who_is_affected": "Customers of Mooney and shops in its network whose data was taken; Mooney has not said who or how many. Mooney says its services were not interrupted. Anyone using Mooney should be wary of unexpected messages about the theft or about charges and check only in the app or through official contacts.",
+  "known": [
+    {
+      "text": "Mooney and Mooney Servizi say a cyberattack by a criminal group led to data being taken from them; they confirmed it in a note dated Dec 5, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "They say they have notified the authorities, told the people involved and warned suppliers that may have been targeted the same way.",
+      "claim_id": "c004"
+    },
+    {
+      "text": "Their note does not say which data was taken, how many customers or shops are affected, or when the intrusion happened.",
+      "claim_id": "c005"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Which data was taken, and how many customers and shops are affected.",
+      "question_id": "q002"
+    },
+    {
+      "text": "When and how the attackers got in, and whether it was through Mooney's own systems or a supplier's."
+    },
+    {
+      "text": "Whether the group that claims the attack, h4x0r LAaB, is behind it; nobody has verified its claim.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Whether Italy's data protection authority or the Bank of Italy has said anything about the attack."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 5",
+      "label": "Mooney confirms the attack",
+      "detail": "In a note reported by Italian outlets",
+      "claim_id": "c001"
+    },
+    {
+      "value": "~66 GB",
+      "label": "Data the group claims it took",
+      "detail": "The group's claim; Mooney has not confirmed it",
+      "claim_id": "c006"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Mooney hacked? What it has said",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What was taken, and how much?",
+      "group": "scale",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has Mooney done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What should customers do?",
+      "group": "advice",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is Mooney?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Mooney attack"
+    }
+  ]
+}
