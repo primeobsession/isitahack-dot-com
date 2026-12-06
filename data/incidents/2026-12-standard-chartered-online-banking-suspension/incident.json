@@ -31,8 +31,8 @@
   "incident_type": "outage",
   "answer_group": "unclear",
   "service": {
-    "state": "down",
-    "claim_id": "c004"
+    "state": "partly-back",
+    "claim_id": "c011"
   },
   "status": "monitoring",
   "incident_date": "2026-12-05",
@@ -47,6 +47,10 @@
     {
       "text": "Standard Chartered says it has temporarily suspended internet and mobile banking in a number of markets as a precaution while it adds security controls.",
       "claim_id": "c001"
+    },
+    {
+      "text": "Singapore's central bank says the bank told it the suspension followed a group decision to add cybersecurity controls in a number of markets, and it is following up on the root causes.",
+      "claim_id": "c010"
     },
     {
       "text": "It says customers can call its contact centres, use automated banking or visit a branch in the meantime.",
@@ -75,7 +79,7 @@
       "question_id": "q002"
     },
     {
-      "text": "When online and mobile banking will be back.",
+      "text": "When online banking will be back. Singapore's mobile app returned on Dec 6, 2026; online banking there, and online and mobile banking in Malaysia, were still down.",
       "question_id": "q003"
     },
     {
@@ -91,10 +95,10 @@
       "claim_id": "c007"
     },
     {
-      "value": "18+ hours",
-      "label": "Down in Singapore",
-      "detail": "as of the morning of Dec 6",
-      "claim_id": "c005"
+      "value": "About 22 hours",
+      "label": "Mobile banking down in Singapore",
+      "detail": "before the app came back on Dec 6, 2026",
+      "claim_id": "c011"
     }
   ],
   "sections": [
