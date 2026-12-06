@@ -1,9 +1,13 @@
 event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t009,2026-12-02,,,stated,Pipedream says an attacker exploits a vulnerability to get into its development environment and reaches a copy of some of its code; it detects this the same day,c015,
 t001,2026-12-03,,"Night of Thu Dec 3, 2026",stated,Perplexity detects malicious activity from API keys stored on Pipedream's platform and tells Pipedream,c005,
+t010,2026-12-03,,,stated,"Pipedream says the attacker exploits a second vulnerability, in its Workspace Invitation system, to join some customer workspaces and take static API keys",c016,
 t002,2026-12-03,,,stated,Pipedream says it became aware of a cybersecurity incident affecting its workspaces,c001,
+t011,2026-12-04,,,stated,"Pipedream says it sees further attempts to regain access, and takes its service offline",c017,
 t003,2026-12-04T17:27:00+00:00,,,stated,Pipedream posts that it is investigating a cybersecurity incident and has temporarily disabled its service,c003,
 t004,2026-12-04T18:40:00+00:00,,,stated,Perplexity says it has disabled its Pipedream-powered connectors as a precaution,c006,
 t008,2026-12-04T20:20:00+00:00,,,stated,Relevance AI says all its integrations that run through Pipedream have been failing since 17:00 UTC because of Pipedream's outage,c011,
 t005,2026-12-04T21:37:51+00:00,,,stated,Pipedream says API keys belonging to end users of some of its customers were compromised,c002,
 t006,2026-12-04T23:59:19+00:00,,,stated,Perplexity says attackers reached a small number of its customers' Slack API keys through the Pipedream hack,c007,
 t007,2026-12-05T02:03:50+00:00,,,stated,Perplexity says it has contacted all customers with affected credentials,c006,
+t012,2026-12-05T20:22:00+00:00,,,stated,Pipedream posts the initial findings of its investigation on its status page,c015,
