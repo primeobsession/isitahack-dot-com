@@ -33,7 +33,7 @@
   "answer_group": "unclear",
   "service": {
     "state": "partly-back",
-    "claim_id": "c037"
+    "claim_id": "c044"
   },
   "status": "monitoring",
   "incident_date": "2026-11-25",
@@ -43,7 +43,7 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "Customers of several Ghanaian banks, including GCB Bank, Fidelity Bank Ghana, Stanbic Bank Ghana and Access Bank, could not use apps or send transfers at times from Nov 25; eight banks were still not fully back on Dec 3, 2026. No count of customers affected.",
-  "who_is_affected": "Customers of Fidelity, GCB, Stanbic, Access Bank and First Atlantic, whose apps or instant transfers were down; eight unnamed banks were still not fully back online on Dec 3, 2026. Banks point customers to ATMs and branches. Daily transaction limits are lower from Nov 29, with no end date.",
+  "who_is_affected": "Customers of Fidelity, GCB, Stanbic, Access Bank and First Atlantic, whose apps or instant transfers were down; eight unnamed banks were not fully back on Dec 3, 2026, and some apps were still down on Dec 5. Banks point customers to ATMs and branches. Daily limits are lower from Nov 29.",
   "known": [
     {
       "text": "Fidelity Bank Ghana says instant transfers to other banks, GhQR payments and account-to-wallet transfers are unavailable. Customers say they stopped working on Nov 25.",
@@ -76,7 +76,7 @@
       "question_id": "q003"
     },
     {
-      "text": "When every bank's app and transfers will be fully working again, and which eight banks were still not back on Dec 3, 2026.",
+      "text": "When every bank's app and transfers will be fully working again, and which eight banks were still not back on Dec 3, 2026. GCB gave no return date on Dec 5.",
       "question_id": "q004"
     },
     {
