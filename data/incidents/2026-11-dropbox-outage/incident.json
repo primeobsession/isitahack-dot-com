@@ -4,7 +4,9 @@
   "title": "Dropbox outage, Nov 20, 2026",
   "subject": {
     "name": "Dropbox",
-    "kind": "online-service"
+    "kind": "online-service",
+    "about": "Dropbox is a US company, founded in 2007, whose online service keeps people's files in sync across devices and helps teams share and organise their work. It says hundreds of millions of people use it.",
+    "about_url": "https://www.dropbox.com/about"
   },
   "incident_type": "outage",
   "answer_group": "no-sign-of-hack",
