@@ -1,0 +1,133 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-bitcoin-well-cyberattack",
+  "title": "Bitcoin Well cyberattack and customer data breach, Dec 2026",
+  "also_called": [
+    "the Bitcoin Well hack",
+    "the Bitcoin Well data breach"
+  ],
+  "subject": {
+    "name": "Bitcoin Well",
+    "kind": "finance",
+    "about": "Bitcoin Well is a publicly traded bitcoin company based in Edmonton, Alberta. It runs more than 150 bitcoin ATMs across Canada and an online platform for buying bitcoin in Canada and the United States.",
+    "about_url": "https://bitcoinwell.com/about"
+  },
+  "lead_image": "bitcoin-well-release",
+  "images": [
+    {
+      "id": "bitcoin-well-release",
+      "title": "Bitcoin Well's press release about the cyberattack, Dec 4, 2026",
+      "file": "images/bitcoin-well-release.jpg",
+      "alt": "Press release headed 'Bitcoin Well Announces Cyber Security Incident', dated December 4, 2026, Edmonton, Alberta, with its first paragraphs on the attack, the customer data exposed and the bitcoin taken from the company's wallets.",
+      "caption": "Screenshot of Bitcoin Well's press release, Dec 4, 2026, as published on TheNewswire.",
+      "credit": "Bitcoin Well, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "cda5c40b00455e217b146dec1ec48c913734a7dc4264088760738f2f402aa2de",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c005"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-03",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Bitcoin Well, TheNewswire, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "One company whose bitcoin ATMs are spread across Canada and whose online portal serves Canada and the US. It has not said how many customers' data was exposed.",
+  "who_is_affected": "Bitcoin Well customers: it says names, addresses, phone numbers and ID types and numbers were exposed and that it has sent notices to customers. Its bitcoin ATMs and online portal are paused, so customers cannot use them for now.",
+  "known": [
+    {
+      "text": "Bitcoin Well says it identified a cyberattack on Dec 3, 2026 in which an attacker reached some of its cloud network infrastructure and databases.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says customers' names, addresses, phone numbers and ID types and numbers were exposed, and that it has sent notices to customers.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "It says about 1.56 bitcoin, roughly C$100,000, was taken from its own wallets.",
+      "claim_id": "c004"
+    },
+    {
+      "text": "It has paused its online bitcoin portal and its bitcoin ATM network while it completes a security review.",
+      "claim_id": "c005"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many customers' data was exposed, and how the attacker got in.",
+      "question_id": "q004"
+    },
+    {
+      "text": "When the ATMs and online portal will be back; the company gave no date.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Whether customers' funds and bitcoin addresses were untouched: the company says so, and nobody outside it has checked.",
+      "question_id": "q002"
+    }
+  ],
+  "figures": [
+    {
+      "value": "1.56 BTC",
+      "label": "Taken from the company's own wallets",
+      "detail": "About C$100,000, by its own account",
+      "claim_id": "c004"
+    },
+    {
+      "value": "150+",
+      "label": "Bitcoin ATMs across Canada",
+      "detail": "Paused since the attack",
+      "claim_id": "c007"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Bitcoin Well hacked? What the company has said",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What customer data was exposed?",
+      "group": "scale",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Are the ATMs and online portal working?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has Bitcoin Well done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How big is Bitcoin Well?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Bitcoin Well attack"
+    }
+  ]
+}
