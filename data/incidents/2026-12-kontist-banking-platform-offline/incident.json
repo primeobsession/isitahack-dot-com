@@ -42,7 +42,7 @@
   "verdict_approved_at": null,
   "size": "Regional",
   "size_basis": "A German online business account used by self-employed people and small businesses is offline, so its customers cannot reach their accounts or make banking transactions through it. Kontist has not said how many customers it has or how many are affected.",
-  "who_is_affected": "Kontist customers, mostly self-employed people, freelancers and small businesses in Germany, cannot use the Kontist app or online banking while the platform is offline. Kontist asks them to be wary of unexpected messages claiming to be from it and to report any transaction they did not make.",
+  "who_is_affected": "Kontist customers, mostly self-employed people and small firms in Germany, cannot use the app or online banking. Kontist says card payments up to 500 euros a day, incoming transfers, paper transfer orders and direct debits still work, and asks customers to report any transaction they did not make.",
   "known": [
     {
       "text": "Kontist took its app and online banking offline on Dec 5, 2026, as a precaution after finding an incident affecting some of its systems.",
@@ -53,8 +53,16 @@
       "claim_id": "c002"
     },
     {
+      "text": "Kontist says customers can still pay by card up to 500 euros a day, receive transfers and send them by paper order, and that direct debits still run.",
+      "claim_id": "c012"
+    },
+    {
       "text": "Kontist warns customers about fake emails, texts and calls, and says it will never ask for a password, PIN, TAN or full card details.",
       "claim_id": "c008"
+    },
+    {
+      "text": "Kontist says it is notifying affected people where necessary.",
+      "claim_id": "c013"
     }
   ],
   "not_known": [
