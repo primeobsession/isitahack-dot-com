@@ -1,0 +1,135 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-manulife-hong-kong-data-breach",
+  "title": "Manulife Hong Kong data breach, Dec 2026",
+  "also_called": [
+    "the Manulife data breach",
+    "the Manulife Hong Kong cyberattack"
+  ],
+  "subject": {
+    "name": "Manulife",
+    "kind": "finance",
+    "about": "Manulife is a Canadian insurance and financial services company headquartered in Toronto. It trades as Manulife in Canada and Asia, and in the United States mainly through its John Hancock division.",
+    "about_url": "https://en.wikipedia.org/wiki/Manulife"
+  },
+  "lead_image": "kwun-tong-223",
+  "images": [
+    {
+      "id": "kwun-tong-223",
+      "title": "Manulife Financial Centre, Kwun Tong, Hong Kong",
+      "file": "images/kwun-tong-223.jpg",
+      "alt": "Large blue glass office towers on the Kwun Tong waterfront in Hong Kong, seen across the harbour, with container barges and cranes in front.",
+      "caption": "Manulife Financial Centre, at 223 Wai Yip Street in Kwun Tong, Hong Kong, seen across the harbour in 2008. The building is not known to be involved in this incident.",
+      "credit": "WiNG, CC BY 3.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:HK_Kwun_Tong_223_View_From_Island_East.jpg",
+      "sha256": "07258c73670228896202d911f99cb3edf3e8a1f28d3a752de6815d6e8f177596",
+      "width": 1600,
+      "height": 1200
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-03",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Manulife, RTHK, The Standard, the Office of the Privacy Commissioner for Personal Data, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Manulife is a large international insurer. Hong Kong's privacy commissioner's office says the personal data of up to 68,667 clients and 6,578 agents may be affected; the final count is not known.",
+  "who_is_affected": "Some Manulife clients and insurance agents, whose information was held in an application mostly used by doctors to submit forms and medical data. Manulife says it will contact the people affected directly, and says its core services carry on as usual.",
+  "known": [
+    {
+      "text": "Manulife says it found unauthorised access to an internal application holding some clients' and agents' information on Dec 3, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Hong Kong's privacy commissioner's office says up to 68,667 clients and 6,578 agents may be affected.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "The application was mostly used by doctors to submit forms and medical data, the privacy commissioner's office says.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "Manulife says it reported the incident to the authorities in Hong Kong and Macau and will notify the people affected.",
+      "claim_id": "c008"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Which kinds of information were reached, and whether medical details were among them.",
+      "question_id": "q002"
+    },
+    {
+      "text": "How the application was reached, and who was behind it.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Whether it is linked to the other breaches reported in Hong Kong in late 2026.",
+      "question_id": "q006"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 3",
+      "label": "Unauthorised access identified",
+      "detail": "Manulife's notice",
+      "claim_id": "c001"
+    },
+    {
+      "value": "68,667",
+      "label": "Clients who may be affected",
+      "detail": "Privacy commissioner's office",
+      "claim_id": "c002"
+    },
+    {
+      "value": "6,578",
+      "label": "Agents who may be affected",
+      "detail": "Privacy commissioner's office",
+      "claim_id": "c002"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What has Manulife said?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What information was exposed?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Are Manulife's services still working?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is a regulator looking into it?",
+      "group": "regulator",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it part of a wider wave in Hong Kong?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ]
+}
