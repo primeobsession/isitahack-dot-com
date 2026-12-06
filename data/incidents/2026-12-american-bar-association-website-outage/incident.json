@@ -16,7 +16,7 @@
   "answer_group": "hack-stated",
   "service": {
     "state": "down",
-    "claim_id": "c003"
+    "claim_id": "c011"
   },
   "status": "monitoring",
   "incident_date": "2026-11-24",
@@ -33,8 +33,8 @@
       "claim_id": "c001"
     },
     {
-      "text": "The site was still down on Dec 3, 2026, with no date given for its return.",
-      "claim_id": "c003"
+      "text": "The ABA says it took its website offline itself on Nov 24, 2026.",
+      "claim_id": "c002"
     }
   ],
   "not_known": [
@@ -45,10 +45,10 @@
       "text": "What the malicious activity was, and who was behind it."
     },
     {
-      "text": "Whether the ABA received an extortion demand, as one unnamed source claims."
+      "text": "Whether the ABA received an extortion demand, as one unnamed source claims. The ABA has declined to say."
     },
     {
-      "text": "When the website will be back. On Dec 2, 2026 the ABA said only that it could remain unavailable for the next several days."
+      "text": "When the website will be back. On Dec 4, 2026 its landing page said there was no definitive time frame until remediation and testing are finished."
     }
   ],
   "figures": [
