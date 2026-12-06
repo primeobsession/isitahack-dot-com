@@ -22,8 +22,8 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Regional",
-  "size_basis": "Octopus is used by most people in Hong Kong, but the company says the attack involved about 7,500 customers and the contact details of about 22,000 merchants, and that cards and payments keep working.",
-  "who_is_affected": "About 7,500 Octopus customers, whose names and photos were involved, and contact people at about 22,000 merchants. Octopus will contact them by email or SMS. Cards and balances are safe, it says. Everyone should be wary of calls or messages claiming to be from Octopus.",
+  "size_basis": "Octopus is used by most people in Hong Kong. The company says the attack reached about 7,500 customers' names and photos, about 22,000 merchants' contact details and about 600,000 payee records, and that cards and payments keep working.",
+  "who_is_affected": "Customers whose names, photos or identity documents were involved; contacts at about 22,000 merchants; and people listed in about 600,000 Faster Payment System payee records. Octopus says it will contact them. Be wary of calls or messages claiming to be from Octopus.",
   "known": [
     {
       "text": "Octopus says it detected a cyberattack on its systems on the morning of Nov 27, 2026.",
@@ -38,8 +38,12 @@
       "claim_id": "c003"
     },
     {
-      "text": "Octopus says cards, Mobile Octopus and Octopus Wallet keep working, though a few features may be temporarily affected.",
-      "claim_id": "c004"
+      "text": "Octopus says about 600,000 payee records were obtained through its Faster Payment System connection, and about 700 copies of identity documents were accessed.",
+      "claim_id": "c014"
+    },
+    {
+      "text": "Octopus says cards, Mobile Octopus and Octopus Wallet keep working; transfers to bank accounts by mobile phone number may be affected for some customers.",
+      "claim_id": "c016"
     }
   ],
   "not_known": [
@@ -48,12 +52,11 @@
       "question_id": "q003"
     },
     {
-      "text": "Whether the information was copied out or published.",
+      "text": "Whether any of the information has been published.",
       "question_id": "q004"
     },
     {
-      "text": "Which features are temporarily affected.",
-      "question_id": "q005"
+      "text": "How many people the 600,000 payee records cover, and when mobile-number transfers will work again for everyone."
     }
   ],
   "figures": [
@@ -68,6 +71,12 @@
       "label": "Merchants affected",
       "detail": "Contact persons' details",
       "claim_id": "c003"
+    },
+    {
+      "value": "About 600,000",
+      "label": "Payee records obtained",
+      "detail": "Names, bank names and mobile numbers, via its FPS connection",
+      "claim_id": "c014"
     },
     {
       "value": "Nov 27",
