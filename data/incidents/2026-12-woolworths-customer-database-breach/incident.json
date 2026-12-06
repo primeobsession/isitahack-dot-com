@@ -27,7 +27,7 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "Woolworths is Australia's largest supermarket group, and the database that was accessed holds about 14 million Australian member and customer records. Woolworths has not yet said how many of those people were affected.",
-  "who_is_affected": "Everyday Rewards members and Woolworths customers in Australia. The rewards app and website are restricted, but shopping and card scanning work; Bank for Christmas rewards cannot be spent until services return. Woolworths warns of scam messages in its name.",
+  "who_is_affected": "Everyday Rewards members and Woolworths customers in Australia. The rewards app and website are restricted; shopping and card scanning work. Bank for Christmas rewards and digital gift cards cannot be used in the app until services return. Woolworths warns of scam messages in its name.",
   "known": [
     {
       "text": "Woolworths says cyber criminals got unauthorised access to its customer database.",
@@ -42,7 +42,7 @@
       "claim_id": "c003"
     },
     {
-      "text": "The Everyday Rewards app and website were restricted on Dec 4, 2026; shopping and card scanning carry on.",
+      "text": "The Everyday Rewards app and website were restricted on Dec 4, 2026 and were still restricted on Dec 6; shopping and card scanning carry on.",
       "claim_id": "c005"
     },
     {
@@ -73,8 +73,8 @@
     },
     {
       "value": "Restricted",
-      "label": "Everyday Rewards app and site, Dec 4",
-      "detail": "Shopping and card scanning carry on",
+      "label": "Everyday Rewards app and site, Dec 6",
+      "detail": "Restricted since Dec 4; shopping and card scanning carry on",
       "claim_id": "c005"
     }
   ],
