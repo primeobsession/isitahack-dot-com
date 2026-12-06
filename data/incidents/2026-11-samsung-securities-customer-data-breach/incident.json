@@ -19,7 +19,7 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Regional",
-  "size_basis": "Samsung Securities says 8,241 clients had data in the affected files. The potential reach is wider if the count or scope changes; the company says other customer systems were not affected and is still checking.",
+  "size_basis": "Samsung Securities says 12,168 clients had data in the affected files, after raising its first count of 8,241 on Nov 27. The company says other customer systems were not affected; nobody outside it has checked that.",
   "who_is_affected": "Clients who filed a VOC (customer feedback) submission with an attachment. The company says it will notify them one by one and others are not involved.",
   "known": [
     {
@@ -27,8 +27,8 @@
       "claim_id": "c001"
     },
     {
-      "text": "It says data of 8,241 clients was leaked.",
-      "claim_id": "c002"
+      "text": "It says data of 12,168 clients was leaked, a count it raised on Nov 27 from its first figure of 8,241.",
+      "claim_id": "c010"
     }
   ],
   "not_known": [
@@ -51,10 +51,10 @@
   ],
   "figures": [
     {
-      "value": "8,241",
+      "value": "12,168",
       "label": "Clients whose data was leaked",
-      "detail": "Company says",
-      "claim_id": "c002"
+      "detail": "Company says, Nov 27 (first given as 8,241)",
+      "claim_id": "c010"
     },
     {
       "value": "Nov 21",
@@ -100,5 +100,6 @@
       "title": "What we checked and did not find",
       "file": "notes/checked-not-found.md"
     }
-  ]
+  ],
+  "no_photo": "Looked on Wikimedia Commons: no photograph of Samsung Securities or its offices, only a 241-pixel logo and Samsung group's headquarters, which is not involved. The company's notice pages answer 'gone', so no screenshot."
 }
