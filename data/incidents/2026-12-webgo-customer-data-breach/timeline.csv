@@ -1,0 +1,5 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-12-03,,,stated,"Unauthorised people get into webgo's customer and contract management system, webgo says",c001,
+t002,2026-12-04,,,stated,"webgo finds the attack, secures the affected systems and emails all its customers",c002,
+t003,2026-12-04T22:20:00+01:00,,,stated,"webgo publishes its notice about the cyberattack on its website",c001,Time as given at the top of the notice; German time.
+t004,2026-12-05T16:12:00+01:00,,,stated,"webgo updates its notice: no further attack attempts or unusual activity seen up to 3:15 p.m. that day",c008,
