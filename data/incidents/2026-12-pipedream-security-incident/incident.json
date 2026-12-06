@@ -32,7 +32,7 @@
   "answer_group": "hack-stated",
   "status": "monitoring",
   "incident_date": "2026-12-03",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Pipedream, Workday, Perplexity, Relevance AI, Viktor, V7, Slack, the US Securities and Exchange Commission, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Pipedream, Workday, Perplexity, Relevance AI, Viktor, V7, Lindy, Aha!, Slack, the US Securities and Exchange Commission, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
@@ -53,12 +53,16 @@
       "claim_id": "c002"
     },
     {
-      "text": "Pipedream took its whole service offline on Dec 4, 2026, and it was still down early on Dec 6.",
+      "text": "Pipedream took its whole service offline on Dec 4, 2026, and it was still down on the evening of Dec 6.",
       "claim_id": "c003"
     },
     {
       "text": "Perplexity says attackers reached a small number of its customers' Slack API keys through the Pipedream hack.",
       "claim_id": "c007"
+    },
+    {
+      "text": "Pipedream estimates its Connect product will be back by 5 p.m. Pacific time on Dec 8, 2026, and Workflows within a day after.",
+      "claim_id": "c020"
     }
   ],
   "not_known": [
@@ -73,7 +77,8 @@
       "text": "What code the attacker copied, and whether anything besides API keys and that code, such as stored data or sign-in tokens, was reached."
     },
     {
-      "text": "When Pipedream's service will be back."
+      "text": "Whether Pipedream will bring its service back by its own estimate of Dec 8, 2026 for Connect and a day later for Workflows.",
+      "question_id": "q007"
     }
   ],
   "figures": [
@@ -94,6 +99,12 @@
       "label": "Connectors on the platform",
       "detail": "Workday's figure, not the number affected",
       "claim_id": "c010"
+    },
+    {
+      "value": "Dec 8",
+      "label": "Estimated return of Pipedream Connect",
+      "detail": "5 p.m. Pacific time, 2026; Workflows within 24 hours after",
+      "claim_id": "c020"
     }
   ],
   "service": {
