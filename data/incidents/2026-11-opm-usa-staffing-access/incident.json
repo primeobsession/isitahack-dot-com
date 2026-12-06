@@ -4,7 +4,9 @@
   "title": "OPM USA Staffing unauthorized access, Nov 12-13, 2026",
   "subject": {
     "name": "OPM",
-    "kind": "government"
+    "kind": "government",
+    "about": "The U.S. Office of Personnel Management is the federal government's chief human resources agency and personnel policy manager.",
+    "about_url": "https://www.opm.gov/about-us/"
   },
   "incident_type": "breach",
   "answer_group": "unclear",
@@ -42,7 +44,7 @@
       "text": "Whether it has any link to the FAA ground stop or the Microsoft outage. No source gives one."
     },
     {
-      "text": "Whether OPM will make a public statement. Its news and cybersecurity pages carried nothing on this when last read, on Dec 2."
+      "text": "Whether OPM will make a public statement. Its news and cybersecurity pages carried nothing on this when last read, on Dec 6, 2026."
     }
   ],
   "figures": [
