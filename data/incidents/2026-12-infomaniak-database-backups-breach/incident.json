@@ -1,0 +1,123 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-infomaniak-database-backups-breach",
+  "title": "Infomaniak database backups breach, Dec 2026",
+  "also_called": [
+    "the Infomaniak security incident",
+    "the Infomaniak backup leak"
+  ],
+  "subject": {
+    "name": "Infomaniak",
+    "kind": "online-service",
+    "about": "Infomaniak is a Swiss cloud company, run from Geneva and Zurich, that offers web hosting, cloud servers, email and online storage. It says it has its own data centres in Switzerland and more than a million customers.",
+    "about_url": "https://www.infomaniak.com/en/about"
+  },
+  "lead_image": "infomaniak-notice",
+  "images": [
+    {
+      "id": "infomaniak-notice",
+      "title": "Infomaniak's status page notice about the database backups, Dec 2026",
+      "file": "images/infomaniak-notice.jpg",
+      "alt": "Infomaniak's status page with a blue banner reading State of the services, and below it the notice headed Security incident involving database backups, tagged hosting, web hosting and cloud server, dated 05/12/2026 10:00.",
+      "caption": "Screenshot of Infomaniak's notice, Dec 5, 2026.",
+      "credit": "Infomaniak, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "403856dfc18df250fbcd67f040d844a90235d2ff89b81371273f4aa144b5ed6d",
+      "width": 1600,
+      "height": 966
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-04",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Infomaniak or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Local",
+  "size_basis": "One company and some of its hosting customers: Infomaniak says fewer than 0.2 per cent of its clients are potentially affected. It has not said how many websites, or how many of those sites' own visitors, that covers.",
+  "who_is_affected": "Infomaniak hosting customers whose website database backups were downloaded; it says it emailed them on Dec 4, 2026, and that those without the email are not affected. Visitors to their websites may be affected too, depending on what the databases held, which has not been said.",
+  "known": [
+    {
+      "text": "Infomaniak says that on Dec 4, 2026 its systems detected an unauthorised download of some backup copies of its clients' website databases.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says a vulnerability made the download possible.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "It says fewer than 0.2 per cent of its clients are potentially affected.",
+      "claim_id": "c004"
+    },
+    {
+      "text": "It says outside specialists are involved in the investigation.",
+      "claim_id": "c007"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What the downloaded backups contained, and whether personal data was among it.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Who made the download, and how the vulnerability worked.",
+      "question_id": "q005"
+    },
+    {
+      "text": "How many customers and websites are affected in number.",
+      "question_id": "q002"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 4",
+      "label": "Unauthorised download detected",
+      "detail": "Infomaniak's notice",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Under 0.2%",
+      "label": "Clients potentially affected",
+      "detail": "Infomaniak's figure; no number given",
+      "claim_id": "c004"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Infomaniak hacked? What it has said",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who is affected?",
+      "group": "scale",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has Infomaniak done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Were its services disrupted?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Infomaniak breach"
+    }
+  ]
+}
