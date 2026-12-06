@@ -32,7 +32,7 @@
   "answer_group": "hack-stated",
   "status": "monitoring",
   "incident_date": "2026-12-04",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Infomaniak or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Infomaniak, RTBF, Energy, Xilam, Pharmed Solutions, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
@@ -69,6 +69,10 @@
     {
       "text": "How many customers and websites are affected in number.",
       "question_id": "q002"
+    },
+    {
+      "text": "Which of Infomaniak's customers were affected; none has said so publicly.",
+      "question_id": "q007"
     }
   ],
   "figures": [
@@ -101,6 +105,12 @@
       "type": "claims",
       "title": "Who is affected?",
       "group": "scale",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who uses Infomaniak, and were they affected?",
+      "group": "users",
       "open": true
     },
     {
