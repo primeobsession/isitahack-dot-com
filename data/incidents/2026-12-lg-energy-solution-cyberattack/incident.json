@@ -1,0 +1,127 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-lg-energy-solution-cyberattack",
+  "title": "LG Energy Solution cyberattack and system shutdown, Dec 2026",
+  "also_called": [
+    "the LG Energy Solution hack",
+    "the LGES cyberattack"
+  ],
+  "subject": {
+    "name": "LG Energy Solution",
+    "kind": "energy",
+    "about": "LG Energy Solution is a South Korean company that makes lithium-ion batteries for electric vehicles, IT devices and energy storage. It has battery factories in North America, Europe and Asia, some of them joint ventures with carmakers.",
+    "about_url": "https://news.lgensol.com/company-overview/fast-facts/"
+  },
+  "lead_image": "lges-newsroom",
+  "images": [
+    {
+      "id": "lges-newsroom",
+      "title": "LG Energy Solution's corporate newsroom, company overview page",
+      "file": "images/lges-newsroom.jpg",
+      "alt": "LG Energy Solution's corporate newsroom page headed 'Company Overview' and 'Fast Facts', with a paragraph describing the company as a global maker of lithium-ion batteries for electric vehicles, mobility, IT and energy storage.",
+      "caption": "Screenshot of LG Energy Solution's newsroom company overview page, Dec 6, 2026. The company has published no notice about the attack.",
+      "credit": "LG Energy Solution, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s004",
+      "sha256": "e59a5c6ba0011bf81b187cde5b5e390cc265505a87266fab907d1360fb5825a8",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "incident_type": "attack",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c001"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-06",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by LG Energy Solution, The Korea Herald, CBS Nocut News, Money Today, the Korea Internet & Security Agency, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "One of the world's large battery makers, with factories in North America, Europe and Asia, shut down its systems in Korea and overseas. It has not said whether production, customers or data were affected.",
+  "who_is_affected": "LG Energy Solution and its staff, whose systems were shut down. Whether carmakers and other customers it supplies are affected is not known. Nothing has been said that members of the public need to do.",
+  "known": [
+    {
+      "text": "LG Energy Solution says it found an external cyberattack early on Dec 6, 2026 and shut down its systems in Korea and overseas as a precaution.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says it reported the attack to the authorities and is investigating the cause and the extent of the damage.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What kind of attack it was. Industry sources quoted by Korean outlets suspect ransomware; the company has not said.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Whether battery production or deliveries to carmakers were affected.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Who was behind it, and whether any data was taken.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Whether it is linked to the Nov 27 breach that exposed some employees' details.",
+      "question_id": "q004"
+    },
+    {
+      "text": "When its systems will be back. No notice from the company itself was found.",
+      "question_id": "q003"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 6",
+      "label": "Attack found, systems shut down",
+      "detail": "Early morning, Korea time, by the company's account",
+      "claim_id": "c001"
+    },
+    {
+      "value": "32,760",
+      "label": "Employees",
+      "detail": "As of Dec 2025, by its own account",
+      "claim_id": "c007"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was LG Energy Solution attacked? What the company has said",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has LG Energy Solution done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What happened on Nov 27?",
+      "group": "earlier",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How big is LG Energy Solution?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the LG Energy Solution attack"
+    }
+  ]
+}

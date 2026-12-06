@@ -1,0 +1,6 @@
+question_id,kind,question_text,state,answer_text,label,claim_ids,rumor_type,what_would_settle_it,opened_at,answered_at
+q001,question,Was LG Energy Solution hit by a cyberattack?,answered,"Yes, by its own account: LG Energy Solution told reporters it found an external cyberattack early on Dec 6, 2026 and shut down its systems in Korea and overseas. It has not said what kind of attack it was or what was affected.",Confirmed,c001;c002,,,2026-12-06T07:30:00-05:00,2026-12-06T07:30:00-05:00
+q002,question,Was the LG Energy Solution attack ransomware?,open,,,c003,,LG Energy Solution or a Korean authority saying what kind of attack it was.,2026-12-06T07:30:00-05:00,
+q003,question,Is LG Energy Solution's battery production affected?,open,,,c001,,"LG Energy Solution, or a carmaker it supplies, saying whether factories or deliveries were affected by the shutdown.",2026-12-06T07:30:00-05:00,
+q004,question,Is the attack linked to the Nov 27 employee data leak?,open,,,c004;c006,,LG Energy Solution or investigators saying whether the two incidents are connected.,2026-12-06T07:30:00-05:00,
+q005,question,"Who attacked LG Energy Solution, and was any data taken?",open,,,c002;c003,,"LG Energy Solution, KISA or police naming the attackers or saying whether data was taken, or a group claiming it that credible outlets report on.",2026-12-06T07:30:00-05:00,
