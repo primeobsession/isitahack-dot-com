@@ -1,0 +1,125 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-yazio-user-data-breach",
+  "title": "Yazio user data breach, Dec 2026",
+  "also_called": [
+    "the Yazio data breach",
+    "the Yazio security incident"
+  ],
+  "subject": {
+    "name": "Yazio",
+    "kind": "online-service",
+    "about": "Yazio is a nutrition and calorie-counting app for phones, used to track food, plan meals and set weight goals. The company behind it says it has millions of users.",
+    "about_url": "https://www.yazio.com/en/press"
+  },
+  "lead_image": "yazio-home-page",
+  "images": [
+    {
+      "id": "yazio-home-page",
+      "title": "Yazio's home page",
+      "file": "images/yazio-home-page.jpg",
+      "alt": "The top of Yazio's website: the Yazio name and a menu at the top, the large heading 'Build healthy habits you'll love to keep', a 'Try it now' button and a green cartoon mascot above phone screens from the app, on a light blue background.",
+      "caption": "Screenshot of Yazio's home page, Dec 5, 2026. Yazio's help-centre notice about the incident could not be read for a screenshot.",
+      "credit": "Yazio, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s004",
+      "sha256": "5e5ef12a9f1f53bb3d3d70f68822737dbc67f9d3c803f4c8e4aaab47710f998c",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-02",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Yazio, Polar, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Yazio is a widely used calorie-counting app; the company says it has millions of users. It has not said how many of them were affected, so the number of people whose data was reached is not known.",
+  "who_is_affected": "People who use the Yazio app. Yazio says it is emailing affected users, that passwords need not be changed, and that users should be wary of messages claiming to come from Yazio. Users who had linked Polar can reconnect it in the app.",
+  "known": [
+    {
+      "text": "Yazio says an unauthorised person used compromised technical credentials to reach some user data in one of its internal systems in mid-November 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says the data may include email addresses, names, dates of birth, weight, height, diet goals and some subscription and billing details, depending on what each user entered.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "It says it blocked the access, replaced the credentials, told the data protection authority and cut its link to the Polar service.",
+      "claim_id": "c005"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many users are affected.",
+      "question_id": "q004"
+    },
+    {
+      "text": "How the credentials were compromised, and who used them.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Whether the data has been published or misused; Yazio says it has no indication of that.",
+      "question_id": "q006"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Mid-Nov",
+      "label": "When the access happened",
+      "detail": "2026, by Yazio's account",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Dec 2",
+      "label": "Yazio's email to users",
+      "detail": "2026",
+      "claim_id": "c005"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Yazio hacked? What it has said",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was reached?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How many users are affected?",
+      "group": "scale",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How did it happen?",
+      "group": "how",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is Yazio doing, and what should users do?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Yazio data breach"
+    }
+  ]
+}
