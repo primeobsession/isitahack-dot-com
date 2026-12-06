@@ -1,0 +1,135 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-webgo-customer-data-breach",
+  "title": "webgo customer data breach, Dec 2026",
+  "also_called": [
+    "the webgo cyberattack",
+    "the webgo hack"
+  ],
+  "subject": {
+    "name": "webgo",
+    "kind": "online-service",
+    "about": "webgo is a web hosting company founded in Hamburg in 2004. It sells web hosting, servers, domains, email and a website builder from its own servers in a Hamburg data centre, and says thousands of customers use it.",
+    "about_url": "https://webgo.de/ueber-webgo"
+  },
+  "lead_image": "webgo-notice",
+  "images": [
+    {
+      "id": "webgo-notice",
+      "title": "webgo's notice about the cyberattack, Dec 2026",
+      "file": "images/webgo-notice.jpg",
+      "alt": "webgo's website with a pink banner about recognising genuine webgo emails and turning on two-factor sign-in, and below it the blog notice headed 'Wichtige Information - Cyberangriff auf webgo', dated 04. Dez 2026, with its first paragraph and the heading of its Dec 5 update.",
+      "caption": "Screenshot of webgo's notice, Dec 4, 2026 (updated Dec 5). The notice's header illustration and the support phone line are left out.",
+      "credit": "webgo, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "ee2f3bf9c2f6a0e88f2ca63b5e70b20f8903217b6becde66cc558880d8e0fd0c",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-03",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by webgo, Caschys Blog, Kontist, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Local",
+  "size_basis": "One web host and its customers, mostly freelancers and small businesses in Germany. webgo says thousands of customers use it but has not said how many accounts were reached; how far it reaches through customers' own clients is not known.",
+  "who_is_affected": "webgo's customers: it says it emailed all of them on Dec 4, 2026, and that what was exposed depends on what each account held. It asks them to change their password, turn on two-factor sign-in and treat unexpected invoices and emails in its name with care.",
+  "known": [
+    {
+      "text": "webgo says unauthorised people got into its customer and contract management system on Dec 3, 2026 and reached customers' personal data.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says the data may include names, addresses, bank details, service PINs, invoices and some domain transfer codes, depending on the account.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "It found the attack on Dec 4, says the attackers used a vulnerability, and emailed all its customers that day.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "It has reset service PINs, disabled affected transfer codes and some passwords, told Hamburg's data protection authority, filed a criminal complaint and is working with Germany's BSI.",
+      "claim_id": "c007"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who the attackers were and what the vulnerability was.",
+      "question_id": "q004"
+    },
+    {
+      "text": "How many customers' data was taken; webgo says the exact extent is still being investigated.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Whether customers' websites and email were reached: webgo says there are no signs of it, and nobody outside the company has checked.",
+      "question_id": "q003"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 3",
+      "label": "Attackers got in",
+      "detail": "webgo's notice; found Dec 4",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Since 2004",
+      "label": "Hamburg web host",
+      "detail": "Thousands of customers, by its own account",
+      "claim_id": "c011"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was webgo hacked? What webgo has said",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was exposed, and whose?",
+      "group": "scale",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has webgo done, and what should customers do?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Did websites and email keep working?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who uses webgo, and were they affected?",
+      "group": "users",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How big is webgo?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the webgo breach"
+    }
+  ]
+}
