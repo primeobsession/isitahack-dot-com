@@ -4,7 +4,9 @@
   "title": "Boeing ransomware claim by INC Ransom, Nov 20, 2026",
   "subject": {
     "name": "Boeing",
-    "kind": "aviation"
+    "kind": "aviation",
+    "about": "Boeing is a US aerospace company. It designs, builds and services commercial airplanes, defence products and space systems for customers in more than 150 countries.",
+    "about_url": "https://www.boeing.com/company"
   },
   "incident_type": "attack",
   "answer_group": "unclear",
