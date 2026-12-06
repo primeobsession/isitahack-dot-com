@@ -4,7 +4,9 @@
   "title": "Algonquin Dam apparent cyberattack, Nov 16, 2026",
   "subject": {
     "name": "Algonquin Dam",
-    "kind": "government"
+    "kind": "government",
+    "about": "Algonquin Dam is a dam on the Fox River in northern Illinois. Its gates are operated by the Illinois Department of Natural Resources' Office of Water Resources, and its hinged crest gate is used to lower flood peaks upstream of the dam.",
+    "about_url": "https://dnr.illinois.gov/waterresources/strattonlockanddam.html"
   },
   "incident_type": "attack",
   "answer_group": "hack-reported",
