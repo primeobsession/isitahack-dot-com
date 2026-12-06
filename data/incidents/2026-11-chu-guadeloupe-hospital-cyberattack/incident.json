@@ -10,6 +10,10 @@
   },
   "incident_type": "outage",
   "answer_group": "hack-stated",
+  "service": {
+    "state": "partly-back",
+    "claim_id": "c015"
+  },
   "also_called": [
     "Guadeloupe hospital cyberattack",
     "CHU de Guadeloupe plan blanc"
@@ -37,16 +41,16 @@
       "claim_id": "c003"
     },
     {
-      "text": "The hospital triggered its plan blanc on Nov 22 and cancelled non-urgent care through Nov 27.",
-      "claim_id": "c004"
-    },
-    {
       "text": "The national cybersecurity agency is helping and has told the hospital to expect a long recovery.",
       "claim_id": "c007"
     },
     {
       "text": "The Paris prosecutor's cybercrime section opened an investigation on Nov 23.",
       "claim_id": "c011"
+    },
+    {
+      "text": "On Dec 2, 2026 the regional health agency said radiotherapy was suspended and the date of a return to normal unknown; chemotherapy resumed on Dec 3.",
+      "claim_id": "c015"
     }
   ],
   "not_known": [
@@ -63,7 +67,7 @@
       "question_id": "q003"
     },
     {
-      "text": "When systems will be fully back. On Nov 23 the director expected a full diagnosis by the end of that week; no result had been reported by Dec 2."
+      "text": "When systems will be fully back. On Dec 2, 2026 the regional health agency said the date of a return to normal was unknown."
     }
   ],
   "figures": [
