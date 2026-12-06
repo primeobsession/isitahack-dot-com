@@ -1,0 +1,125 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-fina-website-data-breach",
+  "title": "Fina website data breach through a supplier, Dec 2026",
+  "also_called": [
+    "the Fina hack",
+    "the Fina data breach"
+  ],
+  "subject": {
+    "name": "Fina",
+    "kind": "finance",
+    "about": "Fina (Financijska agencija, the Financial Agency) is a Croatian institution that began in payment transactions and now offers services to citizens, businesses, financial institutions and state bodies. It has 168 branches and more than 2,500 staff.",
+    "about_url": "https://www.fina.hr/o-nama"
+  },
+  "lead_image": "fina-building",
+  "images": [
+    {
+      "id": "fina-building",
+      "title": "A Fina building in Zagreb",
+      "file": "images/fina-building.jpg",
+      "alt": "A large pale stone corner building with tall columns on its upper floors and a row of shops at street level, with a blue Fina sign over one doorway and a blue tram passing on the right.",
+      "caption": "The former Slavic Bank building in central Zagreb, which carries Fina's sign, photographed in August 2018. Fina says the attack was on an outside supplier's system, not on its own systems.",
+      "credit": "Fred Romero, CC BY 2.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Zagreb_-_Slavenska_banka_FINA_(31644746728).jpg",
+      "sha256": "d1ebbd7c5a27dd30b3a3a0df2fa30b255e077de4acf887ea625ab332e6cc2bf9",
+      "width": 1920,
+      "height": 1280
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-01",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Fina, CARNET, AZOP, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Fina is a national institution in Croatia used by citizens, businesses and state bodies. The breach covers what people sent through its website's forms over more than two years; Fina has not said how many people that is.",
+  "who_is_affected": "People and businesses who sent a message through Fina's website contact forms, or signed up for its newsletter, between Dec 29, 2023 and Feb 27, 2026. Fina says it has contacted them and advises care with unexpected messages or calls asking for details or payments.",
+  "known": [
+    {
+      "text": "Fina says a cyberattack on the system of an outside supplier that maintains a service behind its website caused a personal data breach, which it found on Dec 1, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says names, emails, OIB numbers, phone numbers, business names and messages sent through its contact forms and newsletter sign-ups from Dec 29, 2023 to Feb 27, 2026 may be affected.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "It has told Croatia's data protection agency and contacted the people whose data may be affected.",
+      "claim_id": "c004"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Which supplier was attacked, how, and by whom.",
+      "question_id": "q005"
+    },
+    {
+      "text": "How many people's data is affected.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Whether the breach is linked to a supplier breach CARNET reported the same week.",
+      "question_id": "q006"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 1",
+      "label": "Breach found",
+      "detail": "2026, by Fina's account",
+      "claim_id": "c001"
+    },
+    {
+      "value": "26 months",
+      "label": "Of form messages at risk",
+      "detail": "Dec 29, 2023 to Feb 27, 2026",
+      "claim_id": "c002"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Fina hacked? What it has said",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was exposed?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How did it happen?",
+      "group": "how",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it linked to the CARNET breach?",
+      "group": "related",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is Fina doing, and what should people do?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Fina data breach"
+    }
+  ]
+}
