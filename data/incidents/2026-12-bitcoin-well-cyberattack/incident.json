@@ -42,7 +42,7 @@
   "verdict_approved_at": null,
   "size": "Regional",
   "size_basis": "One company whose bitcoin ATMs are spread across Canada and whose online portal serves Canada and the US. It has not said how many customers' data was exposed.",
-  "who_is_affected": "Bitcoin Well customers: it says names, addresses, phone numbers and ID types and numbers were exposed and that it has sent notices to customers. Its bitcoin ATMs and online portal are paused, so customers cannot use them for now.",
+  "who_is_affected": "Bitcoin Well customers who verified their identity: it says their names, addresses, phone numbers and ID numbers were exposed. Its bitcoin ATMs and online portal are offline; it says balances and unspent cash vouchers can be withdrawn by asking its team.",
   "known": [
     {
       "text": "Bitcoin Well says it identified a cyberattack on Dec 3, 2026 in which an attacker reached some of its cloud network infrastructure and databases.",
@@ -51,6 +51,10 @@
     {
       "text": "It says customers' names, addresses, phone numbers and ID types and numbers were exposed, and that it has sent notices to customers.",
       "claim_id": "c002"
+    },
+    {
+      "text": "It says only customers who verified their identity were affected, and it is treating their data as downloaded.",
+      "claim_id": "c008"
     },
     {
       "text": "It says about 1.56 bitcoin, roughly C$100,000, was taken from its own wallets.",
