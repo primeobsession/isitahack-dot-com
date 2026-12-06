@@ -31,16 +31,20 @@
       "claim_id": "c001"
     },
     {
-      "text": "It says information in its test environment leaked, first reported on Nov 17 as a possible leak on Nov 11.",
-      "claim_id": "c002"
+      "text": "Its Dec 4 third report says the attacker got in through a firewall gap in the staging environment and an SQL injection flaw in a vendor-supplied API.",
+      "claim_id": "c015"
+    },
+    {
+      "text": "It says customer data was taken from its test (staging) environment on Nov 11 and Nov 15 to 16, after an attack that began on Oct 27.",
+      "claim_id": "c016"
     },
     {
       "text": "Its Nov 24 second report says details of about 4.41 million people leaked, including birth dates and addresses, plus login IDs of 11.98 million accounts.",
       "claim_id": "c003"
     },
     {
-      "text": "The company says it used real customer data, not dummy data, in the test environment, the press reports.",
-      "claim_id": "c013"
+      "text": "It says the customer data in the test environment was real and unmasked, and that its own rule for using such data was not followed.",
+      "claim_id": "c017"
     },
     {
       "text": "Japan's Financial Services Agency ordered the company to report on Nov 19.",
@@ -49,7 +53,7 @@
   ],
   "not_known": [
     {
-      "text": "How the attacker got in, and what flaw was used."
+      "text": "Whether an outside forensic investigation confirms the company's account of how the attacker got in."
     },
     {
       "text": "Who did it."
@@ -61,10 +65,7 @@
       "text": "Whether the company's statement that passwords and PINs were not leaked holds up."
     },
     {
-      "text": "Whether the real customer data in the test environment was masked: the company told one outlet it was not, but another reports it is still under investigation."
-    },
-    {
-      "text": "When and how the company will publish its investigation results, and whether it will offer compensation."
+      "text": "When the company will publish its full investigation results, and what compensation it will offer if customers' assets are harmed."
     }
   ],
   "figures": [
@@ -82,9 +83,9 @@
     },
     {
       "value": "Nov 11",
-      "label": "Date data may have leaked",
-      "detail": "Per the company",
-      "claim_id": "c002"
+      "label": "First day data was taken",
+      "detail": "Per the company's Dec 4 report; also Nov 15 to 16",
+      "claim_id": "c016"
     }
   ],
   "images": [
