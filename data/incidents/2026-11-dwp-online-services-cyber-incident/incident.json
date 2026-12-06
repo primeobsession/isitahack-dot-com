@@ -28,7 +28,7 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "DWP serves around 20 million claimants and customers in the UK, and its online services went offline on Nov 27; Universal Credit's is back since Dec 2. It says regular benefit and pension payments are not affected, and it has not said how many people the outage reaches or whether any data was taken.",
-  "who_is_affected": "Users of DWP online services (pensions, PIP, Tell Us Once; Universal Credit's is back since Dec 2) and Northern Ireland's online benefits; Healthy Start applicants; drivers taxing with a DWP certificate. DWP says payments go out as normal; since Dec 3 sanctions apply unless there is good reason.",
+  "who_is_affected": "Users of DWP online services other than those back so far (Universal Credit, State Pension, Child Maintenance, Pension Credit claims); Northern Ireland's online benefits; Healthy Start applicants. DWP says payments go out as normal; since Dec 3 sanctions apply unless there is good reason.",
   "known": [
     {
       "text": "DWP says it identified a cyber incident affecting its systems and took some online services offline as a precaution.",
@@ -39,7 +39,7 @@
       "claim_id": "c026"
     },
     {
-      "text": "Some DWP online services went offline on Nov 27. On Dec 2 DWP said Universal Credit's online platform was back, and gave no date for the rest.",
+      "text": "DWP online services went offline on Nov 27. DWP says Universal Credit was back on Dec 2, and State Pension, Child Maintenance and Pension Credit applications on Dec 4.",
       "claim_id": "c039"
     },
     {
@@ -73,7 +73,7 @@
     {
       "value": "Partly back",
       "label": "DWP online services, down from Nov 27",
-      "detail": "Universal Credit back online Dec 2; no date for the rest",
+      "detail": "Universal Credit back Dec 2; State Pension, Child Maintenance Dec 4",
       "claim_id": "c039"
     },
     {
