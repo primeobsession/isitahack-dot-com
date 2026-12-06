@@ -32,7 +32,7 @@
   "answer_group": "unclear",
   "service": {
     "state": "down",
-    "claim_id": "c008"
+    "claim_id": "c004"
   },
   "status": "monitoring",
   "incident_date": "2026-12-05",
@@ -41,7 +41,7 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "Standard Chartered has suspended internet and mobile banking in a number of countries it has not named. Its own pages show notices in Hong Kong and Malaysia, Singapore was still down on Dec 6, and one report adds India, Pakistan, Kenya and Botswana. It has not said how many customers are affected.",
+  "size_basis": "Standard Chartered has suspended internet and mobile banking in countries it has not named. Its pages show notices in Malaysia and Taiwan, and earlier Hong Kong; Singapore was down on Dec 6; one report adds India, Pakistan, Kenya and Botswana. Customer numbers are not given.",
   "who_is_affected": "Standard Chartered's personal and business customers who bank online or through the SC Mobile app in the markets where it has suspended those services. The bank says they can still call its contact centres, use its automated banking services or visit a branch.",
   "known": [
     {
@@ -57,7 +57,11 @@
       "claim_id": "c004"
     },
     {
-      "text": "Its Hong Kong home page said on Dec 6, 2026 that Online Banking remains unavailable while it adds security measures, and that SC Mobile and its hotline remain open.",
+      "text": "Its Taiwan website says internet and mobile banking are suspended for system maintenance from 9 a.m. on Dec 5 to midnight on Dec 6, 2026.",
+      "claim_id": "c009"
+    },
+    {
+      "text": "Its Hong Kong home page said early on Dec 6, 2026 that Online Banking remained unavailable while it added security measures; that notice was gone by about 5 a.m. UTC the same day.",
       "claim_id": "c008"
     }
   ],
