@@ -42,28 +42,28 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "A major US financial company's website, online customer portals and call centres, which retirement savers, policyholders and employers use to reach their accounts. Principal has not said how many customers are affected.",
-  "who_is_affected": "Principal customers, including people with retirement accounts, insurance or investments, and employers that run plans with Principal. Principal has taken some systems offline, so they may not be able to log in to its website or portals or get through by phone.",
+  "who_is_affected": "Principal customers, including people with retirement accounts, insurance or investments, and employers that run plans with Principal. Principal says it took all its systems offline and is bringing them back, and some customers may still face delays reaching it online or by phone.",
   "known": [
     {
-      "text": "Principal says it found issues across its systems and took certain systems offline as a protective measure.",
-      "claim_id": "c005"
+      "text": "Principal says it identified suspicious activity on its systems late on Dec 2, 2026, and took all systems offline to protect customers.",
+      "claim_id": "c006"
     },
     {
-      "text": "Principal says some customers may face delays on Principal.com, its online customer portals and its call centres while it works to bring systems back online.",
+      "text": "Principal says it is working to bring all systems back online and some customers may still experience delays.",
       "claim_id": "c002"
     }
   ],
   "not_known": [
     {
-      "text": "What the issues with Principal's systems were, and whether it was a cyberattack. Principal has not said.",
+      "text": "What the suspicious activity was, and whether it was a cyberattack. Principal has not said.",
       "question_id": "q001"
     },
     {
-      "text": "Whether any customer data is involved.",
+      "text": "Whether any customer data was involved. Principal says its investigation found no impact to customer data or accounts; nobody else has said so.",
       "question_id": "q003"
     },
     {
-      "text": "When the disruption began, and when the website, portals and call centres will work again.",
+      "text": "When the website, portals and call centres will be fully working again.",
       "question_id": "q004"
     },
     {
@@ -71,6 +71,12 @@
     }
   ],
   "figures": [
+    {
+      "value": "Dec 2",
+      "label": "Principal found suspicious activity",
+      "detail": "2026, late that day, by Principal's own account",
+      "claim_id": "c006"
+    },
     {
       "value": "Dec 4",
       "label": "Principal posted its disruption notice",
