@@ -1,0 +1,131 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-interac-data-security-incident",
+  "title": "Interac data security incident in bank reporting tools, Nov-Dec 2026",
+  "also_called": [
+    "the Interac data breach",
+    "the Interac cyberattack"
+  ],
+  "subject": {
+    "name": "Interac",
+    "kind": "finance",
+    "about": "Interac Corp. is a Canadian payments company that has run since 1984. Its Interac Debit and Interac e-Transfer services are how many people in Canada pay by debit card and send money to each other through their bank.",
+    "about_url": "https://www.interac.ca/en/company/about/company-overview/"
+  },
+  "lead_image": "interac-statement",
+  "images": [
+    {
+      "id": "interac-statement",
+      "title": "Interac's statement on the data security incident, Dec 5, 2026",
+      "file": "images/interac-statement.jpg",
+      "alt": "Interac web page headed 'Interac statement on data security incident: payment and verification services not affected', published on December 5, 2026, with its first paragraphs on the AI-assisted access to reporting tools and the numbers of people involved.",
+      "caption": "Screenshot of Interac's notice, Dec 5, 2026.",
+      "credit": "Interac, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "e8e18b509c813e68f2b980febe104fac4499bbdc66a79f9b815d48270f4f2b71",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-11-23",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Interac, any bank or credit union, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Interac runs the debit and e-Transfer network used across Canada. By its own account the intrusion reached back-office reporting tools and details of fewer than about 7,900 people, and its payment services were not affected.",
+  "who_is_affected": "Fewer than 3,600 customers and fewer than 4,300 staff of some Canadian financial institutions, whose names, email addresses and some card numbers were reached, Interac says. It says people using Interac Debit or e-Transfer need do nothing, and to be wary of unexpected messages.",
+  "known": [
+    {
+      "text": "Interac says an unauthorized party using AI-assisted methods got into administrative reporting tools used by some financial institutions, detected on Nov 23, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says the information reached relates to fewer than 3,600 financial institution customers and fewer than 4,300 financial institution employees.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "It says names and email addresses, and a limited number of payment card numbers, were among the information reached.",
+      "claim_id": "c003"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Which banks and credit unions use the tools that were reached, and whose customers were involved; Interac has not named them.",
+      "question_id": "q004"
+    },
+    {
+      "text": "How the attacker got in, and what Interac means by AI-assisted methods.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Whether Interac Debit and e-Transfer were untouched and the card numbers unusable: Interac says so, and nobody outside it has checked.",
+      "question_id": "q002"
+    }
+  ],
+  "figures": [
+    {
+      "value": "<3,600",
+      "label": "Bank customers whose data was reached",
+      "detail": "By Interac's own account",
+      "claim_id": "c002"
+    },
+    {
+      "value": "<4,300",
+      "label": "Bank staff whose data was reached",
+      "detail": "By Interac's own account",
+      "claim_id": "c002"
+    },
+    {
+      "value": "Nov 23",
+      "label": "When Interac detected the incident",
+      "detail": "Made public on Dec 5, 2026",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Interac hacked? What the company has said",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Whose information was reached?",
+      "group": "scale",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Were Interac Debit and e-Transfer affected?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has Interac done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How does Interac describe itself?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Interac incident"
+    }
+  ]
+}
