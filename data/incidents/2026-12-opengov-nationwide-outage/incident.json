@@ -1,0 +1,130 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-opengov-nationwide-outage",
+  "title": "OpenGov nationwide outage, Dec 1-2, 2026",
+  "also_called": [
+    "the OpenGov outage",
+    "the San Francisco permit portal outage",
+    "the Davidson County property tax outage"
+  ],
+  "subject": {
+    "name": "OpenGov",
+    "kind": "government",
+    "about": "OpenGov is a US software company whose cloud platform runs budgeting, permitting, licensing, tax and other online services for local and state governments. It says more than 2,000 cities, counties and state agencies use it.",
+    "about_url": "https://opengov.com/about"
+  },
+  "lead_image": "opengov-notice",
+  "images": [
+    {
+      "id": "opengov-notice",
+      "title": "OpenGov's status page report on the service interruption, Dec 2026",
+      "file": "images/opengov-notice.jpg",
+      "alt": "OpenGov's status page headed OpenGov Service Interruption, Incident Report for OpenGov, with the entry Resolved: Access has been restored, posted Dec 02, 2026, 13:32 PST.",
+      "caption": "Screenshot of OpenGov's notice, Dec 2, 2026.",
+      "credit": "OpenGov, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "59d9cb852fb964cb7d2ba3b79dbf50ac11e9b6a2d75909efeccd2ffef1c0a0f8",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "service": {
+    "state": "back",
+    "claim_id": "c002"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-01",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by OpenGov, the City and County of San Francisco, the Nashville and Davidson County Trustee's Office, the San Francisco Standard, WSMV, Fox 17 or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "OpenGov's products were down across the US for about 30 hours, taking down online services such as San Francisco's permit portal and Nashville's property tax payments. OpenGov says more than 2,000 governments use it; it has not said how many were affected.",
+  "who_is_affected": "Residents and businesses who use their city's or county's OpenGov-run online services, such as permit applications and property tax payments, and the government staff who use OpenGov. Those services were unavailable on Dec 1 and into Dec 2, 2026; OpenGov says access is restored.",
+  "known": [
+    {
+      "text": "OpenGov's products were interrupted from 9:30 a.m. Central time on Dec 1, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "OpenGov marked the outage resolved at 1:32 p.m. Pacific time on Dec 2, saying access had been restored.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Online property tax payments and account lookups in Nashville and Davidson County, Tennessee were unavailable during the outage.",
+      "claim_id": "c008"
+    },
+    {
+      "text": "OpenGov says more than 2,000 US cities, counties and state agencies use its platform.",
+      "claim_id": "c010"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What caused the outage, and whether it was a cyberattack.",
+      "question_id": "q004"
+    },
+    {
+      "text": "How many of OpenGov's government customers were affected.",
+      "question_id": "q003"
+    }
+  ],
+  "figures": [
+    {
+      "value": "About 30 hours",
+      "label": "Outage length",
+      "detail": "9:30 a.m. CT Dec 1 to 1:32 p.m. PT Dec 2",
+      "claim_id": "c002"
+    },
+    {
+      "value": "2,000+",
+      "label": "Governments using OpenGov",
+      "detail": "OpenGov's own figure",
+      "claim_id": "c010"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was the OpenGov outage a cyberattack? What has been said",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Which services went down?",
+      "group": "users",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How did the outage unfold?",
+      "group": "timeline",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How many governments use OpenGov?",
+      "group": "scale",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the OpenGov outage"
+    }
+  ]
+}
