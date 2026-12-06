@@ -1,0 +1,8 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-11-26,,,stated,"An attacker begins exploiting Mixpanel's media upload endpoint, Mixpanel says",c002,
+t002,2026-11-30,,,stated,Mixpanel spots suspicious activity and blocks a known malicious IP address,c002,
+t003,2026-12-01,,,stated,Mixpanel finds and fixes the root cause and brings in outside incident response experts,c002,
+t004,2026-12-01T14:42:24-08:00,,,stated,Mixpanel's status page reports authentication failures on its query and export APIs,c007,
+t005,2026-12-04,,,stated,Mixpanel publishes a Security Update and begins emailing affected customers,c001,
+t006,2026-12-04T19:30:24-08:00,,,stated,Mixpanel's status page marks the API issue resolved for customers who made new credentials,c007,
+t007,2026-12-05,,,stated,Mixpanel adds a timeline of the attack to its Security Update,c002,

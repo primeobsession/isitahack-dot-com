@@ -1,0 +1,138 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-mixpanel-security-incident",
+  "title": "Mixpanel security incident, Dec 2026",
+  "also_called": [
+    "the Mixpanel breach",
+    "Mixpanel's second breach"
+  ],
+  "subject": {
+    "name": "Mixpanel",
+    "kind": "online-service",
+    "about": "Mixpanel is a San Francisco company that sells a product analytics service. Product, growth and marketing teams use it to see how people use their apps and websites, and it says more than 29,000 companies use it.",
+    "about_url": "https://mixpanel.com/about/"
+  },
+  "lead_image": "mixpanel-notice",
+  "images": [
+    {
+      "id": "mixpanel-notice",
+      "title": "Mixpanel's Trust Center updates page with its Security Update, Dec 2026",
+      "file": "images/mixpanel-notice.jpg",
+      "alt": "Mixpanel's Trust Center page, with a list of updates headed by 'Security Update', marked Incident and published Friday, Dec 4, 2026, and its 'December 5 Update' line below.",
+      "caption": "Screenshot of Mixpanel's notice, Dec 4, 2026 (updated Dec 5).",
+      "credit": "Mixpanel, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "3e14768d8e5919811db5cac44d815f7ffdc7c5c6436631fd5b7d8b9d009f3731",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "back",
+    "claim_id": "c007"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-11-30",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Mixpanel, BleepingComputer, the companies Mixpanel names as customers, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "A business analytics service that says more than 29,000 companies use it; Mixpanel says only a subset of its customers were affected and has not said how many. How far it reaches through those customers to the people who use their apps is not known.",
+  "who_is_affected": "Companies that use Mixpanel, and possibly the people whose app activity those companies send to it. Mixpanel says it has emailed the customers it has evidence were affected, and every customer had to make new API credentials.",
+  "known": [
+    {
+      "text": "Mixpanel says an unauthorised party got into its systems through a flaw in third-party, open-source software used by its web application, affecting some of its customers.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says the attack began on Nov 26, 2026, through its media upload endpoint; it spotted it on Nov 30 and fixed the cause on Dec 1.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "It signed out every user, rotated its internal credentials and revoked third-party app access, and customers had to make new API credentials.",
+      "claim_id": "c006"
+    },
+    {
+      "text": "It says it has emailed the customers whose accounts it has evidence were affected.",
+      "claim_id": "c005"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What data the attacker reached.",
+      "question_id": "q002"
+    },
+    {
+      "text": "How many customers were affected, and which ones; no customer has said so publicly."
+    },
+    {
+      "text": "Who the attacker was, and which software flaw was used.",
+      "question_id": "q004"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Nov 26 - Dec 1",
+      "label": "Attack to fix",
+      "detail": "Mixpanel's own timeline (UTC)",
+      "claim_id": "c002"
+    },
+    {
+      "value": "29,000+",
+      "label": "Companies Mixpanel says use it",
+      "detail": "Its own count; not the number affected",
+      "claim_id": "c011"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Mixpanel hacked? What Mixpanel has said",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What was exposed, and whose?",
+      "group": "scale",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Did Mixpanel stop working?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has Mixpanel done, and what should customers do?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who uses Mixpanel, and were they affected?",
+      "group": "users",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Has this happened to Mixpanel before?",
+      "group": "history",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Mixpanel incident"
+    }
+  ]
+}
