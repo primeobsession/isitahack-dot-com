@@ -1,0 +1,5 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-11-25,,Through Nov 29,stated,"An outside attacker uses a flaw in Amanda's admin functions to reach members' personal information, Linkhub says",c001,
+t002,2026-11-30,,,stated,Linkhub finds the leak,c001,
+t003,2026-12-01,,,stated,"Linkhub posts a notice and apology on Amanda's website, and says it has reported the leak to the Korea Internet & Security Agency and asked the police to investigate",c009,
+t004,2026-12-03,,,stated,"Linkhub updates the notice to add photo files including identity-check selfies, saved contacts, matching records and chat messages to what was leaked",c002,

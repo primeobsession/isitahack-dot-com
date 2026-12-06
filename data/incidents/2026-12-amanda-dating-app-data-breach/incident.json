@@ -1,0 +1,117 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-amanda-dating-app-data-breach",
+  "title": "Amanda dating app data breach, South Korea, Dec 2026",
+  "also_called": [
+    "the Amanda hack",
+    "the 아만다 data leak",
+    "the Linkhub data breach"
+  ],
+  "subject": {
+    "name": "Amanda",
+    "kind": "online-service",
+    "about": "Amanda is a South Korean dating app, launched in 2014 and run since June 2024 by Linkhub. Members pass a profile screening, are introduced to other members' profiles and can join small offline meetups; it says it has had more than 7 million members.",
+    "about_url": "https://amanda.co.kr/about/"
+  },
+  "lead_image": "amanda-notice",
+  "images": [
+    {
+      "id": "amanda-notice",
+      "title": "Linkhub's notice on Amanda's website about the personal data leak, Dec 2026",
+      "file": "images/amanda-notice.jpg",
+      "alt": "A Korean-language notice headed [아만다] 개인정보 유출 사고 안내 및 사과, from Linkhub, dated 2026.12.01 and updated 2026.12.03, with a table listing when and how the leak happened and the kinds of information leaked.",
+      "caption": "Screenshot of Linkhub's notice on Amanda's website, Dec 1, 2026 (updated Dec 3).",
+      "credit": "Linkhub (Amanda), screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "2419f71ee93c4974c868bf9c1617dee78ebfabe5fdcae7509da916d0e1d38a3e",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-11-30",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Linkhub, Amanda, Digital Daily, Dailysecu, the Korea Internet & Security Agency, the Personal Information Protection Commission, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "A dating app used across South Korea that says it has had more than 7 million members since 2014; the leak reaches current members, former members and people awaiting screening. Linkhub has not said how many people are affected, so the real number may be far smaller.",
+  "who_is_affected": "Amanda members, former members and people who applied to join; Linkhub says not everyone lost the same information and it will tell each member what was leaked. It asks members to change their password and to ignore messages offering compensation or a leak check.",
+  "known": [
+    {
+      "text": "Linkhub, which runs Amanda, says an outside attacker used a security flaw in the app's admin functions to reach members' personal information between Nov 25 and Nov 29, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says the leaked data includes phone numbers, emails, birth dates, encrypted passwords, profile photos and identity-check selfies, saved contacts, chat messages and location records.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "It says former members and people awaiting sign-up screening are affected too.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "It says it has reported the leak to the Korea Internet & Security Agency and the Personal Information Protection Commission, and asked the police to investigate.",
+      "claim_id": "c009"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many people are affected.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Who the attacker was, and exactly what the flaw was.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Whether the leaked data has been posted or offered anywhere; Linkhub says it is watching for that."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Nov 25-29",
+      "label": "When the attacker had access",
+      "detail": "Linkhub's notice",
+      "claim_id": "c001"
+    },
+    {
+      "value": "7 million+",
+      "label": "Members since 2014",
+      "detail": "Amanda's own count, Aug 2026; not the number affected",
+      "claim_id": "c007"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Amanda hacked? What Linkhub has said",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What was leaked, and whose?",
+      "group": "scale",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has Linkhub done, and what should users do?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Amanda breach"
+    }
+  ]
+}
