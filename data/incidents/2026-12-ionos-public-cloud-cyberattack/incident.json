@@ -38,7 +38,7 @@
       "claim_id": "c019"
     },
     {
-      "text": "IONOS Cloud's VPN gateways have been down since Nov 29, 2026, and were still unavailable on Dec 4.",
+      "text": "IONOS Cloud's VPN gateways have been down since Nov 29, 2026; on Dec 6 IONOS said their recovery was delayed, and they were still down on Dec 7.",
       "claim_id": "c020"
     },
     {
@@ -46,7 +46,7 @@
       "claim_id": "c005"
     },
     {
-      "text": "Its managed Kubernetes has been unavailable or degraded since Nov 30, 2026.",
+      "text": "Its managed Kubernetes was unavailable or degraded from Nov 30, 2026; by Dec 6 existing clusters could be managed again, but new clusters still cannot be created.",
       "claim_id": "c004"
     },
     {
@@ -66,6 +66,9 @@
     {
       "text": "How many customers are affected, and which ones.",
       "question_id": "q003"
+    },
+    {
+      "text": "When the VPN gateways will be back. IONOS missed its estimate of 22:00 UTC on Dec 6, 2026 and has given no new time."
     }
   ],
   "figures": [
