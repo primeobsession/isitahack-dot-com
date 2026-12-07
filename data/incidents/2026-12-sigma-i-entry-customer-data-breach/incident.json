@@ -1,0 +1,134 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-sigma-i-entry-customer-data-breach",
+  "title": "i-entry registration service breach exposing SIGMA customer data, Japan, Dec 2026",
+  "also_called": [
+    "the SIGMA data breach",
+    "the SIGMA customer data leak"
+  ],
+  "subject": {
+    "name": "SIGMA",
+    "kind": "devices",
+    "about": "SIGMA is a Japanese manufacturer of photographic lenses and cameras, family-owned since it was founded in 1961. Its headquarters are in Kanagawa and its production is at its own factory in Aizu, Fukushima.",
+    "about_url": "https://www.sigma-global.com/en/about/"
+  },
+  "lead_image": "sigma-headquarters-kawasaki",
+  "images": [
+    {
+      "id": "sigma-headquarters-kawasaki",
+      "title": "SIGMA's head office in Kawasaki, Japan",
+      "file": "images/sigma-headquarters-kawasaki.jpg",
+      "alt": "A modern three-storey office building with a grey windowless block on the left marked SIGMA and a glass front behind tall dark vertical fins, with hedges and a low wall marked SIGMA in front, under a cloudy sky.",
+      "caption": "SIGMA's head office in Asao-ku, Kawasaki, in 2015. The unauthorised access was at i-entry, an outside registration service SIGMA uses, not at the company's own systems.",
+      "credit": "多摩に暇人, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:SIGMA_Corporation.jpg",
+      "sha256": "a6dea033e19c49851fec251abec77c4995863dae29fce74448b7cfbdbf993648",
+      "width": 1824,
+      "height": 1368
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-04",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by SIGMA, Scala Communications, Japan's Personal Information Protection Commission, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Local",
+  "size_basis": "SIGMA says data on 79,798 of its customers in Japan may have leaked. SIGMA says the whole i-entry service was accessed, but how many other companies use it, and whether their customers were affected, is not known.",
+  "who_is_affected": "People in Japan who registered SIGMA products online, used its professional members' page or applied for its trial offers: 79,798 people, SIGMA says. Anyone who reused the password elsewhere should change it there, and not open links in messages claiming to be from SIGMA.",
+  "known": [
+    {
+      "text": "SIGMA says an outside party got into i-entry, the online registration service run by Scala Communications that SIGMA uses in Japan, on Dec 4, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "SIGMA says names, postal addresses, phone numbers, email addresses and site passwords of 79,798 people may have leaked.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "SIGMA says it is reporting the incident to Japan's Personal Information Protection Commission.",
+      "claim_id": "c007"
+    },
+    {
+      "text": "Scala Communications says a separate system of its, the i-ask FAQ service, was breached in October 2026. No source has linked the two.",
+      "claim_id": "c010"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How the attackers got into i-entry. SIGMA says the supplier is still investigating.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Which other companies use i-entry and whether their customers' data was taken. Scala Communications had published no notice about i-entry on its own news page by Dec 7, 2026.",
+      "question_id": "q003"
+    },
+    {
+      "text": "How the leaked passwords were stored, and whether any of the data has been misused."
+    }
+  ],
+  "figures": [
+    {
+      "value": "79,798",
+      "label": "SIGMA customer records",
+      "detail": "Suspected of leaking, by SIGMA's count",
+      "claim_id": "c003"
+    },
+    {
+      "value": "Dec 4",
+      "label": "Unauthorised access",
+      "detail": "3:28 a.m. to 6:11 p.m., Japan time",
+      "claim_id": "c002"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was it a hack?",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was exposed?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What caused it?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What SIGMA is doing, and what customers should do",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who uses i-entry, and were they affected?",
+      "group": "users",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Has the supplier been breached before?",
+      "group": "supplier",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ]
+}
