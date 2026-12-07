@@ -1,0 +1,135 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-fixit-salon-booking-cyberattack",
+  "title": "Fixit salon booking cyberattack and outage, Norway, Dec 2026",
+  "also_called": [
+    "the Fixit.no outage",
+    "the Fixit Timebestilling app outage"
+  ],
+  "subject": {
+    "name": "Fixit",
+    "kind": "online-service",
+    "about": "Fixit is run by Vitec Fixit, a business unit of Vitec Software Group. It supplies hairdressers and beauty salons in Norway with software, hardware and communication tools for running a salon.",
+    "about_url": "https://www.vitecsoftware.com/en/business-units/vitec-fixit"
+  },
+  "lead_image": "fixit-notice",
+  "images": [
+    {
+      "id": "fixit-notice",
+      "title": "Fixit's notice on its booking site, Dec 6, 2026",
+      "file": "images/fixit-notice.jpg",
+      "alt": "Fixit's booking site with the heading 'Kontakt din salong' and a search box for salons, beside a notice in Norwegian saying an IT incident has taken down booking on Fixit.no, the Fixit app and salons' websites.",
+      "caption": "Screenshot of Fixit's notice, Dec 6, 2026.",
+      "credit": "Fixit, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "984a15d08400b6c4186b67be3d52c2aec4aa5d9750ba6d1403e1d6f9dfdb89bb",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "incident_type": "outage",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c005"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-03",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Fixit, Vitec Software Group, VG, Dagbladet, Datatilsynet, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "Online booking at about 700 hair and beauty salons and clinics across Norway is down; Fixit says 500,000 consumers use its online services. How many people's data was reached is not known.",
+  "who_is_affected": "Customers of about 700 Norwegian hair and beauty salons and clinics that take bookings through Fixit, and the salons themselves. Online booking and gift card sales are paused; bookings can still be made by phoning or visiting the salon.",
+  "known": [
+    {
+      "text": "Fixit says a coordinated, automated attack hit its online booking services, and it shut them down.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Fixit's own site says online booking on Fixit.no, its app and salons' websites is down, and gift card sales are paused.",
+      "claim_id": "c005"
+    },
+    {
+      "text": "Fixit says it has reported the attack to Norway's data protection authority and will report it to the police.",
+      "claim_id": "c008"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Which data was reached, and how many people it concerns.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Who carried out the attack, and how they got in.",
+      "question_id": "q005"
+    },
+    {
+      "text": "When online booking will be back.",
+      "question_id": "q006"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 3",
+      "label": "Online services shut down",
+      "detail": "Fixit's message to salons, via Dagbladet",
+      "claim_id": "c002"
+    },
+    {
+      "value": "~700",
+      "label": "Salons and clinics using Fixit",
+      "detail": "Fixit, via VG",
+      "claim_id": "c010"
+    },
+    {
+      "value": "500,000",
+      "label": "Consumers using its online services",
+      "detail": "Fixit, via VG",
+      "claim_id": "c010"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What has Fixit said?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was any data taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is Fixit booking working?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Has it been reported to the authorities?",
+      "group": "regulator",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Which salons use Fixit, and were they affected?",
+      "group": "users",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ]
+}
