@@ -1,0 +1,141 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-ichange-cybersecurity-incident",
+  "title": "iChange payments app cybersecurity incident and card outage, Dec 2026",
+  "also_called": [
+    "the iChange cybersecurity incident",
+    "the iChange card outage"
+  ],
+  "subject": {
+    "name": "iChange",
+    "kind": "finance",
+    "about": "iChange is a Singapore money app. People use it to compare money changers' rates and buy foreign currency, keep it in a multi-currency wallet and card, send money overseas and pay bills.",
+    "about_url": "https://www.ichange.sg/"
+  },
+  "lead_image": "ichange-intraco-notice",
+  "images": [
+    {
+      "id": "ichange-intraco-notice",
+      "title": "Intraco's notice about the iChange cybersecurity incident, Dec 6, 2026",
+      "file": "images/ichange-intraco-notice.jpg",
+      "alt": "Intraco investor relations news page dated 06 Dec 2026, headed 'Temporary Service Disruption At iChange Following A Cybersecurity Incident', with a PDF attachment.",
+      "caption": "Screenshot of Intraco's notice, Dec 6, 2026.",
+      "credit": "Intraco, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "35a9d583fc5ce27732db0fa153fb12b9d9342a59a7a3b185d9e19c3c2e59918c",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "incident_type": "attack",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "partly-back",
+    "claim_id": "c003"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-04",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by iChange, Intraco, CNA, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Local",
+  "size_basis": "One Singapore payments company and the people who use its app and card. It has not said how many customers it has or how many were affected.",
+  "who_is_affected": "People who use the iChange app in Singapore. Its payment cards were still not working at the company's Dec 6, 2026 announcement; the app, wallet and money transfers were back. iChange says it will contact customers directly if their personal data is found to be affected.",
+  "known": [
+    {
+      "text": "Intraco says iChange was alerted on Dec 4, 2026 to unauthorised access to servers supporting its business, and that unauthorised access to some database environments has been found.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "iChange shut down its cards, money transfers and wallet on Dec 4 as a precaution.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "By Dec 6 the app, wallet and money transfers were back; the cards were not.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "iChange is appointing an outside forensic specialist and has told the Monetary Authority of Singapore.",
+      "claim_id": "c008"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether any customer information was accessed.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Who was behind the access and how they got in.",
+      "question_id": "q005"
+    },
+    {
+      "text": "When iChange cards will work again; no date has been given."
+    },
+    {
+      "text": "How many customers iChange has, and how many were affected."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 4, 2026",
+      "label": "Unauthorised access found",
+      "detail": "iChange alerted by its infrastructure provider",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Cards",
+      "label": "Still not working on Dec 6",
+      "detail": "App, wallet and transfers back",
+      "claim_id": "c003"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was iChange hacked? What the company has said",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is iChange working?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was customer data or money affected?",
+      "group": "scale",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What caused it?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has iChange done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who runs iChange?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the iChange incident"
+    }
+  ]
+}
