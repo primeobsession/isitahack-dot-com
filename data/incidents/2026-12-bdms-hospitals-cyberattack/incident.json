@@ -1,0 +1,123 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-bdms-hospitals-cyberattack",
+  "title": "Cyberattacks on BDMS hospitals and patient data exposure, Thailand, Dec 2026",
+  "also_called": [
+    "the Bangkok Hospital data leak",
+    "the BDMS cyberattack"
+  ],
+  "subject": {
+    "name": "BDMS",
+    "kind": "health",
+    "about": "Bangkok Dusit Medical Services (BDMS) is Thailand's largest private healthcare group and is listed on the Thai stock exchange. Its hospitals include Bangkok Hospital, Samitivej, Phyathai, Paolo and BNH.",
+    "about_url": "https://en.wikipedia.org/wiki/Bangkok_Dusit_Medical_Services"
+  },
+  "lead_image": "samitivej-hospital-sukhumvit",
+  "images": [
+    {
+      "id": "samitivej-hospital-sukhumvit",
+      "title": "Samitivej Hospital on Sukhumvit Road, Bangkok",
+      "file": "images/samitivej-hospital-sukhumvit.jpg",
+      "alt": "The entrance of Samitivej Hospital on Sukhumvit Road in Bangkok at night, with the hospital's name on a stone sign above a fountain, flagpoles and palm trees in front of the lit building.",
+      "caption": "Samitivej Hospital on Sukhumvit Road, Bangkok, one of the BDMS group's hospitals, in 2018. BDMS has not said which of its hospitals were attacked.",
+      "credit": "Sry85, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Samitivej_hospital,_Sukhumvit.jpg",
+      "sha256": "07f4e819574ad84af7e1da5935c794c26ffd92dc2bdeadc6761946c619c4d161",
+      "width": 1920,
+      "height": 1440
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-06",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Bangkok Dusit Medical Services, Bangkok Hospital, Samitivej, Phyathai, Paolo, BNH, Thailand's Personal Data Protection Committee, the Royal Thai Police, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "BDMS is Thailand's largest private hospital group, used by patients across the country. It says some of its hospitals were attacked and patients' contact details may have been accessed, but has not said which hospitals or how many people.",
+  "who_is_affected": "Patients of some BDMS hospitals, whose names, phone numbers, email and postal addresses BDMS says may have been accessed. It has not said which hospitals or how many people. Patients with questions can ask at any BDMS hospital.",
+  "known": [
+    {
+      "text": "BDMS says some hospitals in its group were hit by cyberattacks over the several weeks before Dec 6, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "BDMS says patients' names, phone numbers, email addresses and postal addresses may have been accessed without permission.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "BDMS spoke after posts online offered for sale what the sellers claimed was its patients' data.",
+      "claim_id": "c004"
+    },
+    {
+      "text": "BDMS says it has reported the attacks to Thailand's data protection regulator and to the police.",
+      "claim_id": "c005"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Which hospitals were attacked and how many patients are affected.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Whether the data offered for sale online is genuine.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Who was behind the attacks and how they got in. No group has been reported claiming them.",
+      "question_id": "q005"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 6",
+      "label": "BDMS statement",
+      "detail": "Bangkok Dusit Medical Services",
+      "claim_id": "c001"
+    },
+    {
+      "value": "4 kinds",
+      "label": "Contact details that may be exposed",
+      "detail": "Names, phone numbers, email and postal addresses",
+      "claim_id": "c002"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was it a hack?",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What patient data was exposed?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What prompted the statement?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who has been told?",
+      "group": "regulator",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ]
+}
