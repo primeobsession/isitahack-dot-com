@@ -2,3 +2,5 @@ event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,note
 t001,2026-12-04T11:40:00+01:00,,,stated,"Gironde Numérique detects an intrusion on its Podoc, Visa, SignClic and ComClic services and suspends them",c001,
 t002,2026-12-04,,,approximate,French outlets report that a group calling itself BlackHatSect0r claims the attack,c007,
 t003,2026-12-05,,,stated,Gironde Numérique says data or files of some users were taken from its file-transfer platform and that it has told the authorities,c002,
+t004,2026-12-07T12:00:00+01:00,,,stated,"Gironde Numérique publishes an updated notice: eight services are suspended, the flaw has been identified, and affected councils and users are being contacted",c003,
+t005,2026-12-07T11:27:57+02:00,,,stated,"ZATAZ reports the group's new claim of 211,949 files and phishing messages posing as the traffic-fine agency",c016,
