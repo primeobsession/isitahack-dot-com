@@ -36,7 +36,7 @@
   },
   "status": "monitoring",
   "incident_date": "2026-12-06",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by LG Energy Solution, LG CNS, LG Electronics, The Korea Herald, CBS Nocut News, Money Today, Seoul Economic Daily, Segye Ilbo, Etoday, Maeil Ilbo, LG Display, LG Innotek, LG U+, Herald Business, Asia Economy, Joongang Economy News, the Korea Exchange, the Korea Internet & Security Agency, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by LG Energy Solution, LG CNS, LG Electronics, The Korea Herald, CBS Nocut News, Money Today, Seoul Economic Daily, Segye Ilbo, Etoday, Maeil Ilbo, LG Display, LG Innotek, LG U+, Herald Business, Asia Economy, Joongang Economy News, the Korea Economic Daily, the Korea Exchange, the Korea Internet & Security Agency, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
@@ -59,11 +59,15 @@
     {
       "text": "It says it reported the attack to the authorities and is investigating the cause and the extent of the damage.",
       "claim_id": "c002"
+    },
+    {
+      "text": "Korea's National Office of Investigation has opened a preliminary inquiry into the attack, two Korean outlets report, each citing police.",
+      "claim_id": "c016"
     }
   ],
   "not_known": [
     {
-      "text": "What kind of attack it was. Industry sources quoted by Korean outlets suspect ransomware; the company has not said.",
+      "text": "What kind of attack it was. Korean outlets report it is suspected to be ransomware, and one writes that the company presumed so; its own statements say only that it was an external cyberattack.",
       "question_id": "q002"
     },
     {
@@ -73,7 +77,7 @@
       "text": "Whether deliveries to carmakers and other customers are affected, and what the halt will cost."
     },
     {
-      "text": "Who was behind it, and whether any data was taken.",
+      "text": "Who was behind it, and whether any data was taken. The company believes data leakage is unlikely, Herald Business reports; nobody outside it has said so.",
       "question_id": "q005"
     },
     {
