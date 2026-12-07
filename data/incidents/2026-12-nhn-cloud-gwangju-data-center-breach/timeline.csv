@@ -1,0 +1,7 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-11-29T05:25:00+09:00,,About 5:25 a.m.,approximate,First intrusion attempt on NHN Cloud's cloud service,c002,
+t002,2026-12-05T02:27:00+09:00,,,stated,A DDoS attack starts causing console and API interruptions in NHN Cloud's Pyeongchon region,c011,
+t003,2026-12-06T02:00:00+09:00,2026-12-06T06:00:00+09:00,,stated,"First emergency stabilisation work; console and API unavailable in the Korean and Tokyo regions",c009,
+t004,2026-12-06T12:00:00+09:00,2026-12-06T18:00:00+09:00,,stated,"Further emergency stabilisation work, extended to 6 p.m.",c009,
+t005,2026-12-06T22:30:34+09:00,,,stated,NHN Cloud posts its notice of the security breach,c001,
+t006,2026-12-07T09:00:00+09:00,,,stated,API use resumes in all regions,c010,
