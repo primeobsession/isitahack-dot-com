@@ -1,0 +1,123 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-hong-kong-baptist-hospital-data-breach",
+  "title": "Hong Kong Baptist Hospital website data breach, Dec 2026",
+  "also_called": [
+    "the HKBH data breach",
+    "the HK Baptist Hospital data breach"
+  ],
+  "subject": {
+    "name": "HK Baptist Hospital",
+    "kind": "health",
+    "about": "Hong Kong Baptist Hospital is a private hospital in Kowloon Tong, Hong Kong, affiliated with the Baptist Convention of Hong Kong. It had about 860 beds in 2024.",
+    "about_url": "https://en.wikipedia.org/wiki/Hong_Kong_Baptist_Hospital"
+  },
+  "lead_image": "hong-kong-baptist-hospital",
+  "images": [
+    {
+      "id": "hong-kong-baptist-hospital",
+      "title": "Hong Kong Baptist Hospital, Kowloon Tong",
+      "file": "images/hong-kong-baptist-hospital.jpg",
+      "alt": "Aerial view of the Hong Kong Baptist Hospital buildings on a hillside in Kowloon Tong, beside a wide road junction with cars and buses.",
+      "caption": "Hong Kong Baptist Hospital in Kowloon Tong, seen from above in 2019.",
+      "credit": "Wpcpey, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Baptist_Hospital_2019.jpg",
+      "sha256": "4e686d5c20eb33c6af65f60152108020af083f77337303d452535989f5e19c32",
+      "width": 1600,
+      "height": 1066
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-04",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Hong Kong Baptist Hospital, the Hong Kong Department of Health, The Standard, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Local",
+  "size_basis": "One private hospital. The kinds of data are known; how many people are affected has not been made public.",
+  "who_is_affected": "Some people whose personal details were held on Hong Kong Baptist Hospital's website. The hospital says it has told the people affected. Nobody has said whether medical information or hospital services were affected.",
+  "known": [
+    {
+      "text": "Hong Kong Baptist Hospital says personal data on its website was accessed without authorisation in November 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Names, sex, dates of birth, phone numbers, addresses and email addresses were involved, according to the hospital.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Hong Kong's Department of Health is investigating and wants a detailed report from the hospital within four weeks.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "The hospital says it has told law enforcement, regulators and the people affected.",
+      "claim_id": "c005"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many people's data was reached.",
+      "question_id": "q003"
+    },
+    {
+      "text": "How the website was reached, and who did it.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Whether hospital services were affected.",
+      "question_id": "q006"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 4",
+      "label": "Hospital notifies the health department",
+      "detail": "Department of Health",
+      "claim_id": "c003"
+    },
+    {
+      "value": "4 weeks",
+      "label": "Deadline for the hospital's report",
+      "detail": "Department of Health",
+      "claim_id": "c003"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What has the hospital said?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What information was exposed?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Are hospital services affected?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is a regulator looking into it?",
+      "group": "regulator",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ]
+}
