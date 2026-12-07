@@ -1,0 +1,126 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-nestle-emperador-data-theft-claim",
+  "title": "Nestlé data theft claim and US$80M ransom demand by the Emperador group, Dec 2026",
+  "also_called": [
+    "the Nestlé hack",
+    "the Nestlé cyberattack",
+    "the Nestlé ransomware attack"
+  ],
+  "subject": {
+    "name": "Nestlé",
+    "kind": "other",
+    "about": "Nestlé is a Swiss food and drink company headquartered in Vevey, Switzerland. It has been the world's largest publicly held food company by revenue since 2014.",
+    "about_url": "https://en.wikipedia.org/wiki/Nestl%C3%A9"
+  },
+  "lead_image": "nestle-headquarters-vevey",
+  "images": [
+    {
+      "id": "nestle-headquarters-vevey",
+      "title": "Nestlé's headquarters in Vevey, Switzerland",
+      "file": "images/nestle-headquarters-vevey.jpg",
+      "alt": "A lakeside town seen from a hillside, with Nestlé's curved glass headquarters buildings by the shore of Lake Geneva and a paddle steamer on the water.",
+      "caption": "Nestlé's headquarters in Vevey, on the shore of Lake Geneva, seen from Mont Pèlerin in 2014.",
+      "credit": "Sputniktilt, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Nestle_Vevey_2014.jpg",
+      "sha256": "156d332c4a9bd2b900f9eac126eb0bc49393b39458671c1bbe2416f8cdee1b5c",
+      "width": 1920,
+      "height": 1280
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "unclear",
+  "status": "monitoring",
+  "incident_date": "2026-12-06",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Nestlé, the Emperador group, AFP, AWP, BNN Bloomberg, cash.ch, Blick, FrenchBreaches, Cyberattaque.org, Holcim, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Nestlé is one of the world's largest companies, and the group claims files on its staff and customers. Nobody has shown that any data was taken, so how many people, if any, are affected is not known.",
+  "who_is_affected": "Possibly Nestlé staff and customers, if the group's claim is true; nobody has shown that it is. No advice from Nestlé to staff or customers has been reported. Nestlé says its operations continue as normal.",
+  "known": [
+    {
+      "text": "Nestlé told the news agencies AFP and AWP on Dec 7, 2026 that it is investigating indications of a possible cybersecurity incident.",
+      "claim_id": "c001"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether anyone got into Nestlé's systems and took data.",
+      "question_id": "q001"
+    },
+    {
+      "text": "Whose data, if any, was taken, and how many people.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Whether the files the group says it holds are genuine, and whether it will publish them around Dec 26, 2026 as it threatens."
+    },
+    {
+      "text": "Who is behind the Emperador group."
+    }
+  ],
+  "figures": [
+    {
+      "value": "US$80M",
+      "label": "Ransom the group demands",
+      "detail": "In Bitcoin or Monero; the group's own figure",
+      "claim_id": "c005"
+    },
+    {
+      "value": "About 360,000",
+      "label": "Files the group claims",
+      "detail": "Some 51 GB; the group's own figure, not verified",
+      "claim_id": "c004"
+    },
+    {
+      "value": "Dec 26",
+      "label": "When the group says it could publish",
+      "detail": "2026, at the end of a 20-day countdown",
+      "claim_id": "c005"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Nestlé hacked? What the group claims and what Nestlé says",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What does the group say it has?",
+      "group": "claim",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data does the group say is in the files?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is Nestlé's business affected?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Has this group struck before?",
+      "group": "history",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Nestlé data theft claim"
+    }
+  ]
+}
