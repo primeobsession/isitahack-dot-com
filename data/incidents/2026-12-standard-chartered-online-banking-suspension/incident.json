@@ -36,7 +36,7 @@
   },
   "status": "monitoring",
   "incident_date": "2026-12-05",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Standard Chartered, The Straits Times, Zhitong, Goody Feed, the 21st Century Business Herald, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Standard Chartered, The Straits Times, Zhitong, Goody Feed, the 21st Century Business Herald, Bloomberg, Lianhe Zaobao, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
@@ -47,6 +47,10 @@
     {
       "text": "Standard Chartered says it has temporarily suspended internet and mobile banking in a number of markets as a precaution while it adds security controls.",
       "claim_id": "c001"
+    },
+    {
+      "text": "In a press release on Dec 7, 2026, it says it acted after detecting unusual activity on its retail online banking services, which it calls limited.",
+      "claim_id": "c021"
     },
     {
       "text": "Singapore's central bank says the bank told it the suspension followed a group decision to add cybersecurity controls in a number of markets, and it is following up on the root causes.",
@@ -61,25 +65,21 @@
       "claim_id": "c004"
     },
     {
-      "text": "Its Taiwan website said on Dec 6, 2026 that mobile banking was back to normal, while internet banking was still under maintenance with no time given for its return.",
-      "claim_id": "c012"
-    },
-    {
       "text": "Its Hong Kong home page says mobile banking there resumed on Dec 6, 2026, and that it is testing added security measures before restoring online banking as soon as possible.",
       "claim_id": "c013"
     }
   ],
   "not_known": [
     {
-      "text": "Whether anyone attacked or got into Standard Chartered's systems.",
+      "text": "Whether anyone got into Standard Chartered's systems. Bloomberg's unnamed sources say there were attempted cyberattacks and that it is unclear whether they succeeded.",
       "question_id": "q001"
     },
     {
-      "text": "Exactly which markets still have no online banking. On Dec 7, 2026 the bank said it was still testing online banking in Hong Kong, India and Singapore, without saying whether that list was complete.",
+      "text": "Exactly which markets still have no online banking. On Dec 7, 2026 the bank said Hong Kong, India and Singapore were still being tested; it later said Singapore was fully restored.",
       "question_id": "q002"
     },
     {
-      "text": "When online banking will be back. On Dec 7, 2026 the Hong Kong page still said it was being tested; an unnamed source told one Chinese paper everything was back, which the bank has not said.",
+      "text": "When online banking will be back in Hong Kong, India and elsewhere. The Hong Kong page still said it was being tested at the last check.",
       "question_id": "q003"
     },
     {
