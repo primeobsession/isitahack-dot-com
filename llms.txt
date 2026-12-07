@@ -377,6 +377,8 @@
 - [Université libre de Bruxelles (ULB) cyberattack and IT shutdown, Dec 2026 (HTML)](https://isitahack.com/incidents/2026-12-ulb-cyberattack.html): the same report as a web page.
 - [iChange payments app cybersecurity incident and card outage, Dec 2026](https://isitahack.com/incidents/2026-12-ichange-cybersecurity-incident.md): the report as Markdown (still monitored). Built from its data folder.
 - [iChange payments app cybersecurity incident and card outage, Dec 2026 (HTML)](https://isitahack.com/incidents/2026-12-ichange-cybersecurity-incident.html): the same report as a web page.
+- [Carmel Catholic High School network incident and class cancellation, Mundelein, Dec 2026](https://isitahack.com/incidents/2026-12-carmel-catholic-high-school-cyberattack.md): the report as Markdown (still monitored). Built from its data folder.
+- [Carmel Catholic High School network incident and class cancellation, Mundelein, Dec 2026 (HTML)](https://isitahack.com/incidents/2026-12-carmel-catholic-high-school-cyberattack.html): the same report as a web page.
 
 ## Data (typed incident format: UTF-8, RFC 4180 CSV with a header row; see Format below)
 - [data/incidents/2026-11-microsoft-365-outage/](https://isitahack.com/data/incidents/2026-11-microsoft-365-outage/): the folder the Microsoft 365 report is built from: incident.json, claims.csv, sources.csv, timeline.csv, questions.csv, update_log.csv and notes/.
@@ -750,6 +752,7 @@
 - [data/incidents/2026-12-sigma-i-entry-customer-data-breach/](https://isitahack.com/data/incidents/2026-12-sigma-i-entry-customer-data-breach/): the folder the i-entry registration service breach exposing SIGMA customer data, Japan, Dec 2026 report is built from.
 - [data/incidents/2026-12-ulb-cyberattack/](https://isitahack.com/data/incidents/2026-12-ulb-cyberattack/): the folder the Université libre de Bruxelles (ULB) cyberattack and IT shutdown, Dec 2026 report is built from.
 - [data/incidents/2026-12-ichange-cybersecurity-incident/](https://isitahack.com/data/incidents/2026-12-ichange-cybersecurity-incident/): the folder the iChange payments app cybersecurity incident and card outage, Dec 2026 report is built from.
+- [data/incidents/2026-12-carmel-catholic-high-school-cyberattack/](https://isitahack.com/data/incidents/2026-12-carmel-catholic-high-school-cyberattack/): the folder the Carmel Catholic High School network incident and class cancellation, Mundelein, Dec 2026 report is built from.
 
 ## For search engines
 - [sitemap.xml](https://isitahack.com/sitemap.xml): every page, with each incident's last update.
