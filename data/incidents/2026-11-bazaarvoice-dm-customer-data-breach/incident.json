@@ -32,13 +32,13 @@
   "answer_group": "hack-stated",
   "status": "monitoring",
   "incident_date": "2026-11-29",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Bazaarvoice, dm-drogerie markt, Berliner Kurier, Sephora, Academy Sports + Outdoors, River Island, Kiehl's, Lancôme, Castrol, HEMA, NL Times, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Bazaarvoice, dm-drogerie markt, Berliner Kurier, Sephora, Academy Sports + Outdoors, River Island, Kiehl's, Lancôme, Castrol, HEMA, NL Times, Rebel Sport, Hornbach, ChannelPartner, Noel Leeming, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "dm runs 4,240 drugstores in 14 countries; HEMA puts its affected customers at about 500,000 and Noel Leeming at about 30,000. Bazaarvoice says most of its clients were not affected; how far the breach reaches is not known.",
-  "who_is_affected": "People who ordered online from dm in Germany, Austria and other dm countries, from HEMA in the Netherlands between Sep 10 and Oct 22, 2026, or from Noel Leeming in New Zealand. Expect fake emails that look like a retailer's; dm says it never asks for passwords or payment details by email.",
+  "who_is_affected": "People who ordered online from dm in Germany, Austria and other dm countries, from HEMA or Hornbach between Sep 10 and Oct 22, 2026, or from Noel Leeming or Rebel Sport in New Zealand. Expect fake emails that look like a retailer's; dm says it never asks for passwords or payment details by email.",
   "known": [
     {
       "text": "Bazaarvoice says an unauthorised party used a third party's credentials to get into one of its cloud environments from Oct 15 to 22, 2026, and that it found out on Nov 24.",
