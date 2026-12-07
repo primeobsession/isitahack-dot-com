@@ -1,0 +1,125 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-regis-healthcare-cyber-incident",
+  "title": "Regis Healthcare cyber security incident, Dec 2026",
+  "also_called": [
+    "the Regis aged care cyber incident",
+    "the Regis Healthcare data breach"
+  ],
+  "subject": {
+    "name": "Regis Healthcare",
+    "kind": "health",
+    "about": "Regis Healthcare is an Australian aged-care company. It says it cares for more than 10,900 people across Australia through residential care, home care, respite care, day therapy and retirement living, with a workforce of about 13,000.",
+    "about_url": "https://www.regis.com.au/about-regis/"
+  },
+  "lead_image": "regis-asx-announcement",
+  "images": [
+    {
+      "id": "regis-asx-announcement",
+      "title": "Regis Healthcare's announcement of Dec 4, 2026 on a cyber security incident",
+      "file": "images/regis-asx-announcement.jpg",
+      "alt": "The top of Regis Healthcare's stock exchange announcement, with the company logo, its name and address, the words ASX Announcement, the date 4 December 2026, the heading Regis investigating cyber security incident, and the opening sentences.",
+      "caption": "Screenshot of Regis Healthcare's notice, Dec 4, 2026.",
+      "credit": "Regis Healthcare, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "4ab10a5eec3842a2ea3fa6edf23ae67930fcf19328d698ffbf94f1380337e384",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "unclear",
+  "status": "monitoring",
+  "incident_date": "2026-12-01",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Regis Healthcare, the Australian Securities Exchange, the Australian Cyber Security Centre, the Office of the Australian Information Commissioner, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Regis runs aged care across Australia and says it cares for more than 10,900 people, with about 13,000 staff. It says only some limited employee, resident and visitor data was affected and has not given a number of people.",
+  "who_is_affected": "Some Regis employees, residents and visitors whose data the company says was affected; it has not said how many or who. Regis says care in its homes is not affected and that it will post updates on regis.com.au.",
+  "known": [
+    {
+      "text": "Regis Healthcare says it is investigating a cyber security incident that happened on Dec 1, 2026, and that it brought in cyber and forensic experts.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Regis says some limited employee, resident and visitor data has been affected.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Regis says it has told the Australian Cyber Security Centre, the privacy regulator and law enforcement.",
+      "claim_id": "c005"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether anyone got into Regis's systems, and how the incident happened.",
+      "question_id": "q001"
+    },
+    {
+      "text": "How many people are affected, and exactly which details.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Who was behind it. No group has been reported claiming it.",
+      "question_id": "q005"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 1",
+      "label": "Incident happened",
+      "detail": "Regis Healthcare",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Dec 4",
+      "label": "Announced to the stock exchange",
+      "detail": "Regis Healthcare",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What has Regis said happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was it a hack?",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was affected?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is care affected?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who has been told?",
+      "group": "regulator",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ]
+}
