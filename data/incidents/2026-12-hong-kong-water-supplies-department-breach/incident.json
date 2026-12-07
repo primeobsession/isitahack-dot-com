@@ -1,0 +1,137 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-hong-kong-water-supplies-department-breach",
+  "title": "Hong Kong Water Supplies Department e-Application System breach, Dec 2026",
+  "also_called": [
+    "the WSD data breach",
+    "the WSD e-Application System hack"
+  ],
+  "subject": {
+    "name": "HK Water Supplies",
+    "kind": "government",
+    "about": "The Water Supplies Department is the Hong Kong government department that supplies the city's water. It provides drinking water to a population of about 7.5 million.",
+    "about_url": "https://www.wsd.gov.hk/en/about-us/welcome-message/index.html"
+  },
+  "lead_image": "wsd-tin-shui-wai-building",
+  "images": [
+    {
+      "id": "wsd-tin-shui-wai-building",
+      "title": "Water Supplies Department building, Tin Shui Wai",
+      "file": "images/wsd-tin-shui-wai-building.jpg",
+      "alt": "A grey and glass office building of several storeys with a blue water-drop emblem on its front, behind trees and a railing beside a street in Tin Shui Wai.",
+      "caption": "The Water Supplies Department's building in Tin Shui Wai, Hong Kong, in 2019. The building itself is not named in the incident.",
+      "credit": "Prosperity Horizons, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Water_Supplies_Department_Tin_Shui_Wai_Building.jpg",
+      "sha256": "4caefd7856baca72b9e95f184f76d8e9f58294cffc885d2aa81ffb0ff23ad400",
+      "width": 1920,
+      "height": 1280
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c006"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-03",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Hong Kong Water Supplies Department, the Hong Kong Government, The Standard, RTHK, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Local",
+  "size_basis": "One government department's online application system, with about 1,400 company and organisation accounts. Nothing published says water supplies were affected.",
+  "who_is_affected": "About 1,400 companies and organisations with accounts on the department's e-Application System. The department says no individual users are involved. Ignore any email with a verification code from the system and do not open its links. Applications can go by mail, fax or email meanwhile.",
+  "known": [
+    {
+      "text": "Hong Kong's Water Supplies Department says hackers illegally got into its e-Application System; it noticed on the evening of Dec 3, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The department says the hackers used the system's email account, and two users received emails with verification codes.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "The system holds contact details of about 1,400 users, according to the department.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "Five online application services were suspended on Dec 5, 2026.",
+      "claim_id": "c006"
+    },
+    {
+      "text": "The police, the privacy commissioner and the Digital Policy Office have been told, and the system's contractor has been asked for a report.",
+      "claim_id": "c007"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether any personal data was leaked.",
+      "question_id": "q004"
+    },
+    {
+      "text": "How the hackers got in, and who they were.",
+      "question_id": "q006"
+    },
+    {
+      "text": "When the five online services will return.",
+      "question_id": "q005"
+    }
+  ],
+  "figures": [
+    {
+      "value": "About 1,400",
+      "label": "Accounts on the system",
+      "detail": "Water Supplies Department",
+      "claim_id": "c003"
+    },
+    {
+      "value": "5",
+      "label": "Online services suspended",
+      "detail": "Water Supplies Department",
+      "claim_id": "c006"
+    },
+    {
+      "value": "Dec 3",
+      "label": "Access noticed, in the evening",
+      "detail": "Water Supplies Department",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What has the department said?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What information is involved?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Which services are affected?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who has been told?",
+      "group": "regulator",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ]
+}
