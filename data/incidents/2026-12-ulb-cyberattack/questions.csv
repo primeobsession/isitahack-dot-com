@@ -1,0 +1,6 @@
+question_id,kind,question_text,state,answer_text,label,claim_ids,rumor_type,what_would_settle_it,opened_at,answered_at
+q001,question,Was the Université libre de Bruxelles (ULB) hacked?,answered,"Yes, by its own account: ULB told staff and students on Dec 7, 2026 that a cyberattack was under way and shut down the systems on its own servers. What kind of attack it was, and whether data was taken, is not yet known.",Confirmed,c001;c002;c004,,"For the rest: a statement from ULB on the kind of attack and whether data was taken, or a finding by Belgian authorities.",2026-12-07T07:30:22-05:00,2026-12-07T07:30:22-05:00
+q002,question,What kind of cyberattack hit ULB?,open,,,,,"A statement from ULB or Belgium's national cybersecurity centre, or credible reporting naming the kind of attack or a group that claims it.",2026-12-07T07:30:22-05:00,
+q003,question,Was any ULB student or staff data taken?,open,,,,,A statement from ULB saying whether data was accessed or copied.,2026-12-07T07:30:22-05:00,
+q004,question,Is the Dec 7 attack connected to the attack on ULB in November 2026?,open,,,,,A statement from ULB or investigators on whether the two incidents are linked.,2026-12-07T07:30:22-05:00,
+q005,question,When will ULB's IT services be back?,open,,,,,An announcement from ULB that its systems are back online.,2026-12-07T07:30:22-05:00,

@@ -1,0 +1,127 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-ulb-cyberattack",
+  "title": "Université libre de Bruxelles (ULB) cyberattack and IT shutdown, Dec 2026",
+  "also_called": [
+    "the ULB cyberattack",
+    "the Brussels university cyberattack"
+  ],
+  "subject": {
+    "name": "ULB",
+    "kind": "other",
+    "about": "The Université libre de Bruxelles (ULB) is a French-speaking university in Brussels, Belgium, with campuses in Brussels and Charleroi. It descends from the Free University of Brussels, founded in 1834.",
+    "about_url": "https://en.wikipedia.org/wiki/Universit%C3%A9_libre_de_Bruxelles"
+  },
+  "lead_image": "ulb-solbosch-campus",
+  "images": [
+    {
+      "id": "ulb-solbosch-campus",
+      "title": "ULB's main building on the Solbosch campus, Brussels",
+      "file": "images/ulb-solbosch-campus.jpg",
+      "alt": "A large brick and stone university building with stepped gables and a tall clock tower, behind a row of parked cars and bare trees under a cloudy sky.",
+      "caption": "The main building and clock tower of the Université libre de Bruxelles on its Solbosch campus, in 2007.",
+      "credit": "Jndemi, CC BY 3.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Clock_Tower_of_the_ULB_Solbosch_Campus_in_the_City_of_Brussels.JPG",
+      "sha256": "3bd7c5d41ec5e351dd998374a9b134bf6967a6164ed3ec9c0dda8bdc9aa205a4",
+      "width": 1920,
+      "height": 1284
+    }
+  ],
+  "incident_type": "attack",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c002"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-07",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Université libre de Bruxelles, BruxellesToday, La Libre, RTBF, BRUZZ, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Local",
+  "size_basis": "One university in Brussels and the students and staff who use its IT systems. ULB has not said whether any data was affected.",
+  "who_is_affected": "ULB students and staff. On Dec 7, 2026 most university IT services, including campus Wi-Fi and library resources, were unavailable; email, Teams and the Université virtuelle still worked. Student council and faculty elections are on hold.",
+  "known": [
+    {
+      "text": "ULB told staff and students shortly before 10 a.m. on Dec 7, 2026 that a cyberattack was under way.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "ULB shut down every information system hosted on its own servers as a precaution; email, Teams and the Université virtuelle stayed online.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "ULB was also the target of an attack in November 2026.",
+      "claim_id": "c006"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What kind of attack it was, and who is behind it.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Whether any student or staff data was accessed or taken.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Whether it is connected to the November attack.",
+      "question_id": "q004"
+    },
+    {
+      "text": "When the university's systems will be back.",
+      "question_id": "q005"
+    }
+  ],
+  "figures": [
+    {
+      "value": "~10 AM",
+      "label": "Staff and students told",
+      "detail": "Monday Dec 7, 2026, Brussels time",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was it a hack?",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is down?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What ULB has said",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was data taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Has ULB been attacked before?",
+      "group": "history",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ]
+}
