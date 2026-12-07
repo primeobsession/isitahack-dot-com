@@ -1,0 +1,106 @@
+{
+  "format_version": 1,
+  "slug": "2026-11-rajya-sabha-data-leak-claim",
+  "title": "Rajya Sabha data leak claim and Secretariat denial, India, Nov-Dec 2026",
+  "also_called": [
+    "the Rajya Sabha data breach",
+    "the Evil Markhors leak claim"
+  ],
+  "subject": {
+    "name": "Rajya Sabha",
+    "kind": "government",
+    "about": "The Rajya Sabha, or Council of States, is the upper house of the Parliament of India. Its members are chosen by the legislatures of India's states and union territories, and it is a permanent house that cannot be dissolved.",
+    "about_url": "https://en.wikipedia.org/wiki/Rajya_Sabha"
+  },
+  "lead_image": "new-parliament-building-new-delhi",
+  "images": [
+    {
+      "id": "new-parliament-building-new-delhi",
+      "title": "India's new Parliament building in New Delhi",
+      "file": "images/new-parliament-building-new-delhi.jpg",
+      "alt": "An aerial view of India's new Parliament building in New Delhi on a clear day: a large triangular sandstone building with a national emblem on its roof, tree-lined avenues and older government buildings with domes in the background.",
+      "caption": "India's new Parliament building in New Delhi, photographed by the government in May 2023, shortly before it opened.",
+      "credit": "Ministry of Parliamentary Affairs, Government of India (PIB), GODL-India, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Glimpses_of_the_new_Parliament_Building,_in_New_Delhi_(2).jpg",
+      "sha256": "6c7f28af8c6ef572ae3ba83f21e4b007d8001feecc5409754368d8f9ec1b1a86",
+      "width": 1280,
+      "height": 960
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "no-sign-of-hack",
+  "status": "monitoring",
+  "incident_date": "2026-11-30",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Rajya Sabha Secretariat, the Parliament of India, CERT-In, the National Informatics Centre, the Assam Rifles, GAIL Gas, PTI, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "The claim concerns India's upper house of Parliament, a national institution, and papers about its members. The Secretariat says nothing was broken into and the files are mostly published papers; nothing shows anyone's private data was exposed.",
+  "who_is_affected": "Members of the Rajya Sabha would be, if the group's claim were true. The Secretariat says the files hold no medical records and the House's work is not affected. Nobody has told the public to do anything. The claims about the Assam Rifles and GAIL are unanswered.",
+  "known": [],
+  "not_known": [
+    {
+      "text": "Whether anyone outside the Rajya Sabha Secretariat, such as CERT-In, has confirmed that nothing was broken into.",
+      "question_id": "q001"
+    },
+    {
+      "text": "Exactly how the group got the files. Secretariat officials say they were reached through web links whose settings allowed it.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Whether the group's claims about the Assam Rifles and GAIL Gas are true. Neither has said.",
+      "question_id": "q003"
+    }
+  ],
+  "figures": [
+    {
+      "value": "10 GB",
+      "label": "Data the group claims to have posted",
+      "detail": "The group's own figure, not verified",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Dec 1",
+      "label": "Secretariat says no intrusion found",
+      "detail": "Unnamed officials, through the PTI news agency",
+      "claim_id": "c004"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was the Rajya Sabha hacked?",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What does the group claim it took?",
+      "group": "claim",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What does the Secretariat say the files are?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What about the Assam Rifles and GAIL?",
+      "group": "others",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ]
+}

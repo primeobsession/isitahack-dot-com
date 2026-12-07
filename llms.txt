@@ -369,6 +369,8 @@
 - [NHN Cloud breach at the Gwangju national AI data centre, Nov-Dec 2026 (HTML)](https://isitahack.com/incidents/2026-12-nhn-cloud-gwangju-data-center-breach.html): the same report as a web page.
 - [Cyberattacks on BDMS hospitals and patient data exposure, Thailand, Dec 2026](https://isitahack.com/incidents/2026-12-bdms-hospitals-cyberattack.md): the report as Markdown (still monitored). Built from its data folder.
 - [Cyberattacks on BDMS hospitals and patient data exposure, Thailand, Dec 2026 (HTML)](https://isitahack.com/incidents/2026-12-bdms-hospitals-cyberattack.html): the same report as a web page.
+- [Rajya Sabha data leak claim and Secretariat denial, India, Nov-Dec 2026](https://isitahack.com/incidents/2026-11-rajya-sabha-data-leak-claim.md): the report as Markdown (still monitored). Built from its data folder.
+- [Rajya Sabha data leak claim and Secretariat denial, India, Nov-Dec 2026 (HTML)](https://isitahack.com/incidents/2026-11-rajya-sabha-data-leak-claim.html): the same report as a web page.
 
 ## Data (typed incident format: UTF-8, RFC 4180 CSV with a header row; see Format below)
 - [data/incidents/2026-11-microsoft-365-outage/](https://isitahack.com/data/incidents/2026-11-microsoft-365-outage/): the folder the Microsoft 365 report is built from: incident.json, claims.csv, sources.csv, timeline.csv, questions.csv, update_log.csv and notes/.
@@ -738,6 +740,7 @@
 - [data/incidents/2026-12-holistics-security-incident/](https://isitahack.com/data/incidents/2026-12-holistics-security-incident/): the folder the Holistics security incident and customer credential exposure, Dec 2026 report is built from.
 - [data/incidents/2026-12-nhn-cloud-gwangju-data-center-breach/](https://isitahack.com/data/incidents/2026-12-nhn-cloud-gwangju-data-center-breach/): the folder the NHN Cloud breach at the Gwangju national AI data centre, Nov-Dec 2026 report is built from.
 - [data/incidents/2026-12-bdms-hospitals-cyberattack/](https://isitahack.com/data/incidents/2026-12-bdms-hospitals-cyberattack/): the folder the Cyberattacks on BDMS hospitals and patient data exposure, Thailand, Dec 2026 report is built from.
+- [data/incidents/2026-11-rajya-sabha-data-leak-claim/](https://isitahack.com/data/incidents/2026-11-rajya-sabha-data-leak-claim/): the folder the Rajya Sabha data leak claim and Secretariat denial, India, Nov-Dec 2026 report is built from.
 
 ## For search engines
 - [sitemap.xml](https://isitahack.com/sitemap.xml): every page, with each incident's last update.
