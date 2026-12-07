@@ -1,0 +1,6 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-12-05,,,stated,Customers report suspicious activity involving their data source credentials and Holistics starts investigating,c003,
+t002,2026-12-05T14:00:00-05:00,,,stated,"Holistics posts a notice saying it confirmed unauthorised access to internal systems, and tells all customers to treat their database credentials as compromised",c001,
+t003,2026-12-05T14:19:00-05:00,,,stated,Holistics says secret keys for its Embedded Analytics feature were also exposed,c004,
+t004,2026-12-05T15:33:00-05:00,,,stated,Holistics says it has replaced all Embedded Analytics secret keys,c004,
+t005,2026-12-06T07:21:00-05:00,,,stated,Holistics says it has sent a preliminary incident report to customers and that its investigation continues,c008,
