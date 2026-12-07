@@ -1,0 +1,147 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-nhn-cloud-gwangju-data-center-breach",
+  "title": "NHN Cloud breach at the Gwangju national AI data centre, Nov-Dec 2026",
+  "also_called": [
+    "the NHN Cloud hack",
+    "the Gwangju national AI data centre hack"
+  ],
+  "subject": {
+    "name": "NHN Cloud",
+    "kind": "online-service",
+    "about": "NHN Cloud Corp is a South Korean company, established on April 1, 2022, whose main business is cloud and IT services. It says it works with the public sector, finance, games and commerce, and has set up regional cloud data centres, including one in Gwangju.",
+    "about_url": "https://company.nhncloud.com/about"
+  },
+  "lead_image": "nhn-cloud-notice",
+  "images": [
+    {
+      "id": "nhn-cloud-notice",
+      "title": "NHN Cloud's notice of Dec 6, 2026 on a security breach",
+      "file": "images/nhn-cloud-notice.jpg",
+      "alt": "NHN Cloud's notices page with the company name at the top, a Korean headline announcing a security breach and related damage, the date 2026.12.06, and the opening paragraphs and first sections of the notice.",
+      "caption": "Screenshot of NHN Cloud's notice, Dec 6, 2026.",
+      "credit": "NHN Cloud, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "cd8f73ce658732ba01b8cb4200a9598a41cb9a0284c97f8d62b7c80df86da077",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "back",
+    "claim_id": "c010"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-11-29",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by NHN Cloud, NVIDIA, the Korea Internet & Security Agency, the Jeonnam-Gwangju city government, KB Financial, the Bank of Korea, HYBE, Coupang, Herald Business, CBS Nocut News, Namdo Ilbo, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "A breach at one cloud provider that reached some customers' virtual servers in its Gwangju region, which houses South Korea's national AI data centre. How many customers were affected, and the reach through them, is not known.",
+  "who_is_affected": "Some NHN Cloud customers using its Gwangju region; NHN Cloud is contacting them directly and has not named them. Customers can check their logs for traffic to the two addresses NHN Cloud lists in its notice and report it to the company.",
+  "known": [
+    {
+      "text": "NHN Cloud says outsiders got unauthorised access to its cloud service and installed malicious software; it posted this on Dec 6, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The first intrusion attempt was at about 5:25 a.m. on Nov 29, 2026, Korean time, through a flaw in some NVIDIA GPU drivers in its Gwangju region, according to NHN Cloud.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "Some customers' virtual servers on the breached machine show signs of communicating with outside servers, NHN Cloud says.",
+      "claim_id": "c004"
+    },
+    {
+      "text": "NHN Cloud reported the breach to the Korea Internet & Security Agency and is notifying affected customers.",
+      "claim_id": "c006"
+    },
+    {
+      "text": "Console and API use, stopped for emergency work on Dec 6, resumed at 9 a.m. on Dec 7, Korean time.",
+      "claim_id": "c010"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether any customer data was taken.",
+      "question_id": "q002"
+    },
+    {
+      "text": "How many customers were affected, and which.",
+      "question_id": "q007"
+    },
+    {
+      "text": "Who was behind the breach.",
+      "question_id": "q006"
+    },
+    {
+      "text": "Whether the Dec 6 emergency work and the Dec 5 DDoS attack are connected to the breach.",
+      "question_id": "q004"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Nov 29",
+      "label": "First intrusion attempt",
+      "detail": "About 5:25 a.m. Korean time, NHN Cloud",
+      "claim_id": "c002"
+    },
+    {
+      "value": "Dec 6",
+      "label": "Breach announced",
+      "detail": "NHN Cloud",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What has NHN Cloud said happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How did the attackers get in, and what was done?",
+      "group": "how",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was data taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Were NHN Cloud's services down?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who uses NHN Cloud, and were they affected?",
+      "group": "users",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who has been told?",
+      "group": "regulator",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ]
+}
