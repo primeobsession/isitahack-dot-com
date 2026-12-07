@@ -41,7 +41,7 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Local",
-  "size_basis": "One regional bank: it says the details of 10,368 customers who booked branch visits online leaked. The bank says the data alone cannot be used to move money, and only the online booking system is stopped.",
+  "size_basis": "One regional bank: it says the details of 12,935 customers who booked branch visits online leaked. The bank says the data alone cannot be used to move money, and only the online booking system is stopped.",
   "who_is_affected": "Hokkoku Bank customers who booked a branch or Money Plaza visit online for a date from Oct 21, 2026 to Feb 28, 2027. The bank is emailing those who gave an address, and warns of fake calls, texts and emails that pretend to be from it.",
   "known": [
     {
@@ -53,7 +53,7 @@
       "claim_id": "c004"
     },
     {
-      "text": "The details of 10,368 customers with visits booked from Oct 21, 2026 to Feb 28, 2027 leaked, the bank says.",
+      "text": "The details of 12,935 customers with visits booked from Oct 21, 2026 to Feb 28, 2027 leaked, the bank says.",
       "claim_id": "c002"
     },
     {
@@ -87,9 +87,9 @@
   ],
   "figures": [
     {
-      "value": "10,368",
+      "value": "12,935",
       "label": "Customers whose details leaked",
-      "detail": "Visits booked for Oct 21, 2026 to Feb 28, 2027, the bank says",
+      "detail": "Visits booked for Oct 21, 2026 to Feb 28, 2027; first given as 10,368",
       "claim_id": "c002"
     },
     {
