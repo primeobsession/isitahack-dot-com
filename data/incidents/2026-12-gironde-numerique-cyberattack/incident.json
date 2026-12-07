@@ -36,24 +36,24 @@
     "claim_id": "c003"
   },
   "incident_date": "2026-12-04",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Gironde Numérique, the Gironde council, the CNIL, ANSSI, the Gendarmerie nationale, Campus Cyber, Rue89Bordeaux, France 3, ICI, Fuites Infos, FrenchBreaches, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Gironde Numérique, the Gironde council, the CNIL, ANSSI, the Gendarmerie nationale, Campus Cyber, Rue89Bordeaux, France 3, ICI, Fuites Infos, FrenchBreaches, ZATAZ, ANTAI, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Regional",
   "size_basis": "Gironde Numérique provides online services to councils across the Gironde département. It has given no number of people affected; one site's analysis of files the group published counts about 55,000 people on mailing lists and 2,623 user accounts, mostly council staff.",
-  "who_is_affected": "Council staff and members of the public who used Gironde Numérique's file-transfer, document-approval, e-signature and messaging services, or were on its newsletters. It says it will contact those affected and asks users to be wary of unusual emails asking for personal details.",
+  "who_is_affected": "Council staff and members of the public who used Gironde Numérique's file-transfer, document-approval, e-signature and mail services, or were on its newsletters. It says those concerned are being told individually, and asks everyone to be wary of requests for passwords.",
   "known": [
     {
       "text": "Gironde Numérique says an intrusion was detected on four of its services at 11:40 on Dec 4, 2026.",
       "claim_id": "c001"
     },
     {
-      "text": "It says data or files of some users were taken from its file-transfer platform.",
+      "text": "It says data or files belonging to some users of the affected services were taken.",
       "claim_id": "c002"
     },
     {
-      "text": "Podoc, Visa, SignClic and ComClic were suspended, with no date given for their return.",
+      "text": "Eight services, including Podoc, Visa, SignClic and ComClic, were suspended, with no date given for their return.",
       "claim_id": "c003"
     },
     {
@@ -90,9 +90,9 @@
       "claim_id": "c001"
     },
     {
-      "value": "4",
+      "value": "8",
       "label": "Services suspended",
-      "detail": "Podoc, Visa, SignClic and ComClic",
+      "detail": "Including Podoc, Visa, SignClic, ComClic and Pastell, as of Dec 7, 2026",
       "claim_id": "c003"
     }
   ],
