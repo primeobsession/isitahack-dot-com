@@ -32,7 +32,7 @@
   "incident_type": "outage",
   "answer_group": "hack-stated",
   "service": {
-    "state": "down",
+    "state": "partly-back",
     "claim_id": "c002"
   },
   "status": "monitoring",
@@ -43,14 +43,14 @@
   "verdict_approved_at": null,
   "size": "Regional",
   "size_basis": "The clerk's online portal and case search serve courts across Chicago and suburban Cook County. The clerk's office has not said how many people could not use them.",
-  "who_is_affected": "Lawyers, people with court cases and the public who use the clerk's online portal, case search and e-filing in Cook County, Illinois. E-filing and the portal stay down with no return date; filings are made on paper, in person at a courthouse, and hearings go ahead.",
+  "who_is_affected": "Lawyers, people with court cases and the public who use the clerk's online portal, case search and e-filing in Cook County, Illinois. The case system is back, but e-filing and the portal stay down with no return date; filings are made on paper at a courthouse, and hearings go ahead.",
   "known": [
     {
       "text": "The clerk says ransomware was found in the attack on the court's systems, first discovered on Thanksgiving Day, Nov 26, 2026, and that her office is working with the FBI.",
       "claim_id": "c020"
     },
     {
-      "text": "The clerk says Odyssey, its case management system, will be restored at 8 a.m. on Saturday, Dec 5, 2026, while e-filing and the CCC Portal stay offline until further notice.",
+      "text": "The clerk had said Odyssey, its case management system, would be restored at 8 a.m. on Saturday, Dec 5, 2026, with e-filing and the CCC Portal offline until further notice.",
       "claim_id": "c021"
     },
     {
@@ -58,7 +58,7 @@
       "claim_id": "c001"
     },
     {
-      "text": "At about 11:08 p.m. Chicago time on Dec 4, 2026, the clerk's website still said the CCC Portal and Enterprise Justice (Odyssey) were unavailable.",
+      "text": "The clerk's website says Odyssey has been reinstated for court operations, and that the CCC Portal and e-filing remain offline until further notice.",
       "claim_id": "c002"
     },
     {
@@ -96,9 +96,9 @@
       "claim_id": "c003"
     },
     {
-      "value": "Down",
-      "label": "Portal state, Dec 4",
-      "detail": "The clerk's website notice, about 11:08 p.m. Chicago time on Dec 4",
+      "value": "Partly back",
+      "label": "Court systems, Dec 7",
+      "detail": "The clerk's website: Odyssey is back; the portal and e-filing are still offline",
       "claim_id": "c002"
     },
     {
