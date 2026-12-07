@@ -1,0 +1,121 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-akuru-asuka-login-protection-breach",
+  "title": "Akuru ASUKA login-protection service breach (Akachan Honpo, AOKI and others), Dec 2026",
+  "also_called": [
+    "the ASUKA Account Protection breach",
+    "the Akachan Honpo data leak"
+  ],
+  "subject": {
+    "name": "Akuru ASUKA",
+    "kind": "online-service",
+    "about": "Akuru is a Japanese company that sells protection against credit-card fraud to online shops. Its ASUKA fraud-detection and authentication system, released in 2019, is used by many card merchants, it says.",
+    "about_url": "https://akuru-inc.com/company/"
+  },
+  "lead_image": "akuru-notice",
+  "images": [
+    {
+      "id": "akuru-notice",
+      "title": "Akuru's notice of Dec 3, 2026 on unauthorised access to its system",
+      "file": "images/akuru-notice.jpg",
+      "alt": "Akuru's news page with the company logo, the date 2026.12.03 and a Japanese headline announcing a possible personal data leak caused by unauthorised access to its system, followed by the opening paragraphs of the notice.",
+      "caption": "Screenshot of Akuru's notice, Dec 3, 2026.",
+      "credit": "Akuru, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "8e20dee2228017ce52a26a496211f325544858b26b7375d40ef9fed0912ae499",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-11-19",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Akuru, Akachan Honpo, AOKI, Fuji Dream Airlines, Apple World, Yamada Denki, Impress, ITmedia, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "A supplier whose login-protection service runs on several Japanese online shops and an airline's membership site; five clients have said their customers may be affected. How many people is not known.",
+  "who_is_affected": "Customers of online shops and sites that use Akuru's services, including Akachan Honpo's app and shop, AOKI and ORIHICA's online shops, FDA Members, Travelist and the TSUKUMO shop. Akuru or the shop will contact those affected. Be wary of unexpected emails or texts.",
+  "known": [
+    {
+      "text": "Akuru says a third party got unauthorised access to a system behind its ASUKA Account Protection login-security service.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Akuru learned on Nov 19, 2026 that personal data might have leaked, and has reported it to Japan's privacy regulator.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Names and email addresses may be among the data, according to Akuru.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "Akachan Honpo says its app and online shop customers' contact details may be involved.",
+      "claim_id": "c007"
+    },
+    {
+      "text": "AOKI says customers of its AOKI and ORIHICA online shops may be affected.",
+      "claim_id": "c009"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether any data was actually taken.",
+      "question_id": "q004"
+    },
+    {
+      "text": "How many people are affected.",
+      "question_id": "q005"
+    },
+    {
+      "text": "How the intruder got in, and who it was.",
+      "question_id": "q006"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Nov 19",
+      "label": "Akuru learns data may have leaked",
+      "detail": "Akuru",
+      "claim_id": "c002"
+    },
+    {
+      "value": "5",
+      "label": "Client firms saying data may be hit",
+      "detail": "Akachan Honpo, AOKI and, as reported, three more",
+      "claim_id": "c007"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What has Akuru said?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What information may have leaked?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who uses ASUKA Account Protection, and were they affected?",
+      "group": "users",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ]
+}
