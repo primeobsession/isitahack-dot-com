@@ -1,0 +1,129 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-holistics-security-incident",
+  "title": "Holistics security incident and customer credential exposure, Dec 2026",
+  "also_called": [
+    "the Holistics data breach",
+    "the Holistics credential incident"
+  ],
+  "subject": {
+    "name": "Holistics",
+    "kind": "online-service",
+    "about": "Holistics is a business-intelligence software company founded in Singapore in 2015. Companies connect it to their own databases so their staff can build reports, dashboards and AI-assisted analysis of their data, and can show those dashboards inside their own apps.",
+    "about_url": "https://www.holistics.io/about-us"
+  },
+  "lead_image": "holistics-status-notice",
+  "images": [
+    {
+      "id": "holistics-status-notice",
+      "title": "Holistics's status page notice of the December 2026 security incident",
+      "file": "images/holistics-status-notice.jpg",
+      "alt": "The top of Holistics's status page, reading Experiencing issues, with the heading Security Incident – Data Source Credential Rotation Required, the status Identified, and the Dec 6, 2026 update saying a preliminary incident report was sent to customers.",
+      "caption": "Screenshot of Holistics's notice, Dec 7, 2026.",
+      "credit": "Holistics, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "06b9f786492b985ffb5cf164475efc65eb47c085d8378beb1831decaf2096c6c",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-05",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Holistics, GroupM, LINE GAMES, ShopBack, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "Holistics says it has more than 350 business customers in over 20 countries and told all of them to change their database credentials. How many customers' own systems or data were reached through the stolen credentials is not known, so the reach through its customers is not established.",
+  "who_is_affected": "Companies that use Holistics, which it has told to change the database credentials and cloud keys it uses and to check their logs. The public does not use Holistics directly; whether any customer's data was reached is not known.",
+  "known": [
+    {
+      "text": "Holistics says an unauthorised party got into some of its internal systems, including a data warehouse holding copies of customers' database credentials.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Holistics says the intruder obtained both the encrypted credentials and the key to decrypt them, and told all customers to treat their credentials as compromised.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Holistics says secret keys for its Embedded Analytics feature were exposed as well, and it replaced them on Dec 5, 2026.",
+      "claim_id": "c004"
+    },
+    {
+      "text": "Holistics says it sent customers a preliminary incident report on Dec 6, 2026, and that its investigation continues.",
+      "claim_id": "c008"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether anyone used the stolen credentials to reach data in customers' own databases.",
+      "question_id": "q003"
+    },
+    {
+      "text": "How the intruder got in, and who it was.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Which customers were affected. No organisation has said so publicly.",
+      "question_id": "q002"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 5",
+      "label": "Unauthorised access confirmed",
+      "detail": "Holistics",
+      "claim_id": "c001"
+    },
+    {
+      "value": "350+",
+      "label": "Customers, by Holistics's own count",
+      "detail": "In over 20 countries",
+      "claim_id": "c009"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What has Holistics said happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was it a hack?",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What was exposed?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has Holistics done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who uses Holistics, and were they affected?",
+      "group": "users",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ]
+}
