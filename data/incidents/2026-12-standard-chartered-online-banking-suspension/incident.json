@@ -32,7 +32,7 @@
   "answer_group": "unclear",
   "service": {
     "state": "partly-back",
-    "claim_id": "c013"
+    "claim_id": "c024"
   },
   "status": "monitoring",
   "incident_date": "2026-12-05",
@@ -65,8 +65,8 @@
       "claim_id": "c004"
     },
     {
-      "text": "Its Hong Kong home page says mobile banking there resumed on Dec 6, 2026, and that it is testing added security measures before restoring online banking as soon as possible.",
-      "claim_id": "c013"
+      "text": "Its Hong Kong home page says mobile and online banking there have resumed normal operations, after it finished adding security measures; the page first said so early on Dec 8, 2026, Hong Kong time.",
+      "claim_id": "c024"
     }
   ],
   "not_known": [
@@ -75,11 +75,11 @@
       "question_id": "q001"
     },
     {
-      "text": "Exactly which markets still have no online banking. On Dec 7, 2026 the bank said Hong Kong, India and Singapore were still being tested; it later said Singapore was fully restored.",
+      "text": "Whether online banking is back in every market. On Dec 7, 2026 the bank said Hong Kong, India and Singapore were still being tested; it has since said Singapore and Hong Kong are back.",
       "question_id": "q002"
     },
     {
-      "text": "When online banking will be back in Hong Kong, India and elsewhere. The Hong Kong page still said it was being tested at the last check.",
+      "text": "When online banking will be back in India, and in any other market the bank has not reported on.",
       "question_id": "q003"
     },
     {
