@@ -32,7 +32,7 @@
   "answer_group": "hack-stated",
   "service": {
     "state": "down",
-    "claim_id": "c002"
+    "claim_id": "c007"
   },
   "status": "monitoring",
   "incident_date": "2026-12-07",
@@ -42,15 +42,15 @@
   "verdict_approved_at": null,
   "size": "Local",
   "size_basis": "One university in Brussels and the students and staff who use its IT systems. ULB has not said whether any data was affected.",
-  "who_is_affected": "ULB students and staff. On Dec 7, 2026 most university IT services, including campus Wi-Fi and library resources, were unavailable; email, Teams and the Université virtuelle still worked. Student council and faculty elections are on hold.",
+  "who_is_affected": "ULB students and staff. On Dec 7, 2026 most university IT services were unavailable; ULB says there is no internet on campus, VPN is cut, and email and Teams work only over an outside connection such as a phone. Student council and faculty elections are on hold.",
   "known": [
     {
       "text": "ULB told staff and students shortly before 10 a.m. on Dec 7, 2026 that a cyberattack was under way.",
       "claim_id": "c001"
     },
     {
-      "text": "ULB shut down every information system hosted on its own servers as a precaution; email, Teams and the Université virtuelle stayed online.",
-      "claim_id": "c002"
+      "text": "ULB shut down every information system hosted on its own servers as a precaution, and says it has closed all access to its network, leaving no internet on campus.",
+      "claim_id": "c007"
     }
   ],
   "not_known": [
