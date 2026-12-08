@@ -38,7 +38,7 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "Regis runs aged care across Australia and says it cares for more than 10,900 people, with about 13,000 staff. It says only some limited employee, resident and visitor data was affected and has not given a number of people.",
-  "who_is_affected": "Some Regis employees, residents and visitors whose data the company says was affected; it has not said how many or who. Regis says care in its homes is not affected and that it will post updates on regis.com.au.",
+  "who_is_affected": "Some Regis employees, residents and visitors whose data the company says was affected; it has not said how many or who. Regis says it will contact the people affected directly, that care in its homes is not affected, and that it will post updates on its website.",
   "known": [
     {
       "text": "Regis Healthcare says it is investigating a cyber security incident that happened on Dec 1, 2026, and that it brought in cyber and forensic experts.",
@@ -51,6 +51,10 @@
     {
       "text": "Regis says it has told the Australian Cyber Security Centre, the privacy regulator and law enforcement.",
       "claim_id": "c005"
+    },
+    {
+      "text": "Regis says it will contact the people affected directly as its investigation goes on.",
+      "claim_id": "c008"
     }
   ],
   "not_known": [
