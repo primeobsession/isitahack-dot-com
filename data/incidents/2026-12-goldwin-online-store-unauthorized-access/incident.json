@@ -1,0 +1,136 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-goldwin-online-store-unauthorized-access",
+  "title": "Goldwin online store unauthorised access and service suspension, Dec 2026",
+  "also_called": [
+    "the North Face Japan online store outage",
+    "the Goldwin cyberattack"
+  ],
+  "subject": {
+    "name": "Goldwin",
+    "kind": "online-service",
+    "about": "Goldwin is a Japanese sports and outdoor clothing company. Its brands include THE NORTH FACE, HELLY HANSEN and canterbury, which it sells through shops and online stores.",
+    "about_url": "https://about.goldwin.co.jp/eng/brands"
+  },
+  "lead_image": "goldwin-notice",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c004"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-04",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Goldwin, THE NORTH FACE, HELLY HANSEN, NEUTRALWORKS., canterbury, PLAID, KARTE, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Goldwin is a major clothing company listed on the Tokyo Stock Exchange, and its online store, member services and brand apps are suspended across Japan. It has not said whether any customer data was taken, or how many customers that could involve.",
+  "who_is_affected": "People in Japan who shop at the Goldwin Online Store or use the THE NORTH FACE, HELLY HANSEN, NEUTRALWORKS. or canterbury apps: buying, signing up, logging in, returns, repairs and custom prints are suspended online. Goldwin has not said its shops are closed or that customers need to act.",
+  "known": [
+    {
+      "text": "Goldwin confirmed unauthorised access to its e-commerce system at about 10 p.m. on Dec 4, 2026, Japan time.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Its online store, member services and parts of its brand apps and websites are suspended, with no restart date given.",
+      "claim_id": "c004"
+    },
+    {
+      "text": "Some in-store services, such as staff orders and 141 CUSTOMS, are suspended too.",
+      "claim_id": "c005"
+    },
+    {
+      "text": "In November 2026, Goldwin said data on 3,666,010 Goldwin Members leaked through a break-in at an outside marketing service, KARTE.",
+      "claim_id": "c006"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether any customer information was taken in the December break-in.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Who was behind it, and how they got in."
+    },
+    {
+      "text": "When the online store and apps will be back.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Whether the December break-in is connected to the November KARTE leak.",
+      "question_id": "q004"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 4, 2026",
+      "label": "Unauthorised access confirmed",
+      "detail": "About 10 p.m. Japan time, by Goldwin's account",
+      "claim_id": "c001"
+    },
+    {
+      "value": "4 brands",
+      "label": "Brand apps partly suspended",
+      "detail": "THE NORTH FACE, HELLY HANSEN, NEUTRALWORKS. and canterbury",
+      "claim_id": "c004"
+    },
+    {
+      "value": "3,666,010",
+      "label": "Members in November's KARTE leak",
+      "detail": "By Goldwin's account; a different incident at an outside service",
+      "claim_id": "c006"
+    }
+  ],
+  "images": [
+    {
+      "id": "goldwin-notice",
+      "title": "Goldwin's notice of unauthorised access to its e-commerce system",
+      "file": "images/goldwin-notice.jpg",
+      "alt": "The top of a page on Goldwin's website, dated 2026.12.07, headed in Japanese 'Apology and notice about unauthorised access to our e-commerce system and suspension of services', saying unauthorised access was confirmed at about 22:00 on Friday Dec 4.",
+      "caption": "Screenshot of Goldwin's notice, Dec 7, 2026.",
+      "credit": "Goldwin Inc., screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "a5cbad2912d3ce3ad1872658b920b27b14f7dc1d0dcb5b978fe61e1340bc8f85",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Goldwin hacked? What Goldwin has said",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was customer data taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is the Goldwin Online Store working?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What happened in November?",
+      "group": "earlier",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Goldwin break-in"
+    }
+  ]
+}
