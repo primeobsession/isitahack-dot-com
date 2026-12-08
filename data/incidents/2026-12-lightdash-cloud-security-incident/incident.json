@@ -38,7 +38,7 @@
   "verdict_approved_at": null,
   "size": "Regional",
   "size_basis": "Lightdash is a business tool used by many organisations, and it says some of its Cloud customers had files and query results read. How many customers, and how many people's data in them, is not known.",
-  "who_is_affected": "Businesses that use Lightdash Cloud, offline in the US and EU since Dec 7, 2026; Lightdash is contacting those whose data was reached. It tells every Cloud customer to change the credentials stored in Lightdash, and self-hosted users to upgrade to version 3.547.5 or later.",
+  "who_is_affected": "Businesses that use Lightdash Cloud, offline in the US and EU from Dec 7 until early on Dec 8, 2026. Lightdash is contacting those whose data was reached. Users must log in again and make new access tokens; Cloud customers should change the credentials stored in Lightdash.",
   "known": [
     {
       "text": "Lightdash says it found unauthorised access to parts of Lightdash Cloud at 10 p.m. UTC on Dec 6, 2026.",
@@ -61,8 +61,8 @@
       "claim_id": "c006"
     },
     {
-      "text": "Lightdash Cloud was taken offline in the US and EU and was still down at about 10:30 p.m. UTC on Dec 7, 2026.",
-      "claim_id": "c008"
+      "text": "Lightdash took Lightdash Cloud offline in the US and EU on Dec 7, 2026, and says it was back online early on Dec 8, with some features still limited.",
+      "claim_id": "c013"
     }
   ],
   "not_known": [
@@ -75,10 +75,7 @@
       "question_id": "q005"
     },
     {
-      "text": "Whether Lightdash Cloud came back by 11 p.m. UTC on Dec 7, 2026, as Lightdash expected."
-    },
-    {
-      "text": "When Lightdash will publish its full incident report and its advisory for self-hosted users."
+      "text": "What Lightdash's full incident report, promised for Dec 8, 2026, will say, and when its advisory for self-hosted users will be published."
     }
   ],
   "figures": [
@@ -102,8 +99,8 @@
     }
   ],
   "service": {
-    "state": "down",
-    "claim_id": "c008"
+    "state": "partly-back",
+    "claim_id": "c013"
   },
   "sections": [
     {
