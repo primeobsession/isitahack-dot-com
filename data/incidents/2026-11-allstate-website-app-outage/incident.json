@@ -21,7 +21,7 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "Allstate is a major US insurer, and outlets report customers across the country unable to use its website and app since Nov 23. Nobody has reported customer data being affected.",
-  "who_is_affected": "Allstate customers and agents using its website, app or online services since Nov 23. On Dec 1, 2026, Allstate said virtually all customer support services were back; agents report mixed results with some tools. It has not said if data was affected.",
+  "who_is_affected": "Allstate customers and agents using its website, app or online services since Nov 23. On Dec 1, 2026, Allstate said virtually all customer support services were back; on Dec 7, TechCrunch's sources said agents' eAgent system was still down. Data impact unknown.",
   "known": [
     {
       "text": "Allstate's home page showed no outage notice when we read it on Nov 25 at about 5:25 PM ET.",
@@ -56,7 +56,7 @@
     {
       "value": "None",
       "label": "Cause given by Allstate",
-      "detail": "As of Dec 2, 2026",
+      "detail": "As of Dec 7, 2026",
       "claim_id": "c004"
     }
   ],
