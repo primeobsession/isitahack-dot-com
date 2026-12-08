@@ -1,0 +1,132 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-state-department-payment-system-breach",
+  "title": "US State Department payment system breach, Dec 2026",
+  "also_called": [
+    "the SHIFTS hack",
+    "the State Department payment tool hack"
+  ],
+  "subject": {
+    "name": "State Department",
+    "kind": "government",
+    "about": "The US Department of State advises the President and leads the country's foreign policy. It negotiates treaties and agreements with other countries and runs US embassies abroad.",
+    "about_url": "https://www.usa.gov/agencies/u-s-department-of-state"
+  },
+  "lead_image": "truman-building",
+  "images": [
+    {
+      "id": "truman-building",
+      "title": "The State Department's Harry S. Truman Building in Washington",
+      "file": "images/truman-building.jpg",
+      "alt": "A long pale stone office building behind a lawn and hedge, with a blue sign reading Department of State in the foreground and plane trees on the right.",
+      "caption": "The State Department's headquarters, the Harry S. Truman Building in Washington, D.C., in May 2024.",
+      "credit": "U.S. Department of State (photo by Linda D. Epstein), public domain, via Wikimedia Commons",
+      "rights": "public-domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Exterior_of_the_United_States_Department_of_State_Harry_S._Truman_Building,_Washington,_D.C.,_spring_2024_-_10.jpg",
+      "sha256": "5a06f69d923ab6bf87767a55c61d5a1505169db5f4cac79a73817e34de442f70",
+      "width": 1920,
+      "height": 1280
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c006"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-11-23",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the US Department of State, NBC News, Fox News, Reuters, Just the News, WHBL, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Nation-level",
+  "size_basis": "A US federal department's payment system, used by embassies worldwide and, according to NBC News, by other federal agencies, was breached and taken offline. How many people's or vendors' details, if any, were exposed is not known.",
+  "who_is_affected": "US embassies and the staff and local vendors they pay, according to NBC News: payments for housing, schools, transport and payroll go through the system. The department says a workaround keeps payments moving. No advice to staff or vendors has been made public.",
+  "known": [
+    {
+      "text": "The State Department says it found a breach of the system quickly and patched the vulnerability.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The system was still down on Dec 7, 2026, two weeks after the breach.",
+      "claim_id": "c006"
+    },
+    {
+      "text": "The department says it is looking for and patching other weaknesses in the system.",
+      "claim_id": "c010"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Which system was breached: NBC News names SHIFTS, while Fox News reports the department said it was not SHIFTS.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Whether any data or money was taken, and whose.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Who was behind it and how they got in.",
+      "question_id": "q005"
+    },
+    {
+      "text": "When the system will be back."
+    }
+  ],
+  "figures": [
+    {
+      "value": "About 2 weeks",
+      "label": "Since the breach, at Dec 7",
+      "detail": "According to NBC News's sources",
+      "claim_id": "c003"
+    },
+    {
+      "value": "Down",
+      "label": "The payment system on Dec 7, 2026",
+      "detail": "The department says a workaround keeps payments moving",
+      "claim_id": "c006"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was the State Department's payment system hacked?",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Which system was it?",
+      "group": "which",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is the system used for?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was any data taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the State Department payment system breach"
+    }
+  ]
+}
