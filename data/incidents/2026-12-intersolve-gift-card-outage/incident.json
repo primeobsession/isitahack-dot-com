@@ -17,7 +17,7 @@
   "answer_group": "hack-stated",
   "service": {
     "state": "down",
-    "claim_id": "c033"
+    "claim_id": "c034"
   },
   "status": "monitoring",
   "incident_date": "2026-12-02",
@@ -42,8 +42,8 @@
       "claim_id": "c005"
     },
     {
-      "text": "On Dec 5, 2026 Intersolve said its services will stay unavailable until at least the end of Monday, Dec 7.",
-      "claim_id": "c033"
+      "text": "On Dec 7, 2026 Intersolve said its services would still be unavailable on Tuesday, Dec 8, and gave no date for their return.",
+      "claim_id": "c034"
     },
     {
       "text": "Intersolve says more than 80% of Dutch gift card transactions go through its platform.",
@@ -64,7 +64,7 @@
       "question_id": "q004"
     },
     {
-      "text": "When gift cards will work again: Intersolve said on Dec 5, 2026 that its services stay unavailable until at least the end of Monday, Dec 7.",
+      "text": "When gift cards will work again: Intersolve said on Dec 7, 2026 that its services would still be unavailable on Tuesday, Dec 8, and gave no date.",
       "question_id": "q003"
     },
     {
@@ -86,10 +86,10 @@
       "claim_id": "c001"
     },
     {
-      "value": "After Dec 7",
+      "value": "After Dec 8",
       "label": "Expected return of services",
-      "detail": "Intersolve: down until at least the end of Monday, Dec 7 (said Dec 5)",
-      "claim_id": "c033"
+      "detail": "Intersolve: still unavailable on Tuesday, Dec 8; no date given (said Dec 7)",
+      "claim_id": "c034"
     }
   ],
   "sections": [
