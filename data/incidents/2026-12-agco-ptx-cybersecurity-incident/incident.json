@@ -1,0 +1,128 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-agco-ptx-cybersecurity-incident",
+  "title": "AGCO PTx precision agriculture cybersecurity incident, Nov-Dec 2026",
+  "also_called": [
+    "the AGCO cyberattack"
+  ],
+  "subject": {
+    "name": "AGCO",
+    "kind": "other",
+    "about": "AGCO is a farm equipment manufacturer that describes itself as the largest pure-play farm equipment maker in the world. Its brands, built up since 1990, make machinery and technology that farmers use across the crop cycle.",
+    "about_url": "https://www.agcocorp.com/about.html"
+  },
+  "incident_type": "attack",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c002"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-11-15",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by AGCO, PTx, the US Securities and Exchange Commission, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "AGCO is one of the world's largest farm equipment makers, and it expects the incident to hit its results for late 2026. It has not said how many facilities, orders or customers are affected, or whether any data was taken.",
+  "who_is_affected": "Farmers and dealers waiting for PTx precision farming equipment, whose orders may be delayed, by AGCO's account. AGCO says it has found no evidence that PTx products already sold are affected. No advice to customers has been made public.",
+  "known": [
+    {
+      "text": "AGCO says it detected a third party's unauthorized access to some PTx business and manufacturing systems on Nov 15, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Some PTx facilities were out of operation and some orders delayed when AGCO filed on Dec 6, 2026.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "AGCO expects the incident to have a material impact on its results for the fourth quarter and full year 2026.",
+      "claim_id": "c005"
+    },
+    {
+      "text": "AGCO has told law enforcement and is investigating with outside advisers.",
+      "claim_id": "c007"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who was behind it and how they got in.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Whether any data was taken, and whose.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Which PTx facilities are affected and when they will be back."
+    },
+    {
+      "text": "Whether it was ransomware; AGCO has not said what kind of attack it was."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Nov 15",
+      "label": "When AGCO detected the access",
+      "detail": "2026, by AGCO's account",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Q4 2026",
+      "label": "Results AGCO expects to be hit",
+      "detail": "And the full year 2026",
+      "claim_id": "c005"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was AGCO's PTx business hacked?",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Are factories and orders affected?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Are PTx products on farms affected?",
+      "group": "safety",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What will it cost AGCO?",
+      "group": "money",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the AGCO PTx incident"
+    }
+  ],
+  "lead_image": "agco-building",
+  "images": [
+    {
+      "id": "agco-building",
+      "title": "AGCO's Massey Ferguson technology centre in Beauvais, France",
+      "file": "images/agco-beauvais.jpg",
+      "alt": "A curved glass building with a sign reading Technology Centre, with two red tractors parked in front and an AGCO sign on a pillar to the right.",
+      "caption": "AGCO's Massey Ferguson technology centre in Beauvais, France, in April 2014. It is an AGCO site, not a PTx facility, and is not known to be involved in this incident.",
+      "credit": "Felipe Valtrick, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:AGCO_Company.jpg",
+      "sha256": "273829e45b832708d54e720d807cea260169cb0b873d81af5cd4f6124e0fbaf4",
+      "width": 1920,
+      "height": 1440
+    }
+  ]
+}
