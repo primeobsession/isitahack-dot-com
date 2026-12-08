@@ -1,0 +1,135 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-pal-closet-data-breach",
+  "title": "PAL CLOSET member data breach, Dec 2026",
+  "also_called": [
+    "the PAL CLOSET data leak",
+    "the Pal Group data breach"
+  ],
+  "subject": {
+    "name": "PAL CLOSET",
+    "kind": "online-service",
+    "about": "PAL CLOSET is the online store of Pal Co., Ltd., a Japanese company with head offices in Osaka and Tokyo that designs, makes and sells women's and men's clothing and accessories. Pal is wholly owned by PAL GROUP Holdings.",
+    "about_url": "https://www.palgroup.co.jp/aboutus_/"
+  },
+  "lead_image": "pal-closet-notice",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "back",
+    "claim_id": "c008"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-01",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Pal, PAL GROUP Holdings, PAL CLOSET, WWDJAPAN, FASHIONSNAP, INTERNET Watch, Yahoo! News Japan, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Pal says data from about 9.6 million member accounts of its online store was taken, former members included. It has not said how many people that is, since one person may hold more than one account.",
+  "who_is_affected": "People who have or had a PAL CLOSET account, including closed ones. Pal is emailing affected members and asks them to change their PAL CLOSET password, and any other password that is the same, and to watch for phishing emails, texts and calls.",
+  "known": [
+    {
+      "text": "Pal found on Dec 1, 2026 that an outside party had got into PAL CLOSET's systems by exploiting a vulnerability.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Pal says data from about 9.6 million member accounts was taken, about 4.08 million of them with order data, former members included.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "The data includes names, email addresses, birth dates, phone numbers, delivery addresses and hashed passwords.",
+      "claim_id": "c004"
+    },
+    {
+      "text": "The store was taken offline on Dec 1 and reopened on the evening of Dec 2, Japan time.",
+      "claim_id": "c008"
+    },
+    {
+      "text": "Pal has reported the breach to the police and Japan's Personal Information Protection Commission.",
+      "claim_id": "c009"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who was behind the attack and which vulnerability was used.",
+      "question_id": "q004"
+    },
+    {
+      "text": "How many people the 9.6 million accounts belong to."
+    },
+    {
+      "text": "Whether anyone outside the company has checked its statements that no card data was taken and no misuse has been found."
+    }
+  ],
+  "figures": [
+    {
+      "value": "9.6 million",
+      "label": "Member accounts whose data was taken",
+      "detail": "About 9.6 million, former members included, by Pal's account",
+      "claim_id": "c003"
+    },
+    {
+      "value": "4.08 million",
+      "label": "Of those, accounts with order data",
+      "detail": "About 4.08 million, by Pal's account",
+      "claim_id": "c003"
+    },
+    {
+      "value": "Dec 1, 2026",
+      "label": "Unauthorised access found",
+      "detail": "Site reopened Dec 2, 9:35 PM Japan time",
+      "claim_id": "c001"
+    }
+  ],
+  "images": [
+    {
+      "id": "pal-closet-notice",
+      "title": "PAL CLOSET's notice of the data leak",
+      "file": "images/pal-closet-notice.jpg",
+      "alt": "The top of the PAL CLOSET online store with the PAL name, and a news item dated 2026.12.08 headed in Japanese 'Important: apology and notice about the personal information leak caused by unauthorised access to our system (second report)'.",
+      "caption": "Screenshot of PAL CLOSET's notice, Dec 8, 2026 (product pictures in the side column covered).",
+      "credit": "Pal Co., Ltd., screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "2fc3462913d129a6d696e5e443378d8ac8844bfb1b5c868ce1eeedf95c47c381",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was PAL CLOSET hacked? What Pal has said",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is PAL CLOSET working?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is Pal doing about it?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the PAL CLOSET breach"
+    }
+  ]
+}
