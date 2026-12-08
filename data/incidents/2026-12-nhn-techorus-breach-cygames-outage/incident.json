@@ -1,0 +1,141 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-nhn-techorus-breach-cygames-outage",
+  "title": "NHN Techorus server breach and Cygames games outage, Dec 2026",
+  "also_called": [
+    "the Uma Musume emergency maintenance",
+    "the Cygames server breach",
+    "the Granblue Fantasy outage"
+  ],
+  "subject": {
+    "name": "NHN Techorus",
+    "kind": "online-service",
+    "about": "NHN Techorus is a Japanese IT infrastructure company in the NHN Japan group. It runs hosting in its own data centres and resells and supports cloud services such as AWS and Google Cloud for businesses.",
+    "about_url": "https://nhn-techorus.com/company/"
+  },
+  "lead_image": "nhn-notice",
+  "incident_type": "outage",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c005"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-06",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by NHN Techorus, Cygames, Inven Global, Game*Spark, Automaton, GAME Watch, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Five of Cygames's best-known games in Japan, including Uma Musume Pretty Derby and Granblue Fantasy, are offline. How many NHN Techorus customers are affected is not known.",
+  "who_is_affected": "Players of the Japanese versions of Uma Musume Pretty Derby, Granblue Fantasy, Princess Connect! Re:Dive, Idolmaster Cinderella Girls Starlight Stage and Rage of Bahamut cannot play. Shadowverse: Worlds Beyond is running. Some NHN Techorus business customers are affected too.",
+  "known": [
+    {
+      "text": "NHN Techorus says a third party got unauthorised access to a management server in its data centre on Dec 6, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "On Dec 8 it said access by a different route had been found in some customer environments.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Cygames put five games in Japan into emergency maintenance on Dec 7 to check the effect.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "On Dec 8 the games were still offline, with no end time.",
+      "claim_id": "c005"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether player data was accessed.",
+      "question_id": "q002"
+    },
+    {
+      "text": "When the games will be back.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Who was behind the access, and how they got in."
+    },
+    {
+      "text": "Which other NHN Techorus customers were affected."
+    }
+  ],
+  "figures": [
+    {
+      "value": "5",
+      "label": "Cygames games offline",
+      "detail": "In Japan, from Dec 7",
+      "claim_id": "c003"
+    },
+    {
+      "value": "Dec 6, 6:05 PM",
+      "label": "Unauthorised access began",
+      "detail": "Japan time, by NHN Techorus's account",
+      "claim_id": "c001"
+    }
+  ],
+  "images": [
+    {
+      "id": "nhn-notice",
+      "title": "NHN Techorus's notice on unauthorised access to its servers",
+      "file": "images/nhn-notice.jpg",
+      "alt": "The top of a page on NHN Techorus's website headed in Japanese 'Notice on unauthorised access to our servers (second report)', posted 2026.12.07, tagged fully managed hosting, managed services and fault, with an update history dated Dec 7 and Dec 8.",
+      "caption": "Screenshot of NHN Techorus's notice, Dec 8, 2026.",
+      "credit": "NHN Techorus, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "7f13bb62304e7c087b4428f25b2d293b825305a47547f46f33845d64163b086c",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was NHN Techorus hacked? What it has said",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Which games are down, and when will they be back?",
+      "group": "outage",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was player data taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who uses NHN Techorus, and were they affected?",
+      "group": "users",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What are the companies doing about it?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Background",
+      "group": "background"
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the NHN Techorus breach and Cygames outage"
+    }
+  ]
+}
