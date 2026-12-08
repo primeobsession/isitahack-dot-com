@@ -1,0 +1,132 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-seibu-prince-club-data-breach",
+  "title": "SEIBU PRINCE CLUB member data breach, Dec 2026",
+  "also_called": [
+    "the Seibu Holdings data leak",
+    "the Seibu Prince Club hack"
+  ],
+  "subject": {
+    "name": "Seibu Prince Club",
+    "kind": "other",
+    "about": "SEIBU PRINCE CLUB is the membership and points programme of Japan's Seibu group. Members collect and spend SEIBU Smile POINT on Seibu Railway and at shops along its lines, at partner businesses, and at Seibu Prince Hotels & Resorts.",
+    "about_url": "https://club.seibugroup.jp/"
+  },
+  "lead_image": "seibu-notice",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-04",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Seibu Holdings, Seibu Prince Hotels Worldwide, NHK, TV Tokyo, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Seibu says the data of about 2.86 million people leaked from the points programme of one of Japan's large railway and hotel groups.",
+  "who_is_affected": "SEIBU PRINCE CLUB members in Japan; Seibu says it is emailing the members concerned one by one. My Page works as usual, but some club desk services are stopped. Seibu advises members not to open links or give details in unexpected emails, texts or calls claiming to be from the Seibu group.",
+  "known": [
+    {
+      "text": "Seibu says a third party got unauthorised access from outside and member data was returned to it.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says the access was repeated from Nov 19 to Dec 1, 2026 and was found on Dec 4.",
+      "claim_id": "c006"
+    },
+    {
+      "text": "It says the data of about 2.86 million people leaked.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "The data it lists includes names, dates of birth, addresses, phone numbers, email addresses, points balances and PASMO card numbers.",
+      "claim_id": "c004"
+    },
+    {
+      "text": "It has blocked the route used and is reporting to Japan's Personal Information Protection Commission.",
+      "claim_id": "c008"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who was behind it.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Whether members' saved 'interests' were changed.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Whether the data has been published or used by anyone."
+    }
+  ],
+  "figures": [
+    {
+      "value": "2.86 million",
+      "label": "People whose data leaked (about)",
+      "detail": "Seibu's own count",
+      "claim_id": "c002"
+    },
+    {
+      "value": "13 days",
+      "label": "Data queried, Nov 19 to Dec 1",
+      "detail": "By Seibu's account",
+      "claim_id": "c006"
+    },
+    {
+      "value": "About 85%",
+      "label": "Share of all members",
+      "detail": "As reported by TV Tokyo",
+      "claim_id": "c003"
+    }
+  ],
+  "images": [
+    {
+      "id": "seibu-notice",
+      "title": "SEIBU PRINCE CLUB's notice on stopping some services after the data leak",
+      "file": "images/seibu-notice.jpg",
+      "alt": "The top of a SEIBU PRINCE CLUB web page headed in Japanese 'Some services stopped following the personal data leak caused by unauthorised access', dated 2026.12.07, saying part of the members' data leaked to outside through unauthorised access by a third party.",
+      "caption": "Screenshot of SEIBU PRINCE CLUB's notice, Dec 7, 2026.",
+      "credit": "SEIBU PRINCE CLUB, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s002",
+      "sha256": "a542af3fee5f0ca41b5b873e0b6ef9669b8665cb7388b3a64d412a9cd33997cc",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was SEIBU PRINCE CLUB hacked? What Seibu has said",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How many people are affected?",
+      "group": "scale",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is Seibu doing about it?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the SEIBU PRINCE CLUB breach"
+    }
+  ]
+}
