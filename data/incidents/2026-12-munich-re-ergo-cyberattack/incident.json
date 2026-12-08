@@ -1,0 +1,127 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-munich-re-ergo-cyberattack",
+  "title": "Munich Re, ERGO and MEAG cyberattack and systems shutdown, Dec 2026",
+  "also_called": [
+    "the ERGO outage",
+    "the ERGO cyberattack",
+    "the Munich Re cyberattack"
+  ],
+  "subject": {
+    "name": "Munich Re",
+    "kind": "finance",
+    "about": "Munich Re is a German group based in Munich that provides reinsurance, primary insurance and insurance-related risk services worldwide. Its group includes the insurer ERGO and the asset manager MEAG, and it says it had 43,982 employees at the end of 2025.",
+    "about_url": "https://www.munichre.com/en/company/about-munich-re.html"
+  },
+  "lead_image": "munich-re-headquarters",
+  "incident_type": "attack",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "partly-back",
+    "claim_id": "c003"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-04",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Munich Re, ERGO, MEAG, DKV, Reuters, Dow Jones, Borns IT- und Windows-Blog, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Munich Re calls itself one of the world's top providers of reinsurance and primary insurance, and it took internet-facing systems offline across the group, including at its consumer insurer ERGO. It has not said how many customers or which countries are affected.",
+  "who_is_affected": "Customers of ERGO, and according to a German IT blog of its health insurer DKV, whose websites have been down or limited since about Dec 4 or 5, 2026. ERGO says its phone customer service can still be reached. Munich Re has not said whether customers need to do anything.",
+  "known": [
+    {
+      "text": "Munich Re says some of its group companies were hit by cyberattacks in the week before Dec 7, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "As a precaution it took systems at Munich Re, ERGO and MEAG offline, and began a controlled restart on Dec 7; some services remain unavailable.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "Munich Re says it is investigating and is in close contact with the authorities.",
+      "claim_id": "c005"
+    },
+    {
+      "text": "ERGO's website says its online services are only partly available; its phone customer service can be reached.",
+      "claim_id": "c004"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether any customer or company data was taken.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Who was behind the attacks, how they got in and what kind of attack it was.",
+      "question_id": "q004"
+    },
+    {
+      "text": "On which day the attacks began, which group companies were hit, and when every service will be back."
+    }
+  ],
+  "figures": [
+    {
+      "value": "3",
+      "label": "Group businesses taken offline",
+      "detail": "Munich Re, ERGO and MEAG, by Munich Re's account",
+      "claim_id": "c002"
+    },
+    {
+      "value": "Dec 7, 2026",
+      "label": "Controlled restart began",
+      "detail": "Services returning in stages, Munich Re says",
+      "claim_id": "c003"
+    }
+  ],
+  "images": [
+    {
+      "id": "munich-re-headquarters",
+      "title": "Munich Re headquarters, Munich",
+      "file": "images/munich-re-headquarters.jpg",
+      "alt": "The columned entrance of a large stone building lit up at night, seen from across an empty forecourt.",
+      "caption": "Munich Re's headquarters building in Munich, photographed at night in March 2014.",
+      "credit": "Fritz Rudolf Loewa, CC BY-SA 3.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Muenchner_Rueckversicherung.jpg",
+      "sha256": "9aa06490b070d8c3c1e6cf09b4e894c709185c6c579e26b900c41ba7bd8392ae",
+      "width": 1920,
+      "height": 1078
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was it a cyberattack? What Munich Re has said",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What went offline?",
+      "group": "outage",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is ERGO back online?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is Munich Re doing about it?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Munich Re cyberattack"
+    }
+  ]
+}
