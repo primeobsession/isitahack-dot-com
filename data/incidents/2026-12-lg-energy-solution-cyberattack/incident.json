@@ -32,17 +32,17 @@
   "answer_group": "hack-stated",
   "service": {
     "state": "partly-back",
-    "claim_id": "c022"
+    "claim_id": "c025"
   },
   "status": "monitoring",
   "incident_date": "2026-12-06",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by LG Energy Solution, LG CNS, LG Electronics, The Korea Herald, CBS Nocut News, Money Today, Seoul Economic Daily, Segye Ilbo, Etoday, Maeil Ilbo, LG Display, LG Innotek, LG U+, Herald Business, Asia Economy, Financial News, Joongang Economy News, the Korea Economic Daily, the Korea Exchange, the Korea Internet & Security Agency, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by LG Energy Solution, LG CNS, LG Electronics, The Korea Herald, CBS Nocut News, Money Today, Seoul Economic Daily, Segye Ilbo, Etoday, Maeil Ilbo, LG Display, LG Innotek, LG U+, Herald Business, Asia Economy, Financial News, Joongang Economy News, the Korea Economic Daily, the Korea Exchange, the Korea Internet & Security Agency, Yonhap, NewDaily, Hyundai, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "One of the world's large battery makers, with factories in North America, Europe and Asia, says production stopped at all its plants after the attack; by Dec 7, 2026 it said 10 of its 15 plants had restarted. Whether its customers or any data were affected is not known.",
-  "who_is_affected": "LG Energy Solution, its staff and its plants, where production stopped on Dec 6, 2026. By the night of Dec 7, 10 of 15 had restarted; Ochang in Korea, Ultium Cells in Ohio, Nanjing plant 2, Windsor and Karawang had not. Whether carmakers it supplies will see delays is not known.",
+  "size_basis": "One of the world's large battery makers, with factories in North America, Europe and Asia, says production stopped at all its plants after the attack; by Dec 8, 2026 it said 13 of its 15 plants had restarted. Whether its customers or any data were affected is not known.",
+  "who_is_affected": "LG Energy Solution, its staff and its plants, where production stopped on Dec 6, 2026. By 8 a.m. Korea time on Dec 8, 13 of 15 had restarted; Karawang in Indonesia and Nanjing plant 2 in China had not. Whether carmakers it supplies will see delays is not known.",
   "known": [
     {
       "text": "LG Energy Solution says it found an external cyberattack early on Dec 6, 2026 and shut down its systems in Korea and overseas as a precaution.",
@@ -53,8 +53,8 @@
       "claim_id": "c008"
     },
     {
-      "text": "It says 10 of its 15 plants had restarted by 10 p.m. Korea time on Dec 7, 2026, after system recovery and security checks, and that the other five will restart in turn.",
-      "claim_id": "c022"
+      "text": "It says 13 of its 15 plants had restarted by 8 a.m. Korea time on Dec 8, 2026, after system recovery; plants in Karawang, Indonesia, and Nanjing, China, had not.",
+      "claim_id": "c025"
     },
     {
       "text": "It says it reported the attack to the authorities and is investigating the cause and the extent of the damage.",
@@ -71,7 +71,7 @@
       "question_id": "q002"
     },
     {
-      "text": "When the other five plants, including Ochang in Korea, will restart. One outlet reports some Ochang lines restarted on Dec 7, 2026; the company still counts Ochang as stopped and has given no date."
+      "text": "When the last two plants, in Karawang, Indonesia, and Nanjing, China, will restart. The company has given no date."
     },
     {
       "text": "Whether deliveries to carmakers and other customers are affected, and what the halt will cost."
@@ -97,10 +97,10 @@
       "claim_id": "c001"
     },
     {
-      "value": "10 of 15",
+      "value": "13 of 15",
       "label": "Plants restarted",
-      "detail": "By 10 p.m. Korea time on Dec 7, after all plants stopped on Dec 6",
-      "claim_id": "c022"
+      "detail": "By 8 a.m. Korea time on Dec 8, after all plants stopped on Dec 6",
+      "claim_id": "c025"
     },
     {
       "value": "32.4%",
