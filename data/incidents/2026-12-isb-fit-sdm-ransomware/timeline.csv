@@ -1,0 +1,5 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-11-24,,,stated,ISB finds traces of unauthorised access from outside on servers of FiT SDM and FiT Signage,c002,
+t002,2026-11-24T10:30:00+09:00,,,stated,"ISB stops all FiT SDM and FiT Signage services and cuts the affected servers off from outside networks",c003,Japan time.
+t003,2026-11-30,,,stated,"ISB's second notice says it has consulted the police; by this day it has reported to Japan's Personal Information Protection Commission",c006,
+t004,2026-12-07,,,stated,"ISB's third notice says it was a ransomware attack that encrypted files, that some customer data may have been taken, and that both services are still suspended",c001,

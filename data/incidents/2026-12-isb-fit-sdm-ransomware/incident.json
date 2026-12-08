@@ -1,0 +1,140 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-isb-fit-sdm-ransomware",
+  "title": "ISB FiT SDM and FiT Signage ransomware attack, Japan, Nov-Dec 2026",
+  "also_called": [
+    "the FiT SDM unauthorised access",
+    "the ISB ransomware attack"
+  ],
+  "subject": {
+    "name": "ISB FiT SDM",
+    "kind": "online-service",
+    "about": "ISB Corporation is a Tokyo software company founded in 1970 and listed on the Tokyo Stock Exchange. It develops embedded software for mobile, medical and in-car devices and business systems for government, finance, telecoms and transport clients, runs data centre services and sells its own software products.",
+    "about_url": "https://www.isb.co.jp/about/company-profile/index.html"
+  },
+  "incident_type": "attack",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c003"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-11-24",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by ISB Corporation, the Sapporo City Fire Bureau, Takamatsu City, Meiko Shokai, SMC, Takes, Knox Data, Japan's Personal Information Protection Commission, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "FiT SDM is used by companies and local governments across Japan to manage staff phones and tablets, and it has been out of service since Nov 24, 2026. ISB has not said how many customers or records are affected, so the reach through its customers is not known.",
+  "who_is_affected": "Organisations in Japan that use FiT SDM or FiT Signage, which cannot use either while they are suspended, and possibly people whose details they gave ISB. ISB will contact the customers concerned and warns of fake emails and calls.",
+  "known": [
+    {
+      "text": "ISB says a ransomware attack encrypted files on some servers of FiT SDM and FiT Signage.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Both services have been suspended since 10:30 on Nov 24, 2026, Japan time, and were still suspended on Dec 7.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "ISB says some information about its customers, possibly including personal data, may have been taken.",
+      "claim_id": "c004"
+    },
+    {
+      "text": "ISB has gone to the police and reported to Japan's Personal Information Protection Commission.",
+      "claim_id": "c006"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who was behind the attack and how they got in.",
+      "question_id": "q006"
+    },
+    {
+      "text": "What data was taken, and how many customers and people it concerns.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Whether the phones and tablets managed through FiT SDM were affected.",
+      "question_id": "q004"
+    },
+    {
+      "text": "When the services will be back.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Whether a ransom was demanded."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Nov 24",
+      "label": "Both services stopped",
+      "detail": "2026, at 10:30 Japan time, when ISB found the intrusion",
+      "claim_id": "c003"
+    },
+    {
+      "value": "Dec 7",
+      "label": "When ISB said it was ransomware",
+      "detail": "In its third notice",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was ISB's FiT SDM service hacked?",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is FiT SDM still down?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was data taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What should customers watch for?",
+      "group": "safety",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who uses FiT SDM, and were they affected?",
+      "group": "users",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the ISB attack"
+    }
+  ],
+  "lead_image": "isb-notice",
+  "images": [
+    {
+      "id": "isb-notice",
+      "title": "ISB's notice of Dec 7, 2026 on unauthorised access to FiT SDM and FiT Signage",
+      "file": "images/isb-notice.jpg",
+      "alt": "ISB's news page with a red banner about the suspension of FiT SDM and FiT Signage, the date 2026.12.07, a Japanese headline about unauthorised access to the two services (third report), and the opening paragraphs of the notice.",
+      "caption": "Screenshot of ISB's notice, Dec 7, 2026.",
+      "credit": "ISB Corporation, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "5e45104b9efcf320dc77585536cadcdc0a63cc04133e4a7502e4647ace93783a",
+      "width": 1600,
+      "height": 800
+    }
+  ]
+}
