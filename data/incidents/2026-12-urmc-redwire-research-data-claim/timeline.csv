@@ -1,0 +1,6 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-11-23,,Evening,stated,"An issue is found on the University of Rochester's REDCap research server, and the server is taken offline",c005,
+t002,2026-11-30,,,stated,A university cancer research site posts a notice that the REDCap server is being rebuilt and patched,c005,
+t003,2026-12-04,,,stated,"Study participants receive emails, apparently from the hackers, saying their research data was published; lawsuits follow from Dec 4 to Dec 7",c007,
+t004,2026-12-07,,,stated,Redwire's claim of 3.4 million URMC research records is reported; the university says it found suspicious activity on a research server,c002,
+t005,2026-12-07,,,stated,Redwire threatens to publish Mount Sinai research records unless paid by Dec 8,c009,
