@@ -21,15 +21,15 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "Hex is where Elixir and Erlang developers worldwide get their packages; it says it serves millions of packages daily. What is known: commands ran on six servers for about 13 minutes. Whether account data was read is not known, and Hex has given no number of accounts.",
-  "who_is_affected": "People with a hex.pm account: Hex asks them to change their password, set up 2FA again and update their Hex client when the new release is out. Organisations with private packages will hear from Hex if affected. Developers who only download public packages have nothing to reset.",
+  "size_basis": "Hex is where Elixir and Erlang developers worldwide get their packages; it says it serves millions of packages daily. What is known: commands ran on six servers for about 13 minutes. Hex says it found no evidence account data was read but cannot rule out a few records.",
+  "who_is_affected": "People with a hex.pm account: Hex asks them to change their password, set up 2FA again and update to Hex 2.8.0 or rebar3 3.28.1. Organisations with private packages will hear from Hex if affected. Developers who only download public packages have nothing to reset.",
   "known": [
     {
-      "text": "Hex says an attacker used a flaw in hex.pm to run commands on six of its web servers on Nov 23, 2026.",
+      "text": "Hex says a flaw in hex.pm was used to run commands on six of its web servers on Nov 23, 2026.",
       "claim_id": "c001"
     },
     {
-      "text": "Hex cannot rule out that email addresses, password hashes, API key hashes and 2FA secrets were read.",
+      "text": "Hex says it cannot rule out that a few account records were read.",
       "claim_id": "c006"
     },
     {
@@ -39,6 +39,10 @@
     {
       "text": "Hex reported it to the Swedish data protection authority, CISA and ENISA.",
       "claim_id": "c010"
+    },
+    {
+      "text": "Hex has released Hex 2.8.0 and rebar3 3.28.1 with a new registry signing system.",
+      "claim_id": "c016"
     }
   ],
   "not_known": [
@@ -47,7 +51,7 @@
       "question_id": "q004"
     },
     {
-      "text": "Who was behind it.",
+      "text": "Whether anyone outside Hex confirms its account that a researcher's AI agent sent the requests.",
       "question_id": "q005"
     },
     {
@@ -55,7 +59,7 @@
       "question_id": "q006"
     },
     {
-      "text": "When the new registry signing key will be in place.",
+      "text": "When the old registry signing key stops being used; that waits on a Gleam release.",
       "question_id": "q007"
     }
   ],
