@@ -49,6 +49,14 @@
       "claim_id": "c002"
     },
     {
+      "text": "It says the download was limited to one backup server.",
+      "claim_id": "c013"
+    },
+    {
+      "text": "It says the backups were encrypted but the attackers also got the encryption key, so it treats the data as compromised.",
+      "claim_id": "c014"
+    },
+    {
       "text": "It says fewer than 0.2 per cent of its clients are potentially affected.",
       "claim_id": "c004"
     },

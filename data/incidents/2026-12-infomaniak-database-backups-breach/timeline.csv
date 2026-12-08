@@ -1,4 +1,5 @@
 event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
-t001,2026-12-04,,,stated,"Infomaniak's security systems detect an unauthorised download of some backup copies of clients' website databases",c001,
-t002,2026-12-04,,Evening,stated,"Infomaniak emails the affected customers",c005,
-t003,2026-12-05T10:00:00+01:00,,,stated,"Infomaniak posts a notice about the incident on its status page",c001,Time as shown on the status page; Swiss time assumed.
+t001,2026-12-04,,,stated,Infomaniak's security systems detect an unauthorised download of some backup copies of clients' website databases,c001,
+t002,2026-12-04,,Evening,stated,Infomaniak emails the affected customers,c005,
+t003,2026-12-05T10:00:00+01:00,,,stated,Infomaniak posts a notice about the incident on its status page,c001,Time as shown on the status page; Swiss time assumed.
+t004,2026-12-07T14:34:00+01:00,,,stated,"Infomaniak says the download came from one backup server and the encryption key was also compromised, so it treats the data as compromised",c014,Time as shown on the status page; Swiss time assumed.
