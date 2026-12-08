@@ -53,7 +53,7 @@
       "claim_id": "c002"
     },
     {
-      "text": "Pipedream took its whole service offline on Dec 4, 2026, and it was still down on the afternoon of Dec 7 (US time).",
+      "text": "Pipedream took its whole service offline on Dec 4, 2026, and it was still down on Dec 8.",
       "claim_id": "c003"
     },
     {
@@ -61,8 +61,8 @@
       "claim_id": "c007"
     },
     {
-      "text": "Pipedream estimates its Connect product will be back by 5 p.m. Pacific time on Dec 8, 2026, and Workflows within a day after.",
-      "claim_id": "c020"
+      "text": "Pipedream says it met additional complexity on Dec 8, 2026, and will say by noon Pacific time that day whether its timeline holds.",
+      "claim_id": "c031"
     }
   ],
   "not_known": [
@@ -101,10 +101,10 @@
       "claim_id": "c010"
     },
     {
-      "value": "Dec 8",
-      "label": "Estimated return of Pipedream Connect",
-      "detail": "5 p.m. Pacific time, 2026; Workflows within 24 hours after",
-      "claim_id": "c020"
+      "value": "Noon PT, Dec 8",
+      "label": "Promised update on timing",
+      "detail": "Earlier estimate: Connect back by 5 p.m. Pacific on Dec 8, 2026",
+      "claim_id": "c031"
     }
   ],
   "service": {
