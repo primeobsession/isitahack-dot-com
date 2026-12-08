@@ -1,0 +1,111 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-haendlerbund-customer-data-breach",
+  "title": "Händlerbund customer data breach, Dec 2026",
+  "also_called": [
+    "the Händlerbund hacker attack",
+    "the Händlerbund data leak"
+  ],
+  "subject": {
+    "name": "Händlerbund",
+    "kind": "other",
+    "about": "Händlerbund is a German association for online retailers, founded in Leipzig in 2008. It provides members with legal texts for their shops, legal advice and help with warning letters, and says it looks after more than 100,000 online presences.",
+    "about_url": "https://www.haendlerbund.de/de/haendlerbund/ueber-uns"
+  },
+  "lead_image": "haendlerbund-notice",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-02",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Händlerbund, wortfilter.de, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "The data is about online retailers and other businesses that are Händlerbund customers. Händlerbund has not said how many; a news site reports about 350,000 records offered on a forum, including about 84,000 customer entries.",
+  "who_is_affected": "Online retailers and other businesses whose data Händlerbund holds as customers. Händlerbund has emailed everyone affected. It asks them to check invoices, emails and calls in its name with care, since fraudsters could use real contract details, and says its bank details have not changed.",
+  "known": [
+    {
+      "text": "Händlerbund says it had an IT security incident and that parts of the affected customer data are offered on an internet forum.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The data includes business contact details, tax or VAT IDs, contract and order data, and payment type and status.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "It emailed everyone affected on Dec 2, 2026, told the data protection authority and filed a criminal complaint.",
+      "claim_id": "c004"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How the data was taken, from which system and when."
+    },
+    {
+      "text": "How many members and businesses are affected.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Whether anyone outside Händlerbund has checked its statements that no passwords, bank details or legal-advice files were taken."
+    }
+  ],
+  "figures": [
+    {
+      "value": "About 350,000",
+      "label": "Records offered on a forum",
+      "detail": "As reported by wortfilter.de; Händlerbund has given no number",
+      "claim_id": "c006"
+    },
+    {
+      "value": "Dec 2, 2026",
+      "label": "Affected customers emailed",
+      "detail": "By Händlerbund's account",
+      "claim_id": "c004"
+    }
+  ],
+  "images": [
+    {
+      "id": "haendlerbund-notice",
+      "title": "Händlerbund's notice of the security incident",
+      "file": "images/haendlerbund-notice.jpg",
+      "alt": "The top of a page on the Händlerbund website, dated 03.12.2026, headed in German 'Security incident at Händlerbund: what happened and what those affected should do now', saying parts of the affected customer data are offered on an internet forum.",
+      "caption": "Screenshot of Händlerbund's notice, Dec 3, 2026.",
+      "credit": "Händlerbund, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "c67bfa64b37d06207144d81ecc3510d04e8082aecdaea5cd4648d3c92d1adb16",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was the Händlerbund hacked? What it has said",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is Händlerbund doing about it?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Händlerbund breach"
+    }
+  ]
+}
