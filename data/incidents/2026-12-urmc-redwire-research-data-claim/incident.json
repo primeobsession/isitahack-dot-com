@@ -1,0 +1,113 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-urmc-redwire-research-data-claim",
+  "title": "University of Rochester Medical Center research data theft claim, Dec 2026",
+  "also_called": [
+    "the URMC data breach",
+    "the Redwire URMC leak"
+  ],
+  "subject": {
+    "name": "URMC",
+    "kind": "health",
+    "about": "University of Rochester Medicine (URMC) is the nonprofit academic health system of the University of Rochester in New York. It runs eight hospitals, including Strong Memorial Hospital, and combines patient care with medical research and teaching.",
+    "about_url": "https://www.urmc.rochester.edu/about-us"
+  },
+  "lead_image": "urmc-redcap-notice",
+  "incident_type": "breach",
+  "answer_group": "unclear",
+  "status": "monitoring",
+  "incident_date": "2026-11-23",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the University of Rochester, URMC, University of Chicago Medicine, Mount Sinai Health System, LifeStance Health, Liberty Mutual, WXXI News, ISMG, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "The claim concerns one large academic health system's research studies, and the group claims 3.4 million records. It is not known how many people those records cover, or whether the claim is true; the university has not said.",
+  "who_is_affected": "People who took part in University of Rochester medical research studies, if the group's claim is true. The university says patient care was not affected. It has not said whether anyone needs to do anything.",
+  "known": [
+    {
+      "text": "The university's REDCap research server was taken offline on the evening of Nov 23, 2026 after an issue was found, to be rebuilt and patched.",
+      "claim_id": "c005"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether research data was actually taken from the University of Rochester, and whose.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Whether the Nov 23 REDCap server issue is how the group got in.",
+      "question_id": "q003"
+    },
+    {
+      "text": "How many people the 3.4 million records cover."
+    },
+    {
+      "text": "Whether Redwire carried out its threat to publish Mount Sinai records after the Dec 8 deadline."
+    }
+  ],
+  "figures": [
+    {
+      "value": "3.4 million",
+      "label": "URMC research records the group claims",
+      "detail": "From 521 research projects; the group's claim, not checked",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Nov 23, 2026",
+      "label": "REDCap server taken offline",
+      "detail": "After an issue was found, the university's research site says",
+      "claim_id": "c005"
+    }
+  ],
+  "images": [
+    {
+      "id": "urmc-redcap-notice",
+      "title": "University of Rochester cancer research site: REDCap service outage notice",
+      "file": "images/urmc-redcap-notice.jpg",
+      "alt": "A web page headed URCC NCORP Research Base, with a news item dated November 30, 2026 titled 'REDCap Service Outage', saying an issue affecting the University of Rochester REDCap server was found on the evening of November 23 and the server was taken offline as a precaution.",
+      "caption": "Screenshot of the University of Rochester Cancer Center NCORP Research Base's notice, Nov 30, 2026. It does not mention an attack.",
+      "credit": "University of Rochester Cancer Center NCORP Research Base, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s003",
+      "sha256": "fdcfc263b6504e17f0c12c3484f3ba0522669abf11511a4dd58fb02a592d23e1",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What does the group claim?",
+      "group": "claim",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has the University of Rochester said?",
+      "group": "statement",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was data taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who else does Redwire claim to have hit?",
+      "group": "others",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the URMC research data claim"
+    }
+  ]
+}
