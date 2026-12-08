@@ -1,7 +1,8 @@
 event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
 t001,2026-12-06T09:00:00+00:00,,,stated,Start of the period in which Lightdash asks customers to check activity on their connected accounts,c006,Lightdash has not said this is when the attack began.
 t002,2026-12-06T22:00:00+00:00,,,stated,Lightdash identifies unauthorised access to parts of Lightdash Cloud,c001,
-t003,2026-12-07T02:28:00+00:00,,,stated,"Lightdash's status page reports Lightdash Cloud unavailable in the US and EU",c008,
+t003,2026-12-07T02:28:00+00:00,,,stated,Lightdash's status page reports Lightdash Cloud unavailable in the US and EU,c008,
 t004,2026-12-07T09:59:00+00:00,,,stated,Lightdash says some customer files stored by Lightdash Cloud were accessed and that it took the service offline as a precaution,c002,
 t005,2026-12-07T13:16:00+00:00,,,stated,Lightdash says the attacker used two different attacks and read some customers' cached query results,c003,
 t006,2026-12-07T21:15:00+00:00,,,stated,Lightdash says it has verified all production instances and expects them back by 11 p.m. UTC,c008,
+t007,2026-12-08T00:06:56+00:00,,,stated,"Lightdash says Lightdash Cloud instances in the EU and US are back online, with some features limited, and promises a full incident report on Dec 8",c013,
