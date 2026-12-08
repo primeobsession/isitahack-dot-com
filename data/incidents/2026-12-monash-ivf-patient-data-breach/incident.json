@@ -22,19 +22,23 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "Monash IVF is Australia's second-largest fertility provider and reported about 20,000 IVF treatments in 2025/26, according to AAP. It has not said how many people's data was copied.",
-  "who_is_affected": "Some Monash IVF patients and others who have been in contact with it. It says it will contact affected people once it knows who they are. Treatment continues as scheduled, it says. Watch for emails, calls or texts claiming to be from Monash IVF.",
+  "who_is_affected": "Some Monash IVF patients and people who contacted it through its website. It has confirmed 53 patients whose bank or card details were affected and began contacting patients on Dec 5, 2026. Treatment continues, it says. Watch for messages claiming to be from Monash IVF.",
   "known": [
     {
       "text": "Monash IVF says attackers got into its IT environment through a social engineering attempt and a website vulnerability.",
       "claim_id": "c001"
     },
     {
+      "text": "It says the social engineering route reached clinical auditing files, and the website route reached information sent through website enquiries.",
+      "claim_id": "c013"
+    },
+    {
       "text": "Monash IVF says health and treatment information for some people was accessed and copied.",
       "claim_id": "c002"
     },
     {
-      "text": "Monash IVF says it does not yet know how many people are affected.",
-      "claim_id": "c003"
+      "text": "On Dec 8, 2026 it confirmed 53 patients whose financial information, mostly bank account details, was affected; it has not given a total.",
+      "claim_id": "c012"
     },
     {
       "text": "It has notified the privacy regulator and the Australian Cyber Security Centre.",
@@ -63,10 +67,10 @@
       "claim_id": "c001"
     },
     {
-      "value": "Not known",
-      "label": "People affected",
-      "detail": "Investigation at an early stage",
-      "claim_id": "c003"
+      "value": "53",
+      "label": "Patients with financial data affected",
+      "detail": "First group confirmed on Dec 8, 2026; total not known",
+      "claim_id": "c012"
     }
   ],
   "sections": [
