@@ -1,0 +1,132 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-universite-de-brest-data-breach",
+  "title": "Université de Bretagne Occidentale (Brest) cyberattack and data leak, Dec 2026",
+  "also_called": [
+    "the University of Brest cyberattack",
+    "the UBO data leak"
+  ],
+  "subject": {
+    "name": "UBO (Brest university)",
+    "kind": "other",
+    "about": "The Université de Bretagne Occidentale (UBO) is the university based in Brest, France. In January 2026 it had about 22,600 students and about 2,500 teaching and support staff.",
+    "about_url": "https://www.univ-brest.fr/fr/page/chiffres-cles-au-15-janvier-2026"
+  },
+  "lead_image": "ubo-notice",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-07",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Université de Bretagne Occidentale, franceinfo, ANSSI, the CNIL, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Local",
+  "size_basis": "One university and the people who study or work there. franceinfo reports 30,647 people affected; the university gives no number.",
+  "who_is_affected": "Students and staff of the Université de Bretagne Occidentale. The university says its websites and tools still work. It warns of fake emails claiming to come from the university and asks people to check the sender and change their password if they think they were caught.",
+  "known": [
+    {
+      "text": "UBO says a cyberattack on Dec 7, 2026 led to a leak of students' and staff's administrative data.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says the data was names, university portal logins and university email addresses.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "It says the attack came through a portal account whose password had been stolen.",
+      "claim_id": "c004"
+    },
+    {
+      "text": "It has told ANSSI and the CNIL and will report the attack to the Brest prosecutor.",
+      "claim_id": "c007"
+    },
+    {
+      "text": "Two-step login is being switched on for students from Dec 8, 2026.",
+      "claim_id": "c008"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who was behind the attack; the only name so far comes from a claim reported by one outlet.",
+      "question_id": "q004"
+    },
+    {
+      "text": "How many people are affected, by the university's own count.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Whose account was used, and how its password was stolen."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 7, 2026",
+      "label": "Cyberattack and data leak",
+      "detail": "By the university's account",
+      "claim_id": "c001"
+    },
+    {
+      "value": "30,647",
+      "label": "People affected",
+      "detail": "As reported by franceinfo",
+      "claim_id": "c005"
+    }
+  ],
+  "images": [
+    {
+      "id": "ubo-notice",
+      "title": "UBO's notice of the Dec 7 data leak",
+      "file": "images/ubo-notice.jpg",
+      "alt": "The top of a page on the Université de Bretagne Occidentale website, headed in French 'Digital data leak of 7 December 2027' and dated 07 December 2026, tagged #Cyberattaque.",
+      "caption": "Screenshot of the Université de Bretagne Occidentale's notice, Dec 7, 2026. The page's own heading misprints the year as 2027.",
+      "credit": "Université de Bretagne Occidentale, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "30861facaba04ecde6f163dbbab1dd4cf4875d885b73987daca3bf90861e1c59",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was UBO hacked? What the university has said",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How many people are affected?",
+      "group": "scale",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who claimed the attack?",
+      "group": "claim",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is the university doing about it?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the UBO cyberattack"
+    }
+  ]
+}
