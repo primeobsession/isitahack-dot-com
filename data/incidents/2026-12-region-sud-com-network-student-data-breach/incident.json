@@ -29,7 +29,7 @@
     }
   ],
   "incident_type": "breach",
-  "answer_group": "hack-reported",
+  "answer_group": "hack-stated",
   "status": "monitoring",
   "incident_date": "2026-12-01",
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Région Sud, COM Network, the CNIL, CNRS, Inserm, Eiffage, FrenchBreaches, any news outlet, or anyone else named.",
@@ -39,7 +39,12 @@
   "size": "Regional",
   "size_basis": "Lycée students, and possibly teachers and staff, across the Provence-Alpes-Côte d'Azur region. A hacker claims about 488,000 records; the Région has given no number and says the scale is still being established.",
   "who_is_affected": "Lycée students in the Région Sud who were given a tablet, and possibly their teachers and school staff; a sample of the data also holds former pupils born in 2002 to 2004. The Région says it will contact the people affected. Be wary of unexpected messages that mention your school.",
-  "known": [],
+  "known": [
+    {
+      "text": "The Région Sud says a cyberattack on its contractor COM Network, which manages lycée students' tablets, leaked personal data.",
+      "claim_id": "c001"
+    }
+  ],
   "not_known": [
     {
       "text": "How many people's data was taken. A hacker claims about 488,000 records; the Région has given no number.",
