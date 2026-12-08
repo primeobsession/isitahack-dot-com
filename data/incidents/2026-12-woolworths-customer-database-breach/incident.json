@@ -1,7 +1,7 @@
 {
   "format_version": 1,
   "slug": "2026-12-woolworths-customer-database-breach",
-  "title": "Woolworths customer database breach and Everyday Rewards restrictions, Dec 2026",
+  "title": "Woolworths customer database breach and online shopping shutdown, Dec 2026",
   "also_called": [
     "the Woolworths data breach",
     "the Everyday Rewards breach",
@@ -17,21 +17,25 @@
   "answer_group": "hack-stated",
   "service": {
     "state": "down",
-    "claim_id": "c005"
+    "claim_id": "c021"
   },
   "status": "monitoring",
   "incident_date": "2026-12-04",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Woolworths Group, Everyday Rewards, Endeavour Group, Dan Murphy's, ABC News, AAP, Yahoo Finance, Insurance Business, Wikipedia, Hacker News, Wikimedia Commons, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Woolworths Group, Everyday Rewards, Endeavour Group, Dan Murphy's, ABC News, AAP, Yahoo Finance, Insurance Business, The Nightly, ASX, BIG W, Milkrun, BWS, Wikipedia, Hacker News, Wikimedia Commons, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "Woolworths is Australia's largest supermarket group, and the database that was accessed holds about 14 million Australian member and customer records. Woolworths has not yet said how many of those people were affected.",
-  "who_is_affected": "Everyday Rewards members and Woolworths customers in Australia. The rewards app and website are restricted; shopping and card scanning work. Bank for Christmas dollars can be spent at checkout again from Dec 7, 2026; digital gift cards cannot be used in the app. Beware scam messages.",
+  "who_is_affected": "Woolworths customers in Australia and New Zealand. Since Dec 8, 2026 online shopping and Everyday Rewards are shut down for Woolworths Supermarkets, BIG W and Milkrun; stores stay open. BWS and Dan Murphy's online pick-up and deliver-now are disrupted. Beware scam messages.",
   "known": [
     {
       "text": "Woolworths says cyber criminals got unauthorised access to its customer database.",
       "claim_id": "c001"
+    },
+    {
+      "text": "On Dec 8, 2026 Woolworths said it was investigating a further cyber security incident across additional systems, and isolated them.",
+      "claim_id": "c020"
     },
     {
       "text": "The database holds about 14 million Australian member and customer records, according to Woolworths.",
@@ -42,12 +46,8 @@
       "claim_id": "c003"
     },
     {
-      "text": "The Everyday Rewards app and website were restricted on Dec 4, 2026 and were still restricted on Dec 7; shopping and card scanning carry on.",
-      "claim_id": "c005"
-    },
-    {
-      "text": "Woolworths has notified the Australian Cyber Security Centre and the privacy regulator.",
-      "claim_id": "c010"
+      "text": "Woolworths shut down online shopping and Everyday Rewards in Australia and New Zealand, and at BIG W and Milkrun, on Dec 8, 2026; its stores stay open.",
+      "claim_id": "c021"
     },
     {
       "text": "A seller on a cybercrime forum offered what it says is Woolworths customer data for sale on Dec 7, 2026.",
@@ -57,6 +57,9 @@
   "not_known": [
     {
       "text": "How many of the roughly 14 million people in the database were affected."
+    },
+    {
+      "text": "Whether the further incident found on Dec 8, 2026 is a new break-in or part of the first one."
     },
     {
       "text": "How the attackers got in, when it started, and who they are."
@@ -69,7 +72,7 @@
       "text": "Whether anyone outside Woolworths has checked its statement that card details, bank details and passwords were not affected."
     },
     {
-      "text": "When the Everyday Rewards app and website will be back."
+      "text": "When online shopping and Everyday Rewards will be back."
     }
   ],
   "figures": [
@@ -80,10 +83,10 @@
       "claim_id": "c002"
     },
     {
-      "value": "Restricted",
-      "label": "Everyday Rewards app and site, Dec 7",
-      "detail": "Restricted since Dec 4; shopping and card scanning carry on",
-      "claim_id": "c005"
+      "value": "Shut down",
+      "label": "Online shopping and rewards, Dec 8",
+      "detail": "Woolworths, BIG W and Milkrun online; stores stay open",
+      "claim_id": "c021"
     }
   ],
   "sections": [
