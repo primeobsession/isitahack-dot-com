@@ -1,0 +1,132 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-australia-post-data-breach",
+  "title": "Australia Post customer and staff data breach, Dec 2026",
+  "also_called": [
+    "the Australia Post hack",
+    "the Australia Post cyber incident"
+  ],
+  "subject": {
+    "name": "Australia Post",
+    "kind": "other",
+    "about": "Australia Post is Australia's postal service. It delivers letters and parcels and runs more than 4,100 Post Offices across the country, along with online services.",
+    "about_url": "https://auspost.com.au/about-us"
+  },
+  "lead_image": "auspost-notice",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-04",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Australia Post, the ABC, iTnews, the Office of the Australian Information Commissioner, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Australia Post is the national postal service. The ABC reports that about 5 million customers' sender and receiver data and 335,000 current and former staff's details were exposed; Australia Post's own notice gives no number.",
+  "who_is_affected": "Australia Post customers whose names, addresses and email addresses were involved, and current and former staff. Australia Post says it is contacting them by email or mail and its services run as normal. It advises watching for scam calls, emails and texts.",
+  "known": [
+    {
+      "text": "Australia Post says it found unauthorised access to customer and staff data on Dec 4, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says the customer data involved was names, addresses and email addresses.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "For current and former staff, contact details, dates of birth and employment information, in some cases salary and superannuation fund name, may have been involved.",
+      "claim_id": "c004"
+    },
+    {
+      "text": "It has told the Office of the Australian Information Commissioner and is investigating with outside cyber security experts.",
+      "claim_id": "c007"
+    },
+    {
+      "text": "It began contacting affected customers and staff on Dec 8, 2026.",
+      "claim_id": "c008"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who got in, how, and which systems were involved.",
+      "question_id": "q004"
+    },
+    {
+      "text": "How many people are affected, by Australia Post's own count.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Whether the data has been published or used by anyone."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 4, 2026",
+      "label": "Unauthorised access identified",
+      "detail": "By Australia Post's account",
+      "claim_id": "c001"
+    },
+    {
+      "value": "5 million",
+      "label": "Customers affected",
+      "detail": "As reported by the ABC; not on Australia Post's own notice",
+      "claim_id": "c005"
+    },
+    {
+      "value": "335,000",
+      "label": "Current and former staff affected",
+      "detail": "As reported by the ABC",
+      "claim_id": "c005"
+    }
+  ],
+  "images": [
+    {
+      "id": "auspost-notice",
+      "title": "Australia Post's cyber security incident notice",
+      "file": "images/ap-notice.jpg",
+      "alt": "The top of a page on Australia Post's website headed 'Cyber security incident', dated 08 December 2026, saying that on Friday, 4 December it identified unauthorised access to customer and team member data.",
+      "caption": "Screenshot of Australia Post's notice, Dec 8, 2026.",
+      "credit": "Australia Post, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "c8514234c300a62731128eeca24eaa5e9184ca4607038ea4590ad1cab1065062",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Australia Post hacked? What it has said",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was involved?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How many people are affected?",
+      "group": "scale",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is Australia Post doing about it?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Australia Post breach"
+    }
+  ]
+}
