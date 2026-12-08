@@ -1,0 +1,6 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-12-04T12:00:00+01:00,,Around midday,approximate,"ERGO's website and app stop working, a reader of a German IT blog reports",c006,One reader's account.
+t002,2026-12-05,,,stated,"ERGO's website shows a maintenance notice and DKV's website does not load, the blog's author finds",c006,
+t003,2026-12-07,,,stated,"Munich Re begins a controlled restart of its systems, bringing services back in stages",c003,
+t004,2026-12-07T13:01:00-05:00,,,stated,"Munich Re says cyberattacks hit some of its group companies the week before, in a statement reported by Dow Jones and Reuters",c001,Time is when the Dow Jones report was published.
+t005,2026-12-07T23:28:08-05:00,,,stated,ERGO's website still says its online services are only partly available,c004,
