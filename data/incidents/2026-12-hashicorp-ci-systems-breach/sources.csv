@@ -1,0 +1,12 @@
+source_id,source_url,source_name,source_tier,independence_group,source_date,retrieved_at,archive_url,link_status,last_checked
+s001,https://discuss.hashicorp.com/t/78844,"HashiCorp: HCSEC-2026-64, Security Update Regarding HashiCorp CI Systems, Dec 7",1,hashicorp,2026-12-07T13:51:49-05:00,2026-12-07T23:31:01-05:00,,ok,2026-12-07T23:31:01-05:00
+s002,https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk,"Aikido Security: Stolen HashiCorp release keys put Terraform and Vault users at risk, Dec 7",3,aikido,2026-12-07,2026-12-07T23:31:01-05:00,,ok,2026-12-07T23:31:01-05:00
+s003,https://www.theregister.com/security/2026/12/07/hashicorps-keys-to-the-kingdom-allegedly-nicked-in-github-raid/5314969,"The Register: HashiCorp's keys to the kingdom allegedly nicked in GitHub raid, Dec 7",2,aikido,2026-12-07,2026-12-07T23:31:01-05:00,,ok,2026-12-07T23:31:01-05:00
+s004,https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/,"BleepingComputer: HashiCorp GitHub breach exposes keys used to publish software, Dec 7",2,aikido,2026-12-07,2026-12-07T23:31:01-05:00,,ok,2026-12-07T23:31:01-05:00
+s005,https://www.infosecurity-magazine.com/news/hashicorp-ci-breach-signing-keys/,"Infosecurity Magazine: HashiCorp CI breach exposes signing keys for Terraform and Vault, Dec 7",2,aikido,2026-12-07,2026-12-07T23:31:01-05:00,,ok,2026-12-07T23:31:01-05:00
+s006,https://www.hashicorp.com/about,HashiCorp: About,1,hashicorp,,2026-12-07T23:31:01-05:00,,ok,2026-12-07T23:31:01-05:00
+s007,https://www.hashicorp.com/en/case-studies/deutsche-bank,HashiCorp customer story: Deutsche Bank,1,hashicorp,,2026-12-07T23:31:01-05:00,,ok,2026-12-07T23:31:01-05:00
+s008,https://www.hashicorp.com/en/case-studies/atruvia,HashiCorp customer story: Atruvia,1,hashicorp,,2026-12-07T23:31:01-05:00,,ok,2026-12-07T23:31:01-05:00
+s009,https://www.hashicorp.com/en/resources/starbucks-secrets-at-the-retail-edge-with-hashicorp-vault,"HashiCorp: talk by a Starbucks security engineer on Vault at Starbucks, Mar 9, 2023",1,hashicorp,2023-03-09,2026-12-07T23:31:01-05:00,,ok,2026-12-07T23:31:01-05:00
+s010,https://www.hashicorp.com/en/case-studies/nedbank,HashiCorp customer story: Nedbank,1,hashicorp,,2026-12-07T23:31:01-05:00,,ok,2026-12-07T23:31:01-05:00
+s011,https://news.ycombinator.com/item?id=50793412,Hacker News: discussion of Aikido's report on HashiCorp,5,hn,2026-12-07,2026-12-07T23:31:01-05:00,,ok,2026-12-07T23:31:01-05:00

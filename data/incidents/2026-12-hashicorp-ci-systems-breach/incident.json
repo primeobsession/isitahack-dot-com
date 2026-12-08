@@ -1,0 +1,130 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-hashicorp-ci-systems-breach",
+  "title": "HashiCorp build systems breach and signing credentials, Dec 2026",
+  "also_called": [
+    "the HashiCorp GitHub breach",
+    "the HashiCorp CI breach",
+    "HCSEC-2026-64"
+  ],
+  "subject": {
+    "name": "HashiCorp",
+    "kind": "online-service",
+    "about": "HashiCorp, an IBM company, makes software that organisations use to automate and secure their cloud and data-centre systems, including Terraform, Vault, Consul and Packer. Many of its tools are open source.",
+    "about_url": "https://www.hashicorp.com/about"
+  },
+  "lead_image": "hashicorp-notice",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-05",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by HashiCorp, IBM, Aikido Security, the organisations HashiCorp names as customers, any news outlet, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "HashiCorp's Terraform and Vault are used by many large organisations, banks among them, and its signing credentials protect every release. No effect on any user is established, and HashiCorp says it has found no evidence that published releases were compromised.",
+  "who_is_affected": "Organisations and developers who use HashiCorp software such as Terraform, Vault, Consul and Packer. HashiCorp asks them to review logs, pin Terraform dependencies with lock files, get software only from official channels and pause automatic upgrades for now.",
+  "known": [
+    {
+      "text": "HashiCorp says it found potentially malicious activity in its build (CI) systems on Dec 5, 2026, and is investigating the scope of the unauthorized activity.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It is checking for unauthorized access to the credentials it uses to build, sign and publish software, and rotating the affected ones.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "It has restricted new software releases as a precaution.",
+      "claim_id": "c004"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How the attackers got control of HashiCorp's bot accounts, and who they are.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Whether release-signing keys were actually taken, as Aikido says they appear to have been; HashiCorp has said only that it is assessing it."
+    },
+    {
+      "text": "Whether any organisation that uses HashiCorp software was affected, and when normal releases will resume."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 5, 2026",
+      "label": "Activity found in build systems",
+      "detail": "By HashiCorp's account",
+      "claim_id": "c001"
+    },
+    {
+      "value": "12",
+      "label": "Repositories targeted",
+      "detail": "By Aikido's count",
+      "claim_id": "c006"
+    },
+    {
+      "value": "6",
+      "label": "Projects whose build secrets leaked",
+      "detail": "At least, by Aikido's count",
+      "claim_id": "c007"
+    }
+  ],
+  "images": [
+    {
+      "id": "hashicorp-notice",
+      "title": "HashiCorp's security bulletin HCSEC-2026-64, Dec 7, 2026",
+      "file": "images/hashicorp-notice.jpg",
+      "alt": "HashiCorp's discussion forum showing the post 'HCSEC-2026-64 - Security Update Regarding HashiCorp CI Systems', publication date December 7, 2026, with its opening paragraphs.",
+      "caption": "Screenshot of HashiCorp's notice, Dec 7, 2026.",
+      "credit": "HashiCorp, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "2f1ace161750f1c8d3400b2c23a3a4dd224cabff3391b5847e88ff4f8ee86af3",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was HashiCorp hacked? What HashiCorp has said",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What did the attackers reach, according to researchers?",
+      "group": "scale",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Are HashiCorp's releases safe?",
+      "group": "releases",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is HashiCorp doing, and what should users do?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who uses HashiCorp, and were they affected?",
+      "group": "users",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the HashiCorp breach"
+    }
+  ]
+}
