@@ -22,7 +22,7 @@
   "verdict_approved_at": null,
   "size": "Regional",
   "size_basis": "Several organisations that send messages through Deployteq, mostly in the Netherlands, among them Transavia, Schiphol and the Museumkaart. How many businesses and customers are affected through it is not known.",
-  "who_is_affected": "Customers of businesses that use Deployteq may not get confirmation emails or app messages; those businesses must restart stopped campaigns once it is back. Transavia travellers can open boarding passes in the app; Schiphol advises screenshotting security slot QR codes.",
+  "who_is_affected": "Customers of businesses using Deployteq may not get confirmation emails or app messages; the businesses must restart stopped campaigns once it is back, losing changes made after Nov 28. Transavia travellers can use the app for boarding passes; Schiphol advises screenshotting security-slot QR codes.",
   "known": [
     {
       "text": "Deployteq says it has been dealing with a cyberattack on its platform since Dec 1, 2026.",
@@ -33,8 +33,8 @@
       "claim_id": "c002"
     },
     {
-      "text": "At its update of 11:45 on Dec 5, 2026 it said the platform was still offline, and gave no date for its return.",
-      "claim_id": "c003"
+      "text": "On Dec 7, 2026 it said the platform was still offline, and that it aims to bring it back on Wednesday, Dec 9.",
+      "claim_id": "c020"
     },
     {
       "text": "It has asked its business customers to change passwords and tokens for systems it connects to.",
@@ -62,7 +62,7 @@
       "text": "How many businesses, and how many of their customers, are affected."
     },
     {
-      "text": "When the platform will be back."
+      "text": "Whether the platform will be back on Dec 9, 2026, as Deployteq aims."
     }
   ],
   "figures": [
@@ -73,10 +73,10 @@
       "claim_id": "c002"
     },
     {
-      "value": "Offline",
-      "label": "At the Dec 5, 11:45 update",
-      "detail": "No date for its return",
-      "claim_id": "c003"
+      "value": "Dec 9",
+      "label": "Target date for its return",
+      "detail": "Deployteq's aim, stated on Dec 7, 2026",
+      "claim_id": "c020"
     },
     {
       "value": "5,000",
@@ -87,7 +87,7 @@
   ],
   "service": {
     "state": "down",
-    "claim_id": "c003"
+    "claim_id": "c020"
   },
   "sections": [
     {
