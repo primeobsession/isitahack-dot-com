@@ -1,14 +1,18 @@
 {
-  "updated": "2026-12-07T14:43:31-05:00",
+  "updated": "2026-12-08T04:45:43-05:00",
   "lead": [
+    "2026-12-woolworths-customer-database-breach",
     "2026-12-doordash-ai-data-breach",
     "2026-12-lg-energy-solution-cyberattack",
-    "2026-12-woolworths-customer-database-breach",
     "2026-12-transnet-port-terminals-malware"
   ],
   "keep": [],
   "hold": [],
   "lines": [
+    {
+      "slug": "2026-12-woolworths-customer-database-breach",
+      "text": "Online shopping and Everyday Rewards have been shut down in Australia and New Zealand since Dec 8, 2026; Woolworths stores stay open."
+    },
     {
       "slug": "2026-12-doordash-ai-data-breach",
       "text": "Have I Been Pwned says it was given 274 million email addresses allegedly from the breach; DoorDash has not confirmed any number."
