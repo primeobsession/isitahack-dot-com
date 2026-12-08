@@ -1,0 +1,4 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-11-23,,About two weeks before Dec 7,approximate,"A State Department payment system is breached, according to NBC News's sources; the department says it found the breach quickly",c003,NBC says 'two weeks ago' on Dec 7; the exact day has not been made public.
+t002,2026-12-07T16:39:00-05:00,,,stated,"NBC News reports the breach and that the system, which it names as SHIFTS, has been shut down",c004,Time shown on NBC's article.
+t003,2026-12-07T17:50:00-05:00,,,stated,"The State Department tells Fox News Digital it found the breach quickly and patched it, and that the system is still down",c001,Time Fox News's article was published.
