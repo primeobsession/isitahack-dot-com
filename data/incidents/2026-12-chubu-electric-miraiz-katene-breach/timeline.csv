@@ -1,6 +1,9 @@
 event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
 t001,2026-12-03T05:42:00+09:00,,,stated,Chubu Electric Power Miraiz detects suspicious outbound traffic from servers behind its web services,c003,
 t002,2026-12-03T06:18:00+09:00,,By 6:18 AM,stated,The company isolates the servers and stops some web services,c003,
+t005,2026-12-03,,,stated,Chubu Electric Power Miraiz posts a notice that the Katene app and electricity and gas procedures are stopped for system maintenance,c010,The notice does not mention unauthorised access.
 t003,2026-12-04T07:58:00+09:00,,,stated,New unauthorised access is detected; the company widens the stoppage,c003,
 t004,2026-12-04,,,stated,The company announces that 14 Katene email addresses may have leaked and that services are stopped with no restart date,c002,
-t005,2026-12-03,,,stated,Chubu Electric Power Miraiz posts a notice that the Katene app and electricity and gas procedures are stopped for system maintenance,c010,The notice does not mention unauthorised access.
+t006,2026-12-04,,,stated,CD Energy Direct suspends its own Katene and Bizene services,c011,
+t007,2026-12-07,,,stated,Chubu Electric Power pauses its contact form and some application pages for a safety check,c014,
+t008,2026-12-09,,,stated,CD Energy Direct says two of its customers' email addresses were exposed,c012,
