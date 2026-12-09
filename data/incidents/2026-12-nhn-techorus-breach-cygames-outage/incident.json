@@ -22,13 +22,13 @@
   },
   "status": "monitoring",
   "incident_date": "2026-12-06",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by NHN Techorus, Cygames, Inven Global, Game*Spark, Automaton, GAME Watch, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by NHN Techorus, Cygames, the Hokkaido Nippon-Ham Fighters, Inven Global, Game*Spark, Automaton, GAME Watch, ITmedia, Dengeki Online, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "Five of Cygames's best-known games in Japan, including Uma Musume Pretty Derby and Granblue Fantasy, are offline. How many NHN Techorus customers are affected is not known.",
-  "who_is_affected": "Players of the Japanese versions of Uma Musume Pretty Derby, Granblue Fantasy, Princess Connect! Re:Dive, Idolmaster Cinderella Girls Starlight Stage and Rage of Bahamut cannot play. Shadowverse: Worlds Beyond is running. Some NHN Techorus business customers are affected too.",
+  "size_basis": "Five of Cygames's best-known games in Japan, including Uma Musume Pretty Derby and Granblue Fantasy, are offline. NHN Techorus now treats all customers of its MMDS email service as possibly affected; how many that is has not been said.",
+  "who_is_affected": "Players of five Cygames games in Japan, including Uma Musume and Granblue Fantasy, cannot play. Customers of NHN Techorus's MMDS email service, and people on their mailing lists, may have had personal data leaked. The Nippon-Ham Fighters baseball club paused fan-club services until Dec 9.",
   "known": [
     {
       "text": "NHN Techorus says a third party got unauthorised access to a management server in its data centre on Dec 6, 2026.",
@@ -43,13 +43,21 @@
       "claim_id": "c003"
     },
     {
-      "text": "On Dec 8 the games were still offline, with no end time.",
+      "text": "On Dec 9 the games were still offline, with no end time.",
       "claim_id": "c005"
+    },
+    {
+      "text": "On Dec 9 NHN Techorus said personal information of customers of its MMDS email service, and of the people they email, was probably leaked.",
+      "claim_id": "c006"
+    },
+    {
+      "text": "It said the intruder exploited a vulnerability and took administrator rights on a management server.",
+      "claim_id": "c014"
     }
   ],
   "not_known": [
     {
-      "text": "Whether player data was accessed.",
+      "text": "Whether Cygames player data was accessed.",
       "question_id": "q002"
     },
     {
@@ -57,10 +65,13 @@
       "question_id": "q004"
     },
     {
-      "text": "Who was behind the access, and how they got in."
+      "text": "Who was behind the access, which vulnerability was used, and how the intruder first got in."
     },
     {
-      "text": "Which other NHN Techorus customers were affected."
+      "text": "How many people's data was leaked."
+    },
+    {
+      "text": "Which other NHN Techorus customers were affected, beyond Cygames and the Hokkaido Nippon-Ham Fighters."
     }
   ],
   "figures": [
