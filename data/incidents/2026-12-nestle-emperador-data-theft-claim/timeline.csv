@@ -2,3 +2,4 @@ event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,note
 t001,2026-12-06,,Evening,stated,"A group calling itself Emperador claims it stole about 360,000 files from Nestlé and demands US$80 million",c004,
 t002,2026-12-07T17:24:00+01:00,,,stated,"Asked by the Swiss news agency AWP, Nestlé neither confirms nor denies the report and says it is investigating a possible cybersecurity incident",c002,Time of AWP's report as shown on cash.ch.
 t003,2026-12-07T15:00:00-05:00,,,stated,Nestlé tells AFP it is investigating indications of a cybersecurity incident and has brought in outside experts,c001,Time AFP's report was published.
+t004,2026-12-08,,,stated,"BleepingComputer reports that a second group also claims to have breached Nestlé, and that samples from both hold matching directory records",c011,

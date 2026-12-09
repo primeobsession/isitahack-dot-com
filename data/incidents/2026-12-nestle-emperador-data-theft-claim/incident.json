@@ -33,7 +33,7 @@
   "answer_group": "unclear",
   "status": "monitoring",
   "incident_date": "2026-12-06",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Nestlé, the Emperador group, AFP, AWP, BNN Bloomberg, cash.ch, Blick, FrenchBreaches, Cyberattaque.org, Holcim, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Nestlé, the Emperador group, AFP, AWP, BNN Bloomberg, cash.ch, Blick, BleepingComputer, Help Net Security, FrenchBreaches, Cyberattaque.org, Holcim, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
@@ -60,6 +60,9 @@
     },
     {
       "text": "Who is behind the Emperador group."
+    },
+    {
+      "text": "Whether the two groups that claim the theft are linked, or took the same data from a common source."
     }
   ],
   "figures": [
