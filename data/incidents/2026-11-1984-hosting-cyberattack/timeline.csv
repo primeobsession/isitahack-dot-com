@@ -1,13 +1,17 @@
 event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
-t001,2026-11-20,,,stated,1984 Hosting suspends all its services after what it and CERT-IS call a serious cyberattack,c002,When the attackers first got in has not been said.
+t013,2026-11-12,,,stated,1984's managing director says the attack began slowly on Nov 12 and turned serious about six days later,c025,His account to mbl.is on Nov 23; nobody official has confirmed the dates.
+t001,2026-11-20,,,stated,1984 Hosting suspends all its services after what it and CERT-IS call a serious cyberattack,c002,The company's managing director says the attack began on Nov 12 (t013); nobody official has said when the attackers first got in.
 t002,2026-11-21T14:53:00+00:00,,,stated,1984's managing director tells Vísir that the seven damaged websites appear to support Palestine,c004,
 t003,2026-11-25,,,stated,1984 says its investigation found customer data untouched except on the seven targeted websites,c003,
 t004,2026-11-25,,,stated,Iceland's Civil Protection and CERT-IS activate the national response plan for essential information infrastructure,c007,
-t005,2026-11-26,,,stated,1984 says email is working again and expects the first websites back from about 21:00 UTC,c006,
 t006,2026-11-25,,,stated,Reykjavík City's systems are attacked and the Blue Lagoon reports an attack to CERT-IS; neither is linked to 1984 in the reporting,c010,
+t005,2026-11-26,,,stated,1984 says email is working again and expects the first websites back from about 21:00 UTC,c006,
 t007,2026-11-26T19:45:00+00:00,,,stated,1984 says about 80% of its virtual servers are back online and shared web hosting will start returning from 21:00 UTC,c006,
 t008,2026-11-26,,,stated,The Iceland-Palestine Association says it believes Israel was behind the attack on 1984; it gives no evidence,c011,
 t009,2026-11-27,,,stated,"CERT-IS keeps the alert level at uncertainty through the weekend, with its next assessment due early on Monday",c015,
 t010,2026-11-27T14:10:00+00:00,,,stated,1984 says about 90% of its virtual servers and about 85% of hosted websites are back online,c006,
 t011,2026-11-28,,By the afternoon,stated,1984 asks all WordPress users to reset their passwords and says SFTP and its control panel are disabled,c016,Seen on its home page at our check on Nov 28; the page gives no date.
 t012,2026-12-01T05:15:00+00:00,,Early Dec 1 (time read),approximate,"1984's home page says about 96% of virtual servers are back online, up from about 90%",c018,The home page is undated; this is when it was read.
+t014,2026-12-05,,2:27 p.m.,stated,1984 says its own website is back online after being down since Nov 20; logging in and buying are still unavailable,c020,The announcement is stamped 2:27 p.m.; the zone is not stated.
+t015,2026-12-07,,,stated,CERT-IS keeps Iceland's alert at the uncertainty level and says its next review is on Dec 10,c021,The update does not name 1984.
+t016,2026-12-09,,,stated,"RÚV quotes 1984's managing director: it looks after more than ten thousand websites, most now active, and two web servers will soon be fully back",c024,His account to RÚV on Dec 9; it also says the website and control panel are 85% active.

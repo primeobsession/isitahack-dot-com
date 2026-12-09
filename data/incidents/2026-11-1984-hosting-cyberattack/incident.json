@@ -22,7 +22,7 @@
   "verdict_approved_at": null,
   "size": "Local",
   "size_basis": "One hosting company and the customers whose websites, email and servers it runs. Its managing director told RÚV the attack affects tens of thousands of customers, and has said most of them are outside Iceland.",
-  "who_is_affected": "1984's customers: their services were suspended on Nov 20. Email is back, and on Dec 1 about 96% of virtual servers and 94% of hosted websites were online, with the rest returning. 1984 says their data was not touched except on seven targeted websites. WordPress users must reset their passwords.",
+  "who_is_affected": "1984's customers: services were suspended Nov 20. Email is back; on Dec 1 about 96% of virtual servers and 94% of hosted websites were online. Its own site returned Dec 5, log-in still off. 1984 says customer data was untouched except on seven targeted websites.",
   "service": {
     "state": "partly-back",
     "claim_id": "c018"
@@ -43,7 +43,7 @@
   ],
   "not_known": [
     {
-      "text": "Who was behind the attack. The company's managing director suspects a nation-state, but nobody official has said.",
+      "text": "Who was behind the attack. 1984's managing director suspects a nation-state; CERT-IS's director told Mannlíf on Dec 5 it cannot yet say. Nobody official has named anyone.",
       "question_id": "q003"
     },
     {
@@ -51,7 +51,7 @@
       "question_id": "q006"
     },
     {
-      "text": "Whether the attack is linked to the AI-driven attacks Iceland is on alert for.",
+      "text": "Whether the attack on 1984 is part of the wider wave of attacks Iceland is on alert for. CERT-IS's director says AI was used here; its notices do not name 1984.",
       "question_id": "q005"
     }
   ],
