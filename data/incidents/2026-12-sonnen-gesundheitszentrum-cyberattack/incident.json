@@ -36,12 +36,12 @@
   },
   "status": "monitoring",
   "incident_date": "2026-11-18",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Sonnen-Gesundheitszentrum, its practices, the Bavarian prosecutors, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Sonnen-Gesundheitszentrum, its practices, the Bavarian prosecutors, the Süddeutsche Zeitung, Der Spiegel, Golem, DataBreaches.net, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Regional",
-  "size_basis": "A network of 41 practices and care centres in Munich and southern Bavaria, according to the Süddeutsche Zeitung. Prosecutors put the patients affected at up to 225,000; the centre gives no number.",
+  "size_basis": "A network of 41 practices and care centres in Munich and southern Bavaria, according to the Süddeutsche Zeitung. Prosecutors put the patients affected at up to 225,000; the centre gives no count of patients, though Der Spiegel says it told the SZ about 15% of its patient data is affected.",
   "who_is_affected": "Patients of practices in the Sonnen-Gesundheitszentrum network in Munich and southern Bavaria, up to 225,000 people according to prosecutors. The centre says it has told those affected personally; patients are advised to be wary of unexpected emails, calls and texts.",
   "known": [
     {
@@ -59,7 +59,7 @@
   ],
   "not_known": [
     {
-      "text": "Whether the stolen patient data has been published.",
+      "text": "Whether the stolen patient data has been published. The ransomware group's leak-site listing is reported to have vanished; that does not show what happened to the data.",
       "question_id": "q003"
     },
     {
@@ -67,7 +67,7 @@
       "question_id": "q005"
     },
     {
-      "text": "Exactly how many patients, and which of the network's practices, are affected: prosecutors say up to 225,000, the centre says a small part of its data.",
+      "text": "Exactly how many patients, and which of the network's practices, are affected: prosecutors say up to 225,000; the centre says a small part of its data, about 15% according to Der Spiegel.",
       "question_id": "q006"
     },
     {
