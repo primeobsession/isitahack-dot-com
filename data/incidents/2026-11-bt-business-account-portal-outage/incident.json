@@ -31,7 +31,7 @@
       "question_id": "q001"
     },
     {
-      "text": "Whether the portal is working again. No report after the afternoon of Dec 1, 2026 was found.",
+      "text": "Whether customers can use the portal and pay online again. BT told ISPreview on Dec 7 that it is back; no second outlet or customer report was found saying so.",
       "question_id": "q002"
     },
     {
@@ -46,10 +46,10 @@
       "claim_id": "c003"
     },
     {
-      "value": "Dec 1",
-      "label": "Still offline",
-      "detail": "At the latest reports, 2026",
-      "claim_id": "c008"
+      "value": "Dec 7",
+      "label": "BT says it is back online",
+      "detail": "Told ISPreview on Dec 7; no reason given",
+      "claim_id": "c010"
     }
   ],
   "images": [
