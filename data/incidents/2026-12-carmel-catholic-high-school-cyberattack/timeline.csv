@@ -1,5 +1,7 @@
 event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
 t001,2026-12-02,,,stated,Staff notice suspicious activity on the school's network (the Sun-Times says Dec 1),c005,
 t004,2026-12-02,,,stated,"A school computer screen shows a message saying the system has been blocked by Qilin ransomware, according to a photo a local outlet obtained",c015,The date shown on the screen in the photo.
-t002,2026-12-05,,,stated,The school announces the investigation and cancels Monday's classes; entrance exams are taken on paper,c003,
+t005,2026-12-03,,,stated,"The school tells students and parents it found suspicious activity on its network and that Monday will be a day off, the Scanner reports",c003,"The Scanner, writing on Dec 4, says this message to students and parents went out on Thursday. The school's public statement through its spokesperson followed on Saturday, Dec 5 (Daily Herald, NBC Chicago)."
+t006,2026-12-04,,,stated,"The school emails families that its main phone line is back; a student says the Wi-Fi, bell system and student portal are down",c017,"The email went out at about 10 a.m., per the Scanner."
+t002,2026-12-05,,,stated,"The school releases a public statement on the investigation and Monday's cancellation; prospective students take the entrance exam on paper, a parent tells CBS News Chicago",c010,The paper exam is a parent's account to CBS News Chicago. The school's own announcement of the cancellation came earlier (t005).
 t003,2026-12-07,,,stated,Classes are cancelled for the day,c003,
