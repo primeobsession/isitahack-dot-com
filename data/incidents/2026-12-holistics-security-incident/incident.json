@@ -38,7 +38,7 @@
   "verdict_approved_at": null,
   "size": "Regional",
   "size_basis": "Holistics says it has more than 350 business customers in over 20 countries and told all of them to change their database credentials. How many customers' own systems or data were reached through the stolen credentials is not known, so the reach through its customers is not established.",
-  "who_is_affected": "Companies that use Holistics, which it has told to change the database credentials and cloud keys it uses and to check their logs. The public does not use Holistics directly; whether any customer's data was reached is not known.",
+  "who_is_affected": "Companies that use Holistics, which it has told to change the database credentials and cloud keys it uses and to check their logs and cloud bills. The public does not use Holistics directly; whether any customer's data was reached is not known.",
   "known": [
     {
       "text": "Holistics says an unauthorised party got into some of its internal systems, including a data warehouse holding copies of customers' database credentials.",
@@ -55,6 +55,14 @@
     {
       "text": "Holistics says it sent customers a preliminary incident report on Dec 6, 2026, and that its investigation continues.",
       "claim_id": "c008"
+    },
+    {
+      "text": "Holistics says it is arranging an independent external forensic review of the incident.",
+      "claim_id": "c015"
+    },
+    {
+      "text": "Holistics says it turned off customer accounts and shareable links as precautions, and is restoring access, with some accounts still restricted.",
+      "claim_id": "c016"
     }
   ],
   "not_known": [
