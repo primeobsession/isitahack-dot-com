@@ -27,7 +27,7 @@
   "verdict_approved_at": null,
   "size": "Regional",
   "size_basis": "Shadow PC's customers in Europe and North America, served from six data centres in France, Germany, Canada and the US, lost their cloud computers. Shadow says it has tens of thousands of users; it has not said how many were affected.",
-  "who_is_affected": "Shadow PC subscribers, who lost their cloud computers from the night of Nov 29, 2026. All six data centres reopened by Dec 3, but on Dec 7 some Strasbourg users still waited for storage to be rebuilt, and the web version was not back. Shadow says no customer data was lost.",
+  "who_is_affected": "Shadow PC subscribers, who lost their cloud computers from the night of Nov 29, 2026. All six data centres reopened by Dec 3 and Shadow in Browser was back on Dec 8, but on Dec 9 some Strasbourg users still waited for storage to be rebuilt. Shadow says no customer data was lost.",
   "known": [
     {
       "text": "Shadow says it suspended Shadow PC on the night of Nov 29, 2026, because of a security incident affecting its systems.",
@@ -40,6 +40,10 @@
     {
       "text": "Shadow said at 3:32 PM UTC on Dec 3, 2026, that all six of its data centres were open and users could reach their accounts; the web version was not yet back.",
       "claim_id": "c006"
+    },
+    {
+      "text": "Shadow said at 3:17 PM UTC on Dec 8, 2026, that its main incident was over and Shadow in Browser, the web version, was operational; some Strasbourg users were still affected by a storage job.",
+      "claim_id": "c014"
     },
     {
       "text": "Shadow said at 9:14 PM UTC on Dec 3, 2026 that some users of its Strasbourg data centre could not reach their Shadow PC until storage servers were rebuilt, not before Dec 4.",
@@ -63,7 +67,7 @@
     {
       "value": "6 of 6",
       "label": "Data centres reopened",
-      "detail": "By Shadow's message of 3:32 PM UTC on Dec 3; the web version still down",
+      "detail": "Per Shadow, Dec 3; web version back Dec 8, Strasbourg storage open",
       "claim_id": "c006"
     },
     {
