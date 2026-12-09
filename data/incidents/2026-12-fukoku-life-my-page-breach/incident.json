@@ -26,8 +26,8 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "One of Japan's life insurers says about 520,000 customers' details, including bank account details for some, may be involved, and its customer website is stopped. It says the full scale is still being investigated.",
-  "who_is_affected": "Fukoku Life's individual customers: about 520,000 may be affected, possibly including people who never used My Page. Customers cannot use My Page for now. The company will contact those whose data leaked and warns of fake emails, texts and calls in its name.",
+  "size_basis": "One of Japan's life insurers says data of 322,234 customers leaked, 205,477 of them with bank account details, and its customer website is stopped. It says its investigation continues.",
+  "who_is_affected": "Fukoku Life's individual policyholders: 322,234 had data leaked, 205,477 with bank account details too. Customers cannot use My Page for now. It will contact those affected from mid-December and warns of fake emails, texts and calls in its name.",
   "known": [
     {
       "text": "Fukoku Life says a third party got unauthorised access to its customer My Page and customers' personal data leaked.",
@@ -38,8 +38,12 @@
       "claim_id": "c002"
     },
     {
-      "text": "About 520,000 customers may be affected; the data may include names, dates of birth, addresses, phone numbers, policy numbers and bank account details.",
+      "text": "Its second report says data of 322,234 customers leaked, 205,477 with bank account details; it first said about 520,000 might be affected.",
       "claim_id": "c003"
+    },
+    {
+      "text": "It says balances of money it holds for customers also leaked, and that health information, My Number and credit card details are not among the leaked data.",
+      "claim_id": "c009"
     }
   ],
   "not_known": [
@@ -48,7 +52,7 @@
       "question_id": "q003"
     },
     {
-      "text": "Exactly whose data leaked and how much; the company is still investigating.",
+      "text": "Whether the count will change; the company is still investigating.",
       "question_id": "q002"
     },
     {
@@ -58,9 +62,9 @@
   ],
   "figures": [
     {
-      "value": "520,000",
-      "label": "Customers who may be affected",
-      "detail": "About, by the company's count so far",
+      "value": "322,234",
+      "label": "Customers whose data leaked",
+      "detail": "205,477 with bank details; Dec 8 report",
       "claim_id": "c003"
     },
     {
