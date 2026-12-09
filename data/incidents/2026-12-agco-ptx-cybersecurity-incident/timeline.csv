@@ -1,3 +1,4 @@
 event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
 t001,2026-11-15,,,stated,AGCO detects unauthorized access by a third party to some PTx business and manufacturing systems,c001,
 t002,2026-12-07,,,stated,"AGCO tells the US SEC about the incident in a Form 8-K dated Dec 6, and says it is likely to hit its results",c005,"The filing is dated Dec 6 and was filed on Dec 7, 2026."
+t003,2026-12-08,,,stated,"BleepingComputer publishes AGCO's statement that it has found no employee, dealer or customer personal data affected so far and won't speculate on the attacker",c008,"BleepingComputer's article is dated Dec 8, 2026; it does not say when AGCO gave the statement."
