@@ -12,7 +12,7 @@
   "answer_group": "hack-stated",
   "service": {
     "state": "partly-back",
-    "claim_id": "c021"
+    "claim_id": "c022"
   },
   "lead_image": "hugendubel-marienplatz",
   "also_called": [
@@ -27,7 +27,7 @@
   "verdict_approved_at": null,
   "size": "Regional",
   "size_basis": "A major German bookseller with more than 100 stores had its web shop, service center, email and tolino e-book cloud offline for about a week from Nov 19, 2026. Number of affected customers not published.",
-  "who_is_affected": "Hugendubel and ebook.de customers and tolino e-reader owners who buy through them. The company says downloads and sync work again since Nov 27, 2026; ordering for store pickup and phone support were not yet back. heise reports other tolino shops such as Thalia were not affected.",
+  "who_is_affected": "Hugendubel and ebook.de customers and tolino e-reader owners who buy through them. The company says downloads and sync work again since Nov 27, 2026, and pickup orders and phone support since Dec 7; in-store reservations are not back. heise reports other tolino shops were not affected.",
   "known": [
     {
       "text": "A Hugendubel spokesperson told dpa it was a hacker attack in the night of Nov 18 to 19.",
@@ -42,8 +42,8 @@
       "claim_id": "c004"
     },
     {
-      "text": "On Nov 27 Hugendubel said the tolino cloud, sync and email customer service work again; store pickup orders and phone support were not back yet.",
-      "claim_id": "c021"
+      "text": "Hugendubel says the tolino cloud, sync and email support work since Nov 27, and pickup orders and phone support since Dec 7.",
+      "claim_id": "c022"
     },
     {
       "text": "Free return labels are available again through a link on Hugendubel's help page, and return deadlines are extended.",
@@ -64,7 +64,7 @@
       "question_id": "q006"
     },
     {
-      "text": "When ordering for store pickup and phone support will be back, and on which day the web shop returned."
+      "text": "When reserving titles in stock at a shop will be possible again, and on which day the web shop returned."
     }
   ],
   "figures": [
