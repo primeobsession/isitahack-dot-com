@@ -31,25 +31,25 @@
   "incident_type": "outage",
   "answer_group": "hack-stated",
   "service": {
-    "state": "down",
-    "claim_id": "c005"
+    "state": "partly-back",
+    "claim_id": "c017"
   },
   "status": "monitoring",
   "incident_date": "2026-12-03",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Fixit, Vitec Software Group, VG, Dagbladet, Datatilsynet, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Fixit, Vitec Software Group, VG, Dagbladet, NTB, Bladet Vesterålen, Hadeland, Datatilsynet, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Regional",
   "size_basis": "Online booking at about 700 hair and beauty salons and clinics across Norway is down; Fixit says 500,000 consumers use its online services. Fixit says contact details and treatment history of 41 customers were affected; nobody outside Fixit has confirmed that.",
-  "who_is_affected": "Customers of about 700 Norwegian hair and beauty salons and clinics that take bookings through Fixit, and the salons themselves. Online booking and gift card sales are paused; bookings can still be made by phoning or visiting the salon.",
+  "who_is_affected": "Customers of about 700 Norwegian hair and beauty salons and clinics that book through Fixit, and the salons. On Dec 9 reports say online booking works again, but the app and digital gift cards do not; bookings can still be made by phoning or visiting the salon.",
   "known": [
     {
       "text": "Fixit says a coordinated, automated attack hit its online booking services, and it shut them down.",
       "claim_id": "c001"
     },
     {
-      "text": "Fixit's own site says online booking on Fixit.no, its app and salons' websites is down, and gift card sales are paused.",
+      "text": "Fixit's own site says online booking on Fixit.no, its app and salons' websites is down and gift card sales are paused; it still showed that on Dec 9.",
       "claim_id": "c005"
     },
     {
@@ -67,7 +67,7 @@
       "question_id": "q005"
     },
     {
-      "text": "When online booking will be back.",
+      "text": "When the Fixit app and digital gift cards will be back; no date has been given.",
       "question_id": "q006"
     }
   ],

@@ -1,4 +1,5 @@
 event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
 t001,2026-11-27,,,stated,"First attack on Fixit's online services, according to Dagbladet",c002,Dagbladet says the system came back after the following weekend.
 t002,2026-12-03,,Morning,stated,Fixit is attacked again and shuts down every affected online system,c002,From Fixit's message to salons as quoted by Dagbladet.
-t003,2026-12-06,,,stated,"Fixit tells VG and Dagbladet the attack was coordinated and automated; online booking is still down",c001,
+t003,2026-12-06,,,stated,Fixit tells VG and Dagbladet the attack was coordinated and automated; online booking is still down,c001,
+t004,2026-12-09,,Morning,stated,NTB reports Fixit's online booking system is working again,c017,"NTB gives the morning it saw the pages up, not when they came back; it says the outage message was still up as late as Tuesday afternoon. Bladet Vesterålen says booking reopened on Tuesday evening, Dec 8, without giving a source. The two fit together, but the desk could not confirm either."
