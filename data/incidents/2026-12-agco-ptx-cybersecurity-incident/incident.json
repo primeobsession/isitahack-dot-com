@@ -19,13 +19,13 @@
   },
   "status": "monitoring",
   "incident_date": "2026-11-15",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by AGCO, PTx, the US Securities and Exchange Commission, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by AGCO, PTx, BleepingComputer, agrarheute, The Record, the US Securities and Exchange Commission, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "AGCO is one of the world's largest farm equipment makers, and it expects the incident to hit its results for late 2026. It has not said how many facilities, orders or customers are affected, or whether any data was taken.",
-  "who_is_affected": "Farmers and dealers waiting for PTx precision farming equipment, whose orders may be delayed, by AGCO's account. AGCO says it has found no evidence that PTx products already sold are affected. No advice to customers has been made public.",
+  "who_is_affected": "Farmers and dealers waiting for PTx precision farming equipment, whose orders may be delayed, by AGCO's account. AGCO says it has found no evidence that PTx products already sold are affected, and no employee, dealer or customer personal data affected so far. No customer advice has been made public.",
   "known": [
     {
       "text": "AGCO says it detected a third party's unauthorized access to some PTx business and manufacturing systems on Nov 15, 2026.",
@@ -50,7 +50,7 @@
       "question_id": "q005"
     },
     {
-      "text": "Whether any data was taken, and whose.",
+      "text": "Whether any data was taken. AGCO says it has found no employee, dealer or customer personal data affected so far.",
       "question_id": "q004"
     },
     {
