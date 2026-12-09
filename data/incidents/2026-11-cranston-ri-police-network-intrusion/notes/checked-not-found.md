@@ -5,3 +5,5 @@ We looked for these and did not find them as of our latest check. This page rest
 - Any report that a ransom was demanded, or any claim of responsibility. We did not look at leak sites, underground forums or trackers.
 - The name or contents of the affected database, or how the intrusion was found.
 - A report that systems have been restored.
+
+Re-checked Dec 9, 2026: still not found. The City of Cranston's pages carry no notice, and no later report says whether the network is back.
