@@ -1,5 +1,9 @@
 event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t015,2026-11-14,,Nov 14 (time not given),stated,"Per the foundation, a PHP file-search program is uploaded to a server it runs, through a weakness in its Ebookmaker upload service; the attacker then finds its late CEO's credentials",c019,"From the foundation's Dec 2026 newsletter, written after the fact."
+t016,2026-11-15T06:00:00-05:00,,"6 AM ET, Sunday Nov 15",stated,"Per the foundation, the intruder logs into the catalog editing tool and starts adding porn-site links to the landing pages of 590 popular books",c020,
+t017,2026-11-15T09:00:00-05:00,2026-11-15T12:00:00-05:00,"A little after 9 AM ET to noon, Nov 15",approximate,A volunteer staffer notices and reports the links; by noon the foundation turns the site off,c020,
 t001,2026-11-15T12:00:00-05:00,,"Sunday morning, Nov 15",approximate,"Foundation's first update: “Will be back soon”, looks like a spammer redirecting visitors",c003,Posted 9 AM PT per File 770's reproduction; shown as noon ET.
+t018,2026-11-15T18:00:00-05:00,,"Sunday evening, Nov 15",approximate,"Per the foundation, an ibiblio partner cancels the late CEO's credentials on ibiblio's servers at an evening check-in",c020,
 t002,2026-11-16T01:29:00-05:00,,"About 1:30 AM ET, Monday",stated,Project's feed says it is running on a backup database after an abuse issue; newest 140 or so books not discoverable,c003,Feed time is 06:29 UTC.
 t003,2026-11-16T08:00:00-05:00,,"About 8 AM ET, Monday",stated,Foundation says attackers re-vandalized the site; offline until further notice,c005,5 AM PT.
 t004,2026-11-16T08:08:00-05:00,,"8:08 AM ET, Monday",stated,Feed says the site is going down for unplanned maintenance in a few minutes,c007,13:08 UTC.
@@ -13,3 +17,9 @@ t011,2026-11-25T11:39:06-05:00,,,stated,"gutenberg.org, loaded that morning, sti
 t012,2026-11-26T07:17:00Z,,"Nov 26, 7:17 AM UTC",stated,"The foundation posts that its web host's security office is reviewing its checklist; the site might return that night, more likely Friday, possibly Tuesday",c014,
 t013,2026-12-01T09:44:35Z,,"Dec 1, 9:44 AM UTC",stated,The foundation updates its status post: still waiting for the web host's security office to clear the site; no date given,c016,
 t014,2026-12-02T06:40:00Z,,"Dec 2, 6:40 AM UTC",stated,The foundation posts that it is seeing encouraging signs from its web host's security office; no date given,c017,
+t019,2026-12-04T06:44:00-05:00,,"Dec 4, 11:44 AM UTC",stated,The Register reports the foundation's executive director saying the site was ready days after the attack but is waiting on the university's security office,c022,Publication time of the article.
+t020,2026-12-04T16:01:22-05:00,,"Dec 4, 9:01 PM UTC",stated,ibiblio staff post that a firewall change on Dec 7 will let it restore services disabled since Nov 16,c025,Post time on the ibiblio support forum; no mention of Gutenberg.
+t021,2026-12-04,,,stated,The foundation says gutenberg.org came back up after 19 days,c023,"The newsletter gives only the date. Filed after the Dec 4 morning report (The Register, 6:44 AM ET) that the site was still offline."
+t022,2026-12-06,,From Dec 6,stated,"Per the foundation, bots overwhelm the returned site, giving many users 504 errors",c023,
+t023,2026-12-07,,Dec 7,stated,"Per the foundation, it switches on the Fastly content delivery network and the 504 errors stop",c023,
+t024,2026-12-09T14:46:01-05:00,,"Dec 9, about 2:46 PM ET",approximate,The foundation publishes its December newsletter with its account of what happened,c019,Taken from the page's last-modified time.

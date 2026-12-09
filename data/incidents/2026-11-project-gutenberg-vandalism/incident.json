@@ -12,7 +12,7 @@
   "answer_group": "hack-stated",
   "service": {
     "state": "back",
-    "claim_id": "c018"
+    "claim_id": "c023"
   },
   "lead_image": "project-gutenberg-logo",
   "also_called": [
@@ -26,16 +26,20 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "A free library of tens of thousands of public-domain books, used worldwide. The site has been down since Nov 15-16 and was still down at the Dec 1 check, but the foundation says the book files appear clear. Volunteers run recovery.",
-  "who_is_affected": "Readers who use gutenberg.org, and sites and tools that link to or load books from it. Contributors who use ibiblio logins cannot upload. The books appear unaffected.",
+  "size_basis": "A free library of tens of thousands of public-domain books, used worldwide. The site was down for 19 days from Nov 15 and came back on Dec 4. The foundation says the book files were untouched. Volunteers run recovery.",
+  "who_is_affected": "Readers of gutenberg.org, which was down for 19 days and is back. Volunteers and contributors, whose catalog, upload and clearance tools are still being rebuilt, the foundation says. Contributors who use ibiblio logins could not upload. The foundation says the books were untouched.",
   "known": [
     {
-      "text": "The foundation says gutenberg.org was hit by vandalism and is being rebuilt.",
+      "text": "The foundation says gutenberg.org was hit by vandalism and rebuilt.",
       "claim_id": "c001"
     },
     {
-      "text": "gutenberg.org was down from about Nov 16, 2026 and was loading normally again on Dec 5.",
-      "claim_id": "c018"
+      "text": "The foundation says an intruder used a weakness in a server it runs and its late CEO's credentials to add porn-site links to 590 book pages on Nov 15.",
+      "claim_id": "c020"
+    },
+    {
+      "text": "gutenberg.org was down for 19 days, by the foundation's count, and came back on Dec 4.",
+      "claim_id": "c023"
     },
     {
       "text": "ibiblio, which hosts Gutenberg services, reports its own unplanned outage that began on Nov 15.",
@@ -47,27 +51,27 @@
       "text": "Who did it, and why."
     },
     {
-      "text": "Whether any user data was exposed."
+      "text": "Whether any user or donor data was exposed. The foundation says no data was stolen, but nobody outside has checked."
     },
     {
       "text": "Whether the ibiblio outage is the same incident."
     },
     {
-      "text": "What exactly happened; the project says details will come in its next newsletter."
+      "text": "When the catalog, upload and clearance tools will be back; the foundation says two to three weeks."
     }
   ],
   "figures": [
     {
       "value": "Back",
       "label": "gutenberg.org",
-      "detail": "Down from about Nov 16; loading again on Dec 5, 2026",
-      "claim_id": "c018"
+      "detail": "Down 19 days; back on Dec 4, 2026, by the foundation's account",
+      "claim_id": "c023"
     },
     {
-      "value": "~140",
-      "label": "Newest books not discoverable",
-      "detail": "Per the project's Nov 16 notice",
-      "claim_id": "c003"
+      "value": "590",
+      "label": "Book pages given porn-site links",
+      "detail": "Per the foundation's Dec 2026 newsletter",
+      "claim_id": "c020"
     }
   ],
   "sections": [
