@@ -1,12 +1,13 @@
 event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
-t005,2026-11-26,,Thanksgiving Day,stated,"The cybersecurity incident happens, according to the clerk's office",c008,As reported by CBS News Chicago.
 t001,2026-11-24,,By this day,approximate,The Cook County circuit court online portal is unavailable,c003,ABC7 says since at least Tuesday.
+t005,2026-11-26,,Thanksgiving Day,stated,"The cybersecurity incident happens, according to the clerk's office",c008,As reported by CBS News Chicago.
+t008,2026-11-26,,Thanksgiving morning,stated,"Cook County first discovers the cyberattack on its GIS mapping server, according to a county spokesperson",c018,
 t002,2026-11-27,,Afternoon,stated,The clerk's office says it has identified a cybersecurity incident affecting its online portal,c001,Statement given to the Tribune on Friday afternoon.
 t003,2026-11-29T03:30:00-05:00,,,stated,The clerk's website still says the CCC Portal and Enterprise Justice (Odyssey) are unavailable,c002,Time the page was read.
 t004,2026-11-29,,Sunday,stated,"The clerk's office says it will move to paper-only operations from Monday, Nov 30",c007,Release reported by CBS News Chicago at 1:45 PM CST.
 t006,2026-11-29,,,stated,The Chief Judge orders the clerk to accept paper filings for all case types until further notice,c009,Date of General Administrative Order 2026-20.
 t007,2026-11-30,,,stated,The Chief Judge's office says every courthouse is open that week despite the clerk's system outages and that delays are expected,c010,Date of the release on the court's website.
-t008,2026-11-26,,Thanksgiving morning,stated,"Cook County first discovers the cyberattack on its GIS mapping server, according to a county spokesperson",c018,
 t009,2026-12-01,,Tuesday morning,stated,The clerk says ransomware has been found in the attack on the court's systems and that her office is working with the FBI,c020,
 t010,2026-12-04,,Friday,stated,"The clerk's office announces that Odyssey will be restored at 8 a.m. on Saturday, Dec 5, while e-filing and the CCC Portal stay offline",c021,
 t011,2026-12-05,,"by Saturday, Dec 5",approximate,The clerk's website says Odyssey has been reinstated for court operations; the CCC Portal and e-filing stay offline until further notice,c002,"The notice is undated; the clerk had planned the restart for 8 a.m. on Dec 5, and the page says it was last updated that day."
+t012,2026-12-08,,,stated,"The clerk's office says it still has no timetable for restoring e-filing and public case search, Law360 reports",c024,
