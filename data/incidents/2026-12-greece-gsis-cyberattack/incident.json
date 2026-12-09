@@ -43,7 +43,7 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "The government confirms an attack on systems run by the secretariat that hosts most of Greece's public digital services. Which systems were hit is not known; the only service reported down is the asset-declaration platform, and whether that is linked is unclear.",
-  "who_is_affected": "Not yet clear. The online asset-declaration platform has been down since Dec 4, 2026, showing an upgrade notice. The tax authority's myAADE platform was down for upgrade work on Dec 5 and was reported back by 5:13 p.m. Athens time. The government has not said whether citizens' data was affected.",
+  "who_is_affected": "Not yet clear. The asset-declaration platform has been down since Dec 4, 2026; outlets expect it back within days with one-time-code login. The minister is reported as saying there are no indications of a personal data leak; the investigation continues.",
   "known": [
     {
       "text": "Greece's Ministry of Digital Governance says its General Secretariat for Information Systems detected a cyberattack on systems it runs.",
@@ -60,11 +60,11 @@
   ],
   "not_known": [
     {
-      "text": "Which systems were hit, and whether any data was taken. Officials say they have seen no sign of a sensitive data leak so far; a newspaper reports, citing no sources, that login details were stolen.",
+      "text": "Which systems were hit, and whether any data was taken. Real.gr reports the minister saw no indications of a leak so far; a newspaper reports, citing no sources, that login details were stolen.",
       "question_id": "q002"
     },
     {
-      "text": "Why the asset-declaration platform went down. Secretariat sources quoted by a newspaper say it is upgrade work unrelated to the attack; no official has said so on the record.",
+      "text": "Why the asset-declaration platform went down. Real.gr reports the minister saying the technical team chose to stop it to add security measures; he has not said whether the attack caused that.",
       "question_id": "q003"
     },
     {
