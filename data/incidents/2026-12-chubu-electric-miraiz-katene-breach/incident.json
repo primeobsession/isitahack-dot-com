@@ -42,7 +42,7 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "Katene, the web service for household electricity and gas customers of Chubu Electric Power's retail company, and Bizene, its business service, are partly down. So far only 14 email addresses are said to have possibly leaked.",
-  "who_is_affected": "Household and business customers of Chubu Electric Power Miraiz cannot use parts of Katene or Bizene, or apply for electricity or gas online, for now; usage, bills and applications are handled by phone. The company says power and gas supply is not affected.",
+  "who_is_affected": "Household and business customers of Chubu Electric Power Miraiz, and of CD Energy Direct, which gets Katene and Bizene from it, cannot use parts of those services or apply online for now; phone lines handle it. Miraiz says power and gas supply is not affected.",
   "known": [
     {
       "text": "Chubu Electric Power Miraiz says it detected what appears to be a third party's unauthorised access to systems behind Katene on Dec 3, 2026, and new unauthorised access on Dec 4.",
@@ -59,6 +59,10 @@
     {
       "text": "It has reported the incident to the authorities and Japan's privacy regulator.",
       "claim_id": "c006"
+    },
+    {
+      "text": "CD Energy Direct, which gets Katene from Miraiz, says two of its customers' email addresses were exposed and its own services are suspended.",
+      "claim_id": "c012"
     }
   ],
   "not_known": [
