@@ -1,0 +1,100 @@
+{
+  "format_version": 1,
+  "slug": "2026-11-staples-ca-website-breach",
+  "title": "Staples Canada staples.ca website breach, Nov 25, 2026",
+  "also_called": [
+    "the staples.ca breach",
+    "the second Staples Canada breach"
+  ],
+  "subject": {
+    "name": "Staples Canada",
+    "kind": "online-service",
+    "about": "Staples Canada is a privately held office-supplies retailer based in Richmond Hill, Ontario, with more than 300 stores across Canada. It also runs Staples Print, a printing service.",
+    "about_url": "https://www.bureauengros.com/a/content/about-staples"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-reported",
+  "status": "monitoring",
+  "incident_date": "2026-11-25",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Staples, any government agency, news outlet, company, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "A national retailer's main online store; Staples has not said how many customers were affected.",
+  "who_is_affected": "staples.ca shoppers whom Staples emailed about the Nov 25, 2026 breach. Staples encourages them to change their passwords for payment card accounts and to take care when clicking links or opening attachments in unexpected emails or text messages.",
+  "known": [],
+  "not_known": [
+    {
+      "text": "How many customers were affected.",
+      "question_id": "q003"
+    },
+    {
+      "text": "How the attacker got in, and who it was."
+    },
+    {
+      "text": "Whether it is linked to the Staples Print breach of Nov 1 to 5.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Whether anyone outside Staples has checked that passwords and card security codes were not exposed."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Not given",
+      "label": "Customers affected",
+      "detail": "Staples has not said",
+      "claim_id": "c005"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was staples.ca hacked? What has been said",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was involved?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has been done about it?",
+      "group": "response"
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the staples.ca breach"
+    },
+    {
+      "type": "claims",
+      "title": "Is it connected to the Staples Print breach?",
+      "group": "related"
+    }
+  ],
+  "images": [
+    {
+      "id": "staples-canada-store",
+      "title": "A Staples Canada store",
+      "file": "images/staples-canada-store.jpg",
+      "alt": "A Staples store in Ontario with a red sign above the entrance and a car park in front, under a blue sky.",
+      "caption": "A Staples store in Bowmanville, Ontario, in June 2025. The breach is of the staples.ca online store; nothing says this store was involved.",
+      "credit": "Dillan Payne, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Staples_store_in_Bowmanville,_June_22_2025.jpg",
+      "sha256": "29481f9a2a0b7e813cee90f306ede2bf07abeaf1e7b723cb86bb5680a0d92945",
+      "width": 1920,
+      "height": 1280
+    }
+  ],
+  "lead_image": "staples-canada-store"
+}
