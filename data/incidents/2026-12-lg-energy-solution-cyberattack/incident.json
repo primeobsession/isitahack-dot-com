@@ -32,17 +32,17 @@
   "answer_group": "hack-stated",
   "service": {
     "state": "partly-back",
-    "claim_id": "c025"
+    "claim_id": "c029"
   },
   "status": "monitoring",
   "incident_date": "2026-12-06",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by LG Energy Solution, LG CNS, LG Electronics, The Korea Herald, CBS Nocut News, Money Today, Seoul Economic Daily, Segye Ilbo, Etoday, Maeil Ilbo, LG Display, LG Innotek, LG U+, Herald Business, Asia Economy, Financial News, Joongang Economy News, the Korea Economic Daily, the Korea Exchange, the Korea Internet & Security Agency, Yonhap, NewDaily, Hyundai, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by LG Energy Solution, LG CNS, LG Electronics, The Korea Herald, CBS Nocut News, Money Today, Seoul Economic Daily, Segye Ilbo, Etoday, Maeil Ilbo, LG Display, LG Innotek, LG U+, Herald Business, Asia Economy, Financial News, Joongang Economy News, the Korea Economic Daily, the Korea Exchange, the Korea Internet & Security Agency, Yonhap, NewDaily, Chosun Ilbo, Hankyoreh, MBC, Metro Seoul, Newsis, ZDNet Korea, inews24, Ajunews, Hyundai, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "One of the world's large battery makers, with factories in North America, Europe and Asia, says production stopped at all its plants after the attack; by Dec 8, 2026 it said 13 of its 15 plants had restarted. Whether its customers or any data were affected is not known.",
-  "who_is_affected": "LG Energy Solution, its staff and its plants, where production stopped on Dec 6, 2026. By 8 a.m. Korea time on Dec 8, 13 of 15 had restarted; Karawang in Indonesia and Nanjing plant 2 in China had not. Whether carmakers it supplies will see delays is not known.",
+  "who_is_affected": "LG Energy Solution, its staff and its plants, where production stopped on Dec 6, 2026. It says all 15 plants had restarted by 10 p.m. Korea time on Dec 9 and is raising output plant by plant. Whether carmakers it supplies will see delays is not known.",
   "known": [
     {
       "text": "LG Energy Solution says it found an external cyberattack early on Dec 6, 2026 and shut down its systems in Korea and overseas as a precaution.",
@@ -53,19 +53,19 @@
       "claim_id": "c008"
     },
     {
-      "text": "It says 13 of its 15 plants had restarted by 8 a.m. Korea time on Dec 8, 2026, after system recovery; plants in Karawang, Indonesia, and Nanjing, China, had not.",
-      "claim_id": "c025"
+      "text": "It says all 15 of its plants had restarted by 10 p.m. Korea time on Dec 9, 2026, after all stopped on Dec 6.",
+      "claim_id": "c029"
     },
     {
-      "text": "In a correction to its exchange filing on Dec 8, 2026, it says restarting its plants worldwide, including Ochang 1 and 2, is mostly complete.",
-      "claim_id": "c028"
+      "text": "It says it asked the police's National Office of Investigation to investigate and will work with KISA on how attackers got in.",
+      "claim_id": "c030"
     },
     {
       "text": "It says it reported the attack to the authorities and is investigating the cause and the extent of the damage.",
       "claim_id": "c002"
     },
     {
-      "text": "Korea's police say their National Office of Investigation is conducting a preliminary inquiry into the attack.",
+      "text": "Korea's police said on Dec 7, 2026 that their National Office of Investigation had begun a preliminary inquiry into the attack.",
       "claim_id": "c016"
     }
   ],
@@ -75,17 +75,17 @@
       "question_id": "q002"
     },
     {
-      "text": "Whether the last two plants, in Karawang, Indonesia, and Nanjing, China, restart on time. A company official told one outlet on Dec 8, 2026 that all plants should be running on the morning of Dec 9."
+      "text": "Whether output is back to its earlier level; the company says it is raising operating rates plant by plant and cannot yet estimate the damage."
     },
     {
       "text": "Whether deliveries to carmakers and other customers are affected, and what the halt will cost."
     },
     {
-      "text": "Who was behind it, and whether any data was taken. The company says nothing was stolen; nobody outside it has said so. The personal data regulator has its report but has said nothing on it.",
+      "text": "Who was behind it, and whether any data was taken. The company says its own check found no direct damage; nobody outside it has said so.",
       "question_id": "q005"
     },
     {
-      "text": "Whether it is linked to the Nov 27 breach, or to a suspected breach of the cloud PC service LG CNS runs for LG companies.",
+      "text": "Whether it is linked to the Nov 27 breach or to the LG CNS cloud PC breach. The data regulator treats Nov 27 as separate; one outlet says officials think the LG CNS attack is likely linked.",
       "question_id": "q004"
     },
     {
@@ -101,10 +101,10 @@
       "claim_id": "c001"
     },
     {
-      "value": "13 of 15",
+      "value": "15 of 15",
       "label": "Plants restarted",
-      "detail": "By 8 a.m. Korea time on Dec 8, after all plants stopped on Dec 6",
-      "claim_id": "c025"
+      "detail": "By 10 p.m. Korea time on Dec 9, after all stopped on Dec 6",
+      "claim_id": "c029"
     },
     {
       "value": "32.4%",
@@ -135,6 +135,12 @@
       "type": "claims",
       "title": "What has LG Energy Solution done?",
       "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Are LG Energy Solution's plants running again?",
+      "group": "service",
       "open": true
     },
     {
