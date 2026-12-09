@@ -32,25 +32,33 @@
   "answer_group": "hack-stated",
   "service": {
     "state": "down",
-    "claim_id": "c007"
+    "claim_id": "c010"
   },
   "status": "monitoring",
   "incident_date": "2026-12-07",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Université libre de Bruxelles, BruxellesToday, La Libre, RTBF, BRUZZ, Anadolu Agency, La DH, L'Echo, SOCRadar, DeXpose, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Université libre de Bruxelles, BruxellesToday, La Libre, RTBF, BRUZZ, Anadolu Agency, the Centre for Cybersecurity Belgium, La DH, L'Echo, SOCRadar, DeXpose, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Local",
   "size_basis": "One university in Brussels and the students and staff who use its IT systems. ULB has not said whether any data was affected.",
-  "who_is_affected": "ULB students and staff. On Dec 7, 2026 most university IT services were unavailable; ULB says there is no internet on campus, VPN is cut, and email and Teams work only over an outside connection such as a phone. Student council and faculty elections are on hold.",
+  "who_is_affected": "ULB students and staff. ULB's Dec 8 update says its network is not yet restored and services will return step by step; email and Teams work only from outside its network. On Dec 7 it said there was no internet on campus. Elections are on hold.",
   "known": [
     {
       "text": "ULB told staff and students shortly before 10 a.m. on Dec 7, 2026 that a cyberattack was under way.",
       "claim_id": "c001"
     },
     {
-      "text": "ULB shut down every information system hosted on its own servers as a precaution, and says it has closed all access to its network, leaving no internet on campus.",
+      "text": "ULB shut down every information system hosted on its own servers as a precaution, and said on Dec 7 it had closed all access to its network, leaving no internet on campus.",
       "claim_id": "c007"
+    },
+    {
+      "text": "ULB says it is working closely with the Centre for Cybersecurity Belgium.",
+      "claim_id": "c009"
+    },
+    {
+      "text": "ULB says on Dec 8 that access to its network is not yet restored and services will return step by step.",
+      "claim_id": "c010"
     }
   ],
   "not_known": [
@@ -71,7 +79,7 @@
       "question_id": "q006"
     },
     {
-      "text": "When the university's systems will be back.",
+      "text": "When the university's systems will be back; it has given no date.",
       "question_id": "q005"
     }
   ],
