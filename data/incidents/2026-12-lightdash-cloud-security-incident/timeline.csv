@@ -1,8 +1,13 @@
 event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
 t001,2026-12-06T09:00:00+00:00,,,stated,Start of the period in which Lightdash asks customers to check activity on their connected accounts,c006,Lightdash has not said this is when the attack began.
+t008,2026-12-06T09:46:00+00:00,,,stated,"Lightdash says the attacker started operating inside Lightdash Cloud, after signing up on its US instance and creating its own organisation",c017,From Lightdash's Dec 8 report; Lightdash noticed at 22:01 UTC.
 t002,2026-12-06T22:00:00+00:00,,,stated,Lightdash identifies unauthorised access to parts of Lightdash Cloud,c001,
+t009,2026-12-07T02:10:00+00:00,,,stated,Lightdash says it took Lightdash Cloud offline because the attacker was still active,c008,From Lightdash's Dec 8 report.
 t003,2026-12-07T02:28:00+00:00,,,stated,Lightdash's status page reports Lightdash Cloud unavailable in the US and EU,c008,
 t004,2026-12-07T09:59:00+00:00,,,stated,Lightdash says some customer files stored by Lightdash Cloud were accessed and that it took the service offline as a precaution,c002,
 t005,2026-12-07T13:16:00+00:00,,,stated,Lightdash says the attacker used two different attacks and read some customers' cached query results,c003,
 t006,2026-12-07T21:15:00+00:00,,,stated,Lightdash says it has verified all production instances and expects them back by 11 p.m. UTC,c008,
 t007,2026-12-08T00:06:56+00:00,,,stated,"Lightdash says Lightdash Cloud instances in the EU and US are back online, with some features limited, and promises a full incident report on Dec 8",c013,
+t010,2026-12-08T17:00:00+00:00,,,stated,"Lightdash's incident report, last updated at this time, names three attack routes and says files of 47 organisations were downloaded",c018,The report is dated Dec 8; its first publication time is not shown.
+t011,2026-12-08T17:59:17+00:00,,,stated,Lightdash publishes two security advisories on GitHub for the flaws the attacker used,c023,
+t012,2026-12-09T16:02:00+00:00,,,stated,Lightdash says scheduled deliveries and image and PDF exports are fully operational,c022,
