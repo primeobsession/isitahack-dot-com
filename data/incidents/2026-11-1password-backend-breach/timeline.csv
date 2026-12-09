@@ -1,3 +1,7 @@
 event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
 t001,2026-11-19,,,stated,1Password begins investigating signs that an attacker had gained access to an employee's corporate GitHub account,c001,Date from 1Password's post.
 t002,2026-11-25,,,stated,1Password discloses that an attacker reached some backend systems and copied customer account information,c005,
+t003,2026-11-26,,,stated,1Password says it will publish a root cause analysis in the coming weeks,c013,Added to the incident post on Nov 26.
+t004,2026-12-01,,,stated,1Password says it has finished notifying all affected customers,c020,
+t005,2026-12-02,,,stated,"A proposed class action against AgileBits Inc., doing business as 1Password, is filed in federal court in Austin, Texas",c025,Allegations only; no ruling.
+t006,2026-12-03T01:16:00+00:00,,"1:16 a.m. UTC (Dec 2 evening, US ET)",stated,1Password says on its community forum it has no further details yet on how the GitHub credentials were obtained or how the change reached production,c021,Forum timestamps are in UTC.
