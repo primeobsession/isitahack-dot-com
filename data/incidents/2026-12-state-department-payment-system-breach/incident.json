@@ -36,7 +36,7 @@
   },
   "status": "monitoring",
   "incident_date": "2026-11-23",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the US Department of State, NBC News, Fox News, Reuters, Just the News, WHBL, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the US Department of State, NBC News, Fox News, Reuters, Just the News, WHBL, Federal News Network, Nextgov/FCW, The Record, Computer Weekly, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
@@ -49,7 +49,11 @@
       "claim_id": "c001"
     },
     {
-      "text": "The system was still down on Dec 7, 2026, two weeks after the breach.",
+      "text": "A State Department spokesperson says 'potentially inappropriate activity' was found on an unclassified system.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "The system was still down on Dec 8, 2026, according to Nextgov/FCW, The Record and Computer Weekly.",
       "claim_id": "c006"
     },
     {
@@ -59,7 +63,7 @@
   ],
   "not_known": [
     {
-      "text": "Which system was breached: NBC News names SHIFTS, while Fox News reports the department said it was not SHIFTS.",
+      "text": "Which system was breached: NBC News, Federal News Network and Nextgov/FCW name SHIFTS, while Fox News reports the department said it was not SHIFTS.",
       "question_id": "q002"
     },
     {
@@ -83,7 +87,7 @@
     },
     {
       "value": "Down",
-      "label": "The payment system on Dec 7, 2026",
+      "label": "The payment system on Dec 8, 2026",
       "detail": "The department says a workaround keeps payments moving",
       "claim_id": "c006"
     }
