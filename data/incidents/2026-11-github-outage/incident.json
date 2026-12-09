@@ -27,7 +27,7 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "GitHub is used daily by a very large number of developers and companies, and the outage touched most of its main features, including Git itself, pull requests and Actions. It lasted under an hour, and GitHub has not said how many users or requests were affected.",
-  "who_is_affected": "Anyone using GitHub from about 10:55 to 11:52 AM ET on Wednesday, Nov 25: Git, pull requests, Actions, Issues, Packages, Pages, webhooks and the API may have failed or been slow. GitHub says it works normally again; nothing needs to be done.",
+  "who_is_affected": "Anyone using GitHub from about 10:43 to 11:36 AM ET on Wednesday, Nov 25, GitHub says: Git over SSH, pull requests, Actions, Issues, Packages, Pages, webhooks and the API may have failed or been slow. GitHub says it works normally again; nothing needs to be done.",
   "known": [
     {
       "text": "GitHub opened a status incident at 10:55 AM ET on Nov 25 for degraded experiences across its products.",
@@ -38,11 +38,11 @@
       "claim_id": "c002"
     },
     {
-      "text": "GitHub said the failures came from high database load, and that spreading the load differently brought recovery.",
-      "claim_id": "c003"
+      "text": "GitHub says a brief database write stall overwhelmed a database connection proxy, and switching to another database primary brought recovery.",
+      "claim_id": "c012"
     },
     {
-      "text": "GitHub marked the incident resolved at 11:52 AM ET, under an hour after it began, and promised a detailed root cause analysis.",
+      "text": "GitHub marked the incident resolved at 11:52 AM ET, under an hour after it opened, and posted its root cause analysis by Dec 8.",
       "claim_id": "c004"
     },
     {
@@ -52,16 +52,16 @@
   ],
   "not_known": [
     {
-      "text": "What drove the database load up. GitHub had not said by Dec 7."
+      "text": "What caused the brief database write stall. GitHub's analysis does not say."
     },
     {
-      "text": "Whether either problem was an attack. No one has claimed one and GitHub has not addressed it."
+      "text": "Whether either problem was an attack. No one has claimed one; GitHub blames its database and nobody outside it has said."
     },
     {
       "text": "Who or what sent the automated traffic behind the evening Git LFS slowdown."
     },
     {
-      "text": "How many users or requests were affected by the morning outage."
+      "text": "How many users were affected by the morning outage. GitHub gives only shares of failed requests."
     }
   ],
   "figures": [
@@ -80,8 +80,14 @@
     {
       "value": "11:52 AM",
       "label": "Marked resolved (ET)",
-      "detail": "Under an hour after it began",
+      "detail": "Under an hour after it opened",
       "claim_id": "c004"
+    },
+    {
+      "value": "17.3%",
+      "label": "Peak share of web requests failing",
+      "detail": "Per GitHub's root cause analysis",
+      "claim_id": "c013"
     }
   ],
   "sections": [
