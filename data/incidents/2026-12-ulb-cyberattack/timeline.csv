@@ -2,3 +2,4 @@ event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,note
 t002,2026-12-07T10:00:00+01:00,,Shortly before 10 a.m.,approximate,ULB's IT department tells users that a cyberattack is under way; systems hosted on the university's own servers are shut down,c001,Brussels time
 t003,2026-12-07T11:00:00+01:00,,About 11 a.m.,approximate,"Most ULB IT services, including Wi-Fi and library access, are unavailable; email, Teams and the Université virtuelle still work",c002,Brussels time
 t004,2026-12-07,,,stated,"ULB's IT status page says it has closed all access to its network as a precaution, leaving no internet on campus and VPN cut",c007,The alert gives a date but no time.
+t005,2026-12-08,,,stated,"ULB's IT status page says it has progressed in diagnosing the attack, is working with Belgium's cybersecurity centre, and has not yet restored network access",c010,The page dates the update Dec 8 and gives no time.
