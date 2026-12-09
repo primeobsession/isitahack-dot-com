@@ -39,14 +39,14 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "Potential only. Two ransomware groups claim to have data from Nvidia, a major chipmaker whose chips run in many AI data centres. No harm is established: no outlet has verified either claim, and Nvidia says only that an unnamed partner may have been affected.",
-  "who_is_affected": "No one is known to be affected. Nvidia has not said that any customer, employee or product data was exposed, and nothing suggests Nvidia graphics cards, drivers or services need any action from users.",
+  "who_is_affected": "No one is known to be affected. Nvidia says it has no indication that a ransomware group has customer or employee data, and nothing suggests Nvidia graphics cards, drivers or services need any action from users.",
   "known": [
     {
       "text": "The Gentlemen ransomware group listed Nvidia on its leak site on Nov 18, 2026, with a countdown ending Nov 28. This shows the claim exists, not that data was taken.",
       "claim_id": "c001"
     },
     {
-      "text": "When it was posted on Nov 18, 2026, the listing showed no stolen files and did not say what information the group claims to have.",
+      "text": "Outlets that read the listing on Nov 18-19, 2026 reported it showed no stolen files and did not say what information the group claims to have.",
       "claim_id": "c002"
     },
     {
@@ -60,7 +60,7 @@
       "question_id": "q001"
     },
     {
-      "text": "Which partner Nvidia means.",
+      "text": "Which supplier Nvidia means, and what share of the posted material is not from it.",
       "question_id": "q004"
     },
     {
