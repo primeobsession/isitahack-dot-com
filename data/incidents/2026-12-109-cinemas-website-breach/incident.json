@@ -17,7 +17,7 @@
   "answer_group": "hack-stated",
   "service": {
     "state": "down",
-    "claim_id": "c015"
+    "claim_id": "c016"
   },
   "status": "monitoring",
   "incident_date": "2026-12-01",
@@ -26,8 +26,8 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "About 1.7 million Cinema Point card members' details very likely leaked, by the company's count, besides up to 91,364 campaign entrants'. All 19 of 109 Cinemas' cinemas across Japan are closed on Dec 7 to 9, 2026.",
-  "who_is_affected": "109 Cinemas Cinema Point card members, whose details and passwords the company says very likely leaked, and people who entered some of its web campaigns from 2014 to 2024. Cinemas close Dec 7 to 9, 2026 except one Dec 7 screening. Beware emails claiming to be 109 Cinemas.",
+  "size_basis": "About 1.7 million Cinema Point card members' details very likely leaked, by the company's count, besides up to 91,364 campaign entrants'. All 19 of 109 Cinemas' cinemas across Japan were closed from Dec 7 to 9, 2026.",
+  "who_is_affected": "109 Cinemas Cinema Point card members, whose details and passwords the company says very likely leaked, and people who entered some of its web campaigns from 2014 to 2024. Cinemas are due to reopen Dec 11, 2026; online tickets are still off. Beware emails claiming to be 109 Cinemas.",
   "known": [
     {
       "text": "Tokyu Recreation says a third party got into and compromised the film information pages of the 109 Cinemas website early on Dec 1, 2026.",
@@ -50,8 +50,8 @@
       "claim_id": "c010"
     },
     {
-      "text": "All 109 Cinemas cinemas close on Dec 8 and 9, 2026, after closing on Dec 7 except one screening; sales for screenings from Dec 10 are on hold.",
-      "claim_id": "c015"
+      "text": "109 Cinemas says all its cinemas will reopen on Dec 11, 2026, after closing on Dec 8 and 9; online ticket sales are still stopped, with no restart date.",
+      "claim_id": "c016"
     }
   ],
   "not_known": [
@@ -64,7 +64,7 @@
       "question_id": "q005"
     },
     {
-      "text": "When the cinemas reopen and ticket sales restart; the company says plans from Dec 10 will be announced once decided.",
+      "text": "When online ticket sales restart; the company says it will restart them step by step once its sales system is back.",
       "question_id": "q002"
     }
   ],
