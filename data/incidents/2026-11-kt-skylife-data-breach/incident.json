@@ -30,12 +30,12 @@
       "height": 800
     }
   ],
-  "status": "monitoring",
+  "status": "closed",
   "incident_date": "2026-11-27",
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by KT SkyLife, KT Corporation, the Personal Information Protection Commission, Seoul Economic Daily, Etoday, Asia Economy, or anyone else named.",
   "main_question_id": "q001",
-  "verdict": null,
-  "verdict_approved_at": null,
+  "verdict": "Confirmed hack",
+  "verdict_approved_at": "2026-12-09T15:38:00-05:00",
   "size": "Large",
   "size_basis": "A national satellite and pay-TV provider. The company says about 70,000 customer numbers and phone numbers were leaked, with partly masked names and addresses for about 50 customers.",
   "who_is_affected": "KT SkyLife customers whose customer number and mobile phone number were in the leak; for about 50 of them, a partly masked name and address too. Customers can check on KT SkyLife's website whether they are affected, and should be wary of calls and texts asking for details or money.",
