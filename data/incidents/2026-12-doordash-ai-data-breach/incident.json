@@ -16,7 +16,7 @@
   "answer_group": "hack-stated",
   "status": "monitoring",
   "incident_date": "2026-10-22",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by DoorDash, CBC News, Global News, Reuters, CP24, Have I Been Pwned, TechCrunch, Hacker News, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by DoorDash, CBC News, Global News, Reuters, CP24, Have I Been Pwned, TechCrunch, BleepingComputer, Business Insider, Bloomberg Law, Hacker News, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
@@ -27,10 +27,6 @@
     {
       "text": "DoorDash says unauthorized actors used AI tools to gain access to information about its users, which it discovered in November 2026.",
       "claim_id": "c001"
-    },
-    {
-      "text": "DoorDash told customers the information was taken between Oct 22 and Nov 25, 2026.",
-      "claim_id": "c003"
     },
     {
       "text": "DoorDash says most of what was reached was contact details: names, email addresses, phone numbers and delivery addresses or drop-off locations.",
@@ -51,7 +47,10 @@
   ],
   "not_known": [
     {
-      "text": "How many people were affected, and in which countries. DoorDash has not confirmed Have I Been Pwned's count of about 274 million email addresses."
+      "text": "How many people were affected, and in which countries. DoorDash has not confirmed Have I Been Pwned's count of about 274 million email addresses and says it will not."
+    },
+    {
+      "text": "When the attackers first got in and when they were shut out. DoorDash's notices give no dates, and outlets read the dates in its email differently."
     },
     {
       "text": "How the attackers used AI tools, and which systems or weakness they reached."
@@ -69,8 +68,8 @@
   "figures": [
     {
       "value": "Oct 22–Nov 25",
-      "label": "When the data was taken (2026)",
-      "detail": "Per DoorDash's email to customers",
+      "label": "Dates in DoorDash's email (2026)",
+      "detail": "Outlets differ on whether data was taken or systems probed then",
       "claim_id": "c003"
     },
     {
@@ -137,6 +136,12 @@
       "type": "claims",
       "title": "What should users do?",
       "group": "advice"
+    },
+    {
+      "type": "claims",
+      "title": "Has anyone sued?",
+      "group": "legal",
+      "open": true
     },
     {
       "type": "claims",
