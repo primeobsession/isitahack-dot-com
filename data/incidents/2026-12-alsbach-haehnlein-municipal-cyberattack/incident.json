@@ -48,8 +48,16 @@
       "claim_id": "c001"
     },
     {
+      "text": "On Dec 7 it said it was a ransomware attack, with no concrete demand for money so far, and that it will not pay.",
+      "claim_id": "c010"
+    },
+    {
       "text": "It says nearly all of its regular administrative work is disrupted.",
       "claim_id": "c002"
+    },
+    {
+      "text": "It says a large part of its data is encrypted or deleted and its IT provider is trying to recover it.",
+      "claim_id": "c013"
     },
     {
       "text": "It says it is working with its IT provider, the data protection authorities and the police.",
@@ -58,15 +66,15 @@
   ],
   "not_known": [
     {
-      "text": "Whether any data, including residents' personal data, was taken.",
+      "text": "Whether any data, including residents' personal data, was taken: the municipality says it has no sign of it but cannot be sure.",
       "question_id": "q003"
     },
     {
-      "text": "Who carried out the attack, and whether a ransom was demanded.",
+      "text": "Who carried out the attack, and whether a ransom amount will be demanded.",
       "question_id": "q004"
     },
     {
-      "text": "When the administration will work normally again."
+      "text": "When the administration will work normally again, and how much deleted data can be recovered."
     }
   ],
   "figures": [
