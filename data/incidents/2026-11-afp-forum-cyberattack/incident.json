@@ -14,10 +14,6 @@
   "lead_image": "afp-place-de-la-bourse",
   "incident_type": "attack",
   "answer_group": "hack-stated",
-  "service": {
-    "state": "down",
-    "claim_id": "c003"
-  },
   "status": "monitoring",
   "incident_date": "2026-11-26",
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by Agence France-Presse, any news outlet, company, or anyone else named.",
@@ -33,7 +29,7 @@
       "claim_id": "c001"
     },
     {
-      "text": "AFP took AFP Forum offline when it found the intrusion, and the platform is still unavailable.",
+      "text": "AFP took AFP Forum offline when it found the intrusion, and said it would stay unavailable until further notice.",
       "claim_id": "c003"
     },
     {
@@ -51,7 +47,7 @@
       "question_id": "q004"
     },
     {
-      "text": "When AFP Forum will be back.",
+      "text": "Whether AFP Forum is back. AFP told clients, Le Monde says, it would stay off until at least Dec 7; the desk has not been able to see the platform since Nov 29.",
       "question_id": "q003"
     }
   ],
@@ -64,8 +60,8 @@
     },
     {
       "value": "Offline",
-      "label": "AFP Forum, since Nov 26",
-      "detail": "Still showing a maintenance notice",
+      "label": "AFP Forum, from Nov 26",
+      "detail": "Last seen offline Nov 29; reopening not seen",
       "claim_id": "c003"
     }
   ],
