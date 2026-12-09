@@ -38,7 +38,7 @@
   "verdict_approved_at": null,
   "size": "Regional",
   "size_basis": "Bears, a housekeeping company with about 66,000 registered staff, says the personal data of 183,886 customers and staff was taken, including bank account and key-management details. It says no card details were leaked.",
-  "who_is_affected": "People who use or used Bears' housekeeping and cleaning services, and people who work or worked for it. Bears is emailing those affected. It warns of fake emails posing as the company; customers who left a key with Bears may want to ask it what the leaked key information covers.",
+  "who_is_affected": "People who use or used Bears' housekeeping and cleaning services, and people who work or worked for it, including users of city-funded home-help services. Bears is emailing those affected and warns of fake emails; customers who left a key may ask it what the key information covers.",
   "known": [
     {
       "text": "Bears says a third party got into its core system and took personal data on Dec 1, 2026.",
@@ -55,6 +55,10 @@
     {
       "text": "Bears reported the leak to Japan's privacy regulator and the police.",
       "claim_id": "c006"
+    },
+    {
+      "text": "Three Tokyo wards report 426, 37 and 14 home-help users or cases possibly affected.",
+      "claim_id": "c015"
     }
   ],
   "not_known": [
