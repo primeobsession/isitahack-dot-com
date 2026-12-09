@@ -30,6 +30,10 @@
       "claim_id": "c001"
     },
     {
+      "text": "Osaic says the intruder exploited a vulnerability in API endpoints that could be reached from the internet.",
+      "claim_id": "c005"
+    },
+    {
       "text": "The records include names, Social Security numbers, account numbers, phone numbers and email addresses.",
       "claim_id": "c003"
     },
@@ -44,8 +48,8 @@
   ],
   "not_known": [
     {
-      "text": "How the intruder got in, and who it was. Osaic has not said, and no group is known to have claimed it.",
-      "question_id": "q004"
+      "text": "Who the intruder was. Osaic calls it an unknown actor, and no group is known to have claimed it.",
+      "question_id": "q006"
     },
     {
       "text": "Whether the intrusion is fully over: that the systems were fixed rests on Osaic's word alone.",
