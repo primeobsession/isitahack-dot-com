@@ -37,45 +37,44 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Regional",
-  "size_basis": "Lightdash is a business tool used by many organisations, and it says some of its Cloud customers had files and query results read. How many customers, and how many people's data in them, is not known.",
-  "who_is_affected": "Businesses that use Lightdash Cloud, offline in the US and EU from Dec 7 until early on Dec 8, 2026. Lightdash is contacting those whose data was reached. Users must log in again and make new access tokens; Cloud customers should change the credentials stored in Lightdash.",
+  "size_basis": "Lightdash is a business tool used by many organisations, and it says export files from 47 customer organisations were downloaded. How many people's data those files held is not known.",
+  "who_is_affected": "Businesses that use Lightdash Cloud, offline in the US and EU from Dec 7 until early Dec 8, 2026. Lightdash says it has contacted the affected customers, among them 47 organisations whose files were downloaded. All users must log in again; self-hosted users should upgrade to 3.550.7 or later.",
   "known": [
     {
       "text": "Lightdash says it found unauthorised access to parts of Lightdash Cloud at 10 p.m. UTC on Dec 6, 2026.",
       "claim_id": "c001"
     },
     {
-      "text": "Lightdash says some customer files stored by Lightdash Cloud were accessed.",
-      "claim_id": "c002"
-    },
-    {
-      "text": "Lightdash says the attacker read some customers' cached query results.",
-      "claim_id": "c003"
-    },
-    {
-      "text": "Lightdash says a sophisticated attacker used two different attacks, both now fixed, to reach privileged actions in its infrastructure.",
+      "text": "Lightdash says the attacker used flaws in its BigQuery connection test and DuckDB query engine, both now fixed, and a third route it has not described.",
       "claim_id": "c004"
+    },
+    {
+      "text": "Lightdash says the attacker downloaded export files from 47 customer organisations in its EU storage.",
+      "claim_id": "c018"
+    },
+    {
+      "text": "Lightdash says the attacker also accessed some Lightdash users' names and emails.",
+      "claim_id": "c020"
     },
     {
       "text": "Lightdash tells all Cloud customers to change the credentials stored in Lightdash and check their logs from 09:00 UTC on Dec 6, 2026.",
       "claim_id": "c006"
     },
     {
-      "text": "Lightdash took Lightdash Cloud offline in the US and EU on Dec 7, 2026, and says it was back online early on Dec 8, with some features still limited.",
-      "claim_id": "c013"
+      "text": "On Dec 9 Lightdash said scheduled deliveries and image and PDF exports work again; its status page still shows degraded performance.",
+      "claim_id": "c022"
     }
   ],
   "not_known": [
     {
-      "text": "How the attacker got in, and who it was.",
-      "question_id": "q004"
+      "text": "Who the attacker was, and what the third route in was.",
+      "question_id": "q006"
     },
     {
-      "text": "How many customers had files or query results read, and what data those held.",
-      "question_id": "q005"
+      "text": "How many people's data was in the files of the 47 organisations, and who those organisations are."
     },
     {
-      "text": "What Lightdash's full incident report, promised for Dec 8, 2026, will say, and when its advisory for self-hosted users will be published."
+      "text": "Whether Lightdash's report, which it says it will keep updating, shows more access, and what its review of the internal instance finds."
     }
   ],
   "figures": [
@@ -86,21 +85,27 @@
       "claim_id": "c001"
     },
     {
-      "value": "2",
-      "label": "Attacks the attacker used",
-      "detail": "Both now fixed, Lightdash says; not described",
+      "value": "3",
+      "label": "Ways the attacker got in",
+      "detail": "Two flaws, and a third not yet described",
       "claim_id": "c004"
     },
     {
-      "value": "3.547.5",
+      "value": "3.550.7",
       "label": "Version self-hosted users should run",
       "detail": "Or later, Lightdash recommends",
-      "claim_id": "c009"
+      "claim_id": "c023"
+    },
+    {
+      "value": "47",
+      "label": "Organisations whose files were taken",
+      "detail": "Export files from EU storage, Lightdash says",
+      "claim_id": "c018"
     }
   ],
   "service": {
-    "state": "partly-back",
-    "claim_id": "c013"
+    "state": "back",
+    "claim_id": "c022"
   },
   "sections": [
     {
@@ -136,6 +141,12 @@
       "type": "claims",
       "title": "How did the attacker get in?",
       "group": "how",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has Lightdash done about it?",
+      "group": "response",
       "open": true
     },
     {
