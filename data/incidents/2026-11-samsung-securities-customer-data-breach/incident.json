@@ -19,16 +19,16 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Regional",
-  "size_basis": "Samsung Securities says 12,168 clients had data in the affected files, after raising its first count of 8,241 on Nov 27. The company says other customer systems were not affected; nobody outside it has checked that.",
-  "who_is_affected": "Clients who filed a VOC (customer feedback) submission with an attachment. The company says it will notify them one by one and others are not involved.",
+  "size_basis": "Samsung Securities says 13,895 people, employees included, after counts of 8,241 and 12,168. The rise came from re-checking the same stolen files, the company says; the company says other customer systems were not affected, and nobody outside it has checked.",
+  "who_is_affected": "Clients who filed a VOC (customer feedback) submission with an attachment, and some employees. The company says it will notify them one by one and others are not involved.",
   "known": [
     {
       "text": "Samsung Securities says an unauthorized outside party got into the customer-feedback system on its website on Nov 21 and took files customers had uploaded.",
       "claim_id": "c001"
     },
     {
-      "text": "It says data of 12,168 clients was leaked, a count it raised on Nov 27 from its first figure of 8,241.",
-      "claim_id": "c010"
+      "text": "It says 13,895 people's data leaked, employees included, up from 8,241 and 12,168 as it re-checked the same files.",
+      "claim_id": "c011"
     }
   ],
   "not_known": [
@@ -51,10 +51,10 @@
   ],
   "figures": [
     {
-      "value": "12,168",
-      "label": "Clients whose data was leaked",
-      "detail": "Company says, Nov 27 (first given as 8,241)",
-      "claim_id": "c010"
+      "value": "13,895",
+      "label": "People whose data leaked",
+      "detail": "Company says, Dec 4 (first 8,241; Nov 27 12,168)",
+      "claim_id": "c011"
     },
     {
       "value": "Nov 21",
