@@ -38,7 +38,7 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "Yazio is a widely used calorie-counting app; the company says it has millions of users. It has not said how many of them were affected, so the number of people whose data was reached is not known.",
-  "who_is_affected": "People who use the Yazio app. Yazio says it is emailing affected users, that passwords need not be changed, and that users should be wary of messages claiming to come from Yazio. Users who had linked Polar can reconnect it in the app.",
+  "who_is_affected": "People who use the Yazio app; Thuringia's regulator told Business Insider about 26.5 million are affected. Yazio says it is emailing affected users, that passwords need not be changed, and that users should be wary of messages claiming to come from Yazio. Polar users can reconnect it in the app.",
   "known": [
     {
       "text": "Yazio says an unauthorised person used compromised technical credentials to reach some user data in one of its internal systems in mid-November 2026.",
@@ -55,15 +55,15 @@
   ],
   "not_known": [
     {
-      "text": "How many users are affected.",
+      "text": "How many users are affected by Yazio's own count. A regulator told Business Insider about 26.5 million; Yazio has not published a number.",
       "question_id": "q004"
     },
     {
-      "text": "How the credentials were compromised, and who used them.",
+      "text": "How the credentials were compromised, and who used them. Attackers reportedly demanded 25,000 euros; Yazio says it did not engage; nobody has named them.",
       "question_id": "q005"
     },
     {
-      "text": "Whether the data has been published or misused; Yazio says it has no indication of that.",
+      "text": "Whether the data was copied, published or misused. Yazio says it has no indication of that; the regulator does not know whether any was downloaded.",
       "question_id": "q006"
     }
   ],
@@ -79,6 +79,12 @@
       "label": "Yazio's email to users",
       "detail": "2026",
       "claim_id": "c005"
+    },
+    {
+      "value": "26.5M",
+      "label": "Users affected, per regulator",
+      "detail": "Told Business Insider on Dec 9, 2026; Yazio says about 23%",
+      "claim_id": "c007"
     }
   ],
   "sections": [
