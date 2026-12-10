@@ -32,12 +32,12 @@
   "answer_group": "hack-stated",
   "status": "monitoring",
   "incident_date": "2026-12-04",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by SIGMA, Scala Communications, Curves Holdings, Japan's Personal Information Protection Commission, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by SIGMA, Scala Communications, Sompo Japan, Curves Holdings, Japan's Personal Information Protection Commission, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Local",
-  "size_basis": "SIGMA says data on 79,798 of its customers in Japan may have leaked. Scala says form data from eight companies using i-entry was taken, and Curves Holdings says up to 328,453 inquirers may be affected. Scala has not named the other companies or given counts.",
+  "size_basis": "SIGMA says data on 79,798 of its customers in Japan may have leaked. Scala says form data from eight companies using i-entry was taken. Sompo Japan and Curves Holdings (up to 328,453 inquirers) say their people may be affected too. Scala has not named the eight.",
   "who_is_affected": "People in Japan who registered SIGMA products online, used its professional members' page or applied for its trial offers: 79,798 people, SIGMA says. Anyone who reused the password elsewhere should change it there, and not open links in messages claiming to be from SIGMA.",
   "known": [
     {
@@ -71,7 +71,7 @@
       "question_id": "q004"
     },
     {
-      "text": "Which of the eight companies using i-entry are affected beyond SIGMA and Curves Holdings, and how many people in total. Scala has not named them or given counts.",
+      "text": "Which of the eight companies using i-entry are affected beyond SIGMA, Sompo Japan and Curves Holdings, and how many people in total. Scala has not named them or given counts.",
       "question_id": "q003"
     },
     {
