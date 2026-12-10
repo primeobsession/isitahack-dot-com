@@ -26,6 +26,18 @@
   "who_is_affected": "People who took part in University of Rochester medical research studies, if the group's claim is true. The university says patient care was not affected. It has not said whether anyone needs to do anything.",
   "known": [
     {
+      "text": "The University of Rochester says it found suspicious activity on a server running research software, secured it and contacted law enforcement.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "It says a threat actor has contacted individuals and research partners directly.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "It says its investigation has not yet found whether sensitive information was involved, and it has no timeline.",
+      "claim_id": "c011"
+    },
+    {
       "text": "The university's REDCap research server was taken offline on the evening of Nov 23, 2026 after an issue was found, to be rebuilt and patched.",
       "claim_id": "c005"
     }
