@@ -19,7 +19,7 @@
     "the Bitbucket outage",
     "the Atlassian login outage"
   ],
-  "status": "resolved",
+  "status": "monitoring",
   "incident_date": "2026-11-23",
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by Atlassian, any government agency, news outlet, company, or anyone else named.",
   "main_question_id": "q001",
@@ -42,26 +42,24 @@
       "claim_id": "c011"
     },
     {
-      "text": "Atlassian says it identified the cause at 11:08 AM ET and applied a mitigation at 11:33 AM ET, with signs of recovery. It has not said what the cause is.",
+      "text": "Atlassian says it identified the cause at 11:08 AM ET and applied a mitigation at 11:33 AM ET, with signs of recovery.",
       "claim_id": "c010"
     },
     {
       "text": "Atlassian marked the incident resolved at 3:44 PM ET on Nov 23, about five and a half hours after it began, and says the service is operating normally.",
       "claim_id": "c012"
+    },
+    {
+      "text": "Atlassian's Dec 3 postmortem says a change to a core identity service plus heavier request load overloaded a dependency; it added capacity and rolled the change back.",
+      "claim_id": "c007"
     }
   ],
   "not_known": [
     {
-      "text": "What caused the outage. Atlassian has not said."
-    },
-    {
-      "text": "Whether it was an attack. No one has claimed one and Atlassian has not addressed it."
+      "text": "Whether an attack played any part. The postmortem names an internal change; no one has claimed an attack."
     },
     {
       "text": "How many customers were affected."
-    },
-    {
-      "text": "Whether Atlassian will publish a post-incident report. None had been posted when the story was last checked, on Nov 26."
     }
   ],
   "figures": [
