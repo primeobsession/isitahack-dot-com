@@ -48,10 +48,6 @@
     {
       "text": "As of Dec 8, 2026 (12:23 AM UTC), Mailchimp, Trello and new Shopify connections were still down pending the partners' reviews; Connector Builder, Salesforce, HubSpot, Intercom and Gong are back.",
       "claim_id": "c008"
-    },
-    {
-      "text": "Salesforce disabled the Airbyte connected app on Nov 20 and says this was not a Salesforce platform problem.",
-      "claim_id": "c010"
     }
   ],
   "not_known": [
@@ -90,12 +86,6 @@
       "label": "Security incident announced (ET)",
       "detail": "Nov 17, on its status page; the words were later removed",
       "claim_id": "c001"
-    },
-    {
-      "value": "4:33 PM",
-      "label": "Salesforce advisory (ET)",
-      "detail": "Nov 20; disabled the Airbyte app",
-      "claim_id": "c010"
     }
   ],
   "sections": [
