@@ -17,17 +17,17 @@
   "answer_group": "hack-stated",
   "service": {
     "state": "partly-back",
-    "claim_id": "c020"
+    "claim_id": "c021"
   },
   "status": "monitoring",
   "incident_date": "2026-11-29",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by IONOS, United Internet, STARFACE, ITZBund, heise online, wirtschaft tv, BornCity, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by IONOS, United Internet, Strato, InterNetX, SchlundTech, STARFACE, ITZBund, heise online, wirtschaft tv, BornCity, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "IONOS is one of Europe's largest web hosts, and the disruption hit its cloud products in five countries. How many customers were affected, and whose data, is not established; the reach through its customers is not known.",
-  "who_is_affected": "Businesses that run cloud servers, VPS, Kubernetes or VPN connections on IONOS's cloud, and some bare-metal and VPS customers. IONOS says it found access to some customers' own systems and told them directly. Ordinary IONOS websites and email are not shown as down.",
+  "who_is_affected": "Businesses that run cloud servers, VPS, Kubernetes or VPN connections on IONOS's cloud, and some bare-metal and VPS customers. IONOS says it found access to some customers' own systems and told them. heise reports other United Internet brands were hit too.",
   "known": [
     {
       "text": "IONOS says attackers got unauthorized access to access and configuration data in parts of its platform, and to some customers' own systems.",
@@ -38,15 +38,15 @@
       "claim_id": "c019"
     },
     {
-      "text": "IONOS Cloud's VPN gateways have been down since Nov 29, 2026; on Dec 6 IONOS said their recovery was delayed, and they were still down on Dec 7.",
-      "claim_id": "c020"
+      "text": "IONOS says most of its cloud VPN gateways were restored overnight to Dec 8, 2026, after being down since Nov 29; customers must rotate keys before tunnels reconnect.",
+      "claim_id": "c021"
     },
     {
       "text": "Its cloud servers, VPS and Cloud Panel were disrupted from Nov 30, 2026 until Dec 4, when IONOS marked the disruption resolved.",
       "claim_id": "c005"
     },
     {
-      "text": "Its managed Kubernetes was unavailable or degraded from Nov 30, 2026; by Dec 6 existing clusters could be managed again, but new clusters still cannot be created.",
+      "text": "Its managed Kubernetes was unavailable or degraded from Nov 30, 2026; on Dec 9 IONOS said creating new clusters is possible again, but the service still shows as degraded.",
       "claim_id": "c004"
     },
     {
@@ -68,7 +68,7 @@
       "question_id": "q003"
     },
     {
-      "text": "When the VPN gateways will be back. IONOS missed its estimate of 22:00 UTC on Dec 6, 2026 and has given no new time."
+      "text": "When every service, including network provisioning and Kubernetes, is fully back."
     }
   ],
   "figures": [

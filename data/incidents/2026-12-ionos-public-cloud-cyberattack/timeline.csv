@@ -1,5 +1,6 @@
 event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
 t001,2026-10-24,,,stated,"Administrative credentials to IONOS's cloud infrastructure are downloaded, according to industry sources cited by wirtschaft tv",c010,Not confirmed by IONOS.
+t019,2026-10-26,,Last week of October,approximate,"First successful attacks on IONOS, according to heise's sources and incident-ticket excerpts",c022,
 t002,2026-11-26T11:47:00+01:00,,,stated,"Unauthorized access to IONOS infrastructure takes place, according to a STARFACE customer letter citing IONOS",c011,
 t003,2026-11-29T09:28:00+00:00,,,stated,IONOS Cloud reports a disruption of its VPN Gateway service,c003,
 t004,2026-11-30T06:43:00+00:00,,,stated,IONOS Cloud reports its managed Kubernetes control plane is unavailable,c004,
@@ -17,3 +18,6 @@ t015,2026-12-03T22:35:00+00:00,,,stated,IONOS marks its provisioning maintenance
 t016,2026-12-03,,,stated,IONOS publishes a statement in its newsroom: access to access and configuration data in parts of its platform and to some customers' systems; criminal complaint filed,c016,
 t017,2026-12-04T14:45:51+00:00,,,stated,"IONOS says its VPN gateways are still unavailable while it validates them step by step, with no restoration time",c020,
 t018,2026-12-04T18:34:19+00:00,,,stated,"IONOS marks the disruption of cloud servers, VPS and the Cloud Panel resolved; VPN gateways are still down",c005,
+t020,2026-12-08,,,stated,"heise reports on the wider reach of the attack, including other United Internet companies; SchlundTech tells customers of its own incident that evening",c024,
+t021,2026-12-08T09:02:00+00:00,,,stated,IONOS Cloud says most VPN gateways were recovered overnight,c021,
+t022,2026-12-09T14:12:00+00:00,,,stated,IONOS Cloud says customers can create new managed Kubernetes clusters again,c004,
