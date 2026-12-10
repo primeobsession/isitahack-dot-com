@@ -53,7 +53,7 @@
       "claim_id": "c002"
     },
     {
-      "text": "Pipedream took its whole service offline on Dec 4, 2026, and it was still down on Dec 8.",
+      "text": "Pipedream took its whole service offline on Dec 4, 2026, and its status page still showed it down on Dec 10.",
       "claim_id": "c003"
     },
     {
@@ -61,8 +61,8 @@
       "claim_id": "c007"
     },
     {
-      "text": "Pipedream says it met additional complexity on Dec 8, 2026, and will say by noon Pacific time that day whether its timeline holds.",
-      "claim_id": "c031"
+      "text": "Pipedream now estimates Connect will be back by 5 p.m. Pacific time on Dec 11, 2026 and has given no date for Workflows.",
+      "claim_id": "c033"
     }
   ],
   "not_known": [
@@ -77,7 +77,7 @@
       "text": "What code the attacker copied, and whether anything besides API keys and that code, such as stored data or sign-in tokens, was reached."
     },
     {
-      "text": "Whether Pipedream will bring its service back by its own estimate of Dec 8, 2026 for Connect and a day later for Workflows.",
+      "text": "Whether Pipedream will bring Connect back by its latest estimate of Dec 11, 2026, and when Workflows will return.",
       "question_id": "q007"
     }
   ],
@@ -101,10 +101,10 @@
       "claim_id": "c010"
     },
     {
-      "value": "Noon PT, Dec 8",
-      "label": "Promised update on timing",
-      "detail": "Earlier estimate: Connect back by 5 p.m. Pacific on Dec 8, 2026",
-      "claim_id": "c031"
+      "value": "Dec 11",
+      "label": "Connect due back, Pipedream says",
+      "detail": "5 p.m. Pacific; no Workflows date; 2026",
+      "claim_id": "c033"
     }
   ],
   "service": {
