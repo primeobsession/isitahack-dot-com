@@ -18,7 +18,7 @@
   "answer_group": "hack-stated",
   "service": {
     "state": "partly-back",
-    "claim_id": "c039"
+    "claim_id": "c046"
   },
   "status": "monitoring",
   "incident_date": "2026-11-27",
@@ -39,7 +39,7 @@
       "claim_id": "c026"
     },
     {
-      "text": "DWP online services went offline on Nov 27. DWP says Universal Credit was back on Dec 2, and State Pension, Child Maintenance and Pension Credit applications on Dec 4.",
+      "text": "DWP online services went offline on Nov 27. DWP says Universal Credit was back on Dec 2, State Pension, Child Maintenance and Pension Credit on Dec 4, and PIP, Access to Work and others on Dec 8.",
       "claim_id": "c039"
     },
     {
@@ -73,8 +73,8 @@
     {
       "value": "Partly back",
       "label": "DWP online services, down from Nov 27",
-      "detail": "Universal Credit back Dec 2; State Pension, Child Maintenance Dec 4",
-      "claim_id": "c039"
+      "detail": "Universal Credit Dec 2; State Pension etc. Dec 4; PIP etc. Dec 8",
+      "claim_id": "c046"
     },
     {
       "value": "Not affected",
