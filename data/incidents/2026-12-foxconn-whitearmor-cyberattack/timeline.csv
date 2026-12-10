@@ -1,3 +1,4 @@
 event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
 t001,2026-11-29,,,stated,"A group calling itself WhiteArmor lists Foxconn on its own site, claiming 30,120 files totalling 12 GB",c003,BreachNews and CyberQ give the first listing as 12 GB; the claim later rose to 55 GB.
 t002,2026-12-02,,,stated,"Foxconn announces that some of its group's information systems were attacked and that it has secured the servers and patched the flaws",c001,
+t003,2026-12-02,,,stated,Foxconn tells BleepingComputer it is aware of data related to the group appearing on the dark web,c008,"Per BleepingComputer, Dec 2; BreachNews says Foxconn repeated it on Dec 7."
