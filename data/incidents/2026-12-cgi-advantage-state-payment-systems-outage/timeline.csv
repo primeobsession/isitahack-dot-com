@@ -1,0 +1,6 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-12-07,,Monday afternoon,approximate,"Wyoming's state payroll system goes down, AP later reports, citing the governor's spokesperson",c015,Whether this is the same problem is not established.
+t002,2026-12-08,,,stated,CGI detects suspicious activity on a server supporting CGI Advantage in its Phoenix data centre,c001,
+t003,2026-12-08,,After the activity was found,approximate,CGI takes every CGI Advantage environment it hosts offline as a precaution,c004,CGI has not said exactly when.
+t004,2026-12-09,,,approximate,Illinois announces that its statewide accounting system is offline; Arizona says it will rerun its Nov 26 payroll,c005,"Illinois' release is not dated on its page; FOX 32 reports it was announced on Wednesday, Dec 9."
+t005,2026-12-10,,,stated,Iowa says its state payment system is offline and expects it back that day,c006,

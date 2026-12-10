@@ -1,0 +1,152 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-cgi-advantage-state-payment-systems-outage",
+  "title": "CGI Advantage security incident and state payroll and payment outages, Dec 2026",
+  "also_called": [
+    "the CGI outage",
+    "the Illinois SAMS outage",
+    "the state payroll outage"
+  ],
+  "subject": {
+    "name": "CGI Advantage",
+    "kind": "government",
+    "about": "CGI Advantage is finance and administration software for governments, made by CGI, a Canadian IT and business consulting company founded in 1976. US states use it, often hosted in CGI's own data centres, to run their accounts, payroll, budgets and payments.",
+    "about_url": "https://www.cgi.com/us/en-us/cgi-advantage"
+  },
+  "lead_image": "illinois-comptroller-notice",
+  "images": [
+    {
+      "id": "illinois-comptroller-notice",
+      "title": "Illinois Comptroller's notice that SAMS is offline, Dec 2026",
+      "file": "images/il-notice.jpg",
+      "alt": "The Illinois Comptroller's website page headed 'Statewide Accounting Management System temporarily offline as third-party vendor investigates security concern', with its first paragraphs saying CGI took the system offline after suspicious activity on its servers.",
+      "caption": "Screenshot of the Illinois Comptroller's notice, Dec 9, 2026.",
+      "credit": "Illinois Office of Comptroller, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "bd5e8570b09a24abe01ee9ea205c12bcb45e3f3b2edf01f3cc89d346b2487d19",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "incident_type": "outage",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c004"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-08",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by CGI, the State of Illinois, the State of Iowa, the State of Arizona, the State of Colorado, the State of Wyoming, the US Department of Labor, FOX 32 Chicago, KCCI, AZFamily, FOX 10 Phoenix, The Associated Press, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "CGI took every CGI Advantage system it hosts offline, stopping state payment systems in at least Illinois, Iowa and Arizona, which pay state employees, retirees and suppliers; Arizona alone has about 39,000 state employees. How many governments in all are affected has not been said.",
+  "who_is_affected": "State employees, retirees and suppliers paid through state systems CGI hosts on CGI Advantage. Illinois and Iowa say paychecks and payments may be delayed; Arizona is rerunning its Nov 26 payroll, so some staff may be paid too much or too little and corrected later.",
+  "known": [
+    {
+      "text": "CGI says that on Dec 8, 2026 it found suspicious activity on one of its servers from someone trying to get into its CGI Advantage databases.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "CGI took every CGI Advantage system it hosts offline as a precaution, which is what stopped the states' systems.",
+      "claim_id": "c004"
+    },
+    {
+      "text": "Illinois says its statewide accounting system, which pays state employees, retirees and suppliers, is offline.",
+      "claim_id": "c005"
+    },
+    {
+      "text": "Iowa says its system for all state payments is offline and some payments, including payroll, could be delayed.",
+      "claim_id": "c006"
+    },
+    {
+      "text": "CGI says it believes it has found how the intruder got in, and is still investigating.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who was behind it. Nobody has named anyone, and no group has been reported as claiming it.",
+      "question_id": "q006"
+    },
+    {
+      "text": "Whether any data was taken: CGI says there is no evidence of it, and nobody outside CGI has said the same.",
+      "question_id": "q002"
+    },
+    {
+      "text": "When each state's system will be back, and when delayed paychecks and payments will go out.",
+      "question_id": "q004"
+    },
+    {
+      "text": "How many governments use the affected CGI systems, and whether Wyoming's payroll outage is part of this.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Whether this is connected to the attacks on state unemployment websites in the same week.",
+      "question_id": "q005"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 8, 2026",
+      "label": "Suspicious activity found",
+      "detail": "On a CGI server in its Phoenix data centre, by CGI's account",
+      "claim_id": "c001"
+    },
+    {
+      "value": "4 states",
+      "label": "Named as affected",
+      "detail": "Illinois, Iowa, Arizona and Colorado; Wyoming's payroll is also down",
+      "claim_id": "c014"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was it an attack? What CGI has said",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What went down, and is it back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who uses CGI Advantage, and were they affected?",
+      "group": "users",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was any data taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it linked to the attacks on unemployment websites?",
+      "group": "others",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What are CGI and CGI Advantage?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the CGI Advantage outage"
+    }
+  ]
+}
