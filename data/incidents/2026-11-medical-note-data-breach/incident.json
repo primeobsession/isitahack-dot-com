@@ -16,7 +16,7 @@
   "incident_type": "breach",
   "answer_group": "hack-stated",
   "service": {
-    "state": "down",
+    "state": "partly-back",
     "claim_id": "c010"
   },
   "status": "monitoring",
@@ -26,8 +26,8 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "A nationwide medical information service in Japan: about 577,000 member records, 12,428 hospital booking records and 5,858 private consultations leaked or may have leaked, and all its services are down. The counts overlap.",
-  "who_is_affected": "Medical Note members; patients who booked appointments through its systems, including at Atsugi City, Toyama Red Cross, Osaka Women's and Children's, Kuma and Teine Keijinkai hospitals; consultation users; and people who emailed it. Ignore messages in its name asking for passwords or payment.",
+  "size_basis": "A nationwide medical information service in Japan: about 577,000 member records, 12,477 hospital booking records and 5,858 private consultations leaked or may have leaked, and most of its services are down. The counts overlap.",
+  "who_is_affected": "Medical Note members; patients who booked appointments through its systems, including at five named hospitals; consultation users; doctors on its Expert service; and people who emailed it. Ignore messages in its name asking for passwords or payment.",
   "known": [
     {
       "text": "Medical Note says a third party got into the systems behind its services on Nov 25 and 26, 2026, and took information.",
@@ -38,15 +38,15 @@
       "claim_id": "c006"
     },
     {
-      "text": "It says names, contact details and booking details from 12,428 hospital appointments, and the content of 5,858 private medical consultations, leaked or may have leaked.",
+      "text": "It says names, contact details and booking details from 12,477 hospital appointments, and the content of 5,858 private medical consultations, leaked or may have leaked.",
       "claim_id": "c004"
     },
     {
-      "text": "The intruder changed the passwords of some member accounts, the company says.",
+      "text": "The intruder changed the passwords of some member accounts, the company says; it has locked those accounts.",
       "claim_id": "c009"
     },
     {
-      "text": "All of Medical Note's services have been suspended since midnight on Dec 1, Japan time, with no date to resume.",
+      "text": "Its services have been suspended since midnight on Dec 1, Japan time; on Dec 10 it reopened reading on its medical information site, and the rest stay suspended.",
       "claim_id": "c010"
     },
     {
@@ -84,9 +84,9 @@
       "claim_id": "c006"
     },
     {
-      "value": "12,428",
+      "value": "12,477",
       "label": "Hospital booking records",
-      "detail": "Names, contact details and booking details from Hospital Manager",
+      "detail": "Names, contact details, booking details; 49 added Dec 10",
       "claim_id": "c004"
     },
     {
