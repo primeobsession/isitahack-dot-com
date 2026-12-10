@@ -1,0 +1,6 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-12-09T16:45:00+11:00,,About 4:45pm AEDT,approximate,"NAB customers lose access to internet and app banking, NAB says",c002,
+t002,2026-12-09T17:44:35+11:00,,,stated,"ABC News reports that a DDoS attack caused the outage and that two other big-four banks fended off similar attacks",c006,Time the ABC article was first published.
+t003,2026-12-09,,Evening,approximate,"NAB says the disruption was caused by a DDoS attack, that services are restored and that no customer data was taken",c001,NAB's statement is dated Dec 9 without a time.
+t004,2026-12-10,,Morning,approximate,"NAB's technology executive tells reporters before the annual general meeting that it was a larger, more sophisticated attack than before",c005,
+t005,2026-12-10,,Afternoon,approximate,"Banks, super funds and insurers are called to a briefing with the Australian Signals Directorate, APRA and ASIC",c007,
