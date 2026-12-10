@@ -37,13 +37,13 @@
   },
   "status": "monitoring",
   "incident_date": "2026-12-08",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by CGI, the State of Illinois, the State of Iowa, the State of Arizona, the State of Colorado, the State of Wyoming, the US Department of Labor, FOX 32 Chicago, KCCI, AZFamily, FOX 10 Phoenix, The Associated Press, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by CGI, the State of Illinois, the State of Iowa, the State of Arizona, the State of Colorado, the State of Wyoming, the State of Utah, the State of Michigan, the State of Maine, the US Department of Labor, FOX 32 Chicago, KCCI, AZFamily, FOX 10 Phoenix, The Maine Wire, The Associated Press, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "CGI took every CGI Advantage system it hosts offline, stopping state payment systems in at least Illinois, Iowa and Arizona, which pay state employees, retirees and suppliers; Arizona alone has about 39,000 state employees. How many governments in all are affected has not been said.",
-  "who_is_affected": "State employees, retirees and suppliers paid through state systems CGI hosts on CGI Advantage. Illinois and Iowa say paychecks and payments may be delayed; Arizona is rerunning its Nov 26 payroll, so some staff may be paid too much or too little and corrected later.",
+  "size_basis": "CGI took every CGI Advantage system it hosts offline, stopping state payment systems for employees, retirees and suppliers in at least Illinois, Iowa, Colorado and Arizona, which alone has about 39,000 staff. Illinois says Utah, Wyoming and Michigan were hit too; Maine's payments are stopped.",
+  "who_is_affected": "State employees, retirees and suppliers paid through state systems CGI hosts, in Illinois, Iowa, Colorado, Arizona and Maine among others. Illinois says at worst under 7,500 state paychecks will be a business day late; Maine cannot pay outside parties; Arizona is rerunning its Nov 26 payroll.",
   "known": [
     {
       "text": "CGI says that on Dec 8, 2026 it found suspicious activity on one of its servers from someone trying to get into its CGI Advantage databases.",
@@ -54,8 +54,12 @@
       "claim_id": "c004"
     },
     {
-      "text": "Illinois says its statewide accounting system, which pays state employees, retirees and suppliers, is offline.",
+      "text": "Illinois says its statewide accounting system, which pays state employees, retirees and suppliers, went offline; on Dec 10, 2026 it said restoration was under way and expected to finish that night.",
       "claim_id": "c005"
+    },
+    {
+      "text": "Colorado's state finance system was taken offline by the vendor that manages it, to address a potential security issue, its own page says.",
+      "claim_id": "c020"
     },
     {
       "text": "Iowa says its system for all state payments is offline and some payments, including payroll, could be delayed.",
@@ -80,7 +84,7 @@
       "question_id": "q004"
     },
     {
-      "text": "How many governments use the affected CGI systems, and whether Wyoming's payroll outage is part of this.",
+      "text": "How many governments use the affected CGI systems; Utah, Wyoming and Michigan are named only by Illinois so far.",
       "question_id": "q003"
     },
     {
@@ -96,10 +100,10 @@
       "claim_id": "c001"
     },
     {
-      "value": "4 states",
+      "value": "8 states",
       "label": "Named as affected",
-      "detail": "Illinois, Iowa, Arizona and Colorado; Wyoming's payroll is also down",
-      "claim_id": "c014"
+      "detail": "Illinois, Iowa, Colorado, Arizona, Maine; Illinois adds Utah, Wyoming, Michigan",
+      "claim_id": "c019"
     }
   ],
   "sections": [
