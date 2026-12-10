@@ -415,6 +415,8 @@
 - [Amadeus system failure disrupting JAL, ANA and other airlines in Japan, Dec 9, 2026 (HTML)](https://isitahack.com/incidents/2026-12-amadeus-japan-airlines-check-in-outage.html): the same report as a web page.
 - [Changi Airport passenger data breach, Dec 2026](https://isitahack.com/incidents/2026-12-changi-airport-passenger-data-breach.md): the report as Markdown (still monitored). Built from its data folder.
 - [Changi Airport passenger data breach, Dec 2026 (HTML)](https://isitahack.com/incidents/2026-12-changi-airport-passenger-data-breach.html): the same report as a web page.
+- [Hargreaves Lansdown client data breach, Dec 2026](https://isitahack.com/incidents/2026-12-hargreaves-lansdown-client-data-breach.md): the report as Markdown (still monitored). Built from its data folder.
+- [Hargreaves Lansdown client data breach, Dec 2026 (HTML)](https://isitahack.com/incidents/2026-12-hargreaves-lansdown-client-data-breach.html): the same report as a web page.
 
 ## Data (typed incident format: UTF-8, RFC 4180 CSV with a header row; see Format below)
 - [data/incidents/2026-11-microsoft-365-outage/](https://isitahack.com/data/incidents/2026-11-microsoft-365-outage/): the folder the Microsoft 365 report is built from: incident.json, claims.csv, sources.csv, timeline.csv, questions.csv, update_log.csv and notes/.
@@ -810,6 +812,7 @@
 - [data/incidents/2026-12-cgi-advantage-state-payment-systems-outage/](https://isitahack.com/data/incidents/2026-12-cgi-advantage-state-payment-systems-outage/): the folder the CGI Advantage security incident and state payroll and payment outages, Dec 2026 report is built from.
 - [data/incidents/2026-12-amadeus-japan-airlines-check-in-outage/](https://isitahack.com/data/incidents/2026-12-amadeus-japan-airlines-check-in-outage/): the folder the Amadeus system failure disrupting JAL, ANA and other airlines in Japan, Dec 9, 2026 report is built from.
 - [data/incidents/2026-12-changi-airport-passenger-data-breach/](https://isitahack.com/data/incidents/2026-12-changi-airport-passenger-data-breach/): the folder the Changi Airport passenger data breach, Dec 2026 report is built from.
+- [data/incidents/2026-12-hargreaves-lansdown-client-data-breach/](https://isitahack.com/data/incidents/2026-12-hargreaves-lansdown-client-data-breach/): the folder the Hargreaves Lansdown client data breach, Dec 2026 report is built from.
 
 ## For search engines
 - [sitemap.xml](https://isitahack.com/sitemap.xml): every page, with each incident's last update.

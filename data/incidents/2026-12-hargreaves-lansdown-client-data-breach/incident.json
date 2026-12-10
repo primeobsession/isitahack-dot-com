@@ -1,0 +1,129 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-hargreaves-lansdown-client-data-breach",
+  "title": "Hargreaves Lansdown client data breach, Dec 2026",
+  "also_called": [
+    "the Hargreaves Lansdown cyber-attack",
+    "the HL data breach"
+  ],
+  "subject": {
+    "name": "Hargreaves Lansdown",
+    "kind": "finance",
+    "about": "Hargreaves Lansdown is a UK investment platform for private investors, headquartered in Bristol. It says over 2 million clients trust it with more than £172bn of their savings and investments.",
+    "about_url": "https://www.hl.co.uk/about-us"
+  },
+  "lead_image": "hl-service-update",
+  "images": [
+    {
+      "id": "hl-service-update",
+      "title": "Hargreaves Lansdown's service update on the security incident",
+      "file": "images/hl-service-update.jpg",
+      "alt": "The top of Hargreaves Lansdown's web page headed 'Service update', last updated at 4:00pm on 10 December 2026, beginning with the question 'What happened?' and the firm's statement that an unauthorised third party obtained some client data.",
+      "caption": "Screenshot of Hargreaves Lansdown's notice, Dec 10, 2026",
+      "credit": "Hargreaves Lansdown, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "273cd25f37ad69657d19e097a02596816f3362b21b1fae9ea1a519895f049901",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-09",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Hargreaves Lansdown, TransUnion, the Information Commissioner's Office, the Financial Conduct Authority, the BBC, The Register, The Telegraph, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Hargreaves Lansdown is one of the UK's biggest investment platforms, with over 2 million clients. It has not said how many of them had their data taken.",
+  "who_is_affected": "Hargreaves Lansdown clients whose data the firm says was obtained; it is emailing or writing to them and has not said how many there are. It says money and investments are safe and the website and app are working. Be wary of unexpected contact claiming to be from the firm.",
+  "known": [
+    {
+      "text": "Hargreaves Lansdown says an unauthorised third party obtained some client data, and that it has told the relevant authorities.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says the data includes names, dates of birth, National Insurance numbers, contact details and holdings balances.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "The Information Commissioner's Office has received a breach report and is assessing it.",
+      "claim_id": "c010"
+    },
+    {
+      "text": "The firm is contacting clients by email or letter and offering 12 months of free credit monitoring.",
+      "claim_id": "c008"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many clients had their data taken.",
+      "question_id": "q003"
+    },
+    {
+      "text": "How and when the intruders got in.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Whether anyone outside the firm has confirmed that money, bank details and passwords were not touched.",
+      "question_id": "q002"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Not disclosed",
+      "label": "Clients whose data was taken",
+      "detail": "The firm has over 2 million clients in all",
+      "claim_id": "c005"
+    },
+    {
+      "value": "12 months",
+      "label": "Free credit monitoring offered",
+      "detail": "TransUnion's TrueIdentity service",
+      "claim_id": "c008"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Hargreaves Lansdown hacked? What the firm has said",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was taken, and is my money safe?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What the firm is doing, and what clients should do",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What regulators have said",
+      "group": "official",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is Hargreaves Lansdown?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Hargreaves Lansdown breach"
+    }
+  ]
+}

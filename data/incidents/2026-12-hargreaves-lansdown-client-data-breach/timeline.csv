@@ -1,0 +1,5 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-12-09,,Dec 9 2026,stated,Hargreaves Lansdown tells clients an unauthorised third party obtained some client data,c001,"The BBC published the firm's statement at 4:43pm UK time; the exact time the emails went out is not stated in the sources."
+t002,2026-12-09T16:43:43+00:00,,,stated,The Information Commissioner's Office confirms to the BBC that it has received a breach report,c010,Time the BBC article was published.
+t003,2026-12-10T12:41:49+00:00,,,stated,"Clients tell the BBC the credit monitoring link is not working; TransUnion cites high demand",c009,Time the BBC article was published.
+t004,2026-12-10T16:00:00+00:00,,,stated,"Hargreaves Lansdown updates its service update page, which says it is contacting clients by email or letter",c008,
