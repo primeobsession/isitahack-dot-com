@@ -31,8 +31,8 @@
   "incident_type": "outage",
   "answer_group": "unclear",
   "service": {
-    "state": "down",
-    "claim_id": "c001"
+    "state": "partly-back",
+    "claim_id": "c016"
   },
   "status": "monitoring",
   "incident_date": "2026-12-05",
@@ -42,7 +42,7 @@
   "verdict_approved_at": null,
   "size": "Regional",
   "size_basis": "A German online business account used by self-employed people and small businesses is offline, so its customers cannot reach their accounts or make banking transactions through it. Kontist has not said how many customers it has or how many are affected.",
-  "who_is_affected": "Kontist customers, mostly self-employed people and small firms in Germany, cannot use the app or online banking. Kontist says card payments up to 500 euros a day, incoming transfers, transfer orders and direct debits still work, and asks customers to report any transaction they did not make.",
+  "who_is_affected": "Kontist customers, mostly self-employed people and small firms in Germany. Since Dec 10 they can send up to 5,000 euros a day and pay by card up to 500, but cannot add new devices or use several functions. Kontist asks customers to report any transaction they did not make.",
   "known": [
     {
       "text": "Kontist took its app and online banking offline on Dec 5, 2026, as a precaution after finding an incident affecting some of its systems.",
@@ -57,8 +57,8 @@
       "claim_id": "c015"
     },
     {
-      "text": "Kontist says customers can still pay by card up to 500 euros a day, receive transfers and send them by submitting a transfer order, and that direct debits still run.",
-      "claim_id": "c012"
+      "text": "Since Dec 10, 2026 Kontist lets customers send up to 5,000 euros a day by transfer; card payments stay limited to 500 euros and new devices cannot be added.",
+      "claim_id": "c016"
     },
     {
       "text": "Kontist warns customers about fake emails, texts and calls, and says it will never ask for a password, PIN, TAN or full card details.",
@@ -79,7 +79,7 @@
       "question_id": "q004"
     },
     {
-      "text": "When the app and online banking will work again."
+      "text": "When all functions return: Kontist gives no date for full restoration."
     },
     {
       "text": "How many customers are affected."
@@ -91,6 +91,12 @@
       "label": "Platform taken offline",
       "detail": "2026, from early on that Saturday, according to Finanz-Szene",
       "claim_id": "c004"
+    },
+    {
+      "value": "5,000 euros",
+      "label": "Daily transfer limit",
+      "detail": "Raised on Dec 10, 2026, per Kontist",
+      "claim_id": "c016"
     }
   ],
   "sections": [
