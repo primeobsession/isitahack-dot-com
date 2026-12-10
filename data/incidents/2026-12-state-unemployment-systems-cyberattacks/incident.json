@@ -1,0 +1,134 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-state-unemployment-systems-cyberattacks",
+  "title": "Attacks on US state unemployment systems and portal outages, Dec 2026",
+  "also_called": [
+    "the unemployment website outages",
+    "the state unemployment cyberattacks",
+    "the Maryland BEACON outage"
+  ],
+  "subject": {
+    "name": "Unemployment insurance",
+    "kind": "government",
+    "about": "Unemployment insurance in the US is a joint state-federal programme that pays cash benefits to eligible workers who lose their jobs. Each state runs its own programme and claims website, under rules set by federal law and overseen by the US Department of Labor.",
+    "about_url": "https://www.dol.gov/general/topic/unemployment-insurance"
+  },
+  "lead_image": "maryland-notice",
+  "images": [
+    {
+      "id": "maryland-notice",
+      "title": "Maryland Department of Labor's notice that BEACON is offline, Dec 2026",
+      "file": "images/maryland-notice.jpg",
+      "alt": "The Maryland Department of Labor's unemployment insurance page with a yellow warning box: the BEACON portal is temporarily unavailable and offline in response to a cybersecurity incident, followed by phone help and a note that new claims cannot be accepted.",
+      "caption": "Screenshot of the Maryland Department of Labor's notice, Dec 10, 2026. The phone numbers in the notice are left out.",
+      "credit": "Maryland Department of Labor, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "5b596cd31ce77ed715ff147b20fc7b2f62cf55bcd0e63761fd2dc7d0dfe8ec3c",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "incident_type": "outage",
+  "answer_group": "hack-reported",
+  "service": {
+    "state": "down",
+    "claim_id": "c007"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-04",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the US Department of Labor, the Maryland Department of Labor, the Texas Workforce Commission, Wisconsin's Department of Workforce Development, the Kansas Department of Labor, The Associated Press, ABC7, CBS News, KPRC 2, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "An official told AP that unemployment systems in at least 17 states were hit, and AP found portals down in nine states on Dec 9, 2026. How many claimants were affected is not known.",
+  "who_is_affected": "People claiming or applying for unemployment benefits, and employers, where portals are down, including Maryland, Texas and Wisconsin at our last check. They point people to phone lines, and Maryland cannot take new claims for now. Whether claimants' data or payments were affected is not known.",
+  "known": [
+    {
+      "text": "Maryland says its unemployment system, BEACON, is offline in response to a cybersecurity incident, to protect user data.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "On Dec 10, 2026, Maryland, Texas and Wisconsin's own pages said their unemployment portals were unavailable; Texas and Wisconsin call it maintenance.",
+      "claim_id": "c007"
+    },
+    {
+      "text": "Maryland says it cannot take new claims while BEACON is offline; Texas and Wisconsin point claimants to phone services.",
+      "claim_id": "c010"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who is behind the attacks and how they got in.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Whether claimants' personal or bank details were taken, or payments sent to the wrong people.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Exactly which states were attacked; the 17-state figure comes from an unnamed official, and no agency has published a list.",
+      "question_id": "q007"
+    },
+    {
+      "text": "When the portals will be back.",
+      "question_id": "q002"
+    }
+  ],
+  "figures": [
+    {
+      "value": "17+",
+      "label": "States hit, by one official's account",
+      "detail": "An unnamed official speaking to AP",
+      "claim_id": "c001"
+    },
+    {
+      "value": "9",
+      "label": "States with sites offline",
+      "detail": "AP's check, evening of Dec 9, 2026",
+      "claim_id": "c008"
+    },
+    {
+      "value": "Dec 4",
+      "label": "Attacks began",
+      "detail": "According to the official who spoke to AP",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Were they attacked? What officials have said",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Which sites are down, and are they back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What can claimants do?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How does unemployment insurance work?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the unemployment system outages"
+    }
+  ]
+}
