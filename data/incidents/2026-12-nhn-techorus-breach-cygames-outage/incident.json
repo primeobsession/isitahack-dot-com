@@ -28,7 +28,7 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "Five of Cygames's best-known games in Japan, including Uma Musume Pretty Derby and Granblue Fantasy, are offline. NHN Techorus now treats all customers of its MMDS email service as possibly affected; how many that is has not been said.",
-  "who_is_affected": "Players of five Cygames games in Japan, including Uma Musume and Granblue Fantasy, cannot play. Cygames says some game-usage data leaked. Customers of NHN Techorus's MMDS email service, and people on their lists, may have had personal data leaked.",
+  "who_is_affected": "Players of five Cygames games in Japan, including Uma Musume and Granblue Fantasy, cannot play. Cygames says some game-usage data leaked. Customers of NHN Techorus's MMDS email service, such as LivePocket and Disk Union, and the people they email may have had data leaked.",
   "known": [
     {
       "text": "NHN Techorus says a third party got unauthorised access to a management server in its data centre on Dec 6, 2026.",
@@ -43,7 +43,7 @@
       "claim_id": "c003"
     },
     {
-      "text": "On Dec 9 the games were still offline, with no end time.",
+      "text": "On Dec 10 the five games were still offline; Cygames aims to restart three of them from Dec 21.",
       "claim_id": "c005"
     },
     {
@@ -71,7 +71,7 @@
       "text": "How many people's data was leaked."
     },
     {
-      "text": "Which other NHN Techorus customers were affected, beyond Cygames and the Hokkaido Nippon-Ham Fighters."
+      "text": "Which other NHN Techorus customers were affected, beyond the five organisations that have said so."
     }
   ],
   "figures": [
