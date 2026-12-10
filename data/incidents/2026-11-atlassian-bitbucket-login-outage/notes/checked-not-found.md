@@ -1,7 +1,6 @@
-We looked for these and did not find them. The last look was at 10:27 AM ET on Nov 24, after Atlassian had marked the incident resolved.
+We looked for these and did not find them. The last look was at 8:04 AM ET on Dec 10, after Atlassian posted its postmortem.
 
-- An Atlassian post-incident report or blog post on the cause.
-- Any statement from Atlassian that the problem was or was not an attack.
+- Any statement from Atlassian that the problem was or was not an attack. The postmortem names an internal change and does not mention an attack.
 - Any claim of responsibility or credible report of a hack.
 - A statement from a security authority or an outside investigator.
 - A number of affected customers.
