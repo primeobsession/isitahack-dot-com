@@ -1,0 +1,134 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-nab-online-banking-ddos-outage",
+  "title": "NAB online banking outage caused by a DDoS attack, Dec 9, 2026",
+  "also_called": [
+    "the NAB outage",
+    "the NAB cyber attack",
+    "the NAB internet banking outage"
+  ],
+  "subject": {
+    "name": "NAB",
+    "kind": "finance",
+    "about": "NAB, National Australia Bank, is one of Australia's four biggest banks. It says it serves more than eight and a half million personal, business and institutional customers in Australia, New Zealand and overseas.",
+    "about_url": "https://www.nab.com.au/about-us"
+  },
+  "lead_image": "nab-notice",
+  "images": [
+    {
+      "id": "nab-notice",
+      "title": "NAB's statement on the service disruption, Dec 9, 2026",
+      "file": "images/nab-notice.jpg",
+      "alt": "NAB's website page headed 'Service disruption update', dated 9 December 2026, with the statement's first paragraphs: internet and app banking disrupted from about 4.45pm AEDT, services restored, and the disruption caused by a DDoS attack.",
+      "caption": "Screenshot of NAB's notice, Dec 9, 2026.",
+      "credit": "NAB, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "a6caf6f0d590f07279d2ae61b2319f8f96e660a630a4b28cb5a7e916baffd045",
+      "width": 1600,
+      "height": 1000
+    }
+  ],
+  "incident_type": "outage",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "back",
+    "claim_id": "c003"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-09",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by NAB, ABC News, the Australian Signals Directorate, APRA, ASIC, the Finance Sector Union, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Internet and app banking at one of Australia's four biggest banks, which says it has more than 8.5 million customers, were unavailable from the late afternoon of Dec 9, 2026 until services were restored that night.",
+  "who_is_affected": "NAB customers who tried to use internet or app banking from about 4:45pm AEDT on Dec 9, 2026. NAB says services were restored that night and that there is no evidence accounts or data were compromised. Whether cards, ATMs and payments in shops were affected has not been said.",
+  "known": [
+    {
+      "text": "NAB says a distributed denial-of-service (DDoS) attack, which floods online services with traffic, caused the outage.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Internet and app banking were disrupted from about 4:45pm AEDT on Wednesday, Dec 9, 2026, NAB says.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "NAB says services were restored that night.",
+      "claim_id": "c003"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who was behind the attack. No group has been reported as claiming it.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Whether customer data was reached: NAB says it was not a hack to steal data, and nobody outside the bank has said the same.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Which other banks were targeted, and whether the attacks were connected.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Exactly when each service came back, and whether cards, ATMs or business banking were affected.",
+      "question_id": "q003"
+    }
+  ],
+  "figures": [
+    {
+      "value": "4:45pm AEDT",
+      "label": "Online banking disrupted",
+      "detail": "Wednesday, Dec 9, 2026, by NAB's account",
+      "claim_id": "c002"
+    },
+    {
+      "value": "8.5 million+",
+      "label": "NAB customers",
+      "detail": "In Australia and overseas, by its own account",
+      "claim_id": "c009"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was it an attack? What NAB has said",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What went down, and is it back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was customer data taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Were other banks targeted, and what are regulators doing?",
+      "group": "others",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How big is NAB?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the NAB outage"
+    }
+  ]
+}
