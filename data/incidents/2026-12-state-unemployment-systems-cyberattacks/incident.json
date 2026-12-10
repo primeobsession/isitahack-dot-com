@@ -37,17 +37,21 @@
   },
   "status": "monitoring",
   "incident_date": "2026-12-04",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the US Department of Labor, the Maryland Department of Labor, the New Jersey Department of Labor and Workforce Development, the Texas Workforce Commission, Wisconsin's Department of Workforce Development, the Kansas Department of Labor, the State of Missouri, The Associated Press, ABC7, ABC News, CBS News, StateScoop, KPRC 2, Reuters, the Honolulu Star-Advertiser, ABC 17 News, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the US Department of Labor, the Maryland Department of Labor, the New Jersey Department of Labor and Workforce Development, the Texas Workforce Commission, Wisconsin's Department of Workforce Development, the Kansas Department of Labor, the State of Missouri, the South Carolina Department of Employment and Workforce, The Associated Press, ABC7, ABC News, CBS News, StateScoop, KPRC 2, Reuters, the Honolulu Star-Advertiser, ABC 17 News, WACH, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "New Jersey says more than a dozen states' labour departments were targeted, an official told AP at least 17 states were hit, and AP found portals down in nine states on Dec 9, 2026. How many claimants were affected is not known.",
-  "who_is_affected": "People claiming or applying for unemployment benefits, and employers, where portals are down, including Maryland, Texas, Wisconsin and New Jersey. Most point people to phone lines. New Jersey says 112 people's personal data was compromised; other states have not said.",
+  "who_is_affected": "People claiming or applying for unemployment benefits, and employers, where portals are down, including Maryland, Texas, Wisconsin and New Jersey; most point people to phone lines. New Jersey says 112 people's data was compromised, and South Carolina about 2,400 workers'; other states have not said.",
   "known": [
     {
       "text": "New Jersey says threat actors targeted its labour department's systems and 112 people's personal information was compromised.",
       "claim_id": "c013"
+    },
+    {
+      "text": "South Carolina says an unauthorised user downloaded documents with about 2,400 workers' names, wages and the last four digits of their Social Security numbers from its unemployment tax system.",
+      "claim_id": "c021"
     },
     {
       "text": "New Jersey says more than a dozen states' labour departments have been targeted by threat actors.",
@@ -64,10 +68,6 @@
     {
       "text": "On Dec 10, 2026, Maryland, Texas and Wisconsin's portals and New Jersey's online application were unavailable; Texas's and Wisconsin's pages call it maintenance.",
       "claim_id": "c007"
-    },
-    {
-      "text": "Maryland says it cannot take new claims while BEACON is offline; Texas and Wisconsin point claimants to phone services.",
-      "claim_id": "c010"
     }
   ],
   "not_known": [
@@ -76,7 +76,7 @@
       "question_id": "q005"
     },
     {
-      "text": "Whether claimants' data was taken or payments diverted in states other than New Jersey.",
+      "text": "Whether claimants' data was taken or payments diverted in states other than New Jersey and South Carolina.",
       "question_id": "q004"
     },
     {
@@ -94,6 +94,12 @@
       "label": "People whose data was compromised",
       "detail": "In New Jersey, by its labour department's account",
       "claim_id": "c013"
+    },
+    {
+      "value": "2,400",
+      "label": "Workers' data taken in South Carolina",
+      "detail": "From its unemployment tax system, by the state's account",
+      "claim_id": "c021"
     },
     {
       "value": "17+",
