@@ -1,3 +1,6 @@
 event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
 t001,2026-11-15,,Mid-November,approximate,An unauthorised person uses compromised technical credentials to reach user data in one of Yazio's internal data-analysis systems,c001,Yazio says only 'Mitte November'.
+t003,2026-11-18,,,stated,"Yazio says it finds the attack, cuts access to the affected database and shuts the system, and replaces credentials",c010,
+t004,2026-11-19,,,stated,Yazio says it reports the incident to the Thuringia data protection commissioner,c010,
 t002,2026-12-02,,,stated,"Yazio emails users about the incident, saying it has blocked the access, replaced the credentials and informed the data protection authority",c005,
+t005,2026-12-09,,,stated,"Business Insider reports the regulator puts affected users at about 26.5 million and that the attackers demanded 25,000 euros",c007,
