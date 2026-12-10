@@ -32,7 +32,7 @@
   "answer_group": "hack-stated",
   "service": {
     "state": "partly-back",
-    "claim_id": "c012"
+    "claim_id": "c003"
   },
   "status": "monitoring",
   "incident_date": "2026-12-04",
@@ -42,7 +42,7 @@
   "verdict_approved_at": null,
   "size": "Local",
   "size_basis": "One Singapore payments company and the people who use its app and card. It has not said how many customers it has or how many were affected.",
-  "who_is_affected": "People who use the iChange app in Singapore. Its cards were not working on Dec 6, 2026; iChange's help centre now says existing cards work for purchases, but the app's Card section is temporarily unavailable. iChange says it will contact customers if their personal data is affected.",
+  "who_is_affected": "People who use the iChange app in Singapore. Its cards were not working on Dec 6, 2026; an iChange help-centre article, which cannot now be re-read, said existing cards work again but the app's Card section does not. iChange says it will contact customers if their personal data is affected.",
   "known": [
     {
       "text": "Intraco says iChange was alerted on Dec 4, 2026 to unauthorised access to servers supporting its business, and that unauthorised access to some database environments has been found.",
@@ -59,10 +59,6 @@
     {
       "text": "iChange is appointing an outside forensic specialist and has told the Monetary Authority of Singapore.",
       "claim_id": "c008"
-    },
-    {
-      "text": "iChange's help centre says its existing cards can be used for purchases, though the app's Card section is still unavailable.",
-      "claim_id": "c012"
     }
   ],
   "not_known": [
@@ -87,12 +83,6 @@
       "label": "Unauthorised access found",
       "detail": "iChange alerted by its infrastructure provider",
       "claim_id": "c001"
-    },
-    {
-      "value": "Cards",
-      "label": "Usable again, iChange help site says",
-      "detail": "App's Card section still unavailable",
-      "claim_id": "c012"
     }
   ],
   "sections": [
