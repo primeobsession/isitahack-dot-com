@@ -37,7 +37,7 @@
   },
   "status": "monitoring",
   "incident_date": "2026-12-01",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by OpenGov, the City and County of San Francisco, the Nashville and Davidson County Trustee's Office, the San Francisco Standard, WSMV, Fox 17 or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by OpenGov, the City and County of San Francisco, the Nashville and Davidson County Trustee's Office, the San Francisco Standard, WSMV, Fox 17 (WZTV) or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
@@ -60,6 +60,10 @@
     {
       "text": "OpenGov says more than 2,000 US cities, counties and state agencies use its platform.",
       "claim_id": "c010"
+    },
+    {
+      "text": "OpenGov's status page lists a separate Government App Builder interruption that ran from Dec 2 to Dec 4.",
+      "claim_id": "c011"
     }
   ],
   "not_known": [
