@@ -1,7 +1,9 @@
 event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
-t001,2026-12-01T09:30:00-06:00,,,stated,"OpenGov service interruption begins across its products",c001,
-t002,2026-12-01T10:30:00-08:00,,,stated,"San Francisco's permit portal is not working",c007,As reported by the San Francisco Standard.
-t003,2026-12-01T15:37:00-06:00,,Afternoon,stated,"Nashville's Trustee's Office says online property tax payments and lookups are unavailable",c008,Time is that of the WSMV report.
-t004,2026-12-01T20:31:00-08:00,,,stated,"OpenGov says some products are coming back online",c003,
-t005,2026-12-02T02:31:00-08:00,,,stated,"OpenGov says most products are coming back online",c003,
-t006,2026-12-02T13:32:43-08:00,,,stated,"OpenGov marks the incident resolved: access restored",c002,
+t001,2026-12-01T09:30:00-06:00,,,stated,OpenGov service interruption begins across its products,c001,
+t002,2026-12-01T10:30:00-08:00,,,stated,San Francisco's permit portal is not working,c007,As reported by the San Francisco Standard.
+t003,2026-12-01T15:37:00-06:00,,Afternoon,stated,Nashville's Trustee's Office says online property tax payments and lookups are unavailable,c008,Time is that of the WSMV report.
+t004,2026-12-01T20:31:00-08:00,,,stated,OpenGov says some products are coming back online,c003,
+t005,2026-12-02T02:31:00-08:00,,,stated,OpenGov says most products are coming back online,c003,
+t007,2026-12-02T08:34:00-06:00,,,stated,Fox 17 reports Nashville's online property tax payments and account lookups are back online,c012,Time is when Fox 17 published.
+t006,2026-12-02T13:32:43-08:00,,,stated,OpenGov marks the incident resolved: access restored,c002,
+t008,2026-12-04T09:57:00-06:00,,,stated,OpenGov marks a separate Government App Builder interruption resolved,c011,
