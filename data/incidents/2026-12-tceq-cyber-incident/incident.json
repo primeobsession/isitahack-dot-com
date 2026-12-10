@@ -26,7 +26,7 @@
   "verdict_approved_at": null,
   "size": "Local",
   "size_basis": "One state agency and the people and businesses who deal with it: its website, phones and email were out. The agency has not said how many people or which services are affected.",
-  "who_is_affected": "People and businesses who deal with TCEQ online, by phone or by email, including permit applicants. Comments due Nov 30 to Dec 6, 2026 get seven extra days; Public Citizen has asked for more. Air-quality readings are not posted online. TCEQ has not said whether anyone's information was involved.",
+  "who_is_affected": "People and businesses dealing with TCEQ online, by phone or email, such as permit applicants. Comments due Nov 30 to Dec 6, 2026 get seven extra days; Public Citizen wants more. Public records deadlines are suspended to Dec 15. Air readings are not online. TCEQ has not said if data was taken.",
   "known": [
     {
       "text": "TCEQ says a \"cyber incident\" caused the outage that began on the morning of Dec 2, 2026, and that it is working on it with Texas Cyber Command and the governor's office.",
@@ -47,6 +47,10 @@
     {
       "text": "TCEQ told the Texas Attorney General that its telephone, internet and VPN services have connectivity problems, and suspended public records deadlines from Dec 2 to Dec 8, 2026.",
       "claim_id": "c011"
+    },
+    {
+      "text": "TCEQ filed with the Texas Attorney General to extend its suspension of public records deadlines to Dec 15, 2026.",
+      "claim_id": "c024"
     }
   ],
   "not_known": [
