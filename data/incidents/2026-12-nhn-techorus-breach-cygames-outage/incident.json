@@ -22,13 +22,13 @@
   },
   "status": "monitoring",
   "incident_date": "2026-12-06",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by NHN Techorus, Cygames, the Hokkaido Nippon-Ham Fighters, Inven Global, Game*Spark, Automaton, GAME Watch, ITmedia, Dengeki Online, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by NHN Techorus, Cygames, the Hokkaido Nippon-Ham Fighters, Inven Global, Game*Spark, Automaton, GAME Watch, ITmedia, CNET Japan, Dengeki Online, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "Five of Cygames's best-known games in Japan, including Uma Musume Pretty Derby and Granblue Fantasy, are offline. NHN Techorus now treats all customers of its MMDS email service as possibly affected; how many that is has not been said.",
-  "who_is_affected": "Players of five Cygames games in Japan, including Uma Musume and Granblue Fantasy, cannot play. Customers of NHN Techorus's MMDS email service, and people on their mailing lists, may have had personal data leaked. The Nippon-Ham Fighters baseball club paused fan-club services until Dec 9.",
+  "who_is_affected": "Players of five Cygames games in Japan, including Uma Musume and Granblue Fantasy, cannot play. Cygames says some game-usage data leaked. Customers of NHN Techorus's MMDS email service, and people on their lists, may have had personal data leaked.",
   "known": [
     {
       "text": "NHN Techorus says a third party got unauthorised access to a management server in its data centre on Dec 6, 2026.",
@@ -57,11 +57,11 @@
   ],
   "not_known": [
     {
-      "text": "Whether Cygames player data was accessed.",
+      "text": "How much game-usage data leaked, from which Cygames games, and whether game data itself was affected.",
       "question_id": "q002"
     },
     {
-      "text": "When the games will be back.",
+      "text": "Restart dates for Starlight Stage and Rage of Bahamut, and whether the Dec 21 to 24 targets hold.",
       "question_id": "q004"
     },
     {
