@@ -33,8 +33,8 @@
       "claim_id": "c002"
     },
     {
-      "text": "On Dec 7, 2026 it said the platform was still offline, and that it aims to bring it back on Wednesday, Dec 9.",
-      "claim_id": "c020"
+      "text": "On Dec 9, 2026 it said the platform would not be live that day, with final checks and approval pending and no new date.",
+      "claim_id": "c022"
     },
     {
       "text": "It has asked its business customers to change passwords and tokens for systems it connects to.",
@@ -62,7 +62,7 @@
       "text": "How many businesses, and how many of their customers, are affected."
     },
     {
-      "text": "Whether the platform will be back on Dec 9, 2026, as Deployteq aims."
+      "text": "When the platform will be back. Deployteq aimed for Dec 9 but said that day it would not be live."
     }
   ],
   "figures": [
@@ -74,9 +74,9 @@
     },
     {
       "value": "Dec 9",
-      "label": "Target date for its return",
-      "detail": "Deployteq's aim, stated on Dec 7, 2026",
-      "claim_id": "c020"
+      "label": "Earlier target date for its return",
+      "detail": "Deployteq's aim on Dec 7; on Dec 9 it said it would not be live that day",
+      "claim_id": "c022"
     },
     {
       "value": "5,000",
@@ -87,7 +87,7 @@
   ],
   "service": {
     "state": "down",
-    "claim_id": "c020"
+    "claim_id": "c022"
   },
   "sections": [
     {
