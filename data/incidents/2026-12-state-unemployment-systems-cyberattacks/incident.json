@@ -30,27 +30,35 @@
     }
   ],
   "incident_type": "outage",
-  "answer_group": "hack-reported",
+  "answer_group": "hack-stated",
   "service": {
     "state": "down",
     "claim_id": "c007"
   },
   "status": "monitoring",
   "incident_date": "2026-12-04",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the US Department of Labor, the Maryland Department of Labor, the Texas Workforce Commission, Wisconsin's Department of Workforce Development, the Kansas Department of Labor, The Associated Press, ABC7, CBS News, KPRC 2, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the US Department of Labor, the Maryland Department of Labor, the New Jersey Department of Labor and Workforce Development, the Texas Workforce Commission, Wisconsin's Department of Workforce Development, the Kansas Department of Labor, the State of Missouri, The Associated Press, ABC7, ABC News, CBS News, StateScoop, KPRC 2, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "An official told AP that unemployment systems in at least 17 states were hit, and AP found portals down in nine states on Dec 9, 2026. How many claimants were affected is not known.",
-  "who_is_affected": "People claiming or applying for unemployment benefits, and employers, where portals are down, including Maryland, Texas and Wisconsin at our last check. They point people to phone lines, and Maryland cannot take new claims for now. Whether claimants' data or payments were affected is not known.",
+  "size_basis": "New Jersey says more than a dozen states' labour departments were targeted, an official told AP at least 17 states were hit, and AP found portals down in nine states on Dec 9, 2026. How many claimants were affected is not known.",
+  "who_is_affected": "People claiming or applying for unemployment benefits, and employers, where portals are down, including Maryland, Texas, Wisconsin and New Jersey. Most point people to phone lines. New Jersey says 112 people's personal data was compromised; other states have not said.",
   "known": [
+    {
+      "text": "New Jersey says threat actors targeted its labour department's systems and 112 people's personal information was compromised.",
+      "claim_id": "c013"
+    },
+    {
+      "text": "New Jersey says more than a dozen states' labour departments have been targeted by threat actors.",
+      "claim_id": "c014"
+    },
     {
       "text": "Maryland says its unemployment system, BEACON, is offline in response to a cybersecurity incident, to protect user data.",
       "claim_id": "c003"
     },
     {
-      "text": "On Dec 10, 2026, Maryland, Texas and Wisconsin's own pages said their unemployment portals were unavailable; Texas and Wisconsin call it maintenance.",
+      "text": "On Dec 10, 2026, Maryland, Texas and Wisconsin's portals and New Jersey's online application were unavailable; Texas and Wisconsin call it maintenance.",
       "claim_id": "c007"
     },
     {
@@ -64,11 +72,11 @@
       "question_id": "q005"
     },
     {
-      "text": "Whether claimants' personal or bank details were taken, or payments sent to the wrong people.",
+      "text": "Whether claimants' data was taken or payments diverted in states other than New Jersey.",
       "question_id": "q004"
     },
     {
-      "text": "Exactly which states were attacked; the 17-state figure comes from an unnamed official, and no agency has published a list.",
+      "text": "Exactly which states were attacked; no agency has published a list.",
       "question_id": "q007"
     },
     {
@@ -77,6 +85,12 @@
     }
   ],
   "figures": [
+    {
+      "value": "112",
+      "label": "People whose data was compromised",
+      "detail": "In New Jersey, by its labour department's account",
+      "claim_id": "c013"
+    },
     {
       "value": "17+",
       "label": "States hit, by one official's account",
@@ -90,10 +104,10 @@
       "claim_id": "c008"
     },
     {
-      "value": "Dec 4",
-      "label": "Attacks began",
-      "detail": "According to the official who spoke to AP",
-      "claim_id": "c001"
+      "value": "Dec 2",
+      "label": "New Jersey took systems offline",
+      "detail": "By the New Jersey Department of Labor's account",
+      "claim_id": "c013"
     }
   ],
   "sections": [
