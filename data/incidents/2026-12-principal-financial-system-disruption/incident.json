@@ -36,21 +36,25 @@
   },
   "status": "monitoring",
   "incident_date": "2026-12-04",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Principal Financial Group, KCCI, Business Record, BleepingComputer, any news outlet, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Principal Financial Group, KCCI, Business Record, BleepingComputer, CBS News, CNBC, any news outlet, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "A major US financial company's website, online customer portals and call centres, which retirement savers, policyholders and employers use to reach their accounts. Principal has not said how many customers are affected.",
-  "who_is_affected": "Principal customers, including people with retirement accounts, insurance or investments, and employers that run plans with Principal. Principal says it took all its systems offline and is bringing them back, and some customers may still face delays reaching it online or by phone.",
+  "who_is_affected": "Principal customers, including people with retirement accounts, insurance or investments, and employers that run plans with Principal. Principal says it took its systems offline, has no confirmed date for full restoration, and access to some services remains limited.",
   "known": [
     {
       "text": "Principal says it identified suspicious activity on its systems late on Dec 2, 2026, and took all systems offline to protect customers.",
       "claim_id": "c006"
     },
     {
-      "text": "Principal says it is working to bring all systems back online and some customers may still experience delays.",
+      "text": "Principal says it has no confirmed date for full restoration and access to some services remains limited.",
       "claim_id": "c002"
+    },
+    {
+      "text": "Principal says it is investigating with outside cybersecurity experts and has no more detail on the activity.",
+      "claim_id": "c013"
     }
   ],
   "not_known": [
@@ -59,7 +63,7 @@
       "question_id": "q001"
     },
     {
-      "text": "Whether any customer data was involved. Principal says its investigation found no impact to customer data or accounts; nobody else has said so.",
+      "text": "Whether any customer data was involved. Principal has said its investigation found no impact; its Dec 8 update page says only that it will contact people if personal information was affected.",
       "question_id": "q003"
     },
     {
