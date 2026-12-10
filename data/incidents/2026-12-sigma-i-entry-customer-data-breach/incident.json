@@ -32,12 +32,12 @@
   "answer_group": "hack-stated",
   "status": "monitoring",
   "incident_date": "2026-12-04",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by SIGMA, Scala Communications, Japan's Personal Information Protection Commission, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by SIGMA, Scala Communications, Curves Holdings, Japan's Personal Information Protection Commission, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Local",
-  "size_basis": "SIGMA says data on 79,798 of its customers in Japan may have leaked. SIGMA says the whole i-entry service was accessed, but how many other companies use it, and whether their customers were affected, is not known.",
+  "size_basis": "SIGMA says data on 79,798 of its customers in Japan may have leaked. Scala says form data from eight companies using i-entry was taken, and Curves Holdings says up to 328,453 inquirers may be affected. Scala has not named the other companies or given counts.",
   "who_is_affected": "People in Japan who registered SIGMA products online, used its professional members' page or applied for its trial offers: 79,798 people, SIGMA says. Anyone who reused the password elsewhere should change it there, and not open links in messages claiming to be from SIGMA.",
   "known": [
     {
@@ -55,6 +55,14 @@
     {
       "text": "Scala Communications says a separate system of its, the i-ask FAQ service, was breached in October 2026. No source has linked the two.",
       "claim_id": "c010"
+    },
+    {
+      "text": "Scala says an outside party took form data from eight companies using i-entry on Dec 4, 2026, and that i-entry stays stopped.",
+      "claim_id": "c012"
+    },
+    {
+      "text": "Curves Holdings says details of up to 328,453 people who inquired about its adverts may have leaked through i-entry.",
+      "claim_id": "c014"
     }
   ],
   "not_known": [
@@ -63,7 +71,7 @@
       "question_id": "q004"
     },
     {
-      "text": "Which other companies use i-entry and whether their customers' data was taken. Scala Communications had published no notice about i-entry on its own news page by Dec 7, 2026.",
+      "text": "Which of the eight companies using i-entry are affected beyond SIGMA and Curves Holdings, and how many people in total. Scala has not named them or given counts.",
       "question_id": "q003"
     },
     {

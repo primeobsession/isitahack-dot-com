@@ -2,5 +2,8 @@ event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,note
 t001,2026-10-02T20:34:00+09:00,,,stated,"An attacker logs into the administration site of Scala Communications' separate i-ask FAQ system, the start of a breach Scala disclosed on Oct 6 and Nov 13",c010,
 t002,2026-12-04T03:28:00+09:00,2026-12-04T18:11:00+09:00,,stated,An outside party has unauthorised access to the i-entry service holding SIGMA's customer data,c002,Japan time
 t003,2026-12-04,,Night,stated,Scala Communications tells SIGMA of the unauthorised access to the whole i-entry service and signs that customer data was taken,c001,
+t006,2026-12-04T19:47:00+09:00,,,stated,"Scala stops the whole i-entry service, public pages and admin site",c011,"About 7:47 p.m. Japan time, per Scala."
 t004,2026-12-06,,,stated,"SIGMA publishes a notice saying data on 79,798 customers may have leaked",c003,
 t005,2026-12-07,,,stated,SIGMA publishes a second notice and opens a dedicated inquiry desk,c008,
+t008,2026-12-08,,,stated,Scala publishes its notice: data from eight client companies was taken from i-entry,c011,
+t009,2026-12-09,,,stated,"Curves Holdings says up to 328,453 people's details may have leaked from i-entry",c014,
