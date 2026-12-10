@@ -37,7 +37,7 @@
   },
   "status": "monitoring",
   "incident_date": "2026-12-04",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the US Department of Labor, the Maryland Department of Labor, the New Jersey Department of Labor and Workforce Development, the Texas Workforce Commission, Wisconsin's Department of Workforce Development, the Kansas Department of Labor, the State of Missouri, The Associated Press, ABC7, ABC News, CBS News, StateScoop, KPRC 2, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the US Department of Labor, the Maryland Department of Labor, the New Jersey Department of Labor and Workforce Development, the Texas Workforce Commission, Wisconsin's Department of Workforce Development, the Kansas Department of Labor, the State of Missouri, The Associated Press, ABC7, ABC News, CBS News, StateScoop, KPRC 2, Reuters, the Honolulu Star-Advertiser, ABC 17 News, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
@@ -54,11 +54,15 @@
       "claim_id": "c014"
     },
     {
+      "text": "The Texas Workforce Commission says it is responding to a cyber incident, working with the Texas Cyber Command.",
+      "claim_id": "c019"
+    },
+    {
       "text": "Maryland says its unemployment system, BEACON, is offline in response to a cybersecurity incident, to protect user data.",
       "claim_id": "c003"
     },
     {
-      "text": "On Dec 10, 2026, Maryland, Texas and Wisconsin's portals and New Jersey's online application were unavailable; Texas and Wisconsin call it maintenance.",
+      "text": "On Dec 10, 2026, Maryland, Texas and Wisconsin's portals and New Jersey's online application were unavailable; Texas's and Wisconsin's pages call it maintenance.",
       "claim_id": "c007"
     },
     {
