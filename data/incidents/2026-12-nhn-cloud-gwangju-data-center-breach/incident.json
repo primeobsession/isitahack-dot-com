@@ -42,7 +42,7 @@
   "verdict_approved_at": null,
   "size": "Regional",
   "size_basis": "A breach at one cloud provider that reached some customers' virtual servers in its Gwangju region, which houses South Korea's national AI data centre. How many customers were affected, and the reach through them, is not known.",
-  "who_is_affected": "Some NHN Cloud customers using its Gwangju region; NHN Cloud is contacting them directly and has not named them. Customers can check their logs for traffic to the two addresses NHN Cloud lists in its notice and report it to the company.",
+  "who_is_affected": "Some NHN Cloud customers in its Gwangju region, including NHN Payco, whose data on about 5.7 million members leaked, Yonhap reports. NHN Cloud contacts customers directly and has not named them. Customers can check logs for traffic to the two addresses in its notice.",
   "known": [
     {
       "text": "NHN Cloud says outsiders got unauthorised access to its cloud service and installed malicious software; it posted this on Dec 6, 2026.",
@@ -67,7 +67,7 @@
   ],
   "not_known": [
     {
-      "text": "Whether any customer data was taken.",
+      "text": "Whether customer data was taken from NHN Cloud: NHN Payco says its members' data leaked, and NHN Cloud's own notice we read said none was confirmed.",
       "question_id": "q002"
     },
     {
@@ -95,6 +95,12 @@
       "label": "Breach announced",
       "detail": "NHN Cloud",
       "claim_id": "c001"
+    },
+    {
+      "value": "5.7 million",
+      "label": "NHN Payco members' data leaked",
+      "detail": "Reported by Yonhap, from NHN Payco",
+      "claim_id": "c018"
     }
   ],
   "sections": [
