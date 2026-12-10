@@ -1,0 +1,125 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-changi-airport-passenger-data-breach",
+  "title": "Changi Airport passenger data breach, Dec 2026",
+  "also_called": [
+    "the Changi Airport hack",
+    "the Changi Airport cyber incident"
+  ],
+  "subject": {
+    "name": "Changi Airport",
+    "kind": "aviation",
+    "about": "Changi Airport Group is the group behind Changi Airport in Singapore. Its business includes running the airport and its shops and developing it as an air hub.",
+    "about_url": "https://www.changiairport.com/en/corporate/about-us.html"
+  },
+  "lead_image": "changi-terminal-1",
+  "images": [
+    {
+      "id": "changi-terminal-1",
+      "title": "Changi Airport Terminal 1 seen from Jewel Changi Airport",
+      "file": "images/changi-terminal-1.jpg",
+      "alt": "The roads and drop-off ramps in front of Changi Airport's Terminal 1 in Singapore, with the terminal building behind them, on an overcast day.",
+      "caption": "Changi Airport's Terminal 1, seen from Jewel Changi Airport in June 2019; not taken during this incident.",
+      "credit": "Nigos, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Changi_Airport_Terminal_1.jpg",
+      "sha256": "77d9686d63100f1325e1ddd3d8ba52ed1680af8e51cf9997d78fab481056e40f",
+      "width": 1920,
+      "height": 1365
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-06",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Changi Airport Group, Amadeus, the BBC, AsiaOne, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Changi Airport Group says booking data, including passport information, of about 1.7 million passengers was taken, and that flights and critical airport systems were not affected. About six million passengers pass through Changi each month, the BBC reports.",
+  "who_is_affected": "About 1.7 million passengers whose booking data, including passport information, the airport operator says was taken; it has not said when they travelled. Flights are running normally, it says. Be wary of unsolicited emails, calls or messages claiming to be from an airline, airport or government.",
+  "known": [
+    {
+      "text": "Changi Airport Group says someone gained unauthorised access to one of its cloud computing environments, which hosts support systems; it found this on Dec 6, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says booking data, including passport information, of about 1.7 million passengers was taken.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "It advises passengers to watch for identity fraud and for emails, calls or messages pretending to be from airlines, airports or government agencies.",
+      "claim_id": "c006"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Which passengers are affected, when they travelled, and which booking system the data came from.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Who got in, and how.",
+      "question_id": "q006"
+    },
+    {
+      "text": "Whether anyone outside the airport operator has confirmed that no card or bank details were taken.",
+      "question_id": "q002"
+    }
+  ],
+  "figures": [
+    {
+      "value": "1.7 million",
+      "label": "Passengers whose data was taken (about)",
+      "detail": "Booking data including passport information, Changi Airport Group says",
+      "claim_id": "c002"
+    },
+    {
+      "value": "Dec 6, 2026",
+      "label": "Unauthorised access found",
+      "detail": "Announced on Dec 10, four days later",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Changi Airport hacked? What the airport has said",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was taken, and whose?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What the airport has done, and what passengers should do",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it linked to the Amadeus outage in Japan?",
+      "group": "others",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is Changi Airport Group?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Changi Airport breach"
+    }
+  ]
+}
