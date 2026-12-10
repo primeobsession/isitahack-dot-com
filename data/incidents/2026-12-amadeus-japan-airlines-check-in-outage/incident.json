@@ -1,0 +1,124 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-amadeus-japan-airlines-check-in-outage",
+  "title": "Amadeus system failure disrupting JAL, ANA and other airlines in Japan, Dec 9, 2026",
+  "also_called": [
+    "the JAL system outage",
+    "the Amadeus outage",
+    "the JAL and ANA check-in outage"
+  ],
+  "subject": {
+    "name": "Amadeus",
+    "kind": "aviation",
+    "about": "Amadeus is a travel technology company. Airlines, airports, border authorities, hotels and travel sellers rely on its systems for bookings, check-in and other travel processes, as it has served the travel industry for nearly 40 years.",
+    "about_url": "https://amadeus.com/en/about"
+  },
+  "lead_image": "jal-737-haneda",
+  "images": [
+    {
+      "id": "jal-737-haneda",
+      "title": "Japan Airlines Boeing 737-800 at Tokyo Haneda Airport",
+      "file": "images/jal-737-haneda.jpg",
+      "alt": "A white Japan Airlines Boeing 737-800 with the red crane logo on its tail climbing against a clear blue sky after take-off from Tokyo Haneda.",
+      "caption": "A Japan Airlines Boeing 737-800 leaving Tokyo Haneda Airport, photographed in January 2017; not taken during this outage.",
+      "credit": "Masahiro TAKAGI, CC BY 2.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Japan_Airlines_Boeing_737-800_(JA348J)_at_Tokyo_Haneda_Airport.jpg",
+      "sha256": "fbd4e485cffa6f445e3464021cff8e0dce6d3721c484928c8ae63cae1db64050",
+      "width": 1920,
+      "height": 1281
+    }
+  ],
+  "incident_type": "outage",
+  "answer_group": "no-sign-of-hack",
+  "service": {
+    "state": "back",
+    "claim_id": "c007"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-09",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Amadeus, Japan Airlines, ANA, Star Flyer, Solaseed Air, Air Do, Cathay Pacific, Airport Authority Hong Kong, Japan's Ministry of Land, Infrastructure, Transport and Tourism, Aviation Wire, the Asahi Shimbun, ITmedia, AeroTime, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Boarding and check-in failed for about four hours at Japan's two biggest airlines and three smaller ones at airports across the country, and at several airlines in Hong Kong. JAL alone cancelled 116 flights affecting 14,154 passengers.",
+  "who_is_affected": "Passengers flying with JAL, ANA, Star Flyer, Solaseed Air or Air Do in Japan on the afternoon of Dec 9, 2026, and some passengers at Hong Kong airport. JAL and ANA offered fee-free changes and refunds for affected tickets. Amadeus says it was not a security breach.",
+  "known": [
+    {
+      "text": "From about 12:30pm Japan time on Dec 9, 2026, JAL's boarding and check-in systems failed at airports across Japan.",
+      "claim_id": "c004"
+    },
+    {
+      "text": "JAL cancelled 116 domestic flights, affecting about 14,000 passengers.",
+      "claim_id": "c005"
+    },
+    {
+      "text": "JAL's systems were restored at 4:15pm that day, and Amadeus says all its systems are back.",
+      "claim_id": "c007"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What exactly went wrong: Amadeus has only said it was linked to a configuration change, and has published no account.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Whether it was an attack: Amadeus says not, and no official or independent body has said either way.",
+      "question_id": "q001"
+    },
+    {
+      "text": "Whether it has anything to do with the data breach Amadeus disclosed in October 2026.",
+      "question_id": "q004"
+    }
+  ],
+  "figures": [
+    {
+      "value": "116",
+      "label": "JAL flights cancelled",
+      "detail": "Domestic flights on Dec 9, 2026; 14,154 passengers affected",
+      "claim_id": "c005"
+    },
+    {
+      "value": "About 4 hours",
+      "label": "JAL systems down",
+      "detail": "From about 12:30pm to 4:15pm Japan time",
+      "claim_id": "c007"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was it an attack? What Amadeus has said",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What went down, and is it back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Which other airlines were hit, and what about the October breach?",
+      "group": "others",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is Amadeus?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Amadeus outage"
+    }
+  ]
+}
