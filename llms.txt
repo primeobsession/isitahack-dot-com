@@ -423,6 +423,8 @@
 - [US Cyber Command networks breach and Pentagon software shutdown, Dec 2026 (HTML)](https://isitahack.com/incidents/2026-12-us-cyber-command-networks-breach.html): the same report as a web page.
 - [Delta Air Lines customer data breach and Inception group claim, Dec 2026](https://isitahack.com/incidents/2026-12-delta-customer-data-breach.md): the report as Markdown (still monitored). Built from its data folder.
 - [Delta Air Lines customer data breach and Inception group claim, Dec 2026 (HTML)](https://isitahack.com/incidents/2026-12-delta-customer-data-breach.html): the same report as a web page.
+- [Passport, visa and border systems breach in Nigeria and five other countries, Dec 2026](https://isitahack.com/incidents/2026-12-immigration-visa-systems-breach.md): the report as Markdown (still monitored). Built from its data folder.
+- [Passport, visa and border systems breach in Nigeria and five other countries, Dec 2026 (HTML)](https://isitahack.com/incidents/2026-12-immigration-visa-systems-breach.html): the same report as a web page.
 
 ## Data (typed incident format: UTF-8, RFC 4180 CSV with a header row; see Format below)
 - [data/incidents/2026-11-microsoft-365-outage/](https://isitahack.com/data/incidents/2026-11-microsoft-365-outage/): the folder the Microsoft 365 report is built from: incident.json, claims.csv, sources.csv, timeline.csv, questions.csv, update_log.csv and notes/.
@@ -846,6 +848,7 @@
 - [data/incidents/2026-12-attorney-generals-department-fdr-register-breach/](https://isitahack.com/data/incidents/2026-12-attorney-generals-department-fdr-register-breach/): the folder the Australian Attorney-General's Department family dispute register breach, Dec 2026 report is built from.
 - [data/incidents/2026-12-avant-data-breach/](https://isitahack.com/data/incidents/2026-12-avant-data-breach/): the folder the Avant data breach affecting about 11 million people, disclosed Dec 2026 report is built from.
 - [data/incidents/2026-12-delta-customer-data-breach/](https://isitahack.com/data/incidents/2026-12-delta-customer-data-breach/): the folder the Delta Air Lines customer data breach and Inception group claim, Dec 2026 report is built from.
+- [data/incidents/2026-12-immigration-visa-systems-breach/](https://isitahack.com/data/incidents/2026-12-immigration-visa-systems-breach/): the folder the Passport, visa and border systems breach in Nigeria and five other countries, Dec 2026 report is built from.
 
 ## For search engines
 - [sitemap.xml](https://isitahack.com/sitemap.xml): every page, with each incident's last update.

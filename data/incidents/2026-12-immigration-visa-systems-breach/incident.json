@@ -1,0 +1,133 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-immigration-visa-systems-breach",
+  "title": "Passport, visa and border systems breach in Nigeria and five other countries, Dec 2026",
+  "also_called": [
+    "the Nigeria immigration data breach",
+    "the God Mode at the Border findings"
+  ],
+  "subject": {
+    "name": "Nigerian immigration",
+    "kind": "government",
+    "about": "The Nigeria Immigration Service is a Nigerian government agency under the Federal Ministry of Interior, set up by an Act of Parliament in 1963. It is responsible for the country's border security and migration management and issues Nigerian passports.",
+    "about_url": "https://en.wikipedia.org/wiki/Nigeria_Immigration_Service"
+  },
+  "lead_image": "abuja-airport",
+  "images": [
+    {
+      "id": "abuja-airport",
+      "title": "Nnamdi Azikiwe International Airport, Abuja",
+      "file": "images/abuja-airport.jpg",
+      "alt": "The apron of Abuja's Nnamdi Azikiwe International Airport, with a small passenger plane parked in front of the terminal buildings and hills behind.",
+      "caption": "Nnamdi Azikiwe International Airport in Abuja, Nigeria's capital. The airport is not named in the incident.",
+      "credit": "Kritzolina, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:At_Nnamdi_Azikiwe_International_Airport_05.jpg",
+      "sha256": "f7aefcdc7fe35b818729b756d3cb81fa86c426d7a9fc6e4f6a800840f16a8273",
+      "width": 1920,
+      "height": 1280
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-reported",
+  "status": "monitoring",
+  "incident_date": "2025-12-08",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Nigeria Immigration Service, the governments of Nigeria, Ethiopia, Fiji, Sri Lanka, Zambia, Ghana or the United Kingdom, The Associated Press, ABC News, Biometric Update, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Nation-level",
+  "size_basis": "National passport, visa and border systems in six countries. The researcher says they held millions of applications; how much data anyone else took, if any, is not established.",
+  "who_is_affected": "People who applied for Nigerian passports or visas, or for visas to Ethiopia, Fiji, Ghana, Sri Lanka or Zambia, and travellers recorded in Nigeria's border system. No government has yet told people what to do.",
+  "known": [
+    {
+      "text": "A security researcher says flaws gave him administrator access to passport, visa and border systems in Nigeria, Ethiopia, Fiji, Sri Lanka, Zambia and Ghana.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether anyone took travellers' data, what data, and how many people are affected.",
+      "question_id": "q003"
+    },
+    {
+      "text": "What exactly Nigeria's government said, in its own words. No statement on the immigration service's website could be found by Dec 11, 2026."
+    },
+    {
+      "text": "Whether the governments of Ethiopia, Fiji, Sri Lanka, Zambia and Ghana will say anything."
+    }
+  ],
+  "figures": [
+    {
+      "value": "6",
+      "label": "Countries' systems involved",
+      "detail": "Nigeria, Ethiopia, Fiji, Sri Lanka, Zambia, Ghana",
+      "claim_id": "c002"
+    },
+    {
+      "value": "2.47 million",
+      "label": "Nigerian passport applications",
+      "detail": "About; the researcher's count of what one system held, not of data taken",
+      "claim_id": "c003"
+    },
+    {
+      "value": "Dec 10, 2026",
+      "label": "Nigeria confirms a breach",
+      "detail": "As reported by AP",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was it a hack? What Nigeria has said",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What does the researcher say he found?",
+      "group": "research",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was exposed?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Did anyone else get in?",
+      "group": "others",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Has it been fixed?",
+      "group": "fixes",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What have governments done since?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has the UK said?",
+      "group": "uk",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the immigration systems breach"
+    }
+  ]
+}
