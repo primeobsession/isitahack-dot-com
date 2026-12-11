@@ -31,8 +31,8 @@
   "incident_type": "breach",
   "answer_group": "hack-stated",
   "service": {
-    "state": "down",
-    "claim_id": "c004"
+    "state": "partly-back",
+    "claim_id": "c015"
   },
   "status": "monitoring",
   "incident_date": "2026-12-03",
@@ -41,8 +41,8 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "Katene, the web service for household electricity and gas customers of Chubu Electric Power's retail company, and Bizene, its business service, are partly down. So far only 14 email addresses are said to have possibly leaked.",
-  "who_is_affected": "Household and business customers of Chubu Electric Power Miraiz, and of CD Energy Direct, which gets Katene and Bizene from it, cannot use parts of those services or apply online for now; phone lines handle it. Miraiz says power and gas supply is not affected.",
+  "size_basis": "Katene, the web service for household electricity and gas customers of Chubu Electric Power's retail company, and Bizene, its business service, were partly down from Dec 4 to Dec 10, 2026. So far only 14 email addresses are said to have possibly leaked.",
+  "who_is_affected": "Household and business customers of Chubu Electric Power Miraiz and of CD Energy Direct can use Katene and Bizene again since Dec 10, 2026, but cannot sign up or apply for electricity or gas online; phone lines handle that. Customers abroad are blocked. Miraiz says supply is not affected.",
   "known": [
     {
       "text": "Chubu Electric Power Miraiz says it detected what appears to be a third party's unauthorised access to systems behind Katene on Dec 3, 2026, and new unauthorised access on Dec 4.",
@@ -53,8 +53,8 @@
       "claim_id": "c002"
     },
     {
-      "text": "Parts of Katene and Bizene and online electricity and gas applications are stopped, with no restart date.",
-      "claim_id": "c004"
+      "text": "Katene and Bizene were restored on Dec 10, 2026; new sign-ups and online electricity and gas applications are still unavailable.",
+      "claim_id": "c015"
     },
     {
       "text": "It has reported the incident to the authorities and Japan's privacy regulator.",
@@ -78,11 +78,11 @@
       "question_id": "q006"
     },
     {
-      "text": "When the stopped services will restart."
-    },
-    {
       "text": "Whether it is connected to the unauthorised access announced the same day by Hokuriku Electric Power and Osaka Gas.",
       "question_id": "q007"
+    },
+    {
+      "text": "When new sign-ups and online applications will be available again."
     }
   ],
   "figures": [
