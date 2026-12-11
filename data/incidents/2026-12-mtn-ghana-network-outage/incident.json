@@ -1,0 +1,125 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-mtn-ghana-network-outage",
+  "title": "MTN Ghana calls and mobile data outage, Dec 2026",
+  "also_called": [
+    "the MTN network outage in Ghana",
+    "the MTN Ghana network disruption"
+  ],
+  "subject": {
+    "name": "MTN Ghana",
+    "kind": "telecom",
+    "about": "MTN Ghana is a mobile network in Ghana, run by Scancom PLC. It began operating in 1996 under the name Spacefon, bringing Ghana its first GSM mobile phone service.",
+    "about_url": "https://mtn.com.gh/about-home/"
+  },
+  "lead_image": "mtn-office-madina",
+  "images": [
+    {
+      "id": "mtn-office-madina",
+      "title": "An MTN Ghana office in Madina, Greater Accra",
+      "file": "images/mtn-office-madina.jpg",
+      "alt": "A two-storey grey building with large windows and a yellow MTN band along its front, with a yellow sign reading 'MTN Y'ello Madina' on a lawn beside a wide paved forecourt.",
+      "caption": "An MTN Ghana office in Madina, Greater Accra, photographed in June 2026. The building is shown to identify the network, not because it was involved in the outage.",
+      "credit": "Pre-inz, CC BY-SA 3.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:MTN_Office,_Madina.jpg",
+      "sha256": "00b231cd8826d96f63c0f5cf0726a8ff5e6a1d7a8cd7fe2d3a516e71dae70546",
+      "width": 1920,
+      "height": 1446
+    }
+  ],
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "service": {
+    "state": "back",
+    "claim_id": "c004"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-09",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by MTN Ghana, Scancom PLC, the Parliament of Ghana, the National Communications Authority, the Ministry of Communication, Digital Technology and Innovations, the Bank of Ghana, Pulse Ghana, 3News, MyJoyOnline, The Rio Times, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Nation-level",
+  "size_basis": "MTN Ghana carries most of the country's mobile calls, with about 32 million of 44 million voice subscriptions, and lawmakers described the disruption as nationwide. MTN has not said how many customers lost service.",
+  "who_is_affected": "MTN Ghana customers who could not make calls or use mobile data on Dec 9 and into Dec 10, 2026, most of all in Accra, according to lawmakers. MTN says service is restored. It has not said whether Mobile Money was affected.",
+  "known": [
+    {
+      "text": "MTN Ghana said on Dec 9, 2026 that some customers could not make or receive calls or use the internet because of a technical challenge.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Parliament has summoned the communications minister, MTN Ghana and the National Communications Authority to explain the outage; the minister is due on Dec 11, 2026.",
+      "claim_id": "c006"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What caused the outage, and whether it was an attack.",
+      "question_id": "q001"
+    },
+    {
+      "text": "How many customers lost service, where, and for how long.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Why customers saw very large data balances during the disruption.",
+      "question_id": "q005"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 9-10, 2026",
+      "label": "Calls and data disrupted",
+      "detail": "MTN said on Dec 10 that services were restored",
+      "claim_id": "c004"
+    },
+    {
+      "value": "About 72%",
+      "label": "Share of mobile voice subscriptions",
+      "detail": "32.0 million of 44.2 million in June 2026",
+      "claim_id": "c010"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was the MTN Ghana outage a cyberattack? What has been said",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What went down, and is it back?",
+      "group": "outage",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What Parliament and the regulator have said",
+      "group": "official",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Why people are asking about an attack",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is MTN Ghana?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the MTN Ghana outage"
+    }
+  ]
+}
