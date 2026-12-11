@@ -43,7 +43,7 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "The government confirms an attack on systems run by the secretariat that hosts most of Greece's public digital services. Which systems were hit is not known; the only service reported down is the asset-declaration platform, and whether that is linked is unclear.",
-  "who_is_affected": "Not yet clear. The asset-declaration platform has been down since Dec 4, 2026; outlets expect it back within days with one-time-code login. The minister is reported as saying there are no indications of a personal data leak; the investigation continues.",
+  "who_is_affected": "Not yet clear. The asset-declaration platform has been down since Dec 4, 2026, with no return date. Officials said on Dec 10 that no data leak has been confirmed so far, and Taxisnet users must change passwords from Jan 1, 2027.",
   "known": [
     {
       "text": "Greece's Ministry of Digital Governance says its General Secretariat for Information Systems detected a cyberattack on systems it runs.",
@@ -60,7 +60,7 @@
   ],
   "not_known": [
     {
-      "text": "Which systems were hit, and whether any data was taken. Real.gr reports the minister saw no indications of a leak so far; a newspaper reports, citing no sources, that login details were stolen.",
+      "text": "Which systems were hit, and whether any data was taken. Officials said on Dec 10, 2026 that no leak has been confirmed so far; a newspaper reported, citing no sources, that login details were stolen.",
       "question_id": "q002"
     },
     {
@@ -68,7 +68,7 @@
       "question_id": "q003"
     },
     {
-      "text": "Who was behind it. Reports of North Korean hackers rest on unnamed sources, and other unnamed sources call them inaccurate.",
+      "text": "Who was behind it. Officials said on Dec 10, 2026 they have no indication; reports of North Korean hackers rest on unnamed sources.",
       "question_id": "q004"
     },
     {
