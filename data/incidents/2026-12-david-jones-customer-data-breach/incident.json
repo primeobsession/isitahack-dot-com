@@ -1,0 +1,126 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-david-jones-customer-data-breach",
+  "title": "David Jones customer data breach, Dec 2026",
+  "also_called": [
+    "the David Jones cyber incident",
+    "the David Jones Rewards data breach"
+  ],
+  "subject": {
+    "name": "David Jones",
+    "kind": "other",
+    "about": "David Jones is an Australian premium department store chain, founded in Sydney in 1838, selling fashion, beauty and homewares in stores and online. It has been owned by Anchorage Capital Partners since 2023.",
+    "about_url": "https://en.wikipedia.org/wiki/David_Jones_Limited"
+  },
+  "lead_image": "david-jones-adelaide",
+  "images": [
+    {
+      "id": "david-jones-adelaide",
+      "title": "David Jones department store in Adelaide",
+      "file": "images/david-jones-adelaide.jpg",
+      "alt": "The David Jones department store on a city street in Adelaide, a large tan building with the store's name on its front, beside a sandstone church and a tall apartment tower, under a blue sky.",
+      "caption": "David Jones department store in Adelaide, South Australia, Sep 2026. The store pictured is not known to be part of this incident.",
+      "credit": "Yu Chu Chin, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:David_Jones_department_store_in_Adelaide,_South_Australia_(028A1192).jpg",
+      "sha256": "9f50eb2bea829edfb126f2361c8b745bd561ef7aa113ad0c82845c1e09179367",
+      "width": 1920,
+      "height": 1280
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-11",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by David Jones, Reuters, the ABC, iTnews, any organisation named, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "David Jones is one of Australia's best-known department store chains, with stores across the country and an online shop and Rewards loyalty programme. It has not said how many customers' details were accessed.",
+  "who_is_affected": "David Jones customers whose details are held in its customer information system; the company says it will contact those affected directly. Reset your David Jones password when asked, change any other account that uses the same password, and use emailed Rewards vouchers online or in the app for now.",
+  "known": [
+    {
+      "text": "David Jones says an outside party got unauthorised access to its customer information system.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says names, email and postal addresses, phone numbers, dates of birth and purchase history were accessed.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "In-store use of emailed Rewards vouchers is paused; online and app use continues.",
+      "claim_id": "c004"
+    },
+    {
+      "text": "Customers must reset their account passwords.",
+      "claim_id": "c005"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many customers were affected.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Who got in, how, and exactly when.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Whether anyone outside David Jones has confirmed that no card details were exposed."
+    },
+    {
+      "text": "Whether the breach is linked to other Australian incidents this month.",
+      "question_id": "q005"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 11, 2026",
+      "label": "Breach disclosed",
+      "detail": "Customers to be contacted directly",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Paused",
+      "label": "In-store use of emailed Rewards vouchers",
+      "detail": "Online and app use continues",
+      "claim_id": "c004"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was David Jones hacked? What it has said",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What customer data was accessed?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is David Jones doing, and what should customers do?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What else is happening at David Jones?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the David Jones breach"
+    }
+  ]
+}
