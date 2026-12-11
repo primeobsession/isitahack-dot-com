@@ -1,0 +1,134 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-examsoft-outage-unauthorized-activity",
+  "title": "ExamSoft outage and unauthorized activity, Dec 2026",
+  "also_called": [
+    "the ExamSoft outage",
+    "the Examplify outage",
+    "the ExamSoft cyber incident"
+  ],
+  "subject": {
+    "name": "ExamSoft",
+    "kind": "online-service",
+    "about": "ExamSoft is an exam software company based in Dallas, Texas, owned by Turnitin since 2020. Schools and licensing bodies use its Examplify app to give secure exams on students' own computers.",
+    "about_url": "https://www.turnitin.co.uk/press/turnitin-acquires-examsoft"
+  },
+  "lead_image": "examsoft-status",
+  "images": [
+    {
+      "id": "examsoft-status",
+      "title": "ExamSoft's incident report for its systems outage",
+      "file": "images/examsoft-status.jpg",
+      "alt": "ExamSoft's status page headed 'ExamSoft Systems Outage, Incident Report for ExamSoft', with updates dated Dec 11, 2026 saying the Enterprise and Legacy Portals are still unavailable.",
+      "caption": "Screenshot of ExamSoft's notice, Dec 11, 2026.",
+      "credit": "ExamSoft, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "4ea13634e69bd12cd9a00de30c9f3afb6a71d6d8e88e370b9eeba0745e867d5f",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "incident_type": "outage",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-09",
+  "service": {
+    "state": "down",
+    "claim_id": "c004"
+  },
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by ExamSoft, Turnitin, Microsoft, CISA, the New York State Board of Law Examiners, Boston University, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "ExamSoft runs exams for schools and licensing bodies; Turnitin said in 2020 it served more than 1,900 programs. It went down during end-of-term exams, and law and medical schools have had to move exams.",
+  "who_is_affected": "Students and staff at schools and exam boards that use ExamSoft and Examplify. Exams cannot be downloaded or answers uploaded while it is down; follow your school's or exam board's instructions. Turnitin has not said whether any personal data was affected.",
+  "known": [
+    {
+      "text": "Turnitin says it took ExamSoft offline after Microsoft disclosed a .NET Framework flaw on Dec 8, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Turnitin says it is investigating unauthorized activity with outside cybersecurity experts.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "ExamSoft's portals were still unavailable on the afternoon of Dec 11, 2026.",
+      "claim_id": "c004"
+    },
+    {
+      "text": "Microsoft and CISA say the .NET flaw is being exploited.",
+      "claim_id": "c008"
+    },
+    {
+      "text": "Boston University says exams at its law, medical and dental schools were affected.",
+      "claim_id": "c006"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What the unauthorized activity was, and whether any data was taken.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Whether it is linked to Turnitin's earlier breach.",
+      "question_id": "q004"
+    },
+    {
+      "text": "When ExamSoft will be back."
+    },
+    {
+      "text": "How many schools and students are affected."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 9, 2026",
+      "label": "ExamSoft went down",
+      "detail": "Afternoon, US Central time",
+      "claim_id": "c005"
+    },
+    {
+      "value": "1,900+",
+      "label": "Programs ExamSoft served",
+      "detail": "Turnitin's 2020 figure",
+      "claim_id": "c009"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What caused the ExamSoft outage?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is ExamSoft still down?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Which exams are affected?",
+      "group": "impact",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How widely is ExamSoft used?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the ExamSoft outage"
+    }
+  ]
+}
