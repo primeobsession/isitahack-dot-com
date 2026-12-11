@@ -1,0 +1,131 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-ibc-bank-customer-data-breach",
+  "title": "IBC Bank customer data breach and extortion demand, Nov-Dec 2026",
+  "also_called": [
+    "the International Bank of Commerce hack",
+    "the International Bancshares breach"
+  ],
+  "subject": {
+    "name": "IBC Bank",
+    "kind": "finance",
+    "about": "IBC Bank (International Bank of Commerce) is a bank based in Laredo, Texas, owned by International Bancshares Corporation. The group's banks offer personal and business banking from 166 facilities serving 75 communities in Texas and Oklahoma.",
+    "about_url": "https://www.sec.gov/Archives/edgar/data/315709/000110465926020439/iboc-20251231x10k.htm"
+  },
+  "lead_image": "ibc-bank-eagle-pass",
+  "images": [
+    {
+      "id": "ibc-bank-eagle-pass",
+      "title": "IBC Bank branch in Eagle Pass, Texas",
+      "file": "images/ibc-bank-eagle-pass.jpg",
+      "alt": "A single-storey IBC Bank branch with cream walls, a red tiled roof and a small tower, seen past the branches of a tree, with cars parked in front under a blue sky.",
+      "caption": "An IBC Bank branch on Main Street in Eagle Pass, Texas, photographed in 2008. It is shown to identify the bank; the breach involved records in a cloud account, not this branch.",
+      "credit": "Billy Hathorn, CC BY-SA 3.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:International_Bank_of_Commerce_in_Eagle_Pass,_TX_IMG_1918.JPG",
+      "sha256": "ed6638ee010a9f38846c05a9363279b48759555eee3da4c945fa606f2de67506",
+      "width": 1920,
+      "height": 1440
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-11-25",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by IBC Bank, International Bancshares Corporation, the SEC, The Record, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "IBC is a regional bank with 166 facilities serving 75 communities in Texas and Oklahoma. It has not said how many customers' data was taken.",
+  "who_is_affected": "IBC Bank customers whose names, account numbers, addresses, Social Security numbers and ID numbers were taken. The bank has not said how many, and says it will notify the people affected. It says no money was taken from accounts and the bank is working normally.",
+  "known": [
+    {
+      "text": "IBC Bank's parent company says an attacker got into customer records in an offsite cloud account and took them, on Nov 25-26, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The data taken includes names, account numbers, addresses, Social Security numbers and government ID numbers, the company says.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "The company says the attacker got in by impersonating company staff in messages to an employee, then demanded money.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many customers are affected.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Who was behind it.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Whether anyone outside the bank has confirmed that no customer money was at risk.",
+      "question_id": "q003"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Nov 25-26",
+      "label": "When customer data was taken",
+      "detail": "2026, according to the company's SEC filing",
+      "claim_id": "c004"
+    },
+    {
+      "value": "Dec 8, 2026",
+      "label": "Reported to the SEC",
+      "detail": "Form 8-K filed by International Bancshares",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was IBC Bank hacked? What the company has said",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is customers' money safe?",
+      "group": "money",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "When it happened",
+      "group": "timeline",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who has been told",
+      "group": "official",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is IBC Bank?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the IBC Bank breach"
+    }
+  ]
+}
