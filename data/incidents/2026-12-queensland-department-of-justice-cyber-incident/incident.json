@@ -1,0 +1,128 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-queensland-department-of-justice-cyber-incident",
+  "title": "Queensland Department of Justice phishing attack, Dec 2026",
+  "also_called": [
+    "the Queensland justice department hack",
+    "the Queensland DoJ cyber incident"
+  ],
+  "subject": {
+    "name": "Qld Dept of Justice",
+    "kind": "government",
+    "about": "The Department of Justice is a Queensland Government department in Australia. It works to deliver the state's justice services with fairness, safety and integrity.",
+    "about_url": "https://www.qld.gov.au/justice/help-centre/contact/justice"
+  },
+  "lead_image": "qe2-courts-brisbane",
+  "images": [
+    {
+      "id": "qe2-courts-brisbane",
+      "title": "The Queen Elizabeth II Courts of Law in Brisbane",
+      "file": "images/qe2-courts-brisbane.jpg",
+      "alt": "A tall glass and concrete court building in Brisbane, seen across trees under a clear blue sky.",
+      "caption": "The Queen Elizabeth II Courts of Law in Brisbane. The building is not known to be involved in this incident.",
+      "credit": "Chris Olszewski, CC BY-SA 4.0, via Wikimedia Commons (cropped)",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Queen_Elizabeth_II_Courts_of_Law_seen_from_Albert_Street,_Brisbane_02.jpg",
+      "sha256": "81b99da303586f1b25cf7587686a30e4a653effcbc5aad1d92a150cdb534463a",
+      "width": 1920,
+      "height": 1280
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-09",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Queensland Government, its Department of Justice, ABC News, AAP, Yahoo News Australia, Microsoft, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "A Queensland state government department. 11,200 documents were accessed, the government says, including court files that name victims; how many people are named in them is not yet known.",
+  "who_is_affected": "People named in Department of Justice documents, including some Beenleigh Magistrates Court files and liquor and gaming regulation records. The government says it is working to identify and notify them. Be wary of calls, texts or emails that mention the incident and ask for details.",
+  "known": [
+    {
+      "text": "The Queensland Government says a cyber incident targeted the Department of Justice after a phishing scam.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The minister says staff were tricked on Dec 9, 2026 by someone posing as IT staff on Microsoft Teams.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "The minister says 11,200 documents were accessed.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "About 2,700 are Beenleigh Magistrates Court files; three of the first 240 checked name victims, he says.",
+      "claim_id": "c005"
+    },
+    {
+      "text": "The government says it is working to identify and notify the people affected.",
+      "claim_id": "c011"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who carried out the attack.",
+      "question_id": "q003"
+    },
+    {
+      "text": "How many people are named in the documents."
+    },
+    {
+      "text": "Whether passport or driver's licence photos were among them."
+    },
+    {
+      "text": "Whether anyone outside the government has confirmed that other databases were not affected."
+    }
+  ],
+  "figures": [
+    {
+      "value": "11,200",
+      "label": "Documents accessed",
+      "detail": "The minister's figure",
+      "claim_id": "c003"
+    },
+    {
+      "value": "Dec 9, 2026",
+      "label": "Staff targeted",
+      "detail": "Via a Microsoft Teams call",
+      "claim_id": "c002"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "How did the attacker get in?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What information was accessed?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is the government doing?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What does the Department of Justice do?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Queensland justice phishing attack"
+    }
+  ]
+}
