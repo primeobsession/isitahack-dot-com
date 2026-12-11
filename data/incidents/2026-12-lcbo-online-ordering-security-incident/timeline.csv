@@ -1,4 +1,6 @@
 event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
 t001,2026-12-09,,,stated,"The LCBO identifies an issue affecting lcbo.com, wholesale.lcbo.com and its mobile app and takes the systems offline",c001,
 t002,2026-12-10,,,stated,"The LCBO says it is investigating a security-related incident, that no card data was compromised and that it has contacted Ontario's privacy commissioner",c004,
-t003,2026-12-11T09:26:00-05:00,,,stated,"lcbo.com still shows only a notice that the website is unavailable",c002,
+t003,2026-12-11T09:26:00-05:00,,,stated,lcbo.com still shows only a notice that the website is unavailable,c002,
+t004,2026-12-11T09:39:46-05:00,,,stated,The Canadian Press reports that the LCBO website and app are still offline and that the LCBO expects online services back later in the day,c011,
+t005,2026-12-11T11:11:00-05:00,,,stated,lcbo.com and wholesale.lcbo.com still show only a notice that the website is unavailable,c002,
