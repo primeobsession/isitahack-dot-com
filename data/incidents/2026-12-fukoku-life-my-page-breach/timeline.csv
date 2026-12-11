@@ -2,3 +2,4 @@ event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,note
 t001,2026-12-01,,,stated,"Fukoku detects a large amount of unusual access to its customer My Page, finds unauthorised access by a third party and stops My Page",c002,
 t002,2026-12-02,,,stated,"Fukoku announces that customers' personal data leaked; about 520,000 customers may be affected",c003,
 t003,2026-12-08,,,stated,"Fukoku's second report: data of 322,234 customers leaked, 205,477 with bank account details, and deposit balances also leaked",c003,
+t004,2026-12-09,,,stated,"Fukoku updates its second report: 321,917 customers' data leaked, 205,228 with bank account details, after removing policyholders whose access was legitimate",c003,
