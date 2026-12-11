@@ -1,0 +1,125 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-bq-wickes-travis-perkins-websites-offline",
+  "title": "B&Q, Wickes and Travis Perkins websites offline, Dec 2026",
+  "also_called": [
+    "the B&Q website outage",
+    "the Wickes website outage",
+    "the Travis Perkins cyber incident"
+  ],
+  "subject": {
+    "name": "B&Q, Wickes and TP",
+    "kind": "other",
+    "about": "B&Q is a British home improvement retailer owned by Kingfisher plc, an international home improvement company with over 1,800 stores in seven European countries. Wickes, a home improvement retailer, and Travis Perkins, a builders' merchant, are separate British companies; this page covers all three.",
+    "about_url": "https://www.kingfisher.com/about-us"
+  },
+  "lead_image": "wickes-store",
+  "images": [
+    {
+      "id": "wickes-store",
+      "title": "A Wickes store in Guildford",
+      "file": "images/wickes-store.jpg",
+      "alt": "A large single-storey Wickes store with a blue and red sign, seen across a car park full of cars under a cloudy sky.",
+      "caption": "A Wickes store in Guildford, England, photographed in January 2012. Stores are not known to be affected; it is the companies' websites that went offline.",
+      "credit": "Stacey Harris, CC BY-SA 2.0, via Wikimedia Commons (Geograph)",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Wickes_DIY_store,_Guildford_-_geograph.org.uk_-_2778932.jpg",
+      "sha256": "1b60f88c0d8789ed8063e4db08daa5c6fd5c3e723833cfb1ee4ff6578e84a923",
+      "width": 1920,
+      "height": 1440
+    }
+  ],
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "service": {
+    "state": "down",
+    "claim_id": "c001"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-10",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by B&Q, Kingfisher, Wickes, Travis Perkins, Sophos, the BBC, The Guardian, AOL, LBC, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "The online shops of three of Britain's biggest home improvement and building-materials businesses were offline at once: B&Q (part of Kingfisher, with over 1,800 stores across Europe), Wickes, and Travis Perkins (about 1,500 locations). How many customers' details, if any, were reached is not known.",
+  "who_is_affected": "People and trades in the UK who buy online from diy.com, wickes.co.uk or travisperkins.co.uk. Travis Perkins says it is still trading; whether stores are affected is not known. Be wary of unexpected emails or calls that mention these companies.",
+  "known": [
+    {
+      "text": "On Dec 11, 2026 the B&Q, Wickes and Travis Perkins websites all showed only maintenance or holding pages.",
+      "claim_id": "c001"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether anyone got into the companies' systems, and whether that is why the websites are down.",
+      "question_id": "q001"
+    },
+    {
+      "text": "Whether the three outages share one cause, such as a supplier the companies have in common.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Whether any customer or staff data was taken.",
+      "question_id": "q003"
+    },
+    {
+      "text": "When the websites will be back."
+    }
+  ],
+  "figures": [
+    {
+      "value": "3",
+      "label": "Retailers' websites offline",
+      "detail": "diy.com, wickes.co.uk and travisperkins.co.uk on Dec 11, 2026",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Dec 10, 2026",
+      "label": "Travis Perkins alerted",
+      "detail": "To a cybersecurity incident on its systems, it says",
+      "claim_id": "c004"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Were they hacked? What the companies have said",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Are the websites back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who claims to have taken data?",
+      "group": "claims",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Are the stores affected?",
+      "group": "stores",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who are B&Q, Wickes and Travis Perkins?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the website outages"
+    }
+  ]
+}
