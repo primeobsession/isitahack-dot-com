@@ -1,0 +1,125 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-gumtree-user-data-breach",
+  "title": "Gumtree user data breach, Dec 2026",
+  "also_called": [
+    "the Gumtree security incident",
+    "the Gumtree cyber data breach"
+  ],
+  "subject": {
+    "name": "Gumtree",
+    "kind": "online-service",
+    "about": "Gumtree is a UK online classifieds site, founded in 2000, where people buy and sell second-hand goods and advertise jobs, property, cars and services. It says it helps more than 14 million people in the UK each month.",
+    "about_url": "https://www.gumtree.com/info/life/about-us/"
+  },
+  "lead_image": "gumtree-notice",
+  "images": [
+    {
+      "id": "gumtree-notice",
+      "title": "Gumtree's notice about its December 2026 security incident",
+      "file": "images/gumtree-notice.jpg",
+      "alt": "Gumtree's Help Centre page headed 'Gumtree Security Incident: December 2026', dated December 11, 2026, with an 'At a Glance' table saying there was temporary unauthorised access to part of Gumtree's systems and that some basic user account and contact details were copied.",
+      "caption": "Screenshot of Gumtree's notice, Dec 11, 2026.",
+      "credit": "Gumtree, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "f883577e10b09415a2d803cc92be216c10e98bd5d1f3b40732a5774261805f92",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-11",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Gumtree, the Information Commissioner's Office, The Independent, Yahoo News, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Gumtree is one of the UK's largest classifieds sites and says it helps more than 14 million people a month. It has not said how many users' details were copied; only users it emailed on Dec 11, 2026 are affected, it says.",
+  "who_is_affected": "Gumtree users who received its email of Dec 11, 2026. Change your Gumtree password by going to gumtree.com or the app yourself, and change any other account that uses the same password. Be wary of emails, texts or calls claiming to be from Gumtree.",
+  "known": [
+    {
+      "text": "Gumtree says someone got unauthorised access to part of its systems and copied some user details.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Gumtree says the copied details were names, email addresses, hashed passwords and, for some users, phone numbers.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Gumtree emailed affected users on Dec 11, 2026.",
+      "claim_id": "c005"
+    },
+    {
+      "text": "Gumtree says it brought in outside specialists and told the Information Commissioner's Office.",
+      "claim_id": "c007"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many users were affected.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Who got in, and how.",
+      "question_id": "q004"
+    },
+    {
+      "text": "When the access happened and how long it lasted."
+    },
+    {
+      "text": "Whether anyone outside Gumtree has confirmed that no financial details were copied."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 11, 2026",
+      "label": "Users told",
+      "detail": "By email, with a Help Centre notice",
+      "claim_id": "c005"
+    },
+    {
+      "value": "14 million+",
+      "label": "People Gumtree says it helps each month",
+      "detail": "In the UK; not the number affected",
+      "claim_id": "c009"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Gumtree hacked? What it has said",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What user data was copied?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is Gumtree doing, and what should users do?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How big is Gumtree?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Gumtree breach"
+    }
+  ]
+}
