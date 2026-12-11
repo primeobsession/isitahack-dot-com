@@ -1,0 +1,133 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-attorney-generals-department-fdr-register-breach",
+  "title": "Australian Attorney-General's Department family dispute register breach, Dec 2026",
+  "also_called": [
+    "the Attorney-General's Department hack",
+    "the FDR register breach"
+  ],
+  "subject": {
+    "name": "AG's Department",
+    "kind": "government",
+    "about": "The Attorney-General's Department is the Australian Government department responsible for federal law and the justice system. Among other things it keeps the register used to check that a family dispute resolution practitioner is accredited.",
+    "about_url": "https://en.wikipedia.org/wiki/Attorney-General%27s_Department_(Australia)"
+  },
+  "lead_image": "agd-barton",
+  "images": [
+    {
+      "id": "agd-barton",
+      "title": "The Attorney-General's Department building in Barton, Canberra",
+      "file": "images/agd-barton.jpg",
+      "alt": "A modern office building of glass and grey panels in Canberra, with a glass canopy over the entrance bearing the Australian coat of arms, under a blue sky.",
+      "caption": "The Attorney-General's Department building in the Canberra suburb of Barton.",
+      "credit": "Bidgee, CC BY-SA 3.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Attorney-General%27s_Department.jpg",
+      "sha256": "78df8ce4093955d98aa868ffa5987902f495d5e8ef9031d2bba17e87d2d2779f",
+      "width": 1600,
+      "height": 956
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-10",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Attorney-General's Department, the Australian Government, the Office of the Australian Information Commissioner, the Australian Signals Directorate, ABC News, Australian Cyber Security Magazine, IDCare, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "A federal department's register of about 2,500 practitioners across Australia. The department has not said how many were affected; the public who use family dispute resolution are not on the register, it says.",
+  "who_is_affected": "Family dispute resolution practitioners on the register, including applicants and those whose accreditation was cancelled or suspended. The department is notifying them and urges them to watch for unexpected contact, consider their safety and report threats to police.",
+  "known": [
+    {
+      "text": "The department says someone gained unauthorised access to personal information in its Family Dispute Resolution register.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says names, gender, contact details, home addresses and dates of birth may have been accessed.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "The register holds information on about 2,500 practitioners.",
+      "claim_id": "c005"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many practitioners' details were actually accessed.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Who gained access, what the vulnerability was, and when the access began.",
+      "question_id": "q005"
+    }
+  ],
+  "figures": [
+    {
+      "value": "~2,500",
+      "label": "Practitioners on the register",
+      "detail": "The whole register, not a count of people affected",
+      "claim_id": "c005"
+    },
+    {
+      "value": "Dec 10, 2026",
+      "label": "Breach confirmed",
+      "detail": "The department's statement",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was the department hacked? What it has said",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What information was exposed, and whose?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who did it?",
+      "group": "who",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is the register still online?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What should practitioners do?",
+      "group": "advice",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who has been told",
+      "group": "official",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is the Attorney-General's Department?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the register breach"
+    }
+  ]
+}
