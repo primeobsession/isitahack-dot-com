@@ -37,13 +37,13 @@
   },
   "status": "monitoring",
   "incident_date": "2026-12-08",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by CGI, the State of Illinois, the State of Iowa, the State of Arizona, the State of Colorado, the State of Wyoming, the State of Utah, the State of Michigan, the State of Maine, the US Department of Labor, FOX 32 Chicago, KCCI, AZFamily, FOX 10 Phoenix, The Maine Wire, The Associated Press, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by CGI, the State of Illinois, the State of Iowa, the State of Arizona, the State of Colorado, the State of Wyoming, the State of Utah, the State of Michigan, the State of Maine, the State of Nevada, the US Department of Labor, FOX 32 Chicago, KCCI, AZFamily, FOX 10 Phoenix, The Maine Wire, The Associated Press, News 3 Las Vegas, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "CGI took every CGI Advantage system it hosts offline, stopping state payment systems for employees, retirees and suppliers in at least Illinois, Iowa, Colorado and Arizona, which alone has about 39,000 staff. Illinois says Utah, Wyoming and Michigan were hit too; Maine's payments are stopped.",
-  "who_is_affected": "State employees, retirees and suppliers paid through state systems CGI hosts, in Illinois, Iowa, Colorado, Arizona and Maine among others. Illinois says at worst under 7,500 state paychecks will be a business day late; Maine cannot pay outside parties; Arizona is rerunning its Nov 26 payroll.",
+  "size_basis": "CGI took every CGI Advantage system it hosts offline, stopping state payment systems for employees, retirees and suppliers in at least Illinois, Iowa, Colorado, Arizona, Maine and Nevada. Arizona alone has about 39,000 staff. Illinois says Utah, Wyoming and Michigan were hit too.",
+  "who_is_affected": "State employees, retirees and suppliers paid through state systems CGI hosts, in Illinois, Iowa, Colorado, Arizona, Maine and Nevada. Illinois says at worst under 7,500 state paychecks will be a business day late; Maine cannot pay outside parties; Arizona is rerunning its Nov 26 payroll.",
   "known": [
     {
       "text": "CGI says that on Dec 8, 2026 it found suspicious activity on one of its servers from someone trying to get into its CGI Advantage databases.",
@@ -100,10 +100,10 @@
       "claim_id": "c001"
     },
     {
-      "value": "8 states",
+      "value": "9 states",
       "label": "Named as affected",
-      "detail": "Illinois, Iowa, Colorado, Arizona, Maine; Illinois adds Utah, Wyoming, Michigan",
-      "claim_id": "c019"
+      "detail": "Illinois, Iowa, Colorado, Arizona, Maine, Nevada, Utah, Wyoming, Michigan",
+      "claim_id": "c023"
     }
   ],
   "sections": [
