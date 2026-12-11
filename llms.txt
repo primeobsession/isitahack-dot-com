@@ -439,6 +439,8 @@
 - [Gumtree user data breach, Dec 2026 (HTML)](https://isitahack.com/incidents/2026-12-gumtree-user-data-breach.html): the same report as a web page.
 - [Claimed sale of personal data on 11 million people in Portugal, Dec 2026](https://isitahack.com/incidents/2026-12-portugal-11-million-records-sale-claim.md): the report as Markdown (still monitored). Built from its data folder.
 - [Claimed sale of personal data on 11 million people in Portugal, Dec 2026 (HTML)](https://isitahack.com/incidents/2026-12-portugal-11-million-records-sale-claim.html): the same report as a web page.
+- [David Jones customer data breach, Dec 2026](https://isitahack.com/incidents/2026-12-david-jones-customer-data-breach.md): the report as Markdown (still monitored). Built from its data folder.
+- [David Jones customer data breach, Dec 2026 (HTML)](https://isitahack.com/incidents/2026-12-david-jones-customer-data-breach.html): the same report as a web page.
 
 ## Data (typed incident format: UTF-8, RFC 4180 CSV with a header row; see Format below)
 - [data/incidents/2026-11-microsoft-365-outage/](https://isitahack.com/data/incidents/2026-11-microsoft-365-outage/): the folder the Microsoft 365 report is built from: incident.json, claims.csv, sources.csv, timeline.csv, questions.csv, update_log.csv and notes/.
@@ -870,6 +872,7 @@
 - [data/incidents/2026-12-rhaetian-railway-booking-platform-breach/](https://isitahack.com/data/incidents/2026-12-rhaetian-railway-booking-platform-breach/): the folder the Rhaetian Railway (RhB) booking platform breach, Switzerland, Dec 2026 report is built from.
 - [data/incidents/2026-12-gumtree-user-data-breach/](https://isitahack.com/data/incidents/2026-12-gumtree-user-data-breach/): the folder the Gumtree user data breach, Dec 2026 report is built from.
 - [data/incidents/2026-12-portugal-11-million-records-sale-claim/](https://isitahack.com/data/incidents/2026-12-portugal-11-million-records-sale-claim/): the folder the Claimed sale of personal data on 11 million people in Portugal, Dec 2026 report is built from.
+- [data/incidents/2026-12-david-jones-customer-data-breach/](https://isitahack.com/data/incidents/2026-12-david-jones-customer-data-breach/): the folder the David Jones customer data breach, Dec 2026 report is built from.
 
 ## For search engines
 - [sitemap.xml](https://isitahack.com/sitemap.xml): every page, with each incident's last update.
