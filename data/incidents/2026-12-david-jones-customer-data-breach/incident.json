@@ -9,7 +9,7 @@
   "subject": {
     "name": "David Jones",
     "kind": "other",
-    "about": "David Jones is an Australian premium department store chain, founded in Sydney in 1838, selling fashion, beauty and homewares in stores and online. It has been owned by Anchorage Capital Partners since 2023.",
+    "about": "David Jones is an Australian premium department store chain, founded in Sydney in 1838, selling fashion, beauty and homewares in stores and online. The private equity firm Anchorage Capital Partners bought it in December 2022.",
     "about_url": "https://en.wikipedia.org/wiki/David_Jones_Limited"
   },
   "lead_image": "david-jones-adelaide",
@@ -32,7 +32,7 @@
   "answer_group": "hack-stated",
   "status": "monitoring",
   "incident_date": "2026-12-11",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by David Jones, Reuters, the ABC, iTnews, any organisation named, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by David Jones, Anchorage Capital Partners, Reuters, the ABC, iTnews, any organisation named, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
@@ -41,7 +41,7 @@
   "who_is_affected": "David Jones customers whose details are held in its customer information system; the company says it will contact those affected directly. Reset your David Jones password when asked, change any other account that uses the same password, and use emailed Rewards vouchers online or in the app for now.",
   "known": [
     {
-      "text": "David Jones says an outside party got unauthorised access to its customer information system.",
+      "text": "David Jones says there was unauthorised access to its customer information system.",
       "claim_id": "c001"
     },
     {
