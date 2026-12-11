@@ -1,0 +1,137 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-us-cyber-command-networks-breach",
+  "title": "US Cyber Command networks breach and Pentagon software shutdown, Dec 2026",
+  "also_called": [
+    "the Cyber Command hack",
+    "the USCYBERCOM breach"
+  ],
+  "subject": {
+    "name": "US Cyber Command",
+    "kind": "government",
+    "about": "US Cyber Command is one of the unified combatant commands of the US Department of Defense. It directs the department's cyberspace operations and shares a campus with the National Security Agency at Fort Meade, Maryland.",
+    "about_url": "https://en.wikipedia.org/wiki/United_States_Cyber_Command"
+  },
+  "lead_image": "fort-meade-nsa-campus",
+  "images": [
+    {
+      "id": "fort-meade-nsa-campus",
+      "title": "The National Security Agency's headquarters at Fort Meade, Maryland",
+      "file": "images/fort-meade-nsa-campus.jpg",
+      "alt": "An aerial view of two large black glass office blocks and lower white and grey buildings surrounded by wide car parks, with woodland behind.",
+      "caption": "The National Security Agency's headquarters at Fort Meade, Maryland, the campus Cyber Command shares. An undated NSA photograph; it does not show the networks reported breached.",
+      "credit": "National Security Agency, public domain, via Wikimedia Commons",
+      "rights": "public-domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:National_Security_Agency_headquarters,_Fort_Meade,_Maryland.jpg",
+      "sha256": "ea562a9dd55dc9aee4ee1e19936e37d93f2bb9b9bf5d7738b164c1be16dc0a64",
+      "width": 1920,
+      "height": 1440
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-reported",
+  "status": "monitoring",
+  "incident_date": "2026-12-10",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by US Cyber Command, the US Department of Defense, the National Security Agency, the US Air Force, NBC News, Nextgov/FCW, The Jerusalem Post, Newsweek, Insurance Business, Wikipedia, Hacker News, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Nation-level potential",
+  "size_basis": "Potential only: Cyber Command runs US military cyber operations, so a breach of its networks would be a national security matter. What is actually known is that two internal networks were reportedly reached; nobody has said what was seen or taken.",
+  "who_is_affected": "No member of the public is known to be affected. The reports concern internal US military networks and the Pentagon's software development platforms; the department says its functions remain fully operational.",
+  "known": [
+    {
+      "text": "Two outlets, NBC News and Nextgov/FCW, each cite their own unnamed sources saying foreign hackers went after US Cyber Command.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "The Defense Department took several software development platforms offline on Dec 4, 2026; it calls the downtime planned.",
+      "claim_id": "c007"
+    },
+    {
+      "text": "Cyber Command and the Defense Department have not addressed the reported intrusion.",
+      "claim_id": "c006"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether the intruders saw or took anything, and for how long they were in.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Who was behind it; no government has said.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Whether it is connected to the software platform shutdown or the Air Force Cloud One breach.",
+      "question_id": "q006"
+    }
+  ],
+  "figures": [
+    {
+      "value": "2",
+      "label": "Networks reportedly reached",
+      "detail": "Internal networks, according to NBC News",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Dec 4, 2026",
+      "label": "Software platforms taken offline",
+      "detail": "Ordered by the Defense Department",
+      "claim_id": "c007"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was US Cyber Command hacked? What has been reported",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who was behind it?",
+      "group": "who",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What the Defense Department has said",
+      "group": "official",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Why were Pentagon software platforms shut down?",
+      "group": "software",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it connected to other recent breaches?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What people are asking online",
+      "group": "questions",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is US Cyber Command?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Cyber Command reports"
+    }
+  ]
+}
