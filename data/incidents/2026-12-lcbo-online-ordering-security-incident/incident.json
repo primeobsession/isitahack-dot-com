@@ -1,0 +1,130 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-lcbo-online-ordering-security-incident",
+  "title": "LCBO website, app and online ordering offline after a security incident, Dec 2026",
+  "also_called": [
+    "the LCBO website outage",
+    "the LCBO security incident"
+  ],
+  "subject": {
+    "name": "LCBO",
+    "kind": "government",
+    "about": "The Liquor Control Board of Ontario (LCBO) is an Ontario government agency that sells and distributes alcohol across the province. It runs more than 660 stores and an online shop, and transfers its profits to the province.",
+    "about_url": "https://www.pas.gov.on.ca/Home/Agency/237"
+  },
+  "lead_image": "lcbo-store",
+  "images": [
+    {
+      "id": "lcbo-store",
+      "title": "An LCBO store on Dundas Street West, Toronto",
+      "file": "images/lcbo-store.jpg",
+      "alt": "The front of an LCBO liquor store with beige walls, large LCBO lettering and green awnings, under a cloudy sky.",
+      "caption": "An LCBO store on Dundas Street West, Toronto, November 2026. The LCBO says its stores are not affected by the incident.",
+      "credit": "Dillan Payne, CC BY-SA 4.0, via Wikimedia Commons (cropped)",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:LCBO_Store_-_2290_Dundas_Street_West_in_Toronto,_November_6_2026.jpg",
+      "sha256": "fe08c1011783585016b07f119a222523a0ec313f3ec4479cdafd9835269ff311",
+      "width": 1860,
+      "height": 1240
+    }
+  ],
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "service": {
+    "state": "down",
+    "claim_id": "c002"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-09",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Liquor Control Board of Ontario, the Government of Ontario, the Information and Privacy Commissioner of Ontario, iPhone in Canada, The Hamilton Independent, MobileSyrup, The Canadian Press, Global News, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "The LCBO's online shop, wholesale ordering and app serve customers, bars, restaurants and stores across Ontario. Its more than 660 stores are open, and it has not said how many customers' details, if any, were reached.",
+  "who_is_affected": "People in Ontario who order from lcbo.com or the LCBO app, and the businesses that order through its wholesale site. LCBO stores are open as usual. The LCBO says card details were not compromised and is checking whether contact details were reached; be wary of unexpected emails or calls about it.",
+  "known": [
+    {
+      "text": "The LCBO took lcbo.com, its wholesale ordering site and its app offline on Dec 9, 2026 and says it is investigating a security-related incident.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "lcbo.com was still unavailable on the morning of Dec 11, 2026.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What the incident was, whether anyone got into the LCBO's systems, and who was behind it.",
+      "question_id": "q001"
+    },
+    {
+      "text": "Whether customers' contact details were reached, and how many customers.",
+      "question_id": "q003"
+    },
+    {
+      "text": "When online ordering will be back. The LCBO's expected return on Dec 10, 2026 has passed."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 9, 2026",
+      "label": "Systems taken offline",
+      "detail": "lcbo.com, wholesale.lcbo.com and the LCBO app",
+      "claim_id": "c001"
+    },
+    {
+      "value": "660+",
+      "label": "LCBO stores",
+      "detail": "Open as usual, the LCBO says",
+      "claim_id": "c010"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was the LCBO hacked? What it has said",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is the LCBO website back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was customer data taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is the LCBO doing?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Has this happened to the LCBO before?",
+      "group": "history",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How big is the LCBO?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the LCBO outage"
+    }
+  ]
+}
