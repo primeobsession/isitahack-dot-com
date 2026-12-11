@@ -1,0 +1,147 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-avant-data-breach",
+  "title": "Avant data breach affecting about 11 million people, disclosed Dec 2026",
+  "also_called": [
+    "the Avant data breach",
+    "the AvantCredit breach"
+  ],
+  "subject": {
+    "name": "Avant",
+    "kind": "finance",
+    "about": "Avant is an online lender based in Chicago, founded in 2012. It offers personal loans and credit cards through its website and app, and says it has served more than 4 million customers.",
+    "about_url": "https://www.avant.com/about-us"
+  },
+  "lead_image": "avant-notice",
+  "images": [
+    {
+      "id": "avant-notice",
+      "title": "Avant's notice of data breach on its website",
+      "file": "images/avant-notice.jpg",
+      "alt": "Avant's web page headed 'Subject: NOTICE OF DATA BREACH', with sections 'What Happened?' and 'What Information Was Involved?' describing access through a vendor's credentials and the kinds of personal data involved.",
+      "caption": "Screenshot of Avant's notice, Dec 11, 2026.",
+      "credit": "Avant, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "16b63d1a291940641b992d0ee678d87378eeaf0bef7809932f00876d1fadbb65",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-04-08",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Avant, TransUnion, the Oregon Department of Justice, the State of Vermont, WCAX, CyberInsider, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Avant's report to Oregon counts 10,986,148 people across the US, and the data can include Social Security numbers and bank account numbers.",
+  "who_is_affected": "Avant customers and loan applicants whose data it stored; Avant has not said how many are customers. People it notifies get 24 months of free TransUnion credit monitoring, and Avant advises watching bank statements and credit reports.",
+  "known": [
+    {
+      "text": "Avant says an unauthorized third party reached data it stores by using a vendor's login credentials.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Avant says the earliest access was on April 8, 2026, and it spotted the intrusion on Oct 27, 2026.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Avant's report to Oregon on Dec 7, 2026 counts 10,986,148 people affected.",
+      "claim_id": "c004"
+    },
+    {
+      "text": "Avant says the data can include Social Security numbers, dates of birth, government ID and bank account numbers.",
+      "claim_id": "c003"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether the data was copied out of Avant's systems.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Which vendor's login was used.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Whether the N0n extortion group's claim to hold applicants' credit reports is true.",
+      "question_id": "q005"
+    }
+  ],
+  "figures": [
+    {
+      "value": "10,986,148",
+      "label": "People affected",
+      "detail": "Avant's report to Oregon, Dec 7, 2026",
+      "claim_id": "c004"
+    },
+    {
+      "value": "Apr 8, 2026",
+      "label": "Earliest unauthorized access",
+      "detail": "Avant's notice",
+      "claim_id": "c002"
+    },
+    {
+      "value": "Oct 27, 2026",
+      "label": "Intrusion spotted",
+      "detail": "Avant's notice",
+      "claim_id": "c002"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Avant hacked? What Avant has said",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was involved, and how many people?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Which vendor was it?",
+      "group": "vendor",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who says they did it?",
+      "group": "claim",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has Avant done since?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What should people do?",
+      "group": "advice",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is Avant?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Avant breach"
+    }
+  ]
+}
