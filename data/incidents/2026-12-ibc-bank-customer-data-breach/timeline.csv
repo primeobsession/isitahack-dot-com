@@ -1,0 +1,5 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-11-25,,On or about Nov 25 2026,stated,An attacker gains access to IBC Bank records held in an offsite cloud account and begins taking data,c004,
+t002,2026-11-26,,Nov 26 2026,stated,IBC learns of the breach when the attacker contacts it claiming to have customer data and demanding money,c001,
+t003,2026-12-02,,Dec 2 2026,stated,IBC's parent company decides the incident is material under securities law,c011,
+t004,2026-12-08,,Dec 8 2026,stated,International Bancshares reports the breach to the SEC,c001,
