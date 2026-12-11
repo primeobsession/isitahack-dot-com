@@ -32,7 +32,7 @@
   "answer_group": "hack-stated",
   "status": "monitoring",
   "incident_date": "2026-11-29",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Bazaarvoice, dm-drogerie markt, Berliner Kurier, Sephora, Academy Sports + Outdoors, River Island, Kiehl's, Lancôme, Castrol, HEMA, NL Times, Rebel Sport, Hornbach, ChannelPartner, Noel Leeming, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Bazaarvoice, dm-drogerie markt, Berliner Kurier, Sephora, Academy Sports + Outdoors, River Island, Kiehl's, Lancôme, Castrol, HEMA, NL Times, Rebel Sport, Hornbach, ChannelPartner, Noel Leeming, Rossmann, Pharmazeutische Zeitung, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
@@ -71,7 +71,7 @@
       "question_id": "q004"
     },
     {
-      "text": "Whose credentials were used to get in, and who used them.",
+      "text": "Whose credentials were used to get in. Bazaarvoice names a group called n0n as the attacker; nobody outside it has confirmed that.",
       "question_id": "q006"
     }
   ],
