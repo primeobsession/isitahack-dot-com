@@ -1,0 +1,147 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-epal-lisbon-water-cyberattack",
+  "title": "EPAL Lisbon water company cyberattack and data breach, Dec 2026",
+  "also_called": [
+    "the Águas de Portugal cyberattack",
+    "the ataque informático à EPAL"
+  ],
+  "subject": {
+    "name": "EPAL",
+    "kind": "other",
+    "about": "EPAL (Empresa Portuguesa das Águas Livres) is a Portuguese water company wholly owned by the state. It collects, treats and distributes drinking water, supplying about three million people in and around Lisbon.",
+    "about_url": "https://www.gov.pt/entidades/epal-empresa-portuguesa-das-aguas-livres"
+  },
+  "lead_image": "aguas-livres-aqueduct",
+  "images": [
+    {
+      "id": "aguas-livres-aqueduct",
+      "title": "The Águas Livres Aqueduct in Lisbon",
+      "file": "images/aguas-livres-aqueduct.jpg",
+      "alt": "The tall stone arches of the Águas Livres Aqueduct crossing a green valley under a blue sky, with a road and street lamps in the foreground.",
+      "caption": "The Águas Livres Aqueduct, Lisbon's 18th-century aqueduct, from which EPAL takes its name. It is shown to identify the company; the attack hit its computer systems, not this structure.",
+      "credit": "Leila Borges, CC BY 4.0, via Wikimedia Commons (cropped)",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aqueduto_das_%C3%81guas_Livres_Lisboa.jpg",
+      "sha256": "60926382c4202ac5a4e6553745d6d2ea74448d5cbc8e4f762909267fed07762f",
+      "width": 1920,
+      "height": 1290
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c005"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-08",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by EPAL, Águas de Portugal, the Portuguese government, Lusa, Diário de Notícias, Observador, Pplware, Postal, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "EPAL supplies drinking water to about three million people in and around Lisbon. It says water supply was not affected; personal data of an unknown number of its staff and direct customers was reached.",
+  "who_is_affected": "EPAL's employees and direct customers, whose personal data the company says was reached; it has not said how many or which data. Its website is offline, but the MyAqua app, the epalnet online counter and the phone line work.",
+  "known": [
+    {
+      "text": "EPAL says a cyberattack on Dec 8, 2026 affected part of its computer systems, and it took its website offline.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "On Dec 10, EPAL said the attackers reached personal data of its employees and direct customers.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "EPAL has filed a criminal complaint and is working with the national cybersecurity centre, the data protection authority and the Judicial Police.",
+      "claim_id": "c006"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Which personal data was taken, and how many people are affected.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Who carried out the attack. A group's claim of responsibility has not been confirmed.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Whether anyone besides EPAL has confirmed that water supply and quality were not affected.",
+      "question_id": "q002"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 8, 2026",
+      "label": "Attack announced",
+      "detail": "EPAL's first statement",
+      "claim_id": "c001"
+    },
+    {
+      "value": "3 million",
+      "label": "People EPAL supplies with water",
+      "detail": "Approximate figure from the Portuguese government's services portal",
+      "claim_id": "c010"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was EPAL hacked? What the company has said",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was reached?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is the water safe?",
+      "group": "water",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is EPAL's website back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who says they did it?",
+      "group": "claim",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who is investigating",
+      "group": "official",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it linked to the Justice Ministry website attack?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is EPAL?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the EPAL cyberattack"
+    }
+  ]
+}
