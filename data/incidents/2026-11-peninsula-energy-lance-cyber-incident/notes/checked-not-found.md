@@ -6,4 +6,4 @@ We looked for these and did not find them as of Nov 26, 2026.
 - A restart date for the Lance operation.
 - A discussion thread about the incident on Hacker News with any comments.
 
-Checked again on Dec 9, 2026, and still not found: any Peninsula Energy announcement newer than its Nov 30 notices, any announced restart of Lance, any statement from a US agency or the Wyoming regulator on the incident, and any claim of responsibility.
+Checked again on Dec 9 and Dec 11, 2026, and still not found: any Peninsula Energy announcement newer than its Nov 30 notices, any announced restart of Lance, any statement from a US agency or the Wyoming regulator on the incident, and any claim of responsibility.
