@@ -42,7 +42,7 @@
   "verdict_approved_at": null,
   "size": "Nation-level",
   "size_basis": "The attack took national government services offline across Czechia: the Interior Ministry, police and fire service websites, the Citizen Portal used to deal with government offices, and the eDoklady digital ID app. Emergency lines kept working, the police and fire service say.",
-  "who_is_affected": "People in Czechia who need an ID card, passport or driving licence, and users of the Citizen Portal, the Public Administration Portal, eDoklady and, Prague says, the MOJE daně tax portal. The ministry advises carrying a physical ID card. Emergency lines kept working, the police and fire service say.",
+  "who_is_affected": "People in Czechia who need ID cards, passports or driving licences: offices again take ID and passport applications, the ministry was reported to say on Dec 11, 2026, but other document work is limited. Also users of the Citizen Portal, eDoklady and Prague's tax portal. Carry a physical ID card.",
   "known": [
     {
       "text": "The Interior Ministry says an ongoing attack forced it to disconnect its systems on the evening of Dec 10, 2026.",
@@ -57,7 +57,7 @@
       "claim_id": "c005"
     },
     {
-      "text": "The ministry has shut down its administrative register systems as a precaution, so offices cannot handle ID cards, passports or driving licences on Dec 11, 2026.",
+      "text": "The ministry shut down its administrative register systems as a precaution, which stopped ID card, passport, driving licence and population register work in offices on the morning of Dec 11, 2026.",
       "claim_id": "c011"
     }
   ],
