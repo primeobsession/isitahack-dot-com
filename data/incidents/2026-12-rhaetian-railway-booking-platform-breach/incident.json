@@ -43,7 +43,7 @@
   "verdict_approved_at": null,
   "size": "Regional",
   "size_basis": "RhB has told about 22,000 customers with upcoming bookings; anyone who booked through its online platform may be affected. Tickets are still sold through SBB and at station counters, RhB says.",
-  "who_is_affected": "People who booked RhB, Glacier Express, Bernina Express or Landwasserwelt tickets on RhB's online shop. Buy tickets through SBB's website or app, or at a station counter, until the shop is back. Be wary of unexpected calls or emails claiming to be from RhB.",
+  "who_is_affected": "People who booked RhB, Glacier Express, Bernina Express or Landwasserwelt tickets online, with or without an account. Orders already placed stay valid, RhB says. Buy new tickets through SBB or at a station counter. Be wary of calls or emails claiming to be from RhB.",
   "known": [
     {
       "text": "RhB says unauthorised people got into its online booking platform, which an outside partner runs.",
@@ -52,6 +52,10 @@
     {
       "text": "RhB says customers' names, dates of birth, contact details, addresses and orders were probably accessed.",
       "claim_id": "c002"
+    },
+    {
+      "text": "RhB says its booking platforms for customers and for sales partners were affected, including bookings made without an account.",
+      "claim_id": "c011"
     },
     {
       "text": "RhB has told about 22,000 customers with future bookings, reported the incident to Swiss authorities and filed a criminal complaint.",
@@ -126,6 +130,12 @@
       "type": "claims",
       "title": "How big is the Rhaetian Railway?",
       "group": "about",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Has RhB had a breach before?",
+      "group": "context",
       "open": true
     },
     {
