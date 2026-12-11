@@ -1,0 +1,131 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-ryanair-apexx-payment-provider-breach",
+  "title": "Ryanair customer data exposed in APEXX payment provider breach, Dec 2026",
+  "also_called": [
+    "the Ryanair data breach",
+    "the APEXX data breach"
+  ],
+  "subject": {
+    "name": "Ryanair",
+    "kind": "aviation",
+    "about": "Ryanair is an Irish low-cost airline based in Swords, County Dublin, founded in 1984. Its parent, Ryanair Holdings, also runs Buzz, Malta Air, Lauda Europe and Ryanair UK, and it is Europe's largest airline by passengers carried.",
+    "about_url": "https://en.wikipedia.org/wiki/Ryanair"
+  },
+  "lead_image": "ryanair-737",
+  "images": [
+    {
+      "id": "ryanair-737",
+      "title": "A Ryanair Boeing 737-800 at Cologne Bonn Airport",
+      "file": "images/ryanair-737-cologne-bonn.jpg",
+      "alt": "A white Ryanair Boeing 737-800 with a dark blue tail and the Ryanair name along its side, taxiing on an airport apron with grass and trees behind.",
+      "caption": "A Ryanair Boeing 737-800 at Cologne Bonn Airport, Aug 2018. The aircraft and airport are not part of this incident.",
+      "credit": "Raimond Spekking, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ryanair_-_Boeing_737-800_-_EI-DCW_-_Cologne_Bonn_Airport-6449.jpg",
+      "sha256": "f2ba93666401adb0dc698cd739b9f029285026e135e29fa3bdf54cd6d665246c",
+      "width": 1920,
+      "height": 1080
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-11",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Ryanair, APEXX, any company named as an APEXX client, RTÉ, TheJournal.ie, the Irish Examiner, PA Media, The Independent, LBC, Which?, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Ryanair says about 500,000 of its customers were affected; it is Europe's largest airline, carrying 13.8 million passengers in November 2026 alone. Other APEXX clients' customers are not known to be affected.",
+  "who_is_affected": "About 500,000 Ryanair customers; Ryanair says it is notifying all of them. Be wary of calls, emails or messages that quote a booking and ask for payment or card details, and check a booking only through Ryanair's own website or app.",
+  "known": [
+    {
+      "text": "Ryanair says a data breach at APEXX, a company that processes its payments, affected about 500,000 Ryanair customers.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Ryanair says the data involved is names, contact details and booking reference numbers.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Ryanair says APEXX is not processing any of its payments until the incident is resolved.",
+      "claim_id": "c005"
+    },
+    {
+      "text": "Ryanair says it is notifying affected customers and has told the data protection authorities.",
+      "claim_id": "c007"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How the breach happened, when, and who was behind it.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Whether customers of any other APEXX client were affected.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Whether anyone besides Ryanair has confirmed that no payment details were taken."
+    },
+    {
+      "text": "What APEXX itself says; it had published no statement by Dec 11, 2026."
+    }
+  ],
+  "figures": [
+    {
+      "value": "About 500,000",
+      "label": "Ryanair customers affected",
+      "detail": "Ryanair's own figure",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Dec 11, 2026",
+      "label": "Ryanair disclosed it",
+      "detail": "In a statement carried by Irish and UK outlets",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Ryanair hacked? What it has said",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What customer data was exposed?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is Ryanair doing, and what should customers do?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who uses APEXX, and were they affected?",
+      "group": "users",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How big is Ryanair?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Ryanair data breach"
+    }
+  ]
+}
