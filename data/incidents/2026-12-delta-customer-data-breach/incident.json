@@ -1,0 +1,136 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-delta-customer-data-breach",
+  "title": "Delta Air Lines customer data breach and Inception group claim, Dec 2026",
+  "also_called": [
+    "the Delta data breach",
+    "the Delta passport data breach"
+  ],
+  "subject": {
+    "name": "Delta Air Lines",
+    "kind": "aviation",
+    "about": "Delta Air Lines is a US airline headquartered in Atlanta. It flies to more than 300 destinations on six continents and says it carried more than 200 million customers in 2025; it runs the SkyMiles loyalty programme.",
+    "about_url": "https://news.delta.com/corporate-stats-and-facts"
+  },
+  "lead_image": "delta-a320-atlanta",
+  "images": [
+    {
+      "id": "delta-a320-atlanta",
+      "title": "A Delta Air Lines Airbus A320 at Atlanta",
+      "file": "images/delta-a320-atlanta.jpg",
+      "alt": "A white Delta Air Lines Airbus A320 with a red and blue tail taking off from a runway at Atlanta Hartsfield-Jackson airport.",
+      "caption": "A Delta Air Lines Airbus A320 at Atlanta Hartsfield-Jackson International Airport, April 2023.",
+      "credit": "Colin Brown, CC BY 2.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:N326US_-_Airbus_A320-211_-_Delta_Air_Lines_at_Atlanta_Hartsfield%E2%80%93Jackson_-_April_16,_2023.jpg",
+      "sha256": "29fb16add965acc661152cbf41aa42678cf4fe5c6f141ca88d5c2336ba9e134a",
+      "width": 1920,
+      "height": 1080
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-11-18",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Delta Air Lines, The Atlanta Journal-Constitution, Atlanta News First, Class Action Pulse, DeXpose, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Delta is one of the largest US airlines. It says only a limited number of customers were affected; the extortion group claims about 433,000 customer records. Neither figure has been checked.",
+  "who_is_affected": "Delta customers whose data was involved; Delta has not said who or how many, and says it will notify them. Delta says flights were not affected. Be wary of calls or emails claiming to be from Delta.",
+  "known": [
+    {
+      "text": "Delta says a voice-phishing incident on Nov 18, 2026 affected a limited amount of customer data.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Delta says it is working with law enforcement and will notify the people affected.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Two proposed class actions over the breach were filed against Delta in federal court in Atlanta on Dec 3 and Dec 4, 2026.",
+      "claim_id": "c007"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What kinds of customer data were involved, whether any was copied out, and how many people are affected.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Whether the data the Inception group claims, including passport numbers, came from Delta's Nov 18 incident.",
+      "question_id": "q002"
+    },
+    {
+      "text": "When Delta will notify customers. No notice from Delta, securities filing or state breach filing could be found by Dec 11, 2026."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Nov 18, 2026",
+      "label": "Voice-phishing incident",
+      "detail": "Delta's statement to reporters",
+      "claim_id": "c001"
+    },
+    {
+      "value": "About 433,000",
+      "label": "Customer records the group claims",
+      "detail": "The Inception group's own figure, not confirmed by Delta",
+      "claim_id": "c004"
+    },
+    {
+      "value": "2",
+      "label": "Proposed class actions",
+      "detail": "Filed in Atlanta, Dec 3 and Dec 4, 2026",
+      "claim_id": "c007"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Delta hacked? What Delta has said",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who says they did it, and what do they claim?",
+      "group": "claim",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was taken, and how many people?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has Delta done since?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who is suing Delta?",
+      "group": "lawsuits",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is Delta Air Lines?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Delta breach"
+    }
+  ]
+}
