@@ -16,8 +16,8 @@
   "incident_type": "breach",
   "answer_group": "hack-stated",
   "service": {
-    "state": "down",
-    "claim_id": "c016"
+    "state": "partly-back",
+    "claim_id": "c021"
   },
   "status": "monitoring",
   "incident_date": "2026-12-01",
@@ -26,8 +26,8 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "About 1.7 million Cinema Point card members' details very likely leaked, by the company's count, besides up to 91,364 campaign entrants'. All 19 of 109 Cinemas' cinemas across Japan were closed from Dec 7 to 9, 2026.",
-  "who_is_affected": "109 Cinemas Cinema Point card members, whose details and passwords the company says very likely leaked, and people who entered some of its web campaigns from 2014 to 2024. Cinemas are due to reopen Dec 11, 2026; online tickets are still off. Beware emails claiming to be 109 Cinemas.",
+  "size_basis": "About 1.7 million Cinema Point card members' details very likely leaked, by the company's count, besides about 15,000 former members' and up to 91,364 campaign entrants'. All 19 of 109 Cinemas' cinemas across Japan were closed from Dec 7 to 9, 2026.",
+  "who_is_affected": "109 Cinemas Cinema Point card members and some former members, whose details the company says may have leaked, and people who entered some web campaigns from 2014 to 2024. Online tickets restart from Dec 11, 2026; members should change their password. Beware emails claiming to be 109 Cinemas.",
   "known": [
     {
       "text": "Tokyu Recreation says a third party got into and compromised the film information pages of the 109 Cinemas website early on Dec 1, 2026.",
@@ -42,16 +42,16 @@
       "claim_id": "c013"
     },
     {
-      "text": "All 109 Cinemas web services, including online ticket sales, have been stopped since the evening of Dec 1; on Dec 2 and 3 tickets were sold at cinemas only.",
+      "text": "All 109 Cinemas web services, including online ticket sales, were stopped from the evening of Dec 1, 2026; on Dec 2 and 3 tickets were sold at cinemas only.",
       "claim_id": "c006"
     },
     {
-      "text": "No new tickets are sold for screenings on Dec 4 to 6, 2026, online, at counters or at ticket machines.",
-      "claim_id": "c010"
+      "text": "It says about 15,000 former members' IDs and names, and members' viewing history, may also have leaked.",
+      "claim_id": "c018"
     },
     {
-      "text": "109 Cinemas says all its cinemas will reopen on Dec 11, 2026, after closing on Dec 8 and 9; online ticket sales are still stopped, with no restart date.",
-      "claim_id": "c016"
+      "text": "It says online ticket sales restart step by step from Dec 11, 2026, with member login from 6 a.m. Japan time.",
+      "claim_id": "c021"
     }
   ],
   "not_known": [
@@ -62,10 +62,6 @@
     {
       "text": "Who got in, and how.",
       "question_id": "q005"
-    },
-    {
-      "text": "When online ticket sales restart; the company says it will restart them step by step once its sales system is back.",
-      "question_id": "q002"
     }
   ],
   "figures": [
@@ -82,16 +78,22 @@
       "claim_id": "c003"
     },
     {
+      "value": "About 15,000",
+      "label": "Former member records",
+      "detail": "May have leaked, by the company's count, Dec 10, 2026",
+      "claim_id": "c018"
+    },
+    {
       "value": "Dec 1",
       "label": "Intrusion found",
       "detail": "2026, early morning",
       "claim_id": "c001"
     },
     {
-      "value": "Stopped",
+      "value": "Restarting",
       "label": "Online ticket sales",
-      "detail": "Since the evening of Dec 1, 2026",
-      "claim_id": "c006"
+      "detail": "Step by step from Dec 11, 2026, after stopping on Dec 1",
+      "claim_id": "c021"
     }
   ],
   "images": [
