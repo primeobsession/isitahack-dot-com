@@ -16,7 +16,7 @@
   "incident_type": "attack",
   "answer_group": "hack-stated",
   "service": {
-    "state": "partly-back",
+    "state": "back",
     "claim_id": "c021"
   },
   "status": "monitoring",
@@ -38,7 +38,7 @@
       "claim_id": "c019"
     },
     {
-      "text": "IONOS says most of its cloud VPN gateways were restored overnight to Dec 8, 2026, after being down since Nov 29; customers must rotate keys before tunnels reconnect.",
+      "text": "IONOS says its cloud VPN gateways and network provisioning were fully operational again on Dec 10, 2026, after being down since Nov 29; customers had to rotate keys before tunnels reconnected.",
       "claim_id": "c021"
     },
     {
@@ -46,7 +46,7 @@
       "claim_id": "c005"
     },
     {
-      "text": "Its managed Kubernetes was unavailable or degraded from Nov 30, 2026; on Dec 9 IONOS said creating new clusters is possible again, but the service still shows as degraded.",
+      "text": "Its managed Kubernetes was unavailable or degraded from Nov 30, 2026; IONOS marked it operational again on Dec 11.",
       "claim_id": "c004"
     },
     {
@@ -66,9 +66,6 @@
     {
       "text": "How many customers are affected, and which ones.",
       "question_id": "q003"
-    },
-    {
-      "text": "When every service, including network provisioning and Kubernetes, is fully back."
     }
   ],
   "figures": [
