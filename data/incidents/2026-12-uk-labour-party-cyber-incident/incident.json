@@ -1,0 +1,135 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-uk-labour-party-cyber-incident",
+  "title": "UK Labour Party cyber incident and campaign tools outage, Dec 2026",
+  "also_called": [
+    "the Labour Party cyber attack",
+    "the Labour Party hack"
+  ],
+  "subject": {
+    "name": "Labour Party",
+    "kind": "other",
+    "about": "The Labour Party is a centre-left political party in the United Kingdom. It has been the governing party since the 2024 general election, and its leader is the Prime Minister.",
+    "about_url": "https://en.wikipedia.org/wiki/Labour_Party_(UK)"
+  },
+  "lead_image": "york-labour-office",
+  "images": [
+    {
+      "id": "york-labour-office",
+      "title": "York Labour Party office on Holgate Road, York",
+      "file": "images/york-labour-office.jpg",
+      "alt": "A brick terrace shopfront with a yellow sign reading 'York Labour Party' above a window with two red posters, one reading 'Labour' and one 'Britain's Future', beside two dark red front doors and a metal handrail.",
+      "caption": "The York Labour Party office on Holgate Road, York, photographed in June 2024. A local party office, shown to identify the party; it is not known to be involved in the incident.",
+      "credit": "Malcolmxl5, CC0, via Wikimedia Commons (cropped)",
+      "rights": "public-domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:York_Labour_Party_office_Holgate_Road_York_Jun24_01.jpg",
+      "sha256": "a95b46ea390db6336393f6a5a9de7a4dec000a7349b340913c28b311d48aa6ef",
+      "width": 1720,
+      "height": 1250
+    }
+  ],
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "service": {
+    "state": "down",
+    "claim_id": "c003"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-09",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Labour Party, the National Cyber Security Centre, the Information Commissioner's Office, Microsoft, The Guardian, City AM, The Record, Wikipedia, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Labour is the UK's governing party, and the tools taken offline are used by its staff and activists across the country. Labour has not said whether, or how many, members' or supporters' records were affected.",
+  "who_is_affected": "Labour staff and activists, who cannot use the party's digital campaigning and membership tools while they are offline. Labour says it is checking whether members' and supporters' personal information was affected and will contact anyone affected directly.",
+  "known": [
+    {
+      "text": "Labour said on Dec 9, 2026 that it was investigating a cyber incident affecting some of its systems and had taken steps to contain it.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Labour took its digital campaigning and membership tools offline, including Labour One, Contact Creator, Labour Hub and Doorstep.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "Labour reported the incident to the National Cyber Security Centre, which says it is supporting the party, and is notifying the data regulator.",
+      "claim_id": "c007"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What happened: whether an attacker got in, how, when it began and who was behind it.",
+      "question_id": "q001"
+    },
+    {
+      "text": "Whether members' or supporters' personal information was reached or copied.",
+      "question_id": "q003"
+    },
+    {
+      "text": "When the tools will be back.",
+      "question_id": "q002"
+    }
+  ],
+  "figures": [
+    {
+      "value": "8",
+      "label": "Digital tools taken offline",
+      "detail": "Including Labour One, Contact Creator, Labour Hub and Doorstep",
+      "claim_id": "c003"
+    },
+    {
+      "value": "Dec 9, 2026",
+      "label": "Incident disclosed",
+      "detail": "Labour has not said when it began",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was the Labour Party hacked? What has been said",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What went offline, and is it back?",
+      "group": "outage",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was members' data affected?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who has been told",
+      "group": "official",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Why people are asking about an attack",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is the Labour Party?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Labour Party cyber incident"
+    }
+  ]
+}
