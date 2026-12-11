@@ -36,7 +36,7 @@
   },
   "status": "monitoring",
   "incident_date": "2026-12-10",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Czech Ministry of the Interior, the Police of the Czech Republic, NCTEKK, the Fire Rescue Service, the Digital and Information Agency, NÚKIB, the Financial Administration, the Czech News Agency, Czech Television, Blesk, Czech Radio, Lupa.cz, Novinky.cz, Wikipedia, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Czech Ministry of the Interior, the Police of the Czech Republic, NCTEKK, the Fire Rescue Service, the Digital and Information Agency, NÚKIB, the Financial Administration, the Czech News Agency, Czech Television, Blesk, Czech Radio, Lupa.cz, Novinky.cz, Deník N, Microsoft, Wikipedia, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
@@ -63,7 +63,7 @@
   ],
   "not_known": [
     {
-      "text": "What kind of attack it was, how the attackers got in, and whether they took data. The ministry says data probably did not leak and its register systems were not the target; nobody else says so.",
+      "text": "How the attackers got in and whether data was taken. A newspaper's unnamed source points to a Microsoft flaw; no official confirms it. The ministry says data probably did not leak; nobody else says so.",
       "question_id": "q005"
     },
     {
