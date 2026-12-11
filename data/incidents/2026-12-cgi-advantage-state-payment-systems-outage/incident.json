@@ -37,7 +37,7 @@
   },
   "status": "monitoring",
   "incident_date": "2026-12-08",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by CGI, the State of Illinois, the State of Iowa, the State of Arizona, the State of Colorado, the State of Wyoming, the State of Utah, the State of Michigan, the State of Maine, the State of Nevada, the US Department of Labor, FOX 32 Chicago, KCCI, AZFamily, FOX 10 Phoenix, The Maine Wire, The Associated Press, News 3 Las Vegas, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by CGI, the State of Illinois, the State of Iowa, the State of Arizona, the State of Colorado, the State of Wyoming, the State of Utah, the State of Michigan, the State of Maine, the State of Nevada, the US Department of Labor, FOX 32 Chicago, KCCI, AZFamily, FOX 10 Phoenix, The Maine Wire, The Associated Press, News 3 Las Vegas, WGME, Cowboy State Daily, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
@@ -76,7 +76,7 @@
       "question_id": "q006"
     },
     {
-      "text": "Whether any data was taken: CGI says there is no evidence of it, and nobody outside CGI has said the same.",
+      "text": "Whether any data was taken: CGI says there is no evidence of it and Wyoming says it has had no data loss, but nobody outside them has said the same.",
       "question_id": "q002"
     },
     {
@@ -84,7 +84,7 @@
       "question_id": "q004"
     },
     {
-      "text": "How many governments use the affected CGI systems; Utah is named only by Illinois, and Michigan and Wyoming only through Illinois and AP.",
+      "text": "How many governments use the affected CGI systems; Utah and Michigan have not said themselves whether they were affected.",
       "question_id": "q003"
     },
     {
