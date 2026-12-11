@@ -1,0 +1,114 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-emas-ambulance-data-breach",
+  "title": "East Midlands Ambulance Service data breach after a cyber security incident, Dec 2026",
+  "also_called": [
+    "the EMAS data breach",
+    "the EMAS cyber incident"
+  ],
+  "subject": {
+    "name": "EMAS",
+    "kind": "health",
+    "about": "East Midlands Ambulance Service NHS Trust (EMAS) is the NHS ambulance service for the East Midlands of England. It provides 999 emergency care and telephone clinical assessment for a population of about 5 million people.",
+    "about_url": "https://www.emas.nhs.uk/"
+  },
+  "lead_image": "emas-ambulance",
+  "images": [
+    {
+      "id": "emas-ambulance",
+      "title": "An East Midlands Ambulance Service emergency ambulance",
+      "file": "images/emas-ambulance.jpg",
+      "alt": "A yellow and green East Midlands Ambulance Service emergency ambulance parked on a wet cobbled square in front of an old stone building.",
+      "caption": "An East Midlands Ambulance Service emergency ambulance, October 2016. The trust says its ambulances were not affected by the incident.",
+      "credit": "Chris Sampson, CC BY 2.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:YX10ENK_201016_CPS_(35115427325).jpg",
+      "sha256": "3e1f7c606e80d2d8592fdbd8692ea257be16a07290e349ac19221d681c2e6f60",
+      "width": 1920,
+      "height": 1280
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-07",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by East Midlands Ambulance Service NHS Trust, NHS England, BBC News, LBC, HTN, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "The trust serves about 5 million people across six counties of the East Midlands. It has not said how many people's data is involved, so the number affected is not known.",
+  "who_is_affected": "People whose data the trust holds; it has not said whether patients or staff. It will contact those affected directly. It says 999 and ambulances are working as normal: keep calling 999 in a life-threatening emergency. Be wary of unexpected calls or emails about the breach.",
+  "known": [
+    {
+      "text": "East Midlands Ambulance Service says a cyber security incident in December 2026 led to a data breach, which it is investigating.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The trust says it is working with NHS England's Cyber Security Operations Centre and will contact the people affected.",
+      "claim_id": "c003"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whose data was involved (patients, staff or both), what kind of data, and how many people.",
+      "question_id": "q003"
+    },
+    {
+      "text": "How the incident happened, who was behind it, and whether it was ransomware.",
+      "question_id": "q004"
+    },
+    {
+      "text": "The day the incident happened. The trust says only that it was in December 2026, before its statement of Dec 7."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 7, 2026",
+      "label": "Trust's statement",
+      "detail": "Says it is investigating a data breach after a cyber security incident",
+      "claim_id": "c001"
+    },
+    {
+      "value": "5 million",
+      "label": "People the trust serves",
+      "detail": "Across six East Midlands counties; how many are affected is not known",
+      "claim_id": "c006"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was EMAS hacked? What the trust has said",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was taken, and whose?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is the trust doing, and were services affected?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is East Midlands Ambulance Service?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the EMAS breach"
+    }
+  ]
+}
