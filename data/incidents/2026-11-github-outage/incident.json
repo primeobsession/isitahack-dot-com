@@ -38,8 +38,8 @@
       "claim_id": "c002"
     },
     {
-      "text": "GitHub says a brief database write stall overwhelmed a database connection proxy, and switching to another database primary brought recovery.",
-      "claim_id": "c012"
+      "text": "GitHub says a routine database step, starting a new change log file, paused writes far longer than usual and overwhelmed a connection proxy; a database failover cleared it.",
+      "claim_id": "c015"
     },
     {
       "text": "GitHub marked the incident resolved at 11:52 AM ET, under an hour after it opened, and posted its root cause analysis by Dec 8.",
@@ -51,9 +51,6 @@
     }
   ],
   "not_known": [
-    {
-      "text": "What caused the brief database write stall. GitHub's analysis does not say."
-    },
     {
       "text": "Whether either problem was an attack. No one has claimed one; GitHub blames its database and nobody outside it has said."
     },
