@@ -31,8 +31,8 @@
   "incident_type": "attack",
   "answer_group": "hack-stated",
   "service": {
-    "state": "back",
-    "claim_id": "c023"
+    "state": "down",
+    "claim_id": "c025"
   },
   "status": "monitoring",
   "incident_date": "2026-11-29",
@@ -42,7 +42,7 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "The Citizen Portal is the Czech state's main website for dealing with public authorities online, with 2.14 million registered users at the end of 2025. Two other national services were taken offline with it. The agency says no data leaked as far as it knows.",
-  "who_is_affected": "Anyone in the Czech Republic who uses the Citizen Portal, the Public Administration Portal or eDoklady. All three were offline from Nov 29 to the morning of Dec 1, 2026, when the agency said they were back. Be wary of emails and texts that use the outage to ask for login or payment details.",
+  "who_is_affected": "Anyone in the Czech Republic using the Citizen Portal, the Public Administration Portal or eDoklady. All three were offline from Nov 29 to Dec 1, 2026, and again from the evening of Dec 10 after an attack on the Interior Ministry. Beware of messages using it to ask for logins or payment details.",
   "known": [
     {
       "text": "The Digital and Information Agency says it detected an attempted cyberattack on the Citizen Portal on the morning of Nov 29, 2026.",
@@ -55,6 +55,10 @@
     {
       "text": "The agency says all three services were accessible again from shortly after 9 a.m. Prague time on Dec 1, 2026.",
       "claim_id": "c023"
+    },
+    {
+      "text": "The agency says the three services were unavailable again from the evening of Dec 10, 2026, after the Interior Ministry disconnected its systems during an attack on the ministry.",
+      "claim_id": "c025"
     }
   ],
   "not_known": [
