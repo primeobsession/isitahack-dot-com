@@ -1,0 +1,123 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-huntington-bank-breach-claim",
+  "title": "Huntington Bank data breach claim, Dec 2026",
+  "also_called": [
+    "the Huntington Tier-1 data breach claim",
+    "the Huntington Bank cyber incident"
+  ],
+  "subject": {
+    "name": "Huntington Bank",
+    "kind": "finance",
+    "about": "Huntington Bancshares is a US regional bank holding company headquartered in Columbus, Ohio, with about $288 billion in assets. Its main subsidiary, The Huntington National Bank, serves people and businesses.",
+    "about_url": "https://ir.huntington.com/"
+  },
+  "lead_image": "huntington-branch",
+  "images": [
+    {
+      "id": "huntington-branch",
+      "title": "A Huntington Bank branch in Springboro, Ohio",
+      "file": "images/huntington-branch.jpg",
+      "alt": "A brick and white Huntington Bank branch building with a green Huntington sign, a flagpole and an empty car park under a blue sky.",
+      "caption": "A Huntington Bank branch in Springboro, Ohio, photographed in 2009.",
+      "credit": "Ed!, CC BY-SA 3.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Huntington_Bank_Springboro_OH_USA.JPG",
+      "sha256": "c94b6a222bc7106f9d8f146973d28e2044fd4b9b9c6d678006b7fee52bd1c62f",
+      "width": 1920,
+      "height": 1129
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "unclear",
+  "status": "monitoring",
+  "incident_date": "2026-12-10",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Huntington Bancshares, The Huntington National Bank, News 5 Cleveland, American Banker, Yahoo Finance, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Huntington is a major US regional bank with about $288 billion in assets. What is actually known is a hacking group's claim and the bank's investigation; no impact on customers has been shown.",
+  "who_is_affected": "Nobody is known to be affected. Huntington says it is not aware of any impact on customer accounts. Customers can keep an eye on their accounts and be wary of calls, texts or emails that mention this claim and ask for details or money.",
+  "known": [
+    {
+      "text": "Huntington says it is aware of a report of a cyber incident and is investigating with outside experts.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "Huntington describes itself as a $288 billion regional bank holding company based in Columbus, Ohio.",
+      "claim_id": "c008"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether anyone got into Huntington's systems, and whether any data was taken.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Which group sent the email.",
+      "question_id": "q003"
+    },
+    {
+      "text": "When the email was sent."
+    },
+    {
+      "text": "Whether Huntington will report the matter in a securities filing; none had appeared by Dec 11, 2026."
+    }
+  ],
+  "figures": [
+    {
+      "value": "1 TB+",
+      "label": "Data the group claims to hold",
+      "detail": "Unverified claim",
+      "claim_id": "c002"
+    },
+    {
+      "value": "$288 billion",
+      "label": "Huntington's size",
+      "detail": "Assets, by its own account",
+      "claim_id": "c008"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What is the group claiming?",
+      "group": "claim",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Did anyone get in?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has Huntington said?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How have Huntington's shares moved?",
+      "group": "market",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How big is Huntington?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Huntington breach claim"
+    }
+  ]
+}
