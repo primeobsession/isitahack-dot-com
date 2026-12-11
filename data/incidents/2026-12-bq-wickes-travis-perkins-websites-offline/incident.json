@@ -37,7 +37,7 @@
   },
   "status": "monitoring",
   "incident_date": "2026-12-10",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by B&Q, Kingfisher, Wickes, Travis Perkins, Sophos, the BBC, The Guardian, AOL, LBC, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by B&Q, Kingfisher, Wickes, Travis Perkins, New Look, Sophos, the BBC, The Guardian, AOL, LBC, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
@@ -56,7 +56,7 @@
       "question_id": "q001"
     },
     {
-      "text": "Whether the three outages share one cause, such as a supplier the companies have in common.",
+      "text": "Whether the three outages share one cause, such as a supplier the companies have in common, and whether New Look's website pause on Dec 11, 2026 is connected.",
       "question_id": "q004"
     },
     {
@@ -103,6 +103,12 @@
       "type": "claims",
       "title": "Who claims to have taken data?",
       "group": "claims",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Were other retailers hit?",
+      "group": "others",
       "open": true
     },
     {
