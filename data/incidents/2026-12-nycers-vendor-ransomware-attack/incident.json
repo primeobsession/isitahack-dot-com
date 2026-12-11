@@ -1,0 +1,137 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-nycers-vendor-ransomware-attack",
+  "title": "NYCERS vendor ransomware attack, New York City, Dec 2026",
+  "also_called": [
+    "the NYC pension fund ransomware attack",
+    "the NYCERS data breach"
+  ],
+  "subject": {
+    "name": "NYCERS",
+    "kind": "government",
+    "about": "NYCERS (New York City Employees' Retirement System) runs the pension plans of New York City's civilian, transit and uniformed workers. Founded in 1920, it has more than 430,000 active members and retirees.",
+    "about_url": "https://www.nycers.org/about"
+  },
+  "lead_image": "manhattan-municipal-building",
+  "images": [
+    {
+      "id": "manhattan-municipal-building",
+      "title": "The Manhattan Municipal Building, New York City",
+      "file": "images/manhattan-municipal-building.jpg",
+      "alt": "Looking up at the tall grey Manhattan Municipal Building from the street, with columns and arches at its base and a blue sky above.",
+      "caption": "The David N. Dinkins Manhattan Municipal Building, where the New York City Comptroller, a NYCERS trustee, has his office. It is not NYCERS's office; the attack hit a vendor's systems.",
+      "credit": "Ningyuan Hu, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_David_N._Dinkins_Manhattan_Municipal_Building.jpg",
+      "sha256": "c75c2e2cda3f24a3778db1b575ae627df9492ccdd021a395a88d8584cf8dc513",
+      "width": 1920,
+      "height": 1440
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-07",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by NYCERS, the New York City Comptroller, the City of New York, The Record, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "NYCERS has more than 430,000 active members and retirees, most in the New York City area. It has not said whose data, if any, the vendor lost.",
+  "who_is_affected": "NYCERS members and retirees whose information the vendor held. NYCERS has not said who or how many; the Comptroller says those affected will be notified. NYCERS asks members to ignore any email, text or call asking for passwords, PINs or codes.",
+  "known": [
+    {
+      "text": "NYCERS says one of its vendors was hit by a ransomware attack, and said so on Dec 7, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The city Comptroller, a NYCERS trustee, says the scope of the breach is being investigated and NYCERS will notify those affected.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "NYCERS says it is working with the vendor and law enforcement.",
+      "claim_id": "c008"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether members' personal data was taken, and how many people are affected.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Which vendor was attacked.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Whether the ransomware group's claim to have stolen Social Security numbers is true.",
+      "question_id": "q005"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 7, 2026",
+      "label": "Attack disclosed",
+      "detail": "NYCERS's notice to members",
+      "claim_id": "c001"
+    },
+    {
+      "value": "430,000+",
+      "label": "NYCERS members and retirees",
+      "detail": "The whole membership, not a count of people affected",
+      "claim_id": "c009"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was NYCERS hacked? What NYCERS and the city have said",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was members' data taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who says they did it?",
+      "group": "claim",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Which vendor was it?",
+      "group": "vendor",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What should members do?",
+      "group": "advice",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who is investigating",
+      "group": "official",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is NYCERS?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the NYCERS vendor attack"
+    }
+  ]
+}
