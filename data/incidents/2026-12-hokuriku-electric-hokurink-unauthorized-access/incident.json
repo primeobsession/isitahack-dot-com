@@ -1,7 +1,7 @@
 {
   "format_version": 1,
   "slug": "2026-12-hokuriku-electric-hokurink-unauthorized-access",
-  "title": "Hokuriku Electric Power Hokurink suspected unauthorised access, Dec 2026",
+  "title": "Hokuriku Electric Power Hokurink unauthorised access, Dec 2026",
   "also_called": [
     "the Hokurink points problem",
     "the Hokuriku Electric Hokurink outage"
@@ -29,7 +29,7 @@
     }
   ],
   "incident_type": "outage",
-  "answer_group": "unclear",
+  "answer_group": "hack-stated",
   "service": {
     "state": "down",
     "claim_id": "c004"
@@ -41,15 +41,15 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Regional",
-  "size_basis": "Hokurink has about 676,000 members across the Hokuriku region, and its website and app are stopped for all of them. Points were lost in nine accounts; whether any personal data was taken is not known.",
-  "who_is_affected": "Hokurink users cannot check bills or usage or exchange points online until it restarts. Several of the company's other online application forms are also paused as a precaution. Members sent a point-exchange email they do not recognise should tell the company. Power supply is not affected, it says.",
+  "size_basis": "Hokurink has about 676,000 members across the Hokuriku region, and its website and app have been stopped for all of them since Dec 3, 2026. Points were lost in nine accounts, and Hokuriku Electric says 45 members' personal data may have leaked.",
+  "who_is_affected": "Hokurink users cannot check bills or usage or exchange points online until the website restarts, which the company is preparing for Dec 14, 2026; the app stays stopped. The 45 members whose data may have leaked are being contacted individually. Power supply is not affected, the company says.",
   "known": [
     {
-      "text": "Hokuriku Electric says it suspects a third party got into the systems behind Hokurink, and has stopped them.",
-      "claim_id": "c001"
+      "text": "Hokuriku Electric says unauthorised access to the Hokurink app may have leaked personal data of 45 members, and is contacting them.",
+      "claim_id": "c015"
     },
     {
-      "text": "Points fell in nine members' accounts with no real use, 18,000 points in all, as of noon on Dec 4, 2026 Japan time.",
+      "text": "Points fell in nine members' accounts with no real use, 19,500 points in all, the company said on Dec 11, 2026.",
       "claim_id": "c002"
     },
     {
@@ -57,32 +57,34 @@
       "claim_id": "c003"
     },
     {
-      "text": "The Hokurink website and app are stopped, with no restart date.",
+      "text": "The Hokurink app stays stopped; the company is preparing to restart the website from Dec 14, 2026.",
       "claim_id": "c004"
     }
   ],
   "not_known": [
     {
-      "text": "Whether anyone actually got into the company's systems, or how the points were taken.",
+      "text": "How the intruder got into the app, and how the points were taken.",
       "question_id": "q001"
-    },
-    {
-      "text": "Whether members' personal data was taken. The company is investigating.",
-      "question_id": "q002"
     },
     {
       "text": "Who was behind it. No group's claim has been reported.",
       "question_id": "q006"
     },
     {
-      "text": "When Hokurink will be back."
+      "text": "When the Hokurink app will be back."
     }
   ],
   "figures": [
     {
+      "value": "45",
+      "label": "Members whose data may have leaked",
+      "detail": "Names, addresses, phone numbers, email addresses, a month of usage and charges",
+      "claim_id": "c015"
+    },
+    {
       "value": "9",
       "label": "Accounts with points lost",
-      "detail": "18,000 points in all, as of noon Dec 4, 2026 Japan time",
+      "detail": "19,500 points in all, revised on Dec 11, 2026",
       "claim_id": "c002"
     },
     {
