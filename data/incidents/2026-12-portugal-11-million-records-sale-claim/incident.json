@@ -1,0 +1,116 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-portugal-11-million-records-sale-claim",
+  "title": "Claimed sale of personal data on 11 million people in Portugal, Dec 2026",
+  "also_called": [
+    "the Portugal 11 million records leak",
+    "the Portuguese population data leak"
+  ],
+  "subject": {
+    "name": "Portugal",
+    "kind": "government",
+    "about": "Portugal, officially the Portuguese Republic, is a country in south-western Europe. It has a population of about 11.4 million.",
+    "about_url": "https://en.wikipedia.org/wiki/Portugal"
+  },
+  "lead_image": "lisbon-alfama-rooftops",
+  "images": [
+    {
+      "id": "lisbon-alfama-rooftops",
+      "title": "Rooftops of Lisbon's Alfama district and the Tagus river",
+      "file": "images/lisbon-alfama-rooftops.jpg",
+      "alt": "Terracotta rooftops and white and pastel buildings of Lisbon's Alfama district sloping down to the wide Tagus river under a clear blue sky.",
+      "caption": "Lisbon's Alfama district and the Tagus river, August 2025. The claim concerns people across Portugal; nothing in the picture is involved.",
+      "credit": "Dale Cruse, CC BY 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Alfama_Rooftops_and_Tagus_River_View,_Lisbon_(54733828355).jpg",
+      "sha256": "d1d6a73dd06c2c2b2d931c30bef10ff6a08c8d1978e8eb9ed846371809292505",
+      "width": 1920,
+      "height": 1080
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "unclear",
+  "status": "monitoring",
+  "incident_date": "2026-12-07",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Portugal's National Cybersecurity Centre (CNCS), the Polícia Judiciária, the CNPD, the Ministry of Justice, Correio da Manhã, Observador, Executive Digest, SAPO Tek, PressNET, Cybernews, Portugal Resident, SIC Notícias, Wikipedia, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Nation-level potential",
+  "size_basis": "Potential only: if the seller's claim were true, it would cover nearly everyone in Portugal. What is actually known is an advert and a few sample records; no theft has been shown and no organisation has said its data was taken.",
+  "who_is_affected": "Nobody is known to be affected. People in Portugal can be wary of calls, texts or emails that quote their tax or health service number and ask for money or more details.",
+  "known": [
+    {
+      "text": "Since Dec 7, 2026 a seller on a cybercrime forum has advertised what it says are records on more than 11 million people in Portugal.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Portugal's National Cybersecurity Centre is checking whether the advert is genuine.",
+      "claim_id": "c004"
+    },
+    {
+      "text": "The centre says it has found no sign so far of such a theft in incidents reported to it.",
+      "claim_id": "c005"
+    },
+    {
+      "text": "The seller uses the centre's name and logo; no link to the centre is known.",
+      "claim_id": "c010"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether the records are genuine, current or recycled from earlier leaks.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Where the data would have come from.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Who the seller is."
+    }
+  ],
+  "figures": [
+    {
+      "value": "11 million",
+      "label": "Records the seller claims",
+      "detail": "Unverified",
+      "claim_id": "c001"
+    },
+    {
+      "value": "9",
+      "label": "Sample records researchers were given",
+      "detail": "Phone numbers looked valid",
+      "claim_id": "c008"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What is being claimed?",
+      "group": "claim",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What have the authorities said?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How many people live in Portugal?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the claimed sale"
+    }
+  ]
+}
