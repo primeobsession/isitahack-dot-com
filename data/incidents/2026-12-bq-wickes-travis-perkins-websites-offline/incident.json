@@ -43,7 +43,7 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "The online shops of three of Britain's biggest home improvement and building-materials businesses were offline at once: B&Q (part of Kingfisher, with over 1,800 stores across Europe), Wickes, and Travis Perkins (about 1,500 locations). How many customers' details, if any, were reached is not known.",
-  "who_is_affected": "People and trades in the UK who buy online from diy.com, wickes.co.uk or travisperkins.co.uk. Travis Perkins says it is still trading; whether stores are affected is not known. Be wary of unexpected emails or calls that mention these companies.",
+  "who_is_affected": "People and trades in the UK who buy online from diy.com, wickes.co.uk or travisperkins.co.uk. Toolstation's website was working on Dec 11. Travis Perkins says it is still trading; whether stores are affected is not known. Be wary of unexpected emails or calls that mention these companies.",
   "known": [
     {
       "text": "On Dec 11, 2026 the B&Q, Wickes and Travis Perkins websites all showed only maintenance or holding pages.",
@@ -52,7 +52,7 @@
   ],
   "not_known": [
     {
-      "text": "Whether anyone got into the companies' systems, and whether that is why the websites are down.",
+      "text": "Whether anyone got into the companies' systems, and why the B&Q and Wickes websites are down.",
       "question_id": "q001"
     },
     {
@@ -77,7 +77,7 @@
     {
       "value": "Dec 10, 2026",
       "label": "Travis Perkins alerted",
-      "detail": "To a cybersecurity incident on its systems, it says",
+      "detail": "To a cybersecurity incident, it told the BBC; the Guardian quotes Dec 9",
       "claim_id": "c004"
     }
   ],
