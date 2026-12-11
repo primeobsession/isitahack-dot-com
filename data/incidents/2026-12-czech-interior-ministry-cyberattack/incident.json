@@ -1,0 +1,133 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-czech-interior-ministry-cyberattack",
+  "title": "Czech Interior Ministry cyberattack and state online services outage, Dec 2026",
+  "also_called": [
+    "the attack on Czech ministry websites",
+    "the eDoklady outage"
+  ],
+  "subject": {
+    "name": "Interior Ministry",
+    "kind": "government",
+    "about": "The Ministry of the Interior of the Czech Republic is the government department responsible for public and internal security, citizenship, identity cards, border and immigration control and the civil service. The Czech police and fire service come under it.",
+    "about_url": "https://en.wikipedia.org/wiki/Ministry_of_the_Interior_(Czech_Republic)"
+  },
+  "lead_image": "interior-ministry-letna",
+  "images": [
+    {
+      "id": "interior-ministry-letna",
+      "title": "Czech Interior Ministry buildings in Letná, Prague",
+      "file": "images/czech-interior-ministry-letna.jpg",
+      "alt": "A tall pale stone office building of the Czech Ministry of the Interior on a street corner in Prague, with a lower block of the ministry behind it, a wide empty road in front and a blue sky with clouds.",
+      "caption": "Buildings of the Czech Ministry of the Interior in the Letná district of Prague. The photograph identifies the ministry; it was not taken during the incident.",
+      "credit": "Gampe, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Letn%C3%A1_Ministerstvo_vnitra_(6862).jpg",
+      "sha256": "ab348e86704e1fbc6eebe87c947b5ed4c9b9ec988c9530c69eaf3f66707dc6d4",
+      "width": 1920,
+      "height": 1280
+    }
+  ],
+  "incident_type": "outage",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c002"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-10",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Czech Ministry of the Interior, the Police of the Czech Republic, the Fire Rescue Service, the Digital and Information Agency, NÚKIB, the Financial Administration, the Czech News Agency, Czech Television, Blesk, Czech Radio, Lupa.cz, Novinky.cz, Wikipedia, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Nation-level",
+  "size_basis": "The attack took national government services offline across Czechia: the Interior Ministry, police and fire service websites, the Citizen Portal used to deal with government offices, and the eDoklady digital ID app. Emergency lines kept working, the police and fire service say.",
+  "who_is_affected": "People in Czechia who use the Citizen Portal, the Public Administration Portal or the eDoklady digital ID app, and visitors to the Interior Ministry, police and fire service websites. The police and fire service say emergency lines kept working.",
+  "known": [
+    {
+      "text": "The Interior Ministry says an ongoing attack forced it to disconnect its systems on the evening of Dec 10, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The ministry, police and fire service websites, the Citizen Portal, the Public Administration Portal and eDoklady went offline.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "The national cyber security agency NÚKIB is helping the ministry.",
+      "claim_id": "c005"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What kind of attack it was, and whether anyone got into the ministry's systems or took data.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Who was behind it.",
+      "question_id": "q004"
+    },
+    {
+      "text": "When the services will be back.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Whether it is connected to the attack on the Financial Administration's websites the same day, or to the November attack on the Citizen Portal.",
+      "question_id": "q006"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 10, 2026",
+      "label": "When the ministry disconnected systems",
+      "detail": "Announced shortly before 6 p.m. Prague time",
+      "claim_id": "c001"
+    },
+    {
+      "value": "6",
+      "label": "Websites and services offline",
+      "detail": "Three websites, two state portals and the eDoklady app",
+      "claim_id": "c002"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was the Czech Interior Ministry attacked? What officials have said",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is down, and what still works?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who is investigating",
+      "group": "official",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Other attacks on Czech state services",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is the Czech Interior Ministry?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the attack"
+    }
+  ]
+}
