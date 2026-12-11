@@ -1,0 +1,137 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-bunnings-customer-data-breach",
+  "title": "Bunnings customer and supplier data breach, Dec 2026",
+  "also_called": [
+    "the Bunnings cyber attack",
+    "the Bunnings Warehouse data breach"
+  ],
+  "subject": {
+    "name": "Bunnings",
+    "kind": "other",
+    "about": "Bunnings is a home improvement and hardware retailer in Australia and New Zealand, with 506 stores, that also supplies builders and tradespeople. It is owned by the Australian company Wesfarmers.",
+    "about_url": "https://www.wesfarmers.com.au/our-businesses/bunnings"
+  },
+  "lead_image": "bunnings-dunedin",
+  "images": [
+    {
+      "id": "bunnings-dunedin",
+      "title": "Bunnings Warehouse in South Dunedin, New Zealand",
+      "file": "images/bunnings-dunedin.jpg",
+      "alt": "A long dark green Bunnings Warehouse building with a red and white 'Bunnings warehouse' sign and a large red hammer logo, behind a car park full of cars, under a cloudy blue sky.",
+      "caption": "The Bunnings Warehouse on Otaki Street in South Dunedin, New Zealand, photographed in December 2025. The store is shown to identify the company, not because it was involved in the breach.",
+      "credit": "Andykatib, CC0, via Wikimedia Commons",
+      "rights": "public-domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bunnings_Warehouse_Dunedin,_12_Dec_2025.jpg",
+      "sha256": "14d83e26dbe1b2cfc3078298192f3056729851bb8165d2619c89c504f0dd5eda",
+      "width": 1920,
+      "height": 1083
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-09",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Bunnings, Wesfarmers, Woolworths, the Office of the Privacy Commissioner, 1News, RNZ, the Otago Daily Times, iTnews, Yahoo Finance, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Bunnings is one of the largest retailers in Australia and New Zealand, and it says about 70,000 customer and supplier records in both countries were accessed. The count is of records, not people.",
+  "who_is_affected": "About 70,000 Bunnings customers and suppliers in Australia and New Zealand, whose names, emails and some phone numbers were accessed, Bunnings says. It is contacting them directly and asks everyone to watch for scam emails, texts and calls. Shopping is running normally.",
+  "known": [
+    {
+      "text": "Bunnings says it found on Dec 9, 2026 that a cyber-criminal had accessed personal information it held.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "About 70,000 customer and supplier records were accessed, holding names, email addresses and some phone numbers, according to Bunnings and Wesfarmers.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Bunnings says a vulnerability linked to accounts on its websites and apps was exploited, and it has fixed it.",
+      "claim_id": "c003"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who accessed the data, and whether the records were copied.",
+      "question_id": "q004"
+    },
+    {
+      "text": "What the vulnerability was and how long it was open.",
+      "question_id": "q001"
+    },
+    {
+      "text": "Whether the breach is connected to the other cyber incidents at Australian companies the same week.",
+      "question_id": "q005"
+    }
+  ],
+  "figures": [
+    {
+      "value": "About 70,000",
+      "label": "Customer and supplier records accessed",
+      "detail": "In Australia and New Zealand, according to Wesfarmers",
+      "claim_id": "c002"
+    },
+    {
+      "value": "Dec 9, 2026",
+      "label": "When Bunnings found out",
+      "detail": "Disclosed to customers and the stock exchange on Dec 10",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Bunnings hacked? What the company has said",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was accessed?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What should customers do?",
+      "group": "advice",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is Bunnings still working?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who has been told",
+      "group": "official",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Other cyber incidents the same week",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is Bunnings?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Bunnings breach"
+    }
+  ]
+}
