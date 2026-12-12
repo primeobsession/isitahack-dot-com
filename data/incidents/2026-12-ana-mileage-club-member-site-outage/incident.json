@@ -18,12 +18,12 @@
       "id": "ana-member-services-notice",
       "title": "ANA's notice suspending member services",
       "file": "images/ana-member-services-notice.jpg",
-      "alt": "A Japanese web page with the ANA logo, headed 'Important: temporary suspension of member services because of a system fault', followed by instructions on check-in, upgrades, miles and award tickets.",
+      "alt": "A Japanese web page with the ANA logo, headed 'Important: temporary suspension of member services as a precaution after unauthorized access was detected', followed by ANA's explanation and instructions for passengers.",
       "caption": "Screenshot of ANA's notice, Dec 12, 2026.",
       "credit": "ANA, screenshot by isitahack.com",
       "rights": "screenshot",
       "source_id": "s001",
-      "sha256": "159d672382418286f9e0b33b65a8eb2d1b4259a3c559c1283275cff8e6731d84",
+      "sha256": "38a7e4ecfa799d015daba7f7dfbc716c1d1779d566b55b4c464e03b966ebb19f",
       "width": 1600,
       "height": 800
     }
@@ -45,21 +45,17 @@
   "who_is_affected": "ANA Mileage Club members. Ordinary bookings and online check-in still work if you log out and use your booking or ticket number. Award tickets, upgrades and Senior, Youth and ANA Card discount fares cannot be booked, changed or refunded, even by phone. Miles can be claimed later.",
   "known": [
     {
-      "text": "ANA says a system fault has made its Mileage Club member pages unusable on its website and app since Dec 12, 2026, and it is working to restore them.",
+      "text": "ANA says its investigation found attempts at unauthorized access in some systems, and it suspended Mileage Club member services, including the member pages on its website and app, as a precaution.",
       "claim_id": "c001"
     },
     {
       "text": "Award tickets, upgrades and some discount fares cannot be booked, changed or refunded, even by phone.",
       "claim_id": "c002"
-    },
-    {
-      "text": "ANA told reporters it is checking whether there was a cyberattack.",
-      "claim_id": "c004"
     }
   ],
   "not_known": [
     {
-      "text": "Whether a cyberattack caused the fault.",
+      "text": "Whether anyone got into ANA's systems, and who tried.",
       "question_id": "q001"
     },
     {

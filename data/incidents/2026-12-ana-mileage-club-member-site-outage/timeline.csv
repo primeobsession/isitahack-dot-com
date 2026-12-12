@@ -2,3 +2,4 @@ event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,note
 t001,2026-12-12,,Morning (Japan time),approximate,"ANA Mileage Club member pages on ANA's website and app stop working because of a system fault, ANA says",c008,
 t002,2026-12-12,,,stated,"ANA posts a notice asking members to log out to book and check in; award tickets and upgrades cannot be booked, even by phone",c001,
 t003,2026-12-12T18:00:00+09:00,,6 p.m. Japan time,stated,"No estimate yet for restoration; ANA is checking whether there was a cyberattack, Yomiuri reports",c008,
+t004,2026-12-12,,,stated,"ANA rewrites its notice: investigating the fault, it found attempts at unauthorized access in some systems and has suspended member services as a precaution",c001,
