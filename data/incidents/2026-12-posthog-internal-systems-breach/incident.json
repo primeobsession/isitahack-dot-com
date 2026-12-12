@@ -1,0 +1,149 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-posthog-internal-systems-breach",
+  "title": "PostHog internal systems breach and AI key theft, Dec 2026",
+  "also_called": [
+    "the PostHog attack",
+    "the PostHog breach"
+  ],
+  "subject": {
+    "name": "PostHog",
+    "kind": "online-service",
+    "about": "PostHog is a product and data toolkit for people who build software, which started as product analytics and was launched in 2020 out of Y Combinator. Its code is open source, and it says more than 500,000 teams use it.",
+    "about_url": "https://posthog.com/about"
+  },
+  "lead_image": "posthog-notice",
+  "images": [
+    {
+      "id": "posthog-notice",
+      "title": "PostHog's post about the attack",
+      "file": "images/posthog-notice.jpg",
+      "alt": "The top of PostHog's blog post titled 'PostHog got attacked. Here's what we're doing about it', by the PostHog Security Team, dated Dec 11, 2026, with its cartoon hedgehog mascot.",
+      "caption": "Screenshot of PostHog's notice, Dec 11, 2026.",
+      "credit": "PostHog, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "357e6234a3cffd439cb5fa87c206ce3dd7b7d10112c4834463ee8ea51c540a07",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-06",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by PostHog, Supabase, ElevenLabs, ResearchGate, Y Combinator, Google, OpenAI, Anthropic, Groq, OpenRouter, xAI, Hacker News, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "PostHog says fewer than 0.5% of the organisations using it were affected; it emailed 760 people about exposed keys, 2,365 owners and admins about saved keys, and 321 customers. Which organisations they are is not known.",
+  "who_is_affected": "PostHog customers it has emailed, and people whose AI keys passed through PostHog in plain text. If you got PostHog's email, follow its steps; everyone else should remove unused keys and replace any key ever put in a prompt or trace.",
+  "known": [
+    {
+      "text": "PostHog says an attacker chained several bugs to get into its internal systems between Dec 6 and Dec 8, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "PostHog says the way in began with a bug in its MCP server, followed by a SQL injection bug in an old internal endpoint.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "PostHog says the attacker took 329 AI provider keys that had been sent to it in plain text.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "PostHog says the attacker viewed names and email addresses for 321 customers.",
+      "claim_id": "c004"
+    },
+    {
+      "text": "PostHog says it signed every user out and revoked app tokens on Dec 8, and has emailed the people who need to act.",
+      "claim_id": "c010"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who the attacker was.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Which organisations were affected; none has said so publicly.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Whether anyone outside PostHog has checked that no analytics data or session recordings were taken.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Whether the attacker used AI to find and chain the bugs.",
+      "question_id": "q007"
+    }
+  ],
+  "figures": [
+    {
+      "value": "329",
+      "label": "AI provider keys taken",
+      "detail": "PostHog's post, Dec 11, 2026",
+      "claim_id": "c003"
+    },
+    {
+      "value": "321",
+      "label": "Customers' names and emails viewed",
+      "detail": "PostHog's post",
+      "claim_id": "c004"
+    },
+    {
+      "value": "Dec 6-8",
+      "label": "Attacker active",
+      "detail": "PostHog's timeline; dates in 2026",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was PostHog hacked? What the company has said",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who uses PostHog, and were they affected?",
+      "group": "users",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has PostHog done since?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What should users do?",
+      "group": "advice",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What are people asking?",
+      "group": "theory",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the PostHog attack"
+    }
+  ]
+}

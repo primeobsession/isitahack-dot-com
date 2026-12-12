@@ -1,0 +1,6 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-12-06T14:35:00-05:00,,,stated,"The attacker uses a bug in PostHog's MCP server to send requests to its internal services, PostHog says",c002,
+t002,2026-12-07T12:30:00-05:00,2026-12-07T18:50:00-05:00,,stated,"The attacker uses a SQL injection bug in a deprecated internal endpoint and gains raised account access, PostHog says",c002,
+t003,2026-12-08T00:56:00-05:00,,,stated,"The attacker's last successful signed-in request, PostHog says",c001,
+t004,2026-12-08T10:28:00-05:00,,,stated,PostHog signs every user out in the US and EU,c010,
+t005,2026-12-11,,,stated,PostHog discloses the attack in a post and a security advisory,c001,
