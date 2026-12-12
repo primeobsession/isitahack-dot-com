@@ -1,0 +1,143 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-mobiliar-cyberattack-customer-portal",
+  "title": "Mobiliar cyberattack and customer portal shutdown, Switzerland, Dec 2026",
+  "also_called": [
+    "the Mobiliar cyberattack",
+    "the Die Mobiliar data breach"
+  ],
+  "subject": {
+    "name": "Mobiliar",
+    "kind": "finance",
+    "about": "Mobiliar (die Mobiliar, La Mobilière) is Switzerland's oldest private insurer, founded in 1826 and owned by a cooperative. It sells home, motor, liability, legal and life insurance to households and businesses through agencies across Switzerland.",
+    "about_url": "https://de.wikipedia.org/wiki/Schweizerische_Mobiliar"
+  },
+  "lead_image": "former-mobiliar-building-bern",
+  "images": [
+    {
+      "id": "former-mobiliar-building-bern",
+      "title": "Former Mobiliar building in Bern",
+      "file": "images/former-mobiliar-building-bern.jpg",
+      "alt": "A large ornate stone office building with a slate roof and corner turrets on a street corner in Bern, with tram wires overhead, yellow road markings and a few cars.",
+      "caption": "Mobiliar's former building in Bern, now used by the city administration, Sep 2013. The building is not part of this incident.",
+      "credit": "Ginkgo2g, CC BY-SA 3.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ehem.Mobiliar.jpg",
+      "sha256": "e8d03cb7ef3643b0340f4144b19fe4150ae35993519f9f20644682f3a6c4f836",
+      "width": 1920,
+      "height": 1440
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c005"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-11",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Mobiliar, Keystone-SDA, Inside IT, any organisation named, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Mobiliar says one in three Swiss households and businesses is insured with it, more than 2.4 million customers, and its customer portal and app are blocked for all of them. It says attackers reached data of more than 10,000 insured people; whether data was taken is not yet known.",
+  "who_is_affected": "More than 10,000 people insured with Mobiliar whose data attackers reached; Mobiliar says it is contacting those it has identified. No Mobiliar customer can use the customer portal or the Meine Mobiliar app for now; phone, email and local agencies still work.",
+  "known": [
+    {
+      "text": "Mobiliar says it was hit by a cyberattack in which attackers got access to data of more than 10,000 insured people.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It noticed unusual access to a system interface used to identify customers early in the week of Dec 7, 2026.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "It has blocked its customer portal and the Meine Mobiliar app until the security gap is closed.",
+      "claim_id": "c004"
+    },
+    {
+      "text": "Customers can still reach Mobiliar by phone, by email and through its agencies.",
+      "claim_id": "c006"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether, and which, data was actually taken.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Which details of the affected customers were reached.",
+      "question_id": "q005"
+    },
+    {
+      "text": "How the attackers got in, and who they are.",
+      "question_id": "q004"
+    },
+    {
+      "text": "When the customer portal and app will be back.",
+      "question_id": "q003"
+    }
+  ],
+  "figures": [
+    {
+      "value": "10,000+",
+      "label": "Insured people whose data was reached",
+      "detail": "Mobiliar's figure as of Dec 11, 2026",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Blocked",
+      "label": "Customer portal and Meine Mobiliar app",
+      "detail": "Until the security gap is closed",
+      "claim_id": "c004"
+    },
+    {
+      "value": "2.4 million",
+      "label": "Mobiliar customers",
+      "detail": "One in three Swiss households and businesses",
+      "claim_id": "c009"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Mobiliar hacked? What it has said",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was customer data taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Are the customer portal and app working?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is Mobiliar doing, and what should customers do?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How big is Mobiliar?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Mobiliar cyberattack"
+    }
+  ]
+}
