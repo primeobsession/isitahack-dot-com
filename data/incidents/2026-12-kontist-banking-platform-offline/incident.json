@@ -32,7 +32,7 @@
   "answer_group": "unclear",
   "service": {
     "state": "partly-back",
-    "claim_id": "c016"
+    "claim_id": "c019"
   },
   "status": "monitoring",
   "incident_date": "2026-12-05",
@@ -41,8 +41,8 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Regional",
-  "size_basis": "A German online business account used by self-employed people and small businesses is offline, so its customers cannot reach their accounts or make banking transactions through it. Kontist has not said how many customers it has or how many are affected.",
-  "who_is_affected": "Kontist customers, mostly self-employed people and small firms in Germany. Since Dec 10 they can send up to 5,000 euros a day and pay by card up to 500, but cannot add new devices or use several functions. Kontist asks customers to report any transaction they did not make.",
+  "size_basis": "A German online business account used by self-employed people and small businesses was taken offline on Dec 5, 2026 and is only partly back. Kontist has not said how many customers it has or how many are affected.",
+  "who_is_affected": "Kontist customers, mostly self-employed people and small firms in Germany. Since Dec 11 they can send up to 10,000 euros a day in the mobile app and pay by card up to 500, but cannot add new devices or use several functions. Kontist asks customers to report any transaction they did not make.",
   "known": [
     {
       "text": "Kontist took its app and online banking offline on Dec 5, 2026, as a precaution after finding an incident affecting some of its systems.",
@@ -57,8 +57,8 @@
       "claim_id": "c015"
     },
     {
-      "text": "Since Dec 10, 2026 Kontist lets customers send up to 5,000 euros a day by transfer; card payments stay limited to 500 euros and new devices cannot be added.",
-      "claim_id": "c016"
+      "text": "Since Dec 11, 2026 Kontist lets customers send up to 10,000 euros a day, in its mobile app only; card payments stay limited to 500 euros and new devices cannot be added.",
+      "claim_id": "c019"
     },
     {
       "text": "Kontist warns customers about fake emails, texts and calls, and says it will never ask for a password, PIN, TAN or full card details.",
@@ -93,10 +93,10 @@
       "claim_id": "c004"
     },
     {
-      "value": "5,000 euros",
+      "value": "10,000 euros",
       "label": "Daily transfer limit",
-      "detail": "Raised on Dec 10, 2026, per Kontist",
-      "claim_id": "c016"
+      "detail": "Raised on Dec 11, 2026, per Kontist; mobile app only",
+      "claim_id": "c019"
     }
   ],
   "sections": [
