@@ -1,0 +1,131 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-commbank-app-netbank-outage",
+  "title": "Commonwealth Bank app and NetBank outage, Dec 12, 2026",
+  "also_called": [
+    "the CommBank app outage",
+    "the CBA outage",
+    "the NetBank outage"
+  ],
+  "subject": {
+    "name": "Commonwealth Bank",
+    "kind": "finance",
+    "about": "The Commonwealth Bank of Australia (CBA, CommBank) is one of Australia's largest banks, founded in 1911. It says it serves 15.9 million customers; its CommBank app and NetBank are its mobile and internet banking.",
+    "about_url": "https://www.commbank.com.au/about-us/who-we-are.html"
+  },
+  "lead_image": "cba-crookwell-branch",
+  "images": [
+    {
+      "id": "cba-crookwell-branch",
+      "title": "Commonwealth Bank branch in Crookwell, New South Wales",
+      "file": "images/cba-crookwell-branch.jpg",
+      "alt": "A white two-storey Commonwealth Bank branch with the bank's yellow logo above its entrance, on a country-town main street with cars parked in front.",
+      "caption": "A Commonwealth Bank branch in Crookwell, New South Wales, April 2026. The problems on Dec 12 were with the app and internet banking, not this branch.",
+      "credit": "Nick-D, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Commonwealth_Bank_in_Crookwell_April_2026.jpg",
+      "sha256": "b90c1b6c7f5e47962c3d37d60935eb9288bb28bae828080bad609749735a90b3",
+      "width": 1280,
+      "height": 720
+    }
+  ],
+  "incident_type": "outage",
+  "answer_group": "no-sign-of-hack",
+  "service": {
+    "state": "partly-back",
+    "claim_id": "c003"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-12",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Commonwealth Bank of Australia, NAB, ABC News, NewsWire, Yahoo News Australia, Downdetector, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "The CommBank app and NetBank, the internet banking of a bank that says it has 15.9 million customers, were intermittently unavailable for some customers on the evening of Dec 12, 2026. The bank has not said how many were affected.",
+  "who_is_affected": "Some Commonwealth Bank customers who tried to use the CommBank app or NetBank on the evening of Saturday, Dec 12, 2026. CBA says card payments, online payments and ATMs kept working. Updates are on CBA's service updates page.",
+  "known": [
+    {
+      "text": "The CommBank app and NetBank were intermittently unavailable for some customers on the evening of Dec 12, 2026, CBA says.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "At 7pm AEDT on Dec 12, CBA's service page said the issue was recovering.",
+      "claim_id": "c003"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What caused the problems. CBA says there is no indication so far of a cyber incident; nobody outside the bank has said what happened.",
+      "question_id": "q003"
+    },
+    {
+      "text": "How many customers were affected.",
+      "question_id": "q006"
+    },
+    {
+      "text": "When the problems began, and when service was fully restored."
+    }
+  ],
+  "figures": [
+    {
+      "value": "3,000+",
+      "label": "Problem reports on Downdetector",
+      "detail": "By 6pm AEDT, Dec 12, NewsWire reported; not a count of customers",
+      "claim_id": "c005"
+    },
+    {
+      "value": "7pm AEDT",
+      "label": "CBA says the issue is recovering",
+      "detail": "Saturday, Dec 12, 2026, on its service updates page",
+      "claim_id": "c003"
+    },
+    {
+      "value": "15.9 million",
+      "label": "CBA customers",
+      "detail": "By the bank's own account; not the number affected",
+      "claim_id": "c007"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was it a cyberattack? What CBA has said",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What stopped working, and is it back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How many people were hit?",
+      "group": "scale",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it linked to the NAB attack?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How big is the Commonwealth Bank?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the CommBank outage"
+    }
+  ]
+}
