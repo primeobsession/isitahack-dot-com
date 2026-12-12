@@ -37,7 +37,7 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Local",
-  "size_basis": "One company and some of its hosting customers: Infomaniak says fewer than 0.2 per cent of its clients are potentially affected. It has not said how many websites, or how many of those sites' own visitors, that covers.",
+  "size_basis": "One company and some of its hosting customers: Infomaniak says a few hundred customer accounts were affected. It has not said how many websites, or how many of those sites' own visitors, that covers.",
   "who_is_affected": "Infomaniak hosting customers whose website database backups were downloaded; it says it emailed them on Dec 4, 2026, and that those without the email are not affected. Visitors to their websites may be affected too, depending on what the databases held, which has not been said.",
   "known": [
     {
@@ -57,8 +57,8 @@
       "claim_id": "c014"
     },
     {
-      "text": "It says fewer than 0.2 per cent of its clients are potentially affected.",
-      "claim_id": "c004"
+      "text": "It said on Dec 9, 2026 that the incident affected a few hundred customer accounts.",
+      "claim_id": "c016"
     },
     {
       "text": "It says outside specialists are involved in the investigation.",
@@ -75,7 +75,7 @@
       "question_id": "q005"
     },
     {
-      "text": "How many customers and websites are affected in number.",
+      "text": "The exact number of customers affected, and how many websites and website visitors that covers.",
       "question_id": "q002"
     },
     {
@@ -95,6 +95,12 @@
       "label": "Clients potentially affected",
       "detail": "Infomaniak's figure; no number given",
       "claim_id": "c004"
+    },
+    {
+      "value": "A few hundred",
+      "label": "Customer accounts affected",
+      "detail": "Infomaniak's figure, Dec 9, 2026",
+      "claim_id": "c016"
     }
   ],
   "sections": [
