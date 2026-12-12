@@ -1,0 +1,143 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-japanese-bankers-association-credit-center-breach",
+  "title": "Japanese Bankers Association credit information centre breach, Dec 2026",
+  "also_called": [
+    "the Zenginkyo data leak",
+    "the Zenginkyo credit centre breach"
+  ],
+  "subject": {
+    "name": "Zenginkyo",
+    "kind": "finance",
+    "about": "Zenginkyo is the Japanese Bankers Association. It set up and runs the Personal Credit Information Center, which records people's loan information and provides it to member lenders to support consumer credit; the centre does not make lending decisions.",
+    "about_url": "https://www.zenginkyo.or.jp/pcic/"
+  },
+  "lead_image": "zenginkyo-notice",
+  "images": [
+    {
+      "id": "zenginkyo-notice",
+      "title": "The Japanese Bankers Association's notice about the unauthorised access",
+      "file": "images/zenginkyo-notice.jpg",
+      "alt": "The top of a Japanese web page with the Japanese Bankers Association's name, dated December 10, 2026, titled with the possible leak of personal data after unauthorised access to the Personal Credit Information Center's online self-declaration and disclosure system.",
+      "caption": "Screenshot of the Japanese Bankers Association's notice, Dec 10, 2026",
+      "credit": "Japanese Bankers Association, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "f8f240b9bd2f52e2fe7851fd6987059b98894a577d01f34793c412086307890e",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c006"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-09",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Japanese Bankers Association, its Personal Credit Information Center, NHK, Kyodo News, Nikkei, Nikkin, OANDA, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Data of about 124,000 people across Japan who used the bankers' credit information centre online may have leaked, about 8,000 with borrowing details. The association says its main credit system, which lenders check, was not affected.",
+  "who_is_affected": "People who applied online since Sep 14, 2026 to flag a lost or stolen ID or to see their own credit record. They should watch for fake emails, texts, calls and letters. Online applications are suspended; self-declaration can be made by post.",
+  "known": [
+    {
+      "text": "The Japanese Bankers Association says its credit information centre's online self-declaration and disclosure system was accessed without authorisation.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It detected the access on Dec 9, 2026 and suspended the online services that day.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "It says data of about 124,000 people may have leaked, including borrowing information for about 8,000.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "It says it has reported the incident to the authorities.",
+      "claim_id": "c012"
+    },
+    {
+      "text": "It apologised at a press conference on Dec 11, 2026.",
+      "claim_id": "c011"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How the intruder got in, and who it was.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Whether the data was actually taken; the association says it may have leaked and is still investigating.",
+      "question_id": "q007"
+    },
+    {
+      "text": "When the online services will be back.",
+      "question_id": "q005"
+    }
+  ],
+  "figures": [
+    {
+      "value": "About 124,000",
+      "label": "People whose data may have leaked",
+      "detail": "About 8,000 with borrowing details",
+      "claim_id": "c003"
+    },
+    {
+      "value": "Dec 9",
+      "label": "Unauthorised access detected",
+      "detail": "2026; announced Dec 10",
+      "claim_id": "c002"
+    },
+    {
+      "value": "Suspended",
+      "label": "Online self-declaration and disclosure",
+      "detail": "Since Dec 9, 2026",
+      "claim_id": "c006"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was it hacked? What the association has said",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data may have leaked?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is the service working?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Were the banks' main systems affected?",
+      "group": "safety",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has the association done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the credit information centre breach"
+    }
+  ]
+}
