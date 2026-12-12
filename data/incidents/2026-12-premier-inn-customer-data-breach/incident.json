@@ -1,0 +1,139 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-premier-inn-customer-data-breach",
+  "title": "Premier Inn guest data breach, Dec 2026",
+  "also_called": [
+    "the Premier Inn data breach",
+    "the Premier Inn hack"
+  ],
+  "subject": {
+    "name": "Premier Inn",
+    "kind": "other",
+    "about": "Premier Inn is the UK's largest hotel brand, owned by Whitbread, with about 850 hotels in the UK and Ireland and 75 in Germany. Guests book rooms on its website and app.",
+    "about_url": "https://www.whitbread.co.uk/about-us/"
+  },
+  "lead_image": "premier-inn-doncaster",
+  "images": [
+    {
+      "id": "premier-inn-doncaster",
+      "title": "Premier Inn hotel in Doncaster",
+      "file": "images/premier-inn-doncaster.jpg",
+      "alt": "A modern six-storey Premier Inn hotel with green and cream panels and a glass ground floor, on a street corner with railings and traffic lights under a blue sky.",
+      "caption": "The Premier Inn in Doncaster, England, July 2017. The December 2026 incident involved guests' booking information, not this hotel in particular.",
+      "credit": "David Anstiss, CC BY-SA 2.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Doncaster_Premier_Inn_-_geograph.org.uk_-_5468329.jpg",
+      "sha256": "6b176b52566040bbb4b7ad494da4d384f9c5248906f28d6c339126ce3b6342e9",
+      "width": 1280,
+      "height": 960
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c004"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-11",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Premier Inn, Whitbread, Ryanair, Jet2, APEXX, Retail Technology Innovation Hub, Belfast Live, BBC News, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Premier Inn is the UK's largest hotel brand. It says some guests' names, contact details and booking information were accessed, but has not said how many guests were affected.",
+  "who_is_affected": "Premier Inn guests who received its email of Dec 11, 2026. Online booking changes and cancellations are switched off for now, and stays from Dec 14 get new booking references. Be wary of messages asking you to verify a booking or pay.",
+  "known": [
+    {
+      "text": "Premier Inn says an unauthorised third party accessed some guests' names, phone numbers, email addresses and booking details.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Premier Inn has switched off online booking amendments and cancellations while it investigates.",
+      "claim_id": "c004"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many guests were affected.",
+      "question_id": "q003"
+    },
+    {
+      "text": "How and when the third party got access, and who it was.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Whether card or financial details were safe. Premier Inn says they were not accessed; nobody outside it has said."
+    },
+    {
+      "text": "When online amendments and cancellations will be back."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 11",
+      "label": "Premier Inn emailed guests",
+      "detail": "2026, saying some information was accessed",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Dec 14",
+      "label": "New booking references from",
+      "detail": "For stays arriving from Monday, Dec 14, 2026",
+      "claim_id": "c004"
+    },
+    {
+      "value": "c.850",
+      "label": "Premier Inn hotels, UK and Ireland",
+      "detail": "Whitbread's own figure; not the number affected",
+      "claim_id": "c007"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Premier Inn hacked? What it has told guests",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What information was accessed?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Can guests still change bookings online?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What should guests do?",
+      "group": "advice",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it linked to the Ryanair breach?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is Premier Inn?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Premier Inn breach"
+    }
+  ]
+}
