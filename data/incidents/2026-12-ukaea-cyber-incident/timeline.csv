@@ -1,0 +1,6 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-12-09,,,stated,"The suspected breach at UKAEA, according to LBC",c010,LBC gives only the day.
+t002,2026-12-10T19:45:54+00:00,,,stated,UKAEA says a cyber security incident has led it to close some Microsoft services as a precaution,c001,Time is when UKAEA's notice was published.
+t003,2026-12-11T17:05:29+00:00,,,stated,UKAEA says recovery work is under way in a phased return to normal operations,c007,Time is when UKAEA's update was published.
+t004,2026-12-12T15:25:44+00:00,,,stated,UKAEA says the incident is contained,c007,Time is when UKAEA's update was published.
+t005,2026-12-12T16:16:27+00:00,,,stated,The National Cyber Security Centre tells PA it is working with UKAEA in response to a cyber incident,c003,Time is when PA's report was published.
