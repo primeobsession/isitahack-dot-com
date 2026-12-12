@@ -60,6 +60,10 @@
     {
       "text": "Digitaal Vlaanderen says a server was hacked through an unpatched critical vulnerability, and its login details were used to reach the supplier's storage server.",
       "claim_id": "c020"
+    },
+    {
+      "text": "IVIO says the supplier told it on Dec 4, 2026 that its rebuilt dataset held names, addresses, national register numbers and, for some people, ID card numbers.",
+      "claim_id": "c025"
     }
   ],
   "not_known": [
@@ -76,7 +80,7 @@
       "question_id": "q005"
     },
     {
-      "text": "What Total Waste Solutions says happened; no statement from it could be found."
+      "text": "What Total Waste Solutions says happened. It has made no public statement; it has told the waste associations it works for which data their datasets held."
     }
   ],
   "figures": [
