@@ -1,0 +1,4 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-12-05T10:00:00+09:00,,About 10 a.m. (Korea time),approximate,"An illegal login through abnormal external system calls leads to a leak of Lotte On customers' personal data, Lotte On says",c001,
+t002,2026-12-07,,Around Dec 7,approximate,"Lotte On becomes aware of the leak, blocks the attacking addresses and reports to KISA and the privacy regulator, it says",c004,MBC puts it at 3 p.m. Korea time.
+t003,2026-12-10,,,stated,"Lotte On posts a notice and apology on its website, saying about 7.14 million members' data leaked, and starts telling customers by text",c013,

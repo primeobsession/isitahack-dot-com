@@ -1,0 +1,122 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-lotte-on-member-data-breach",
+  "title": "Lotte On member data breach, South Korea, Dec 2026",
+  "also_called": [
+    "the Lotte On data leak",
+    "the Lotte ON hack"
+  ],
+  "subject": {
+    "name": "Lotte On",
+    "kind": "online-service",
+    "about": "Lotte On is the online shopping platform of Lotte Shopping. Lotte Shopping, part of South Korea's Lotte Group, is a retailer based in Seoul that also runs department stores, outlet stores, hypermarkets and drug store chains.",
+    "about_url": "https://en.wikipedia.org/wiki/Lotte_Shopping"
+  },
+  "lead_image": "lotte-department-store-ulsan",
+  "images": [
+    {
+      "id": "lotte-department-store-ulsan",
+      "title": "Lotte Department Store in Ulsan",
+      "file": "images/lotte-department-store-ulsan.jpg",
+      "alt": "A beige department store building with arched windows and a round glass-and-lattice tower marked Lotte Department Store, with a tall hotel tower behind it under a grey sky.",
+      "caption": "Lotte Department Store in Ulsan, South Korea, September 2025, one of Lotte Shopping's stores. The December 2026 leak was at Lotte On, the group's online shopping platform; this store is not involved.",
+      "credit": "LandAndTree, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lotte_Department_Store_Ulsan_(25090701).jpg",
+      "sha256": "7946fd4931506200e90ee065c40d4d668d17742c81c6d5d3e5d1839ebd42ce7e",
+      "width": 1920,
+      "height": 1280
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-05",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Lotte On, Lotte Shopping, Lotte Group, Yonhap News Agency, The Korea Herald, The Herald Business, ZDNet Korea, Boan News, Digital Daily, The Korea Economic Daily, MBC, Wikipedia, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Lotte On says the personal data of about 7.14 million of its members in South Korea leaked; for about 3.78 million of them this includes details such as phone numbers, addresses and refund bank accounts. Nothing public says the shopping site stopped working.",
+  "who_is_affected": "About 7.14 million Lotte On members in South Korea, who are being told individually, including by text. Lotte On asks them to change their password, and the same password on any other site, and to be wary of links in text messages. Shopping on Lotte On was not reported to be interrupted.",
+  "known": [
+    {
+      "text": "Lotte On says an illegal login from outside, through abnormal system calls, on Dec 5, 2026 leaked customers' personal data.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Lotte On says about 7.14 million members are affected: 3.36 million had only an identity-linking code exposed, 3.78 million other details too.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Details that may have leaked include names, phone numbers, refund bank accounts, addresses, building door codes and order history; Lotte On cannot tell which leaked for each person.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "Lotte On says it found the leak around Dec 7, blocked the access, reported to Korea's internet security agency and privacy regulator, and asked the police to investigate.",
+      "claim_id": "c004"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who was behind it and exactly how they got in.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Whether account passwords or payment card numbers were reached. Lotte On's list does not include them, and it has not said either way.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Whether the privacy regulator or the police have opened their own inquiries; neither has said anything public that could be found."
+    }
+  ],
+  "figures": [
+    {
+      "value": "7.14 million",
+      "label": "Members whose data leaked, Lotte On says",
+      "detail": "3.36 million: only an identity-linking code; 3.78 million: other details too",
+      "claim_id": "c002"
+    },
+    {
+      "value": "Dec 5",
+      "label": "Illegal login, about 10 a.m. Korea time",
+      "detail": "Found around Dec 7; announced Dec 10, 2026",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was it a hack? What Lotte On has said",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data leaked?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What Lotte On customers are told to do",
+      "group": "advice",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is Lotte On?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Lotte On data leak"
+    }
+  ]
+}
