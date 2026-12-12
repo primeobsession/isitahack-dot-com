@@ -1,0 +1,126 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-ag-insurance-cyber-incident",
+  "title": "AG Insurance cyber incident and possible customer data leak, Belgium, Dec 2026",
+  "also_called": [
+    "the AG Insurance data leak",
+    "the cyberattack on AG"
+  ],
+  "subject": {
+    "name": "AG Insurance",
+    "kind": "finance",
+    "about": "AG, also known as AG Insurance, is Belgium's largest insurance company, with 200 years of history. It insures homes, vehicles and liability, and offers life, savings and pension insurance to people and businesses.",
+    "about_url": "https://ag.be/a-propos-d-ag/fr"
+  },
+  "lead_image": "ag-hq",
+  "images": [
+    {
+      "id": "ag-hq",
+      "title": "AG Insurance's head office in Brussels",
+      "file": "images/ag-hq.jpg",
+      "alt": "A large lit office building at dusk on a Brussels boulevard, with an AG Insurance sign on its rounded corner tower.",
+      "caption": "AG Insurance's head office on Boulevard Émile Jacqmain, Brussels, photographed in January 2019.",
+      "credit": "Edison McCullen, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:AG_Insurance_Exterior.jpg",
+      "sha256": "6d50c9b62276537e82ff412e411b8cfafe9e113aa9e36f701c708fb7983941ea",
+      "width": 1920,
+      "height": 1282
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "unclear",
+  "status": "monitoring",
+  "incident_date": "2026-12-08",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by AG Insurance, Paris Match Belgique, Belga, ITdaily, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "AG is Belgium's largest insurer. How many of its customers are affected is not known yet; AG is still counting. The data is mainly contact details, with bank account or national register numbers for a limited number of people.",
+  "who_is_affected": "Some AG Insurance customers in Belgium; AG has not said how many. AG advises extra care with messages that look like they come from it, and says no other action is needed.",
+  "known": [
+    {
+      "text": "AG says a cybersecurity incident affected some support systems in its cloud-hosted IT environment, announced on Dec 8, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "AG says its investigation shows copies of customer data may have leaked.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "AG says the data is mainly names, postal and email addresses, and for a limited number of people bank account or national register numbers.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "AG says it is still working out how many customers are affected.",
+      "claim_id": "c005"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether an outsider got into AG's systems, how, and who was behind it.",
+      "question_id": "q001"
+    },
+    {
+      "text": "How many customers are affected.",
+      "question_id": "q003"
+    },
+    {
+      "text": "When the incident happened and when AG found it."
+    },
+    {
+      "text": "Whether anyone outside AG has checked that contracts and medical data were not affected.",
+      "question_id": "q004"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 8, 2026",
+      "label": "AG announces the incident",
+      "detail": "AG's newsroom",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Not given",
+      "label": "Customers affected",
+      "detail": "AG says it is still counting",
+      "claim_id": "c005"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was AG hacked? What the company has said",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data may have leaked?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has AG done since?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What should customers do?",
+      "group": "advice",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the AG incident"
+    }
+  ]
+}
