@@ -31,8 +31,8 @@
   "incident_type": "outage",
   "answer_group": "unclear",
   "service": {
-    "state": "down",
-    "claim_id": "c002"
+    "state": "partly-back",
+    "claim_id": "c018"
   },
   "status": "monitoring",
   "incident_date": "2026-12-04",
@@ -42,7 +42,7 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "A major US financial company's website, online customer portals and call centres, which retirement savers, policyholders and employers use to reach their accounts. Principal has not said how many customers are affected.",
-  "who_is_affected": "Principal customers, including people with retirement accounts, insurance or investments, and employers that run plans with Principal. Principal says it took its systems offline, has no confirmed date for full restoration, and access to some services remains limited.",
+  "who_is_affected": "Principal customers with retirement accounts, insurance or investments, and employers that run plans with Principal. Principal says some services are still limited, retirement transactions are not processing and check payments are delayed; it has no date for full restoration.",
   "known": [
     {
       "text": "Principal says it identified suspicious activity on its systems late on Dec 2, 2026, and took all systems offline to protect customers.",
@@ -55,6 +55,10 @@
     {
       "text": "Principal says it is investigating with outside cybersecurity experts and has no more detail on the activity.",
       "claim_id": "c013"
+    },
+    {
+      "text": "Principal told the SEC on Dec 11, 2026 that it identified suspicious activity on Dec 2, took certain systems offline and is still investigating the incident's scope.",
+      "claim_id": "c019"
     }
   ],
   "not_known": [

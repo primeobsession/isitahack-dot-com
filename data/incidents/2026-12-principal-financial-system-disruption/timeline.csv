@@ -7,3 +7,5 @@ t005,2026-12-06T12:10:24-05:00,,,stated,"Principal's home page now says it found
 t006,2026-12-06T13:36:49-05:00,,,stated,BleepingComputer publishes a statement from Principal about the suspicious activity and reports the disruption as a cyberattack,c009,The time is the report's own publication time.
 t007,2026-12-08,,,stated,"Principal's customer update page, last updated this day, says it has no confirmed date for full restoration",c012,The page's own 'last updated' date.
 t008,2026-12-09T17:21:00-05:00,,,stated,CBS News reports that some 401(k) participants still have trouble reaching their Principal accounts; CNBC describes a multi-day outage,c015,Time is CBS News's update time.
+t009,2026-12-09,,,approximate,"Some Principal customers file a class action lawsuit over the outage, The Record reports",c021,
+t010,2026-12-11,,,stated,"Principal files an 8-K with the SEC about the suspicious activity, and its update page says automated pension and annuity payments are going out again",c019,Filing dated Dec 11; the update page's own 'last updated' date is the same day.
