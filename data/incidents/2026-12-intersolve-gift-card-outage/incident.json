@@ -16,8 +16,8 @@
   "incident_type": "outage",
   "answer_group": "hack-stated",
   "service": {
-    "state": "down",
-    "claim_id": "c036"
+    "state": "partly-back",
+    "claim_id": "c041"
   },
   "status": "monitoring",
   "incident_date": "2026-12-02",
@@ -27,7 +27,7 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "Intersolve says more than 80% of Dutch gift card transactions go through its platform, so cards from many well-known shops cannot be bought or used anywhere in the Netherlands, days before Sinterklaas. Intersolve says some personal data leaked; which data, and whose, it has not said.",
-  "who_is_affected": "People in the Netherlands holding or buying gift cards run through Intersolve, including HEMA, Albert Heijn, bol, Primera and VVV gift cards; city passes for low-income residents in Amsterdam, The Hague and other cities; and Red Cross grocery and school meal cards. Shops are open.",
+  "who_is_affected": "People in the Netherlands holding or buying gift cards run through Intersolve, such as HEMA, Albert Heijn, bol, Primera and VVV cards, and city passes for low-income residents. Shops are open. Red Cross grocery cards and Amsterdam carer passes work again since Dec 11, 2026.",
   "known": [
     {
       "text": "Intersolve says a critical security incident made it take its platform offline at about 10 p.m. on Dec 2, 2026.",
@@ -42,8 +42,8 @@
       "claim_id": "c005"
     },
     {
-      "text": "On Dec 8, 2026 Intersolve said consumers cannot buy or redeem gift cards before the weekend; its Dec 9 and 10 updates gave no date.",
-      "claim_id": "c036"
+      "text": "Intersolve says Red Cross VISA grocery cards and Amsterdam's informal-carer passes work again since Dec 11, 2026, and that its other services, including gift cards, will not resume on Dec 12 or 13.",
+      "claim_id": "c041"
     },
     {
       "text": "Intersolve says more than 80% of Dutch gift card transactions go through its platform.",
@@ -64,7 +64,7 @@
       "question_id": "q004"
     },
     {
-      "text": "When gift cards will work again: Intersolve said on Dec 8, 2026 not before the weekend, and its Dec 10 update gave no date.",
+      "text": "When gift cards will work again: on Dec 12, 2026 Intersolve said not on the weekend of Dec 12 and 13, and gave no date.",
       "question_id": "q003"
     },
     {
@@ -87,9 +87,9 @@
     },
     {
       "value": "No date",
-      "label": "Expected return of services",
-      "detail": "Intersolve said on Dec 8: not before the weekend; no date given since",
-      "claim_id": "c036"
+      "label": "Expected return of gift cards",
+      "detail": "Intersolve said on Dec 11 and 12: not on the weekend of Dec 12 and 13",
+      "claim_id": "c041"
     }
   ],
   "sections": [
