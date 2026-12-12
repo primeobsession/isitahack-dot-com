@@ -1,0 +1,5 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-10-01,,October 2026,approximate,RadNet learns that a flaw in older eRAD software was exploited to reach one DeepHealth customer's data,c001,RadNet gives only the month.
+t002,2026-11-01,,November 2026,approximate,RadNet learns of an incident at a third-party server used for eRAD data exchange,c002,RadNet gives only the month.
+t003,2026-12-01,,December 2026,approximate,"RadNet learns of an incident in DeepHealth's cloud environment and takes some services offline, interrupting some customers and RadNet centers",c003,RadNet gives only the month.
+t004,2026-12-11T16:15:15-05:00,,,stated,RadNet discloses the three incidents in a filing with the SEC,c004,Time is the SEC's acceptance time.

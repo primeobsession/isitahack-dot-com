@@ -1,0 +1,143 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-radnet-deephealth-cyber-incidents",
+  "title": "RadNet and DeepHealth cyber incidents, Oct to Dec 2026",
+  "also_called": [
+    "the RadNet cyberattack",
+    "the DeepHealth eRAD breach"
+  ],
+  "subject": {
+    "name": "RadNet",
+    "kind": "health",
+    "about": "RadNet is a US medical imaging company founded in 1981 that runs 439 outpatient imaging centers in 11 states, where patients go for MRI, CT, X-ray, mammography and other scans. Its subsidiary DeepHealth sells imaging software, including the eRAD radiology systems, to other providers.",
+    "about_url": "https://www.radnet.com/about"
+  },
+  "lead_image": "mri-scanner-room",
+  "images": [
+    {
+      "id": "mri-scanner-room",
+      "title": "An MRI scanner room",
+      "file": "images/mri-scanner-room.jpg",
+      "alt": "An empty, brightly lit room with a large white MRI scanner and its patient table in the middle, shelves of pads and cushions on the left and a stand with cables on the right.",
+      "caption": "An MRI scanner room. This is not a RadNet center and is not part of this incident.",
+      "credit": "Walter Davies, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:An_MRI_scanner.JPG",
+      "sha256": "c9119872285b1966aecfb0603f1501c9183b61064fdc3c05cbb6559f0a399473",
+      "width": 1920,
+      "height": 1440
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c005"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-11",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by RadNet, DeepHealth, Reuters, any organisation named, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "RadNet runs the largest US network of outpatient imaging centers, 439 in 11 states, and says some clinical work at its centers was interrupted. How many patients' data was exposed, and the reach through DeepHealth's 2,800-plus customers, is not known.",
+  "who_is_affected": "Patients whose records sit in systems that were reached, at one DeepHealth customer that RadNet has not named and possibly others; RadNet has not said how many. Some DeepHealth customers and some RadNet imaging centers had services interrupted in December while RadNet contained the incident.",
+  "known": [
+    {
+      "text": "RadNet says a flaw in older versions of eRAD software, made by its DeepHealth unit, was exploited in October 2026 to reach one customer's data.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says a server used for eRAD data exchange was hit in November, and DeepHealth's cloud systems in December.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "It says its investigation has found potential exposure of patient data.",
+      "claim_id": "c004"
+    },
+    {
+      "text": "It took some services offline in December, interrupting some DeepHealth customers and some clinical work at RadNet centers, and was still restoring them on Dec 11.",
+      "claim_id": "c005"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many patients' records were exposed, and which details.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Which customer was hit in October, and whether any other organisation using eRAD was affected.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Who was behind the incidents, and whether they are connected.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Whether everything taken offline in December is back.",
+      "question_id": "q003"
+    }
+  ],
+  "figures": [
+    {
+      "value": "3",
+      "label": "Cyber incidents RadNet has disclosed",
+      "detail": "October, November and December 2026",
+      "claim_id": "c003"
+    },
+    {
+      "value": "439",
+      "label": "RadNet imaging centers",
+      "detail": "In 11 US states",
+      "claim_id": "c010"
+    },
+    {
+      "value": "Not yet given",
+      "label": "Patients whose data was exposed",
+      "detail": "RadNet says patient data was potentially exposed",
+      "claim_id": "c004"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was RadNet hacked? What it has said",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was patient data exposed?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Are RadNet centers and DeepHealth services working?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is RadNet doing about it?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What are RadNet and DeepHealth?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the RadNet cyber incidents"
+    }
+  ]
+}
