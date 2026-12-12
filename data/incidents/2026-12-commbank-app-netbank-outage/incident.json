@@ -32,8 +32,8 @@
   "incident_type": "outage",
   "answer_group": "no-sign-of-hack",
   "service": {
-    "state": "partly-back",
-    "claim_id": "c003"
+    "state": "back",
+    "claim_id": "c009"
   },
   "status": "monitoring",
   "incident_date": "2026-12-12",
@@ -42,21 +42,21 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "The CommBank app and NetBank, the internet banking of a bank that says it has 15.9 million customers, were intermittently unavailable for some customers on the evening of Dec 12, 2026. The bank has not said how many were affected.",
-  "who_is_affected": "Some Commonwealth Bank customers who tried to use the CommBank app or NetBank on the evening of Saturday, Dec 12, 2026. CBA says card payments, online payments and ATMs kept working. Updates are on CBA's service updates page.",
+  "size_basis": "The CommBank app and NetBank, the internet banking of a bank that says it has 15.9 million customers, were intermittently unavailable for some customers on the evening of Dec 12, 2026, until CBA said at 7:45pm AEDT that the issue was resolved. The bank has not said how many were affected.",
+  "who_is_affected": "Some Commonwealth Bank customers who tried to use the CommBank app or NetBank on the evening of Saturday, Dec 12, 2026. CBA says cards, online payments and ATMs kept working and the issue was resolved by 7:45pm AEDT. Anyone still unable to log in is told to re-register their device in the app.",
   "known": [
     {
       "text": "The CommBank app and NetBank were intermittently unavailable for some customers on the evening of Dec 12, 2026, CBA says.",
       "claim_id": "c002"
     },
     {
-      "text": "At 7pm AEDT on Dec 12, CBA's service page said the issue was recovering.",
-      "claim_id": "c003"
+      "text": "At 7:45pm AEDT on Dec 12, CBA's service page said the issue had been resolved.",
+      "claim_id": "c009"
     }
   ],
   "not_known": [
     {
-      "text": "What caused the problems. CBA says there is no indication so far of a cyber incident; nobody outside the bank has said what happened.",
+      "text": "What caused the problems. CBA says it was a technical issue and not related to a cyber incident, but has not said what the issue was; nobody outside the bank has said what happened.",
       "question_id": "q003"
     },
     {
@@ -64,21 +64,21 @@
       "question_id": "q006"
     },
     {
-      "text": "When the problems began, and when service was fully restored."
+      "text": "When the problems began."
     }
   ],
   "figures": [
     {
-      "value": "3,000+",
+      "value": "Nearly 4,000",
       "label": "Problem reports on Downdetector",
-      "detail": "By 6pm AEDT, Dec 12, NewsWire reported; not a count of customers",
-      "claim_id": "c005"
+      "detail": "By about 6pm AEDT, Dec 12, NewsWire reported; not a count of customers",
+      "claim_id": "c011"
     },
     {
-      "value": "7pm AEDT",
-      "label": "CBA says the issue is recovering",
+      "value": "7:45pm AEDT",
+      "label": "CBA says the issue is resolved",
       "detail": "Saturday, Dec 12, 2026, on its service updates page",
-      "claim_id": "c003"
+      "claim_id": "c009"
     },
     {
       "value": "15.9 million",
