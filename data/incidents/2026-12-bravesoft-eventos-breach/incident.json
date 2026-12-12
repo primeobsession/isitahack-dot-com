@@ -1,0 +1,142 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-bravesoft-eventos-breach",
+  "title": "bravesoft eventos breach affecting Tokyo Disney Resort and other organisations, Dec 2026",
+  "also_called": [
+    "the Tokyo Disney Resort data leak",
+    "the eventos data breach",
+    "the bravesoft unauthorised access"
+  ],
+  "subject": {
+    "name": "eventos",
+    "kind": "online-service",
+    "about": "eventos is an event management system run by bravesoft, a software company in Tokyo. Companies and organisations use it to plan, promote, take registrations for and run exhibitions, conferences and seminars.",
+    "about_url": "https://eventos.tokyo/"
+  },
+  "lead_image": "bravesoft-notice",
+  "images": [
+    {
+      "id": "bravesoft-notice",
+      "title": "bravesoft's notice about the eventos leak",
+      "file": "images/bravesoft-notice.jpg",
+      "alt": "The top of a Japanese web page with the bravesoft logo, dated 2026.12.11, titled with an apology for the leak of personal data through unauthorised access to the eventos service.",
+      "caption": "Screenshot of bravesoft's notice, Dec 11, 2026",
+      "credit": "bravesoft, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "100ef0d32aec85e09484057185956c2022d33d4cc97c0c30ac87e4859a91445e",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-08",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by bravesoft, eventos, Oriental Land, Tokyo Disney Resort, Milial Resort Hotels, Maihama Resort Line, Chugoku Shimbun, Everidge, TechGALA Japan, Aichi Prefecture, NHK, Kyodo News, Chunichi Shimbun, Daily Sports, MediaDogs, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "bravesoft says about 1.98 million records of members registered for events run by 74 client companies may have leaked. How many separate people that is, and which companies beyond the four that have spoken, is not known.",
+  "who_is_affected": "People who signed up for events, fan-club services or ticket draws run through eventos by 74 organisations in Japan, including some Tokyo Disney Resort services. They are to be contacted. bravesoft says card numbers and passwords were not taken; beware of fake messages.",
+  "known": [
+    {
+      "text": "bravesoft says someone broke into an eventos administrator account at 0:35 a.m. on Dec 8, 2026, Japan time, after guessing passwords.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "bravesoft says the intruder took data of members of 74 client companies' events, about 1.98 million records.",
+      "claim_id": "c004"
+    },
+    {
+      "text": "The data includes names, contact details, addresses, birth dates, workplaces and ticket purchase history, varying by event.",
+      "claim_id": "c005"
+    },
+    {
+      "text": "Oriental Land, which runs Tokyo Disney Resort, says data from some of its fan-club and hotel services may have leaked.",
+      "claim_id": "c013"
+    },
+    {
+      "text": "bravesoft has consulted the police and says it will report to Japan's privacy regulator.",
+      "claim_id": "c010"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who broke in.",
+      "question_id": "q007"
+    },
+    {
+      "text": "How many Tokyo Disney Resort customers are affected.",
+      "question_id": "q006"
+    },
+    {
+      "text": "Which of the 74 client companies are affected, beyond the four that have said so."
+    },
+    {
+      "text": "What data was altered, and for which clients."
+    }
+  ],
+  "figures": [
+    {
+      "value": "1.98 million",
+      "label": "Records that may have leaked",
+      "detail": "Confirmed so far; may change",
+      "claim_id": "c004"
+    },
+    {
+      "value": "74",
+      "label": "Client companies whose data was taken",
+      "detail": "Confirmed so far, bravesoft says",
+      "claim_id": "c004"
+    },
+    {
+      "value": "Dec 8",
+      "label": "Administrator account broken into",
+      "detail": "0:35 a.m. Japan time; found Dec 10, announced Dec 11",
+      "claim_id": "c002"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was it a hack? What bravesoft has said",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Which organisations use eventos, and were they affected?",
+      "group": "users",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data leaked?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What bravesoft has done, and what members should do",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is eventos?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the eventos breach"
+    }
+  ]
+}
