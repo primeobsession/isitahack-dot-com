@@ -1,0 +1,123 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-regional-australia-bank-cyber-incident",
+  "title": "Regional Australia Bank and Summerland Bank cyber incident, Dec 2026",
+  "also_called": [
+    "the Regional Australia Bank data breach",
+    "the RAB cyber incident"
+  ],
+  "subject": {
+    "name": "Regional Aust. Bank",
+    "kind": "finance",
+    "about": "Regional Australia Bank is a customer-owned bank that has served people in regional Australia for more than 55 years, offering everyday accounts, savings, home and personal loans and business banking. It merged with Summerland Bank in July 2026; both brands still operate.",
+    "about_url": "https://www.regionalaustraliabank.com.au/about-us/who-we-are"
+  },
+  "lead_image": "rab-merriwa-branch",
+  "images": [
+    {
+      "id": "rab-merriwa-branch",
+      "title": "Regional Australia Bank branch in Merriwa, New South Wales",
+      "file": "images/rab-merriwa-branch.jpg",
+      "alt": "A two-storey red-brick building on a street corner with arched windows on the ground floor and a teal Regional Australia Bank sign on the front, a pedestrian crossing in the foreground and power lines overhead.",
+      "caption": "A Regional Australia Bank branch in Merriwa, New South Wales, Nov 2017. The bank says the incident involved access to bank information, not any branch.",
+      "credit": "Mattinbgn, CC BY 3.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Merriwa_Regional_Australia_Bank_001.JPG",
+      "sha256": "3989b059e5af19fd8c69718c2ce1886a75134c30db4d5d72b72669e5f85ea27c",
+      "width": 1920,
+      "height": 1052
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-09",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Regional Australia Bank, Summerland Bank, ABC News, New England Times, any organisation named, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "One customer-owned bank serving regional Australia, now merged with Summerland Bank. The bank has not said how many members' details were involved; it says it is still working that out.",
+  "who_is_affected": "Members of Regional Australia Bank and Summerland Bank whose contact, account or past transaction details may have been involved; the bank has not said how many and will contact them. Members should be wary of calls or texts that seem to know their banking details.",
+  "known": [
+    {
+      "text": "Regional Australia Bank says it found unauthorised access to some bank information on the morning of Dec 9, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says members' contact, account and historical transaction details may be involved.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "It says Summerland Bank members, part of the same organisation since July 2026, may also be affected.",
+      "claim_id": "c009"
+    },
+    {
+      "text": "It is working with outside specialists, has told regulators and has tightened some online and mobile security requirements.",
+      "claim_id": "c005"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many members' details were involved, and whose.",
+      "question_id": "q002"
+    },
+    {
+      "text": "How the access happened and who was behind it.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Whether anyone outside the bank has confirmed that internet banking, the app and card details were not reached.",
+      "question_id": "q003"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 9",
+      "label": "Incident identified",
+      "detail": "Members alerted on Dec 11, 2026",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Not yet given",
+      "label": "Members affected",
+      "detail": "The bank is still working this out",
+      "claim_id": "c003"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Regional Australia Bank hacked? What it has said",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What member information was involved?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is the bank doing, and what should members do?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is Regional Australia Bank?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Regional Australia Bank cyber incident"
+    }
+  ]
+}
