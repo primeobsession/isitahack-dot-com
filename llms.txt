@@ -457,6 +457,8 @@
 - [PostHog internal systems breach and AI key theft, Dec 2026 (HTML)](https://isitahack.com/incidents/2026-12-posthog-internal-systems-breach.html): the same report as a web page.
 - [AG Insurance cyber incident and possible customer data leak, Belgium, Dec 2026](https://isitahack.com/incidents/2026-12-ag-insurance-cyber-incident.md): the report as Markdown (still monitored). Built from its data folder.
 - [AG Insurance cyber incident and possible customer data leak, Belgium, Dec 2026 (HTML)](https://isitahack.com/incidents/2026-12-ag-insurance-cyber-incident.html): the same report as a web page.
+- [Suntory shipping systems cyberattack, Japan, Dec 2026](https://isitahack.com/incidents/2026-12-suntory-shipping-systems-cyberattack.md): the report as Markdown (still monitored). Built from its data folder.
+- [Suntory shipping systems cyberattack, Japan, Dec 2026 (HTML)](https://isitahack.com/incidents/2026-12-suntory-shipping-systems-cyberattack.html): the same report as a web page.
 
 ## Data (typed incident format: UTF-8, RFC 4180 CSV with a header row; see Format below)
 - [data/incidents/2026-11-microsoft-365-outage/](https://isitahack.com/data/incidents/2026-11-microsoft-365-outage/): the folder the Microsoft 365 report is built from: incident.json, claims.csv, sources.csv, timeline.csv, questions.csv, update_log.csv and notes/.
@@ -927,6 +929,7 @@
 - [data/incidents/2026-12-github-internal-repositories-breach/](https://isitahack.com/data/incidents/2026-12-github-internal-repositories-breach/): the folder the GitHub internal repositories breach, May 2026, and customer data update, Dec 2026 report is built from.
 - [data/incidents/2026-12-vimo-state-health-marketplaces-outage/](https://isitahack.com/data/incidents/2026-12-vimo-state-health-marketplaces-outage/): the folder the State health insurance marketplaces offline after unusual activity at Vimo, Dec 2026 report is built from.
 - [data/incidents/2026-12-boots-online-doctor-cyber-incident/](https://isitahack.com/data/incidents/2026-12-boots-online-doctor-cyber-incident/): the folder the Boots Online Doctor cyber incident, Dec 2026 report is built from.
+- [data/incidents/2026-12-suntory-shipping-systems-cyberattack/](https://isitahack.com/data/incidents/2026-12-suntory-shipping-systems-cyberattack/): the folder the Suntory shipping systems cyberattack, Japan, Dec 2026 report is built from: incident.json, claims.csv, sources.csv, timeline.csv, questions.csv, update_log.csv.
 
 ## For search engines
 - [sitemap.xml](https://isitahack.com/sitemap.xml): every page, with each incident's last update.
