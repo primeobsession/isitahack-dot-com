@@ -16,8 +16,8 @@
   "incident_type": "outage",
   "answer_group": "unclear",
   "service": {
-    "state": "partly-back",
-    "claim_id": "c005"
+    "state": "back",
+    "claim_id": "c011"
   },
   "status": "monitoring",
   "incident_date": "2026-11-23",
@@ -27,15 +27,15 @@
   "verdict_approved_at": null,
   "size": "Regional",
   "size_basis": "One software system used by banks and credit unions across the US to approve car loans made at dealers. MeridianLink has not said how many lenders or borrowers were affected, so the reach through its customers is not known.",
-  "who_is_affected": "Banks and credit unions using DecisionLender for car loans at dealerships, and car buyers financing through them, Nov 23 to Dec 2, 2026; portal lending returned Dec 7, account opening not yet. Whether borrowers' data was involved is unknown. Lenders were told to rotate integration credentials.",
+  "who_is_affected": "Banks and credit unions using DecisionLender for car loans at dealerships, and car buyers financing through them, Nov 23 to Dec 2, 2026; portal lending returned Dec 7 and account opening Dec 11. Whether borrowers' data was involved is unknown. Lenders were told to rotate integration credentials.",
   "known": [
     {
       "text": "MeridianLink says a security incident is behind the DecisionLender outage.",
       "claim_id": "c001"
     },
     {
-      "text": "DecisionLender 4 went down on Nov 23, 2026 and was restored on Dec 2; its Consumer Portal was back for lending on Dec 7, and account opening was still in progress on Dec 9.",
-      "claim_id": "c005"
+      "text": "DecisionLender 4 went down on Nov 23, 2026 and was restored on Dec 2; its Consumer Portal was back for lending on Dec 7, and MeridianLink said account opening was restored on Dec 11.",
+      "claim_id": "c011"
     },
     {
       "text": "MeridianLink quarantined the system, brought in outside incident responders and told customers to rotate integration credentials.",
