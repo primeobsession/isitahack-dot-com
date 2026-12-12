@@ -469,6 +469,8 @@
 - [AARP website, accounts and Rewards disruption, Nov-Dec 2026 (HTML)](https://isitahack.com/incidents/2026-12-aarp-site-disruption.html): the same report as a web page.
 - [ANA Mileage Club member site outage, Japan, Dec 2026](https://isitahack.com/incidents/2026-12-ana-mileage-club-member-site-outage.md): the report as Markdown (still monitored). Built from its data folder.
 - [ANA Mileage Club member site outage, Japan, Dec 2026 (HTML)](https://isitahack.com/incidents/2026-12-ana-mileage-club-member-site-outage.html): the same report as a web page.
+- [EVE Online and EVE Vanguard account data breach, Dec 2026](https://isitahack.com/incidents/2026-12-eve-online-account-data-breach.md): the report as Markdown (still monitored). Built from its data folder.
+- [EVE Online and EVE Vanguard account data breach, Dec 2026 (HTML)](https://isitahack.com/incidents/2026-12-eve-online-account-data-breach.html): the same report as a web page.
 
 ## Data (typed incident format: UTF-8, RFC 4180 CSV with a header row; see Format below)
 - [data/incidents/2026-11-microsoft-365-outage/](https://isitahack.com/data/incidents/2026-11-microsoft-365-outage/): the folder the Microsoft 365 report is built from: incident.json, claims.csv, sources.csv, timeline.csv, questions.csv, update_log.csv and notes/.
@@ -954,6 +956,7 @@
 - [data/incidents/2026-12-bravesoft-eventos-breach/](https://isitahack.com/data/incidents/2026-12-bravesoft-eventos-breach/): the folder the bravesoft eventos breach affecting Tokyo Disney Resort and other organisations, Dec 2026 report is built from.
 - [data/incidents/2026-12-aarp-site-disruption/](https://isitahack.com/data/incidents/2026-12-aarp-site-disruption/): the folder the AARP website, accounts and Rewards disruption, Nov-Dec 2026 report is built from: incident.json, claims.csv, sources.csv, timeline.csv, questions.csv, update_log.csv.
 - [data/incidents/2026-12-ana-mileage-club-member-site-outage/](https://isitahack.com/data/incidents/2026-12-ana-mileage-club-member-site-outage/): the folder the ANA Mileage Club member site outage, Japan, Dec 2026 report is built from: incident.json, claims.csv, sources.csv, timeline.csv, questions.csv, update_log.csv.
+- [data/incidents/2026-12-eve-online-account-data-breach/](https://isitahack.com/data/incidents/2026-12-eve-online-account-data-breach/): the folder the EVE Online and EVE Vanguard account data breach, Dec 2026 report is built from.
 
 ## For search engines
 - [sitemap.xml](https://isitahack.com/sitemap.xml): every page, with each incident's last update.

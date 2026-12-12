@@ -1,0 +1,4 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-12-05,,,stated,A third party obtains an internal login-service credential from one of Fenris's websites and collects account information,c001,
+t002,2026-12-09,,,stated,"Fenris identifies the incident, closes the vulnerability and replaces the credential",c002,
+t003,2026-12-11T15:50:00+00:00,,,stated,Fenris publishes its security notice and starts emailing affected players,c008,Time is when the notice was published.

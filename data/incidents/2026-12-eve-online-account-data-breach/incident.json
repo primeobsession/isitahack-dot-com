@@ -1,0 +1,121 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-eve-online-account-data-breach",
+  "title": "EVE Online and EVE Vanguard account data breach, Dec 2026",
+  "also_called": [
+    "the EVE Online data breach",
+    "the Fenris Creations breach"
+  ],
+  "subject": {
+    "name": "EVE Online",
+    "kind": "online-service",
+    "about": "EVE Online is an online multiplayer game made by Fenris Creations, a company founded in Reykjavik, Iceland in 1997 and formerly known as CCP Games. The game launched in May 2003.",
+    "about_url": "https://fenris.com/"
+  },
+  "lead_image": "eve-notice",
+  "images": [
+    {
+      "id": "eve-notice",
+      "title": "EVE Online's security notice",
+      "file": "images/eve-notice.jpg",
+      "alt": "The top of the EVE Online news page on a dark starry background, titled Important EVE Online Security Update, 11 December 2026, by the EVE Online Team, with a star emblem and a game advertisement beside it.",
+      "caption": "Screenshot of EVE Online's notice, Dec 11, 2026",
+      "credit": "Fenris Creations, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "035457def0a255147d2d9635633181835622d686bb5828fff5d3cf03dc492665",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-05",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Fenris Creations, EVE Online, the Icelandic Data Protection Authority, BleepingComputer, MMOHuts, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Fenris says email addresses, usernames and character names were taken for most EVE Online accounts, an online game launched in 2003. It has not given a count. Passwords and payment details were not involved, it says.",
+  "who_is_affected": "EVE Online and EVE Vanguard players: Fenris says data of most accounts was involved, with real names and birth dates for some older ones. Fenris advises turning on two-factor authentication, changing reused passwords and ignoring login links in messages. Affected players are being emailed.",
+  "known": [
+    {
+      "text": "Fenris Creations says a third party used a stolen internal credential to collect EVE Online account information at scale on Dec 5, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It found the breach on Dec 9 and closed the hole the same day.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Email addresses, usernames and character names of most accounts were taken, and full names and birth dates of some, Fenris says.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "The data links players' characters to each other and, for some, to their real names.",
+      "claim_id": "c004"
+    },
+    {
+      "text": "Fenris is emailing affected players and notifying Iceland's data protection authority.",
+      "claim_id": "c008"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many players were affected.",
+      "question_id": "q006"
+    },
+    {
+      "text": "Who took the data, and how they got the credential.",
+      "question_id": "q006"
+    },
+    {
+      "text": "Whether the data will be published or misused; Fenris says it has seen no sign of either so far.",
+      "question_id": "q005"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 5",
+      "label": "Data collected",
+      "detail": "2026; found Dec 9",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Most accounts",
+      "label": "Emails, usernames, character names taken",
+      "detail": "Real names and birth dates for some",
+      "claim_id": "c003"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was EVE Online hacked? What Fenris has said",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions players are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is Fenris doing, and what should players do?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the EVE Online breach"
+    }
+  ]
+}
