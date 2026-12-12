@@ -33,7 +33,7 @@
   "status": "monitoring",
   "service": {
     "state": "down",
-    "claim_id": "c018"
+    "claim_id": "c019"
   },
   "incident_date": "2026-12-04",
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by Gironde Numérique, the Gironde council, the CNIL, ANSSI, the Gendarmerie nationale, Campus Cyber, Rue89Bordeaux, France 3, ICI, Fuites Infos, FrenchBreaches, ZATAZ, ANTAI, or anyone else named.",
@@ -57,8 +57,8 @@
       "claim_id": "c005"
     },
     {
-      "text": "On Dec 10, 2026 it said it is starting to bring services back, with technical reopening planned for next week.",
-      "claim_id": "c018"
+      "text": "On Dec 11, 2026 it said most services are checked and secured, and that it will start bringing them back gradually from Monday, Dec 14.",
+      "claim_id": "c019"
     }
   ],
   "not_known": [
@@ -79,7 +79,7 @@
       "question_id": "q007"
     },
     {
-      "text": "When the suspended services will be back. Gironde Numérique plans technical reopening next week."
+      "text": "When every suspended service will be fully back; for some, software vendors must reconnect on their own timing."
     }
   ],
   "figures": [
@@ -92,7 +92,7 @@
     {
       "value": "8",
       "label": "Services suspended",
-      "detail": "Including Podoc, Visa, SignClic, ComClic and Pastell; still off on Dec 9, 2026",
+      "detail": "Including Podoc, Visa, SignClic, ComClic and Pastell; still off on Dec 10, 2026",
       "claim_id": "c003"
     }
   ],
