@@ -31,8 +31,8 @@
   "incident_type": "outage",
   "answer_group": "unclear",
   "service": {
-    "state": "down",
-    "claim_id": "c002"
+    "state": "back",
+    "claim_id": "c012"
   },
   "status": "monitoring",
   "incident_date": "2026-12-09",
@@ -49,8 +49,8 @@
       "claim_id": "c001"
     },
     {
-      "text": "lcbo.com was still unavailable in the late morning of Dec 11, 2026.",
-      "claim_id": "c002"
+      "text": "lcbo.com was showing its normal online store again late on Dec 11, 2026.",
+      "claim_id": "c012"
     }
   ],
   "not_known": [
@@ -63,7 +63,7 @@
       "question_id": "q003"
     },
     {
-      "text": "When online ordering will be back. The LCBO expected it back on Dec 10, 2026; on Dec 11 the Canadian Press reported it expected services back later that day."
+      "text": "Whether online ordering and the app are fully working again: the LCBO has not announced that its sites are back."
     }
   ],
   "figures": [
