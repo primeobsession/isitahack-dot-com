@@ -1,0 +1,149 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-vimo-state-health-marketplaces-outage",
+  "title": "State health insurance marketplaces offline after unusual activity at Vimo, Dec 2026",
+  "also_called": [
+    "the ACA marketplace outage",
+    "the GetInsured outage",
+    "the Pennie outage"
+  ],
+  "subject": {
+    "name": "Vimo",
+    "kind": "health",
+    "about": "Vimo, known until recently as GetInsured, is a US company that builds and runs the online platforms many states use for their health insurance marketplaces, where people shop for and enroll in Affordable Care Act coverage. It says it works with 35 states and supports more than 3 million residents a year.",
+    "about_url": "https://www.vimo.com/about"
+  },
+  "lead_image": "oregon-state-capitol",
+  "images": [
+    {
+      "id": "oregon-state-capitol",
+      "title": "Oregon State Capitol in Salem",
+      "file": "images/oregon-state-capitol.jpg",
+      "alt": "The white marble Oregon State Capitol building with its gold statue on top, behind a wide green lawn and blossoming trees under a blue sky.",
+      "caption": "The Oregon State Capitol in Salem, March 2007. Oregon is one of the nine states whose health insurance sign-up site went offline; the building itself is not involved.",
+      "credit": "M.O. Stevens, public domain, via Wikimedia Commons",
+      "rights": "public-domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Oregon_State_Capitol_1.jpg",
+      "sha256": "f0ed5fdd369c553a53ec2b76076e82ad49384480f8c2f602ea85645471eb3691",
+      "width": 1920,
+      "height": 1440
+    }
+  ],
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "service": {
+    "state": "down",
+    "claim_id": "c008"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-10",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Vimo, GetInsured, the Georgia Office of the Commissioner of Insurance, Georgia Access, Get Covered Illinois, Pennie, BeWell, MNsure, Nevada Health Link, Get Covered New Jersey, the Oregon Health Insurance Marketplace, Virginia's Insurance Marketplace, the Centers for Medicare & Medicaid Services, NBC News, the Wall Street Journal, ACASignups.net, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Nine states' health insurance sign-up sites went offline in the last week of enrollment for January coverage. Vimo says its platforms support more than 3 million residents a year; how many people could not enroll is not known.",
+  "who_is_affected": "People in Pennsylvania, Illinois, New Mexico, Minnesota, Nevada, New Jersey, Oregon, Virginia and Georgia who sign up for health coverage through their state marketplace. Some deadlines have moved; check your state marketplace's page. HealthCare.gov is working, CMS says.",
+  "known": [
+    {
+      "text": "Georgia's insurance commissioner says state technology systems around the country experienced unusual activity late on Dec 10, 2026, and took its portal down to add security measures.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "Illinois says its enrollment software vendor told it of a potential system issue affecting multiple states on Dec 10, 2026.",
+      "claim_id": "c006"
+    },
+    {
+      "text": "On the morning of Dec 12, 2026, eight states' sign-up sites still showed outage notices, and Georgia's was partly under maintenance.",
+      "claim_id": "c008"
+    },
+    {
+      "text": "Pennsylvania and Georgia moved the deadline for Jan 1 coverage to Dec 22, 2026, and Illinois to Dec 31.",
+      "claim_id": "c009"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether someone got into Vimo's platform. Only an unnamed source has said so.",
+      "question_id": "q001"
+    },
+    {
+      "text": "Whether any personal information was reached. Illinois says not; nobody outside has checked.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Who was behind it, and how.",
+      "question_id": "q006"
+    },
+    {
+      "text": "When the sign-up sites will be back."
+    }
+  ],
+  "figures": [
+    {
+      "value": "9",
+      "label": "States whose sign-up sites went offline",
+      "detail": "According to Vimo, as reported by the Wall Street Journal",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Dec 10",
+      "label": "Systems taken down",
+      "detail": "About 9 p.m., 2026",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Dec 22",
+      "label": "New deadline for Jan 1 coverage",
+      "detail": "Pennsylvania and Georgia; Illinois Dec 31",
+      "claim_id": "c009"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was it a cyberattack? What officials and Vimo have said",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it still down?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was personal data taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What have the states done about it?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it linked to the unemployment system attacks?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is Vimo?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the marketplace outage"
+    }
+  ]
+}
