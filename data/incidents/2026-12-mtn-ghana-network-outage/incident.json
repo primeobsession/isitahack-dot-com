@@ -29,46 +29,59 @@
     }
   ],
   "incident_type": "outage",
-  "answer_group": "unclear",
+  "answer_group": "no-sign-of-hack",
   "service": {
     "state": "back",
-    "claim_id": "c004"
+    "claim_id": "c015"
   },
   "status": "monitoring",
   "incident_date": "2026-12-09",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by MTN Ghana, Scancom PLC, the Parliament of Ghana, the National Communications Authority, the Ministry of Communication, Digital Technology and Innovations, the Bank of Ghana, Pulse Ghana, 3News, MyJoyOnline, The Rio Times, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by MTN Ghana, Scancom PLC, the Parliament of Ghana, the National Communications Authority, the Ministry of Communication, Digital Technology and Innovations, the Bank of Ghana, Pulse Ghana, 3News, MyJoyOnline, GBC, The Rio Times, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Nation-level",
-  "size_basis": "MTN Ghana carries most of the country's mobile calls, with about 32 million of 44 million voice subscriptions, and lawmakers described the disruption as nationwide. MTN has not said how many customers lost service.",
-  "who_is_affected": "MTN Ghana customers who could not make calls or use mobile data on Dec 9 and into Dec 10, 2026, most of all in Accra, according to lawmakers. MTN says service is restored. It has not said whether Mobile Money was affected.",
+  "size_basis": "MTN Ghana carries most of the country's mobile calls, with about 32 million of 44 million voice subscriptions. The communications minister says about 2.8 million customers in Accra lost service; MTN has published no count.",
+  "who_is_affected": "MTN Ghana customers who lost calls and mobile data on the evening of Dec 9, 2026, mostly in Accra. MTN told the regulator service was fully back by 12:47 a.m. on Dec 10. The regulator has ordered automatic compensation. Whether Mobile Money was affected is not known.",
   "known": [
     {
       "text": "MTN Ghana said on Dec 9, 2026 that some customers could not make or receive calls or use the internet because of a technical challenge.",
       "claim_id": "c001"
+    },
+    {
+      "text": "MTN reported to the regulator that service was fully restored by 12:47 a.m. on Dec 10, 2026.",
+      "claim_id": "c015"
+    },
+    {
+      "text": "On Dec 11, 2026 the regulator ordered MTN Ghana to compensate all affected customers, file an incident report and open the site to inspection.",
+      "claim_id": "c013"
     }
   ],
   "not_known": [
     {
-      "text": "What caused the outage, and whether it was an attack.",
+      "text": "Whether anyone outside MTN and the government has checked the cause; the regulator's inspection and MTN's incident report have not been published.",
       "question_id": "q001"
-    },
-    {
-      "text": "How many customers lost service, where, and for how long.",
-      "question_id": "q003"
     },
     {
       "text": "Why customers saw very large data balances during the disruption.",
       "question_id": "q005"
+    },
+    {
+      "text": "When the compensation will reach customers; the regulator must first approve MTN's scheme."
     }
   ],
   "figures": [
     {
       "value": "Dec 9-10, 2026",
       "label": "Calls and data disrupted",
-      "detail": "MTN said on Dec 10 that services were restored",
-      "claim_id": "c004"
+      "detail": "Fully restored by 12:47 a.m. on Dec 10, MTN told the regulator",
+      "claim_id": "c015"
+    },
+    {
+      "value": "2.8 million",
+      "label": "Customers in Accra who lost service",
+      "detail": "The communications minister's figure; MTN has published none",
+      "claim_id": "c014"
     },
     {
       "value": "About 72%",
