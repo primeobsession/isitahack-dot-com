@@ -22,8 +22,8 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "Australia Post is the national postal service. The ABC reports that about 5 million customers' sender and receiver data and 335,000 current and former staff's details were exposed; Australia Post's own notice gives no number.",
-  "who_is_affected": "Australia Post customers whose names, addresses and email addresses were involved, and current and former staff. Australia Post says it is contacting them by email or mail and its services run as normal. It advises watching for scam calls, emails and texts.",
+  "size_basis": "Australia Post is the national postal service. The ABC reports that about 5 million customers' sender and receiver data and 335,000 current and former staff's details were exposed; Information Age and AAP put the staff figure at about 388,000. Australia Post's own notice gives no number.",
+  "who_is_affected": "Australia Post customers whose names, addresses and email addresses were involved, and current and former staff. It began contacting them on Dec 8, 2026, and from Dec 11 is emailing or writing to those it missed. It says its services run as normal and advises watching for scam calls and emails.",
   "known": [
     {
       "text": "Australia Post says it found unauthorised access to customer and staff data on Dec 4, 2026.",
@@ -44,6 +44,10 @@
     {
       "text": "It began contacting affected customers and staff on Dec 8, 2026.",
       "claim_id": "c008"
+    },
+    {
+      "text": "From Dec 11, 2026 it began emailing affected people it had not reached at first, and says this is not a new incident.",
+      "claim_id": "c015"
     }
   ],
   "not_known": [
@@ -75,7 +79,7 @@
     {
       "value": "335,000",
       "label": "Current and former staff affected",
-      "detail": "As reported by the ABC",
+      "detail": "As reported by the ABC; Information Age and AAP report about 388,000",
       "claim_id": "c005"
     }
   ],
