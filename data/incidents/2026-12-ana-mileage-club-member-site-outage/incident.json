@@ -1,0 +1,122 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-ana-mileage-club-member-site-outage",
+  "title": "ANA Mileage Club member site outage, Japan, Dec 2026",
+  "also_called": [
+    "the ANA system fault",
+    "the ANA member site outage"
+  ],
+  "subject": {
+    "name": "ANA",
+    "kind": "aviation",
+    "about": "ANA HOLDINGS, founded in 1952 and based in Tokyo, is the holding company of the ANA group, which includes the airline All Nippon Airways. ANA Mileage Club is the airline's frequent flyer programme.",
+    "about_url": "https://www.ana.co.jp/group/en/about-us/profile/"
+  },
+  "lead_image": "ana-member-services-notice",
+  "images": [
+    {
+      "id": "ana-member-services-notice",
+      "title": "ANA's notice suspending member services",
+      "file": "images/ana-member-services-notice.jpg",
+      "alt": "A Japanese web page with the ANA logo, headed 'Important: temporary suspension of member services because of a system fault', followed by instructions on check-in, upgrades, miles and award tickets.",
+      "caption": "Screenshot of ANA's notice, Dec 12, 2026.",
+      "credit": "ANA, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "159d672382418286f9e0b33b65a8eb2d1b4259a3c559c1283275cff8e6731d84",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "service": {
+    "state": "down",
+    "claim_id": "c001"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-12",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by ANA HOLDINGS, All Nippon Airways, Amadeus, Japan Airlines, Nikkei, the Yomiuri Shimbun, Infoseek News, Jiji Press, Aviation Wire, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "ANA Mileage Club members across Japan and abroad cannot use their member pages on ANA's website or app, or book award tickets and upgrades, since the morning of Dec 12, 2026. ANA has not said how many members are affected; flights are not affected, it says.",
+  "who_is_affected": "ANA Mileage Club members. Ordinary bookings and online check-in still work if you log out and use your booking or ticket number. Award tickets, upgrades and Senior, Youth and ANA Card discount fares cannot be booked, changed or refunded, even by phone. Miles can be claimed later.",
+  "known": [
+    {
+      "text": "ANA says a system fault has made its Mileage Club member pages unusable on its website and app since Dec 12, 2026, and it is working to restore them.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Award tickets, upgrades and some discount fares cannot be booked, changed or refunded, even by phone.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "ANA told reporters it is checking whether there was a cyberattack.",
+      "claim_id": "c004"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether a cyberattack caused the fault.",
+      "question_id": "q001"
+    },
+    {
+      "text": "Whether any customer data was reached. ANA says no leak has been confirmed so far.",
+      "question_id": "q004"
+    },
+    {
+      "text": "When the member pages will be back, and how many members are affected."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 12",
+      "label": "Member pages down from the morning",
+      "detail": "Japan time; no estimate for restoration at 6 p.m.",
+      "claim_id": "c008"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was it a cyberattack? What ANA has said",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is down, and is it back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was customer data taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it linked to the Dec 9 check-in outage?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is ANA?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the ANA member site outage"
+    }
+  ]
+}
