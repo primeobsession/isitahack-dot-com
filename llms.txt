@@ -463,6 +463,8 @@
 - [Suntory shipping systems cyberattack, Japan, Dec 2026 (HTML)](https://isitahack.com/incidents/2026-12-suntory-shipping-systems-cyberattack.html): the same report as a web page.
 - [Lotte On member data breach, South Korea, Dec 2026](https://isitahack.com/incidents/2026-12-lotte-on-member-data-breach.md): the report as Markdown (still monitored). Built from its data folder.
 - [Lotte On member data breach, South Korea, Dec 2026 (HTML)](https://isitahack.com/incidents/2026-12-lotte-on-member-data-breach.html): the same report as a web page.
+- [AARP website, accounts and Rewards disruption, Nov-Dec 2026](https://isitahack.com/incidents/2026-12-aarp-site-disruption.md): the report as Markdown (still monitored). Built from its data folder.
+- [AARP website, accounts and Rewards disruption, Nov-Dec 2026 (HTML)](https://isitahack.com/incidents/2026-12-aarp-site-disruption.html): the same report as a web page.
 
 ## Data (typed incident format: UTF-8, RFC 4180 CSV with a header row; see Format below)
 - [data/incidents/2026-11-microsoft-365-outage/](https://isitahack.com/data/incidents/2026-11-microsoft-365-outage/): the folder the Microsoft 365 report is built from: incident.json, claims.csv, sources.csv, timeline.csv, questions.csv, update_log.csv and notes/.
@@ -936,6 +938,7 @@
 - [data/incidents/2026-12-banko-unauthorized-transfers-app-outage/](https://isitahack.com/data/incidents/2026-12-banko-unauthorized-transfers-app-outage/): the folder the BPI BanKo unauthorized transfers and app outage, Dec 2026 report is built from: incident.json, claims.csv, sources.csv, timeline.csv, questions.csv, update_log.csv.
 - [data/incidents/2026-12-suntory-shipping-systems-cyberattack/](https://isitahack.com/data/incidents/2026-12-suntory-shipping-systems-cyberattack/): the folder the Suntory shipping systems cyberattack, Japan, Dec 2026 report is built from: incident.json, claims.csv, sources.csv, timeline.csv, questions.csv, update_log.csv.
 - [data/incidents/2026-12-lotte-on-member-data-breach/](https://isitahack.com/data/incidents/2026-12-lotte-on-member-data-breach/): the folder the Lotte On member data breach, South Korea, Dec 2026 report is built from: incident.json, claims.csv, sources.csv, timeline.csv, questions.csv, update_log.csv.
+- [data/incidents/2026-12-aarp-site-disruption/](https://isitahack.com/data/incidents/2026-12-aarp-site-disruption/): the folder the AARP website, accounts and Rewards disruption, Nov-Dec 2026 report is built from: incident.json, claims.csv, sources.csv, timeline.csv, questions.csv, update_log.csv.
 
 ## For search engines
 - [sitemap.xml](https://isitahack.com/sitemap.xml): every page, with each incident's last update.

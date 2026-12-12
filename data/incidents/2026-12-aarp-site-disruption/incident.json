@@ -1,0 +1,128 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-aarp-site-disruption",
+  "title": "AARP website, accounts and Rewards disruption, Nov-Dec 2026",
+  "also_called": [
+    "the AARP outage",
+    "AARP Rewards down"
+  ],
+  "subject": {
+    "name": "AARP",
+    "kind": "online-service",
+    "about": "AARP is a US nonprofit, nonpartisan organisation for people aged 50 and over and their families, founded in 1958. Members get benefits and discounts, some from third-party providers, through aarp.org and its apps.",
+    "about_url": "https://www.aarp.org/about-aarp/"
+  },
+  "lead_image": "aarp-site-disruption-notice",
+  "images": [
+    {
+      "id": "aarp-site-disruption-notice",
+      "title": "AARP's page about its site disruption",
+      "file": "images/aarp-site-disruption-notice.jpg",
+      "alt": "The top of an aarp.org page headed 'Q&A: What to Know About AARP's Site Disruption', updated December 11, 2026, below a black banner saying some features have been taken offline while AARP strengthens its safeguards.",
+      "caption": "Screenshot of AARP's notice, Dec 12, 2026. Phone numbers and advertisements removed.",
+      "credit": "AARP, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "439902d4e0b8f8a887eb1462d186c8115863fef0e240bd7c270840f0e3b0f37f",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "service": {
+    "state": "down",
+    "claim_id": "c001"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-11-28",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by AARP, BleepingComputer, WBAY, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "AARP serves Americans aged 50 and over across the US, and members nationwide have been unable to reach their online accounts, AARP Rewards or the AARP Now app since late November 2026. AARP has not said how many members are affected.",
+  "who_is_affected": "AARP members across the US who use aarp.org, AARP Rewards or the AARP Now app. Accounts may be unreachable, but memberships stay active and Rewards points are kept, AARP says. Joining and renewing still work. AARP will never ask for a password or a payment to restore an account.",
+  "known": [
+    {
+      "text": "AARP says account access, AARP Rewards, the AARP Now app and its chatbot are unavailable, as of its Dec 11, 2026 update.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "AARP says it took some systems offline while it strengthens its safeguards, saying it is 'adapting to rapid changes in AI'.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "AARP has given no date for restoring the features that are offline.",
+      "claim_id": "c007"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether a cyberattack, or something else, prompted AARP to take its systems offline.",
+      "question_id": "q001"
+    },
+    {
+      "text": "Whether any member data was reached. AARP has not said.",
+      "question_id": "q003"
+    },
+    {
+      "text": "How many members are affected, and when the offline features will be back."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Nov 28",
+      "label": "AARP Rewards into maintenance mode",
+      "detail": "About 9 a.m. ET, per AARP's community manager",
+      "claim_id": "c006"
+    },
+    {
+      "value": "No date",
+      "label": "For full service to return",
+      "detail": "AARP's page, updated Dec 11, 2026",
+      "claim_id": "c007"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was it a hack? What AARP has said",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is down, and is it back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What AARP tells members about scams",
+      "group": "advice",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What people are saying",
+      "group": "rumor",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is AARP?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the AARP disruption"
+    }
+  ]
+}
