@@ -32,8 +32,8 @@
   "incident_type": "outage",
   "answer_group": "hack-stated",
   "service": {
-    "state": "down",
-    "claim_id": "c004"
+    "state": "partly-back",
+    "claim_id": "c032"
   },
   "status": "monitoring",
   "incident_date": "2026-12-08",
@@ -62,8 +62,8 @@
       "claim_id": "c020"
     },
     {
-      "text": "Iowa says its system for all state payments is offline and some payments, including payroll, could be delayed.",
-      "claim_id": "c006"
+      "text": "Iowa says its CGI-run system for all state payments was restored on Dec 11, 2026, and state payroll was processed on time.",
+      "claim_id": "c032"
     },
     {
       "text": "CGI says it believes it has found how the intruder got in, and is still investigating.",
