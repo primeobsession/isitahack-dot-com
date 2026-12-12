@@ -32,7 +32,7 @@
   "incident_type": "outage",
   "answer_group": "unclear",
   "service": {
-    "state": "down",
+    "state": "partly-back",
     "claim_id": "c008"
   },
   "status": "monitoring",
@@ -54,11 +54,11 @@
       "claim_id": "c006"
     },
     {
-      "text": "On the afternoon of Dec 12, 2026, Pennsylvania's, Illinois' and Nevada's sign-up sites still showed outage notices and Georgia's was partly under maintenance.",
+      "text": "On the afternoon of Dec 12, 2026, Pennsylvania's, Illinois' and Nevada's sign-up sites still said enrollment was unavailable; Virginia's spoke of the disruption as over.",
       "claim_id": "c008"
     },
     {
-      "text": "Pennsylvania and Georgia moved the deadline for Jan 1 coverage to Dec 22, 2026, and Illinois to Dec 31.",
+      "text": "Pennsylvania and Georgia moved the deadline for Jan 1 coverage to Dec 22, 2026; Illinois and Nevada give Dec 31.",
       "claim_id": "c009"
     }
   ],
@@ -76,7 +76,7 @@
       "question_id": "q006"
     },
     {
-      "text": "When the sign-up sites will be back."
+      "text": "When Pennsylvania's, Illinois' and Nevada's sign-up sites will be back."
     }
   ],
   "figures": [
@@ -95,7 +95,7 @@
     {
       "value": "Dec 22",
       "label": "New deadline for Jan 1 coverage",
-      "detail": "Pennsylvania and Georgia; Illinois Dec 31",
+      "detail": "Pennsylvania and Georgia; Illinois and Nevada Dec 31",
       "claim_id": "c009"
     }
   ],
