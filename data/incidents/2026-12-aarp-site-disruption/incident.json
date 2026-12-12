@@ -36,7 +36,7 @@
   },
   "status": "monitoring",
   "incident_date": "2026-11-28",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by AARP, BleepingComputer, WBAY, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by AARP, BleepingComputer, WBAY, Class Action U, HookPhish, Mason LLP, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
@@ -61,6 +61,10 @@
     {
       "text": "Whether a cyberattack, or something else, prompted AARP to take its systems offline.",
       "question_id": "q001"
+    },
+    {
+      "text": "Whether the ransomware groups that listed AARP in November 2026 actually got into its systems.",
+      "question_id": "q006"
     },
     {
       "text": "Whether any member data was reached. AARP has not said.",
@@ -89,6 +93,12 @@
       "type": "claims",
       "title": "Was it a hack? What AARP has said",
       "group": "cause",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Has anyone claimed an attack on AARP?",
+      "group": "attacker",
       "open": true
     },
     {
