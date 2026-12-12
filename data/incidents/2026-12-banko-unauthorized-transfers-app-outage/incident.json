@@ -1,0 +1,129 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-banko-unauthorized-transfers-app-outage",
+  "title": "BPI BanKo unauthorized transfers and app outage, Dec 2026",
+  "also_called": [
+    "the BanKo app outage",
+    "the BanKo unauthorized transactions"
+  ],
+  "subject": {
+    "name": "BanKo",
+    "kind": "finance",
+    "about": "BPI Direct BanKo is a Philippine savings bank wholly owned by the Bank of the Philippine Islands (BPI). It lends to self-employed microentrepreneurs and offers savings accounts and banking through its BanKo app.",
+    "about_url": "https://www.banko.com.ph/about-us"
+  },
+  "lead_image": "bpi-zamboanga-branch",
+  "images": [
+    {
+      "id": "bpi-zamboanga-branch",
+      "title": "Bank of the Philippine Islands branch in Zamboanga City",
+      "file": "images/bpi-zamboanga-branch.jpg",
+      "alt": "A white two-storey colonial-style building with a red BPI sign on its balcony and a red awning over the entrance, on a sunny street with palm trees.",
+      "caption": "A branch of the Bank of the Philippine Islands, BanKo's parent bank, in Zamboanga City, March 2026. It is not a BanKo branch, and the problems in December were with BanKo's app and online transfers.",
+      "credit": "Ralff Nestor Nacor, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bank_of_the_Philippine_Islands,_Zamboanga_City,_Mar_2026.jpg",
+      "sha256": "5a5775bda90254d9ddc9b89acde5ec4576554057f23fe524404ab58683fb8eae",
+      "width": 1920,
+      "height": 1445
+    }
+  ],
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "service": {
+    "state": "down",
+    "claim_id": "c005"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-10",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by BPI Direct BanKo, the Bank of the Philippine Islands, the Bangko Sentral ng Pilipinas, GMA News, BitPinas, BusinessWorld, Inquirer, Newsbytes.PH, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "BanKo's app and outgoing InstaPay transfers, used by its customers across the Philippines, have been offline since Dec 10, 2026, after customers reported money moved out of their accounts. The bank has not said how many accounts were affected or how much money.",
+  "who_is_affected": "BanKo customers in the Philippines. Until at least Monday, Dec 14, 2026 they cannot use the BanKo app or send InstaPay transfers to other banks. They can still use BanKo branches and ATMs, and check balances at a branch or through the BanKo Contact Center.",
+  "known": [
+    {
+      "text": "BanKo says it has received reports of unrecognized transactions involving certain accounts and is investigating.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "BanKo restricted account access on Dec 10, 2026 and says its app and outgoing InstaPay transfers will stay unavailable until Monday, Dec 14.",
+      "claim_id": "c005"
+    },
+    {
+      "text": "The Bangko Sentral ng Pilipinas says it is coordinating with BanKo to establish the circumstances.",
+      "claim_id": "c006"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What caused the transfers: whether BanKo's systems were breached, customers' log-ins were stolen, or something else.",
+      "question_id": "q001"
+    },
+    {
+      "text": "How many accounts were affected and how much money was taken.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Whether and when affected customers will get their money back.",
+      "question_id": "q005"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 14",
+      "label": "App and transfers back, BanKo says",
+      "detail": "Monday, Dec 14, 2026; 6 p.m. by one report",
+      "claim_id": "c005"
+    },
+    {
+      "value": "Not given",
+      "label": "Accounts affected",
+      "detail": "BanKo has not said how many accounts or how much money",
+      "claim_id": "c008"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was BanKo hacked? What the bank and the central bank have said",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What stopped working, and when is it back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What customers have reported",
+      "group": "what-customers-report",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How many people were hit?",
+      "group": "scale",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is BanKo?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the BanKo outage"
+    }
+  ]
+}
