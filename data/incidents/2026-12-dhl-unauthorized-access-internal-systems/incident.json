@@ -1,0 +1,124 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-dhl-unauthorized-access-internal-systems",
+  "title": "DHL Group unauthorised access to internal systems, Dec 2026",
+  "also_called": [
+    "the DHL data breach",
+    "the DHL cyber incident"
+  ],
+  "subject": {
+    "name": "DHL",
+    "kind": "other",
+    "about": "DHL Group is a German parcel, mail and logistics company headquartered in Bonn and one of the world's largest courier companies. Its businesses include Deutsche Post, DHL Express, DHL Global Forwarding and DHL Supply Chain.",
+    "about_url": "https://en.wikipedia.org/wiki/DHL_Group"
+  },
+  "lead_image": "post-tower-bonn",
+  "images": [
+    {
+      "id": "post-tower-bonn",
+      "title": "Post Tower in Bonn, DHL Group's headquarters",
+      "file": "images/post-tower-bonn.jpg",
+      "alt": "A tall curved glass office tower seen from below against a cloudy sky, with a large angular concrete canopy in the foreground.",
+      "caption": "The Post Tower in Bonn, DHL Group's headquarters, Aug 2017. The building is not known to be part of this incident.",
+      "credit": "Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bonn,_Post-Tower_--_2017_--_2128.jpg",
+      "sha256": "7b90b1395307bcba24abc373602a9177f21ed7ccb8167b9dd62834024b62d428",
+      "width": 1920,
+      "height": 1280
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-10",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by DHL Group, Deutsche Post, dpa, heise online, t-online, eSecurityPlanet, any organisation named, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "DHL Group is one of the world's largest parcel and logistics companies. It says only a limited amount of business customer data was reached and has not given a number; parcel deliveries were not affected, by its account.",
+  "who_is_affected": "Some of DHL's business customers, and possibly some employees, whose data was reached; DHL says it will inform them. DHL says parcels and deliveries were not affected. Business customers should be careful with messages claiming to be from DHL; it says it never asks for passwords.",
+  "known": [
+    {
+      "text": "DHL Group says unauthorised people got access to internal company information through two employee accounts.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says a limited amount of business customer data was also affected, and those affected will be informed.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "DHL says it never asks customers for passwords, and warns them about suspicious messages in its name.",
+      "claim_id": "c008"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How the two employee accounts were taken over, when, and by whom.",
+      "question_id": "q004"
+    },
+    {
+      "text": "How many business customers are affected, and which of their data was reached.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Whether anyone outside DHL has confirmed that its services were not affected and that the internal information was not sensitive."
+    }
+  ],
+  "figures": [
+    {
+      "value": "2",
+      "label": "Employee accounts used to get in",
+      "detail": "DHL's statement, Dec 10, 2026",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Dec 10, 2026",
+      "label": "Access disclosed",
+      "detail": "Affected business customers to be told",
+      "claim_id": "c002"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was DHL hacked? What it has said",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was reached?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Were DHL services affected?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is DHL doing, and what should customers do?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is DHL Group?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the DHL incident"
+    }
+  ]
+}
