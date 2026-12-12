@@ -1,0 +1,163 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-github-internal-repositories-breach",
+  "title": "GitHub internal repositories breach, May 2026, and customer data update, Dec 2026",
+  "also_called": [
+    "the GitHub breach",
+    "the GitHub Nx Console breach"
+  ],
+  "subject": {
+    "name": "GitHub",
+    "kind": "online-service",
+    "about": "GitHub is a platform where developers and companies store, review and ship software code. It says more than 225 million developers and 4 million organisations use it, including 90% of the Fortune 100.",
+    "about_url": "https://github.com/about"
+  },
+  "lead_image": "github-update-notice",
+  "images": [
+    {
+      "id": "github-update-notice",
+      "title": "GitHub's Dec 10, 2026 update on the May 2026 security incident",
+      "file": "images/github-update-notice.jpg",
+      "alt": "The top of a dark GitHub Blog page with the menu and the headline 'Update on the May 2026 GitHub security incident', and the line 'We have completed our review of this incident.'",
+      "caption": "Screenshot of GitHub's notice, Dec 10, 2026.",
+      "credit": "GitHub, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "9d18a7350051ab2c2f26fe4eb47a970e887f776937872d13319dda9998d8ff12",
+      "width": 1200,
+      "height": 600
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-05-18",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by GitHub, Microsoft, Nx, SecurityWeek, BleepingComputer, General Motors, AstraZeneca, ASOS, Duolingo, Hacker News, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "GitHub says more than 225 million developers and 4 million organisations use it. The attacker copied GitHub's own internal repositories; GitHub says some held limited customer information and has not said how many customers it notified.",
+  "who_is_affected": "Enterprise customers GitHub notified on Dec 10, 2026, whose information was in its internal repositories. GitHub says most users need do nothing; administrators of self-hosted GitHub Enterprise Server should follow its May 26 key guidance.",
+  "known": [
+    {
+      "text": "GitHub says an attacker copied about 4,300 of its internal repositories on May 18, 2026, using a token stolen through a poisoned VS Code extension.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "GitHub says some of those repositories held limited customer information, and it notified affected enterprise customers on Dec 10, 2026.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "The malicious extension was Nx Console 18.95.0, online for minutes on May 18, Nx says.",
+      "claim_id": "c009"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many customers GitHub notified, and who they are.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Who was behind it. A group calling itself TeamPCP claimed it; GitHub has not named anyone.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Whether the stolen data was sold or published. The group offered it for sale in May."
+    },
+    {
+      "text": "Whether customers' own repositories were untouched. GitHub says it found no evidence they were reached; nobody outside it has said."
+    }
+  ],
+  "figures": [
+    {
+      "value": "4,300",
+      "label": "Internal repositories copied",
+      "detail": "About, by GitHub's account; first put at 3,800 in May",
+      "claim_id": "c007"
+    },
+    {
+      "value": "11",
+      "label": "Internal repositories with secrets taken",
+      "detail": "Through unauthorised GitHub Actions workflows",
+      "claim_id": "c002"
+    },
+    {
+      "value": "May 18",
+      "label": "Day of the breach",
+      "detail": "2026; contained May 23, GitHub says",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Dec 10",
+      "label": "Affected customers notified",
+      "detail": "2026; number not given",
+      "claim_id": "c003"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was GitHub hacked? What GitHub has said",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was customer data taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who uses GitHub, and were they affected?",
+      "group": "users",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How did the poisoned extension get published?",
+      "group": "origin",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who was behind it?",
+      "group": "attribution",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What GitHub did about it",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How big was it?",
+      "group": "scale",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What people are asking online",
+      "group": "discussion",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is GitHub?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the GitHub breach"
+    }
+  ]
+}
