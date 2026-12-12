@@ -34,7 +34,7 @@
   "status": "monitoring",
   "incident_date": "2026-12-09",
   "service": {
-    "state": "down",
+    "state": "partly-back",
     "claim_id": "c004"
   },
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by ExamSoft, Turnitin, Microsoft, CISA, the New York State Board of Law Examiners, Boston University, or anyone else named.",
@@ -43,7 +43,7 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "ExamSoft runs exams for schools and licensing bodies; Turnitin said in 2020 it served more than 1,900 programs. It went down during end-of-term exams, and law and medical schools have had to move exams.",
-  "who_is_affected": "Students and staff at schools and exam boards that use ExamSoft. Exams cannot be downloaded or answers uploaded while it is down; follow your school's instructions. On Windows and Mac, do not clear your Examplify registration, ExamSoft says. Turnitin has not said whether personal data was affected.",
+  "who_is_affected": "Students and staff at schools and exam boards that use ExamSoft. Its Enterprise Portal works again; the Legacy Portal and some functions do not. Follow your school's instructions, and on Windows and Mac log out and back in to Examplify without clearing its registration.",
   "known": [
     {
       "text": "Turnitin says it took ExamSoft offline after Microsoft disclosed a .NET Framework flaw on Dec 8, 2026.",
@@ -54,7 +54,7 @@
       "claim_id": "c002"
     },
     {
-      "text": "ExamSoft's portals were still down late on Dec 11, 2026, although it had expected the Enterprise Portal back that day.",
+      "text": "ExamSoft says its Enterprise Portal was back late on Dec 11, 2026; its Legacy Portal is still down.",
       "claim_id": "c004"
     },
     {
