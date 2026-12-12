@@ -1,0 +1,129 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-wizz-air-customer-account-breach",
+  "title": "Wizz Air customer account breach, Dec 2026",
+  "also_called": [
+    "the Wizz Air data breach",
+    "the Wizz Air hack"
+  ],
+  "subject": {
+    "name": "Wizz Air",
+    "kind": "aviation",
+    "about": "Wizz Air is a Hungarian ultra-low-cost airline that first flew in 2004 and flies across Europe and beyond. Passengers book flights and manage trips through wizzair.com accounts and its app; it says it had carried 200 million passengers by 2019.",
+    "about_url": "https://www.wizzair.com/en-gb/information-and-services/about-us/about-wizz"
+  },
+  "lead_image": "wizz-air-a320neo-gdansk",
+  "images": [
+    {
+      "id": "wizz-air-a320neo-gdansk",
+      "title": "Wizz Air Airbus A320neo taking off at Gdańsk",
+      "file": "images/wizz-air-a320neo-gdansk.jpg",
+      "alt": "A white, pink and purple Wizz Air Airbus A320neo lifting off from a runway in front of a line of pine trees under a cloudy sky.",
+      "caption": "A Wizz Air Airbus A320neo at Gdańsk Lech Wałęsa Airport, Poland, October 2020. The December 2026 incident involved customer accounts on wizzair.com, not this aircraft or airport.",
+      "credit": "Andrzej Otrębski, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:GDN_HA-LJB_1.jpg",
+      "sha256": "c13823a33a37e7c98d95c19e3171b0d650622be3d76a5a763fd61888e1e0f0c3",
+      "width": 1280,
+      "height": 853
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-10",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Wizz Air, Ryanair, Jet2, APEXX, Security Affairs, Reuters, CNA, BBC News, the Evening Standard, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Wizz Air is one of Europe's biggest low-cost airlines. It says some customers' account email addresses and password hashes were accessed, but has not said how many accounts were affected.",
+  "who_is_affected": "Wizz Air customers whose wizzair.com accounts were affected; the airline emailed them on Dec 11, 2026. It asks them to change their password, and the same password anywhere else, and to be wary of messages claiming to be from Wizz Air.",
+  "known": [
+    {
+      "text": "Wizz Air says it found on Dec 10, 2026 that an unauthorised third party had accessed email addresses and password hashes linked to wizzair.com accounts.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Wizz Air has asked affected customers to change their passwords and to watch for messages pretending to be from it.",
+      "claim_id": "c006"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many accounts were affected.",
+      "question_id": "q003"
+    },
+    {
+      "text": "How the third party got in, and who it was.",
+      "question_id": "q004"
+    },
+    {
+      "text": "How the password hashes were made, which decides how hard they are to crack."
+    },
+    {
+      "text": "Whether anything besides email addresses and password hashes was taken. Wizz Air says card details were not; nobody outside it has said."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 10",
+      "label": "Wizz Air found the access",
+      "detail": "2026, by the airline's own account",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Not given",
+      "label": "Accounts affected",
+      "detail": "Wizz Air has not said how many",
+      "claim_id": "c002"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Wizz Air hacked? What the airline has said",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has Wizz Air done about it?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What should customers do?",
+      "group": "advice",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How many accounts were affected?",
+      "group": "scale",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it linked to the Ryanair breach?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is Wizz Air?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Wizz Air breach"
+    }
+  ]
+}
