@@ -1,0 +1,123 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-spain-ont-transplant-cyberattack",
+  "title": "Spain's National Transplant Organisation (ONT) cyberattack, Dec 2026",
+  "also_called": [
+    "the ONT cyberattack",
+    "the Spanish transplant agency hack"
+  ],
+  "subject": {
+    "name": "ONT",
+    "kind": "health",
+    "about": "The Organización Nacional de Trasplantes (ONT) is an autonomous body attached to Spain's Ministry of Health, founded in 1989. It coordinates the procurement and national distribution of organs, tissues and cells for transplant, working with hospitals across Spain.",
+    "about_url": "https://www.ont.es/la-organizacion-nacional-de-trasplante/quienes-somos/"
+  },
+  "lead_image": "ministerio-de-sanidad-madrid",
+  "images": [
+    {
+      "id": "ministerio-de-sanidad-madrid",
+      "title": "Spain's Ministry of Health building in Madrid",
+      "file": "images/ministerio-de-sanidad-madrid.jpg",
+      "alt": "A tall red-brick office tower with a grid of square windows beside a pale stone building, on a sunny street with lamp posts and bare trees, and a Spanish flag over the entrance.",
+      "caption": "Spain's Ministry of Health on Paseo del Prado in Madrid, in 2011. The ONT is attached to the ministry; this building is not known to be involved in the incident.",
+      "credit": "Luis García (Zaqarbal), CC BY-SA 3.0, via Wikimedia Commons (resized)",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ministerio_de_Sanidad_de_Espa%C3%B1a_(Madrid)_01.jpg",
+      "sha256": "445c01cf4fbb8b9dd38eda5a4b7936625ba895fc894d862cd9be56a729817b4a",
+      "width": 1920,
+      "height": 1423
+    }
+  ],
+  "incident_type": "attack",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c006"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-11",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Organización Nacional de Trasplantes, Spain's Ministry of Health, the National Cryptologic Centre, Cadena SER, El País, EFE, El Periódico, elDiario.es, El Debate, Infobae, El Correo Gallego, MuySeguridad, El Español, Wikimedia Commons, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "The national body that coordinates every organ transplant in Spain had remote access to its information systems cut. The ONT and the ministry say transplants continue by phone and a backup system; no delayed or cancelled transplant has been reported, and whether any data was taken is not known.",
+  "who_is_affected": "Hospitals and transplant teams across Spain, which use the ONT's systems to coordinate donations, and patients waiting for transplants. The ONT and the ministry say transplants continue, with donor matching by phone. Whether any data was taken is not known.",
+  "known": [
+    {
+      "text": "The ONT's director says it had a security problem in its information systems on Dec 11, 2026, which she called a cyberattack.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "The ONT cut remote access to the information systems it uses to communicate with hospitals, for a time it could not yet set.",
+      "claim_id": "c006"
+    },
+    {
+      "text": "The ONT is the government body that coordinates organ donation and transplants across Spain.",
+      "claim_id": "c011"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who was behind the attack, and how they got in.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Whether any patient or donor data was accessed or taken.",
+      "question_id": "q003"
+    },
+    {
+      "text": "When remote access to the ONT's systems will be restored.",
+      "question_id": "q005"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 11",
+      "label": "The ONT reports a security problem",
+      "detail": "Remote access to its systems cut the same day",
+      "claim_id": "c006"
+    },
+    {
+      "value": "6,334",
+      "label": "Organ transplants in Spain last year",
+      "detail": "About 17 a day, coordinated through the ONT",
+      "claim_id": "c012"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was it a cyberattack? What the ONT has said",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is down, and are transplants going ahead?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was any data taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What does the ONT do?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the ONT cyberattack"
+    }
+  ]
+}
