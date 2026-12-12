@@ -1,0 +1,9 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-05-11,,,stated,"An Nx contributor's GitHub token is stolen through a malicious package in the TanStack supply-chain compromise, Nx says",c009,
+t002,2026-05-18T12:30:00+00:00,2026-05-18T13:09:00+00:00,,stated,A malicious Nx Console 18.95.0 is published to the extension marketplaces and removed,c009,
+t003,2026-05-18T15:21:00+00:00,,,stated,The malicious extension on a GitHub employee's laptop sends the employee's GitHub CLI token to the attacker,c001,
+t004,2026-05-18T16:48:00+00:00,2026-05-18T17:47:00+00:00,,stated,The attacker downloads thousands of GitHub's internal repositories,c001,
+t005,2026-05-20,,,stated,"GitHub publishes its first blog post on the breach, putting the count at about 3,800 repositories",c007,
+t006,2026-05-23,,,stated,GitHub considers the incident contained,c006,
+t007,2026-05-26,,,stated,GitHub asks GitHub Enterprise Server administrators to rotate the GPG public keys in their instances,c005,
+t008,2026-12-10,,,stated,"GitHub publishes its update: about 4,300 repositories copied, some holding limited customer information; affected enterprise customers notified",c003,
