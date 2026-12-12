@@ -1,0 +1,139 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-christiandatingforfree-data-breach",
+  "title": "ChristianDatingForFree (CDFF) member data breach, disclosed Dec 2026",
+  "also_called": [
+    "the CDFF data breach",
+    "the Christian dating site hack"
+  ],
+  "subject": {
+    "name": "CDFF",
+    "kind": "online-service",
+    "about": "ChristianDatingForFree.com (CDFF) is a dating website and app for Christian singles, run by E Dating For Free, Inc. of Woodland Hills, California. It says it has been running since 2007.",
+    "about_url": "https://apps.apple.com/us/app/id625001689"
+  },
+  "lead_image": "cdff-notice",
+  "images": [
+    {
+      "id": "cdff-notice",
+      "title": "CDFF's notice of data breach to its members",
+      "file": "images/cdff-notice.jpg",
+      "alt": "The top of a letter headed 'Notice of Data Breach' from E Dating for Free, Inc., beginning 'Dear Member, At ChristianDatingForFree.com (CDFF), the privacy and trust of our members are among our highest priorities.'",
+      "caption": "Screenshot of CDFF's notice, as filed with the California Attorney General on Dec 3, 2026. The postal address has been removed.",
+      "credit": "E Dating for Free, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "5a9393033914393776570562570233133163849c6b74286beb12033daa288351",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-10-31",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by E Dating For Free, ChristianDatingForFree.com (CDFF), the California Attorney General, the Oregon Department of Justice, Apple, SecurityWeek, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "The company's report to Oregon counts 3,822,142 people across the US. The data is account details and profile information, and for a limited number of members, passwords.",
+  "who_is_affected": "ChristianDatingForFree.com members whose accounts were on its servers; notices began on Dec 1, 2026. Every member must set a new password, and anyone who used the same password elsewhere should change it there too.",
+  "known": [
+    {
+      "text": "CDFF says an unauthorized person got into its website servers and copied part of its member data, and it found this on Nov 7, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "CDFF says the intruder was active on Oct 31 and Nov 6-7, 2026.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Its report to Oregon on Dec 3, 2026 counts 3,822,142 people affected.",
+      "claim_id": "c004"
+    },
+    {
+      "text": "CDFF says usernames, email addresses, profile details and, for a limited number of members, passwords may have been copied.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "CDFF says it has deactivated every password and required members to reset them.",
+      "claim_id": "c007"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How the intruder got in, and who it was.",
+      "question_id": "q005"
+    },
+    {
+      "text": "How many passwords were copied, and how they were stored.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Whether anyone outside the company has checked that messages were not read.",
+      "question_id": "q004"
+    }
+  ],
+  "figures": [
+    {
+      "value": "3,822,142",
+      "label": "People affected",
+      "detail": "E Dating For Free's report to Oregon, Dec 3, 2026",
+      "claim_id": "c004"
+    },
+    {
+      "value": "Oct 31 - Nov 7",
+      "label": "Intruder active",
+      "detail": "CDFF's notice; dates in 2026",
+      "claim_id": "c002"
+    },
+    {
+      "value": "Nov 7, 2026",
+      "label": "Intrusion found",
+      "detail": "CDFF's notice",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was CDFF hacked? What the company has said",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was involved, and how many people?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has CDFF done since?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What should members do?",
+      "group": "advice",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is CDFF?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the CDFF breach"
+    }
+  ]
+}
