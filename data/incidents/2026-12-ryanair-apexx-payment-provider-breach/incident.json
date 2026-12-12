@@ -4,7 +4,8 @@
   "title": "Ryanair customer data exposed in APEXX payment provider breach, Dec 2026",
   "also_called": [
     "the Ryanair data breach",
-    "the APEXX data breach"
+    "the APEXX data breach",
+    "the Ryanair and Jet2 data breach"
   ],
   "subject": {
     "name": "Ryanair",
@@ -38,7 +39,7 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "Ryanair says about 500,000 of its customers were affected, Jet2 about 75,000 and Virgin Atlantic about 100; Ryanair is Europe's largest airline, carrying 13.8 million passengers in November 2026. Whether other APEXX clients' customers were affected is not known.",
-  "who_is_affected": "About 500,000 Ryanair, 75,000 Jet2 and 100 Virgin Atlantic customers, by each airline's account; Ryanair and Jet2 are contacting theirs. Be wary of calls, emails or messages that quote a booking and ask for payment or card details, and check a booking only through the airline's own website or app.",
+  "who_is_affected": "About 500,000 Ryanair, 75,000 Jet2 and 100 Virgin Atlantic customers, by each airline's account. Affected Ryanair passengers must change names, dates or routes through customer service. Be wary of calls or messages that quote a booking and ask for card details.",
   "known": [
     {
       "text": "Ryanair says a data breach at APEXX, a company that processes its payments, affected about 500,000 Ryanair customers.",
@@ -63,7 +64,7 @@
   ],
   "not_known": [
     {
-      "text": "How the breach happened, when, and who was behind it.",
+      "text": "How the breach happened and who was behind it. Ryanair's notice, as reported, puts the access on or around Dec 3, 2026.",
       "question_id": "q004"
     },
     {
