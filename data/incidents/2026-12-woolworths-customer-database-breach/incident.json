@@ -16,18 +16,18 @@
   "incident_type": "breach",
   "answer_group": "hack-stated",
   "service": {
-    "state": "down",
-    "claim_id": "c021"
+    "state": "partly-back",
+    "claim_id": "c030"
   },
   "status": "monitoring",
   "incident_date": "2026-12-04",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Woolworths Group, Everyday Rewards, Endeavour Group, Dan Murphy's, ABC News, AAP, Yahoo Finance, Insurance Business, The Nightly, ASX, BIG W, Milkrun, BWS, Wikipedia, Hacker News, Wikimedia Commons, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Woolworths Group, Everyday Rewards, Endeavour Group, Dan Murphy's, ABC News, AAP, Yahoo Finance, Insurance Business, The Nightly, ASX, BIG W, Milkrun, BWS, Wikipedia, Hacker News, Wikimedia Commons, Australian Pork Limited, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "Woolworths is Australia's largest supermarket group, and the database that was accessed holds about 14 million Australian member and customer records. Woolworths has not yet said how many of those people were affected.",
-  "who_is_affected": "Woolworths customers in Australia and New Zealand. Since Dec 8, 2026 online shopping and Everyday Rewards are shut at Woolworths, BIG W and Milkrun; stores stay open, though some had grocery gaps on Dec 11. BWS and Dan Murphy's online pick-up is disrupted. Beware scam messages.",
+  "who_is_affected": "Woolworths customers in Australia and New Zealand. Since Dec 8, 2026 online shopping and the Everyday Rewards app and website are shut at Woolworths, BIG W and Milkrun; Rewards dollars work in store again from Dec 12. Some shelves were short on Dec 11 and 12. Beware scam messages.",
   "known": [
     {
       "text": "Woolworths says cyber criminals got unauthorised access to its customer database.",
@@ -46,7 +46,7 @@
       "claim_id": "c003"
     },
     {
-      "text": "Woolworths shut down online shopping and Everyday Rewards in Australia and New Zealand, and at BIG W and Milkrun, on Dec 8, 2026; its stores stay open.",
+      "text": "Woolworths shut down online shopping and Everyday Rewards on Dec 8, 2026; on Dec 12 it let customers use Rewards dollars in store again. Online shopping stays shut.",
       "claim_id": "c021"
     },
     {
@@ -72,7 +72,7 @@
       "text": "Whether anyone outside Woolworths has checked its statement that card details, bank details and passwords were not affected."
     },
     {
-      "text": "When online shopping and Everyday Rewards will be back; Woolworths's chief executive has given no timeframe, ABC News reports."
+      "text": "When online shopping and the Rewards app and website will be back, and how long store shortages will last; Woolworths has given no date."
     }
   ],
   "figures": [
@@ -83,10 +83,10 @@
       "claim_id": "c002"
     },
     {
-      "value": "Shut down",
-      "label": "Online shopping and rewards, Dec 8",
-      "detail": "Woolworths, BIG W and Milkrun online; stores stay open",
-      "claim_id": "c021"
+      "value": "Offline",
+      "label": "Online shopping, since Dec 8",
+      "detail": "Woolworths, BIG W and Milkrun; Rewards dollars usable in store from Dec 12",
+      "claim_id": "c030"
     }
   ],
   "sections": [
