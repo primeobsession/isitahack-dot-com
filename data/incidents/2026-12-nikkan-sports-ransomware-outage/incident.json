@@ -1,0 +1,123 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-nikkan-sports-ransomware-outage",
+  "title": "Nikkan Sports newspaper production system failure and suspected ransomware, Dec 2026",
+  "also_called": [
+    "the Nikkan Sports hack",
+    "the newspaper TV listings outage"
+  ],
+  "subject": {
+    "name": "Nikkan Sports",
+    "kind": "other",
+    "about": "Nikkan Sports is a Japanese daily sports newspaper. Its holding company, Nikkan Sports Holdings, runs the group; its Tokyo company publishes the paper and also produces TV and radio listings for other newspapers.",
+    "about_url": "https://www.nikkansports.com/company/"
+  },
+  "lead_image": "nikkan-sports-head-office",
+  "images": [
+    {
+      "id": "nikkan-sports-head-office",
+      "title": "Nikkan Sports building in Tokyo",
+      "file": "images/nikkan-sports-head-office.jpg",
+      "alt": "A white seven-storey office building with blue window bands on a street corner under a clear blue sky, with a vertical sign reading Nikkan Sports in Japanese.",
+      "caption": "The Nikkan Sports building in Chuo, Tokyo, photographed in 2006.",
+      "credit": "Lombroso, public domain, via Wikimedia Commons (resized)",
+      "rights": "public-domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Nikkan_Sports_(head_office).jpg",
+      "sha256": "5ccb949652752c8aab7fb0d1686d3bfde92bd9f8eeddd909d1d18d125f3237ea",
+      "width": 1600,
+      "height": 1200
+    }
+  ],
+  "incident_type": "attack",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "partly-back",
+    "claim_id": "c005"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-08",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Nikkan Sports, NHK, Kyodo News, OANDA Japan, TechnoEdge, ScanNetSecurity, the Tokyo Metropolitan Police, Wikimedia Commons, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "One newspaper group's production systems, and the TV and radio pages of about 30 newspapers across Japan that use its listings. Nikkan Sports says listings are nearly normal again; whether any data was taken is not known.",
+  "who_is_affected": "Readers of about 30 Japanese newspapers whose TV and radio listings come from Nikkan Sports: from Dec 9 some listings looked different or were missing. Nikkan Sports says they are nearly normal again. Whether anyone's personal data was involved is not known.",
+  "known": [
+    {
+      "text": "Nikkan Sports says the failure of its newspaper production systems on Dec 8, 2026 is suspected to be ransomware after unauthorised access, and it has gone to the police.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "About 30 newspapers that use its TV and radio listings had altered or missing listings from Dec 9.",
+      "claim_id": "c004"
+    },
+    {
+      "text": "On Dec 12 Nikkan Sports said it can supply nearly normal listings to all of them again.",
+      "claim_id": "c005"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who was behind the attack.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Whether any personal data was taken, or a ransom demanded.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Whether Nikkan Sports' own production systems are fully restored.",
+      "question_id": "q002"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 8",
+      "label": "Systems fail",
+      "detail": "Ransomware suspected",
+      "claim_id": "c001"
+    },
+    {
+      "value": "About 30",
+      "label": "Newspapers affected",
+      "detail": "TV and radio listings altered or missing",
+      "claim_id": "c004"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was it a cyberattack? What Nikkan Sports has said",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What went down, and is it back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was any data taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Why other newspapers were affected",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Nikkan Sports system failure"
+    }
+  ]
+}
