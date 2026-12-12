@@ -1,0 +1,139 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-ladwp-customer-portal-outage",
+  "title": "LADWP My Account portal offline after attempted malicious activity, Dec 2026",
+  "also_called": [
+    "the LADWP portal outage",
+    "the LADWP cyberattack"
+  ],
+  "subject": {
+    "name": "LADWP",
+    "kind": "energy",
+    "about": "The Los Angeles Department of Water and Power (LADWP) is the city of Los Angeles's own utility, delivering water and electricity to 4 million residents and businesses. It says it is the largest municipal water and power utility in the US.",
+    "about_url": "https://www.ladwp.com/who-we-are"
+  },
+  "lead_image": "ladwp-headquarters",
+  "images": [
+    {
+      "id": "ladwp-headquarters",
+      "title": "LADWP headquarters building in downtown Los Angeles",
+      "file": "images/ladwp-headquarters.jpg",
+      "alt": "A wide, dark glass office tower with long white horizontal ledges on every floor, with two flagpoles, palm trees and red umbrellas on a plaza in front, under a clear blue sky.",
+      "caption": "The Los Angeles Department of Water and Power's headquarters in downtown Los Angeles, July 2015. The December 2026 incident involved its online customer portal.",
+      "credit": "Prayitno, CC BY 2.0, via Wikimedia Commons (cropped)",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:DWP_Department_Water_%26_Power_(19460164292).jpg",
+      "sha256": "4eb63612a88b65891ad756e747209caaf4b8bacfd70d1b33c9bb6a00a47fb003",
+      "width": 1280,
+      "height": 780
+    }
+  ],
+  "incident_type": "outage",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "partly-back",
+    "claim_id": "c002"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-06",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Los Angeles Department of Water and Power, the City of Los Angeles, the Los Angeles Times, ABC7, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "LADWP serves about 4 million residents and businesses in Los Angeles. Its online My Account portal was offline from Dec 6, 2026; it has not said how many customers were affected, and says it has no evidence customer data was reached.",
+  "who_is_affected": "LADWP customers who view or pay bills online. My Account is offline; since Dec 11, 2026 a temporary payment page shows balances and takes payments, and bills can also be paid by phone, in person or by mail.",
+  "known": [
+    {
+      "text": "LADWP says it saw attempted malicious activity on its customer portal on Dec 6, 2026 and took the affected servers out of service.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "My Account stayed offline; on Dec 11 LADWP opened a temporary page for seeing balances and paying.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "When the full My Account portal will be back.",
+      "question_id": "q004"
+    },
+    {
+      "text": "What the attempted activity was, and who was behind it.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Whether any customer data was reached. LADWP says there is no evidence of it; nobody outside LADWP has said."
+    },
+    {
+      "text": "How many customers were affected."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 6",
+      "label": "Attempted activity seen",
+      "detail": "2026, by LADWP's account; affected servers taken out of service",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Dec 11",
+      "label": "Temporary payment page opened",
+      "detail": "Balance, due date and payments only",
+      "claim_id": "c002"
+    },
+    {
+      "value": "4 million",
+      "label": "Residents and businesses served",
+      "detail": "LADWP's own figure; not the number affected",
+      "claim_id": "c007"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was it a cyberattack? What LADWP has said",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Can customers pay online, and is it back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was customer data reached?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How to pay meanwhile",
+      "group": "advice",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How many people were hit?",
+      "group": "scale",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is LADWP?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the LADWP portal outage"
+    }
+  ]
+}
