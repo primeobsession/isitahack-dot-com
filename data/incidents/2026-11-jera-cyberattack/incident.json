@@ -22,8 +22,8 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Local",
-  "size_basis": "One company, though a large one. JERA says 428 items of its information leaked and that power supply was not affected; it has not said how many people or companies the information concerns.",
-  "who_is_affected": "JERA's business partners and people whose email addresses JERA holds may be among those whose information leaked; JERA is still checking and says it will report what it finds. JERA says the electricity supply was not affected.",
+  "size_basis": "One company, though a large one. JERA says 428 files leaked, holding 120 partner and 386 employee contact entries, and that power supply was not affected.",
+  "who_is_affected": "Staff of JERA's business partners and JERA group employees whose names and email addresses leaked; JERA says it is telling the affected partners individually and warns them to watch for suspicious email. JERA says the electricity supply was not affected.",
   "known": [
     {
       "text": "JERA says unauthorised access to a system it uses leaked 428 items of its information, found at about 11 PM Japan time on Nov 28.",
@@ -32,13 +32,17 @@
     {
       "text": "JERA says the leaked information may include email addresses and details of its business partners.",
       "claim_id": "c002"
+    },
+    {
+      "text": "JERA's Dec 9, 2026 final report says the files held names and email addresses of business partners' staff and JERA employees, and information on plant equipment and inspection shutdown plans.",
+      "claim_id": "c013"
+    },
+    {
+      "text": "JERA says it has consulted the police and explained the leak to its supervising authority.",
+      "claim_id": "c015"
     }
   ],
   "not_known": [
-    {
-      "text": "What the 428 items are, and how many people or companies they concern.",
-      "question_id": "q003"
-    },
     {
       "text": "Which system was accessed and how the attacker got in.",
       "question_id": "q005"
@@ -56,7 +60,7 @@
     {
       "value": "428",
       "label": "Items of information leaked",
-      "detail": "JERA's count; it has not said what the items are",
+      "detail": "Files, by JERA's count; they held 120 partner and 386 employee contact entries",
       "claim_id": "c001"
     },
     {
