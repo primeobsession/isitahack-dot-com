@@ -443,6 +443,8 @@
 - [Ryanair customer data exposed in APEXX payment provider breach, Dec 2026 (HTML)](https://isitahack.com/incidents/2026-12-ryanair-apexx-payment-provider-breach.html): the same report as a web page.
 - [David Jones customer data breach, Dec 2026](https://isitahack.com/incidents/2026-12-david-jones-customer-data-breach.md): the report as Markdown (still monitored). Built from its data folder.
 - [David Jones customer data breach, Dec 2026 (HTML)](https://isitahack.com/incidents/2026-12-david-jones-customer-data-breach.html): the same report as a web page.
+- [Mobiliar cyberattack and customer portal shutdown, Switzerland, Dec 2026](https://isitahack.com/incidents/2026-12-mobiliar-cyberattack-customer-portal.md): the report as Markdown (still monitored). Built from its data folder.
+- [Mobiliar cyberattack and customer portal shutdown, Switzerland, Dec 2026 (HTML)](https://isitahack.com/incidents/2026-12-mobiliar-cyberattack-customer-portal.html): the same report as a web page.
 
 ## Data (typed incident format: UTF-8, RFC 4180 CSV with a header row; see Format below)
 - [data/incidents/2026-11-microsoft-365-outage/](https://isitahack.com/data/incidents/2026-11-microsoft-365-outage/): the folder the Microsoft 365 report is built from: incident.json, claims.csv, sources.csv, timeline.csv, questions.csv, update_log.csv and notes/.
@@ -882,6 +884,7 @@
 - [data/incidents/2026-12-portugal-11-million-records-sale-claim/](https://isitahack.com/data/incidents/2026-12-portugal-11-million-records-sale-claim/): the folder the Claimed sale of personal data on 11 million people in Portugal, Dec 2026 report is built from.
 - [data/incidents/2026-12-ryanair-apexx-payment-provider-breach/](https://isitahack.com/data/incidents/2026-12-ryanair-apexx-payment-provider-breach/): the folder the Ryanair customer data exposed in APEXX payment provider breach, Dec 2026 report is built from.
 - [data/incidents/2026-12-david-jones-customer-data-breach/](https://isitahack.com/data/incidents/2026-12-david-jones-customer-data-breach/): the folder the David Jones customer data breach, Dec 2026 report is built from.
+- [data/incidents/2026-12-mobiliar-cyberattack-customer-portal/](https://isitahack.com/data/incidents/2026-12-mobiliar-cyberattack-customer-portal/): the folder the Mobiliar cyberattack and customer portal shutdown, Switzerland, Dec 2026 report is built from.
 - [data/incidents/2026-12-huntington-bank-breach-claim/](https://isitahack.com/data/incidents/2026-12-huntington-bank-breach-claim/): the folder the Huntington Bank data breach claim, Dec 2026 report is built from.
 - [data/incidents/2026-12-queensland-department-of-justice-cyber-incident/](https://isitahack.com/data/incidents/2026-12-queensland-department-of-justice-cyber-incident/): the folder the Queensland Department of Justice phishing attack, Dec 2026 report is built from.
 - [data/incidents/2026-12-examsoft-outage-unauthorized-activity/](https://isitahack.com/data/incidents/2026-12-examsoft-outage-unauthorized-activity/): the folder the ExamSoft outage and unauthorized activity, Dec 2026 report is built from.
