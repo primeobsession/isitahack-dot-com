@@ -37,13 +37,13 @@
   },
   "status": "monitoring",
   "incident_date": "2026-12-04",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the US Department of Labor, the Maryland Department of Labor, the New Jersey Department of Labor and Workforce Development, the Texas Workforce Commission, Wisconsin's Department of Workforce Development, the Kansas Department of Labor, the State of Missouri, the South Carolina Department of Employment and Workforce, The Associated Press, ABC7, ABC News, CBS News, StateScoop, KPRC 2, Reuters, the Honolulu Star-Advertiser, ABC 17 News, WACH, CGI, PBS, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the US Department of Labor, the Maryland Department of Labor, the New Jersey Department of Labor and Workforce Development, the Texas Workforce Commission, Wisconsin's Department of Workforce Development, the Kansas Department of Labor, the State of Missouri, the South Carolina Department of Employment and Workforce, The Associated Press, ABC7, ABC News, CBS News, StateScoop, KPRC 2, Reuters, the Honolulu Star-Advertiser, ABC 17 News, WACH, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "New Jersey says more than a dozen states' labour departments were targeted, an official told AP at least 17 states were hit, and AP found portals down in nine states on Dec 9, 2026. How many claimants were affected is not known.",
-  "who_is_affected": "People claiming or applying for unemployment benefits, and employers, where portals are down, including Maryland, Texas, Wisconsin and New Jersey; most offer phone lines. New Jersey and South Carolina say some people's data was exposed. Where CGI-run payment systems went down, state pay may be late.",
+  "who_is_affected": "People claiming or applying for unemployment benefits, and employers, where portals are down, including Maryland, Texas, Wisconsin and New Jersey; most point people to phone lines. New Jersey says 112 people's data was compromised, and South Carolina about 2,400 workers'; other states have not said.",
   "known": [
     {
       "text": "New Jersey says threat actors targeted its labour department's systems and 112 people's personal information was compromised.",
@@ -82,10 +82,6 @@
     {
       "text": "Exactly which states were attacked; no agency has published a list.",
       "question_id": "q007"
-    },
-    {
-      "text": "Which states' payroll and payment systems were hit through CGI's incident, and whether it is linked to the attacks on unemployment portals.",
-      "question_id": "q008"
     },
     {
       "text": "When the portals will be back.",
