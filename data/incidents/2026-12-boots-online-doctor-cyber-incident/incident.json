@@ -1,0 +1,142 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-boots-online-doctor-cyber-incident",
+  "title": "Boots Online Doctor cyber incident, Dec 2026",
+  "also_called": [
+    "the Boots Online Doctor data breach",
+    "the Boots hack"
+  ],
+  "subject": {
+    "name": "Boots Online Doctor",
+    "kind": "health",
+    "about": "Boots Online Doctor is an online consultation service from Boots UK, the British pharmacy chain. People answer an online consultation and can get advice and prescription-only medicines, collected at a Boots store or delivered.",
+    "about_url": "https://www.boots-uk.com/newsroom/news/you-can-now-access-an-online-doctor-with-boots/"
+  },
+  "lead_image": "boots-stranraer",
+  "images": [
+    {
+      "id": "boots-stranraer",
+      "title": "Boots pharmacy shopfront in Stranraer",
+      "file": "images/boots-stranraer.jpg",
+      "alt": "The lit shopfront of a Boots pharmacy at dusk, with a blue sign reading 'your local pharmacy', green pharmacy crosses and glass doors.",
+      "caption": "A Boots pharmacy in Stranraer, Scotland, November 2017. The December 2026 incident involved the Boots Online Doctor website, not this shop.",
+      "credit": "Billy McCrorie, CC BY-SA 2.0, via Wikimedia Commons (cropped)",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Boots,_Stranraer_-_geograph.org.uk_-_5593782.jpg",
+      "sha256": "1cee36b1f6e1df99f2f7ad3456c44945fa20c5fa52801f4a7bb70b46eabe8c8f",
+      "width": 1920,
+      "height": 1440
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-reported",
+  "service": {
+    "state": "back",
+    "claim_id": "c004"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-11",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Boots, Boots UK, Boots Online Doctor, RTÉ, PA, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Boots is the UK's best-known pharmacy chain, and the information involved includes health details. Boots says only a small proportion of Online Doctor customers were affected and has not given a number.",
+  "who_is_affected": "Boots Online Doctor customers whom Boots emailed on Dec 11, 2026. Boots advises them to change their password and any security question they use elsewhere. Boots says Boots.com, its app and its stores were not affected.",
+  "known": [
+    {
+      "text": "Boots UK runs Online Doctor, an online consultation and prescription service it launched in 2021.",
+      "claim_id": "c009"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How someone got in, and who. Boots has not said.",
+      "question_id": "q007"
+    },
+    {
+      "text": "How many customers were affected, and when it happened.",
+      "question_id": "q006"
+    },
+    {
+      "text": "Whether payment details or passwords were reached. Boots says there is no evidence of it; nobody outside has said.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Whether Boots has told the Information Commissioner's Office."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 11",
+      "label": "Boots emailed affected customers",
+      "detail": "2026, as reported by PA",
+      "claim_id": "c002"
+    },
+    {
+      "value": "Not given",
+      "label": "Customers affected",
+      "detail": "Boots says a small proportion",
+      "claim_id": "c007"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Boots Online Doctor hacked? What Boots has said",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What information was exposed?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How many customers were affected?",
+      "group": "scale",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is the website back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Are other Boots services affected?",
+      "group": "scope",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has Boots done about it?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What should customers do?",
+      "group": "advice",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is Boots Online Doctor?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Boots Online Doctor incident"
+    }
+  ]
+}
