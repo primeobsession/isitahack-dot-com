@@ -37,7 +37,7 @@
   },
   "status": "monitoring",
   "incident_date": "2026-12-10",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Vimo, GetInsured, the Georgia Office of the Commissioner of Insurance, Georgia Access, Get Covered Illinois, Pennie, BeWell, MNsure, Nevada Health Link, Get Covered New Jersey, the Oregon Health Insurance Marketplace, Virginia's Insurance Marketplace, the Centers for Medicare & Medicaid Services, NBC News, the Wall Street Journal, ACASignups.net, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Vimo, GetInsured, the Georgia Office of the Commissioner of Insurance, Georgia Access, Get Covered Illinois, Pennie, BeWell, MNsure, Nevada Health Link, Get Covered New Jersey, the Oregon Health Insurance Marketplace, Virginia's Insurance Marketplace, the Centers for Medicare & Medicaid Services, NBC News, the Wall Street Journal, ACASignups.net, the State of Nevada, the Nevada Health Authority, WPXI, the Associated Press, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
@@ -64,7 +64,7 @@
   ],
   "not_known": [
     {
-      "text": "Whether someone got into Vimo's platform. Only an unnamed source has said so.",
+      "text": "Whether someone got into Vimo's platform. Only unnamed sources and unnamed officials have said so.",
       "question_id": "q001"
     },
     {
@@ -133,6 +133,12 @@
       "type": "claims",
       "title": "Is it linked to the unemployment system attacks?",
       "group": "context",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who uses Vimo, and were they affected?",
+      "group": "users",
       "open": true
     },
     {
