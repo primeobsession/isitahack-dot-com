@@ -1,0 +1,4 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-12-08,,,stated,Microsoft releases the fix for the NemesIIS flaw (CVE-2026-142748),c004,
+t002,2026-12-09,,,stated,CISA adds the flaw to its list of vulnerabilities known to be exploited,c005,
+t003,2026-12-10,,,stated,"PRITS says agency security controls detected and stopped access attempts, isolated the servers and will keep them disconnected until each agency's fixes are checked",c001,Date of PRITS's press release; it does not say when the attempts were detected.
