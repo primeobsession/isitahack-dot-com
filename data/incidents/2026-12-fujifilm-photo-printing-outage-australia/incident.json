@@ -37,7 +37,7 @@
   },
   "status": "monitoring",
   "incident_date": "2026-12-11",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Fujifilm, Officeworks, Wesfarmers, Big W, Harvey Norman, SBS, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Fujifilm, Officeworks, Wesfarmers, Big W, Harvey Norman, Woolworths Group, SBS, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
@@ -66,6 +66,10 @@
     {
       "text": "Whether it has anything to do with the cyberattack at Bunnings, which Wesfarmers confirmed the day before.",
       "question_id": "q004"
+    },
+    {
+      "text": "Whether the Big W Photos outage has anything to do with the cyberattacks on Woolworths Group, which owns Big W and has taken Big W's online shop offline.",
+      "question_id": "q005"
     },
     {
       "text": "When the photo services will be back."
@@ -111,7 +115,7 @@
     },
     {
       "type": "claims",
-      "title": "Is it linked to the Bunnings attack?",
+      "title": "Is it linked to the Bunnings or Woolworths attacks?",
       "group": "context",
       "open": true
     },
