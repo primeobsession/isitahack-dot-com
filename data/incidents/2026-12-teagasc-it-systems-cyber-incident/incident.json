@@ -1,0 +1,135 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-teagasc-it-systems-cyber-incident",
+  "title": "Teagasc cyber incident and farm tools offline, Ireland, Dec 2026",
+  "also_called": [
+    "the Teagasc cyberattack",
+    "NMP Online and PastureBase down"
+  ],
+  "subject": {
+    "name": "Teagasc",
+    "kind": "government",
+    "about": "Teagasc, the Agriculture and Food Development Authority, is Ireland's national body for research, advice and training for farming, the food industry and rural communities. It was set up by law in 1988.",
+    "about_url": "https://teagasc.ie/about/our-organisation/"
+  },
+  "lead_image": "teagasc-notice",
+  "images": [
+    {
+      "id": "teagasc-notice",
+      "title": "Teagasc's notice of Dec 10, 2026",
+      "file": "images/teagasc-notice.jpg",
+      "alt": "The top of a web page with the green Teagasc logo and menu, dated 10 December 2026, headed 'Important Notice – Teagasc IT Update', saying Teagasc is investigating exploitation of a zero-day Microsoft vulnerability.",
+      "caption": "Screenshot of Teagasc's notice, Dec 10, 2026.",
+      "credit": "Teagasc, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "b2dccac71895248e4737eb533d1beba285f2152940752320a16538bb536b9218",
+      "width": 1360,
+      "height": 680
+    }
+  ],
+  "incident_type": "outage",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c003"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-09",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Teagasc, Microsoft, Ireland's National Cyber Security Centre, The Irish Times, the Irish Farmers Journal, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "Teagasc is a national state agency, and its NMP, ProfitMonitor and PastureBase online tools are used by farmers and farm advisers across Ireland. Some of its internet-facing systems have been offline since Dec 9, 2026. Nobody has said any data was taken.",
+  "who_is_affected": "Farmers, farm advisers and others in Ireland who use Teagasc's online tools: NMP (nutrient management plans), ProfitMonitor (farm accounts benchmarking) and PastureBase (grassland records). Teagasc has not said when they will be back.",
+  "known": [
+    {
+      "text": "Teagasc says it is investigating the exploitation of a zero-day Microsoft vulnerability, along with more than 1,500 other organisations worldwide.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It took some internet-facing systems offline on Dec 9, 2026.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "It says it will restore NMP, ProfitMonitor and PastureBase when it is safe to do so, and has given no date.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "It has reported the incident to government authorities and law enforcement.",
+      "claim_id": "c006"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How far anyone got into Teagasc's systems, and whether any data was taken.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Which Microsoft vulnerability was used.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Who was behind it."
+    },
+    {
+      "text": "When the online tools will be back."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 9",
+      "label": "Systems taken offline",
+      "detail": "Some internet-facing systems, 2026",
+      "claim_id": "c002"
+    },
+    {
+      "value": "1,500+",
+      "label": "Organisations dealing with the same flaw",
+      "detail": "Teagasc's figure, worldwide",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Teagasc attacked? What it has said",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Are Teagasc's online tools working?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has Teagasc done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Which Microsoft flaw is it?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is Teagasc?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Teagasc incident"
+    }
+  ]
+}
