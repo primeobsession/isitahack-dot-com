@@ -1,0 +1,126 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-france-tresor-cyberattack",
+  "title": "French Treasury (Direction générale du Trésor) cyberattack, Dec 2026",
+  "also_called": [
+    "the Bercy cyberattack",
+    "the DG Trésor hack",
+    "the French Treasury hack"
+  ],
+  "subject": {
+    "name": "French Treasury",
+    "kind": "government",
+    "about": "The Direction générale du Trésor is the department of France's Ministry of the Economy that proposes and carries out the country's economic policy, at home, in Europe and abroad. It has economic offices in 104 countries.",
+    "about_url": "https://choisirleservicepublic.gouv.fr/employeurs/dg-tresor/"
+  },
+  "lead_image": "bercy-ministry-seine",
+  "images": [
+    {
+      "id": "bercy-ministry-seine",
+      "title": "The economy ministry's Colbert building and the Pont de Bercy, Paris",
+      "file": "images/bercy-ministry-seine.jpg",
+      "alt": "A large grey and glass office building standing on pillars at the edge of the River Seine, beside a stone arched bridge carrying a green and white metro train under a clear sky.",
+      "caption": "The Colbert building of France's economy and finance ministry at Bercy, beside the Pont de Bercy and a line 6 metro train, in May 2022. The photograph shows the ministry, not the incident.",
+      "credit": "SailEOuiAla, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pont_de_Bercy_et_Minist%C3%A8re_des_Finances.jpg",
+      "sha256": "9c6fe70ba9115520ef958c34897847efab2ff073c8b15b2ec2aa61f8936231ac",
+      "width": 1920,
+      "height": 1275
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c002"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-10",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the French Ministry of the Economy, the Direction générale du Trésor, CERT-FR, ANSSI, Microsoft, OpenSanctions, AFP, L'essentiel, CNews, France Épargne, Clubic, any organisation named, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Nation-level",
+  "size_basis": "A department of France's national government says an attacker got into its systems and it has taken services offline. What is known beyond that: its website and the national register of frozen assets, which banks use, have not answered since Dec 10, 2026; no harm to the public has been shown.",
+  "who_is_affected": "People and firms that use the French Treasury's online services. Banks, insurers and others who check customers against France's register of frozen assets have not been able to reach it since Dec 10, 2026, one outlet reports. There is nothing the public has been asked to do.",
+  "known": [
+    {
+      "text": "France's economy ministry says an attacker used a recent critical flaw in Microsoft software to get into the Treasury department's systems on the night of Dec 9-10, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The ministry says some Treasury services were taken offline as a precaution while it investigates, and gives no date for their return.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether any data was taken. The minister's office says none has been found so far, which nobody outside the ministry has confirmed.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Which services are offline and when they will be back; the ministry has not named them.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Which Microsoft flaw was used, and who was behind the attack.",
+      "question_id": "q004"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 9-10",
+      "label": "Night of the intrusion",
+      "detail": "As stated by the ministry",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Since Dec 10",
+      "label": "Asset-freeze register not answering",
+      "detail": "As reported by France Épargne",
+      "claim_id": "c003"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was the French Treasury hacked? What the ministry says",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is offline, and is it back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was any data taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Were other French ministries attacked?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is the Direction générale du Trésor?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the French Treasury cyberattack"
+    }
+  ]
+}
