@@ -16,8 +16,8 @@
   "incident_type": "breach",
   "answer_group": "hack-stated",
   "service": {
-    "state": "partly-back",
-    "claim_id": "c021"
+    "state": "back",
+    "claim_id": "c022"
   },
   "status": "monitoring",
   "incident_date": "2026-12-01",
@@ -27,7 +27,7 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "About 1.7 million Cinema Point card members' details very likely leaked, by the company's count, besides about 15,000 former members' and up to 91,364 campaign entrants'. All 19 of 109 Cinemas' cinemas across Japan were closed from Dec 7 to 9, 2026.",
-  "who_is_affected": "109 Cinemas Cinema Point card members and some former members, whose details the company says may have leaked, and people who entered some web campaigns from 2014 to 2024. Online tickets restart from Dec 11, 2026; members should change their password. Beware emails claiming to be 109 Cinemas.",
+  "who_is_affected": "109 Cinemas Cinema Point card members and some former members, whose details the company says may have leaked, and people who entered some web campaigns from 2014 to 2024. Ticket sales are back to normal; members are asked to change their password. Beware emails claiming to be 109 Cinemas.",
   "known": [
     {
       "text": "Tokyu Recreation says a third party got into and compromised the film information pages of the 109 Cinemas website early on Dec 1, 2026.",
@@ -50,8 +50,8 @@
       "claim_id": "c018"
     },
     {
-      "text": "It says online ticket sales restart step by step from Dec 11, 2026, with member login from 6 a.m. Japan time.",
-      "claim_id": "c021"
+      "text": "It says online ticket sales have recovered, and cinema counters and ticket machines sell advance tickets as normal again from Dec 12, 2026.",
+      "claim_id": "c022"
     }
   ],
   "not_known": [
@@ -90,10 +90,10 @@
       "claim_id": "c001"
     },
     {
-      "value": "Restarting",
+      "value": "Back",
       "label": "Online ticket sales",
-      "detail": "Step by step from Dec 11, 2026, after stopping on Dec 1",
-      "claim_id": "c021"
+      "detail": "Online from Dec 11, 2026, and at cinema counters as normal from Dec 12",
+      "claim_id": "c022"
     }
   ],
   "images": [
