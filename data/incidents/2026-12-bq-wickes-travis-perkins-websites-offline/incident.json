@@ -32,8 +32,8 @@
   "incident_type": "outage",
   "answer_group": "unclear",
   "service": {
-    "state": "down",
-    "claim_id": "c001"
+    "state": "partly-back",
+    "claim_id": "c017"
   },
   "status": "monitoring",
   "incident_date": "2026-12-10",
@@ -43,11 +43,15 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "The online shops of three of Britain's biggest home improvement and building-materials businesses were offline at once: B&Q (part of Kingfisher, with over 1,800 stores across Europe), Wickes, and Travis Perkins (about 1,500 locations). How many customers' details, if any, were reached is not known.",
-  "who_is_affected": "People and trades in the UK who buy online from diy.com, wickes.co.uk or travisperkins.co.uk. Toolstation's website was working on Dec 11. Travis Perkins says it is still trading; whether stores are affected is not known. Be wary of unexpected emails or calls that mention these companies.",
+  "who_is_affected": "People and trades in the UK who buy online from wickes.co.uk or travisperkins.co.uk, still on maintenance pages on Dec 13, 2026; B&Q's diy.com was working again that day. Whether stores are affected is not known. Be wary of unexpected emails or calls that mention these companies.",
   "known": [
     {
       "text": "On Dec 11, 2026 the B&Q, Wickes and Travis Perkins websites all showed only maintenance or holding pages.",
       "claim_id": "c001"
+    },
+    {
+      "text": "On Dec 13, 2026 B&Q's diy.com was loading its normal online shop again, while the Wickes and Travis Perkins websites still showed maintenance pages.",
+      "claim_id": "c017"
     }
   ],
   "not_known": [
@@ -64,7 +68,7 @@
       "question_id": "q003"
     },
     {
-      "text": "When the websites will be back."
+      "text": "When the Wickes and Travis Perkins websites will be back."
     }
   ],
   "figures": [
