@@ -1,0 +1,128 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-kenya-airways-everest-data-claim",
+  "title": "Kenya Airways and the Everest ransomware claim, Dec 2026",
+  "also_called": [
+    "the KQ data breach claim",
+    "the Kenya Airways cyberattack"
+  ],
+  "subject": {
+    "name": "Kenya Airways",
+    "kind": "aviation",
+    "about": "Kenya Airways, also known as KQ, is an airline from Kenya. It has flown since January 1977 and carries travellers between Africa and the rest of the world.",
+    "about_url": "https://corporate.kenya-airways.com/en/"
+  },
+  "lead_image": "kq-787-heathrow",
+  "images": [
+    {
+      "id": "kq-787-heathrow",
+      "title": "A Kenya Airways Boeing 787 at London Heathrow",
+      "file": "images/kq-787-heathrow.jpg",
+      "alt": "A white Kenya Airways Boeing 787 with a red and green tail parked at an airport gate, with baggage trucks in front and terminal buildings behind.",
+      "caption": "A Kenya Airways Boeing 787-8 at London Heathrow in October 2023. The aircraft and airport are not part of this story.",
+      "credit": "DaHuzyBru, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kenya_Airways_787-8_5Y-KZG_at_LHR_01.jpg",
+      "sha256": "6ce787e3f9fb9cd048765dafd28827f85989d5a8bab631b00731eda0cb181897",
+      "width": 1920,
+      "height": 1440
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-reported",
+  "status": "monitoring",
+  "incident_date": "2026-12-10",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Kenya Airways, Business Daily Africa, Nation Media Group, Kenyans.co.ke, Techweez, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Kenya Airways is Kenya's national airline. What is actually known is a ransomware group's claim and the airline's statement that it contained unauthorised activity on one internal platform; no harm to passengers has been shown.",
+  "who_is_affected": "Nobody is known to be affected yet. Flights and online booking were working on Dec 11, 2026, and the airline says it has found no impact on customer information so far. Passengers and staff can be wary of calls, texts or emails that mention this claim and ask for details or money.",
+  "known": [
+    {
+      "text": "Kenya Airways has flown since January 1977.",
+      "claim_id": "c010"
+    },
+    {
+      "text": "No outlet has independently verified the files the Everest group says it took.",
+      "claim_id": "c007"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether Everest took the files it claims, and what is in them.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Which internal platform the airline means, when the unauthorised activity began, and how it was found."
+    },
+    {
+      "text": "Whether the group published anything after its Dec 13, 2026 deadline."
+    },
+    {
+      "text": "Whether the airline has reported the incident to Kenya's data protection regulator; no regulator has commented."
+    }
+  ],
+  "figures": [
+    {
+      "value": "244.33 GB",
+      "label": "Data the group claims to hold",
+      "detail": "Unverified claim",
+      "claim_id": "c001"
+    },
+    {
+      "value": "116,116",
+      "label": "Files the group claims",
+      "detail": "Unverified claim",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Dec 13",
+      "label": "The group's deadline",
+      "detail": "As reported by Business Daily",
+      "claim_id": "c003"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What is the group claiming?",
+      "group": "claim",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has Kenya Airways said?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Are flights affected?",
+      "group": "status",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Has this happened before?",
+      "group": "background",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "About Kenya Airways",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Kenya Airways ransomware claim"
+    }
+  ]
+}
