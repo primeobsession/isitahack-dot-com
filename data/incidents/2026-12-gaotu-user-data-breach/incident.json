@@ -1,0 +1,130 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-gaotu-user-data-breach",
+  "title": "Gaotu user data breach, Dec 2026",
+  "also_called": [
+    "the Gaotu Techedu cybersecurity incident",
+    "the GOTU data breach"
+  ],
+  "subject": {
+    "name": "Gaotu",
+    "kind": "online-service",
+    "about": "Gaotu Techedu is an education company based in Beijing, founded in 2014 and listed on the New York Stock Exchange since 2019. It runs online and in-person courses for learners from early childhood through school, university and adult study, and says it has served nearly 100 million learners.",
+    "about_url": "https://about.gaotu.cn/about.html"
+  },
+  "lead_image": "gaotu-notice",
+  "images": [
+    {
+      "id": "gaotu-notice",
+      "title": "Gaotu's statement of Dec 11, 2026",
+      "file": "images/gaotu-notice.jpg",
+      "alt": "The top of a PR Newswire web page headed 'Gaotu Techedu Issues Statement on Cybersecurity Incident', from Gaotu Techedu Inc., dated 2026-12-11, with the opening paragraphs of the statement.",
+      "caption": "Screenshot of Gaotu's notice, Dec 11, 2026.",
+      "credit": "Gaotu Techedu, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "a3c5060596215aa5c78019dd8862a6ce663a4a5e6c999b95803913f28492b52a",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-09",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Gaotu Techedu, PR Newswire, Jiemian News, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Gaotu is a New York-listed Chinese education company that says it has served nearly 100 million learners, and it says a substantial volume of user data was taken. It has not said how many people are affected, so the actual reach is not yet known.",
+  "who_is_affected": "Some of Gaotu's users in China, by its own account; it has not said how many. It says classes, logins and payments work as normal. Users can pay and claim refunds only through Gaotu's official channels and be wary of calls or messages asking for money, links, app installs or verification codes.",
+  "known": [
+    {
+      "text": "Gaotu says an unauthorized party obtained a substantial volume of data from some of its business systems.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says the data may include phone numbers, display names, and course and order details.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "It found the activity on Dec 9, 2026, blocked it that day and has told the authorities in China.",
+      "claim_id": "c004"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many people's data was taken.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Who got in, and how.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Whether anyone outside Gaotu has checked its view that passwords, addresses, payment details and ID numbers were not involved."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 9",
+      "label": "Activity found and blocked",
+      "detail": "Gaotu's statement",
+      "claim_id": "c004"
+    },
+    {
+      "value": "Not given",
+      "label": "People affected",
+      "detail": "Still under investigation, Gaotu says",
+      "claim_id": "c007"
+    },
+    {
+      "value": "~100 million",
+      "label": "Learners Gaotu has ever served",
+      "detail": "Its own figure; not the number affected",
+      "claim_id": "c010"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What has Gaotu said happened?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was involved?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has Gaotu done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Are Gaotu's services working?",
+      "group": "status",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "About Gaotu",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Gaotu data breach"
+    }
+  ]
+}
