@@ -1,0 +1,132 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-hotschedules-outage",
+  "title": "HotSchedules outage at Fourth, Dec 2026",
+  "also_called": [
+    "HotSchedules down",
+    "the Fourth HotSchedules outage"
+  ],
+  "subject": {
+    "name": "HotSchedules",
+    "kind": "online-service",
+    "about": "HotSchedules is an employee scheduling app run by the software company Fourth. Staff use it to see their shifts, swap or pick up shifts and ask for time off, and managers use it to build schedules.",
+    "about_url": "https://apps.apple.com/us/app/hotschedules/id294934058"
+  },
+  "lead_image": "hotschedules-status-notice",
+  "images": [
+    {
+      "id": "hotschedules-status-notice",
+      "title": "Fourth's status page notice about HotSchedules",
+      "file": "images/hotschedules-status-notice.jpg",
+      "alt": "Fourth's status page headed 'HotSchedules Service Interruption, Incident Report for Fourth', listing six updates on Dec 12, 2026 that each say the HotSchedules service is currently interrupted and is being investigated.",
+      "caption": "Screenshot of Fourth's notice, Dec 13, 2026",
+      "credit": "Fourth, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "1382d7f75547749bc2652b1c96da7ae62f8bb9b066390eab518b42afdbd73928",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "service": {
+    "state": "down",
+    "claim_id": "c001"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-12",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Fourth, HotSchedules, Microsoft, the UK National Cyber Security Centre, Wisevoter, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "The US-hosted HotSchedules service, used by employers to schedule their staff, has been down since Dec 12, 2026. Fourth has not said how many employers or workers use it or were affected.",
+  "who_is_affected": "Staff and managers at US employers that use HotSchedules to schedule shifts. Since Dec 12, 2026 they have been unable to use the HotSchedules website or app, and Fourth has not said when it will be back.",
+  "known": [
+    {
+      "text": "Fourth's status page has said since 08:24 UTC on Dec 12, 2026 that the HotSchedules service is interrupted and that it is investigating; it was still saying so early on Dec 13.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Fourth took some of its services offline on Dec 9, 2026 to patch a Microsoft vulnerability, and warned on Dec 11 of intermittent outages while it applied emergency patches.",
+      "claim_id": "c005"
+    },
+    {
+      "text": "The UK's National Cyber Security Centre said on Dec 9, 2026 that the Microsoft .NET Framework vulnerability was being actively exploited.",
+      "claim_id": "c006"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What caused the HotSchedules outage, and whether anyone got into Fourth's systems.",
+      "question_id": "q001"
+    },
+    {
+      "text": "Whether the outage is connected to Fourth's Microsoft patching or to the vulnerability itself.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Whether any data held in HotSchedules was reached.",
+      "question_id": "q004"
+    },
+    {
+      "text": "When HotSchedules will be back, and how many employers and workers are affected."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 12",
+      "label": "HotSchedules interrupted",
+      "detail": "08:24 UTC, on Fourth's status page",
+      "claim_id": "c002"
+    },
+    {
+      "value": "242x",
+      "label": "Downdetector reports vs usual",
+      "detail": "As reported by Wisevoter",
+      "claim_id": "c008"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was it a cyberattack? What Fourth has said",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is HotSchedules working?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it linked to the Microsoft .NET flaw?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How many people reported problems?",
+      "group": "scale",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is HotSchedules?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the HotSchedules outage"
+    }
+  ]
+}
