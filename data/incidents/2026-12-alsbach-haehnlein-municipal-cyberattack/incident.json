@@ -40,16 +40,24 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Local",
-  "size_basis": "One small German municipality's administration and the residents who rely on it. The municipality has not said whether anyone's personal data is affected.",
-  "who_is_affected": "Residents of Alsbach-Hähnlein who need the town administration: many requests cannot be handled for now, or only in part. The municipality has not said whether residents' personal data is affected or whether they need to do anything.",
+  "size_basis": "One small German municipality's administration and the residents who rely on it. Several hundred gigabytes of data, including personal data, were stolen, the municipality says; it has not said how many people are affected.",
+  "who_is_affected": "Residents of Alsbach-Hähnlein who need the town administration, where many requests cannot be handled for now. The municipality says personal data was among the data stolen and it has begun notifying the people concerned; it has not yet said whose data or what kind.",
   "known": [
     {
       "text": "The municipality says a cyberattack hit its administration and some of its data was encrypted.",
       "claim_id": "c001"
     },
     {
-      "text": "On Dec 7 it said it was a ransomware attack, with no concrete demand for money so far, and that it will not pay.",
+      "text": "On Dec 7 it said it was a ransomware attack, and that it will not pay.",
       "claim_id": "c010"
+    },
+    {
+      "text": "On Dec 11 it said Hesse's interior ministry and state criminal police told it several hundred gigabytes of data were stolen, some now on the darknet, including personal data.",
+      "claim_id": "c015"
+    },
+    {
+      "text": "It says the attackers set a short deadline to pay and threaten to publish all the stolen data.",
+      "claim_id": "c016"
     },
     {
       "text": "It says nearly all of its regular administrative work is disrupted.",
@@ -58,19 +66,15 @@
     {
       "text": "It says a large part of its data is encrypted or deleted and its IT provider is trying to recover it.",
       "claim_id": "c013"
-    },
-    {
-      "text": "It says it is working with its IT provider, the data protection authorities and the police.",
-      "claim_id": "c005"
     }
   ],
   "not_known": [
     {
-      "text": "Whether any data, including residents' personal data, was taken: the municipality says it has no sign of it but cannot be sure.",
+      "text": "Which residents' personal data was stolen, and how many people are affected.",
       "question_id": "q003"
     },
     {
-      "text": "Who carried out the attack, and whether a ransom amount will be demanded.",
+      "text": "Who carried out the attack, and how much they are demanding.",
       "question_id": "q004"
     },
     {
@@ -83,6 +87,12 @@
       "label": "Disruptions began",
       "detail": "2026; called a cyberattack on Dec 3",
       "claim_id": "c006"
+    },
+    {
+      "value": "Hundreds of GB",
+      "label": "Data stolen",
+      "detail": "By the state authorities' account, Dec 11, 2026",
+      "claim_id": "c015"
     }
   ],
   "sections": [
