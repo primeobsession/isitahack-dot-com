@@ -1,0 +1,118 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-deloitte-us-payroll-data-breach",
+  "title": "Deloitte US staff payroll data breach, disclosed Dec 2026",
+  "also_called": [
+    "the Deloitte payroll hack",
+    "the Deloitte cybersecurity incident"
+  ],
+  "subject": {
+    "name": "Deloitte",
+    "kind": "finance",
+    "about": "Deloitte is a multinational professional services network based in London and one of the Big Four accounting firms. It offers audit, consulting, tax, risk, financial advisory and legal services, and is the world's largest such network by revenue and staff.",
+    "about_url": "https://en.wikipedia.org/wiki/Deloitte"
+  },
+  "lead_image": "deloitte-building-wellington",
+  "images": [
+    {
+      "id": "deloitte-building-wellington",
+      "title": "The Deloitte building on the Wellington waterfront",
+      "file": "images/deloitte-building-wellington.jpg",
+      "alt": "A tall glass office tower with a diagonal lattice pattern and the Deloitte name near the top, behind a tree and an orange-roofed low building, under a cloudy sky.",
+      "caption": "The Deloitte building in Wellington, New Zealand, January 2026. It is not part of Deloitte's US business, where the payroll incident happened.",
+      "credit": "Panamitsu, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Deloitte_Building_Wellington.jpg",
+      "sha256": "f15158521b6fd04a49a4a970b4b242805fe679c7f1fa9e61bcd43829c5623671",
+      "width": 1920,
+      "height": 1440
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-09-21",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Deloitte, Reuters, Bloomberg, Bloomberg HT, WHTC, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Personal information in the payroll records of the US business of Deloitte, one of the Big Four accounting firms, was affected. Deloitte has not said how many staff or which details.",
+  "who_is_affected": "Some of Deloitte's US staff, whose payroll records held personal information; Deloitte says it is notifying and supporting those affected. It says clients were not affected, which is its own word.",
+  "known": [
+    {
+      "text": "Deloitte says a cybersecurity incident at its US business involved personal information from internal staff payroll records.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Deloitte says it reported the incident to law enforcement, is notifying regulators and is supporting affected staff.",
+      "claim_id": "c006"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many people are affected, and which details were taken.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Whether any client data or systems were touched, beyond Deloitte's own word that they were not.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Who was behind it.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Why the public disclosure came almost three months after the break-in."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Sep 21",
+      "label": "Break-in",
+      "detail": "Per Deloitte's email to staff, reported by Bloomberg",
+      "claim_id": "c002"
+    },
+    {
+      "value": "Dec 11",
+      "label": "Deloitte confirms it",
+      "detail": "Statement reported by Reuters",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Deloitte hacked? What Deloitte has said",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Whose data was affected?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has Deloitte done since?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is Deloitte?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Deloitte breach"
+    }
+  ]
+}
