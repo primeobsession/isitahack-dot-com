@@ -1,0 +1,138 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-puerto-rico-government-servers-access-attempts",
+  "title": "Attempts to break into Puerto Rico government agency servers, Dec 2026",
+  "also_called": [
+    "the PRITS cyberattack attempts",
+    "the NemesIIS attacks in Puerto Rico"
+  ],
+  "subject": {
+    "name": "PRITS",
+    "kind": "government",
+    "about": "PRITS, the Puerto Rico Innovation and Technology Service, is the Puerto Rico government's technology agency, created by law in 2019. It sets the rules for the government's information technology and leads its work on cybersecurity.",
+    "about_url": "https://www.prits.pr.gov/"
+  },
+  "lead_image": "puerto-rico-capitol-dusk",
+  "images": [
+    {
+      "id": "puerto-rico-capitol-dusk",
+      "title": "The Capitol of Puerto Rico in San Juan at dusk",
+      "file": "images/puerto-rico-capitol-dusk.jpg",
+      "alt": "The white marble Capitol of Puerto Rico with its dome, seen from the south across a lawn at dusk, with flags at half mast and San Juan Bay behind.",
+      "caption": "The Capitol of Puerto Rico in San Juan, seat of the island's legislature, April 2025. PRITS has not said which agencies were targeted; the Capitol is shown to identify the place, not as one of them.",
+      "credit": "Amaury Laporte, CC BY 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Capitol_of_Puerto_Rico_at_dusk.jpg",
+      "sha256": "05f770283d25c7054d7583b4c03b8df79d3a447246a15fe43f3edcc444c2b3ca",
+      "width": 1920,
+      "height": 1280
+    }
+  ],
+  "incident_type": "attack",
+  "answer_group": "unclear",
+  "status": "monitoring",
+  "incident_date": "2026-12-10",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by PRITS, the Government of Puerto Rico, CISA, Microsoft, El Nuevo Día, Foro Noticioso, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "Attempts against servers at several Puerto Rico government agencies, some of which were disconnected. PRITS has not said how many agencies or which services were affected, and says it has found no sign that residents' data was copied.",
+  "who_is_affected": "People who use Puerto Rico government agencies' online services may find some unavailable while servers stay disconnected; PRITS has not said which. It has not asked residents to do anything.",
+  "known": [
+    {
+      "text": "PRITS says agency security controls detected attempts at unauthorised access to government servers and isolated those servers at once.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It links the attempts to NemesIIS, a flaw in Microsoft web server software that Microsoft fixed on Dec 8, 2026.",
+      "claim_id": "c004"
+    },
+    {
+      "text": "The US cybersecurity agency CISA lists that flaw as exploited by attackers, including in ransomware campaigns.",
+      "claim_id": "c005"
+    },
+    {
+      "text": "PRITS says servers stay disconnected until it has checked each agency's fixes.",
+      "claim_id": "c006"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Which agencies were targeted, and how many.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Whether anyone got in, and whether residents' data was taken.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Which services are still offline, and when they will be back.",
+      "question_id": "q004"
+    },
+    {
+      "text": "When the attempts began, and who was behind them."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 10",
+      "label": "PRITS statement",
+      "detail": "Access attempts detected and servers isolated",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Dec 8",
+      "label": "Microsoft fix released",
+      "detail": "For the NemesIIS flaw PRITS links to the attempts",
+      "claim_id": "c004"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Did anyone get in? What PRITS has said",
+      "group": "attack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was residents' data taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What flaw was used?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Which agencies were affected?",
+      "group": "scale",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has PRITS done since?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is PRITS?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ]
+}
