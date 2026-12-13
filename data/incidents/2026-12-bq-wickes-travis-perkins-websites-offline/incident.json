@@ -32,8 +32,8 @@
   "incident_type": "outage",
   "answer_group": "unclear",
   "service": {
-    "state": "down",
-    "claim_id": "c018"
+    "state": "partly-back",
+    "claim_id": "c019"
   },
   "status": "monitoring",
   "incident_date": "2026-12-10",
@@ -43,15 +43,15 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "The online shops of three of Britain's biggest home improvement and building-materials businesses were offline at once: B&Q (part of Kingfisher, with over 1,800 stores across Europe), Wickes, and Travis Perkins (about 1,500 locations). How many customers' details, if any, were reached is not known.",
-  "who_is_affected": "People and trades in the UK who buy online from diy.com, wickes.co.uk or travisperkins.co.uk, all on holding pages on the afternoon of Dec 13, 2026. Whether stores are affected is not known. Be wary of unexpected emails or calls that mention these companies.",
+  "who_is_affected": "People and trades in the UK who buy online from diy.com, wickes.co.uk or travisperkins.co.uk. On Dec 13, 2026 Wickes and Travis Perkins still showed maintenance pages; B&Q's site was working again that afternoon. Whether stores are affected is not known. Be wary of unexpected emails or calls.",
   "known": [
     {
       "text": "On Dec 11, 2026 the B&Q, Wickes and Travis Perkins websites all showed only maintenance or holding pages.",
       "claim_id": "c001"
     },
     {
-      "text": "B&Q's diy.com worked on the morning of Dec 13, 2026 but showed its holding page again that afternoon; the Wickes and Travis Perkins websites still showed maintenance pages.",
-      "claim_id": "c018"
+      "text": "B&Q's diy.com went back and forth between its shop and a holding page on Dec 13, 2026 and was working again that afternoon; Wickes and Travis Perkins still showed maintenance pages.",
+      "claim_id": "c019"
     }
   ],
   "not_known": [
