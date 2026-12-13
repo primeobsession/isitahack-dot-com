@@ -21,7 +21,7 @@
   ],
   "status": "monitoring",
   "incident_date": "2026-12-13",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Microsoft, JBizNews, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Microsoft, JBizNews, The Register, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
@@ -42,7 +42,7 @@
       "claim_id": "c005"
     },
     {
-      "text": "At 5:23 PM ET on Dec 13, Microsoft said recovery was uneven and full recovery would take at least three more hours.",
+      "text": "At 5:37 PM ET on Dec 13, Microsoft said recovery was uneven, with some dependent services starting to recover, and that full recovery would take at least three hours.",
       "claim_id": "c004"
     }
   ],
@@ -71,7 +71,7 @@
     {
       "value": "3+ hours",
       "label": "More until full recovery",
-      "detail": "Microsoft's preliminary estimate at 5:23 PM ET",
+      "detail": "Microsoft's preliminary estimate, repeated at 5:37 PM ET on Dec 13",
       "claim_id": "c004"
     }
   ],
