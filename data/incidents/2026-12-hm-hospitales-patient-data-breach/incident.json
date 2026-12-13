@@ -1,0 +1,117 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-hm-hospitales-patient-data-breach",
+  "title": "HM Hospitales patient data breach, Spain, Dec 2026",
+  "also_called": [
+    "the HM Hospitales data leak",
+    "the HM Hospitales cyberattack"
+  ],
+  "subject": {
+    "name": "HM Hospitales",
+    "kind": "health",
+    "about": "HM Hospitales is a private hospital group in Spain. It has about 7,000 employees and over 50 centres in Madrid, Catalonia, Galicia, Andalusia, Castilla y León and Castilla-La Mancha.",
+    "about_url": "https://www.hmhospitales.com/en/who-we-are/"
+  },
+  "lead_image": "hm-rosaleda",
+  "images": [
+    {
+      "id": "hm-rosaleda",
+      "title": "HM Rosaleda hospital, Santiago de Compostela",
+      "file": "images/hm-rosaleda.jpg",
+      "alt": "A six-storey hospital building on a street corner, with an HM Hospitales sign over the entrance, flags on a balcony and trees in front, under a grey sky.",
+      "caption": "HM Rosaleda hospital in Santiago de Compostela, one of the group's hospitals, in December 2022. HM has not said which hospitals' patients are affected.",
+      "credit": "Castelao, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20221218_HM_La_Rosaleda.jpg",
+      "sha256": "bc678fc6f5358acab34a6683d161f9e2790f767b3df081320d360318549467b2",
+      "width": 1920,
+      "height": 1440
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-04",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by HM Hospitales, the Spanish Data Protection Agency, INCIBE, The Objective, EFE, Infobae, El Español, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "HM Hospitales runs over 50 centres in six Spanish regions. It says names, ID numbers, contact details and medical record information of patients were published, but has not said how many patients.",
+  "who_is_affected": "Patients of HM Hospitales in Spain; HM has not said how many or which hospitals. HM advises them to be wary of emails, calls or messages asking for data or mentioning their health, and to pay no demand. It says it will never ask for passwords, bank details or payments.",
+  "known": [
+    {
+      "text": "HM Hospitales says third parties published personal information about its patients on the internet without authorisation; it learned of it on Dec 4, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The data include names, national ID numbers, patient numbers, care information from medical records, phone numbers and email and postal addresses, HM says.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "HM has told Spain's data protection agency, its national cybersecurity institute and the police.",
+      "claim_id": "c004"
+    },
+    {
+      "text": "HM emailed patients about it on Dec 11 and 12, 2026.",
+      "claim_id": "c005"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many patients, and which hospitals, are affected.",
+      "question_id": "q003"
+    },
+    {
+      "text": "How and when the data was obtained, and whether from HM's own systems or elsewhere.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Who published the data.",
+      "question_id": "q003"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 4",
+      "label": "HM learned of it",
+      "detail": "2026; patients emailed Dec 11-12",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Health data",
+      "label": "Data published",
+      "detail": "From medical records, with names and ID numbers",
+      "claim_id": "c002"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was HM Hospitales hacked? What HM has said",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions patients are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What patient data was published?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is HM doing, and what should patients do?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the HM Hospitales breach"
+    }
+  ]
+}
