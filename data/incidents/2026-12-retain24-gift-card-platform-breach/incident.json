@@ -1,0 +1,156 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-retain24-gift-card-platform-breach",
+  "title": "Retain24 gift card platform breach and outage, Sweden, Dec 2026",
+  "also_called": [
+    "the Retain24 gift card outage",
+    "the Awardit gift card hack",
+    "the Swedish gift card outage"
+  ],
+  "subject": {
+    "name": "Retain24",
+    "kind": "finance",
+    "about": "Retain24 is a platform that processes gift cards for shops and shopping centres. It has been owned since 2019 by Awardit, a Swedish loyalty and gift card company listed on Nasdaq First North.",
+    "about_url": "https://awardit.com/en/about-us/"
+  },
+  "lead_image": "nordstan-femman",
+  "images": [
+    {
+      "id": "nordstan-femman",
+      "title": "The Femman building inside the Nordstan shopping centre, Gothenburg",
+      "file": "images/nordstan-femman.jpg",
+      "alt": "Inside a shopping centre: a yellow hanging sign reading The Quarter Femman Gothenburg above a column covered in large paper flowers, with a clothing shop and a café behind and a few shoppers in the distance.",
+      "caption": "The Femman building in Nordstan, Gothenburg, in June 2023. Nordstan's gift cards run on Retain24; the photograph shows the shopping centre, not the incident.",
+      "credit": "Mattias Blomgren, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Femmanhuset_i_Nordstan_i_G%C3%B6teborg_01.jpg",
+      "sha256": "a085de6c922a0b8e100d7adad34ad1c11feb4ba07546e5a53635fde1d5d59e2d",
+      "width": 1920,
+      "height": 1282
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c002"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-01",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Retain24, Awardit, Nordstan, Jula, Guldfynd, Naturkompaniet, Aftonbladet, Dagens Nyheter, The Record, any organisation named, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Retain24's gift cards are used at about 130 retail chains in Scandinavia, and many have not been usable since Dec 1, 2026, in the weeks before Christmas. The company has not said how many cards or people are affected.",
+  "who_is_affected": "People holding or wanting to buy gift cards that run on Retain24, such as Nordstan's in Gothenburg: those cards cannot be bought, used or checked for now. Anyone who gave an email address or phone number with a gift card should be wary of messages about it.",
+  "known": [
+    {
+      "text": "Awardit, which owns Retain24, says an unauthorised party got access to information about gift cards in Retain24's system.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Since Dec 1, 2026, gift cards on the platform cannot be bought, used or checked, Nordstan says; the company has paused sales.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Email addresses, phone numbers and personal greetings on gift cards may be involved, Nordstan says, citing Retain24.",
+      "claim_id": "c004"
+    },
+    {
+      "text": "Nordstan says the supplier aims to restart the system on Dec 18, 2026, a date it calls provisional.",
+      "claim_id": "c003"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How the attackers got in, when it began, and who they were.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Whether anyone outside the company has confirmed that gift card balances and payment details were not affected.",
+      "question_id": "q002"
+    },
+    {
+      "text": "How many people's details were involved, and exactly which.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Which of the roughly 130 chains are affected; the company has not named them.",
+      "question_id": "q006"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 1",
+      "label": "Gift cards stopped working",
+      "detail": "Still not working at Nordstan on Dec 13, 2026",
+      "claim_id": "c002"
+    },
+    {
+      "value": "About 130",
+      "label": "Retail chains using the cards",
+      "detail": "As reported by Aftonbladet and DN",
+      "claim_id": "c009"
+    },
+    {
+      "value": "Dec 18",
+      "label": "Target restart",
+      "detail": "Provisional, Nordstan says",
+      "claim_id": "c003"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Retain24 hacked? What the company has said",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Do the gift cards work, and when will they?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was involved, and is the money safe?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who uses Retain24, and were they affected?",
+      "group": "users",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has the company done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Were other gift card companies hit too?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who owns Retain24?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Retain24 gift card outage"
+    }
+  ]
+}
