@@ -1,0 +1,6 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-12-11T03:30:00-05:00,,,stated,Last critical activity Bedag says it recorded; affected systems isolated (9:30 a.m. Swiss time),c008,Bedag's time; read as Swiss time (UTC+1).
+t002,2026-12-11T07:00:00-05:00,,,stated,"Bedag announces an AI-assisted cyber incident affecting Bern cantonal administration systems, takes some applications offline and informs the Federal Office for Cyber Security",c001,1 p.m. Swiss time.
+t003,2026-12-11T14:30:00-05:00,,,stated,Bedag says the fishing and hunting administration software is completely stopped; the GINA and hydrometry applications are available again,c003,8:30 p.m. Swiss time.
+t004,2026-12-12T06:00:00-05:00,,,stated,Bedag says whether data was taken can neither be confirmed nor ruled out and that other customers' systems are not affected,c004,Noon Swiss time.
+t005,2026-12-13T08:00:00-05:00,,,stated,Bedag says the situation continues to stabilise; the fishing and hunting application is still the only production system unavailable,c003,2 p.m. Swiss time.

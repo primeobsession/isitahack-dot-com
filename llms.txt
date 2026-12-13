@@ -493,6 +493,8 @@
 - [Biznes.gov.pl cyberattack and portal shutdown, Poland, Dec 2026 (HTML)](https://isitahack.com/incidents/2026-12-biznes-gov-pl-cyberattack.html): the same report as a web page.
 - [Reserve Bank of New Zealand website offline over a potential cyber exploit, Dec 2026](https://isitahack.com/incidents/2026-12-reserve-bank-nz-website-offline.md): the report as Markdown (still monitored). Built from its data folder.
 - [Reserve Bank of New Zealand website offline over a potential cyber exploit, Dec 2026 (HTML)](https://isitahack.com/incidents/2026-12-reserve-bank-nz-website-offline.html): the same report as a web page.
+- [Bedag cyberattack on canton of Bern administration systems, Dec 2026](https://isitahack.com/incidents/2026-12-bedag-bern-canton-cyberattack.md): the report as Markdown (still monitored). Built from its data folder.
+- [Bedag cyberattack on canton of Bern administration systems, Dec 2026 (HTML)](https://isitahack.com/incidents/2026-12-bedag-bern-canton-cyberattack.html): the same report as a web page.
 
 ## Data (typed incident format: UTF-8, RFC 4180 CSV with a header row; see Format below)
 - [data/incidents/2026-11-microsoft-365-outage/](https://isitahack.com/data/incidents/2026-11-microsoft-365-outage/): the folder the Microsoft 365 report is built from: incident.json, claims.csv, sources.csv, timeline.csv, questions.csv, update_log.csv and notes/.
@@ -1014,6 +1016,7 @@
 - [data/incidents/2026-12-deloitte-us-payroll-data-breach/](https://isitahack.com/data/incidents/2026-12-deloitte-us-payroll-data-breach/): the folder the Deloitte US staff payroll data breach, disclosed Dec 2026 report is built from.
 - [data/incidents/2026-12-kenya-airways-everest-data-claim/](https://isitahack.com/data/incidents/2026-12-kenya-airways-everest-data-claim/): the folder the Kenya Airways and the Everest ransomware claim, Dec 2026 report is built from.
 - [data/incidents/2026-12-gaotu-user-data-breach/](https://isitahack.com/data/incidents/2026-12-gaotu-user-data-breach/): the folder the Gaotu user data breach, Dec 2026 report is built from.
+- [data/incidents/2026-12-bedag-bern-canton-cyberattack/](https://isitahack.com/data/incidents/2026-12-bedag-bern-canton-cyberattack/): the folder the Bedag cyberattack on canton of Bern administration systems, Dec 2026 report is built from.
 
 ## For search engines
 - [sitemap.xml](https://isitahack.com/sitemap.xml): every page, with each incident's last update.
