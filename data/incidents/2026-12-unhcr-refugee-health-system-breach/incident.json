@@ -1,0 +1,141 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-unhcr-refugee-health-system-breach",
+  "title": "UNHCR refugee health system (iRHIS) breach, Dec 2026",
+  "also_called": [
+    "the UNHCR data breach",
+    "the iRHIS breach",
+    "the UN refugee agency hack"
+  ],
+  "subject": {
+    "name": "UNHCR",
+    "kind": "health",
+    "about": "UNHCR, the UN Refugee Agency, is the United Nations' lead agency for protecting refugees and people forced from their homes within their own countries.",
+    "about_url": "https://www.un.org/en/global-issues/refugees"
+  },
+  "lead_image": "unhcr-geneva",
+  "images": [
+    {
+      "id": "unhcr-geneva",
+      "title": "UNHCR headquarters building in Geneva",
+      "file": "images/unhcr-geneva.jpg",
+      "alt": "A glass-fronted office building marked UNHCR on a wide street corner in Geneva, with a bus, tram lines and bare trees under an evening sky.",
+      "caption": "UNHCR's headquarters building on Avenue de France, Geneva, November 2013. The breach involved an online health information system, not this building.",
+      "credit": "Milliped, CC BY-SA 3.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:UNHCR-geneveNov2013.jpg",
+      "sha256": "44a577d8c1c5263275bceed0f20152d99338b91e6234f5afa87829889524e3cf",
+      "width": 1920,
+      "height": 1387
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-04",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by UNHCR, the United Nations, The Record, Bitdefender, Leto, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "UNHCR says the personal information of about 660,000 people in 11 countries was exposed, about 140,000 of them with health information. Many of those affected are refugees.",
+  "who_is_affected": "People whose details were in UNHCR's refugee health system in Bangladesh, Burkina Faso, Burundi, Cameroon, both Congos, Ethiopia, Kenya, Rwanda, South Sudan and Tanzania. UNHCR says it will contact them; its local HELP websites carry updates.",
+  "known": [
+    {
+      "text": "UNHCR says an outside attacker exploited a vulnerability in its refugee health information system, iRHIS, and reached personal and health data.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "UNHCR says about 660,000 people in 11 countries are affected, about 140,000 of them with health information.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "UNHCR says it took iRHIS offline, fixed the vulnerability and is investigating.",
+      "claim_id": "c005"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who was behind it, and why.",
+      "question_id": "q004"
+    },
+    {
+      "text": "When the intrusion happened and which vulnerability was used.",
+      "question_id": "q006"
+    },
+    {
+      "text": "Whether the data has been published or misused. UNHCR says it has no evidence of that; nobody outside it has said.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Whether iRHIS is back in use."
+    }
+  ],
+  "figures": [
+    {
+      "value": "c.660,000",
+      "label": "People affected",
+      "detail": "UNHCR's figure, across 11 countries",
+      "claim_id": "c002"
+    },
+    {
+      "value": "c.140,000",
+      "label": "With health information",
+      "detail": "UNHCR's figure",
+      "claim_id": "c002"
+    },
+    {
+      "value": "Dec 4",
+      "label": "UNHCR's statement",
+      "detail": "2026",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was UNHCR hacked? What it has said",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Whose data, and what was exposed?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has UNHCR done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who was behind it?",
+      "group": "who",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What should people affected do?",
+      "group": "advice",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is UNHCR?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the UNHCR breach"
+    }
+  ]
+}
