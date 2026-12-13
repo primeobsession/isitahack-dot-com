@@ -1,0 +1,109 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-reserve-bank-nz-website-offline",
+  "title": "Reserve Bank of New Zealand website offline over a potential cyber exploit, Dec 2026",
+  "also_called": [
+    "the RBNZ website outage",
+    "the Reserve Bank website shutdown"
+  ],
+  "subject": {
+    "name": "Reserve Bank of NZ",
+    "kind": "finance",
+    "about": "The Reserve Bank of New Zealand (Te Pūtea Matua) is New Zealand's central bank. It sets monetary policy, regulates banks, insurers and other deposit takers, and issues the country's banknotes and coins.",
+    "about_url": "https://en.wikipedia.org/wiki/Reserve_Bank_of_New_Zealand"
+  },
+  "lead_image": "rbnz-building",
+  "images": [
+    {
+      "id": "rbnz-building",
+      "title": "Reserve Bank of New Zealand building, Wellington",
+      "file": "images/rbnz-building.jpg",
+      "alt": "Looking up at a tall white office block with horizontal sunshades against a blue sky, above a curved low-rise base with a Reserve Bank of New Zealand sign and cabbage trees.",
+      "caption": "The Reserve Bank of New Zealand building in Wellington, photographed in March 2026.",
+      "credit": "Panamitsu, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:RBNZ_Building_Wellington.jpg",
+      "sha256": "c2ba40220c3a1bf9edda44c6ad7bd8be8dc86f3d2182855b49cdc0ed523a82c0",
+      "width": 1920,
+      "height": 1440
+    }
+  ],
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "status": "monitoring",
+  "incident_date": "2026-12-11",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Reserve Bank of New Zealand, RNZ, 1News, Newstalk ZB, CoinDesk, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "The public website of New Zealand's central bank, where it publishes its decisions, data and notices, was taken offline on Dec 11, 2026. The bank says payments and its other systems are not affected.",
+  "who_is_affected": "Anyone looking for the Reserve Bank's publications, data or notices; urgent information is on a temporary site. The bank says payments and settlement systems are not affected.",
+  "known": [
+    {
+      "text": "The Reserve Bank took its main website offline on Dec 11, 2026, saying it was protecting it from a potential cybersecurity exploit.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It set up a temporary website for urgent information.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether anyone got into the website or its information.",
+      "question_id": "q001"
+    },
+    {
+      "text": "What the vulnerability was.",
+      "question_id": "q004"
+    },
+    {
+      "text": "When the main website will be back; no update after Dec 11, 2026 has been found.",
+      "question_id": "q003"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 11",
+      "label": "Website taken offline",
+      "detail": "2026, by the bank's note",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Why is the Reserve Bank website offline?",
+      "group": "outage",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was it an attack? What is known about the cause",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Are payments and other systems affected?",
+      "group": "scope",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What else the Reserve Bank said that day",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Reserve Bank website outage"
+    }
+  ]
+}
