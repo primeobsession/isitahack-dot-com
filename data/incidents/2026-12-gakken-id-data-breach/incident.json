@@ -1,0 +1,127 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-gakken-id-data-breach",
+  "title": "Gakken ID data breach, Japan, Dec 2026",
+  "also_called": [
+    "the Gakken data leak",
+    "the Gakken ID unauthorised access"
+  ],
+  "subject": {
+    "name": "Gakken",
+    "kind": "online-service",
+    "about": "Gakken is a Japanese education and healthcare group founded in 1946. It runs tutoring classrooms and cram schools, publishes books and learning materials, and operates housing for older people and dementia group homes.",
+    "about_url": "https://www.gakken.co.jp/ja/what.html"
+  },
+  "lead_image": "gakken-hq",
+  "images": [
+    {
+      "id": "gakken-hq",
+      "title": "Gakken Holdings head office",
+      "file": "images/gakken-hq.jpg",
+      "alt": "The glass-fronted ground floor of a modern office building, with a small blue pyramid sculpture, a curved metal tap feature and shrubs at the entrance.",
+      "caption": "Gakken Holdings' head office in Nishi-Gotanda, Tokyo, photographed in December 2017.",
+      "credit": "Lombroso, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gakken_Holdings_headquarters_(2017-12-28)_7.jpg",
+      "sha256": "78521bbfcc5db1e2be4a83925af9d053e640c6498dc54bd720591c7ff04a1848",
+      "width": 1920,
+      "height": 1440
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "partly-back",
+    "claim_id": "c005"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-09",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Gakken Holdings, its group companies, Japan's Personal Information Protection Commission, ITmedia, NHK, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Gakken says up to 2,625,279 records of personal data leaked, from services run by nine companies of a nationwide Japanese education group, some of them children's. It has not said how many separate people that is.",
+  "who_is_affected": "People in Japan who used Gakken group services with a Gakken ID, including some children. Gakken says passwords and card details were not included. It advises changing the password once services resume and not opening links in suspicious emails claiming to be from the group.",
+  "known": [
+    {
+      "text": "Gakken says a third party exploited a vulnerability in its Gakken ID members' portal and personal data leaked; it found this on Dec 9, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Up to 2,625,279 records leaked, some of children: names, dates of birth, sex, addresses, phone numbers and email addresses, Gakken says.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Gakken reported it to Japan's privacy regulator and stopped the portal and linked sites the same day.",
+      "claim_id": "c004"
+    },
+    {
+      "text": "Sites began restarting one by one on Dec 11, Gakken says.",
+      "claim_id": "c005"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many separate people the 2,625,279 records belong to.",
+      "question_id": "q005"
+    },
+    {
+      "text": "What the vulnerability was, when the access began and who was behind it.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Whether the data has been misused; Gakken says it has found no sign of that so far.",
+      "question_id": "q003"
+    }
+  ],
+  "figures": [
+    {
+      "value": "2,625,279",
+      "label": "Records leaked, at most",
+      "detail": "Some of children",
+      "claim_id": "c002"
+    },
+    {
+      "value": "Dec 9",
+      "label": "Breach found",
+      "detail": "2026; sites stopped the same day",
+      "claim_id": "c004"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Gakken hacked? What Gakken has said",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data leaked?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Are Gakken's services back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is Gakken doing, and what should users do?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Gakken ID breach"
+    }
+  ]
+}
