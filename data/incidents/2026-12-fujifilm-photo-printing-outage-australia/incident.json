@@ -1,0 +1,129 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-fujifilm-photo-printing-outage-australia",
+  "title": "Fujifilm photo printing outage at Officeworks, Big W and Harvey Norman, Dec 2026",
+  "also_called": [
+    "the Officeworks photo printing outage",
+    "Big W Photos down",
+    "Harvey Norman Photos down"
+  ],
+  "subject": {
+    "name": "Fujifilm photo prints",
+    "kind": "online-service",
+    "about": "Fujifilm Australia offers photo prints and photo gifts that people can order online, through an app or in store at retailers across Australia, including Big W, Harvey Norman and Officeworks.",
+    "about_url": "https://www.fujifilm.com/au/en/photoprinting/where-to-print"
+  },
+  "lead_image": "officeworks-store",
+  "images": [
+    {
+      "id": "officeworks-store",
+      "title": "Officeworks store in Braddon, Canberra",
+      "file": "images/officeworks-store.jpg",
+      "alt": "The front of an Officeworks store, a low building clad in blue panels with red trim and white Officeworks lettering, with a sign for free undercover parking, under a blue sky.",
+      "caption": "An Officeworks store in Braddon, Canberra, April 2026. Officeworks is one of three retailers whose Fujifilm-run photo printing went down; this store is shown only as an example.",
+      "credit": "Nick-D, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Officeworks_in_Braddon_April_2026.jpg",
+      "sha256": "0e51074c5bf0b0f81fd5cafbf5e2365933ef47440a05f0c8d2d077b84f82ca0b",
+      "width": 1920,
+      "height": 1440
+    }
+  ],
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "service": {
+    "state": "down",
+    "claim_id": "c001"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-11",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Fujifilm, Officeworks, Wesfarmers, Big W, Harvey Norman, SBS, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "Online photo printing for three national retail chains across Australia, Officeworks, Big W and Harvey Norman, stopped on Dec 11, 2026 and was still down on Dec 13. Nobody has said how many customers were affected or that any data was taken.",
+  "who_is_affected": "People in Australia who order photo prints or photo gifts through Officeworks, Big W or Harvey Norman. Their online photo services were unavailable from Dec 11, 2026 and still on Dec 13; the retailers have not said when they will return.",
+  "known": [
+    {
+      "text": "On Dec 13, 2026 the Big W Photos, Harvey Norman Photos and Officeworks Photos websites still said the service was temporarily unavailable while a technical issue was investigated.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Fujifilm Australia provides the photo printing sold through Big W, Harvey Norman and Officeworks.",
+      "claim_id": "c008"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What caused the outage, and whether anyone got into Fujifilm's systems.",
+      "question_id": "q001"
+    },
+    {
+      "text": "Whether customers' photos, contact details or payment details were reached.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Whether it has anything to do with the cyberattack at Bunnings, which Wesfarmers confirmed the day before.",
+      "question_id": "q004"
+    },
+    {
+      "text": "When the photo services will be back."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 11",
+      "label": "Photo services suspended",
+      "detail": "Fujifilm called it a precaution",
+      "claim_id": "c003"
+    },
+    {
+      "value": "3",
+      "label": "Retail chains affected",
+      "detail": "Officeworks, Big W and Harvey Norman",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was it a cyberattack? What Fujifilm has said",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Are the photo services working?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What have the retailers said?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it linked to the Bunnings attack?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who runs the photo printing?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the photo printing outage"
+    }
+  ]
+}
