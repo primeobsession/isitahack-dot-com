@@ -1,0 +1,5 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-12-11,,Dec 11,stated,New Look pauses trading on its website and app and says it is investigating a cyber incident,c001,
+t002,2026-12-11T09:39:00-05:00,,,stated,New Look's help centre page about the incident is last updated (2:39 p.m. UK time),c001,Time as shown on the page; read as UK time.
+t003,2026-12-11,,"Evening, Dec 11",approximate,New Look emails customers about the cyber incident,c006,The Bolton News says customers were alerted 'last night' in a report dated Dec 12.
+t004,2026-12-13T13:28:00-05:00,,,stated,newlook.com still shows a holding page,c002,
