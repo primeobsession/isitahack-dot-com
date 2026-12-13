@@ -1,0 +1,6 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-12-08,,From Dec 8,stated,Posts on X begin claiming Cloudflare was hacked or had a critical flaw; none offers evidence,c001,
+t002,2026-12-08T19:06:00-05:00,,,stated,Downdetector shows user reports about Cloudflare from this time,c008,
+t003,2026-12-09,,Dec 9,stated,Cloudflare's finance chief tells an investor conference the company has not been compromised,c002,
+t004,2026-12-09,,Dec 9,stated,A Cloudflare spokesperson tells 404 Media the company is operating normally,c003,
+t005,2026-12-09,,"Market close, Dec 9",stated,Cloudflare's shares close 7.02% lower,c007,
