@@ -29,10 +29,10 @@
     }
   ],
   "incident_type": "breach",
-  "answer_group": "hack-reported",
+  "answer_group": "hack-stated",
   "status": "monitoring",
   "incident_date": "2025-12-08",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Nigeria Immigration Service, the governments of Nigeria, Ethiopia, Fiji, Sri Lanka, Zambia, Ghana or the United Kingdom, The Associated Press, ABC News, Biometric Update, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Nigeria Immigration Service, the governments of Nigeria, Ethiopia, Fiji, Sri Lanka, Zambia, Ghana or the United Kingdom, The Associated Press, ABC News, Biometric Update, Reuters, CBC News, P.M. News, Citi Newsroom, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
@@ -40,6 +40,10 @@
   "size_basis": "National passport, visa and border systems in six countries. The researcher says they held millions of applications; how much data anyone else took, if any, is not established.",
   "who_is_affected": "People who applied for Nigerian passports or visas, or for visas to Ethiopia, Fiji, Ghana, Sri Lanka or Zambia, and travellers recorded in Nigeria's border system. No government has yet told people what to do.",
   "known": [
+    {
+      "text": "Nigeria's government says its migration database was breached in a cyberattack in 2025.",
+      "claim_id": "c001"
+    },
     {
       "text": "A security researcher says flaws gave him administrator access to passport, visa and border systems in Nigeria, Ethiopia, Fiji, Sri Lanka, Zambia and Ghana.",
       "claim_id": "c002"
@@ -51,10 +55,10 @@
       "question_id": "q003"
     },
     {
-      "text": "What exactly Nigeria's government said, in its own words. No statement on the immigration service's website could be found by Dec 11, 2026."
+      "text": "Nigeria's statements in its own words: they are known through news reports, and no statement on the immigration service's website could be found by Dec 13, 2026."
     },
     {
-      "text": "Whether the governments of Ethiopia, Fiji, Sri Lanka, Zambia and Ghana will say anything."
+      "text": "Whether the governments of Ethiopia, Fiji, Sri Lanka and Zambia will say anything. Ghana's cyber security authority spoke on Dec 11, 2026."
     }
   ],
   "figures": [
@@ -73,7 +77,7 @@
     {
       "value": "Dec 10, 2026",
       "label": "Nigeria confirms a breach",
-      "detail": "As reported by AP",
+      "detail": "As reported by AP and Reuters",
       "claim_id": "c001"
     }
   ],
