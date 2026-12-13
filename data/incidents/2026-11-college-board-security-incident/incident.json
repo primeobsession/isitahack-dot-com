@@ -43,7 +43,7 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "College Board says it reaches more than 7 million students a year, and CSS Profile is used by colleges across the US to award their own financial aid. It says only a small subset of users had account details exposed and has given no number.",
-  "who_is_affected": "Students, families and staff with College Board accounts. CSS Profile, its IDOC upload service and new student accounts are unavailable; existing accounts work with fewer features, and users must reset their password before signing in. Dec 5 SAT scores are due on Dec 18.",
+  "who_is_affected": "Students, families and staff with College Board accounts. CSS Profile and its IDOC upload service are unavailable; students can sign up again since Dec 11, 2026. Existing accounts work with fewer features and need a password reset first. Dec 5 SAT scores are due on Dec 18.",
   "known": [
     {
       "text": "College Board says it found unauthorized activity affecting certain user accounts and products, and disclosed it on Nov 27, 2026.",
@@ -58,7 +58,7 @@
       "claim_id": "c003"
     },
     {
-      "text": "CSS Profile is unavailable and new student accounts cannot yet be created; College Board is targeting the next several weeks to restore some CSS Profile functions.",
+      "text": "CSS Profile and IDOC are unavailable; College Board is targeting the next several weeks to restore some CSS Profile functions. Students have been able to create new accounts again since Dec 11, 2026.",
       "claim_id": "c005"
     }
   ],
@@ -76,7 +76,7 @@
       "question_id": "q006"
     },
     {
-      "text": "When CSS Profile, IDOC and student sign-ups will be back. On Dec 10 College Board said it is aiming for some functions within several weeks, and the timeline could change.",
+      "text": "When CSS Profile and IDOC will be back. On Dec 10 College Board said it is aiming for some functions within several weeks, and the timeline could change.",
       "question_id": "q003"
     },
     {
@@ -88,7 +88,7 @@
     {
       "value": "Nov 27",
       "label": "College Board discloses the incident",
-      "detail": "Notice last updated 6:15 PM ET Dec 10",
+      "detail": "Notice last updated 9:00 PM ET Dec 11",
       "claim_id": "c001"
     },
     {
@@ -99,7 +99,7 @@
     },
     {
       "value": "Unavailable",
-      "label": "CSS Profile and new accounts",
+      "label": "CSS Profile and IDOC",
       "detail": "Some functions targeted within several weeks",
       "claim_id": "c005"
     }
