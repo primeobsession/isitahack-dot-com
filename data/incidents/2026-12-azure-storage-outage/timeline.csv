@@ -1,0 +1,5 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-12-13T12:30:00-05:00,,About 12:30 PM ET,approximate,Part of Azure Storage starts failing across multiple regions (about 17:30 UTC),c001,Microsoft first said about 1 PM ET and later moved the start earlier.
+t002,2026-12-13T14:43:00-05:00,,,stated,"Microsoft adds Azure SQL Database, App Service web apps, Container Registry and Data Explorer to the affected services, per JBizNews",c006,
+t003,2026-12-13T15:56:00-05:00,,,stated,"Microsoft says its initial analysis has found no evidence of a cybersecurity event, per JBizNews",c002,
+t004,2026-12-13T17:23:00-05:00,,,stated,"Microsoft says recovery is uneven and full recovery will take at least three more hours (22:23 UTC update)",c004,
