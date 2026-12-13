@@ -26,12 +26,20 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "Goldwin is a major clothing company listed on the Tokyo Stock Exchange, and its online store, member services and brand apps are suspended across Japan. It has not said whether any customer data was taken, or how many customers that could involve.",
-  "who_is_affected": "People in Japan who shop at the Goldwin Online Store or use the THE NORTH FACE, HELLY HANSEN, NEUTRALWORKS. or canterbury apps: buying, signing up, logging in, returns, repairs and custom prints are suspended online. Goldwin has not said its shops are closed or that customers need to act.",
+  "size_basis": "Goldwin is a major clothing company listed on the Tokyo Stock Exchange, and its online store, member services and brand apps are suspended across Japan. It says data on everyone who ever bought from its online store may have leaked, but has not given a number.",
+  "who_is_affected": "Anyone who has bought from the Goldwin Online Store, including former members: Goldwin says their details were probably taken. Watch for emails, texts or calls pretending to be Goldwin; it says it will not ask for card or password details. The online store and member services are still suspended.",
   "known": [
     {
       "text": "Goldwin confirmed unauthorised access to its e-commerce system at about 10 p.m. on Dec 4, 2026, Japan time.",
       "claim_id": "c001"
+    },
+    {
+      "text": "Goldwin says an outside investigator found customer data was extracted from its database and part was probably taken out.",
+      "claim_id": "c008"
+    },
+    {
+      "text": "It says the data covers past online store buyers: names, addresses, phone numbers, emails, birth dates, hashed passwords and order details.",
+      "claim_id": "c009"
     },
     {
       "text": "Its online store, member services and parts of its brand apps and websites are suspended, with no restart date given.",
@@ -48,7 +56,7 @@
   ],
   "not_known": [
     {
-      "text": "Whether any customer information was taken in the December break-in.",
+      "text": "How many customers' details were taken.",
       "question_id": "q002"
     },
     {
