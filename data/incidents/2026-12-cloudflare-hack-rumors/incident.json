@@ -1,0 +1,125 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-cloudflare-hack-rumors",
+  "title": "Cloudflare hack rumours on social media, Dec 2026",
+  "also_called": [
+    "the Cloudflare breach rumours",
+    "the Cloudflare hack claims"
+  ],
+  "subject": {
+    "name": "Cloudflare",
+    "kind": "network",
+    "about": "Cloudflare is a US company whose global network sits in front of websites and apps to protect them from attacks and make them load faster. It says it handles traffic for about a fifth of the web.",
+    "about_url": "https://www.cloudflare.com/about-overview/"
+  },
+  "lead_image": "cloudflare-office-entrance",
+  "images": [
+    {
+      "id": "cloudflare-office-entrance",
+      "title": "Entrance area of Cloudflare's offices, San Francisco",
+      "file": "images/cloudflare-office-entrance.jpg",
+      "alt": "An office reception area seen through a window: a curved wooden-slatted desk with two monitors, the Cloudflare name and orange cloud sign lit on a wood-panelled wall behind it, and an orange meeting booth to the right.",
+      "caption": "The entrance area of Cloudflare's offices at 101 Townsend Street, San Francisco, seen from the street in December 2021. The photograph shows the company, not any incident.",
+      "credit": "HaeB, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cloudflare_office_entrance_area.jpg",
+      "sha256": "6f77f5eae68cdb69a39dabd26e9703cf16abc8794377cc77dafd5749da1b1899",
+      "width": 1920,
+      "height": 1440
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "no-sign-of-hack",
+  "status": "monitoring",
+  "incident_date": "2026-12-08",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Cloudflare, Apple, Downdetector, Investing.com, 404 Media, Android Authority, 24/7 Wall St., any organisation named, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Cloudflare sits in front of a large share of the world's websites, so a real breach would matter to many people. What is actually known is a wave of posts without evidence, the company's denial and a 7% fall in its shares; no harm to anyone has been shown.",
+  "who_is_affected": "Nobody has been shown to be affected. Websites and apps that use Cloudflare were not reported to be down because of the claims. Cloudflare's finance chief pointed people to its public status page, cloudflarestatus.com.",
+  "known": [
+    {
+      "text": "From Dec 8, 2026, posts on social media claimed Cloudflare had been hacked; none of them offered evidence.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Cloudflare's status page lists only minor, short-lived problems on Dec 8 and 9, 2026, and no security incident.",
+      "claim_id": "c004"
+    },
+    {
+      "text": "The posts followed remarks by Cloudflare's chief executive about AI and the security of encryption.",
+      "claim_id": "c010"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether anyone outside Cloudflare has checked that it was not breached; no government body, investigator or customer has said either way.",
+      "question_id": "q001"
+    },
+    {
+      "text": "Who started the posts, and whether they were coordinated.",
+      "question_id": "q004"
+    },
+    {
+      "text": "What caused the problems some people reported with Apple's services that night.",
+      "question_id": "q002"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 8",
+      "label": "Posts began",
+      "detail": "On X, many from cryptocurrency accounts",
+      "claim_id": "c001"
+    },
+    {
+      "value": "7.02%",
+      "label": "Share fall, Dec 9",
+      "detail": "Closing price, as reported by 24/7 Wall St.",
+      "claim_id": "c007"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Cloudflare hacked? What the company says",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What did the posts claim?",
+      "group": "claims",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Where did the rumours come from?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What happened to Cloudflare's shares?",
+      "group": "market",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How big is Cloudflare?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Cloudflare hack rumours"
+    }
+  ]
+}
