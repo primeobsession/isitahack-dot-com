@@ -41,7 +41,7 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "ANA Mileage Club members across Japan and abroad cannot use their member pages on ANA's website or app, or book award tickets and upgrades, since the morning of Dec 12, 2026. The programme has about 47 million members; ANA has not said how many are affected.",
+  "size_basis": "ANA Mileage Club members across Japan and abroad cannot use their member pages, or book award tickets and upgrades, since the morning of Dec 12, 2026, and ANA Cargo has stopped domestic cargo bookings. The programme has about 47 million members; ANA has not said how many are affected.",
   "who_is_affected": "ANA Mileage Club members. Ordinary bookings and online check-in still work if you log out. Award tickets, upgrades and member discount fares cannot be booked, changed or refunded. ANA Pay cannot be logged into or topped up, though touch payments with a balance work. Miles can be claimed later.",
   "known": [
     {
@@ -51,6 +51,10 @@
     {
       "text": "Award tickets, upgrades and some discount fares cannot be booked, changed or refunded, even by phone.",
       "claim_id": "c002"
+    },
+    {
+      "text": "ANA Cargo has stopped domestic cargo bookings and acceptance at all airports, citing the same attempts at unauthorized access.",
+      "claim_id": "c015"
     }
   ],
   "not_known": [
