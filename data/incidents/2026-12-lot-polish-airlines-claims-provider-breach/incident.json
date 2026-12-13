@@ -1,0 +1,128 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-lot-polish-airlines-claims-provider-breach",
+  "title": "LOT Polish Airlines data breach through its complaints provider, Dec 2026",
+  "also_called": [
+    "the PLL LOT cyberattack",
+    "the LOT complaints system breach"
+  ],
+  "subject": {
+    "name": "LOT Polish Airlines",
+    "kind": "aviation",
+    "about": "LOT Polish Airlines is Poland's flag carrier airline, founded in 1928. Most of its flights leave from its hub at Warsaw Chopin Airport, and it is a member of Star Alliance.",
+    "about_url": "https://en.wikipedia.org/wiki/LOT_Polish_Airlines"
+  },
+  "lead_image": "lot-787-in-flight",
+  "images": [
+    {
+      "id": "lot-787-in-flight",
+      "title": "A LOT Polish Airlines Boeing 787 in flight",
+      "file": "images/lot-787-in-flight.jpg",
+      "alt": "A white LOT Polish Airlines Boeing 787 Dreamliner with a dark blue tail and LOT lettering, climbing against a grey sky.",
+      "caption": "A LOT Polish Airlines Boeing 787-8 in flight, June 2014. The breach was at an outside provider that runs LOT's complaints systems; no flights were reported affected.",
+      "credit": "Tony Hisgett, CC BY 2.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:LOT_-_Polish_Airlines_Boeing_787-8_Dreamliner_SP-LRA_(14389157362).jpg",
+      "sha256": "229177e4744504a2772ceecead96d7ab54f23ed61a5acfe567fde98340d595e4",
+      "width": 1920,
+      "height": 1280
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-12",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by LOT Polish Airlines, Polish Aviation Group, Reuters, PAP, Polsat News, Money.pl, Rzeczpospolita, Ryanair, Wizz Air, Jet2, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "LOT is Poland's national airline, and part of its data held through its complaints provider was downloaded. LOT has not said how many people or what data; that is still being worked out.",
+  "who_is_affected": "People whose details LOT holds through its complaints system may be affected; LOT has not said whose data was taken. No disruption to flights or bookings has been reported.",
+  "known": [
+    {
+      "text": "LOT's parent group says attackers used login details stolen from an outside provider running LOT's complaints systems to get into part of LOT's data.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says the attackers downloaded part of that data before access was blocked.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "LOT says it has reported the incident to Poland's data protection authority.",
+      "claim_id": "c004"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What data was downloaded, and how many people it covers.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Which provider was hacked, and who was behind it.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Whether it is connected to the breaches Ryanair, Wizz Air and Jet2 reported the same weekend.",
+      "question_id": "q003"
+    },
+    {
+      "text": "When the attackers got in, and when it was found."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 12",
+      "label": "Breach announced",
+      "detail": "By Polish Aviation Group, LOT's owner",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was LOT hacked? What LOT and its owner have said",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How many people are affected?",
+      "group": "scale",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has LOT done since?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it linked to the other airline breaches?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is LOT Polish Airlines?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the LOT breach"
+    }
+  ]
+}
