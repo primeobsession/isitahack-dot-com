@@ -1,0 +1,59 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-sbi-website-defacement-claim",
+  "title": "SBI website defacement claim and denial, Dec 2026",
+  "subject": {
+    "name": "SBI",
+    "kind": "finance",
+    "about": "State Bank of India (SBI) is a public sector bank headquartered in Mumbai and the largest bank in India. It says it serves over 50 crore (500 million) customers through more than 23,000 branches.",
+    "about_url": "https://sbi.bank.in/web/about-us"
+  },
+  "incident_type": "attack",
+  "answer_group": "unclear",
+  "lead_image": "sbi-chandni-chowk-branch",
+  "also_called": ["the SBI website hack claim", "the Evil Markhors SBI defacement"],
+  "status": "monitoring",
+  "incident_date": "2026-12-07",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by State Bank of India, CERT-In, the Internet Archive, any news outlet, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "SBI is India's largest bank. The claim concerns one public web page, home.sbi.bank.in; no outage of banking services and no customer data theft has been reported.",
+  "who_is_affected": "SBI customers who visited home.sbi.bank.in around Dec 7 to 8 may have seen an altered page. No outlet reports any effect on accounts, payments or the bank's apps. Use only SBI's official sites and apps.",
+  "known": [],
+  "not_known": [
+    { "text": "Whether home.sbi.bank.in was actually defaced, and if so how.", "question_id": "q001" },
+    { "text": "Whether the Internet Archive copy of the altered page is genuine.", "question_id": "q002" },
+    { "text": "Whether any customer data or banking system was reached.", "question_id": "q003" },
+    { "text": "Whether CERT-In alerted SBI, and about what. Neither has said so publicly." }
+  ],
+  "figures": [
+    { "value": "Dec 7", "label": "Archive capture of the altered page", "detail": "19:37 UTC, per the Internet Archive and MediaNama", "claim_id": "c003" },
+    { "value": "Dec 8", "label": "SBI calls the claims false", "detail": "Post on X, per Deccan Herald and MediaNama", "claim_id": "c002" }
+  ],
+  "images": [
+    {
+      "id": "sbi-chandni-chowk-branch",
+      "title": "An SBI branch in Delhi",
+      "file": "images/sbi-chandni-chowk-branch.jpg",
+      "alt": "A cream-coloured colonial-era building with tall arched windows and white columns, with blue State Bank of India signs above the ground floor.",
+      "caption": "State Bank of India's Chandni Chowk branch in Old Delhi, in September 2022. The branch is not part of this story.",
+      "credit": "Pinakpani, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:State_Bank_of_India,_Chandni_Chowk_branch,_Delhi_01.jpg",
+      "sha256": "6054746e0cb5f893a8a18b7268f96fc4054c0a171373f22a88597554083dbd43",
+      "width": 1920,
+      "height": 1080
+    }
+  ],
+  "sections": [
+    { "type": "claims", "title": "What was claimed?", "group": "claim", "open": true },
+    { "type": "claims", "title": "What has SBI said?", "group": "sbi", "open": true },
+    { "type": "claims", "title": "What does the evidence show?", "group": "evidence", "open": true },
+    { "type": "questions", "title": "Questions people are asking", "open": true },
+    { "type": "claims", "title": "Was customer data taken?", "group": "data" },
+    { "type": "claims", "title": "What happened after the claim?", "group": "what-happened" },
+    { "type": "timeline", "title": "Timeline of the SBI defacement claim" }
+  ]
+}
