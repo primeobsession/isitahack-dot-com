@@ -31,8 +31,8 @@
   "incident_type": "outage",
   "answer_group": "hack-stated",
   "service": {
-    "state": "partly-back",
-    "claim_id": "c005"
+    "state": "down",
+    "claim_id": "c008"
   },
   "status": "monitoring",
   "incident_date": "2026-12-11",
@@ -42,7 +42,7 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "Biznes.gov.pl is the Polish state's national portal for businesses, used across the country to register and change businesses. It was offline from Dec 11, 2026 and partly back on Dec 12. Nobody has said any data was taken.",
-  "who_is_affected": "People in Poland starting or running a business who use biznes.gov.pl. Registration and registry changes were back on Dec 12, 2026, but some functions may still not work; CEIDG applications can also be made at ceidg.gov.pl.",
+  "who_is_affected": "People in Poland starting or running a business who use biznes.gov.pl. The ministry said registration and registry changes were back on Dec 12, 2026, but on the evening of Dec 13 the portal said its online services were unavailable; CEIDG applications can also be made at ceidg.gov.pl.",
   "known": [
     {
       "text": "Poland's development ministry says it detected a cyberattack on biznes.gov.pl on Dec 11, 2026 and told the Internal Security Agency.",
@@ -55,6 +55,10 @@
     {
       "text": "On Dec 12 the ministry began bringing the portal back step by step.",
       "claim_id": "c005"
+    },
+    {
+      "text": "On the evening of Dec 13, the portal's home page said its online services were unavailable again.",
+      "claim_id": "c008"
     }
   ],
   "not_known": [
