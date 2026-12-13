@@ -1,0 +1,126 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-biznes-gov-pl-cyberattack",
+  "title": "Biznes.gov.pl cyberattack and portal shutdown, Poland, Dec 2026",
+  "also_called": [
+    "the biznes.gov.pl outage",
+    "the biznes.gov.pl hack"
+  ],
+  "subject": {
+    "name": "Biznes.gov.pl",
+    "kind": "government",
+    "about": "Biznes.gov.pl is Poland's state information and services portal for people starting or running a business, run by the Ministry of Development and Technology. It is used, among other things, to apply to the national business register (CEIDG).",
+    "about_url": "https://www.biznes.gov.pl/pl"
+  },
+  "lead_image": "ministry-building",
+  "images": [
+    {
+      "id": "ministry-building",
+      "title": "Ministry building on Three Crosses Square, Warsaw",
+      "file": "images/ministry-building.jpg",
+      "alt": "A long, pale five-storey government building with a colonnade at street level behind a wide road crossing and a grass island with a stone column, under a blue sky.",
+      "caption": "The building at 3/5 Three Crosses Square, Warsaw, the address of Poland's Ministry of Development and Technology, May 2013. The attack was on the ministry's online portal, not this building.",
+      "credit": "Adrian Grycuk, CC BY-SA 3.0 PL, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gmach_Pa%C5%84stwowej_Komisji_Planowania_Gospodarczego_pl._Trzech_Krzy%C5%BCy.JPG",
+      "sha256": "200a0e140e09206e3a044d5a0730e7935834e2288957d3d54d5b1fdc5613f452",
+      "width": 1920,
+      "height": 1001
+    }
+  ],
+  "incident_type": "outage",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "partly-back",
+    "claim_id": "c005"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-11",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Poland's Ministry of Development and Technology, the Ministry of Digital Affairs, Biznes.gov.pl, money.pl, TVN24, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Biznes.gov.pl is the Polish state's national portal for businesses, used across the country to register and change businesses. It was offline from Dec 11, 2026 and partly back on Dec 12. Nobody has said any data was taken.",
+  "who_is_affected": "People in Poland starting or running a business who use biznes.gov.pl. Registration and registry changes were back on Dec 12, 2026, but some functions may still not work; CEIDG applications can also be made at ceidg.gov.pl.",
+  "known": [
+    {
+      "text": "Poland's development ministry says it detected a cyberattack on biznes.gov.pl on Dec 11, 2026 and told the Internal Security Agency.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The ministry switched the portal off as a precaution around midday on Dec 11.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "On Dec 12 the ministry began bringing the portal back step by step.",
+      "claim_id": "c005"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What kind of attack it was, and whether anyone got into the system or took data.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Who was behind it.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Whether other state services connected to the portal were affected.",
+      "question_id": "q005"
+    },
+    {
+      "text": "When the promised incident report will be published."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 11",
+      "label": "Portal switched off",
+      "detail": "Around midday, 2026, as a precaution",
+      "claim_id": "c003"
+    },
+    {
+      "value": "Dec 12",
+      "label": "Gradual restart began",
+      "detail": "Some functions may still not work",
+      "claim_id": "c005"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was biznes.gov.pl attacked? What officials have said",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is the portal working?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has the government done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is biznes.gov.pl?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the biznes.gov.pl attack"
+    }
+  ]
+}
