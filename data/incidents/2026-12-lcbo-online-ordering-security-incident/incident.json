@@ -32,7 +32,7 @@
   "answer_group": "unclear",
   "service": {
     "state": "back",
-    "claim_id": "c012"
+    "claim_id": "c013"
   },
   "status": "monitoring",
   "incident_date": "2026-12-09",
@@ -51,6 +51,10 @@
     {
       "text": "lcbo.com was showing its normal online store again late on Dec 11, 2026.",
       "claim_id": "c012"
+    },
+    {
+      "text": "The LCBO said on Dec 12, 2026 that lcbo.com, its wholesale site and its app were back in service and taking orders.",
+      "claim_id": "c013"
     }
   ],
   "not_known": [
@@ -61,9 +65,6 @@
     {
       "text": "Whether customers' contact details were reached, and how many customers.",
       "question_id": "q003"
-    },
-    {
-      "text": "Whether online ordering and the app are fully working again: the LCBO has not announced that its sites are back."
     }
   ],
   "figures": [
