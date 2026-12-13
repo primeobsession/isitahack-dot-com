@@ -1,0 +1,139 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-new-look-cyber-incident",
+  "title": "New Look website and app paused after a cyber incident, Dec 2026",
+  "also_called": [
+    "the New Look cyber incident",
+    "the New Look website outage"
+  ],
+  "subject": {
+    "name": "New Look",
+    "kind": "online-service",
+    "about": "New Look is a British fashion retailer selling mainly women's and girls' clothing. It says it has 309 stores and more than 10 million customers across the UK, and it also sells through its website and app.",
+    "about_url": "https://www.newlookgroup.com/"
+  },
+  "lead_image": "new-look-store-hull",
+  "images": [
+    {
+      "id": "new-look-store-hull",
+      "title": "A New Look store on Whitefriargate, Hull",
+      "file": "images/new-look-store-hull.jpg",
+      "alt": "A pedestrian shopping street with cobbles and benches; a white New Look shop sign above glass shop windows with mannequins, in a stone-clad building between other shops.",
+      "caption": "A New Look store on Whitefriargate, Hull, in March 2018. New Look says its stores are open as normal during the incident.",
+      "credit": "Ian S, CC BY-SA 2.0, via Wikimedia Commons (from geograph.org.uk)",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:New_Look_store,_Whitefriargate,_Hull_-_geograph.org.uk_-_5717351.jpg",
+      "sha256": "17eccb8a7c2805903df0a2c5f1f1f9c785dffe9e47d9ce327385b7c875701052",
+      "width": 1600,
+      "height": 1065
+    }
+  ],
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "service": {
+    "state": "down",
+    "claim_id": "c002"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-11",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by New Look, B&Q, Wickes, Travis Perkins, The Guardian, AOL, The Bolton News, Yahoo, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "New Look is a national fashion chain that says it has more than 10 million customers across the UK, and its whole online shop and app have been paused since Dec 11, 2026. Its 309 stores are open. How many customers' details, if any, were reached is not known.",
+  "who_is_affected": "People who shop with New Look online: the website and app are not taking orders and some orders are delayed. Stores are open and online orders can still be returned. New Look says it will email customers who need to act, and never asks for payment on social media or by phone.",
+  "known": [
+    {
+      "text": "New Look says it is investigating a cyber incident affecting its online services and is working with specialist cyber security experts.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "New Look paused trading on its website and app on Dec 11, 2026; they were still not taking orders on Dec 13, with no date given for their return.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "New Look's stores are open as normal and online orders can still be returned.",
+      "claim_id": "c004"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What the incident was, whether anyone got into New Look's systems, and who was behind it.",
+      "question_id": "q001"
+    },
+    {
+      "text": "Whether customer data was affected, and how many customers.",
+      "question_id": "q002"
+    },
+    {
+      "text": "When the website and app will be back.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Whether the incident is connected to the B&Q, Wickes and Travis Perkins website outages the same week.",
+      "question_id": "q004"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 11, 2026",
+      "label": "Online trading paused",
+      "detail": "Website and app",
+      "claim_id": "c002"
+    },
+    {
+      "value": "10m+",
+      "label": "UK customers",
+      "detail": "As New Look describes its customer base",
+      "claim_id": "c010"
+    },
+    {
+      "value": "309",
+      "label": "Stores",
+      "detail": "Open as normal, New Look says",
+      "claim_id": "c010"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was New Look hacked? What the company says",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Can I still shop with New Look?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was customer data affected?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it linked to the other UK retailer outages?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How big is New Look?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the New Look cyber incident"
+    }
+  ]
+}
