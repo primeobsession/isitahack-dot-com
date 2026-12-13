@@ -1,0 +1,115 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-axa-hong-kong-macau-data-breach",
+  "title": "AXA Hong Kong and Macau customer data breach, Dec 2026",
+  "also_called": [
+    "the AXA Hong Kong data breach",
+    "the AXA information security incident"
+  ],
+  "subject": {
+    "name": "AXA Hong Kong",
+    "kind": "finance",
+    "about": "AXA Hong Kong and Macau is the AXA insurance group's business in Hong Kong and Macau. It sells life, health, property and casualty insurance as well as wealth management and retirement products, and says it has 1.74 million customers.",
+    "about_url": "https://www.axa.com.hk/en/about-axa"
+  },
+  "lead_image": "axa-southside",
+  "images": [
+    {
+      "id": "axa-southside",
+      "title": "AXA Southside building, Wong Chuk Hang, Hong Kong",
+      "file": "images/axa-southside.jpg",
+      "alt": "Looking up at a tall dark glass office tower with the name AXA Southside above its entrance, between a building wrapped in bamboo scaffolding and an older residential block.",
+      "caption": "The AXA Southside building in Wong Chuk Hang, Hong Kong, in October 2021. AXA has not said where the affected system is run.",
+      "credit": "NIAOU Rysam 220, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:HK_WCH_%E9%BB%83%E7%AB%B9%E5%9D%91_Wong_Chuk_Hang_%E5%8D%97%E6%9C%97%E5%B1%B1%E9%81%93_Nam_Long_Shan_Road_%E9%A6%99%E8%91%89%E9%81%93_Heung_Yip_Road_AXA_Southside_October_2021_SS2.jpg",
+      "sha256": "368283463487f61122a7c1442a210d50aadcebd452dc7ba86825b9560470da77",
+      "width": 1920,
+      "height": 1440
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-08",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by AXA Hong Kong and Macau, the AXA Group, Reuters, The Standard, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "AXA Hong Kong and Macau is a major insurer with 1.74 million customers, by its own count. It has not said how many customers and financial consultants were affected.",
+  "who_is_affected": "Some AXA customers in Hong Kong and Macau, and some of its financial consultants, AXA says; it is contacting them directly. Everyone should be wary of unexpected calls, texts and emails and never share passwords or one-time codes.",
+  "known": [
+    {
+      "text": "AXA Hong Kong and Macau says that on Dec 8, 2026 it found unauthorised access to personal information of some customers and financial consultants.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "AXA says it contained the incident, suspended the affected function and reported it to regulators.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "AXA says it is contacting the affected people directly.",
+      "claim_id": "c003"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many customers and financial consultants are affected, and which personal information was seen.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Which system was involved, how the access happened and who was behind it.",
+      "question_id": "q002"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 8",
+      "label": "Incident identified",
+      "detail": "2026, according to AXA",
+      "claim_id": "c001"
+    },
+    {
+      "value": "1.74 million",
+      "label": "AXA customers in Hong Kong and Macau",
+      "detail": "AXA's total; the number affected is not known",
+      "claim_id": "c007"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was AXA Hong Kong and Macau hacked? What AXA has said",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is AXA doing, and what should customers do?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Are AXA's customer services affected?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How big is AXA Hong Kong and Macau?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the AXA Hong Kong and Macau incident"
+    }
+  ]
+}
