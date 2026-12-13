@@ -1,0 +1,116 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-azure-storage-outage",
+  "title": "Microsoft Azure Storage outage across multiple regions, Dec 13, 2026",
+  "subject": {
+    "name": "Microsoft Azure",
+    "kind": "online-service",
+    "about": "Microsoft Azure is Microsoft's cloud computing platform. Businesses use its more than 200 services, including computing, storage, databases, networking and AI, to build and run their applications in Microsoft's data centres around the world.",
+    "about_url": "https://azure.microsoft.com/en-us/resources/cloud-computing-dictionary/what-is-azure"
+  },
+  "incident_type": "outage",
+  "answer_group": "no-sign-of-hack",
+  "service": {
+    "state": "partly-back",
+    "claim_id": "c004"
+  },
+  "lead_image": "microsoft-datacenter-middenmeer",
+  "also_called": [
+    "the Azure outage",
+    "the Azure Storage outage"
+  ],
+  "status": "monitoring",
+  "incident_date": "2026-12-13",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Microsoft, JBizNews, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Azure is one of the largest cloud platforms, and Microsoft says storage failed in multiple regions, including some backup regions, taking dependent services such as databases and virtual machines with it. How many customers were hit, and which apps their own users rely on, is not known.",
+  "who_is_affected": "Businesses and organisations running apps and data on Azure in the affected regions, and the people who use those apps. Microsoft's notice covers Azure's cloud services and does not mention Microsoft 365, Outlook or Xbox.",
+  "known": [
+    {
+      "text": "Part of Azure Storage failed across multiple regions from about 12:30 PM ET (17:30 UTC) on Dec 13, 2026, according to Microsoft.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Microsoft says a server agent behind Azure Storage kept failing, and that a recent software or configuration change may be the cause; it has not confirmed which.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "Microsoft paused deployments and is restoring servers with a procedure that restarts the failing agent.",
+      "claim_id": "c005"
+    },
+    {
+      "text": "At 5:23 PM ET on Dec 13, Microsoft said recovery was uneven and full recovery would take at least three more hours.",
+      "claim_id": "c004"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "The root cause and which change, if any, set it off.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Whether anyone outside Microsoft will confirm that it was not an attack."
+    },
+    {
+      "text": "How many customers, and which well-known apps and websites, were affected."
+    },
+    {
+      "text": "Whether any customer data was lost, for example by customers moving to a backup region."
+    }
+  ],
+  "figures": [
+    {
+      "value": "12:30 PM ET",
+      "label": "Storage started failing",
+      "detail": "Dec 13, 2026 (17:30 UTC), per Microsoft",
+      "claim_id": "c001"
+    },
+    {
+      "value": "3+ hours",
+      "label": "More until full recovery",
+      "detail": "Microsoft's preliminary estimate at 5:23 PM ET",
+      "claim_id": "c004"
+    }
+  ],
+  "images": [
+    {
+      "id": "microsoft-datacenter-middenmeer",
+      "title": "A Microsoft data centre",
+      "file": "images/microsoft-datacenter-middenmeer.jpg",
+      "alt": "A long, low green industrial building with tall exhaust stacks behind a black metal fence, with an empty road curving in front under a cloudy sky.",
+      "caption": "Microsoft's data centre in Middenmeer, the Netherlands, in September 2023. Microsoft has not said whether this site was involved in this incident.",
+      "credit": "Hay Kranen, CC BY 4.0, via Wikimedia Commons (cropped)",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Microsoft_Data_Center_Middenmeer,_the_Netherlands_-_1_(cropped).jpg",
+      "sha256": "c9e61d8ee599b0148f1ece97ef3b010c3dd0879f851e42dc54874f2a5e938ee5",
+      "width": 1920,
+      "height": 1044
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What caused it?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what-happened",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Azure outage"
+    }
+  ]
+}
