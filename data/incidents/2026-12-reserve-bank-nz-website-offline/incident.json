@@ -32,13 +32,13 @@
   "answer_group": "unclear",
   "status": "monitoring",
   "incident_date": "2026-12-11",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Reserve Bank of New Zealand, RNZ, 1News, Newstalk ZB, CoinDesk, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Reserve Bank of New Zealand, RNZ, 1News, Newstalk ZB, CoinDesk, interest.co.nz, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "The public website of New Zealand's central bank, where it publishes its decisions, data and notices, was taken offline on Dec 11, 2026. The bank says payments and its other systems are not affected.",
-  "who_is_affected": "Anyone looking for the Reserve Bank's publications, data or notices; urgent information is on a temporary site. The bank says payments and settlement systems are not affected.",
+  "size_basis": "The public website of New Zealand's central bank, where it publishes its decisions, data and notices, was taken offline on Dec 11, 2026 and came back on Dec 12, by one report. The bank says payments and its other systems were not affected.",
+  "who_is_affected": "Anyone who looked for the Reserve Bank's publications, data or notices on Dec 11, 2026, when urgent information was on a temporary site; the main site returned on Dec 12, by one report. The bank says payments and settlement systems were not affected.",
   "known": [
     {
       "text": "The Reserve Bank took its main website offline on Dec 11, 2026, saying it was protecting it from a potential cybersecurity exploit.",
@@ -55,12 +55,8 @@
       "question_id": "q001"
     },
     {
-      "text": "What the vulnerability was.",
+      "text": "What the weakness was, and which service provider reported it.",
       "question_id": "q004"
-    },
-    {
-      "text": "When the main website will be back; no update after Dec 11, 2026 has been found.",
-      "question_id": "q003"
     }
   ],
   "figures": [
@@ -69,6 +65,12 @@
       "label": "Website taken offline",
       "detail": "2026, by the bank's note",
       "claim_id": "c001"
+    },
+    {
+      "value": "Dec 12",
+      "label": "Website back",
+      "detail": "2026, by one report",
+      "claim_id": "c007"
     }
   ],
   "sections": [
@@ -105,5 +107,9 @@
       "type": "timeline",
       "title": "Timeline of the Reserve Bank website outage"
     }
-  ]
+  ],
+  "service": {
+    "state": "back",
+    "claim_id": "c007"
+  }
 }

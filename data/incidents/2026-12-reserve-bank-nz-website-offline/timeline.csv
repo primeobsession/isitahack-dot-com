@@ -2,3 +2,5 @@ event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,note
 t001,2026-12-11,,,stated,"Earlier in the day, the Reserve Bank suggests New Zealanders consider an account with a second bank",c006,
 t002,2026-12-11T15:16:00+13:00,,By 3:16 PM,inferred,"The Reserve Bank's main website is offline, with a note citing a potential cybersecurity exploit and a temporary site for urgent information",c001,"Time of RNZ's report, which quotes the note."
 t003,2026-12-11T16:40:00+13:00,,By 4:40 PM,stated,"The notice now speaks of addressing recently identified vulnerabilities, CoinDesk reports",c003,
+t004,2026-12-12,,,stated,"The Reserve Bank's main website returns, interest.co.nz reports",c007,
+t005,2026-12-14T18:23:00+13:00,,,stated,A Reserve Bank director tells RNZ the bank acted on a potential weakness reported by its service provider,c008,Time of RNZ's report.
