@@ -1,0 +1,120 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-meta-instagram-whatsapp-outage",
+  "title": "Meta outage: Instagram, WhatsApp and Facebook problems, Dec 13-14, 2026",
+  "also_called": [
+    "the Instagram outage",
+    "WhatsApp down",
+    "the Meta outage"
+  ],
+  "subject": {
+    "name": "Meta",
+    "kind": "online-service",
+    "about": "Meta is the company that runs Facebook, Instagram, WhatsApp and Messenger, apps that billions of people use to keep in touch, share photos and send messages. It also makes virtual-reality headsets and smart glasses.",
+    "about_url": "https://www.meta.com/about/company-info/"
+  },
+  "lead_image": "meta-hq",
+  "images": [
+    {
+      "id": "meta-hq",
+      "title": "Entrance to Meta's headquarters in Menlo Park, California",
+      "file": "images/meta-hq.jpg",
+      "alt": "A road junction with traffic lights in front of low office buildings and flowering trees; a Meta sign stands at the corner under a cloudy sky.",
+      "caption": "The entrance to Meta's headquarters complex in Menlo Park, California, in March 2022.",
+      "credit": "LPS.1, CC0 1.0, via Wikimedia Commons",
+      "rights": "public-domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Meta_Platforms_Headquarters_Menlo_Park_California.jpg",
+      "sha256": "fd054f76c3b77b955fc76ae1fad164e769719dbb2e94c3d17e69854e469a459e",
+      "width": 1920,
+      "height": 1280
+    }
+  ],
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "service": {
+    "state": "down",
+    "claim_id": "c004"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-13",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Meta, Reuters, The Express Tribune, Ynet News, The Tribune, Downdetector, Microsoft, Hacker News, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Apps used daily by very many people: more than 32,900 US users reported Instagram problems on Downdetector by 11:36 p.m. Eastern on Dec 13, 2026, Reuters reports, and users in India reported problems too. The true number affected is not known.",
+  "who_is_affected": "People using Instagram, WhatsApp, Facebook and Messenger, in the US and elsewhere, who had trouble loading feeds or sending messages, photos and videos; text messages went through for some. Businesses using WhatsApp Business tools and Facebook Ads Manager also saw disruptions.",
+  "known": [
+    {
+      "text": "Meta's status page reported high disruptions to the WhatsApp Business Platform from 5:24 a.m. UTC on Dec 14, 2026 (12:24 a.m. Eastern), with its engineers investigating.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "At 6:08 a.m. UTC on Dec 14 (1:08 a.m. Eastern), the status page still showed high disruptions to WhatsApp Business Platform, Facebook Ads Manager and the Marketing API.",
+      "claim_id": "c004"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What caused the outage. Meta had not said by 1:30 a.m. Eastern on Dec 14, 2026.",
+      "question_id": "q001"
+    },
+    {
+      "text": "Whether Instagram, WhatsApp and Facebook are working normally again.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Whether it is connected to the Microsoft Azure outage of Dec 13.",
+      "question_id": "q003"
+    }
+  ],
+  "figures": [
+    {
+      "value": "32,900+",
+      "label": "Instagram problem reports in the US",
+      "detail": "On Downdetector by 11:36 p.m. Eastern, Dec 13, per Reuters",
+      "claim_id": "c001"
+    },
+    {
+      "value": "5:24 a.m. UTC",
+      "label": "WhatsApp Business disruption began",
+      "detail": "Dec 14, 2026, per Meta's status page",
+      "claim_id": "c003"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was it a cyberattack? What Meta has said",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What went wrong for users?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it back? What Meta's status page shows",
+      "group": "status",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What are people guessing?",
+      "group": "theories",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Meta outage"
+    }
+  ]
+}
