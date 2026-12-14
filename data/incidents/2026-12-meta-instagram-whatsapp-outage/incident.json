@@ -32,8 +32,8 @@
   "incident_type": "outage",
   "answer_group": "unclear",
   "service": {
-    "state": "down",
-    "claim_id": "c004"
+    "state": "back",
+    "claim_id": "c007"
   },
   "status": "monitoring",
   "incident_date": "2026-12-13",
@@ -43,7 +43,7 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "Apps used daily by very many people: more than 32,900 US users reported Instagram problems on Downdetector by 11:36 p.m. Eastern on Dec 13, 2026, Reuters reports, and users in India reported problems too. The true number affected is not known.",
-  "who_is_affected": "People using Instagram, WhatsApp, Facebook and Messenger, in the US and elsewhere, who had trouble loading feeds or sending messages, photos and videos; text messages went through for some. Businesses using WhatsApp Business tools and Facebook Ads Manager also saw disruptions.",
+  "who_is_affected": "People using Instagram, WhatsApp, Facebook and Messenger, in the US and elsewhere, who had trouble loading feeds or sending messages, photos and videos. Businesses using WhatsApp Business tools and Facebook Ads Manager also saw disruptions, which Meta says were resolved by 7:31 a.m. UTC on Dec 14.",
   "known": [
     {
       "text": "Meta's status page reported high disruptions to the WhatsApp Business Platform from 5:24 a.m. UTC on Dec 14, 2026 (12:24 a.m. Eastern), with its engineers investigating.",
@@ -52,15 +52,19 @@
     {
       "text": "At 6:08 a.m. UTC on Dec 14 (1:08 a.m. Eastern), the status page still showed high disruptions to WhatsApp Business Platform, Facebook Ads Manager and the Marketing API.",
       "claim_id": "c004"
+    },
+    {
+      "text": "Meta's status page says the WhatsApp Business disruption was fixed at 7:07 a.m. UTC on Dec 14, 2026, and listed Facebook Ads Manager and the Marketing API as resolved by 7:31 a.m. UTC.",
+      "claim_id": "c007"
     }
   ],
   "not_known": [
     {
-      "text": "What caused the outage. Meta had not said by 1:30 a.m. Eastern on Dec 14, 2026.",
+      "text": "What caused the outage. Meta had not said by 3:10 a.m. Eastern on Dec 14, 2026.",
       "question_id": "q001"
     },
     {
-      "text": "Whether Instagram, WhatsApp and Facebook are working normally again.",
+      "text": "Whether Instagram, WhatsApp and Facebook themselves are working normally again; Meta's status page covers only its business tools.",
       "question_id": "q002"
     },
     {
