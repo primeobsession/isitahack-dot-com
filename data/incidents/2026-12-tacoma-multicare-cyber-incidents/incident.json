@@ -1,0 +1,133 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-tacoma-multicare-cyber-incidents",
+  "title": "City of Tacoma and MultiCare cybersecurity incidents, Dec 2026",
+  "also_called": [
+    "the Tacoma cyberattack",
+    "the MultiCare MyChart outage"
+  ],
+  "subject": {
+    "name": "City of Tacoma",
+    "kind": "government",
+    "about": "Tacoma is a port city on Puget Sound and the county seat of Pierce County, Washington, with 219,346 people at the 2020 census. The City of Tacoma is its local government.",
+    "about_url": "https://en.wikipedia.org/wiki/Tacoma,_Washington"
+  },
+  "lead_image": "tacoma-home",
+  "images": [
+    {
+      "id": "tacoma-home",
+      "title": "The City of Tacoma's website on Dec 14, 2026",
+      "file": "images/tacoma-home.jpg",
+      "alt": "The top of tacoma.gov: a blue bar with Contact Us, Employment and Search, the City of Tacoma name and mountain emblem, menus for Services, Government, City Projects, News, Events and Help, and an aerial photograph of downtown Tacoma behind a search box.",
+      "caption": "Screenshot of the City of Tacoma's home page, Dec 14, 2026. The city's notice about the incident was posted on social media, not on its website.",
+      "credit": "City of Tacoma, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s004",
+      "sha256": "f13633a8b9d200a38ff9033b8312c4ea5966323a5fdfecd4a0e8b74152f13a95",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "service": {
+    "state": "partly-back",
+    "claim_id": "c009"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-10",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the City of Tacoma, MultiCare Health System, Microsoft, CISA, The Seattle Times, KOMO News, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "Two organisations in the Tacoma area: the city government of about 219,000 people, and MultiCare's patient portal and virtual visits. MultiCare says patient care was not interrupted. Whether any data was taken is not known.",
+  "who_is_affected": "People using City of Tacoma websites and online services, and city staff whose document-sharing and mapping tools were down. MultiCare patients who could not use MyChart, virtual visits or online bill pay; MultiCare says those were back by Dec 11.",
+  "known": [
+    {
+      "text": "The City of Tacoma says it is investigating an apparent cybersecurity incident that affected several city systems and its website from Dec 10, 2026, and that it isolated the systems involved.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "tacoma.gov loaded normally on Dec 14, 2026.",
+      "claim_id": "c009"
+    },
+    {
+      "text": "Microsoft and CISA said on Dec 9, 2026 that a .NET Framework flaw used by web servers was being exploited.",
+      "claim_id": "c010"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether an attacker got into the city's or MultiCare's systems, how, and who.",
+      "question_id": "q001"
+    },
+    {
+      "text": "Whether the incidents are linked to the Microsoft flaw, or to each other.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Whether the city's document-sharing tools and mapping apps are back.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Whether any data was taken. Both say they have no evidence of that.",
+      "question_id": "q004"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 10, 2026",
+      "label": "City announces incident",
+      "detail": "Systems isolated; cause under investigation",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Dec 11, 2026",
+      "label": "MyChart back",
+      "detail": "MultiCare says, with virtual visits and bill pay",
+      "claim_id": "c006"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Were Tacoma and MultiCare hacked? What they say",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What went down, and is it back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was data taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it linked to the Microsoft flaw?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is Tacoma?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Tacoma and MultiCare incidents"
+    }
+  ]
+}
