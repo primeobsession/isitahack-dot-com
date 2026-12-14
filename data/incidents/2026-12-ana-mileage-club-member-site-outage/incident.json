@@ -31,8 +31,8 @@
   "incident_type": "outage",
   "answer_group": "unclear",
   "service": {
-    "state": "down",
-    "claim_id": "c001"
+    "state": "partly-back",
+    "claim_id": "c021"
   },
   "status": "monitoring",
   "incident_date": "2026-12-12",
@@ -41,20 +41,20 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "ANA Mileage Club members across Japan and abroad cannot use their member pages, or book award tickets and upgrades, since the morning of Dec 12, 2026, and ANA Cargo has stopped domestic cargo bookings. The programme has about 47 million members; ANA has not said how many are affected.",
-  "who_is_affected": "ANA Mileage Club members: award tickets, upgrades and member fares cannot be booked, changed or refunded, and ANA Pay cannot be logged into or topped up; ordinary bookings work if you log out. Air cargo is stopped, and Japan Post says some mail and parcels are up to several days late.",
+  "size_basis": "ANA Mileage Club members across Japan and abroad could not use their member pages or book award tickets and upgrades from Dec 12 to the evening of Dec 14, 2026, and ANA Cargo stopped domestic cargo bookings. The programme has about 47 million members; ANA has not said how many are affected.",
+  "who_is_affected": "ANA Mileage Club members, whose member pages and award bookings were off from Dec 12 to Dec 14, 2026; some related services are still limited. Air cargo was still stopped on Dec 15, Japan time, and Japan Post said some mail and parcels were up to several days late.",
   "known": [
     {
       "text": "ANA says its investigation found attempts at unauthorized access in some systems, and it suspended Mileage Club member services, including the member pages on its website and app, as a precaution.",
       "claim_id": "c001"
     },
     {
-      "text": "Award tickets, upgrades and some discount fares cannot be booked, changed or refunded, even by phone.",
-      "claim_id": "c002"
-    },
-    {
       "text": "ANA Cargo has stopped domestic cargo bookings and acceptance at all airports, citing the same attempts at unauthorized access.",
       "claim_id": "c015"
+    },
+    {
+      "text": "ANA says member services, including the member pages, resumed from about 9 p.m. Japan time on Dec 14, 2026, with some related services still limited.",
+      "claim_id": "c021"
     }
   ],
   "not_known": [
@@ -67,14 +67,14 @@
       "question_id": "q004"
     },
     {
-      "text": "When the member pages will be back, and how many of the Mileage Club's about 47 million members are affected."
+      "text": "How many of the Mileage Club's about 47 million members are affected, and when ANA Cargo will take domestic cargo again."
     }
   ],
   "figures": [
     {
       "value": "Dec 12",
       "label": "Member pages down from the morning",
-      "detail": "Japan time; still down on Dec 14 with no restoration date",
+      "detail": "Japan time; back from about 9 p.m. on Dec 14, ANA says",
       "claim_id": "c008"
     }
   ],
