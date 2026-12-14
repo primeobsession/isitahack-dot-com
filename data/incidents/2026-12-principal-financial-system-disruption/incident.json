@@ -36,13 +36,13 @@
   },
   "status": "monitoring",
   "incident_date": "2026-12-04",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Principal Financial Group, KCCI, Business Record, BleepingComputer, CBS News, CNBC, any news outlet, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Principal Financial Group, KCCI, Business Record, BleepingComputer, CBS News, CNBC, CNN, WTOP, Ovintiv, the US Department of Labor, any news outlet, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "A major US financial company's website, online customer portals and call centres, which retirement savers, policyholders and employers use to reach their accounts. Principal has not said how many customers are affected.",
-  "who_is_affected": "Principal customers with retirement accounts, insurance or investments, and employers that run plans with Principal. Principal says some services are still limited, retirement transactions are not processing and check payments are delayed; it has no date for full restoration.",
+  "who_is_affected": "Principal customers with retirement accounts, insurance or investments, and employers that run plans with Principal. Principal says customers can log in and view their accounts again as of Dec 14, 2026, but some services are still limited and it has no date for full restoration.",
   "known": [
     {
       "text": "Principal says it identified suspicious activity on its systems late on Dec 2, 2026, and took all systems offline to protect customers.",
@@ -71,7 +71,7 @@
       "question_id": "q003"
     },
     {
-      "text": "When the website, portals and call centres will be fully working again.",
+      "text": "When all of Principal's services will be fully working again. Customers could log in again by Dec 14, 2026.",
       "question_id": "q004"
     },
     {
