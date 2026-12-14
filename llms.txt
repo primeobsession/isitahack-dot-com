@@ -499,6 +499,8 @@
 - [Microsoft Azure Storage outage across multiple regions, Dec 13, 2026 (HTML)](https://isitahack.com/incidents/2026-12-azure-storage-outage.html): the same report as a web page.
 - [SBI website defacement claim and denial, Dec 2026](https://isitahack.com/incidents/2026-12-sbi-website-defacement-claim.md): the report as Markdown (still monitored). Built from its data folder.
 - [SBI website defacement claim and denial, Dec 2026 (HTML)](https://isitahack.com/incidents/2026-12-sbi-website-defacement-claim.html): the same report as a web page.
+- [Cyberattack on South Tyrol's provincial administration IT, Dec 2026](https://isitahack.com/incidents/2026-12-south-tyrol-provincial-administration-cyberattack.md): the report as Markdown (still monitored). Built from its data folder.
+- [Cyberattack on South Tyrol's provincial administration IT, Dec 2026 (HTML)](https://isitahack.com/incidents/2026-12-south-tyrol-provincial-administration-cyberattack.html): the same report as a web page.
 
 ## Data (typed incident format: UTF-8, RFC 4180 CSV with a header row; see Format below)
 - [data/incidents/2026-11-microsoft-365-outage/](https://isitahack.com/data/incidents/2026-11-microsoft-365-outage/): the folder the Microsoft 365 report is built from: incident.json, claims.csv, sources.csv, timeline.csv, questions.csv, update_log.csv and notes/.
@@ -1023,6 +1025,7 @@
 - [data/incidents/2026-12-bedag-bern-canton-cyberattack/](https://isitahack.com/data/incidents/2026-12-bedag-bern-canton-cyberattack/): the folder the Bedag cyberattack on canton of Bern administration systems, Dec 2026 report is built from.
 - [data/incidents/2026-12-azure-storage-outage/](https://isitahack.com/data/incidents/2026-12-azure-storage-outage/): the folder the Microsoft Azure Storage outage across multiple regions, Dec 13, 2026 report is built from.
 - [data/incidents/2026-12-sbi-website-defacement-claim/](https://isitahack.com/data/incidents/2026-12-sbi-website-defacement-claim/): the folder the SBI website defacement claim and denial, Dec 2026 report is built from.
+- [data/incidents/2026-12-south-tyrol-provincial-administration-cyberattack/](https://isitahack.com/data/incidents/2026-12-south-tyrol-provincial-administration-cyberattack/): the folder the Cyberattack on South Tyrol's provincial administration IT, Dec 2026 report is built from.
 
 ## For search engines
 - [sitemap.xml](https://isitahack.com/sitemap.xml): every page, with each incident's last update.
