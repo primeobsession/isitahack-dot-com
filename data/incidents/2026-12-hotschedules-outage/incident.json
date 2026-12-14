@@ -31,8 +31,8 @@
   "incident_type": "outage",
   "answer_group": "unclear",
   "service": {
-    "state": "down",
-    "claim_id": "c001"
+    "state": "partly-back",
+    "claim_id": "c011"
   },
   "status": "monitoring",
   "incident_date": "2026-12-12",
@@ -41,12 +41,16 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Regional",
-  "size_basis": "The US-hosted HotSchedules service, used by employers to schedule their staff, has been down since Dec 12, 2026. Fourth has not said how many employers or workers use it or were affected.",
-  "who_is_affected": "Staff and managers at US employers that use HotSchedules to schedule shifts. Since Dec 12, 2026 they have been unable to use the HotSchedules website or app. At 9:39 PM ET on Dec 13 Fourth said it expected to restore it \"this evening\", possibly later because of an Azure slowdown.",
+  "size_basis": "The US-hosted HotSchedules service, used by employers to schedule their staff, was down from Dec 12, 2026 until Fourth began restoring it on Dec 14. Fourth has not said how many employers or workers use it or were affected.",
+  "who_is_affected": "Staff and managers at US employers that use HotSchedules. From Dec 12, 2026 they could not use its website or app. On Dec 14 Fourth said the service is being resumed; anyone who logs in directly, not through their employer's single sign-on, must reset their password.",
   "known": [
     {
-      "text": "Fourth's status page has said since 08:24 UTC on Dec 12, 2026 that the HotSchedules service is interrupted; it was still open at 02:39 UTC on Dec 14.",
+      "text": "Fourth's status page said from 08:24 UTC on Dec 12, 2026 that the HotSchedules service was interrupted, and kept it open until Dec 14.",
       "claim_id": "c001"
+    },
+    {
+      "text": "At 07:31 UTC on Dec 14, 2026 (2:31 AM ET) Fourth said HotSchedules services are being resumed and that users who log in directly must reset their passwords.",
+      "claim_id": "c011"
     },
     {
       "text": "Fourth took some of its services offline on Dec 9, 2026 to patch a Microsoft vulnerability, and warned on Dec 11 of intermittent outages while it applied emergency patches.",
@@ -55,15 +59,15 @@
     {
       "text": "The UK's National Cyber Security Centre said on Dec 9, 2026 that the Microsoft .NET Framework vulnerability was being actively exploited.",
       "claim_id": "c006"
-    },
-    {
-      "text": "At 9:39 PM ET on Dec 13, 2026 (02:39 UTC Dec 14) Fourth said it expects to restore HotSchedules \"this evening\", but that an ongoing Microsoft Azure degradation may delay it.",
-      "claim_id": "c010"
     }
   ],
   "not_known": [
     {
       "text": "What caused the HotSchedules outage, and whether anyone got into Fourth's systems.",
+      "question_id": "q001"
+    },
+    {
+      "text": "Why Fourth is requiring users who log in directly to reset their passwords.",
       "question_id": "q001"
     },
     {
@@ -75,7 +79,7 @@
       "question_id": "q004"
     },
     {
-      "text": "Whether HotSchedules came back as Fourth expected, and how many employers and workers are affected."
+      "text": "Whether HotSchedules is fully working again for everyone, and how many employers and workers were affected."
     }
   ],
   "figures": [
