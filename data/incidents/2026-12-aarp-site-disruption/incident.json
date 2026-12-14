@@ -31,7 +31,7 @@
   "incident_type": "outage",
   "answer_group": "unclear",
   "service": {
-    "state": "down",
+    "state": "partly-back",
     "claim_id": "c001"
   },
   "status": "monitoring",
@@ -41,19 +41,19 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "AARP serves Americans aged 50 and over across the US, and members nationwide have been unable to reach their online accounts, AARP Rewards or the AARP Now app since late November 2026. AARP has not said how many members are affected.",
-  "who_is_affected": "AARP members across the US who use aarp.org, AARP Rewards or the AARP Now app. Accounts may be unreachable, but memberships stay active and Rewards points are kept, AARP says. Joining and renewing still work. AARP will never ask for a password or a payment to restore an account.",
+  "size_basis": "AARP serves Americans aged 50 and over across the US, and members nationwide were unable to reach their online accounts, AARP Rewards or the AARP Now app from late November 2026. AARP says most features, including accounts, were back by Dec 14; it has not said how many members were affected.",
+  "who_is_affected": "Members across the US who use aarp.org or AARP Rewards. AARP says most features, including accounts, are back and members can sign in as usual; Rewards is still offline, but points are kept and memberships stay active. AARP has said it never asks for a password or payment to restore an account.",
   "known": [
     {
-      "text": "AARP says account access, AARP Rewards, the AARP Now app and its chatbot are unavailable, as of its Dec 11, 2026 update.",
+      "text": "AARP says most aarp.org features, including members' accounts, are available again, while AARP Rewards is still offline, as of its Dec 14, 2026 update.",
       "claim_id": "c001"
     },
     {
-      "text": "AARP says it took some systems offline while it strengthens its safeguards, saying it is 'adapting to rapid changes in AI'.",
+      "text": "AARP says it took some features offline to prevent unauthorized access while it adds security measures, saying it is 'adapting to rapid changes in AI'.",
       "claim_id": "c002"
     },
     {
-      "text": "AARP has given no date for restoring the features that are offline.",
+      "text": "AARP has given no date for bringing back the features still offline, including AARP Rewards.",
       "claim_id": "c007"
     }
   ],
@@ -71,7 +71,7 @@
       "question_id": "q003"
     },
     {
-      "text": "How many members are affected, and when the offline features will be back."
+      "text": "How many members were affected, and when AARP Rewards and the other features still offline will be back."
     }
   ],
   "figures": [
@@ -83,8 +83,8 @@
     },
     {
       "value": "No date",
-      "label": "For full service to return",
-      "detail": "AARP's page, updated Dec 11, 2026",
+      "label": "For the rest of the site to return",
+      "detail": "For AARP Rewards and the rest; AARP's page, updated Dec 14, 2026",
       "claim_id": "c007"
     }
   ],
