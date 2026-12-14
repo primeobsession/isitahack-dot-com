@@ -1,0 +1,6 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-12-09,,,stated,"Microsoft says it has evidence of attacks on a .NET Framework flaw (CVE-2026-142748); CISA adds it to its list of exploited flaws",c010,Context; neither names Tacoma or MultiCare.
+t002,2026-12-10,,Thursday morning,approximate,"The City of Tacoma notices effects on several internet-facing systems",c003,
+t003,2026-12-10,,Just before 1 p.m. Pacific,stated,"The city announces an apparent cybersecurity incident affecting several city systems and tacoma.gov",c001,Posted on social media; time from KOMO.
+t004,2026-12-11,,Friday morning,approximate,"MultiCare says MyChart, virtual visits and online bill pay are restored",c006,
+t005,2026-12-13T21:32:00-05:00,,,stated,"tacoma.gov's home page loads normally, with no notice about the incident",c009,
