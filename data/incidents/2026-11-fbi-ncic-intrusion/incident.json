@@ -4,7 +4,9 @@
   "title": "FBI crime database (NCIC) intrusion, reported Nov 20, 2026",
   "subject": {
     "name": "FBI NCIC",
-    "kind": "government"
+    "kind": "government",
+    "about": "The National Crime Information Center (NCIC) is a national database of criminal justice information run by the FBI's Criminal Justice Information Services Division. Police and other justice agencies across the US use it to find fugitives and missing people, trace stolen property and run background checks.",
+    "about_url": "https://www.fbi.gov/file-repository/pias/pia-ncic-020723.pdf"
   },
   "incident_type": "attack",
   "answer_group": "hack-reported",
