@@ -30,20 +30,20 @@
     }
   ],
   "incident_type": "outage",
-  "answer_group": "unclear",
+  "answer_group": "no-sign-of-hack",
   "service": {
     "state": "back",
     "claim_id": "c007"
   },
   "status": "monitoring",
   "incident_date": "2026-12-13",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Meta, Reuters, The Express Tribune, Ynet News, The Tribune, Downdetector, Microsoft, Hacker News, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Meta, Reuters, The Express Tribune, Ynet News, The Tribune, Downdetector, CBS News, Microsoft, Hacker News, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "Apps used daily by very many people: more than 32,900 US users reported Instagram problems on Downdetector by 11:36 p.m. Eastern on Dec 13, 2026, Reuters reports, and users in India reported problems too. The true number affected is not known.",
-  "who_is_affected": "People using Instagram, WhatsApp, Facebook and Messenger, in the US and elsewhere, who had trouble loading feeds or sending messages, photos and videos. Businesses using WhatsApp Business tools and Facebook Ads Manager also saw disruptions, which Meta says were resolved by 7:31 a.m. UTC on Dec 14.",
+  "who_is_affected": "People using Instagram, WhatsApp, Facebook and Messenger, in the US and elsewhere, who had trouble loading feeds or sending messages, photos and videos late on Dec 13 and early on Dec 14, 2026, and businesses using Meta's WhatsApp Business and ads tools. Meta says the problems have been resolved.",
   "known": [
     {
       "text": "Meta's status page reported high disruptions to the WhatsApp Business Platform from 5:24 a.m. UTC on Dec 14, 2026 (12:24 a.m. Eastern), with its engineers investigating.",
@@ -60,15 +60,11 @@
   ],
   "not_known": [
     {
-      "text": "What caused the outage. Meta had not said by 3:10 a.m. Eastern on Dec 14, 2026.",
+      "text": "What went wrong in the internal system Meta blames, and whether anyone outside Meta backs its account that it was not an attack.",
       "question_id": "q001"
     },
     {
-      "text": "Whether Instagram, WhatsApp and Facebook themselves are working normally again; Meta's status page covers only its business tools.",
-      "question_id": "q002"
-    },
-    {
-      "text": "Whether it is connected to the Microsoft Azure outage of Dec 13.",
+      "text": "Whether it is connected to the Microsoft Azure outage of Dec 13; neither company has said.",
       "question_id": "q003"
     }
   ],
