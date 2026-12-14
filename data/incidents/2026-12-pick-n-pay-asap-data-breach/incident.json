@@ -1,0 +1,137 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-pick-n-pay-asap-data-breach",
+  "title": "Pick n Pay asap! data breach and online shopping shutdown, South Africa, Dec 2026",
+  "also_called": [
+    "the Pick n Pay asap! outage",
+    "the pnp.co.za outage"
+  ],
+  "subject": {
+    "name": "Pick n Pay asap!",
+    "kind": "online-service",
+    "about": "Pick n Pay is a South African supermarket group founded in 1967, with more than 2,000 stores in South Africa and five neighbouring countries. Pick n Pay asap! is its online shopping and grocery delivery service.",
+    "about_url": "https://picknpayinvestor.co.za/"
+  },
+  "lead_image": "pnp-asap-vehicle",
+  "images": [
+    {
+      "id": "pnp-asap-vehicle",
+      "title": "A Pick n Pay asap! delivery car in Cape Town",
+      "file": "images/pnp-asap-vehicle.jpg",
+      "alt": "A small silver hatchback with a Pick n Pay asap! roof sign, parked on a brick-paved car park in front of a shopping centre with trees, in Cape Town.",
+      "caption": "A Pick n Pay asap! delivery car in Cape Town, April 2025.",
+      "credit": "Husskeyy, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pick_n_Pay_asap_Delivery_Vehicle.jpg",
+      "sha256": "008e20a0c806277ecfcb34379180933eacc5e55eb0c5d5da6a6154c38005cb86",
+      "width": 1920,
+      "height": 1298
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c004"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-11",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Pick n Pay, Mr D, South Africa's Information Regulator, TechCentral, Business Day, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Pick n Pay's national online shop and its asap! delivery app, one of South Africa's most used grocery apps, have been offline since Dec 12, 2026. Its initial investigation found 34 customers' personal information was accessed. Stores and Mr D deliveries are not affected.",
+  "who_is_affected": "Anyone who shops online with Pick n Pay: the asap! app and pnp.co.za are offline, with no date for their return. Pick n Pay's stores and its deliveries through Mr D still work. The 34 customers whose information was accessed are to be contacted directly by Pick n Pay.",
+  "known": [
+    {
+      "text": "Pick n Pay says it found various attempts to access the systems behind asap! on Dec 11, 2026, and blocked them.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Pick n Pay says its initial investigation found 34 customers' personal information was accessed, which may include ID numbers, contact details and delivery addresses.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "The asap! app and pnp.co.za have been offline since Dec 12, 2026; Pick n Pay gives no date for their return.",
+      "claim_id": "c004"
+    },
+    {
+      "text": "Pick n Pay is contacting the affected customers and notifying South Africa's Information Regulator.",
+      "claim_id": "c006"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How the 34 customers' information was accessed, and who was behind it.",
+      "question_id": "q001"
+    },
+    {
+      "text": "Whether the investigation will find more customers affected.",
+      "question_id": "q002"
+    },
+    {
+      "text": "When asap! and pnp.co.za will be back.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Whether it is linked to the breach of older delivery-app data Pick n Pay disclosed in May 2026.",
+      "question_id": "q005"
+    }
+  ],
+  "figures": [
+    {
+      "value": "34",
+      "label": "Customers' data accessed",
+      "detail": "Pick n Pay's initial investigation",
+      "claim_id": "c002"
+    },
+    {
+      "value": "Dec 12, 2026",
+      "label": "Online shop offline",
+      "detail": "asap! app and pnp.co.za; no return date",
+      "claim_id": "c004"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was asap! hacked? What Pick n Pay says",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was accessed?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is down, and what still works?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is Pick n Pay doing about it?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it linked to the May 2026 breach?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Pick n Pay asap! breach"
+    }
+  ]
+}
