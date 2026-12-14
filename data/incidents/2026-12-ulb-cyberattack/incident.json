@@ -31,8 +31,8 @@
   "incident_type": "attack",
   "answer_group": "hack-stated",
   "service": {
-    "state": "down",
-    "claim_id": "c010"
+    "state": "partly-back",
+    "claim_id": "c013"
   },
   "status": "monitoring",
   "incident_date": "2026-12-07",
@@ -42,7 +42,7 @@
   "verdict_approved_at": null,
   "size": "Local",
   "size_basis": "One university in Brussels and the students and staff who use its IT systems. ULB has not said whether any data was affected.",
-  "who_is_affected": "ULB students and staff. ULB's Dec 8 update says its network is not yet restored and services will return step by step; email and Teams work only from outside its network. On Dec 7 it said there was no internet on campus. Elections are on hold.",
+  "who_is_affected": "ULB students and staff. On Dec 14, 2026 ULB said its online learning platform was working again after users reset their passwords, and that other services would return step by step; its status page still listed 24 of 45 services as unavailable. Elections are on hold.",
   "known": [
     {
       "text": "ULB told staff and students shortly before 10 a.m. on Dec 7, 2026 that a cyberattack was under way.",
@@ -61,8 +61,8 @@
       "claim_id": "c010"
     },
     {
-      "text": "On Dec 10 ULB said it is aiming to restore secure access to its online learning platform on Monday Dec 14.",
-      "claim_id": "c011"
+      "text": "ULB said on Dec 14 that 14,500 users had logged in to its online learning platform after resetting their passwords, and that its other services would return step by step.",
+      "claim_id": "c013"
     }
   ],
   "not_known": [
@@ -83,7 +83,7 @@
       "question_id": "q006"
     },
     {
-      "text": "When the university's systems will be back: ULB aims to restore its learning platform on Dec 14 and has given no date for the rest.",
+      "text": "When the rest of the university's systems will be back: ULB says they will return step by step and has given no date.",
       "question_id": "q005"
     }
   ],
@@ -93,6 +93,12 @@
       "label": "Staff and students told",
       "detail": "Monday Dec 7, 2026, Brussels time",
       "claim_id": "c001"
+    },
+    {
+      "value": "14,500",
+      "label": "Users back on the learning platform",
+      "detail": "By 4 p.m. on Dec 14, 2026, ULB says",
+      "claim_id": "c013"
     }
   ],
   "sections": [
