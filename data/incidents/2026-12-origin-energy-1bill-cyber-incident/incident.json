@@ -13,7 +13,7 @@
     "about": "Origin Energy is an Australian company listed on the Australian Securities Exchange, with headquarters in Sydney. It generates electricity and sells electricity and natural gas to homes and businesses.",
     "about_url": "https://en.wikipedia.org/wiki/Origin_Energy"
   },
-  "no_photo": "Wikimedia Commons answered HTTP 429 to every search, twice a minute apart, on Dec 14, 2026. Origin's site served its 404 page even for its home page and 1Bill's site did not load, so neither could be screenshotted.",
+  "lead_image": "quarantine-power-station",
   "incident_type": "breach",
   "answer_group": "hack-stated",
   "service": {
@@ -124,6 +124,21 @@
     {
       "type": "timeline",
       "title": "Timeline of the 1Bill cyber security incident"
+    }
+  ],
+  "images": [
+    {
+      "id": "quarantine-power-station",
+      "title": "Origin Energy's Quarantine Power Station, Adelaide",
+      "file": "images/quarantine-power-station.jpg",
+      "alt": "A low power station with four dark round exhaust stacks, white equipment housings and pylons behind a fence and a rusty sea wall, seen across blue water under a clear sky, with hills behind.",
+      "caption": "Origin Energy's Quarantine Power Station on Torrens Island, Adelaide, in January 2007. The power station is not involved in this incident, which affected 1Bill's customer systems.",
+      "credit": "Peripitus, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Quarantine_Power_Station_Torrens_island_Adelaide.jpg",
+      "sha256": "5b9113f58e309cb29bdbb36cb9c199a2f295b4ee9644b08f002a7e2a8069bc73",
+      "width": 1920,
+      "height": 1440
     }
   ]
 }
