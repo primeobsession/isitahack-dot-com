@@ -38,7 +38,7 @@
   "verdict_approved_at": null,
   "size": "Regional",
   "size_basis": "A state government and the state's legal aid body. The government says its services were not disrupted; Legal Aid's portal for lawyers is offline. Whose data, if any, is involved is not known.",
-  "who_is_affected": "Lawyers who lodge legal aid grant applications through eLodge, which Tasmania Legal Aid suspended on Dec 14, 2026; it says it will set up other arrangements. The government says the public need do nothing. The minister warned that scammers may use the incidents to contact people.",
+  "who_is_affected": "Lawyers who lodge legal aid grant applications through eLodge, which Tasmania Legal Aid closed by Dec 13, 2026 for an estimated three days; it is setting up other arrangements. The government says the public need do nothing. The minister warned that scammers may use the incidents to contact people.",
   "known": [
     {
       "text": "The Tasmanian Government says a cyber security incident overnight on Dec 11, 2026 affected an internal IT system, which it isolated.",
@@ -55,11 +55,11 @@
       "question_id": "q005"
     },
     {
-      "text": "Whether the government and Legal Aid incidents are linked to each other or to other attacks in Australia.",
+      "text": "Whether the incidents are linked to other attacks in Australia; the minister says the two Tasmanian incidents are separate.",
       "question_id": "q006"
     },
     {
-      "text": "When Tasmania Legal Aid's eLodge portal will be back."
+      "text": "When Tasmania Legal Aid's eLodge portal will be back; Legal Aid estimated three days from Dec 13, 2026."
     }
   ],
   "figures": [
@@ -70,9 +70,9 @@
       "claim_id": "c001"
     },
     {
-      "value": "Dec 14, 2026",
-      "label": "eLodge suspended",
-      "detail": "Tasmania Legal Aid, as reported by the ABC",
+      "value": "Dec 13, 2026",
+      "label": "eLodge closed",
+      "detail": "Tasmania Legal Aid estimated three days offline",
       "claim_id": "c007"
     }
   ],
