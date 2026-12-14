@@ -507,6 +507,8 @@
 - [hey! (Orange Belgium) customer data breach, Dec 2026 (HTML)](https://isitahack.com/incidents/2026-12-hey-orange-belgium-customer-data-breach.html): the same report as a web page.
 - [Cyberattack on South Tyrol's provincial administration IT, Dec 2026](https://isitahack.com/incidents/2026-12-south-tyrol-provincial-administration-cyberattack.md): the report as Markdown (still monitored). Built from its data folder.
 - [Cyberattack on South Tyrol's provincial administration IT, Dec 2026 (HTML)](https://isitahack.com/incidents/2026-12-south-tyrol-provincial-administration-cyberattack.html): the same report as a web page.
+- [Pulmuone online mall customer data breach, South Korea, Dec 2026](https://isitahack.com/incidents/2026-12-pulmuone-online-mall-customer-data-breach.md): the report as Markdown (still monitored). Built from its data folder.
+- [Pulmuone online mall customer data breach, South Korea, Dec 2026 (HTML)](https://isitahack.com/incidents/2026-12-pulmuone-online-mall-customer-data-breach.html): the same report as a web page.
 
 ## Data (typed incident format: UTF-8, RFC 4180 CSV with a header row; see Format below)
 - [data/incidents/2026-11-microsoft-365-outage/](https://isitahack.com/data/incidents/2026-11-microsoft-365-outage/): the folder the Microsoft 365 report is built from: incident.json, claims.csv, sources.csv, timeline.csv, questions.csv, update_log.csv and notes/.
@@ -1035,6 +1037,7 @@
 - [data/incidents/2026-12-tacoma-multicare-cyber-incidents/](https://isitahack.com/data/incidents/2026-12-tacoma-multicare-cyber-incidents/): the folder the City of Tacoma and MultiCare cybersecurity incidents, Dec 2026 report is built from.
 - [data/incidents/2026-12-hey-orange-belgium-customer-data-breach/](https://isitahack.com/data/incidents/2026-12-hey-orange-belgium-customer-data-breach/): the folder the hey! (Orange Belgium) customer data breach, Dec 2026 report is built from.
 - [data/incidents/2026-12-south-tyrol-provincial-administration-cyberattack/](https://isitahack.com/data/incidents/2026-12-south-tyrol-provincial-administration-cyberattack/): the folder the Cyberattack on South Tyrol's provincial administration IT, Dec 2026 report is built from.
+- [data/incidents/2026-12-pulmuone-online-mall-customer-data-breach/](https://isitahack.com/data/incidents/2026-12-pulmuone-online-mall-customer-data-breach/): the folder the Pulmuone online mall customer data breach, South Korea, Dec 2026 report is built from.
 
 ## For search engines
 - [sitemap.xml](https://isitahack.com/sitemap.xml): every page, with each incident's last update.

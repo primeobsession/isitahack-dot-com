@@ -1,0 +1,142 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-pulmuone-online-mall-customer-data-breach",
+  "title": "Pulmuone online mall customer data breach, South Korea, Dec 2026",
+  "also_called": [
+    "the Pulmuone hack",
+    "the Shop Pulmuone data leak",
+    "the 풀무원 data leak"
+  ],
+  "subject": {
+    "name": "Pulmuone",
+    "kind": "other",
+    "about": "Pulmuone is a South Korean food company whose main business is fresh foods and drinks, such as tofu; it also makes health foods and bottled water and runs food services. Shop Pulmuone is its official online mall.",
+    "about_url": "https://www.pulmuone.co.kr/pulmuone/company/viewBusiness.do"
+  },
+  "lead_image": "pm-notice",
+  "images": [
+    {
+      "id": "pm-notice",
+      "title": "Pulmuone's notice of Dec 12, 2026",
+      "file": "images/pm-notice.jpg",
+      "alt": "The top of a notice on Pulmuone's online mall, in Korean: the title 'Notice of personal data leak and apology', registered 2026-12-12, and the opening of the apology signed by Pulmuone's chief executive.",
+      "caption": "Screenshot of Pulmuone's notice, Dec 12, 2026.",
+      "credit": "Pulmuone, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "ce2d3a28ff3abfb8d9718307c0ad63a95d21a5dea89ec1d5c9ef63ef97345b44",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-09",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Pulmuone, Seoul Shinmun, Etoday, Aju Business Daily, Food Today, Daily Secu, Lotte On, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "One company's online mall and about 570,000 of its customers in South Korea, most of them dormant members, according to Pulmuone. How the attacker got in is not known.",
+  "who_is_affected": "People with a Shop Pulmuone account, including accounts unused for a long time, and people who received gifts through it. Pulmuone asks them to change their password, and the same password elsewhere, to change any door code they gave for gift deliveries, and to beware of scam calls and texts.",
+  "known": [
+    {
+      "text": "Pulmuone says an outside attacker got into the systems of its online mall and viewed customer data; it found this at about 8:32 p.m. on Dec 9, 2026, Korean time.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Pulmuone says about 570,000 people are affected, about 393,000 of them dormant members.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "The items that may have leaked include user IDs, encrypted passwords, names, phone numbers, addresses and shared-entrance door codes.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "Pulmuone has reported the leak to the Personal Information Protection Commission and KISA.",
+      "claim_id": "c005"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How the attacker got in, and who was behind it.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Exactly how many door codes leaked; one outlet reports about 5,800.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Whether it is connected to the Lotte On leak and the other Korean retail leaks of December 2026.",
+      "question_id": "q005"
+    }
+  ],
+  "figures": [
+    {
+      "value": "About 570,000",
+      "label": "People affected",
+      "detail": "About 393,000 of them dormant members",
+      "claim_id": "c002"
+    },
+    {
+      "value": "Dec 9, 2026",
+      "label": "Leak confirmed",
+      "detail": "About 8:32 p.m. Korean time; made public Dec 12",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Pulmuone hacked? What the company says",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How many people are affected?",
+      "group": "scale",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data leaked?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has Pulmuone done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What should customers do?",
+      "group": "advice",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it part of a wider wave of Korean retail leaks?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is Pulmuone?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Pulmuone data breach"
+    }
+  ]
+}
