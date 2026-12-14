@@ -37,8 +37,8 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "AXA Hong Kong and Macau is a major insurer with 1.74 million customers, by its own count. It has not said how many customers and financial consultants were affected.",
-  "who_is_affected": "Some AXA customers in Hong Kong and Macau, and some of its financial consultants, AXA says; it is contacting them directly. Everyone should be wary of unexpected calls, texts and emails and never share passwords or one-time codes.",
+  "size_basis": "AXA Hong Kong and Macau is a major insurer with 1.74 million customers, by its own count. It has not said how many were affected; Hong Kong's privacy commissioner says about 80 customers, a preliminary figure.",
+  "who_is_affected": "Some AXA customers in Hong Kong and Macau (about 80, the privacy commissioner says), and some of its financial consultants; it is contacting them directly. Everyone should be wary of unexpected calls, texts and emails and never share passwords or one-time codes.",
   "known": [
     {
       "text": "AXA Hong Kong and Macau says that on Dec 8, 2026 it found unauthorised access to personal information of some customers and financial consultants.",
@@ -55,7 +55,7 @@
   ],
   "not_known": [
     {
-      "text": "How many customers and financial consultants are affected, and which personal information was seen.",
+      "text": "Whether the privacy commissioner's preliminary figure of about 80 customers is final, and how many financial consultants are affected.",
       "question_id": "q002"
     },
     {
@@ -73,7 +73,7 @@
     {
       "value": "1.74 million",
       "label": "AXA customers in Hong Kong and Macau",
-      "detail": "AXA's total; the number affected is not known",
+      "detail": "AXA's total; about 80 affected, per a preliminary regulator figure",
       "claim_id": "c007"
     }
   ],
@@ -87,6 +87,12 @@
     {
       "type": "questions",
       "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How many people are affected?",
+      "group": "scale",
       "open": true
     },
     {
