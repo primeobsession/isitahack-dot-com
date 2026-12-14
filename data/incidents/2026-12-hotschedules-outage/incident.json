@@ -42,10 +42,10 @@
   "verdict_approved_at": null,
   "size": "Regional",
   "size_basis": "The US-hosted HotSchedules service, used by employers to schedule their staff, has been down since Dec 12, 2026. Fourth has not said how many employers or workers use it or were affected.",
-  "who_is_affected": "Staff and managers at US employers that use HotSchedules to schedule shifts. Since Dec 12, 2026 they have been unable to use the HotSchedules website or app, and Fourth has not said when it will be back.",
+  "who_is_affected": "Staff and managers at US employers that use HotSchedules to schedule shifts. Since Dec 12, 2026 they have been unable to use the HotSchedules website or app. On Dec 14 Fourth said it expects to restore it that evening, possibly later because of an Azure slowdown.",
   "known": [
     {
-      "text": "Fourth's status page has said since 08:24 UTC on Dec 12, 2026 that the HotSchedules service is interrupted and that it is investigating; it was still saying so early on Dec 13.",
+      "text": "Fourth's status page has said since 08:24 UTC on Dec 12, 2026 that the HotSchedules service is interrupted; it was still open at 02:39 UTC on Dec 14.",
       "claim_id": "c001"
     },
     {
@@ -55,6 +55,10 @@
     {
       "text": "The UK's National Cyber Security Centre said on Dec 9, 2026 that the Microsoft .NET Framework vulnerability was being actively exploited.",
       "claim_id": "c006"
+    },
+    {
+      "text": "On Dec 14, 2026 Fourth said it expects to restore HotSchedules that evening, but that an ongoing Microsoft Azure degradation may delay it.",
+      "claim_id": "c010"
     }
   ],
   "not_known": [
@@ -71,7 +75,7 @@
       "question_id": "q004"
     },
     {
-      "text": "When HotSchedules will be back, and how many employers and workers are affected."
+      "text": "Whether HotSchedules came back on Dec 14 as Fourth expects, and how many employers and workers are affected."
     }
   ],
   "figures": [
