@@ -1,0 +1,129 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-gmo-onamae-conoha-wing-hosting-breach",
+  "title": "GMO Internet breach and shutdown of Onamae.com and ConoHa WING hosting, Japan, Dec 2026",
+  "also_called": [
+    "the Onamae.com rental server outage",
+    "the ConoHa WING outage"
+  ],
+  "subject": {
+    "name": "GMO Internet",
+    "kind": "online-service",
+    "about": "GMO Internet is a Japanese internet company listed on the Tokyo Stock Exchange. It runs domain registration, internet access and cloud and rental server (web hosting) services, including Onamae.com and ConoHa, which businesses and individuals use to run websites.",
+    "about_url": "https://internet.gmo/company/outline/"
+  },
+  "lead_image": "cerulean-tower",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c002"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-12",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by GMO Internet, Onamae.com, ConoHa, any news outlet, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Every website on GMO Internet's shared hosting services Onamae.com Rental Server and ConoHa WING, used by businesses across Japan, has been offline since Dec 13, 2026. GMO has not said how many customers or sites that is, or whether their site data was accessed.",
+  "who_is_affected": "Businesses and people whose websites run on Onamae.com Rental Server (Basic, RS and AI homepage pack plans) or ConoHa WING, and visitors to those sites. Sites, file transfer, webmail and control panels are down; email works for most. GMO warns of scam emails and calls about the incident.",
+  "known": [
+    {
+      "text": "GMO Internet says a third party got into some web servers of Onamae.com Rental Server; it detected this at about 7:50 PM Japan time on Dec 12, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It stopped every web server of Onamae.com Rental Server and ConoHa WING from about 1:20 PM on Dec 13, and they were still stopped on Dec 15.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Email resumed for most customers at 7:00 PM on Dec 13.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "GMO says the services will restart in stages from the evening of Dec 15, Japan time, from backups made before the intrusion.",
+      "claim_id": "c004"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether data on customers' websites and databases was accessed.",
+      "question_id": "q003"
+    },
+    {
+      "text": "How the intruder got in, and who it was. GMO says this is still being investigated."
+    },
+    {
+      "text": "How many customers and websites are affected. GMO has not said."
+    },
+    {
+      "text": "Which organisations' websites are on these services. None has said so publicly.",
+      "question_id": "q004"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 13, 2026",
+      "label": "All web servers stopped",
+      "detail": "About 1:20 PM Japan time",
+      "claim_id": "c002"
+    },
+    {
+      "value": "Dec 15, 2026",
+      "label": "Planned staged restart",
+      "detail": "From the evening, Japan time",
+      "claim_id": "c004"
+    }
+  ],
+  "images": [
+    {
+      "id": "cerulean-tower",
+      "title": "Cerulean Tower, Shibuya, Tokyo",
+      "file": "images/cerulean-tower.jpg",
+      "alt": "A tall dark office tower seen from below at night, its upper floors lit gold and rows of its windows lit against a cloudy night sky.",
+      "caption": "Cerulean Tower in Shibuya, Tokyo, where GMO Internet has its head office, February 2023. The servers involved are not pictured.",
+      "credit": "Syced, CC0, via Wikimedia Commons",
+      "rights": "public-domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cerulean_Tower.jpg",
+      "sha256": "ab3665a5999fa6e52c16d8d30fec437d282766aa9114a5b71654463d16b2843b",
+      "width": 1920,
+      "height": 1446
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Were GMO's servers hacked?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is down, and when will it be back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was any data taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has GMO said and done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the GMO hosting breach"
+    }
+  ]
+}
