@@ -31,8 +31,8 @@
   "incident_type": "outage",
   "answer_group": "unclear",
   "service": {
-    "state": "down",
-    "claim_id": "c005"
+    "state": "partly-back",
+    "claim_id": "c013"
   },
   "status": "monitoring",
   "incident_date": "2026-12-10",
@@ -41,15 +41,15 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "BanKo's app and outgoing InstaPay transfers, used by its customers across the Philippines, have been offline since Dec 10, 2026, after customers reported money moved out of their accounts. The bank has not said how many accounts were affected or how much money.",
-  "who_is_affected": "BanKo customers in the Philippines. Until at least Monday, Dec 14, 2026 they cannot use the BanKo app or send InstaPay transfers to other banks. They can still use BanKo branches and ATMs, and check balances at a branch or through the BanKo Contact Center.",
+  "size_basis": "BanKo's app and outgoing InstaPay transfers, used by its customers across the Philippines, went offline on Dec 10, 2026 after customers reported money moved out of their accounts; some app features returned on Dec 13. The bank has not said how many accounts were affected or how much money.",
+  "who_is_affected": "BanKo customers in the Philippines. The app and outgoing InstaPay transfers were unavailable from Dec 10, 2026; BanKo says some app features, such as balances and transaction history, returned on Dec 13 and the rest were due back on Dec 14. Branches and ATMs kept working.",
   "known": [
     {
       "text": "BanKo says it has received reports of unrecognized transactions involving certain accounts and is investigating.",
       "claim_id": "c001"
     },
     {
-      "text": "BanKo restricted account access on Dec 10, 2026 and says its app and outgoing InstaPay transfers will stay unavailable until Monday, Dec 14.",
+      "text": "BanKo restricted account access on Dec 10, 2026 and said its app and outgoing InstaPay transfers would be unavailable until Monday, Dec 14.",
       "claim_id": "c005"
     },
     {
@@ -67,15 +67,15 @@
       "question_id": "q003"
     },
     {
-      "text": "Whether and when affected customers will get their money back.",
+      "text": "How many customers have had their money returned, and whether every affected customer is covered.",
       "question_id": "q005"
     }
   ],
   "figures": [
     {
       "value": "Dec 14",
-      "label": "App and transfers back, BanKo says",
-      "detail": "Monday, Dec 14, 2026; 6 p.m. by one report",
+      "label": "App and transfers due back, BanKo said",
+      "detail": "By 6 p.m. Monday, Dec 14, 2026, by one report; not confirmed at our last check",
       "claim_id": "c005"
     },
     {
