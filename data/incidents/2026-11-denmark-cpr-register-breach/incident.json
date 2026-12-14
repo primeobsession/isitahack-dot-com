@@ -4,7 +4,8 @@
   "title": "Denmark CPR register breach, Nov 2026",
   "also_called": [
     "the second CPR leak",
-    "the Danish CPR data breach"
+    "the Danish CPR data breach",
+    "the CPR attack of Dec 12"
   ],
   "subject": {
     "name": "CPR",
@@ -22,8 +23,8 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "The CPR is Denmark's national register of people. The November incident reached about 11,000 people's CPR numbers, names and addresses; the separate October incident reached about 8.8 million.",
-  "who_is_affected": "About 11,000 people whose CPR numbers, names and addresses were looked up. The ministry has not said how they will be told. It advises everyone never to give out a password on a call or email, even to someone who knows their name, address and CPR number.",
+  "size_basis": "The CPR is Denmark's national register of people. The November incident reached about 11,000 people's CPR numbers, names and addresses, a third attack on Dec 12, 2026 about 250, and the separate October incident about 8.8 million.",
+  "who_is_affected": "About 11,000 people (November) and about 250 (Dec 12, 2026) whose CPR numbers, names and addresses were reached. The ministry has not said how they will be told. It advises never giving out a password on a call or email, even to someone who knows your name, address and CPR number.",
   "known": [
     {
       "text": "Denmark's ministry says unauthorised people got the CPR numbers, names and addresses of about 11,000 people.",
@@ -40,6 +41,10 @@
     {
       "text": "Police say they charged an 18-year-old man on Nov 24, 2026, with unlawfully getting access to the 11,000 CPR numbers; he has not been named.",
       "claim_id": "c015"
+    },
+    {
+      "text": "The ministry says a third attack, on the night to Dec 12, 2026, reached the names, addresses and CPR numbers of about 250 people, and parts of the CPR system were shut for some companies.",
+      "claim_id": "c016"
     }
   ],
   "not_known": [
@@ -49,6 +54,10 @@
     },
     {
       "text": "Whether the man charged is behind it, how he got access, and whether anyone else was involved.",
+      "question_id": "q003"
+    },
+    {
+      "text": "How the December attack got in, who was behind it, and whether the CPR system is back to normal for every company.",
       "question_id": "q003"
     },
     {
@@ -68,6 +77,12 @@
       "label": "New lookups noticed",
       "detail": "Announced Nov 26",
       "claim_id": "c002"
+    },
+    {
+      "value": "250",
+      "label": "Reached in the Dec 12 attack",
+      "detail": "The third attack, per the ministry",
+      "claim_id": "c016"
     },
     {
       "value": "8.8 million",
@@ -113,6 +128,12 @@
       "type": "claims",
       "title": "Who was behind it?",
       "group": "attacker",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What happened in December?",
+      "group": "december",
       "open": true
     },
     {
