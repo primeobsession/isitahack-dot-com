@@ -12,7 +12,7 @@
   "answer_group": "no-sign-of-hack",
   "service": {
     "state": "partly-back",
-    "claim_id": "c004"
+    "claim_id": "c008"
   },
   "lead_image": "microsoft-datacenter-middenmeer",
   "also_called": [
@@ -42,8 +42,8 @@
       "claim_id": "c005"
     },
     {
-      "text": "By 8:31 PM ET on Dec 13, Microsoft said about 80% of the affected virtual machines had recovered and some storage still needed manual recovery; it has not said storage is fully back.",
-      "claim_id": "c004"
+      "text": "At 9:40 PM ET on Dec 13, Microsoft said it had found and stopped what triggered the failures and applied recovery across affected storage; some resources still need recovery.",
+      "claim_id": "c008"
     }
   ],
   "not_known": [
@@ -69,10 +69,10 @@
       "claim_id": "c001"
     },
     {
-      "value": "About 80%",
-      "label": "Affected virtual machines recovered",
-      "detail": "By 8:31 PM ET Dec 13, per Microsoft; no time yet for full recovery",
-      "claim_id": "c004"
+      "value": "Not yet",
+      "label": "Full recovery declared",
+      "detail": "At 9:40 PM ET Dec 13 a tail of resources still needed recovery, per Microsoft",
+      "claim_id": "c008"
     }
   ],
   "images": [
