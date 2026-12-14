@@ -1,0 +1,6 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-12-11,,Friday afternoon,approximate,"SIAG's security operations centre detects a cyberattack on IT systems, the province later says",c001,The province says Friday; Die Neue Südtiroler Tageszeitung says Friday afternoon.
+t002,2026-12-11T13:02:00-05:00,,,stated,"Die Neue Südtiroler Tageszeitung reports an attack on the provincial administration, the university and the health service; no official statement yet (7:02 p.m. local time)",c006,Publication time of the article.
+t003,2026-12-11T22:50:00-05:00,,,stated,"The province confirms the cyberattack, says some websites, servers and services were taken offline and that there is no indication of a data leak (4:50 a.m. Dec 12 local time)",c001,Time of the press release.
+t004,2026-12-12T11:43:00-05:00,,,stated,"The province says SIAG, the administration, the health service, the university and the municipalities are coordinating, and services return step by step (5:43 p.m. local time)",c007,Time of the press release.
+t005,2026-12-13T19:30:00-05:00,,,approximate,The province's home page says some IT services are still unreachable for security reasons,c003,When the page was read.
