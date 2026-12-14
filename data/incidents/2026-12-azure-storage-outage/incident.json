@@ -42,7 +42,7 @@
       "claim_id": "c005"
     },
     {
-      "text": "At 5:37 PM ET on Dec 13, Microsoft said recovery was uneven, with some dependent services starting to recover, and that full recovery would take at least three hours.",
+      "text": "At 7:07 PM ET on Dec 13, Microsoft said it had started rolling out its recovery procedure across affected storage; it has not said storage is fully back.",
       "claim_id": "c004"
     }
   ],
@@ -69,9 +69,9 @@
       "claim_id": "c001"
     },
     {
-      "value": "3+ hours",
-      "label": "More until full recovery",
-      "detail": "Microsoft's preliminary estimate, repeated at 5:37 PM ET on Dec 13",
+      "value": "7:07 PM ET",
+      "label": "Recovery rollout started",
+      "detail": "Dec 13, 2026 (00:07 UTC Dec 14), per Microsoft; no time yet for full recovery",
       "claim_id": "c004"
     }
   ],
