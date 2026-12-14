@@ -37,8 +37,8 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "Bunnings is one of the largest retailers in Australia and New Zealand, and it says about 70,000 customer and supplier records in both countries were accessed. The count is of records, not people.",
-  "who_is_affected": "About 70,000 Bunnings customers and suppliers in Australia and New Zealand, whose names, emails and some phone numbers were accessed, Bunnings says. It is contacting them directly and asks everyone to watch for scam emails, texts and calls. Shopping is running normally.",
+  "size_basis": "Bunnings is one of the largest retailers in Australia and New Zealand. It says about 70,000 customer and supplier records were accessed, and on Dec 14, 2026 found further access to its online order platforms, with no count yet. The 70,000 is a count of records, not people.",
+  "who_is_affected": "About 70,000 Bunnings customers and suppliers in Australia and New Zealand, and customers who ordered online through its websites, apps or Marketplace, Bunnings says. It will contact those affected; everyone should watch for scam emails, texts and calls. Shopping runs normally.",
   "known": [
     {
       "text": "Bunnings says it found on Dec 9, 2026 that a cyber-criminal had accessed personal information it held.",
@@ -51,15 +51,27 @@
     {
       "text": "Bunnings says a vulnerability linked to accounts on its websites and apps was exploited.",
       "claim_id": "c003"
+    },
+    {
+      "text": "On Dec 14, 2026 Bunnings said it had found further unauthorised access to customer information on the platforms that process its online orders, apparently with the same root cause.",
+      "claim_id": "c012"
+    },
+    {
+      "text": "That access reached names, addresses, email addresses, phone numbers and order information, Bunnings says.",
+      "claim_id": "c013"
     }
   ],
   "not_known": [
+    {
+      "text": "How many customers were affected by the further access to online orders.",
+      "question_id": "q007"
+    },
     {
       "text": "Who accessed the data, and whether the records were copied.",
       "question_id": "q004"
     },
     {
-      "text": "What the vulnerability was and how long it was open.",
+      "text": "What the vulnerability was and how long it was open; Bunnings says it has found how its systems were accessed but has not said how.",
       "question_id": "q001"
     },
     {
@@ -79,6 +91,12 @@
       "label": "When Bunnings found out",
       "detail": "Disclosed to customers and the stock exchange on Dec 10",
       "claim_id": "c001"
+    },
+    {
+      "value": "Not yet given",
+      "label": "Customers hit by the further access",
+      "detail": "Bunnings said on Dec 14, 2026 that it is working to confirm the number",
+      "claim_id": "c013"
     }
   ],
   "sections": [
