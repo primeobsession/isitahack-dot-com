@@ -14,7 +14,7 @@
   },
   "no_photo": "Wikimedia Commons refused every search on Dec 14, 2026 (HTTP 429, twice). hey!'s website, including its security FAQ on the incident, refused our reader (403), and Orange Belgium's newsroom has no release on it, so no screenshot.",
   "incident_type": "breach",
-  "answer_group": "hack-stated",
+  "answer_group": "hack-reported",
   "status": "monitoring",
   "incident_date": "2026-12-10",
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by hey!, Orange Belgium, Orange Cyberdefense, HLN, Belga, L'Avenir, La DH, or anyone else named.",
@@ -24,21 +24,12 @@
   "size": "Regional",
   "size_basis": "29,946 customers of one mobile brand across Belgium, who ordered from hey! between 2021 and January 2023. No service went down.",
   "who_is_affected": "People who ordered from hey! between 2021 and January 2023; those affected were told individually. hey! asks them to be wary of calls, emails and texts asking for personal or bank details, especially any that mention hey!.",
-  "known": [
-    {
-      "text": "Orange Belgium says unauthorised people got into one of hey!'s IT platforms and copied the data of 29,946 customers.",
-      "claim_id": "c001"
-    },
-    {
-      "text": "The data is mainly names, dates of birth, national register numbers and ID card numbers; for a few customers also a SIM, bank account or VAT number.",
-      "claim_id": "c002"
-    },
-    {
-      "text": "Orange brought in Orange Cyberdefense, informed the authorities, filed a complaint with the public prosecutor and told affected customers.",
-      "claim_id": "c004"
-    }
-  ],
+  "known": [],
   "not_known": [
+    {
+      "text": "Orange Belgium's own statement: it is known only through the Belga news agency, and hey!'s security page could not be read.",
+      "question_id": "q001"
+    },
     {
       "text": "How and when the intruders got in, which platform they reached, and who they were.",
       "question_id": "q005"
