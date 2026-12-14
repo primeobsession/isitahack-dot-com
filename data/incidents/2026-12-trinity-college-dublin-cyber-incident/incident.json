@@ -1,0 +1,139 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-trinity-college-dublin-cyber-incident",
+  "title": "Trinity College Dublin cybersecurity incident and systems outage, Dec 2026",
+  "also_called": [
+    "the TCD cyberattack",
+    "the Trinity College cyberattack"
+  ],
+  "subject": {
+    "name": "Trinity College Dublin",
+    "kind": "other",
+    "about": "Trinity College Dublin, the University of Dublin, is a university in the centre of Dublin, Ireland, created by royal charter in 1592. It teaches and does research across the arts, sciences, health and engineering.",
+    "about_url": "https://www.tcd.ie/about/"
+  },
+  "lead_image": "tcd-notice",
+  "images": [
+    {
+      "id": "tcd-notice",
+      "title": "Trinity College Dublin's notice of Dec 13, 2026",
+      "file": "images/tcd-notice.jpg",
+      "alt": "The top of Trinity College Dublin's news site: a red banner, 'Trinity College Dublin - cybersecurity incident contained', posted 14:56 on 13 Dec 2026, an exam timetables banner, the university's crest and the page title 'Cybersecurity incident contained at Trinity'.",
+      "caption": "Screenshot of Trinity College Dublin's notice, Dec 13, 2026.",
+      "credit": "Trinity College Dublin, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "4056bdd88831157bebc582386af160f0d80c39039927eed2ee5b63b5f84a7d3b",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "incident_type": "attack",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "partly-back",
+    "claim_id": "c003"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-12",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Trinity College Dublin, RTÉ, The Irish Times, Microsoft, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Local",
+  "size_basis": "One university: its students and staff lost Wi-Fi, library services and other systems over the weekend of Dec 12-13, 2026, during the December exams. Most services were back by that evening. Whether any data was taken is not known.",
+  "who_is_affected": "Trinity College Dublin's students and staff. Exams go ahead as scheduled; students sitting a computer-based exam will take it on paper, and timetables are on Trinity's news site. Staff working on site should use Wi-Fi, because wired connections were still down on Dec 13.",
+  "known": [
+    {
+      "text": "Trinity College Dublin says an external cybersecurity incident disrupted some of its systems over the weekend of Dec 12-13, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Trinity took certain systems offline to contain it, including library services and student Wi-Fi.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "By 8:30 p.m. on Dec 13, Trinity listed Wi-Fi, email, Blackboard, Teams and its other main services as available again; some website sections and staff wired connections were not.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "December exams go ahead as scheduled, with computer-based exams moved to paper.",
+      "claim_id": "c005"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How the incident began, what it reached and who was behind it.",
+      "question_id": "q001"
+    },
+    {
+      "text": "Whether any data was taken. Trinity says it has no evidence of that.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Whether it is connected to the Microsoft server maintenance Trinity's IT Services announced on Dec 10.",
+      "question_id": "q005"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 13, 2026",
+      "label": "Incident announced",
+      "detail": "Systems taken offline to contain it",
+      "claim_id": "c001"
+    },
+    {
+      "value": "8:30 p.m.",
+      "label": "Main services back",
+      "detail": "Dec 13, Irish time; some website sections and wired links not",
+      "claim_id": "c003"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Trinity hacked? What the university says",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Which services went down, and are they back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Are exams going ahead?",
+      "group": "exams",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was data taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it linked to the Microsoft alert?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is Trinity College Dublin?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Trinity College Dublin cyber incident"
+    }
+  ]
+}
