@@ -32,11 +32,11 @@
   "answer_group": "hack-stated",
   "service": {
     "state": "back",
-    "claim_id": "c004"
+    "claim_id": "c010"
   },
   "status": "monitoring",
   "incident_date": "2026-12-10",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Suntory Holdings, Asahi Group Holdings, Jiji Press, Nikkei, the Asahi Shimbun, FNN, Just Drinks, Yahoo Finance, Wikipedia, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Suntory Holdings, Asahi Group Holdings, Jiji Press, Nikkei, NHK, the Asahi Shimbun, FNN, Just Drinks, Yahoo Finance, Wikipedia, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
@@ -55,6 +55,10 @@
     {
       "text": "Suntory built a substitute shipping system to restart shipments on Dec 12.",
       "claim_id": "c003"
+    },
+    {
+      "text": "Suntory's shipments resumed on Dec 12, 2026, using a substitute system, NHK and Nikkei report.",
+      "claim_id": "c010"
     }
   ],
   "not_known": [
