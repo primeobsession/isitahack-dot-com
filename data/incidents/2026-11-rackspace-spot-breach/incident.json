@@ -27,7 +27,7 @@
   "verdict_approved_at": null,
   "size": "Regional",
   "size_basis": "Rackspace Spot runs customers' Kubernetes clusters, and the admin console was down for days. Rackspace reportedly says some customer organizations were affected. The number is unknown.",
-  "who_is_affected": "Organizations that run workloads on Rackspace Spot. Rackspace says Spot shuts down Dec 8, 2026 at 5pm CT; customers need to retrieve data and move workloads before then, and rotate Spot API tokens, refresh tokens, kubeconfigs and cluster Secrets.",
+  "who_is_affected": "Organizations that run workloads on Rackspace Spot. Rackspace said Spot would shut down on Dec 8, 2026 at 5pm CT and told customers to retrieve data and move workloads before then, and to rotate Spot API tokens, refresh tokens, kubeconfigs and cluster Secrets.",
   "known": [
     {
       "text": "Rackspace told customers that an unauthorized party used leaked credentials to get into parts of Spot on Nov 17, 2026, for about 22 hours.",
