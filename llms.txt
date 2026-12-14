@@ -521,6 +521,8 @@
 - [Läderach customer data breach, Switzerland, Dec 2026 (HTML)](https://isitahack.com/incidents/2026-12-laderach-customer-data-breach.html): the same report as a web page.
 - [Mississippi Department of Transportation cybersecurity incident, Dec 2026](https://isitahack.com/incidents/2026-12-mississippi-dot-cybersecurity-incident.md): the report as Markdown (still monitored). Built from its data folder.
 - [Mississippi Department of Transportation cybersecurity incident, Dec 2026 (HTML)](https://isitahack.com/incidents/2026-12-mississippi-dot-cybersecurity-incident.html): the same report as a web page.
+- [Bon Group (Bonjuk) ransomware attack and ordering outage, South Korea, Dec 2026](https://isitahack.com/incidents/2026-12-bon-group-ransomware-attack.md): the report as Markdown (still monitored). Built from its data folder.
+- [Bon Group (Bonjuk) ransomware attack and ordering outage, South Korea, Dec 2026 (HTML)](https://isitahack.com/incidents/2026-12-bon-group-ransomware-attack.html): the same report as a web page.
 
 ## Data (typed incident format: UTF-8, RFC 4180 CSV with a header row; see Format below)
 - [data/incidents/2026-11-microsoft-365-outage/](https://isitahack.com/data/incidents/2026-11-microsoft-365-outage/): the folder the Microsoft 365 report is built from: incident.json, claims.csv, sources.csv, timeline.csv, questions.csv, update_log.csv and notes/.
@@ -1062,6 +1064,7 @@
 - [data/incidents/2026-12-vestwell-state-retirement-savings-breach/](https://isitahack.com/data/incidents/2026-12-vestwell-state-retirement-savings-breach/): the folder the Vestwell breach of state retirement savings programmes, US, Dec 2026 report is built from.
 - [data/incidents/2026-12-laderach-customer-data-breach/](https://isitahack.com/data/incidents/2026-12-laderach-customer-data-breach/): the folder the Läderach customer data breach, Switzerland, Dec 2026 report is built from.
 - [data/incidents/2026-12-mississippi-dot-cybersecurity-incident/](https://isitahack.com/data/incidents/2026-12-mississippi-dot-cybersecurity-incident/): the folder the Mississippi Department of Transportation cybersecurity incident, Dec 2026 report is built from.
+- [data/incidents/2026-12-bon-group-ransomware-attack/](https://isitahack.com/data/incidents/2026-12-bon-group-ransomware-attack/): the folder the Bon Group (Bonjuk) ransomware attack and ordering outage, South Korea, Dec 2026 report is built from.
 
 ## For search engines
 - [sitemap.xml](https://isitahack.com/sitemap.xml): every page, with each incident's last update.
