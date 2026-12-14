@@ -1,0 +1,146 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-vestwell-state-retirement-savings-breach",
+  "title": "Vestwell breach of state retirement savings programmes, US, Dec 2026",
+  "also_called": [
+    "the OregonSaves data breach",
+    "the Colorado SecureSavings data breach",
+    "the Vestwell data incident"
+  ],
+  "subject": {
+    "name": "Vestwell",
+    "kind": "finance",
+    "about": "Vestwell is a New York company that runs workplace savings accounts, including 401(k) plans and the retirement savings programmes many US states offer to workers whose employers have no plan. It says it serves more than 1.5 million savers across all 50 states.",
+    "about_url": "https://www.vestwell.com/about-us"
+  },
+  "lead_image": "vestwell-notice",
+  "images": [
+    {
+      "id": "vestwell-notice",
+      "title": "Vestwell's notice about the data incident",
+      "file": "images/vestwell-notice.jpg",
+      "alt": "The top of Vestwell's web notice headed 'Important information about a data incident', saying that on November 30, 2026 Vestwell discovered an unauthorized party obtained personal information associated with individuals on the Vestwell Platform.",
+      "caption": "Screenshot of Vestwell's notice, Dec 14, 2026.",
+      "credit": "Vestwell, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "3da56d0e000ab5f9f7dc2199a38806e8b4fb16e1e89a0ec4e7ae172dbcd6f6bd",
+      "width": 1200,
+      "height": 600
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-11-30",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Vestwell, Oregon State Treasury, the Colorado Department of the Treasury, the Illinois State Treasurer, Intuit, TransUnion, The Colorado Sun, KEZI, the Grants Pass Tribune, ClassAction.org, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Vestwell runs savings accounts for more than 1.5 million people and lists 14 state programmes in its notice. Oregon alone is reported to have more than 650,000 people affected; Colorado and Illinois say their savers were affected but give no count. The total has not been published.",
+  "who_is_affected": "Savers in state retirement programmes run by Vestwell, such as OregonSaves, Colorado SecureSavings and My Illinois Savings, and staff of firms whose 401(k) plans it runs. A letter from Vestwell means you were affected and explains free credit monitoring.",
+  "known": [
+    {
+      "text": "Vestwell says that on Nov 30, 2026 it discovered an unauthorized party had obtained personal information of people on its platform.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Oregon's Treasury says OregonSaves participants' personal information was wrongfully obtained.",
+      "claim_id": "c006"
+    },
+    {
+      "text": "Social Security numbers, email addresses and phone numbers were among the data exposed.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "Vestwell's notice lists call centres for 14 state savings programmes.",
+      "claim_id": "c010"
+    },
+    {
+      "text": "Vestwell is notifying people by mail and offering two years of credit monitoring through TransUnion.",
+      "claim_id": "c013"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How the unauthorized party got in, and who it was.",
+      "question_id": "q004"
+    },
+    {
+      "text": "How many people were affected in all, and in each state other than Oregon.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Whether savers in every one of the 14 programmes Vestwell lists were affected.",
+      "question_id": "q003"
+    }
+  ],
+  "figures": [
+    {
+      "value": "650,000+",
+      "label": "OregonSaves records reported affected",
+      "detail": "Local report; Oregon's release gives no count",
+      "claim_id": "c007"
+    },
+    {
+      "value": "14",
+      "label": "State programmes on Vestwell's notice",
+      "detail": "Listed in Vestwell's notice",
+      "claim_id": "c010"
+    },
+    {
+      "value": "Nov 30, 2026",
+      "label": "Breach discovered",
+      "detail": "Vestwell's notice",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Vestwell hacked? What it and the states say",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who uses Vestwell, and were they affected?",
+      "group": "users",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is Vestwell doing, and what should savers do?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it linked to other Colorado incidents?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How big is Vestwell?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Vestwell breach"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-11-30,,,stated,Vestwell discovers that an unauthorized party obtained personal information of people on its platform,c001,Date from Vestwell's notice.
+t002,2026-12-01,,,stated,Vestwell tells Oregon State Treasury of the incident,c006,Date from Oregon Treasury's release.
+t003,2026-12-07,,,stated,"Vestwell starts mailing notices to affected people, in the weeks of Dec 7 and Dec 14",c011,Weeks named in Vestwell's letter to employers.
+t004,2026-12-11,,,stated,Oregon and Colorado treasuries announce that their savers' data was taken in the breach at Vestwell; Illinois confirms its savers were affected,c006,Oregon's release is dated Dec 11; The Colorado Sun and the Grants Pass Tribune report Colorado's and Illinois's statements that Friday.
