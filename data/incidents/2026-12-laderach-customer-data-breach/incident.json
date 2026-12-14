@@ -1,0 +1,135 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-laderach-customer-data-breach",
+  "title": "Läderach customer data breach, Switzerland, Dec 2026",
+  "also_called": [
+    "the Läderach hack",
+    "the House of Läderach data breach"
+  ],
+  "subject": {
+    "name": "Läderach",
+    "kind": "other",
+    "about": "Läderach is a Swiss chocolate maker, founded in 1962 as a small chocolate factory in Glarus. It sells through its own chocolate shops in more than 30 countries and employs about 3,000 people.",
+    "about_url": "https://laderach.com/ch-en/about-us"
+  },
+  "lead_image": "laderach-toronto-store",
+  "images": [
+    {
+      "id": "laderach-toronto-store",
+      "title": "A Läderach chocolate shop in Toronto",
+      "file": "images/laderach-toronto-store.jpg",
+      "alt": "The glass-fronted Läderach chocolatier suisse shop in a shopping centre, its illuminated sign above the entrance, with shoppers inside and blurred passers-by in front.",
+      "caption": "A Läderach shop in the Toronto Eaton Centre, December 2019. The shop is not part of this incident, which involved two Läderach websites.",
+      "credit": "Schoggi.Lover, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:L%C3%A4derach_CFTOEatonCentre_Storefront.jpg",
+      "sha256": "c1d256d5b4c83721a2a54d269476ebbff277af8a41fc2a89ae00d532bd12643c",
+      "width": 1920,
+      "height": 1280
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c007"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-02",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Läderach, Keystone-SDA, swissinfo.ch, cash.ch, Südostschweiz, Blick, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "About 32,000 private customers and 4,500 business customers of two Läderach websites, Läderach says. Its shops and its own systems are not reported affected.",
+  "who_is_affected": "People who used the House of Läderach website or are business customers of Läderach Professional. Läderach has emailed those affected and warns of fraud emails and calls that use the stolen details. The House of Läderach site and its online vouchers were unavailable on Dec 14, 2026.",
+  "known": [
+    {
+      "text": "Läderach says hackers got into the systems of its House of Läderach and Läderach Professional websites; it learned of it on Dec 2, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "About 32,000 private and 4,500 business customers were affected, Läderach says.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Names, email addresses, phone numbers, postal addresses, order details and some transaction data were taken.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "The House of Läderach website was unavailable on Dec 14, 2026.",
+      "claim_id": "c007"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How the attackers got in, and who they were.",
+      "question_id": "q003"
+    },
+    {
+      "text": "When the House of Läderach website will be back.",
+      "question_id": "q005"
+    }
+  ],
+  "figures": [
+    {
+      "value": "36,500",
+      "label": "Customers affected",
+      "detail": "About 32,000 private and 4,500 business",
+      "claim_id": "c002"
+    },
+    {
+      "value": "Dec 2, 2026",
+      "label": "Breach found",
+      "detail": "Läderach's spokesperson",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Läderach hacked? What it says",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is the House of Läderach website back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is Läderach doing, and what should customers do?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Has Läderach been hacked before?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who is Läderach?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Läderach breach"
+    }
+  ]
+}
