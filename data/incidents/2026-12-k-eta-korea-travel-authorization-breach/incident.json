@@ -1,0 +1,135 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-k-eta-korea-travel-authorization-breach",
+  "title": "K-ETA travel authorization website breach, South Korea, Dec 2026",
+  "also_called": [
+    "the K-ETA data breach",
+    "the K-ETA hack"
+  ],
+  "subject": {
+    "name": "K-ETA",
+    "kind": "government",
+    "about": "K-ETA (Korea Electronic Travel Authorization) is South Korea's online travel permit, run by the Ministry of Justice. Travellers from countries whose nationals can enter South Korea without a visa apply on its website before boarding; it costs 10,000 won and is valid for up to three years.",
+    "about_url": "https://www.k-eta.go.kr/portal/guide/viewetaapplication.do"
+  },
+  "lead_image": "gwacheon-government-complex",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-13",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by South Korea's Ministry of Justice, the Korea Immigration Service, the Personal Information Protection Commission, any news outlet, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "K-ETA is a national government service that travellers from 112 countries use to visit South Korea. The Ministry of Justice estimates about 12,000 people's application data was exposed so far; whether its visa and foreign-resident websites lost data too is still being checked.",
+  "who_is_affected": "Foreign nationals who applied for K-ETA: about 12,000 of them so far, by the Ministry of Justice's estimate. The ministry says it will tell each affected person individually. Whether users of the Korea Visa Portal or HiKorea were affected is still being checked.",
+  "known": [
+    {
+      "text": "South Korea's Ministry of Justice says an attack exploiting a security vulnerability in the K-ETA website exposed personal data, which it confirmed at about 3:50 PM Korea time on Dec 13, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The ministry estimates that the K-ETA application information of about 12,000 foreign nationals was exposed.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "The ministry says the same type of attack was found on Dec 14 on its Korea Visa Portal and HiKorea websites.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "The ministry says it has taken emergency security measures and will notify each affected person. It plans to report the breach to the privacy regulator and ask the police to investigate.",
+      "claim_id": "c005"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Which details were exposed, such as passport numbers. The ministry has not said.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Whether personal data was taken from the Korea Visa Portal or HiKorea.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Who carried out the attack, and how long they had access.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Whether the Korea Visa Portal is back. One outlet reported access was blocked from 4:30 PM Korea time on Dec 14 for checks, and no source has said since."
+    },
+    {
+      "text": "The ministry's own notice. It could not be found or opened on Dec 14, 2026, and the K-ETA website carried no notice about the incident when read."
+    }
+  ],
+  "figures": [
+    {
+      "value": "About 12,000",
+      "label": "Applicants' data exposed",
+      "detail": "The ministry's estimate so far",
+      "claim_id": "c002"
+    },
+    {
+      "value": "Dec 13, 2026",
+      "label": "Breach confirmed by the ministry",
+      "detail": "About 3:50 PM Korea time",
+      "claim_id": "c001"
+    }
+  ],
+  "images": [
+    {
+      "id": "gwacheon-government-complex",
+      "title": "Government Complex Gwacheon, South Korea",
+      "file": "images/gwacheon-government-complex.jpg",
+      "alt": "Four large pale office blocks among trees and lawns at the foot of green, wooded mountains under a blue sky with a few clouds, with a car park and a long tree-lined avenue in the foreground.",
+      "caption": "The Government Complex Gwacheon, south of Seoul, home to South Korea's Ministry of Justice, September 2025. The breach involved the K-ETA website, not these buildings.",
+      "credit": "Fruitstream, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Government_Complex_Gwacheon.jpg",
+      "sha256": "8032ffb412aa13a54c6f745d21a6ade049704349d76abc5c217523453121353d",
+      "width": 1280,
+      "height": 853
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was the K-ETA website hacked?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How many people are affected?",
+      "group": "impact",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was exposed?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Were other immigration websites attacked?",
+      "group": "other-sites",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is the ministry doing?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the K-ETA breach"
+    }
+  ]
+}
