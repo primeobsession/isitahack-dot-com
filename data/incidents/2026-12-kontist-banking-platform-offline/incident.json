@@ -32,7 +32,7 @@
   "answer_group": "unclear",
   "service": {
     "state": "partly-back",
-    "claim_id": "c019"
+    "claim_id": "c020"
   },
   "status": "monitoring",
   "incident_date": "2026-12-05",
@@ -42,7 +42,7 @@
   "verdict_approved_at": null,
   "size": "Regional",
   "size_basis": "A German online business account used by self-employed people and small businesses was taken offline on Dec 5, 2026 and is only partly back. Kontist has not said how many customers it has or how many are affected.",
-  "who_is_affected": "Kontist customers, mostly self-employed people and small firms in Germany. Since Dec 11 they can send up to 10,000 euros a day in the mobile app and pay by card up to 500, but cannot add new devices or use several functions. Kontist asks customers to report any transaction they did not make.",
+  "who_is_affected": "Kontist customers, mostly self-employed people and small firms in Germany. Transfers work in the mobile app, within Germany only, without an amount limit on a phone linked before the incident; some logins and transfers still fail, and cards stay at 500 euros a day.",
   "known": [
     {
       "text": "Kontist took its app and online banking offline on Dec 5, 2026, as a precaution after finding an incident affecting some of its systems.",
@@ -57,8 +57,8 @@
       "claim_id": "c015"
     },
     {
-      "text": "Since Dec 11, 2026 Kontist lets customers send up to 10,000 euros a day, in its mobile app only; card payments stay limited to 500 euros and new devices cannot be added.",
-      "claim_id": "c019"
+      "text": "Kontist says that since Dec 14, 2026 customers on a phone linked before the incident can send transfers within Germany without an amount limit, by app only; cards stay at 500 euros a day.",
+      "claim_id": "c020"
     },
     {
       "text": "Kontist warns customers about fake emails, texts and calls, and says it will never ask for a password, PIN, TAN or full card details.",
@@ -93,10 +93,10 @@
       "claim_id": "c004"
     },
     {
-      "value": "10,000 euros",
-      "label": "Daily transfer limit",
-      "detail": "Raised on Dec 11, 2026, per Kontist; mobile app only",
-      "claim_id": "c019"
+      "value": "500 euros",
+      "label": "Daily card limit",
+      "detail": "Still in place on Dec 14, 2026, per Kontist",
+      "claim_id": "c020"
     }
   ],
   "sections": [
