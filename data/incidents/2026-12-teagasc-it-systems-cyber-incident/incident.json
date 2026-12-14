@@ -31,8 +31,8 @@
   "incident_type": "outage",
   "answer_group": "hack-stated",
   "service": {
-    "state": "down",
-    "claim_id": "c003"
+    "state": "back",
+    "claim_id": "c009"
   },
   "status": "monitoring",
   "incident_date": "2026-12-09",
@@ -41,8 +41,8 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Regional",
-  "size_basis": "Teagasc is a national state agency, and its NMP, ProfitMonitor and PastureBase online tools are used by farmers and farm advisers across Ireland. Some of its internet-facing systems have been offline since Dec 9, 2026. Nobody has said any data was taken.",
-  "who_is_affected": "Farmers, farm advisers and others in Ireland who use Teagasc's online tools: NMP (nutrient management plans), ProfitMonitor (farm accounts benchmarking) and PastureBase (grassland records). Teagasc has not said when they will be back.",
+  "size_basis": "Teagasc is a national state agency, and its NMP, ProfitMonitor and PastureBase online tools are used by farmers and farm advisers across Ireland. Some of its internet-facing systems were offline from Dec 9 to Dec 14, 2026. Nobody has said any data was taken.",
+  "who_is_affected": "Farmers, farm advisers and others in Ireland who use Teagasc's online tools: NMP (nutrient management plans), ProfitMonitor (farm accounts benchmarking) and PastureBase (grassland records). Teagasc says its systems were back online on Dec 14, 2026.",
   "known": [
     {
       "text": "Teagasc says it is investigating the exploitation of a zero-day Microsoft vulnerability, along with more than 1,500 other organisations worldwide.",
@@ -53,8 +53,8 @@
       "claim_id": "c002"
     },
     {
-      "text": "It says it will restore NMP, ProfitMonitor and PastureBase when it is safe to do so, and has given no date.",
-      "claim_id": "c003"
+      "text": "It says its IT systems were restored on the morning of Dec 14, 2026 and are fully back online.",
+      "claim_id": "c009"
     },
     {
       "text": "It has reported the incident to government authorities and law enforcement.",
@@ -72,9 +72,6 @@
     },
     {
       "text": "Who was behind it."
-    },
-    {
-      "text": "When the online tools will be back."
     }
   ],
   "figures": [
@@ -89,6 +86,12 @@
       "label": "Organisations dealing with the same flaw",
       "detail": "Teagasc's figure, worldwide",
       "claim_id": "c001"
+    },
+    {
+      "value": "Dec 14",
+      "label": "Systems back online",
+      "detail": "Teagasc's notice, 2026",
+      "claim_id": "c009"
     }
   ],
   "sections": [
