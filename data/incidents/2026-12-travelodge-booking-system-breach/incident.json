@@ -1,0 +1,155 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-travelodge-booking-system-breach",
+  "title": "Travelodge booking system breach, Dec 2026",
+  "also_called": [
+    "the Travelodge data breach",
+    "the Travelodge cyber attack"
+  ],
+  "subject": {
+    "name": "Travelodge",
+    "kind": "other",
+    "about": "Travelodge is a budget hotel chain founded in 1985. It says it has more than 632 hotels and about 49,000 bedrooms across the UK, Ireland and Spain, with over 22 million visitors a year.",
+    "about_url": "https://www.travelodge.co.uk/our-business/about-us/"
+  },
+  "lead_image": "travelodge-staples-corner",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c004"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-13",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Travelodge, Premier Inn, the Information Commissioner's Office, any news outlet, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Travelodge is one of the UK's largest budget hotel chains, with more than 632 hotels and over 22 million visitors a year by its own count. It has not said how many customers' details may have been accessed.",
+  "who_is_affected": "Travelodge customers in its booking system; Travelodge is emailing those affected. Bookings cannot be changed or cancelled online for now, but existing reservations stand. Be wary of messages about your booking that ask for payment: Travelodge says it does not contact guests by WhatsApp.",
+  "known": [
+    {
+      "text": "Travelodge says an unauthorised party got into its booking system, and told customers by email from Dec 13, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Travelodge says guests' names, phone numbers, postal and email addresses and booking details may have been accessed.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Travelodge has temporarily turned off online changes and cancellations of bookings.",
+      "claim_id": "c004"
+    },
+    {
+      "text": "Travelodge says it brought in outside cyber security specialists and reported the incident to the Information Commissioner's Office.",
+      "claim_id": "c005"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many customers are affected. Travelodge has not said.",
+      "question_id": "q004"
+    },
+    {
+      "text": "When the intrusion happened and how the attackers got in.",
+      "question_id": "q001"
+    },
+    {
+      "text": "Who was behind it. No one has been named and no claim of responsibility has been reported.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Whether card or financial details were safe: that none were accessed rests on Travelodge's own word so far.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Whether it is connected to the Premier Inn breach reported a week earlier.",
+      "question_id": "q006"
+    },
+    {
+      "text": "When online changes and cancellations will return. Travelodge had published no notice about the incident on its own website when it was read on Dec 14, 2026."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 13, 2026",
+      "label": "Customer email first reported",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Not given",
+      "label": "Customers affected",
+      "detail": "Travelodge declined to say",
+      "claim_id": "c006"
+    }
+  ],
+  "images": [
+    {
+      "id": "travelodge-staples-corner",
+      "title": "Travelodge hotel at Staples Corner, London",
+      "file": "images/travelodge-staples-corner.jpg",
+      "alt": "A long three-storey blue and white hotel building with a red tiled roof and a Travelodge sign, beside a railway viaduct of red-brick arches and a newly planted garden, under a cloudy sky.",
+      "caption": "The Travelodge hotel at Staples Corner in north-west London, August 2026. The incident involved Travelodge's booking system, not this hotel in particular.",
+      "credit": "Bikeboy, CC BY-SA 2.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Enormous_Travelodge_hotel,_Staples_Corner_-_geograph.org.uk_-_8379937.jpg",
+      "sha256": "e42e3dbf5ef19ece9dd798b5d1b4ec10472b48022405b7410c69b3d3f4ff6b0b",
+      "width": 1280,
+      "height": 960
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Travelodge hacked?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data may have been accessed?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Can bookings still be changed online?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has Travelodge done, and what does it advise?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What customers are told to watch for",
+      "group": "advice",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How many people are affected?",
+      "group": "impact",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it linked to the Premier Inn breach?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Travelodge breach"
+    }
+  ]
+}
