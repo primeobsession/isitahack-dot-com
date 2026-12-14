@@ -1,0 +1,125 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-yodobashi-camera-email-address-breach",
+  "title": "Yodobashi Camera customer email address breach, Japan, Dec 2026",
+  "also_called": [
+    "the Yodobashi data breach",
+    "the Yodobashi email leak"
+  ],
+  "subject": {
+    "name": "Yodobashi Camera",
+    "kind": "other",
+    "about": "Yodobashi Camera is a Japanese retail chain selling electronics, computers, cameras and home appliances. It runs about 25 large stores in Japan and one of the country's biggest online shops.",
+    "about_url": "https://en.wikipedia.org/wiki/Yodobashi_Camera"
+  },
+  "lead_image": "yodobashi-sendai",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-10",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Yodobashi Camera, Japan's Personal Information Protection Commission, any news outlet, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Yodobashi Camera is one of Japan's largest electronics retailers, and it says 10,432,119 customer email addresses were leaked. It says no other personal details, passwords or card details were taken.",
+  "who_is_affected": "Yodobashi Camera customers whose email addresses were in the breached system: 10,432,119 addresses, the company says. It is emailing each one and advises them to watch for phishing emails pretending to be Yodobashi or other companies, and not to open links or attachments in suspicious emails.",
+  "known": [
+    {
+      "text": "Yodobashi Camera says a third party had unauthorised access, from Nov 18 to Dec 6, 2026, to a system it uses to link with external services, and that customers' email addresses were leaked.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The company says 10,432,119 email addresses were leaked.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "It says it found the access on Dec 10, 2026, stopped the system and blocked the access.",
+      "claim_id": "c004"
+    },
+    {
+      "text": "It is emailing each affected address, warns of phishing emails and has paused its newsletters.",
+      "claim_id": "c005"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Which outside service the breached system was linked to, and how the attacker got in.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Who was behind the access. Nobody has been named and no claim of responsibility has been reported."
+    },
+    {
+      "text": "Whether anything besides email addresses was taken. The company says nothing else was; nobody outside it has said the same.",
+      "question_id": "q002"
+    },
+    {
+      "text": "The company's own notice. Its websites did not answer on Dec 14, 2026, so the notice could not be read directly."
+    }
+  ],
+  "figures": [
+    {
+      "value": "10,432,119",
+      "label": "Email addresses leaked",
+      "detail": "The company's count",
+      "claim_id": "c002"
+    },
+    {
+      "value": "19 days",
+      "label": "Unauthorised access lasted",
+      "detail": "Nov 18 to Dec 6, 2026; found Dec 10",
+      "claim_id": "c001"
+    }
+  ],
+  "images": [
+    {
+      "id": "yodobashi-sendai",
+      "title": "Yodobashi Camera Multimedia Sendai store, Japan",
+      "file": "images/yodobashi-sendai.jpg",
+      "alt": "A large modern store building with a curved pale facade and rows of windows, its front hung with tall vertical brand banners, beside a road junction with traffic lights, a few parked cars and trees under a clear blue sky.",
+      "caption": "Yodobashi Camera's Multimedia Sendai store, July 2023. The breach involved a computer system, not this store.",
+      "credit": "七厩拓, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Yodobashi_Camera_Multimedia_Sendai_Store_2023-07-26.jpg",
+      "sha256": "8cc023a08f4d0f954dafac21258e1077beb45bf9744719ad0e66b0ca9f437945",
+      "width": 1920,
+      "height": 1280
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Yodobashi Camera hacked?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How many people are affected?",
+      "group": "impact",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is Yodobashi Camera doing?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Yodobashi Camera breach"
+    }
+  ]
+}
