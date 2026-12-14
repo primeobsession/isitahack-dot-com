@@ -59,13 +59,13 @@
       "text": "Who did it."
     },
     {
-      "text": "Whether anyone has claimed a ransom or published the data."
+      "text": "Whether anyone has claimed a ransom or published the data. The company says its dark-web monitoring has found nothing so far; nobody outside it has said so."
     },
     {
       "text": "Whether the company's statement that passwords and PINs were not leaked holds up."
     },
     {
-      "text": "When the company will publish its full investigation results, and what compensation it will offer if customers' assets are harmed."
+      "text": "When the company will publish its full investigation results. It says it will consider compensation case by case if customers are harmed."
     }
   ],
   "figures": [
@@ -86,6 +86,12 @@
       "label": "First day data was taken",
       "detail": "Per the company's Dec 4 report; also Nov 15 to 16",
       "claim_id": "c016"
+    },
+    {
+      "value": "2,000 yen",
+      "label": "Apology payment per customer",
+      "detail": "To about 2.71M customers, per the company, Dec 11",
+      "claim_id": "c019"
     }
   ],
   "images": [
