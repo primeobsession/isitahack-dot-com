@@ -1,0 +1,129 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-uk-energy-sector-fsb-cyberattack",
+  "title": "Cyberattack on the UK energy sector attributed to Russia's FSB, June 2026",
+  "also_called": [
+    "the Russian cyberattack on UK energy",
+    "the FSB Centre 16 attack"
+  ],
+  "subject": {
+    "name": "UK energy sector",
+    "kind": "energy",
+    "about": "The UK government department responsible for the country's energy security is the Department for Energy Security and Net Zero (DESNZ), a ministerial department supported by 15 agencies and public bodies.",
+    "about_url": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero"
+  },
+  "lead_image": "uk-pylons",
+  "images": [
+    {
+      "id": "uk-pylons",
+      "title": "Electricity pylons near Pallancegate, Isle of Wight",
+      "file": "images/uk-pylons.jpg",
+      "alt": "A line of electricity pylons and overhead power lines crossing a mown field between woods under a blue sky.",
+      "caption": "Electricity pylons on the Isle of Wight, England. Not known to be involved in this incident: the government has not said what was attacked.",
+      "credit": "ITookSomePhotos, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Electricity_pylons_near_Pallancegate,_Isle_of_Wight,_England.jpg",
+      "sha256": "e0a5a066f279e746c502463be32095d62383538d9a0a19c48c634e7abd49f9a0",
+      "width": 1920,
+      "height": 1440
+    }
+  ],
+  "incident_type": "attack",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-06-01",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the UK government, the Department for Energy Security and Net Zero, Reuters, the BBC, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Nation-level",
+  "size_basis": "An attack on the UK's national energy infrastructure that the government attributes to a Russian state agency and has answered with sanctions. The government says its impact was limited and supplies were never at risk; what was hit has not been made public.",
+  "who_is_affected": "No effect on households or businesses has been reported: the government says energy supplies were never at risk and there was no risk of a blackout. Which energy company or site was attacked, in June 2026, has not been made public. Nothing needs doing by the public.",
+  "known": [
+    {
+      "text": "The UK prime minister said in remarks reported on Dec 14, 2026 that Britain is almost certain Russia's FSB carried out a cyberattack on the UK energy sector in June 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The government calls it the first known offensive cyberattack by the Russian state against the UK.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "The UK sanctioned the FSB's Centre 16, the unit it believes was responsible, on Dec 14, 2026.",
+      "claim_id": "c005"
+    },
+    {
+      "text": "The government says the same unit was behind an attack on Poland's energy grid in December 2025.",
+      "claim_id": "c007"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Which energy company or site was attacked, how long the attack lasted and who was affected.",
+      "question_id": "q003"
+    },
+    {
+      "text": "The evidence behind the attribution, which the government has not published.",
+      "question_id": "q001"
+    },
+    {
+      "text": "Whether the impact was as limited as the government says; nobody outside has been able to check.",
+      "question_id": "q002"
+    }
+  ],
+  "figures": [
+    {
+      "value": "June 2026",
+      "label": "When the attack happened",
+      "detail": "Made public on Dec 14, 2026",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Dec 14, 2026",
+      "label": "FSB Centre 16 sanctioned",
+      "detail": "Asset freeze under UK cyber sanctions",
+      "claim_id": "c005"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Who does the UK say carried out the attack?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What was hit, and were supplies affected?",
+      "group": "impact",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has the UK done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it linked to the attack on Poland's grid?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What does Russia say?",
+      "group": "denial",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the UK energy sector cyberattack"
+    }
+  ]
+}
