@@ -1,0 +1,7 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-12-12T20:06:00-05:00,2026-12-12T20:42:00-05:00,,stated,"An attacker breaks into Wantedly's servers through a flaw in one of its services and takes system credentials (10:06 to 10:42 a.m. Japan time, Dec 13)",c001,Times from Wantedly's second report.
+t002,2026-12-12T20:40:00-05:00,,,approximate,Wantedly finds traces of the intrusion and begins shutting down the servers and revoking the credentials (about 10:40 a.m. Japan time),c001,
+t003,2026-12-13T00:08:00-05:00,,,stated,Wantedly stops all of its services (2:08 p.m. Japan time),c006,
+t004,2026-12-13T01:00:00-05:00,,,approximate,Wantedly finds access to its GitHub using the stolen credentials (about 3 p.m. Japan time),c002,
+t005,2026-12-13T04:05:00-05:00,,,stated,Wantedly posts its first report (6:05 p.m. Japan time),c008,
+t006,2026-12-13T20:20:00-05:00,,,stated,"Wantedly posts its second report, with the data taken and a plan to restart services (10:20 a.m. Japan time, Dec 14)",c003,
