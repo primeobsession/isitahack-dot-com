@@ -43,7 +43,7 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "Nine states' health insurance sign-up sites went offline in the last week of enrollment for January coverage. Vimo says its platforms support more than 3 million residents a year; how many people could not enroll is not known.",
-  "who_is_affected": "People in Pennsylvania, Illinois, New Mexico, Minnesota, Nevada, New Jersey, Oregon, Virginia and Georgia who sign up for health coverage through their state marketplace. Some deadlines have moved; check your state marketplace's page. HealthCare.gov is working, CMS says.",
+  "who_is_affected": "People in Pennsylvania, Illinois, New Mexico, Minnesota, Nevada, New Jersey, Oregon, Virginia and Georgia who use their state marketplace. Some deadlines have moved. In Pennsylvania and Illinois, anything done on Dec 10, 2026 must be redone. HealthCare.gov is working, CMS says.",
   "known": [
     {
       "text": "Georgia's insurance commissioner says state technology systems around the country experienced unusual activity late on Dec 10, 2026, and took its portal down to add security measures.",
@@ -54,12 +54,16 @@
       "claim_id": "c006"
     },
     {
-      "text": "On the afternoon of Dec 13, 2026, Pennsylvania's, Illinois' and Nevada's sign-up sites still said enrollment was unavailable; Georgia's says it is fully operational again.",
+      "text": "Pennsylvania's and Illinois' sign-up sites say they were down from Dec 10 to Dec 13, 2026 and are back online; Nevada's still said it was not operational on Dec 14.",
       "claim_id": "c008"
     },
     {
       "text": "Pennsylvania and Georgia moved the deadline for Jan 1 coverage to Dec 22, 2026; Illinois and Nevada give Dec 31.",
       "claim_id": "c009"
+    },
+    {
+      "text": "Pennsylvania's and Illinois' marketplaces say they were down to address a security incident; neither says what it was.",
+      "claim_id": "c020"
     }
   ],
   "not_known": [
@@ -76,7 +80,7 @@
       "question_id": "q006"
     },
     {
-      "text": "When Pennsylvania's, Illinois' and Nevada's sign-up sites will be back. Vimo says it is working with them on timelines."
+      "text": "When Nevada's sign-up site will be back. Vimo says it is working with the state on a timeline."
     }
   ],
   "figures": [
