@@ -38,8 +38,8 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "A dating app used across South Korea that says it has had more than 7 million members since 2014; the leak reaches current members, former members and people awaiting screening. Linkhub has not said how many people are affected, so the real number may be far smaller.",
-  "who_is_affected": "Amanda members, former members and people who applied to join; Linkhub says not everyone lost the same information and it will tell each member what was leaked. It asks members to change their password and to ignore messages offering compensation or a leak check.",
+  "size_basis": "A dating app used across South Korea that says it has had more than 7 million members since 2014; the leak reaches members, former members, applicants and some non-members' phone numbers. Linkhub has not said how many people are affected, so the real number may be far smaller.",
+  "who_is_affected": "Amanda members, former members, applicants, and non-members whose numbers members saved; Linkhub says not everyone lost the same information and it will tell each member what was leaked. It asks members to change their password and to ignore messages offering compensation or a leak check.",
   "known": [
     {
       "text": "Linkhub, which runs Amanda, says an outside attacker used a security flaw in the app's admin functions to reach members' personal information between Nov 25 and Nov 29, 2026.",
@@ -52,6 +52,10 @@
     {
       "text": "It says former members and people awaiting sign-up screening are affected too.",
       "claim_id": "c003"
+    },
+    {
+      "text": "It says the phone numbers of people who never joined, saved in members' contacts, were leaked as well, some with the name the member saved.",
+      "claim_id": "c012"
     },
     {
       "text": "It says it has reported the leak to the Korea Internet & Security Agency and the Personal Information Protection Commission, and asked the police to investigate.",
