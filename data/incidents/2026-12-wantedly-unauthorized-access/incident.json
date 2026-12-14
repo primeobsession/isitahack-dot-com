@@ -1,0 +1,140 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-wantedly-unauthorized-access",
+  "title": "Wantedly unauthorised access and service shutdown, Japan, Dec 2026",
+  "also_called": [
+    "the Wantedly hack",
+    "the Wantedly data breach",
+    "the ウォンテッドリー unauthorised access"
+  ],
+  "subject": {
+    "name": "Wantedly",
+    "kind": "online-service",
+    "about": "Wantedly, Inc. is an IT company based in Minato, Tokyo. It runs Wantedly, a job-information website.",
+    "about_url": "https://ja.wikipedia.org/wiki/%E3%82%A6%E3%82%A9%E3%83%B3%E3%83%86%E3%83%83%E3%83%89%E3%83%AA%E3%83%BC"
+  },
+  "lead_image": "wt-notice",
+  "images": [
+    {
+      "id": "wt-notice",
+      "title": "Wantedly's notice of Dec 14, 2026",
+      "file": "images/wt-notice.jpg",
+      "alt": "The top of a notice on Wantedly's company website, in Japanese: the Wantedly name, the date 14 December 2026, and the title 'Notice and apology regarding unauthorised access to our services (second report)'.",
+      "caption": "Screenshot of Wantedly's notice, Dec 14, 2026.",
+      "credit": "Wantedly, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "f978b9ac9009a13bc3a2df5fc1aa6ce79d01dbd1a5783dc03da59910691ab73b",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c006"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-13",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Wantedly, the Personal Information Protection Commission, GitHub, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "One company's services, used across Japan, all stopped since Dec 13, 2026; data on about 5,500 users and 3,540 business contacts taken so far, by Wantedly's count. The count may grow as its investigation goes on.",
+  "who_is_affected": "Everyone who uses Wantedly, Wantedly Hire, Wantedly People, Mendy or the Engagement Suite, which are all stopped. About 5,500 users and 3,540 business contacts whose data was taken are being emailed from Dec 14. Users should watch for fake messages and change reused passwords.",
+  "known": [
+    {
+      "text": "Wantedly says an attacker used a flaw in one of its services to break into its servers on Dec 13, 2026, stole system credentials and used them to reach its cloud environment and data.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Wantedly says the stolen credentials were also used to get into its GitHub.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Wantedly says the data taken so far includes 5,472 users' names, 5,491 email addresses and details of 3,540 business contacts.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "All of Wantedly's services have been stopped since 2:08 p.m. Japan time on Dec 13, 2026.",
+      "claim_id": "c006"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who was behind the attack.",
+      "question_id": "q004"
+    },
+    {
+      "text": "What was in Wantedly's GitHub and whether anything was taken from it.",
+      "question_id": "q001"
+    },
+    {
+      "text": "When each service will be back; Wantedly aims for the week of Dec 14 or the week after.",
+      "question_id": "q003"
+    }
+  ],
+  "figures": [
+    {
+      "value": "5,491",
+      "label": "Email addresses taken",
+      "detail": "And 5,472 names, by Wantedly's count so far",
+      "claim_id": "c003"
+    },
+    {
+      "value": "3,540",
+      "label": "Business contacts affected",
+      "detail": "Staff of companies using Wantedly Hire",
+      "claim_id": "c003"
+    },
+    {
+      "value": "Dec 13, 2026",
+      "label": "All services stopped",
+      "detail": "2:08 p.m. Japan time",
+      "claim_id": "c006"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Wantedly hacked? What the company says",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is Wantedly back?",
+      "group": "status",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has Wantedly done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What should users do?",
+      "group": "advice",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Wantedly breach"
+    }
+  ]
+}
