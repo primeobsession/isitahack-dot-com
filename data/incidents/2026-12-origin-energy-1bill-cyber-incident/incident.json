@@ -1,0 +1,129 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-origin-energy-1bill-cyber-incident",
+  "title": "Origin Energy's 1Bill cyber security incident, Dec 2026",
+  "also_called": [
+    "the 1Bill data breach",
+    "the Origin Energy 1Bill hack",
+    "Origin Energy's second data breach"
+  ],
+  "subject": {
+    "name": "Origin Energy",
+    "kind": "energy",
+    "about": "Origin Energy is an Australian company listed on the Australian Securities Exchange, with headquarters in Sydney. It generates electricity and sells electricity and natural gas to homes and businesses.",
+    "about_url": "https://en.wikipedia.org/wiki/Origin_Energy"
+  },
+  "no_photo": "Wikimedia Commons answered HTTP 429 to every search, twice a minute apart, on Dec 14, 2026. Origin's site served its 404 page even for its home page and 1Bill's site did not load, so neither could be screenshotted.",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c002"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-14",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Origin Energy, 1Bill, Capital Brief, NCA NewsWire, SmartCompany, Kalkine Media, Grafa, the Australian Securities Exchange, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "One household bill management service, owned by one of Australia's largest energy retailers, used by people across Australia. Origin has not said how many people use 1Bill or whether any of their data was taken.",
+  "who_is_affected": "People who have used 1Bill to manage household bills or connect and compare utilities. 1Bill's systems were offline on Dec 14, 2026. Origin advises 1Bill users to watch for scam emails, texts and calls. Origin says its own customers' accounts run on separate systems.",
+  "known": [
+    {
+      "text": "Origin Energy says someone gained unauthorised access to the customer systems of its subsidiary 1Bill, found through Origin's own security testing.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "1Bill's systems were taken offline as a precaution on Dec 14, 2026.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Origin has notified the Australian Cyber Security Centre and will engage with the privacy regulator.",
+      "claim_id": "c005"
+    },
+    {
+      "text": "Origin advises people who have used 1Bill to watch for scam emails, texts and calls.",
+      "claim_id": "c006"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "When and how the access happened, and who was behind it.",
+      "question_id": "q001"
+    },
+    {
+      "text": "Whether any customer data was taken, what kind, and how many people use 1Bill.",
+      "question_id": "q002"
+    },
+    {
+      "text": "When 1Bill will be back online.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Whether it is connected to the other attacks on Australian companies in December 2026.",
+      "question_id": "q005"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 14, 2026",
+      "label": "Origin's announcement",
+      "detail": "8:58 a.m. Sydney time, to the ASX",
+      "claim_id": "c010"
+    },
+    {
+      "value": "Offline",
+      "label": "1Bill's systems",
+      "detail": "Taken offline as a precaution",
+      "claim_id": "c002"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was 1Bill hacked? What Origin says",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is 1Bill down?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was data taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has Origin done, and what should 1Bill users do?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Has Origin been breached before, and is this part of a wider wave?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is 1Bill?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the 1Bill cyber security incident"
+    }
+  ]
+}
