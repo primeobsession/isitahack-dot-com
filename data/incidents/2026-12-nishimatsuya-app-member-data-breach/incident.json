@@ -1,0 +1,130 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-nishimatsuya-app-member-data-breach",
+  "title": "Nishimatsuya app member data breach, Japan, Dec 2026",
+  "also_called": [
+    "the Nishimatsuya data leak",
+    "the Nishimatsuya app breach"
+  ],
+  "subject": {
+    "name": "Nishimatsuya",
+    "kind": "other",
+    "about": "Nishimatsuya Chain is a Japanese chain of shops selling baby and children's goods, based in Himeji, Hyogo. It had 1,198 stores in August 2026 and is listed on the Prime market of the Tokyo Stock Exchange.",
+    "about_url": "https://www.24028.jp/company/outline"
+  },
+  "lead_image": "nishimatsuya-kumata",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-08",
+  "service": {
+    "state": "partly-back",
+    "claim_id": "c006"
+  },
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Nishimatsuya Chain, Japan's Personal Information Protection Commission, TechnoEdge, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Nishimatsuya is one of Japan's largest chains for baby and children's goods, and it says up to about 2.14 million app and online store member records leaked. It says names, addresses, card details and passwords were not among them.",
+  "who_is_affected": "Members of the Nishimatsuya app and online store, including former members: up to about 2.14 million records, the company says. The app has been stopped since Dec 8, 2026. The company will email each affected member and advises caution with suspicious emails.",
+  "known": [
+    {
+      "text": "Nishimatsuya Chain says a third party gained unauthorised access to the system behind its app on Dec 7 and 8, 2026, and that member information of the app and online store leaked.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The company says up to about 2.14 million member records leaked, including former members.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "It says the data includes email addresses, nicknames, postcodes, expected months of birth, and the sex and birth month of members' children.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "It stopped the app on Dec 8 with no date to restart it; the online store was back to normal on Dec 10.",
+      "claim_id": "c006"
+    },
+    {
+      "text": "It is reporting to Japan's privacy regulator and the police, and will email each affected member.",
+      "claim_id": "c007"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who was behind the access and how they got in. Nobody has been named and no claim of responsibility has been reported.",
+      "question_id": "q006"
+    },
+    {
+      "text": "Whether names, addresses, card details or passwords were safe. The company says so; nobody outside it has said the same.",
+      "question_id": "q002"
+    },
+    {
+      "text": "How many people the up to 2.14 million records belong to, and when the app will restart."
+    }
+  ],
+  "figures": [
+    {
+      "value": "2.14 million",
+      "label": "Member records leaked, at most (about)",
+      "detail": "The company's count, including former members",
+      "claim_id": "c002"
+    },
+    {
+      "value": "Dec 7-8, 2026",
+      "label": "Unauthorised access",
+      "detail": "Detected Dec 8; announced Dec 11",
+      "claim_id": "c001"
+    }
+  ],
+  "images": [
+    {
+      "id": "nishimatsuya-kumata",
+      "title": "Nishimatsuya store in Kumata, Japan",
+      "file": "images/nishimatsuya-kumata.jpg",
+      "alt": "A single-storey shop at dusk with pink pillars and a pale front, its sign reading BABY KIDS and the store name in Japanese, behind a pedestrian crossing, traffic lights and overhead power lines.",
+      "caption": "A Nishimatsuya store in Kumata, September 2020. The breach involved the system behind the company's app, not this store.",
+      "credit": "Mr.ちゅらさん, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Nishimatsuya_Kumata.jpg",
+      "sha256": "c8c723d2784ce9b6b01de033ab045f77f17d537403d0e1bd1cc1829598d02396",
+      "width": 1920,
+      "height": 1440
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was the Nishimatsuya app hacked?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How many people are affected?",
+      "group": "impact",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is Nishimatsuya doing?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Nishimatsuya app breach"
+    }
+  ]
+}
