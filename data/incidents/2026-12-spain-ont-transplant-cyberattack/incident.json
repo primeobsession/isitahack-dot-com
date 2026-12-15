@@ -32,25 +32,25 @@
   "answer_group": "hack-stated",
   "service": {
     "state": "down",
-    "claim_id": "c006"
+    "claim_id": "c013"
   },
   "status": "monitoring",
   "incident_date": "2026-12-11",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Organización Nacional de Trasplantes, Spain's Ministry of Health, the National Cryptologic Centre, Cadena SER, El País, EFE, El Periódico, elDiario.es, El Debate, Infobae, El Correo Gallego, MuySeguridad, El Español, Wikimedia Commons, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Organización Nacional de Trasplantes, Spain's Ministry of Health, the National Cryptologic Centre, Cadena SER, El País, EFE, El Periódico, elDiario.es, El Debate, Infobae, El Correo Gallego, MuySeguridad, El Español, Europa Press, Infosalus, Wikimedia Commons, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "The national body that coordinates every organ transplant in Spain had remote access to its information systems cut. The ONT and the ministry say transplants continue by phone and a backup system; no delayed or cancelled transplant has been reported, and whether any data was taken is not known.",
-  "who_is_affected": "Hospitals and transplant teams across Spain, which use the ONT's systems to coordinate donations, and patients waiting for transplants. The ONT and the ministry say transplants continue, with donor matching by phone. Whether any data was taken is not known.",
+  "size_basis": "The national body that coordinates every organ transplant in Spain has had its information systems closed to the outside since Dec 11, 2026. The ONT says 78 transplants went ahead from Dec 11 to 13; whether any data was taken is not known.",
+  "who_is_affected": "Hospitals and transplant teams across Spain, which use the ONT's systems to coordinate donations, and patients waiting for transplants. The ONT says transplants go on, with donor matching by phone: 78 from Dec 11 to 13, 2026. Whether any data was taken is not known.",
   "known": [
     {
       "text": "The ONT's director says it had a security problem in its information systems on Dec 11, 2026, which she called a cyberattack.",
       "claim_id": "c002"
     },
     {
-      "text": "The ONT cut remote access to the information systems it uses to communicate with hospitals, for a time it could not yet set.",
-      "claim_id": "c006"
+      "text": "The ONT's director said on Dec 14, 2026 that its information systems were still closed to the outside and running slowed on a backup system.",
+      "claim_id": "c013"
     },
     {
       "text": "The ONT is the government body that coordinates organ donation and transplants across Spain.",
@@ -77,6 +77,12 @@
       "label": "The ONT reports a security problem",
       "detail": "Remote access to its systems cut the same day",
       "claim_id": "c006"
+    },
+    {
+      "value": "78",
+      "label": "Transplants Dec 11 to 13",
+      "detail": "From 34 donations, by the ONT's account",
+      "claim_id": "c014"
     },
     {
       "value": "6,334",
