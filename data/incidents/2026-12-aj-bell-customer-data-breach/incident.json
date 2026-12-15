@@ -1,0 +1,121 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-aj-bell-customer-data-breach",
+  "title": "AJ Bell customer data breach, Dec 2026",
+  "also_called": [
+    "the AJ Bell cyber-attack",
+    "the AJ Bell data breach"
+  ],
+  "subject": {
+    "name": "AJ Bell",
+    "kind": "finance",
+    "about": "AJ Bell is a British company, listed on the London Stock Exchange, that runs online investment platforms and stockbroking services. People use it to hold and trade investments in pensions (SIPPs), ISAs and dealing accounts, directly or through financial advisers.",
+    "about_url": "https://en.wikipedia.org/wiki/AJ_Bell"
+  },
+  "lead_image": "exchange-quay-salford",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-11",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by AJ Bell, Hargreaves Lansdown, the BBC, the Guardian, AOL, the Information Commissioner's Office, the Financial Conduct Authority, the National Cyber Security Centre, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "AJ Bell is one of the UK's largest investment platforms, with 800,000 customers according to the Guardian. It says only a small number of them were affected and has given no count.",
+  "who_is_affected": "A small number of AJ Bell customers, whom the company says it is contacting. It has not said how many or what information was reached. It says customer assets and investments remain secure. Customers can watch for unexpected calls, emails or messages about the breach, which scammers may send.",
+  "known": [
+    {
+      "text": "AJ Bell says information on a small number of customers was accessible to an unauthorised third party.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says it is contacting the affected customers to explain what happened.",
+      "claim_id": "c005"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many customers are affected and what information was reached.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Who was behind it, how they got in, and whether it is linked to the Hargreaves Lansdown breach.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Whether customer money is safe. AJ Bell says assets and investments remain secure; nobody outside it has said the same.",
+      "question_id": "q002"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 11, 2026",
+      "label": "Incident began",
+      "detail": "According to AJ Bell, as reported by the BBC",
+      "claim_id": "c002"
+    },
+    {
+      "value": "Not given",
+      "label": "Customers affected",
+      "detail": "AJ Bell says a small number",
+      "claim_id": "c003"
+    }
+  ],
+  "images": [
+    {
+      "id": "exchange-quay-salford",
+      "title": "Exchange Quay, Salford",
+      "file": "images/exchange-quay-salford.jpg",
+      "alt": "Glass office buildings at Exchange Quay in Salford behind a large orange sculpture bearing the words Exchange Quay, under a blue sky with clouds.",
+      "caption": "Exchange Quay in Salford, where AJ Bell has its head office, June 2016. The photograph shows the office area, not anything involved in the incident.",
+      "credit": "Ardfern, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Exchange_Quay,_Salford,_June_2016_(01).JPG",
+      "sha256": "b666ec8f8a9af1daeeaccce003fd3a52d93c3b9004e855857944b8f983629095",
+      "width": 1920,
+      "height": 1440
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was AJ Bell hacked?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Whose data was reached?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is my money safe?",
+      "group": "impact",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is AJ Bell doing?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How big is AJ Bell?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the AJ Bell breach"
+    }
+  ]
+}
