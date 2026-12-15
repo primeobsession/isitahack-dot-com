@@ -32,8 +32,8 @@
   "incident_type": "breach",
   "answer_group": "hack-stated",
   "service": {
-    "state": "down",
-    "claim_id": "c002"
+    "state": "partly-back",
+    "claim_id": "c021"
   },
   "status": "monitoring",
   "incident_date": "2026-12-01",
@@ -43,14 +43,14 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "Retain24's gift cards are used at about 130 retail chains in Scandinavia, and many have not been usable since Dec 1, 2026, in the weeks before Christmas. The company has not said how many cards or people are affected.",
-  "who_is_affected": "People holding or wanting to buy gift cards that run on Retain24, such as Nordstan's in Gothenburg: those cards cannot be bought, used or checked for now. Anyone who gave an email address or phone number with a gift card should be wary of messages about it.",
+  "who_is_affected": "People with gift cards that run on Retain24. Some shops, such as SkiStar, sell new cards again from Dec 14, 2026, but older cards need new codes first; Nordstan's still cannot be used. Anyone who gave an email address or phone number with a gift card should be wary of messages about it.",
   "known": [
     {
       "text": "Awardit, which owns Retain24, says an unauthorised party got access to information about gift cards in Retain24's system.",
       "claim_id": "c001"
     },
     {
-      "text": "Since Dec 1, 2026, gift cards on the platform cannot be bought, used or checked, Nordstan says; the company has paused sales.",
+      "text": "Gift cards on the platform stopped working on Dec 1, 2026; Nordstan says its cards still cannot be bought, used or checked.",
       "claim_id": "c002"
     },
     {
@@ -60,6 +60,10 @@
     {
       "text": "Nordstan says the supplier aims to restart the system on Dec 18, 2026, a date it calls provisional.",
       "claim_id": "c003"
+    },
+    {
+      "text": "SkiStar and Naturkompaniet say new gift cards can be bought again from Dec 14, 2026; older cards need new codes or cannot yet be used.",
+      "claim_id": "c021"
     }
   ],
   "not_known": [
@@ -84,7 +88,7 @@
     {
       "value": "Dec 1",
       "label": "Gift cards stopped working",
-      "detail": "Still not working at Nordstan on Dec 14, 2026",
+      "detail": "Still stopped at Nordstan on Dec 15, 2026; some shops sell new cards from Dec 14",
       "claim_id": "c002"
     },
     {
