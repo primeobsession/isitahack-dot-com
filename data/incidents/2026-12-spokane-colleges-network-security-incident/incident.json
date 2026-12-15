@@ -1,0 +1,123 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-spokane-colleges-network-security-incident",
+  "title": "Spokane Colleges network security incident and outage, Dec 2026",
+  "also_called": [
+    "the Community Colleges of Spokane outage",
+    "the Spokane Colleges cyber incident"
+  ],
+  "subject": {
+    "name": "Spokane Colleges",
+    "kind": "other",
+    "about": "Community Colleges of Spokane, known as Spokane Colleges, is a public community college district in Spokane, Washington, founded in 1963. It runs Spokane Community College and Spokane Falls Community College and serves over 28,000 students a year across Eastern Washington.",
+    "about_url": "https://en.wikipedia.org/wiki/Community_Colleges_of_Spokane"
+  },
+  "lead_image": "spokane-community-college",
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "service": {
+    "state": "down",
+    "claim_id": "c003"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-14",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Spokane Colleges, Spokane Community College, Spokane Falls Community College, KXLY, KHQ, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Local",
+  "size_basis": "One college district, with over 28,000 students a year, whose websites, phones and computer services are offline. Whether any data was reached is not known.",
+  "who_is_affected": "Students, staff and faculty of Spokane Community College and Spokane Falls Community College, who cannot use the colleges' websites, phones and computer services for several days from Dec 14, 2026. Canvas, ctcLink and Office 365 can be reached through links on the colleges' temporary home page.",
+  "known": [
+    {
+      "text": "Spokane Colleges says it had a serious network security incident on Dec 14, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It took all its computer services, websites, phones and internet offline, and expects the outage to last several days.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "It has set up an Emergency Operations Center at Spokane Community College.",
+      "claim_id": "c005"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What the security incident was, whether anyone got into the colleges' systems, and who was behind it.",
+      "question_id": "q001"
+    },
+    {
+      "text": "Whether student or staff data was taken.",
+      "question_id": "q003"
+    },
+    {
+      "text": "When the websites and phones will be back. The colleges have said only that it will take several days.",
+      "question_id": "q002"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 14, 2026",
+      "label": "Computer services taken offline",
+      "detail": "Websites, phones and internet",
+      "claim_id": "c002"
+    },
+    {
+      "value": "Several days",
+      "label": "Expected outage",
+      "detail": "The colleges' estimate on Dec 14",
+      "claim_id": "c002"
+    }
+  ],
+  "images": [
+    {
+      "id": "spokane-community-college",
+      "title": "Spokane Community College",
+      "file": "images/spokane-community-college.jpg",
+      "alt": "The entrance drive to Spokane Community College, with trees on the left, a low building with the college's name, a flagpole and a tall concrete clock tower on the right, under a clear blue sky.",
+      "caption": "Spokane Community College, one of the district's two colleges, June 2021.",
+      "credit": "T85cr1ft19m1n, CC0, via Wikimedia Commons",
+      "rights": "public-domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:SpokaneCommunityCollege.jpg",
+      "sha256": "3f4b3b6dffd53f52b018ab222166eb2c667891fbfaded795d50d30d28270f4c1",
+      "width": 1920,
+      "height": 1278
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was it a cyberattack?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is down, and is it back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What does it mean for students?",
+      "group": "impact",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What are the colleges doing?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Spokane Colleges outage"
+    }
+  ]
+}
