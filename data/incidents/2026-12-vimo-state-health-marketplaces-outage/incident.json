@@ -32,7 +32,7 @@
   "incident_type": "outage",
   "answer_group": "unclear",
   "service": {
-    "state": "partly-back",
+    "state": "back",
     "claim_id": "c008"
   },
   "status": "monitoring",
@@ -54,11 +54,11 @@
       "claim_id": "c006"
     },
     {
-      "text": "Pennsylvania's and Illinois' sign-up sites say they were down from Dec 10 to Dec 13, 2026 and are back online; Nevada's still said it was not operational on Dec 14.",
+      "text": "Pennsylvania's, Illinois' and Nevada's sign-up sites say they are back online, Nevada's from the evening of Dec 14, 2026; Vimo says the other six states were restored on Dec 12.",
       "claim_id": "c008"
     },
     {
-      "text": "Pennsylvania and Georgia moved the deadline for Jan 1 coverage to Dec 22, 2026; Illinois and Nevada give Dec 31.",
+      "text": "Pennsylvania and Georgia moved the deadline for Jan 1 coverage to Dec 22, 2026; Illinois and Nevada give Dec 31, and Nevada has extended open enrollment to Jan 31, 2027.",
       "claim_id": "c009"
     },
     {
@@ -78,9 +78,6 @@
     {
       "text": "Who was behind it, and how.",
       "question_id": "q006"
-    },
-    {
-      "text": "When Nevada's sign-up site will be back. Vimo says it is working with the state on a timeline."
     }
   ],
   "figures": [
