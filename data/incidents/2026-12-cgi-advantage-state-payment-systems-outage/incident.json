@@ -33,7 +33,7 @@
   "answer_group": "hack-stated",
   "service": {
     "state": "partly-back",
-    "claim_id": "c032"
+    "claim_id": "c041"
   },
   "status": "monitoring",
   "incident_date": "2026-12-08",
@@ -54,8 +54,8 @@
       "claim_id": "c004"
     },
     {
-      "text": "Illinois says its statewide accounting system, which pays state employees, retirees and suppliers, went offline; on Dec 10, 2026 it said restoration was under way.",
-      "claim_id": "c005"
+      "text": "Illinois says its accounting system, SAMS, came back online on Dec 12, 2026; its payroll ran through a workaround.",
+      "claim_id": "c037"
     },
     {
       "text": "Colorado's state finance system was taken offline by the vendor that manages it, to address a potential security issue, its own page says.",
@@ -80,7 +80,7 @@
       "question_id": "q002"
     },
     {
-      "text": "When each state's system will be back, and when delayed paychecks and payments will go out.",
+      "text": "Whether Colorado's finance system is back (its page names only a vendor portal offline) and when Nevada's is fully back. Illinois and Iowa say theirs are restored; Maine's is back, reports say.",
       "question_id": "q004"
     },
     {
