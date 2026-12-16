@@ -1,7 +1,7 @@
 {
   "format_version": 1,
   "slug": "2026-11-nvidia-gentlemen-ransomware-claim",
-  "title": "Nvidia ransomware claim by The Gentlemen, Nov 2026",
+  "title": "Nvidia ransomware extortion claims, Nov-Dec 2026",
   "also_called": [
     "the Nvidia hack claim",
     "the Nvidia ransomware countdown",
@@ -42,7 +42,7 @@
   "who_is_affected": "No one is known to be affected. Nvidia says it has no indication that a ransomware group has customer or employee data, and nothing suggests Nvidia graphics cards, drivers or services need any action from users.",
   "known": [
     {
-      "text": "The Gentlemen ransomware group listed Nvidia on its leak site on Nov 18, 2026, with a countdown ending Nov 28. This shows the claim exists, not that data was taken.",
+      "text": "A ransomware group listed Nvidia on its leak site on Nov 18, 2026, with a countdown ending Nov 28. This shows the claim exists, not that data was taken.",
       "claim_id": "c001"
     },
     {
@@ -64,11 +64,11 @@
       "question_id": "q004"
     },
     {
-      "text": "Whether the samples The Gentlemen released after Nov 28, 2026, or the files INC Ransom claims on Dec 3, are real Nvidia data. No outlet has said it verified them.",
+      "text": "Whether the samples the first group released after Nov 28, 2026, or the files the second group claims on Dec 3, are real Nvidia data. No outlet has said it verified them.",
       "question_id": "q003"
     },
     {
-      "text": "Whether INC Ransom's files are separate from The Gentlemen's or the same.",
+      "text": "Whether the second group's files are separate from the first group's or the same.",
       "question_id": "q006"
     },
     {
@@ -85,7 +85,7 @@
     },
     {
       "value": "650 GB",
-      "label": "Data INC Ransom claims to have",
+      "label": "Data the second group claims to have",
       "detail": "Its own claim of Dec 3, not verified",
       "claim_id": "c011"
     },
@@ -116,7 +116,7 @@
     },
     {
       "type": "claims",
-      "title": "Who are The Gentlemen?",
+      "title": "Who is behind the first claim?",
       "group": "group",
       "open": true
     },
