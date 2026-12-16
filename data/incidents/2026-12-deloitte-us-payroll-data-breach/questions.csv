@@ -1,5 +1,5 @@
 question_id,kind,question_text,state,answer_text,label,claim_ids,rumor_type,what_would_settle_it,opened_at,answered_at
 q001,question,Was Deloitte hacked? What happened to its US payroll data?,answered,"Yes, by its own account: Deloitte said on Dec 11, 2026 that a cybersecurity incident at its US business involved staff payroll records. Its email to staff dates the break-in to Sep 21. It has not said how many people, which details, or who.",Confirmed,c001;c002,,,2026-12-13T05:31:33-05:00,2026-12-13T05:31:33-05:00
-q002,question,"Which details were taken, and how many Deloitte staff are affected?",open,,,c001;c003,,"Deloitte saying what data and how many people, or breach notices filed with US state attorneys general.",2026-12-13T05:31:33-05:00,
+q002,question,"Which details were taken, and how many Deloitte staff are affected?",open,,,c001;c003;c009,,"Deloitte saying what data and how many people, or breach notices filed with US state attorneys general.",2026-12-13T05:31:33-05:00,
 q003,question,Were Deloitte's clients affected?,open,,,c004,,"Someone besides Deloitte, such as a regulator or a client, saying whether client data or systems were touched.",2026-12-13T05:31:33-05:00,
-q004,question,Who was behind the Deloitte breach?,open,,,c002,,"Deloitte, law enforcement or a credible investigator naming who did it.",2026-12-13T05:31:33-05:00,
+q004,question,Who was behind the Deloitte breach?,open,,,c011,,"Deloitte, law enforcement or a credible investigator naming who did it.",2026-12-13T05:31:33-05:00,
