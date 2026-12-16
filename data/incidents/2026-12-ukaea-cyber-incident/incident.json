@@ -32,7 +32,7 @@
   "answer_group": "unclear",
   "service": {
     "state": "down",
-    "claim_id": "c007"
+    "claim_id": "c014"
   },
   "status": "monitoring",
   "incident_date": "2026-12-10",
@@ -42,7 +42,7 @@
   "verdict_approved_at": null,
   "size": "Local",
   "size_basis": "One national research body: UKAEA closed some of its own Microsoft services, which its staff use, and some of its work was reported suspended. No public service or power supply depends on these systems, and UKAEA has not said whether any data was taken.",
-  "who_is_affected": "UKAEA's own staff, who are told to stay in touch with their line managers about how they can work while some Microsoft services are closed. Members of the public do not use these systems. UKAEA says its sites remain safe and secure, and it has not said whether anyone's personal data was involved.",
+  "who_is_affected": "UKAEA's own staff, whose access to its IT systems has been stopped while recovery goes on; some use a protected system and in-person work is encouraged. The public does not use these systems. UKAEA says its sites are safe and has not said whether anyone's data was involved.",
   "known": [
     {
       "text": "UKAEA says a cyber security incident led it to close some of its Microsoft services as a precaution on Dec 10, 2026.",
@@ -55,6 +55,10 @@
     {
       "text": "UKAEA is a fusion research body; it does not run power stations or work on weapons.",
       "claim_id": "c012"
+    },
+    {
+      "text": "UKAEA says it has stopped all staff access to its IT systems while it speeds up recovery, giving some staff a protected system.",
+      "claim_id": "c014"
     }
   ],
   "not_known": [
