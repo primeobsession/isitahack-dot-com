@@ -42,7 +42,7 @@
   "verdict_approved_at": null,
   "size": "Local",
   "size_basis": "One university: its students and staff lost Wi-Fi, library services and other systems over the weekend of Dec 12-13, 2026, during the December exams. Most services were back by that evening. Whether any data was taken is not known.",
-  "who_is_affected": "Trinity College Dublin's students and staff. Exams go ahead as scheduled, with computer-based exams on paper. On Dec 14, 2026 campus printing was still unavailable, campus cafés took cash only, and some library services, such as Click and Collect, were not working.",
+  "who_is_affected": "Trinity College Dublin's students and staff. Exams go ahead as scheduled, with computer-based exams on paper. On Dec 16, 2026 Trinity listed its staff wired network, VPN, student records and finance systems as unavailable; printing, the library and college websites were partial.",
   "known": [
     {
       "text": "Trinity College Dublin says an external cybersecurity incident disrupted some of its systems over the weekend of Dec 12-13, 2026.",
@@ -53,7 +53,7 @@
       "claim_id": "c002"
     },
     {
-      "text": "By Dec 14, Trinity had its website, Wi-Fi, email, Blackboard, Teams and library website back; printing, card payments on campus and some library services were not.",
+      "text": "On Dec 16, Trinity listed Wi-Fi, email, Teams and its learning platform as available; its staff wired network, VPN, student records and finance systems were not.",
       "claim_id": "c003"
     },
     {
@@ -87,9 +87,9 @@
       "claim_id": "c001"
     },
     {
-      "value": "Dec 14",
-      "label": "Most services back",
-      "detail": "Website, Wi-Fi and library website; printing and some library services not",
+      "value": "Dec 16",
+      "label": "Core services back, some not",
+      "detail": "Wi-Fi, email, Teams, learning platform; staff wired network, VPN not",
       "claim_id": "c003"
     }
   ],
