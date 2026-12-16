@@ -32,8 +32,8 @@
   "incident_type": "breach",
   "answer_group": "hack-stated",
   "service": {
-    "state": "down",
-    "claim_id": "c005"
+    "state": "partly-back",
+    "claim_id": "c040"
   },
   "status": "monitoring",
   "incident_date": "2026-11-27",
@@ -43,7 +43,7 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "College Board says it reaches more than 7 million students a year, and CSS Profile is used by colleges across the US to award their own financial aid. It says only a small subset of users had account details exposed and has given no number.",
-  "who_is_affected": "Students, families and staff with College Board accounts. CSS Profile and its IDOC upload service are unavailable; students can sign up again since Dec 11, 2026. Existing accounts work with fewer features and need a password reset first. Dec 5 SAT scores are due on Dec 18.",
+  "who_is_affected": "Students, families and staff with College Board accounts. CSS Profile and its IDOC upload service are unavailable; accounts for students and professionals were fully restored on Dec 15, 2026. Existing accounts may need a password reset first. Dec 5 SAT scores are due on Dec 18.",
   "known": [
     {
       "text": "College Board says it found unauthorized activity affecting certain user accounts and products, and disclosed it on Nov 27, 2026.",
@@ -58,7 +58,7 @@
       "claim_id": "c003"
     },
     {
-      "text": "CSS Profile and IDOC are unavailable; College Board is targeting the next several weeks to restore some CSS Profile functions. Students have been able to create new accounts again since Dec 11, 2026.",
+      "text": "CSS Profile and IDOC are still unavailable on Dec 16, 2026; student and professional accounts were fully restored on Dec 15, College Board says.",
       "claim_id": "c005"
     }
   ],
@@ -88,7 +88,7 @@
     {
       "value": "Nov 27",
       "label": "College Board discloses the incident",
-      "detail": "Notice last updated 9:00 PM ET Dec 11",
+      "detail": "Notice last updated 4:00 PM ET Dec 15",
       "claim_id": "c001"
     },
     {
