@@ -32,7 +32,7 @@
   "answer_group": "hack-stated",
   "service": {
     "state": "partly-back",
-    "claim_id": "c044"
+    "claim_id": "c049"
   },
   "status": "monitoring",
   "incident_date": "2026-12-10",
@@ -63,7 +63,7 @@
   ],
   "not_known": [
     {
-      "text": "How attackers got in and whether data was taken. Two hypotheses for the way in are being checked, the minister says; a Microsoft flaw is far from confirmed. No leak is confirmed.",
+      "text": "Whether data was taken. Officials say the way in was a trade union's application and that the attacker may have taken data; nothing is confirmed.",
       "question_id": "q005"
     },
     {
@@ -71,7 +71,7 @@
       "question_id": "q004"
     },
     {
-      "text": "Whether the Citizen Portal, the Public Administration Portal and eDoklady work for everyone again. They began to be opened to users gradually on the evening of Dec 12, 2026.",
+      "text": "Whether the ministry's internal systems, email and website are back. Officials said on Dec 14 that could take weeks.",
       "question_id": "q002"
     },
     {
