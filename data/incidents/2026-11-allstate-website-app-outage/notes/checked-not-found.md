@@ -11,3 +11,9 @@ Update, Dec 9, 2026:
 - An SEC Form 8-K about a cybersecurity incident: none. The latest 8-K is dated Nov 19.
 - Any claim of responsibility, or a statement from a regulator or law enforcement: none found.
 - Any report that the agents' eAgent system is back: none found.
+
+Update, Dec 16, 2026:
+
+- A statement from Allstate on its cause: found. Its Dec 15 SEC Form 8-K and customer letter say suspicious activity from Nov 18 was AI-driven cyberattacks.
+- An SEC Form 8-K about a cybersecurity incident: found, filed Dec 15.
+- Still not found: how the attackers got in, who they were, any claim of responsibility or ransom demand, whether customer data was accessed, and a statement that the agents systems are fully back.
