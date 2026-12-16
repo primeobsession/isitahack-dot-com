@@ -1,7 +1,8 @@
 event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
 t001,2026-12-11,,Around midday,approximate,"The ministry switches biznes.gov.pl off as a precaution after detecting a cyberattack, and tells the Internal Security Agency",c003,
 t002,2026-12-11,,,stated,"The digital affairs minister says the attack was identified and stopped, and sets up a team to check other state services connected to the portal",c004,
-t003,2026-12-12,,,stated,"The ministry starts bringing the portal back step by step; business registration and e-Doręczenia are available again",c005,
-t004,2026-12-13T18:15:00+01:00,,About 6:15 p.m.,approximate,"The portal's home page says its online services are currently unavailable",c008,
-t005,2026-12-13T19:14:00+01:00,,About 7:14 p.m.,approximate,"The portal's home page notice now says only the e-Doręczenia electronic delivery service is unavailable",c009,
+t003,2026-12-12,,,stated,The ministry starts bringing the portal back step by step; business registration and e-Doręczenia are available again,c005,
+t004,2026-12-13T18:15:00+01:00,,About 6:15 p.m.,approximate,The portal's home page says its online services are currently unavailable,c008,
+t005,2026-12-13T19:14:00+01:00,,About 7:14 p.m.,approximate,The portal's home page notice now says only the e-Doręczenia electronic delivery service is unavailable,c009,
 t006,2026-12-13T22:15:00+01:00,,About 10:15 p.m.,approximate,The portal's home page no longer carries the notice that e-delivery is unavailable,c010,
+t007,2026-12-16T19:05:00+01:00,,About 7:05 p.m.,approximate,The portal's home page shows a planned service-break notice (6 p.m. Dec 16 to 0:25 a.m. Dec 17) and no e-delivery problem warning,c012,
