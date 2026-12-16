@@ -41,7 +41,7 @@
   "who_is_affected": "People who ordered online from dm, HEMA, JBC or Hornbach between Sep 10 and Oct 22, 2026, from Power in the Nordics, or from Noel Leeming, Rebel Sport, Briscoes or Animates in New Zealand. Expect fake emails that look like a retailer's; dm never asks for passwords by email.",
   "known": [
     {
-      "text": "Bazaarvoice says an unauthorised party used a third party's credentials to get into one of its cloud environments from Oct 15 to 22, 2026, and that it found out on Nov 24.",
+      "text": "Bazaarvoice says an unauthorised party used a third party's compromised integration access to get into one of its cloud environments from Oct 15 to 22, 2026, and that it found out on Nov 24.",
       "claim_id": "c020"
     },
     {
@@ -71,7 +71,7 @@
       "question_id": "q004"
     },
     {
-      "text": "Whose credentials were used to get in. Bazaarvoice names a group called n0n as the attacker; nobody outside it has confirmed that.",
+      "text": "Whose access was used to get in. A group has claimed responsibility, Bazaarvoice says; nobody outside it has confirmed who did it.",
       "question_id": "q006"
     }
   ],
