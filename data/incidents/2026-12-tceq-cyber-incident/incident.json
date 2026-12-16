@@ -16,11 +16,11 @@
   "answer_group": "hack-stated",
   "service": {
     "state": "partly-back",
-    "claim_id": "c023"
+    "claim_id": "c028"
   },
   "status": "monitoring",
   "incident_date": "2026-12-02",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Texas Commission on Environmental Quality, Texas Cyber Command, the Texas Department of Information Resources, the Employees Retirement System of Texas, the Texas Tribune, FOX 4, the Fort Worth Star-Telegram, FOX 7 Austin, The Record, Bloomberg, Public Citizen, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Texas Commission on Environmental Quality, Texas Cyber Command, the Texas Department of Information Resources, the Employees Retirement System of Texas, the Texas Tribune, FOX 4, the Fort Worth Star-Telegram, FOX 7 Austin, The Record, Bloomberg, The Texan, Public Citizen, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
@@ -41,21 +41,21 @@
       "claim_id": "c004"
     },
     {
-      "text": "On Dec 5, 2026 the website showed only a temporary home page, saying TCEQ is responding to a cyber incident and some systems and services may be temporarily unavailable.",
-      "claim_id": "c023"
-    },
-    {
       "text": "TCEQ told the Texas Attorney General that its telephone, internet and VPN services have connectivity problems, and suspended public records deadlines from Dec 2 to Dec 8, 2026.",
       "claim_id": "c011"
     },
     {
       "text": "TCEQ filed with the Texas Attorney General to extend its suspension of public records deadlines to Dec 15, 2026.",
       "claim_id": "c024"
+    },
+    {
+      "text": "By Dec 16 TCEQ's website opens again, but its outage page says some applications are still down; core work continues.",
+      "claim_id": "c028"
     }
   ],
   "not_known": [
     {
-      "text": "What kind of cyber incident it was and who was behind it. Texas Cyber Command said on Dec 4, 2026 that it is working with the agency, but would not say whether it was ransomware.",
+      "text": "What kind of cyber incident it was and who was behind it. A ransomware group has claimed it, The Texan reports; TCEQ and Texas Cyber Command have not confirmed that.",
       "question_id": "q003"
     },
     {
@@ -63,7 +63,7 @@
       "question_id": "q002"
     },
     {
-      "text": "When the full website, phones and email will be back; the temporary home page of Dec 5, 2026 gives no date."
+      "text": "When the applications still down will be back; TCEQ gives no date."
     },
     {
       "text": "Whether the cyber incident that took down the state employees' benefits portal, ERS OnLine, on Dec 3, 2026 has anything to do with TCEQ's.",
