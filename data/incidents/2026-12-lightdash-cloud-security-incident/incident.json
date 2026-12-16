@@ -45,7 +45,7 @@
       "claim_id": "c001"
     },
     {
-      "text": "Lightdash says the attacker used flaws in its BigQuery connection test and DuckDB query engine, both now fixed, and a third route it has not described.",
+      "text": "Lightdash says the attacker used flaws in its BigQuery connection test, DuckDB query engine and image/PDF export browser, all now fixed.",
       "claim_id": "c004"
     },
     {
@@ -61,13 +61,13 @@
       "claim_id": "c006"
     },
     {
-      "text": "On Dec 9 Lightdash said scheduled deliveries and image and PDF exports work again; its status page still shows degraded performance.",
+      "text": "On Dec 11 Lightdash said it is fully operational for all customers; image and PDF exports were restored on Dec 9.",
       "claim_id": "c022"
     }
   ],
   "not_known": [
     {
-      "text": "Who the attacker was, and what the third route in was.",
+      "text": "Who the attacker was.",
       "question_id": "q006"
     },
     {
