@@ -42,14 +42,14 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "Gakken says up to 2,625,279 records of personal data leaked, from services run by nine companies of a nationwide Japanese education group, some of them children's. It has not said how many separate people that is.",
-  "who_is_affected": "People in Japan who used Gakken group services with a Gakken ID, including some children. Gakken says passwords and card details were not included. It advises a new password once services resume. On Dec 13, 2026 password resets were still off and the Gakken Mall shop was suspended.",
+  "who_is_affected": "People in Japan who used Gakken group services with a Gakken ID, including some children. Gakken says passwords and card details were not included. Gakken Co. said on Dec 11 that forgotten-password help was off, no restart date; on Dec 16 the Gakken Mall shop was suspended.",
   "known": [
     {
       "text": "Gakken says a third party exploited a vulnerability in its Gakken ID members' portal and personal data leaked; it found this on Dec 9, 2026.",
       "claim_id": "c001"
     },
     {
-      "text": "Up to 2,625,279 records leaked, some of children: names, dates of birth, sex, addresses, phone numbers and email addresses, Gakken says.",
+      "text": "Up to 2,625,279 records leaked, some of children: names, dates of birth, sex, addresses, phone numbers, email addresses, and also nicknames, postcodes and internal codes, Gakken says.",
       "claim_id": "c002"
     },
     {
@@ -61,7 +61,7 @@
       "claim_id": "c005"
     },
     {
-      "text": "Gakken Mall, the group's online shop, was still suspended on Dec 13, 2026, its own notice says.",
+      "text": "Gakken Mall, the group's online shop, was still suspended on Dec 16, 2026, its own notice says.",
       "claim_id": "c011"
     }
   ],
