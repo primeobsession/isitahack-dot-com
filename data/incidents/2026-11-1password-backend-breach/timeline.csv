@@ -5,3 +5,8 @@ t003,2026-11-26,,,stated,1Password says it will publish a root cause analysis in
 t004,2026-12-01,,,stated,1Password says it has finished notifying all affected customers,c020,
 t005,2026-12-02,,,stated,"A proposed class action against AgileBits Inc., doing business as 1Password, is filed in federal court in Austin, Texas",c025,Allegations only; no ruling.
 t006,2026-12-03T01:16:00+00:00,,"1:16 a.m. UTC (Dec 2 evening, US ET)",stated,1Password says on its community forum it has no further details yet on how the GitHub credentials were obtained or how the change reached production,c021,Forum timestamps are in UTC.
+t007,2026-11-14,,,stated,"A person posing as a recruiter gets a 1Password developer to complete a coding challenge containing the attacker's code, 1Password says",c003,Date from 1Password's root cause post of Dec 17.
+t008,2026-11-17,,,stated,"The attacker uses a stolen GitHub token to download 1Password's source code, 1Password says",c026,
+t009,2026-11-19,,,stated,"The attacker's code is tagged as a release and deployed to a production backend service, which downloads customer account records; 1Password says it rolled the service back 24 minutes later",c010,The roll-back time is in the separate claim on the response.
+t010,2026-11-26,,,stated,"Last evidence of an unauthorised access attempt, according to 1Password",c026,
+t011,2026-12-17,,,stated,1Password publishes its root cause analysis and says it has engaged CrowdStrike to validate its investigation,c022,

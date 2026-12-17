@@ -16,3 +16,9 @@ Update, Dec 9, 2026:
 - Still not found: a customer count, the root cause analysis, how the GitHub account was taken, how the code reached production, any named attacker or claim of responsibility, and any regulator statement.
 - 1Password staff did answer questions, on its own community forum, though not with these details.
 - Still not found: any organisation saying it was among the customers affected.
+
+Update, Dec 17, 2026:
+
+- Found: 1Password's root cause post, which explains how the GitHub token was stolen and how the attacker's code reached production.
+- Still not found: a customer count, a named attacker or claim of responsibility, any finding published by CrowdStrike, any regulator or law-enforcement statement, and any organisation saying it was among the customers affected.
+- Not read: 1Password's separate technical analysis post, which refused our requests.
