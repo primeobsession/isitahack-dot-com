@@ -36,7 +36,7 @@
   },
   "status": "monitoring",
   "incident_date": "2026-11-23",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the US Department of State, NBC News, CNBC, Fox News, Reuters, Just the News, WHBL, Federal News Network, Nextgov/FCW, The Record, Computer Weekly, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the US Department of State, NBC News, CNBC, Fox News, Reuters, Just the News, WHBL, Federal News Network, Nextgov/FCW, The Record, Computer Weekly, Yahoo News, Microsoft, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
@@ -73,6 +73,10 @@
     {
       "text": "Who was behind it, and how they got in: Fox News describes a phishing-like attack but does not say who told it.",
       "question_id": "q005"
+    },
+    {
+      "text": "Whether the systems the department took offline on Dec 17, 2026, after what a Reuters-reported memo calls a potential security incident, are linked to the payment system breach.",
+      "question_id": "q006"
     },
     {
       "text": "When the system will be back."
