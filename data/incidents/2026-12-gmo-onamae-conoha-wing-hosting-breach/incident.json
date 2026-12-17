@@ -16,8 +16,8 @@
   "incident_type": "breach",
   "answer_group": "hack-stated",
   "service": {
-    "state": "down",
-    "claim_id": "c014"
+    "state": "partly-back",
+    "claim_id": "c015"
   },
   "status": "monitoring",
   "incident_date": "2026-12-12",
@@ -26,15 +26,15 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "Every website on GMO Internet's shared hosting services Onamae.com Rental Server and ConoHa WING, used by businesses across Japan, has been offline since Dec 13, 2026. GMO has not said how many customers or sites that is; it says data on some customers' servers may have been viewed.",
-  "who_is_affected": "Businesses and people whose websites run on Onamae.com Rental Server (Basic, RS and AI homepage pack plans) or ConoHa WING, and visitors to those sites. Sites, file transfer, webmail and control panels are down with no date to return; email works. GMO warns of scam emails and calls.",
+  "size_basis": "Every website on GMO Internet's shared hosting services Onamae.com Rental Server and ConoHa WING, used by businesses across Japan, was offline from Dec 13, 2026 until a staged restart began on Dec 17. GMO has not said how many customers or sites that is.",
+  "who_is_affected": "Owners and visitors of websites on Onamae.com Rental Server or ConoHa WING. Sites, down from Dec 13, 2026, are coming back server by server from Dec 17; each customer is emailed when its server is back and asked to change site passwords. Email works. GMO warns of scam emails and calls.",
   "known": [
     {
       "text": "GMO Internet says a third party got into some web servers of Onamae.com Rental Server; it detected this at about 7:50 PM Japan time on Dec 12, 2026.",
       "claim_id": "c001"
     },
     {
-      "text": "It stopped every web server of Onamae.com Rental Server and ConoHa WING from about 1:20 PM on Dec 13, and websites were still not back at 2 AM on Dec 17, Japan time.",
+      "text": "It stopped every web server of Onamae.com Rental Server and ConoHa WING from about 1:20 PM on Dec 13, Japan time, and websites were still not back at 2 AM on Dec 17.",
       "claim_id": "c014"
     },
     {
@@ -46,14 +46,18 @@
       "claim_id": "c013"
     },
     {
-      "text": "GMO has put off the staged restart it had planned for the evening of Dec 15 and has given no new date.",
-      "claim_id": "c011"
+      "text": "Websites began coming back server by server from 8 AM on Dec 17, Japan time; GMO said about 20% had resumed by 2 AM on Dec 18 and has given no time for the rest.",
+      "claim_id": "c015"
     }
   ],
   "not_known": [
     {
       "text": "Whether data on customers' servers was actually viewed or taken. GMO says only that it may have been.",
       "question_id": "q003"
+    },
+    {
+      "text": "When every site will be back. GMO says it will give a time once it has one.",
+      "question_id": "q002"
     },
     {
       "text": "How the intruder got in, and who it was. GMO says this is still being investigated."
@@ -74,10 +78,10 @@
       "claim_id": "c002"
     },
     {
-      "value": "No date",
-      "label": "Restart of websites",
-      "detail": "The Dec 15 plan was put off",
-      "claim_id": "c011"
+      "value": "Dec 17, 2026",
+      "label": "Websites began coming back",
+      "detail": "About 20% resumed by 2 AM Dec 18, Japan time",
+      "claim_id": "c015"
     }
   ],
   "images": [
