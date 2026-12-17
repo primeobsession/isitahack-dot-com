@@ -21,13 +21,13 @@
   },
   "status": "monitoring",
   "incident_date": "2026-12-17",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Orlen, Orlen Unipetrol, Orlen Baltics Retail, Tauron, the Polish government, Reuters, LRT, BNS, TVN24, CyberDefence24, Polsat News, RMF24, Business Insider Polska, The Next Web, PAP, Polish Airports, Warsaw Chopin Airport, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Orlen, Orlen Unipetrol, Orlen Baltics Retail, Tauron, the Polish government, Reuters, LRT, BNS, TVN24, CyberDefence24, Polsat News, RMF24, Business Insider Polska, The Next Web, PAP, Polish Airports, TASR, ČT24, ČTK, OKO.press, Radio Zet, Warsaw Chopin Airport, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Nation-level",
-  "size_basis": "Poland's largest fuel and energy company, with nearly 2,000 petrol stations in Poland, says it was attacked; card payments, gas trading and stations in Lithuania and Czechia were affected, and the government convened a crisis team.",
-  "who_is_affected": "Drivers at Orlen stations in Poland, some of which could not take cards on Dec 17, and in Lithuania, where all 30 shut. Late on Dec 17 Orlen said fuel issue from its depots was resuming. Its Czech stations work normally, its Czech unit says. Warsaw airport had aircraft refuelling delays.",
+  "size_basis": "Poland's largest fuel and energy company, with nearly 2,000 petrol stations in Poland, says it was attacked; card payments, gas trading and stations in Lithuania, Slovakia and Czechia were affected, and the government convened a crisis team.",
+  "who_is_affected": "Drivers at Orlen stations in Poland, some of which could not take cards on Dec 17, and in Lithuania and Slovakia, where all Orlen stations shut. Late on Dec 17 Orlen said depot fuel issue was resuming. Its Czech stations work normally, its Czech unit says. Warsaw airport had refuelling delays.",
   "known": [
     {
       "text": "Orlen says a serious cyberattack hit its infrastructure on the morning of Dec 17, 2026.",
@@ -48,7 +48,7 @@
       "question_id": "q007"
     },
     {
-      "text": "When card payments, gas trading and the Lithuanian stations will be fully back.",
+      "text": "When card payments, gas trading and the stations in Lithuania and Slovakia will be fully back.",
       "question_id": "q005"
     }
   ],
