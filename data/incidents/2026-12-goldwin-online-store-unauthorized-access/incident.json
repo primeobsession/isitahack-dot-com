@@ -16,8 +16,8 @@
   "incident_type": "breach",
   "answer_group": "hack-stated",
   "service": {
-    "state": "down",
-    "claim_id": "c004"
+    "state": "back",
+    "claim_id": "c013"
   },
   "status": "monitoring",
   "incident_date": "2026-12-04",
@@ -26,8 +26,8 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "Goldwin is a major clothing company listed on the Tokyo Stock Exchange, and its online store, member services and brand apps are suspended across Japan. It says data on everyone who ever bought from its online store may have leaked, but has not given a number.",
-  "who_is_affected": "Anyone who has bought from the Goldwin Online Store, including former members: Goldwin says their details were probably taken. Watch for emails, texts or calls pretending to be Goldwin; it says it will not ask for card or password details. The online store and member services are still suspended.",
+  "size_basis": "Goldwin is a major clothing company listed on the Tokyo Stock Exchange, and its online store, member services and brand apps were suspended across Japan from Dec 5 to 17, 2026. It says up to 7,443,198 data records may have leaked; it has not said how many people.",
+  "who_is_affected": "Anyone who has bought from the Goldwin Online Store, including former members: Goldwin says their details were probably taken. Watch for emails, texts or calls pretending to be Goldwin; it says it will not ask for card or password details.",
   "known": [
     {
       "text": "Goldwin confirmed unauthorised access to its e-commerce system at about 10 p.m. on Dec 4, 2026, Japan time.",
@@ -38,33 +38,29 @@
       "claim_id": "c008"
     },
     {
+      "text": "Goldwin says the break-in came through a system used to pass data between its e-commerce system and outside systems.",
+      "claim_id": "c011"
+    },
+    {
       "text": "It says the data covers past online store buyers: names, addresses, phone numbers, emails, birth dates, hashed passwords and order details.",
       "claim_id": "c009"
     },
     {
-      "text": "Its online store, member services and parts of its brand apps and websites are suspended, with no restart date given.",
-      "claim_id": "c004"
+      "text": "It puts the data that may have leaked at up to 7,443,198 records, which it says is not a count of customers.",
+      "claim_id": "c012"
     },
     {
-      "text": "Some in-store services, such as staff orders and 141 CUSTOMS, are suspended too.",
-      "claim_id": "c005"
-    },
-    {
-      "text": "In November 2026, Goldwin said data on 3,666,010 Goldwin Members leaked through a break-in at an outside marketing service, KARTE.",
-      "claim_id": "c006"
+      "text": "Its online store, member services and parts of its brand apps were suspended from Dec 5, 2026; Goldwin says it restarted them at 10 a.m. on Dec 17, Japan time.",
+      "claim_id": "c013"
     }
   ],
   "not_known": [
     {
-      "text": "How many customers' details were taken.",
+      "text": "How many customers' details were taken. Goldwin gives up to 7,443,198 data records, not a number of people.",
       "question_id": "q002"
     },
     {
-      "text": "Who was behind it, and how they got in."
-    },
-    {
-      "text": "When the online store and apps will be back.",
-      "question_id": "q003"
+      "text": "Who was behind it, and how they reached the data-exchange system."
     },
     {
       "text": "Whether the December break-in is connected to the November KARTE leak.",
@@ -77,6 +73,18 @@
       "label": "Unauthorised access confirmed",
       "detail": "About 10 p.m. Japan time, by Goldwin's account",
       "claim_id": "c001"
+    },
+    {
+      "value": "7,443,198",
+      "label": "Data records that may have leaked",
+      "detail": "Up to; Goldwin says it is not a count of customers",
+      "claim_id": "c012"
+    },
+    {
+      "value": "Dec 17, 2026",
+      "label": "Online store restarted",
+      "detail": "10 a.m. Japan time, by Goldwin's account",
+      "claim_id": "c013"
     },
     {
       "value": "4 brands",
