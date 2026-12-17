@@ -1,0 +1,113 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-sainsburys-food-to-order-data-breach",
+  "title": "Sainsbury's Food to Order website data breach, Dec 2026",
+  "also_called": [
+    "the Sainsbury's data breach",
+    "the Sainsbury's cyberattack"
+  ],
+  "subject": {
+    "name": "Sainsbury's",
+    "kind": "other",
+    "about": "Sainsbury's is the UK's second largest grocer, with more than 600 supermarkets and 885 convenience stores as well as online shopping. It also owns Argos and runs the Nectar loyalty scheme.",
+    "about_url": "https://corporate.sainsburys.co.uk/about-us/"
+  },
+  "lead_image": "sainsburys-alsager",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-15",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Sainsbury's, Argos, City AM, the BBC, PA Media, Reuters, ITPro, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "One of the UK's biggest supermarket chains says personal details of customers of one of its websites may have been accessed. It has not said how many people; the BBC says the site is used by a minority of its customers.",
+  "who_is_affected": "Customers of Sainsbury's Food to Order website, used to pre-order Christmas and party food. Sainsbury's says it has emailed them, orders go ahead, and no action is needed, but to ignore messages asking for passwords or payment details.",
+  "known": [
+    {
+      "text": "Sainsbury's told customers on Dec 15, 2026 that an unauthorised third party may have accessed some of their personal information through its Food to Order website.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Sainsbury's says the details involved include names, email addresses, home addresses and phone numbers.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Sainsbury's has told customers it will never ask for passwords or payment details by message, phone or email.",
+      "claim_id": "c007"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many customers are affected.",
+      "question_id": "q005"
+    },
+    {
+      "text": "When it happened, how the website was accessed and who was behind it.",
+      "question_id": "q006"
+    },
+    {
+      "text": "Whether it is linked to the other UK cyberattacks of December 2026.",
+      "question_id": "q007"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 15, 2026",
+      "label": "Customers told",
+      "detail": "Email from Sainsbury's",
+      "claim_id": "c001"
+    },
+    {
+      "value": "4",
+      "label": "Kinds of personal detail",
+      "detail": "Names, email addresses, home addresses, phone numbers",
+      "claim_id": "c002"
+    }
+  ],
+  "images": [
+    {
+      "id": "sainsburys-alsager",
+      "title": "Sainsbury's supermarket, Alsager",
+      "file": "images/sainsburys-alsager.jpg",
+      "alt": "The glass front and entrance of a Sainsbury's supermarket with its orange name sign on the roof, an Argos sign by the door and trolleys lined up outside, under a blue sky.",
+      "caption": "A Sainsbury's supermarket in Alsager, Cheshire, in March 2025. The store is not known to be involved in this incident, which concerns the Food to Order website.",
+      "credit": "Dominic Nelson, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Alsager_-_Sainsbury%27s_supermarket_-_Mar_2025.jpg",
+      "sha256": "30336e5c4d625becaa36ad08ccc6cd896f8ba1f7f943bb48ae52679c043f4633",
+      "width": 1920,
+      "height": 1280
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was it a hack?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Whose data was involved?",
+      "group": "impact",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has Sainsbury's done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Sainsbury's breach"
+    }
+  ]
+}
