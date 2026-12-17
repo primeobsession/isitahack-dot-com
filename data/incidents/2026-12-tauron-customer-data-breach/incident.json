@@ -1,0 +1,121 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-tauron-customer-data-breach",
+  "title": "Tauron customer data breach, Poland, Dec 2026",
+  "also_called": [
+    "the Tauron cyberattack",
+    "the Tauron data leak"
+  ],
+  "subject": {
+    "name": "Tauron",
+    "kind": "energy",
+    "about": "Tauron Polska Energia is an energy holding company headquartered in Katowice, Poland. Through its companies it generates and distributes power and heat, particularly in south-western Poland, and it is the country's second-biggest energy producer.",
+    "about_url": "https://en.wikipedia.org/wiki/Tauron_Group"
+  },
+  "lead_image": "tauron-bielsko-biala",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-17",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Tauron, Tauron Sprzedaż, Tauron Sprzedaż GZE, Orlen, the Polish government, Business Insider Polska, Money.pl, Rzeczpospolita, Forsal, TVN24, Wikipedia, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "One of Poland's biggest electricity sellers, whose sales company has nearly 6 million customers, says personal data of a large part of its customer base may have been taken. It has not said how many people are affected.",
+  "who_is_affected": "Customers of Tauron Sprzedaż and Tauron Sprzedaż GZE, Tauron's electricity sellers in Poland. Tauron advises them to freeze their PESEL number and never give passwords, codes or bank details to anyone claiming to be Tauron. It will tell people if their data is confirmed to be involved.",
+  "known": [
+    {
+      "text": "Tauron said on Dec 17, 2026 that someone may have had unauthorised access to data in systems used by its two electricity sales companies.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Tauron says early findings suggest personal data of a large part of its customer base may have been taken.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Tauron has reported the incident to Poland's national computer emergency team and its data protection authority.",
+      "claim_id": "c004"
+    },
+    {
+      "text": "Tauron advises customers to freeze their PESEL number and to watch for scam messages and calls.",
+      "claim_id": "c006"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many customers are affected.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Which personal details may have been taken.",
+      "question_id": "q004"
+    },
+    {
+      "text": "When and how the systems were reached, and who was behind it.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Whether it is linked to the cyberattack on Orlen the same day.",
+      "question_id": "q006"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 17, 2026",
+      "label": "Disclosed",
+      "detail": "Notice from Tauron",
+      "claim_id": "c001"
+    },
+    {
+      "value": "2",
+      "label": "Sales companies named",
+      "detail": "Tauron Sprzedaż and Tauron Sprzedaż GZE",
+      "claim_id": "c001"
+    }
+  ],
+  "images": [
+    {
+      "id": "tauron-bielsko-biala",
+      "title": "Tauron offices, Bielsko-Biała",
+      "file": "images/tauron-bielsko-biala.jpg",
+      "alt": "A long three-storey building with orange tiled roofs and a sign for a customer service point, beside an empty car park and a road, under a grey sky.",
+      "caption": "Tauron's offices and customer service point in Bielsko-Biała, Poland, in March 2022. The building is not known to be involved; the incident concerns its sales companies' IT systems.",
+      "credit": "Kamil Czaiński, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bielsko-Bia%C5%82a,_Filarowa,_zak%C5%82ad_energetyczny_01.jpg",
+      "sha256": "91606caa02d6714c6da079c7c236d227a039cfba779389c9e1e9317c8373e8f2",
+      "width": 1920,
+      "height": 1080
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was it a hack?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Whose data was involved?",
+      "group": "impact",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What have Tauron and the government done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Tauron breach"
+    }
+  ]
+}
