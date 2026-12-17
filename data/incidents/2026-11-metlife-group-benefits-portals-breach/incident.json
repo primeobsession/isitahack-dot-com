@@ -1,0 +1,106 @@
+{
+  "format_version": 1,
+  "slug": "2026-11-metlife-group-benefits-portals-breach",
+  "title": "MetLife U.S. Group Benefits portals breach, disclosed Dec 2026",
+  "also_called": [
+    "the MetLife data breach",
+    "the MetLife cyberattack"
+  ],
+  "subject": {
+    "name": "MetLife",
+    "kind": "finance",
+    "about": "MetLife is a US-based company and one of the largest providers of insurance, annuities and employee benefit programs worldwide, with around 90 million customers in over 60 countries.",
+    "about_url": "https://en.wikipedia.org/wiki/MetLife"
+  },
+  "lead_image": "metlife-building",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "back",
+    "claim_id": "c003"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-11-18",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by MetLife, the US Securities and Exchange Commission, TechCrunch, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "One of the largest US insurers and employee benefits providers says data in its U.S. Group Benefits portals was exposed. How many people are affected is not known.",
+  "who_is_affected": "People in the US whose information is held in MetLife's U.S. Group Benefits portals, which people use to manage benefits they get through MetLife. MetLife says it will notify those affected; it has not said who they are. The portals are working.",
+  "known": [
+    {
+      "text": "MetLife says it identified a security event affecting its U.S. Group Benefits portals on Nov 18, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "On Dec 15, 2026 MetLife said certain data within those portals was exposed.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "MetLife says the systems it took down were offline for less than a day and the portals are operational.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "MetLife says it brought in forensic experts and notified law enforcement.",
+      "claim_id": "c005"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What kinds of data were exposed and how many people are affected.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Whether the data was copied out of MetLife's systems.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Who was behind it and how they got in.",
+      "question_id": "q005"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Nov 18, 2026",
+      "label": "Security event identified",
+      "detail": "MetLife's SEC filing",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Under a day",
+      "label": "Systems offline",
+      "detail": "MetLife's SEC filing",
+      "claim_id": "c003"
+    },
+    {
+      "value": "Dec 15, 2026",
+      "label": "MetLife says data was exposed",
+      "detail": "MetLife's SEC filing",
+      "claim_id": "c002"
+    }
+  ],
+  "images": [
+    {
+      "id": "metlife-building",
+      "title": "The MetLife Building, New York",
+      "file": "images/metlife-building.jpg",
+      "alt": "A view up a Manhattan street lined with older office buildings, with the tall MetLife Building, its name across the top, in the distance.",
+      "caption": "The MetLife Building at 200 Park Avenue, New York, which MetLife gives as its head office address, seen from Park Avenue in July 2013. The building is not known to be involved in this incident.",
+      "credit": "Chris06, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2013_MetLife_Building,_view_from_Park_Avenue.jpg",
+      "sha256": "030601bbdff5dfa1e9bf027be982bd6424ab88cd5362c3bffacf38da2bb947e8",
+      "width": 1280,
+      "height": 960
+    }
+  ],
+  "sections": [
+    { "type": "claims", "title": "Was it a hack?", "group": "cause", "open": true },
+    { "type": "questions", "title": "Questions people are asking", "open": true },
+    { "type": "claims", "title": "Whose data was exposed?", "group": "impact", "open": true },
+    { "type": "claims", "title": "Were the portals down, and are they back?", "group": "service", "open": true },
+    { "type": "claims", "title": "What has MetLife done?", "group": "response", "open": true },
+    { "type": "timeline", "title": "Timeline of the MetLife breach" }
+  ]
+}
