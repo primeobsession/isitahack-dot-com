@@ -22,14 +22,22 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "1Password is a password manager used by millions of people and many businesses. Only a subset of customers had account details copied, and the company has not said how many. Whether any of the organisations that use it were among them is not known.",
-  "who_is_affected": "Some 1Password customers, whose names, sign-in email addresses and account details were copied; 1Password says it finished notifying all of them on Dec 1. It says vaults were not touched, and advises caution with unexpected invitation or recovery emails.",
+  "who_is_affected": "Some 1Password customers on its US service (1Password.com), whose names, sign-in email addresses and account details were copied; 1Password says it finished notifying all of them on Dec 1. It says vaults were not taken, and advises caution with unexpected invitation or recovery emails.",
   "known": [
     {
       "text": "1Password says an attacker gained access to some of its backend systems through an employee's GitHub account.",
       "claim_id": "c001"
     },
     {
-      "text": "Names, email addresses and account details of some customers were copied.",
+      "text": "1Password says it began with a fake job interview: a supposed recruiter had a developer run the attacker's code, and the attacker then stole a GitHub token from the developer's work computer.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "1Password says the attacker's code reached production without code review, by being tagged as a release.",
+      "claim_id": "c010"
+    },
+    {
+      "text": "Names, email addresses and account details of some customers on its US service were copied.",
       "claim_id": "c005"
     },
     {
@@ -39,20 +47,16 @@
   ],
   "not_known": [
     {
-      "text": "How many customers were affected. 1Password says it finished notifying them all on Dec 1 but gives no number.",
+      "text": "How many customers were affected. 1Password says it finished notifying them all on Dec 1, and its Dec 17 root cause post still gives no number.",
       "question_id": "q004"
     },
     {
-      "text": "How the attacker got into the employee's GitHub account.",
-      "question_id": "q005"
-    },
-    {
-      "text": "Who was behind it.",
+      "text": "Who was behind it. 1Password's Dec 17 root cause post names no one.",
       "question_id": "q006"
     },
     {
-      "text": "How the attacker's code got onto 1Password's servers, and what checks it passed.",
-      "question_id": "q008"
+      "text": "Whether anyone outside 1Password confirms that vaults were not taken. CrowdStrike, which it hired to check its work, has published nothing.",
+      "question_id": "q002"
     },
     {
       "text": "Whether any organisation that uses 1Password was among those affected.",
@@ -61,16 +65,28 @@
   ],
   "figures": [
     {
-      "value": "Nov 19",
-      "label": "Investigation began",
+      "value": "Nov 14",
+      "label": "Fake job interview",
       "detail": "1Password's date",
-      "claim_id": "c001"
+      "claim_id": "c003"
+    },
+    {
+      "value": "Nov 19",
+      "label": "Attacker's code in production",
+      "detail": "1Password's date",
+      "claim_id": "c026"
     },
     {
       "value": "Nov 25",
       "label": "Disclosed",
       "detail": "1Password's incident post",
       "claim_id": "c005"
+    },
+    {
+      "value": "Dec 17",
+      "label": "Root cause published",
+      "detail": "1Password's root cause post",
+      "claim_id": "c013"
     }
   ],
   "sections": [
