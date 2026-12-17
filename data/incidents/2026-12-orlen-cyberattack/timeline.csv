@@ -1,0 +1,5 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-12-17,,Before noon,stated,"A serious cyberattack hits Orlen's infrastructure, Orlen says; it shuts down some systems and card payments fail at some stations",c001,
+t002,2026-12-17T11:00:00+02:00,,Shortly before 11:00 Lithuanian time,approximate,"Orlen's Lithuanian unit shuts all 30 of its petrol stations in Lithuania",c005,
+t003,2026-12-17,,Afternoon,approximate,"Orlen tells Reuters it has halted gas trading on the Polish power exchange; its Czech unit says wholesale fuel orders are restricted",c004,
+t004,2026-12-17,,Evening,approximate,"Poland's energy minister says Orlen points to Russia; the government spokesman says some stations still have card payment trouble",c009,

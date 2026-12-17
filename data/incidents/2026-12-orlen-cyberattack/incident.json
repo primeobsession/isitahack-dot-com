@@ -1,0 +1,102 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-orlen-cyberattack",
+  "title": "Orlen cyberattack, Poland, Dec 2026",
+  "also_called": [
+    "the Orlen hacker attack",
+    "the Orlen card payment outage"
+  ],
+  "subject": {
+    "name": "Orlen",
+    "kind": "energy",
+    "about": "Orlen is a Polish multinational oil refiner, petrol retailer and natural gas trader based in Płock, Poland. Its subsidiaries include the main oil and gas companies of Czechia and Lithuania.",
+    "about_url": "https://en.wikipedia.org/wiki/Orlen"
+  },
+  "lead_image": "orlen-station-klodzko",
+  "incident_type": "attack",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "partly-back",
+    "claim_id": "c012"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-17",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Orlen, Orlen Unipetrol, Orlen Baltics Retail, Tauron, the Polish government, Reuters, LRT, BNS, TVN24, CyberDefence24, Polsat News, RMF24, Business Insider Polska, The Next Web, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Nation-level",
+  "size_basis": "Poland's largest fuel and energy company, with nearly 2,000 petrol stations in Poland, says it was attacked; card payments, gas trading and stations in Lithuania and Czechia were affected, and the government convened a crisis team.",
+  "who_is_affected": "Drivers at Orlen petrol stations in Poland, where some stations could not take card payments on Dec 17 but took cash, and in Lithuania, where all 30 stations were shut. Orlen says its refineries kept running. Its Czech stations work normally, its Czech unit says.",
+  "known": [
+    {
+      "text": "Orlen says a serious cyberattack hit its infrastructure on the morning of Dec 17, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Card payments failed at some Orlen petrol stations in Poland; cash was taken.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "Orlen says its refineries and power plants kept running, with the Płock refinery cut off from IT systems.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who was behind the attack. Orlen says it likely came from the East; no official attribution has been made.",
+      "question_id": "q002"
+    },
+    {
+      "text": "How the attackers got in, what they reached and whether any data was taken.",
+      "question_id": "q007"
+    },
+    {
+      "text": "When card payments, gas trading and the Lithuanian stations will be fully back.",
+      "question_id": "q005"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 17, 2026",
+      "label": "Attack, by Orlen's account",
+      "detail": "Before noon",
+      "claim_id": "c001"
+    },
+    {
+      "value": "30",
+      "label": "Orlen stations shut in Lithuania",
+      "detail": "Orlen's Lithuanian unit, to BNS",
+      "claim_id": "c005"
+    },
+    {
+      "value": "Nearly 2,000",
+      "label": "Orlen stations in Poland",
+      "detail": "About 3,500 in all, Reuters says",
+      "claim_id": "c003"
+    }
+  ],
+  "images": [
+    {
+      "id": "orlen-station-klodzko",
+      "title": "Orlen petrol station, Kłodzko, Poland",
+      "file": "images/orlen-station-klodzko.jpg",
+      "alt": "An Orlen petrol station shop and forecourt with parked cars, a red and white Orlen gas tank in the foreground and trees behind.",
+      "caption": "An Orlen petrol station in Kłodzko, Poland, in May 2024. The station is shown as an example of Orlen's network and is not known to be involved in this incident.",
+      "credit": "Jacek Halicki, CC BY-SA 4.0, via Wikimedia Commons (cropped)",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2024_K%C5%82odzko,_ul._Dusznicka,_stacja_Orlen_(1).jpg",
+      "sha256": "674c9026cc700b6f35cc2b80ef2f7ef42c3ebeae4f7bf5b1fb32d8b9342877b9",
+      "width": 1420,
+      "height": 1000
+    }
+  ],
+  "sections": [
+    { "type": "claims", "title": "Was it a cyberattack, and who was behind it?", "group": "cause", "open": true },
+    { "type": "questions", "title": "Questions people are asking", "open": true },
+    { "type": "claims", "title": "What stopped working, and is it back?", "group": "service", "open": true },
+    { "type": "claims", "title": "What has been done?", "group": "response", "open": true },
+    { "type": "claims", "title": "What is not known yet?", "group": "impact", "open": true },
+    { "type": "timeline", "title": "Timeline of the Orlen cyberattack" }
+  ]
+}
