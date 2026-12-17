@@ -26,15 +26,15 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Regional",
-  "size_basis": "The main website of the body every Texas lawyer must belong to was offline from about Nov 30 to Dec 3, 2026. The separate course-site breach affected 3,439 Texans, by the Bar's filing. No public source says attorney data was taken.",
-  "who_is_affected": "Texas lawyers, who use texasbar.com for membership and continuing legal education reporting; the site is back, and the Bar is giving a 30-day extension for deadlines affected by the outage. 3,439 TexasBarCLE customers should watch for the Bar's notice and check card and bank statements.",
+  "size_basis": "The main website of the body every Texas lawyer must belong to was offline from about Nov 30 to Dec 3, 2026. The separate course-site breach affected 3,431 Texans, by the Bar's latest filing. No public source says attorney data was taken.",
+  "who_is_affected": "Texas lawyers, who use texasbar.com; the site is back, and the Bar is giving a 30-day extension for deadlines affected by the outage. TexasBarCLE customers who bought courses in September or October 2026 should look out for the Bar's letter and check card and bank statements.",
   "known": [
     {
       "text": "texasbar.com was offline from about Nov 30, 2026; the Bar said on Dec 3 that its website and services are back online.",
       "claim_id": "c012"
     },
     {
-      "text": "The State Bar of Texas reported a breach of names and financial information of 3,439 Texans to the Texas Attorney General, listed Nov 23, 2026.",
+      "text": "The State Bar of Texas reported a breach of names, addresses and financial information of 3,431 Texans to the Texas Attorney General, listed Dec 15, 2026, and says notice went out by mail.",
       "claim_id": "c005"
     },
     {
@@ -56,15 +56,15 @@
   ],
   "figures": [
     {
-      "value": "3,439",
+      "value": "3,431",
       "label": "Texans in the course-site breach",
-      "detail": "The Bar's filing with the Texas Attorney General",
+      "detail": "The Bar's latest filing with the Attorney General; its posts say about 3,439",
       "claim_id": "c005"
     },
     {
-      "value": "Nov 23",
+      "value": "Dec 15",
       "label": "Breach report listed",
-      "detail": "2026, by the Texas Attorney General",
+      "detail": "2026, by the Texas Attorney General; first listed Nov 23",
       "claim_id": "c005"
     },
     {
