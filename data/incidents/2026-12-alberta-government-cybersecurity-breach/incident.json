@@ -1,0 +1,125 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-alberta-government-cybersecurity-breach",
+  "title": "Alberta government cybersecurity breach, Dec 2026",
+  "also_called": [
+    "the Alberta government cyberattack",
+    "the Alberta government data breach"
+  ],
+  "subject": {
+    "name": "Alberta government",
+    "kind": "government",
+    "about": "The Government of Alberta runs the Canadian province of Alberta: its ministers direct the provincial civil service, whose ministries and agencies deliver the province's programs and services.",
+    "about_url": "https://en.wikipedia.org/wiki/Government_of_Alberta"
+  },
+  "lead_image": "alberta-legislature",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-16",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Government of Alberta, Global News, CTV News, The Canadian Press, CBC News, The Record, BNN Bloomberg, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "A provincial government, whose IT systems hold information on Alberta's residents. The government says some residents' personal information was accessed but has not said how many people or what information.",
+  "who_is_affected": "Some Albertans whose personal information is held by the provincial government; the government has not said who. It says it will contact the people affected directly with guidance on protecting themselves. Until then nobody has been told to do anything specific.",
+  "known": [
+    {
+      "text": "Alberta's technology minister said on Dec 16, 2026 that the government is responding to a cybersecurity incident involving its IT systems and that some Albertans' personal information was accessed.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "On Dec 14, 2026 the same minister had said there was no evidence yet that Albertans' information was breached.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What personal information was accessed, from which ministries, and how many people are affected.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Who was behind it and how they got in.",
+      "question_id": "q001"
+    },
+    {
+      "text": "Whether the incident is the one a group calling itself Azur claims, and whether the data it describes is real.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Which systems the government took offline on Dec 14, 2026, and whether they are back.",
+      "question_id": "q005"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 16, 2026",
+      "label": "Personal information accessed",
+      "detail": "The technology minister's statement",
+      "claim_id": "c001"
+    },
+    {
+      "value": "523 GB",
+      "label": "Data a group claims it stole",
+      "detail": "The group's own claim, not verified",
+      "claim_id": "c004"
+    }
+  ],
+  "images": [
+    {
+      "id": "alberta-legislature",
+      "title": "Alberta Legislature Building",
+      "file": "images/alberta-legislature.jpg",
+      "alt": "The domed sandstone Alberta Legislature Building in Edmonton, seen from the plaza in front of it, with trees on both sides and a cloudy sky.",
+      "caption": "The Alberta Legislature Building in Edmonton, June 2024. The building is shown to identify the government; it is not where the incident took place.",
+      "credit": "D. Benjamin Miller, CC0, via Wikimedia Commons",
+      "rights": "public-domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Alberta_Legislature_Building,_June_7,_2024.jpg",
+      "sha256": "cd9c8a6f3d4fa5b0e708b69c2c3d39c132ed9bc410db4d05bbe095e62be29f4e",
+      "width": 1280,
+      "height": 853
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was it a hack?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What does the group behind the claim say?",
+      "group": "claims",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Whose information was reached?",
+      "group": "impact",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has the government done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Which systems were taken offline?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Alberta government breach"
+    }
+  ]
+}
