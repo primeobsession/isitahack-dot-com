@@ -31,8 +31,8 @@
   "incident_type": "outage",
   "answer_group": "unclear",
   "service": {
-    "state": "partly-back",
-    "claim_id": "c018"
+    "state": "back",
+    "claim_id": "c028"
   },
   "status": "monitoring",
   "incident_date": "2026-12-04",
@@ -42,15 +42,15 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "A major US financial company's website, online customer portals and call centres, which retirement savers, policyholders and employers use to reach their accounts. Principal has not said how many customers are affected.",
-  "who_is_affected": "Principal customers with retirement accounts, insurance or investments, and employers that run plans with Principal. Principal says customers can log in and view their accounts again as of Dec 14, 2026, but some services are still limited and it has no date for full restoration.",
+  "who_is_affected": "Principal customers with retirement accounts, insurance or investments, and employers that run plans with Principal. Principal said on Dec 18, 2026 that participants can access and manage their accounts again, and that support is working through a backlog of requests.",
   "known": [
     {
       "text": "Principal says it identified suspicious activity on its systems late on Dec 2, 2026, and took all systems offline to protect customers.",
       "claim_id": "c006"
     },
     {
-      "text": "Principal says it has no confirmed date for full restoration and access to some services remains limited.",
-      "claim_id": "c002"
+      "text": "Principal says participants can access and manage their accounts again, as of its Dec 18, 2026 update.",
+      "claim_id": "c028"
     },
     {
       "text": "Principal says it is investigating with outside cybersecurity experts and has no more detail on the activity.",
@@ -63,15 +63,15 @@
   ],
   "not_known": [
     {
-      "text": "What the suspicious activity was, and whether it was a cyberattack. Principal has not said; one news report calls it a cyberattack on the strength of Principal's statement alone.",
+      "text": "What the cybersecurity incident was, and whether anyone got into Principal's systems. Principal has not said.",
       "question_id": "q001"
     },
     {
-      "text": "Whether any customer data was involved. Principal has said its investigation found no impact; its Dec 10 update page says only that it will contact people if personal information was affected.",
+      "text": "Whether any customer data was taken. Principal says its investigation into the data potentially involved is ongoing; its CEO said on Dec 16, 2026 some customers' information likely was compromised.",
       "question_id": "q003"
     },
     {
-      "text": "When all of Principal's services will be fully working again. Customers could log in again by Dec 14, 2026.",
+      "text": "Whether every Principal service is fully restored. Principal's Dec 15, 2026 filing said it was still restoring full functionality; its Dec 18 page says it is working through a backlog of requests.",
       "question_id": "q004"
     },
     {
