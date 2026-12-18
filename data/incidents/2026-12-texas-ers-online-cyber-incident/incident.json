@@ -29,7 +29,7 @@
     }
   ],
   "incident_type": "outage",
-  "answer_group": "hack-reported",
+  "answer_group": "hack-stated",
   "service": {
     "state": "down",
     "claim_id": "c003"
@@ -42,10 +42,14 @@
   "verdict_approved_at": null,
   "size": "Regional",
   "size_basis": "One Texas state agency's online member portal, used by current and former state employees across Texas. ERS says it provides health insurance for more than 552,500 people; how many of them the incident affects beyond losing the portal is not known.",
-  "who_is_affected": "Current and former Texas state employees and retirees who use ERS OnLine to manage their health and retirement benefits. The portal is down, and ERS asks members to phone it for help. ERS says pension payments and benefits have not been interrupted.",
+  "who_is_affected": "Current and former Texas state employees and retirees who use ERS OnLine to manage their health and retirement benefits. The portal is offline, and ERS asks members to phone it for help. ERS says its trust fund, annuity payments and benefits have not been interrupted.",
   "known": [
     {
-      "text": "ERS OnLine, the portal state employees and retirees use to manage their benefits, is unavailable, and ERS has no estimate of when it will be back.",
+      "text": "ERS says it took its member portal offline in response to a cyber incident.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "ERS's member portal, which state employees and retirees use to manage their benefits, is offline, and ERS gives no date for its return.",
       "claim_id": "c003"
     }
   ],
