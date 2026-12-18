@@ -21,13 +21,13 @@
   },
   "status": "monitoring",
   "incident_date": "2026-11-25",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by MedicalNote, Inc., Atsugi City, Atsugi City Hospital, Toyama Red Cross Hospital, Kuma Hospital, Sapporo Hakuyokai Hospital, Sapporo Shuyukai Hospital, Teine Keijinkai Hospital, Osaka Women's and Children's Hospital, the Tokyo Metropolitan Police Department, the Personal Information Protection Commission, ITmedia, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by MedicalNote, Inc., Atsugi City, Atsugi City Hospital, Toyama Red Cross Hospital, Kuma Hospital, Sapporo Hakuyokai Hospital, Sapporo Shuyukai Hospital, Teine Keijinkai Hospital, Hokkaido Gastroenterology Hospital, Hosogi Hospital, Osaka Women's and Children's Hospital, the Tokyo Metropolitan Police Department, the Personal Information Protection Commission, ITmedia, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "A nationwide medical information service in Japan: about 577,000 member records, 12,477 hospital booking records and 5,858 private consultations leaked or may have leaked, and most of its services are down. The counts overlap.",
-  "who_is_affected": "Medical Note members; patients who booked appointments through its systems, including at six named hospitals; consultation users; doctors on its Expert service; and people who emailed it. Ignore messages in its name asking for passwords or payment.",
+  "who_is_affected": "Medical Note members; patients who booked appointments through its systems, including at nine named hospitals; consultation users; doctors on its Expert service; and people who emailed it. Ignore messages in its name asking for passwords or payment.",
   "known": [
     {
       "text": "Medical Note says a third party got into the systems behind its services on Nov 25 and 26, 2026, and took information.",
