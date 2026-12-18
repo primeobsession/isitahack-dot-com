@@ -38,7 +38,7 @@
   "verdict_approved_at": null,
   "size": "Regional",
   "size_basis": "A Mississippi state agency serving the whole state. No disruption to its services has been reported, and how many people's data, if any, is involved is not known.",
-  "who_is_affected": "No disruption to MDOT's services or the state's roads has been reported; MDOT says all its systems were operational on Dec 13, 2026. Whether anyone's data was taken, and whose, is not known yet. MDOT's statement gives no advice to the public.",
+  "who_is_affected": "No disruption to MDOT's services or roads has been reported; MDOT says all its systems were operational on Dec 13, 2026. MDOT says hackers reached some HR records, mostly with Social Security numbers removed; whose and how many is not known. MDOT's statement gives no advice to the public.",
   "known": [
     {
       "text": "MDOT says a cybersecurity incident has affected its systems and that its defences detected the attack early.",
@@ -51,7 +51,7 @@
   ],
   "not_known": [
     {
-      "text": "Whether any data was taken, and whose.",
+      "text": "Exactly what data was taken, and whose; MDOT says some HR records were reached, mostly with Social Security numbers removed.",
       "question_id": "q002"
     },
     {
