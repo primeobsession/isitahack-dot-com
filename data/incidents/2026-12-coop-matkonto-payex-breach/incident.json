@@ -1,0 +1,137 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-coop-matkonto-payex-breach",
+  "title": "Coop Matkonto card data breach at Payex, Sweden, Dec 2026",
+  "also_called": [
+    "the Coop data breach",
+    "the Payex data breach"
+  ],
+  "subject": {
+    "name": "Coop Matkonto",
+    "kind": "finance",
+    "about": "Coop Matkonto is a card and prepaid account for buying food at Coop, the Swedish grocery chain. Customers put money on it in advance and earn bonus points when they pay with it in Coop's shops and online.",
+    "about_url": "https://www.coop.se/matkonto/"
+  },
+  "lead_image": "coop-matkonto-notice",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-11",
+  "service": {
+    "state": "down",
+    "claim_id": "c005"
+  },
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Coop, PayEx, Swedbank, IMY, TT, SVT, Dagligvarunytt, Nyheter24, EFN, Börsvärlden, Computer Sweden, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Coop says about 200,000 current and former Coop Matkonto cardholders in Sweden are affected. The data may include Swedish personal identity numbers. Coop says only personal data, not money, is involved.",
+  "who_is_affected": "People who have or have had a Coop Matkonto card, about 200,000 according to Coop. They will get a letter from Payex. The card works in shops but not online for now. Expect scam calls, texts or emails in the name of Coop, Payex or a bank,; never approve BankID for someone who contacts you.",
+  "known": [
+    {
+      "text": "Coop says an intruder got into a system at Payex, the company that runs the Matkonto card, through one of Payex's suppliers.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Coop says about 200,000 current and former Matkonto cardholders are affected.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "The data that may have been exposed includes names, email addresses, phone numbers and personal identity numbers.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "On Dec 18, 2026 Coop's page said Matkonto could not be used to pay online or through Scan & Pay; shop payments worked.",
+      "claim_id": "c005"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Which of Payex's suppliers was breached, how, and by whom.",
+      "question_id": "q004"
+    },
+    {
+      "text": "When the intrusion began; Payex learned of it on Dec 11, according to TT.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Whether customers of other companies that use Payex are affected. Payex has published nothing about the breach that we could find.",
+      "question_id": "q005"
+    },
+    {
+      "text": "When online payments with the card will work again.",
+      "question_id": "q003"
+    }
+  ],
+  "figures": [
+    {
+      "value": "~200,000",
+      "label": "Cardholders affected",
+      "detail": "Current and former, per Coop",
+      "claim_id": "c002"
+    },
+    {
+      "value": "Dec 11, 2026",
+      "label": "Payex learned of it",
+      "detail": "According to TT",
+      "claim_id": "c006"
+    }
+  ],
+  "images": [
+    {
+      "id": "coop-matkonto-notice",
+      "title": "Coop's Matkonto page with its service disruption notice",
+      "file": "images/coop-matkonto-notice.jpg",
+      "alt": "The top of Coop's Coop Matkonto web page. A green banner headed 'Driftstörning - Coop Matkonto' says paying with Matkonto does not work on coop.se, in online shopping or via Scan & Pay, while shop payments and Swish top-ups work as usual. Below is a hand holding a Coop card.",
+      "caption": "Screenshot of Coop's notice, Dec 18, 2026: Matkonto payments do not work online or through Scan & Pay. The notice does not mention the breach.",
+      "credit": "Coop, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "bed755fea19db869d14a01bd5e1f05b5d6c8b85fd1a3bde472591c2b86437e3e",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was it a hack?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What was taken, and whose?",
+      "group": "impact",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What have Coop and Payex done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "When it happened",
+      "group": "timeline",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is Payex?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Coop Matkonto breach"
+    }
+  ]
+}
