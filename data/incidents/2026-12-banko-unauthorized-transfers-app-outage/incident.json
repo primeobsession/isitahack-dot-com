@@ -32,7 +32,7 @@
   "answer_group": "unclear",
   "service": {
     "state": "partly-back",
-    "claim_id": "c013"
+    "claim_id": "c016"
   },
   "status": "monitoring",
   "incident_date": "2026-12-10",
@@ -42,7 +42,7 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "BanKo's app and outgoing InstaPay transfers, used by its customers across the Philippines, went offline on Dec 10, 2026 after customers reported money moved out of their accounts; some app features returned on Dec 13. The bank has not said how many accounts were affected or how much money.",
-  "who_is_affected": "BanKo customers in the Philippines. The app and outgoing InstaPay transfers were unavailable from Dec 10, 2026; some app features returned on Dec 13, and BanKo said in-app transactions including InstaPay would return on Dec 15. Branches and ATMs kept working.",
+  "who_is_affected": "BanKo customers in the Philippines. The app and outgoing InstaPay transfers were unavailable from Dec 10, 2026; some app features returned on Dec 13, and a tech site reported that BanKo said in-app transactions including InstaPay resumed on Dec 15. Branches and ATMs kept working.",
   "known": [
     {
       "text": "BanKo says it has received reports of unrecognized transactions involving certain accounts and is investigating.",
@@ -73,10 +73,10 @@
   ],
   "figures": [
     {
-      "value": "Dec 14",
-      "label": "App and transfers due back, BanKo said",
-      "detail": "By 6 p.m. Monday, Dec 14, 2026, by one report; not confirmed at our last check",
-      "claim_id": "c005"
+      "value": "Dec 15",
+      "label": "In-app transfers reported back",
+      "detail": "One tech site, Dec 15, 2026; not on BanKo's own website",
+      "claim_id": "c016"
     },
     {
       "value": "Not given",
