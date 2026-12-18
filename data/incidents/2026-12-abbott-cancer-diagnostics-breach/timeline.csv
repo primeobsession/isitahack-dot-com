@@ -1,0 +1,9 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-06-19,,On or about June 19,stated,An unauthorized third party gains access to systems of Abbott's Cancer Diagnostics business,c001,
+t002,2026-07-08,,July 8,stated,Abbott's Cancer Diagnostics business discovers the access,c001,
+t003,2026-07-16,,July 16,stated,Abbott publicly discloses a cyber incident in its Cancer Diagnostics business,c010,
+t004,2026-08-05,,Aug 5,stated,Abbott says some impacted files contain personal or health information and that the attack was voice phishing,c011,
+t005,2026-08-07,,Aug 7,stated,"Have I Been Pwned adds 10.9 million email addresses from data ShinyHunters published",c006,
+t006,2026-11-23,,Nov 23,stated,Abbott completes its review of the data,c003,
+t007,2026-12-11,,Dec 11,stated,Abbott begins notifying affected people and files a breach notice with the California Attorney General,c010,
+t008,2026-12-18,,Dec 18,stated,"A count from regulatory filings of about 14.5 million people affected is reported",c004,

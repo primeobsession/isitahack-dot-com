@@ -1,0 +1,147 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-abbott-cancer-diagnostics-breach",
+  "title": "Abbott Cancer Diagnostics (Exact Sciences) data breach, notified Dec 2026",
+  "also_called": [
+    "the Exact Sciences data breach",
+    "the Cologuard data breach",
+    "the Abbott data breach"
+  ],
+  "subject": {
+    "name": "Abbott",
+    "kind": "health",
+    "about": "Abbott is a health technology company that says it works in more than 160 countries, with products for managing diabetes, monitoring hearts and easing chronic pain.",
+    "about_url": "https://www.abbott.com/en-us/about-abbott"
+  },
+  "lead_image": "abbott-statement",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-06-19",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Abbott, Exact Sciences, the California Attorney General, Have I Been Pwned, any news outlet, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Abbott is notifying people across the US whose names, Social Security numbers and, for some, health details were involved. A count from regulatory filings puts them at about 14.5 million; Abbott has not given a total.",
+  "who_is_affected": "People whose information was held by Exact Sciences, now Abbott's Cancer Diagnostics business, including Cologuard users. Abbott is writing to them from Dec 11, 2026, with 24 months of free identity monitoring; each letter says what was involved.",
+  "known": [
+    {
+      "text": "Abbott says an unauthorized third party got into some systems of its Cancer Diagnostics business from about June 19, 2026; it found out on July 8.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Abbott says it was a voice-phishing attack, not ransomware that encrypts files.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Abbott's letters say names and Social Security numbers were involved, and for some people financial and medical information.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "Abbott began notifying affected people on Dec 11, 2026, and is offering 24 months of identity monitoring.",
+      "claim_id": "c009"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Exactly how many people were affected; Abbott has not given a total, and the 14.5 million figure comes from filings Abbott has not confirmed.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Who was behind it, beyond the ShinyHunters group's own claim.",
+      "question_id": "q004"
+    },
+    {
+      "text": "What the callers asked staff for, and how the calls led to access."
+    }
+  ],
+  "figures": [
+    {
+      "value": "About 14.5M",
+      "label": "People reported affected",
+      "detail": "From regulatory filings; Abbott gives no total",
+      "claim_id": "c004"
+    },
+    {
+      "value": "June 19",
+      "label": "Access began",
+      "detail": "Found July 8, 2026",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Dec 11",
+      "label": "Letters began",
+      "detail": "With 24 months of identity monitoring",
+      "claim_id": "c010"
+    }
+  ],
+  "images": [
+    {
+      "id": "abbott-statement",
+      "title": "Abbott's statement on the cyber incident in its Cancer Diagnostics business",
+      "file": "images/abbott-statement.jpg",
+      "alt": "The top of an Abbott newsroom page headed 'Abbott statement on cyber incident in Cancer Diagnostics business', dated Dec. 11, 2026, under the Abbott name.",
+      "caption": "Screenshot of Abbott's notice, Dec 11, 2026.",
+      "credit": "Abbott, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "4d3447a9d779f327498ef8f8023881acb8f346e6edbbb6f1c0cb21af47a8de1e",
+      "width": 1400,
+      "height": 700
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Abbott's Cancer Diagnostics business hacked? What Abbott says",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What information was exposed?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How many people were affected?",
+      "group": "scale",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who was behind it?",
+      "group": "who",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Were Cologuard tests affected?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has Abbott done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Background",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Abbott Cancer Diagnostics breach"
+    }
+  ]
+}
