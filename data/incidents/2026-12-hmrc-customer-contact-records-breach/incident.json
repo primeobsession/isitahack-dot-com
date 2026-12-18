@@ -1,0 +1,140 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-hmrc-customer-contact-records-breach",
+  "title": "HMRC breach of 8.5 million customer contact records, 2023, disclosed Dec 2026",
+  "also_called": [
+    "the HMRC data breach",
+    "the HMRC cyber attack"
+  ],
+  "subject": {
+    "name": "HMRC",
+    "kind": "government",
+    "about": "HM Revenue & Customs (HMRC) is the UK's tax, payments and customs authority, a non-ministerial government department. It collects taxes and pays out some financial support to families and individuals.",
+    "about_url": "https://www.gov.uk/government/organisations/hm-revenue-customs/about"
+  },
+  "lead_image": "hmrc-central-square",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2023-09-01",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by HM Revenue & Customs, the Information Commission, the National Cyber Security Centre, Oracle, any news outlet, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Nation-level",
+  "size_basis": "The UK's national tax authority says 8.5 million customer contact records were accessed. The records hold names, addresses and when people contacted HMRC; HMRC says no tax accounts were accessed.",
+  "who_is_affected": "People whose names and addresses were in HMRC customer contact records, 8.5 million records in all, from contacts with HMRC before late 2023. HMRC says they need not take any action or contact it. The Record reports HMRC's own breach report warned they could be targeted by phishing.",
+  "known": [
+    {
+      "text": "HMRC says a third party gained unauthorised access to customer contact records in one of its legacy data centres in late 2023.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "HMRC says 8.5 million customer contact records were accessed, holding names, addresses and when people had contacted it.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "The National Cyber Security Centre alerted HMRC in January 2024, and HMRC reported it to the data protection regulator in February 2024.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "The regulator published its report and reprimanded HMRC on Dec 18, 2026; HMRC says it accepts the findings in full.",
+      "claim_id": "c005"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who was behind the intrusion.",
+      "question_id": "q005"
+    },
+    {
+      "text": "That no tax accounts were accessed and no fraud has followed rests on HMRC's word alone.",
+      "question_id": "q002"
+    },
+    {
+      "text": "What the regulator's reprimand says in its own words: its page could not be read, so how the attackers got in is known through one outlet's account of it."
+    }
+  ],
+  "figures": [
+    {
+      "value": "8.5 million",
+      "label": "Contact records accessed",
+      "detail": "Names, addresses and contact dates, per HMRC",
+      "claim_id": "c002"
+    },
+    {
+      "value": "Jan 2024",
+      "label": "HMRC alerted",
+      "detail": "By the National Cyber Security Centre",
+      "claim_id": "c003"
+    },
+    {
+      "value": "Dec 18, 2026",
+      "label": "Made public",
+      "detail": "Regulator's reprimand and HMRC's response",
+      "claim_id": "c005"
+    }
+  ],
+  "images": [
+    {
+      "id": "hmrc-central-square",
+      "title": "HMRC's Central Square office in Cardiff",
+      "file": "images/hmrc-central-square.jpg",
+      "alt": "A tall glass-fronted office building on a sunny day, with a tree in leaf and a road junction in front.",
+      "caption": "HMRC's Central Square office in Cardiff. The building is not part of this incident, which involved a legacy data centre.",
+      "credit": "Littlemonday, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:HMRC_Central_Square.jpg",
+      "sha256": "0bc05ab873f772fe2045ade49d65c254564d6a0085e9e18a7412d775d410779a",
+      "width": 1920,
+      "height": 1440
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was HMRC hacked? What has been said",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How did the attackers get in?",
+      "group": "how",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who was behind it?",
+      "group": "who",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What have HMRC and the regulator done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "About HMRC",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the HMRC breach"
+    }
+  ]
+}
