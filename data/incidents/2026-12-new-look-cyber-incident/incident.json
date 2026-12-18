@@ -31,7 +31,7 @@
   "incident_type": "outage",
   "answer_group": "unclear",
   "service": {
-    "state": "down",
+    "state": "partly-back",
     "claim_id": "c002"
   },
   "status": "monitoring",
@@ -41,15 +41,15 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "New Look is a national fashion chain that says it has more than 10 million customers across the UK, and its whole online shop and app have been paused since Dec 11, 2026. Its 309 stores are open. How many customers' details, if any, were reached is not known.",
-  "who_is_affected": "People who shop with New Look online: the website and app are not taking orders and some orders are delayed. Stores are open and online orders can still be returned. New Look says it will email customers who need to act, and never asks for payment on social media or by phone.",
+  "size_basis": "New Look is a national fashion chain that says it has more than 10 million customers across the UK. Its online shop and app were paused from Dec 11, 2026; the website was back by Dec 18, the app still paused. Its 309 stores stayed open. How many customers' details were reached is not known.",
+  "who_is_affected": "People who shop with New Look online. The website takes orders as of Dec 18, 2026; the app is still paused and some orders are delayed. Stores are open and online orders can be returned. New Look says it will email customers who need to act and never asks for payment by phone or social media.",
   "known": [
     {
-      "text": "New Look says it is investigating a cyber incident affecting its online services and is working with specialist cyber security experts.",
+      "text": "New Look says it paused online trading while it investigated a cyber incident affecting its online services, working with specialist cyber security experts.",
       "claim_id": "c001"
     },
     {
-      "text": "New Look paused trading on its website and app on Dec 11, 2026; its help page, updated Dec 15, still said online shopping was unavailable, with no date given for its return.",
+      "text": "New Look paused trading on its website and app on Dec 11, 2026. Its help page, updated Dec 18, says the website is back and customers can shop online again; the app is still paused.",
       "claim_id": "c002"
     },
     {
@@ -67,7 +67,7 @@
       "question_id": "q002"
     },
     {
-      "text": "When the website and app will be back.",
+      "text": "When the New Look app will be back; the website is back, but no date has been given for the app.",
       "question_id": "q003"
     },
     {
@@ -79,7 +79,7 @@
     {
       "value": "Dec 11, 2026",
       "label": "Online trading paused",
-      "detail": "Website and app",
+      "detail": "Website back by Dec 18; app still paused",
       "claim_id": "c002"
     },
     {
