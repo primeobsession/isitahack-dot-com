@@ -1,0 +1,114 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-amazon-n0n-data-theft-claim",
+  "title": "Amazon data theft claim by the n0n group, Dec 2026",
+  "also_called": [
+    "the Amazon data breach claim",
+    "the Amazon 102 million records leak"
+  ],
+  "subject": {
+    "name": "Amazon",
+    "kind": "online-service",
+    "about": "Amazon is a company that runs online shopping, cloud computing, streaming entertainment including Amazon Music, consumer electronic devices, advertising and other services for millions of customers.",
+    "about_url": "https://www.aboutamazon.com/about-us"
+  },
+  "lead_image": "amazon-spheres",
+  "incident_type": "breach",
+  "answer_group": "unclear",
+  "status": "monitoring",
+  "incident_date": "2026-12-17",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Amazon, the n0n group, Cybernews, TechRadar, Ransomnews, Ford, Shopify, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Amazon's shop and music services are used by many millions of people. What is actually known is a group's claim with no sample; nobody has shown that any customer data was taken.",
+  "who_is_affected": "Not known. If the claim were genuine the records might relate to people who shop, sell or listen to music on Amazon, but nobody has shown what they contain or that they came from Amazon.",
+  "known": [
+    {
+      "text": "A group called n0n listed Amazon on its leak site on Dec 17, 2026, claiming more than 102 million records, and posted no sample.",
+      "claim_id": "c001"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether the records are genuine and whether they came from Amazon.",
+      "question_id": "q001"
+    },
+    {
+      "text": "What the records contain, and whether any of it is customers' personal information.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Whether the group will publish files after its deadline.",
+      "question_id": "q005"
+    },
+    {
+      "text": "What Amazon's own investigation of the claim finds."
+    }
+  ],
+  "figures": [
+    {
+      "value": "102 million+",
+      "label": "Records the group claims",
+      "detail": "Its own count; not people, not verified",
+      "claim_id": "c001"
+    },
+    {
+      "value": "None",
+      "label": "Sample posted",
+      "detail": "As of Dec 18, 2026",
+      "claim_id": "c003"
+    }
+  ],
+  "images": [
+    {
+      "id": "amazon-spheres",
+      "title": "The Amazon Spheres in Seattle",
+      "file": "images/amazon-spheres.jpg",
+      "alt": "Three large glass-and-steel domes filled with plants on a city street corner, with office towers behind them, on a sunny day.",
+      "caption": "The Amazon Spheres on Amazon's headquarters campus in Seattle, April 2020. The building is not part of this story.",
+      "credit": "SounderBruce, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Amazon_Spheres_from_6th_Avenue,_April_2020.jpg",
+      "sha256": "da61c430056ec5528a77fdb94c4739a6660c65d0bd24a2628e80b244bb8dd388",
+      "width": 1920,
+      "height": 1273
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What does the n0n group claim?",
+      "group": "claim",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has Amazon said?",
+      "group": "amazon",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was customer data taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who is n0n?",
+      "group": "group",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Amazon claim"
+    }
+  ]
+}
