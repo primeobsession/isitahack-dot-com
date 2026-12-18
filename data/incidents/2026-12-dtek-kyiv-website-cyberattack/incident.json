@@ -17,7 +17,7 @@
   "answer_group": "hack-stated",
   "service": {
     "state": "down",
-    "claim_id": "c004"
+    "claim_id": "c009"
   },
   "status": "monitoring",
   "incident_date": "2026-12-02",
@@ -62,8 +62,8 @@
     {
       "value": "Unavailable",
       "label": "DTEK Kyiv website",
-      "detail": "As of 5:15 PM on Dec 4, Kyiv time",
-      "claim_id": "c004"
+      "detail": "Technical work still under way, DTEK said on Dec 16, 2026",
+      "claim_id": "c009"
     }
   ],
   "images": [
