@@ -38,11 +38,15 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "Huntington is a major US regional bank with about $288 billion in assets. What is actually known is a hacking group's claim and the bank's investigation; no impact on customers has been shown.",
-  "who_is_affected": "Nobody is known to be affected. Huntington says it is not aware of any impact on customer accounts. Customers can keep an eye on their accounts and be wary of calls, texts or emails that mention this claim and ask for details or money.",
+  "who_is_affected": "Nobody is known to be affected. Huntington said on Dec 13, 2026 it has seen no impacts to customer accounts. Customers can keep an eye on their accounts and be wary of calls, texts or emails that mention this claim and ask for details or money.",
   "known": [
     {
       "text": "Huntington says it is aware of a report of a cyber incident and is investigating with outside experts.",
       "claim_id": "c003"
+    },
+    {
+      "text": "Huntington said on Dec 13, 2026 that its investigation into an incident is focused on a case of social engineering, and that it took containment measures at once.",
+      "claim_id": "c010"
     },
     {
       "text": "Huntington describes itself as a $288 billion regional bank holding company based in Columbus, Ohio.",
@@ -62,7 +66,7 @@
       "text": "When the email was sent."
     },
     {
-      "text": "Whether Huntington will report the matter in a securities filing; none had appeared by Dec 11, 2026."
+      "text": "Whether Huntington will report the matter as a cybersecurity incident in a securities filing; none had appeared by Dec 18, 2026."
     }
   ],
   "figures": [
