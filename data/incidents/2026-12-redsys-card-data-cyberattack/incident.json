@@ -1,0 +1,139 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-redsys-card-data-cyberattack",
+  "title": "Redsys cyberattack exposing Spanish bank card details, Nov-Dec 2026",
+  "also_called": [
+    "the Redsys hack",
+    "the Redsys data breach"
+  ],
+  "subject": {
+    "name": "Redsys",
+    "kind": "finance",
+    "about": "Redsys is a Spanish company that runs the technology behind most digital payments in Spain, connecting banks, cardholders and more than 1.6 million shops so that card and account payments can be authorised and processed.",
+    "about_url": "https://redsys.es/sobre-nosotros"
+  },
+  "lead_image": "card-terminal-spain",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-11-30",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Redsys, BBVA, Banco Santander, CaixaBank, Visa, Mastercard, Bizum, Iberia, the Andorran Banks Association, Spanish authorities, El Confidencial, Xataka, Vozpópuli, Europa Press, Reuters, Euronext, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Redsys processes card payments for almost every bank in Spain. It says about 500,000 cards may be affected; sources at two banks told El Confidencial the true number is 2 to 3 million. Neither figure has been confirmed by anyone else.",
+  "who_is_affected": "People whose card details were typed into an online shop's payment page handled by Redsys around Nov 30, 2026, mostly holders of Spanish cards. Redsys advises turning on card alerts and reporting unknown charges to your bank, and never giving card details or codes to callers or messages.",
+  "known": [
+    {
+      "text": "Redsys says a cyberattack on Nov 30, 2026 may have exposed card data from online payments.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Redsys says about 500,000 cards may be affected: 397,000 Spanish and 103,000 foreign.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Redsys says card numbers, expiry dates and security codes typed into online shops were exposed.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "Redsys made the attack public on Dec 14, 2026, and says it reported it to Spain's critical infrastructure protection centre.",
+      "claim_id": "c009"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many cards were really affected: Redsys says about 500,000, bank sources say 2 to 3 million.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Whether the card details have been used for fraud.",
+      "question_id": "q004"
+    },
+    {
+      "text": "How the attackers got in and who they are.",
+      "question_id": "q009"
+    },
+    {
+      "text": "Whether Iberia's payment problem on Dec 14, 2026 had anything to do with it.",
+      "question_id": "q008"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Nov 30, 2026",
+      "label": "Attack, per Redsys",
+      "detail": "Cyber Monday",
+      "claim_id": "c001"
+    },
+    {
+      "value": "About 500,000",
+      "label": "Cards, per Redsys",
+      "detail": "397,000 Spanish, 103,000 foreign",
+      "claim_id": "c002"
+    },
+    {
+      "value": "2-3 million",
+      "label": "Cards, per bank sources",
+      "detail": "Reported by El Confidencial",
+      "claim_id": "c004"
+    }
+  ],
+  "images": [
+    {
+      "id": "card-terminal-spain",
+      "title": "A card payment terminal with a Spanish-language screen",
+      "file": "images/card-terminal-spain.jpg",
+      "alt": "A grey hand-held card payment terminal with a keypad and a small screen in Spanish asking to swipe or insert a card, with a card in its slot, on a brightly coloured tablecloth.",
+      "caption": "A card payment terminal with a Spanish-language screen, photographed in 2016. It is not involved: Redsys says the attack hit card details typed into online shops, not payments made in person.",
+      "credit": "Mañico, CC0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Card_Payment_(176811287).jpeg",
+      "sha256": "bec4cd5ac9494e68be761bff8a99f1199551d88b67f59b614a8c972bd2b500ce",
+      "width": 1920,
+      "height": 1280
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was it a hack?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Whose card details were exposed, and how many?",
+      "group": "impact",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Which banks use Redsys, and were they affected?",
+      "group": "users",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has Redsys done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How it came out",
+      "group": "timeline",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Redsys attack"
+    }
+  ]
+}
