@@ -35,7 +35,7 @@
   "incident_date": "2026-12-09",
   "service": {
     "state": "partly-back",
-    "claim_id": "c004"
+    "claim_id": "c018"
   },
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by ExamSoft, Turnitin, Microsoft, CISA, the New York State Board of Law Examiners, Boston University, or anyone else named.",
   "main_question_id": "q001",
@@ -43,7 +43,7 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "ExamSoft runs exams for schools and licensing bodies; Turnitin says it serves over 2,400 programs. It went down during end-of-term exams, and law and medical schools have had to move exams.",
-  "who_is_affected": "Students and staff at schools and exam boards that use ExamSoft. The Enterprise Portal works again; the Legacy Portal does not, and Boston University says its medical, law and dental schools still cannot use it. On Windows and Mac, log out and back in to Examplify without clearing its registration.",
+  "who_is_affected": "Students and staff at schools and exam boards using ExamSoft. Both portals have worked again since Dec 15, 2026,; Boston University says its law, medical and dental schools resumed exams on Dec 16. Schools using single sign-on may need to load its new certificate; other users must reset passwords.",
   "known": [
     {
       "text": "Turnitin says it took ExamSoft offline after Microsoft disclosed a .NET Framework flaw on Dec 8, 2026.",
@@ -54,8 +54,8 @@
       "claim_id": "c002"
     },
     {
-      "text": "ExamSoft says its Enterprise Portal is working again as of Dec 12, 2026; its Legacy Portal is still down.",
-      "claim_id": "c004"
+      "text": "ExamSoft says both its portals have been available again in all regions since Dec 15, 2026; viewing some assessment file types still did not work on Dec 18.",
+      "claim_id": "c018"
     },
     {
       "text": "Microsoft and CISA say the .NET flaw is being exploited.",
@@ -76,7 +76,7 @@
       "question_id": "q004"
     },
     {
-      "text": "When ExamSoft's Legacy Portal will be back."
+      "text": "When the document viewer for all assessment file types will work again."
     },
     {
       "text": "How many schools and students are affected."
