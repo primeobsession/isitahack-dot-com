@@ -1,0 +1,167 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-nsw-justice-agencies-cyber-incidents",
+  "title": "Legal Aid NSW, Corrective Services NSW and NSW Police cyber incidents, Dec 2026",
+  "also_called": [
+    "the Legal Aid NSW hack",
+    "the Just Connect data breach",
+    "the NSW Police portal outage"
+  ],
+  "subject": {
+    "name": "Corrective Services",
+    "kind": "government",
+    "about": "Corrective Services NSW is the New South Wales government agency that runs the state's prisons and supervises offenders serving sentences in the community. Legal Aid NSW and the NSW Police Force are also state government bodies.",
+    "about_url": "https://correctiveservices.dcj.nsw.gov.au/about-us.html"
+  },
+  "lead_image": "just-connect-statement",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "partly-back",
+    "claim_id": "c019"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-13",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Legal Aid NSW, Corrective Services NSW, the NSW Police Force, the NSW Government, Cyber Security NSW, TAFE NSW, the Australian Federal Police, any news outlet, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Three state justice agencies in New South Wales say they were breached in one week: about 550,000 offender records in one system, Legal Aid documents including bank details, and police online services for the whole state taken offline. How many people are affected is not yet known.",
+  "who_is_affected": "Legal Aid NSW clients whose documents were accessed, who it is contacting directly; offenders whose records were in Just Connect; and people in New South Wales using NSW Police online services, offline from Dec 16. Triple zero and police stations were not affected.",
+  "known": [
+    {
+      "text": "Legal Aid NSW says a cyber security incident resulted in a data breach, and the documents accessed include some personal information such as bank details.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Legal Aid NSW's chief executive says it began with a phone call from someone posing as the IT help desk, which gave the attacker remote access.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "The Minister for Corrections says about 550,000 records on current and former offenders may have been compromised in Corrective Services NSW's Just Connect visit-booking system.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "NSW Police says a third-party provider reached through its website was breached and a small number of documents were taken; it was alerted on Dec 13.",
+      "claim_id": "c007"
+    },
+    {
+      "text": "NSW Police took its Community Portal and GunSafe Portal offline on Dec 16 as a precaution.",
+      "claim_id": "c009"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who is behind the incidents.",
+      "question_id": "q007"
+    },
+    {
+      "text": "Whether the three incidents are linked.",
+      "question_id": "q002"
+    },
+    {
+      "text": "How many people's information was taken from Legal Aid NSW, and exactly what; Legal Aid says that will take a few weeks."
+    },
+    {
+      "text": "Which third-party provider NSW Police uses for the breached service."
+    },
+    {
+      "text": "When the NSW Police online portals will be back."
+    }
+  ],
+  "figures": [
+    {
+      "value": "550,000",
+      "label": "Offender records",
+      "detail": "May have been compromised in Just Connect, per the minister",
+      "claim_id": "c003"
+    },
+    {
+      "value": "Dec 13",
+      "label": "Police alerted",
+      "detail": "To the breach of a third-party provider",
+      "claim_id": "c007"
+    },
+    {
+      "value": "Dec 16",
+      "label": "Police portals offline",
+      "detail": "Community Portal and GunSafe Portal",
+      "claim_id": "c009"
+    }
+  ],
+  "images": [
+    {
+      "id": "just-connect-statement",
+      "title": "The NSW Minister for Corrections' statement on the Just Connect breach",
+      "file": "images/just-connect-statement.jpg",
+      "alt": "The top of a page on nsw.gov.au headed 'Corrective Services NSW cyber security update', a ministerial statement published 16 December 2026 by the Minister for Corrections about a cyber security incident involving the Just Connect online system.",
+      "caption": "Screenshot of the NSW Government's notice, Dec 16, 2026.",
+      "credit": "NSW Government, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "c8a37d8c41aaec4e30be5deede9328cb721090e4b591479b7e7e11e9b4bbbade",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Were the NSW agencies hacked? What they say",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How did the attackers get in?",
+      "group": "how",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it still down?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who was behind it?",
+      "group": "who",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has the government done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Other incidents the same week",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "About Corrective Services NSW",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the NSW incidents"
+    }
+  ]
+}
