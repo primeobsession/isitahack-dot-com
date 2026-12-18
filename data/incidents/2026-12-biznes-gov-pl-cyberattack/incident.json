@@ -32,7 +32,7 @@
   "answer_group": "hack-stated",
   "service": {
     "state": "partly-back",
-    "claim_id": "c012"
+    "claim_id": "c013"
   },
   "status": "monitoring",
   "incident_date": "2026-12-11",
@@ -42,7 +42,7 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "Biznes.gov.pl is the Polish state's national portal for businesses, used across the country to register and change businesses. It was offline from Dec 11, 2026 and partly back from Dec 12; on Dec 13 its e-delivery service was still unavailable. Nobody has said any data was taken.",
-  "who_is_affected": "People in Poland starting or running a business who use biznes.gov.pl. The ministry said registration and registry changes were back on Dec 12, 2026; on Dec 14 it flagged e-delivery signing problems and on Dec 16 a planned-maintenance notice. CEIDG applications can also be made at ceidg.gov.pl.",
+  "who_is_affected": "People in Poland starting or running a business who use biznes.gov.pl. The ministry said registration and registry changes were back on Dec 12, 2026; on Dec 18 its home page showed no problem warning, only notice of more maintenance on Dec 19-20. CEIDG applications can also be made at ceidg.gov.pl.",
   "known": [
     {
       "text": "Poland's development ministry says it detected a cyberattack on biznes.gov.pl on Dec 11, 2026 and told the Internal Security Agency.",
@@ -65,8 +65,8 @@
       "claim_id": "c011"
     },
     {
-      "text": "On Dec 16, the home page showed a planned service-break notice for 6 p.m. that day to 0:25 a.m. Dec 17, Polish time, without mentioning the attack.",
-      "claim_id": "c012"
+      "text": "On Dec 18, the home page offered its usual services with no problem warning and announced more maintenance for 8 p.m. Dec 19 to 7 a.m. Dec 20.",
+      "claim_id": "c013"
     }
   ],
   "not_known": [
