@@ -1,0 +1,125 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-schwab-thinkorswim-desktop-outage",
+  "title": "Schwab thinkorswim Desktop outage after a security review, Dec 2026",
+  "also_called": [
+    "the thinkorswim outage",
+    "the Charles Schwab outage"
+  ],
+  "subject": {
+    "name": "Charles Schwab",
+    "kind": "finance",
+    "about": "The Charles Schwab Corporation is an American financial services company, headquartered in Westlake, Texas, that offers brokerage, banking and wealth management to individuals and institutions. thinkorswim is its trading platform, available as a desktop application, on the web and on mobile.",
+    "about_url": "https://en.wikipedia.org/wiki/Charles_Schwab_Corporation"
+  },
+  "lead_image": "td-ameritrade-omaha",
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "status": "monitoring",
+  "incident_date": "2026-12-16",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Charles Schwab, TD Ameritrade, Bloomberg, Yahoo Finance, InvestmentNews, Stocktwits, CNBC, Wikipedia, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Schwab is one of the largest US brokerages, and its desktop trading application was out for more than a day for the active traders who use it. Schwab has not said how many clients were affected; its website, app and the web and mobile versions of thinkorswim kept working.",
+  "who_is_affected": "Schwab clients who trade with the thinkorswim Desktop application. Schwab says they can use thinkorswim on the web or mobile, schwab.com or the Schwab app, which kept working, and that client assets are safe.",
+  "known": [
+    {
+      "text": "thinkorswim Desktop stopped working on Dec 16, 2026, and was still out more than 24 hours later.",
+      "claim_id": "c004"
+    },
+    {
+      "text": "Schwab says its routine security monitoring found activity that warranted further review, and it chose to take the desktop application offline while it investigated.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "thinkorswim on the web and mobile, schwab.com and the Schwab app kept working.",
+      "claim_id": "c003"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What the activity Schwab found was, and whether anyone got into its systems.",
+      "question_id": "q001"
+    },
+    {
+      "text": "Whether thinkorswim Desktop is fully back for every client: Schwab expected to begin restoring it on Dec 17, 2026, but had not said it was back that evening.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Whether any client data was involved, and how many clients were affected.",
+      "question_id": "q003"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 16, 2026",
+      "label": "Desktop app went down",
+      "detail": "thinkorswim Desktop only",
+      "claim_id": "c003"
+    },
+    {
+      "value": "Over 24 hours",
+      "label": "Out by the morning of Dec 17",
+      "detail": "As Bloomberg reported",
+      "claim_id": "c004"
+    }
+  ],
+  "images": [
+    {
+      "id": "td-ameritrade-omaha",
+      "title": "Former TD Ameritrade headquarters, Omaha",
+      "file": "images/td-ameritrade-omaha.jpg",
+      "alt": "The upper floors of a pale glass-clad office building with a green TD Ameritrade sign near the roof, against a clear blue sky, with treetops at the bottom.",
+      "caption": "The TD Ameritrade headquarters building in Omaha, Nebraska, in September 2018. Schwab bought TD Ameritrade, and thinkorswim with it; the building is not known to be involved in this incident.",
+      "credit": "Tony Webster, CC BY 2.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:TD_Ameritrade_Headquarters_Building_-_Omaha,_Nebraska_(29991488727).jpg",
+      "sha256": "68fb4a59b789d34aafc8b5d6451c70f743c1e2ea0836b7018c53d39cb744bfcc",
+      "width": 1920,
+      "height": 1250
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was it a hack?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What stopped working, and for how long?",
+      "group": "impact",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has Schwab said?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is thinkorswim?",
+      "group": "background",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the thinkorswim outage"
+    }
+  ]
+}
