@@ -1,0 +1,135 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-lausanne-tl-transport-cyberattack",
+  "title": "Cyberattack on Lausanne public transport (tl), Dec 2026",
+  "also_called": [
+    "the TL cyberattack",
+    "the Lausanne transport hack"
+  ],
+  "subject": {
+    "name": "tl Lausanne",
+    "kind": "other",
+    "about": "Transports publics de la région lausannoise (tl) runs public transport in and around Lausanne, Switzerland: the m1 and m2 metro lines, the tram and the city's bus network. It is the third-largest urban network in Switzerland and carried 133 million passengers in 2025.",
+    "about_url": "https://www.swissinfo.ch/fre/transports-publics-lausannois%3a-fr%c3%a9quentation-en-hausse-en-2025/90879631"
+  },
+  "lead_image": "lausanne-metro-m2",
+  "incident_type": "outage",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c006"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-15",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Transports publics de la région lausannoise (tl), the LEB, SBB, Keystone-ATS, RTS, 20 minutes, Watson, La Télé, Cyberattaque.org, Swissinfo, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "tl runs the metro, tram and buses of the Lausanne area, which carried 133 million passengers in 2025. The vehicles kept running; what failed was its website, app, real-time travel information, ticket sales and customer service across the network.",
+  "who_is_affected": "People using tl's buses, metro and tram around Lausanne, and the LEB line. Vehicles run, but tl's website and its live times on journey planners were still unavailable on Dec 18, 2026. Tickets can be bought at machines, on the SBB app or by SMS. Whether any passenger data was taken is not known.",
+  "known": [
+    {
+      "text": "tl says a cyberattack targeted some of its servers, and confirmed an intrusion.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The protective measures tl took knocked out its website, app, real-time travel information and customer service.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "On Dec 18, 2026 tl's website still showed only a page saying it is temporarily unavailable.",
+      "claim_id": "c006"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether any passenger or staff data was taken.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Who was behind the attack and how they got in.",
+      "question_id": "q005"
+    },
+    {
+      "text": "When the website, app and live times will be back.",
+      "question_id": "q003"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 15, 2026",
+      "label": "First problems",
+      "detail": "Around 9:30 pm, riders told 20 minutes",
+      "claim_id": "c007"
+    },
+    {
+      "value": "600+",
+      "label": "Servers being checked",
+      "detail": "One by one, a tl manager said",
+      "claim_id": "c008"
+    },
+    {
+      "value": "133 million",
+      "label": "Passengers in 2025",
+      "detail": "tl's own figure",
+      "claim_id": "c009"
+    }
+  ],
+  "images": [
+    {
+      "id": "lausanne-metro-m2",
+      "title": "A Lausanne m2 metro train",
+      "file": "images/lausanne-metro-m2.jpg",
+      "alt": "A blue and white m2 metro train on an open-air stretch of track in Lausanne, passing under a footbridge between tall ornamental grasses and apartment buildings.",
+      "caption": "An m2 metro train in Lausanne, photographed in September 2008. tl says the metro kept running during the cyberattack.",
+      "credit": "Gab01, public domain, via Wikimedia Commons",
+      "rights": "public-domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Metro_M2_Lausanne.jpg",
+      "sha256": "242bdb88912a025f1016f85d2dc77d3c5458f31aa7a7eb0473850fa1120116af",
+      "width": 1920,
+      "height": 1285
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was it a hack?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What stopped working, and was data taken?",
+      "group": "impact",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has tl done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "When it happened",
+      "group": "timeline",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is tl?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the tl cyberattack"
+    }
+  ]
+}
