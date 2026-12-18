@@ -1,0 +1,152 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-nova-scotia-government-cyberattack",
+  "title": "Nova Scotia government cyberattack, Nov 30, disclosed Dec 2026",
+  "also_called": [
+    "the Nova Scotia Health cyberattack",
+    "the Nova Scotia ransomware attack"
+  ],
+  "subject": {
+    "name": "Nova Scotia",
+    "kind": "government",
+    "about": "The Government of Nova Scotia is the provincial government of Nova Scotia, Canada. Its Department of Cyber Security and Digital Solutions looks after the province's technology and says it is there to make public services and technology better for everyone.",
+    "about_url": "https://www.novascotia.ca/government/cyber-security-and-digital-solutions"
+  },
+  "lead_image": "province-release",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-11-30",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Government of Nova Scotia, Nova Scotia Health, IWK Health, the Canadian Centre for Cyber Security, Halifax Regional Police, the RCMP, the Workers' Compensation Board of Nova Scotia, any news outlet, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "A provincial government says files were taken from 18 of its departments and its two health authorities. It says no personal information was taken so far; a ransomware group claims records on a million patients, which is not verified.",
+  "who_is_affected": "So far the province says no personal information was taken, so nobody has been told their data was. Nova Scotia Health and IWK Health are checking whether health information was accessed or copied and say people will be notified if so. They say health services were not disrupted.",
+  "known": [
+    {
+      "text": "The province says someone posing as IT support tricked a public-sector employee into clicking a link on Nov 30 and got into an internal government system.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Officials say 17,007 files were taken, holding government operational data, from 18 departments and the two health authorities.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "People claiming to represent a ransomware group have contacted the government; the province says it does not negotiate.",
+      "claim_id": "c005"
+    },
+    {
+      "text": "Nova Scotia Health and IWK Health are checking whether health information was accessed or copied.",
+      "claim_id": "c004"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether any health or other personal information was taken; the province's answer so far rests on its own word.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Whether the group's claim of a million patients' records is true.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Which government system the attacker reached, and what the group is demanding."
+    }
+  ],
+  "figures": [
+    {
+      "value": "17,007",
+      "label": "Files taken",
+      "detail": "Government operational data, per officials",
+      "claim_id": "c002"
+    },
+    {
+      "value": "18",
+      "label": "Departments affected",
+      "detail": "Plus Nova Scotia Health and IWK Health",
+      "claim_id": "c008"
+    },
+    {
+      "value": "Nov 30",
+      "label": "Attacker got in",
+      "detail": "Announced Dec 17",
+      "claim_id": "c001"
+    }
+  ],
+  "images": [
+    {
+      "id": "province-release",
+      "title": "The Nova Scotia government's news release on the cyberattack",
+      "file": "images/province-release.jpg",
+      "alt": "The top of a Government of Nova Scotia news release headed 'Government Responding to Cyberattack', dated 17 December 2026, from Cyber Security and Digital Solutions, describing how an unauthorized actor posed as IT support on November 30.",
+      "caption": "Screenshot of the Government of Nova Scotia's notice, Dec 17, 2026.",
+      "credit": "Government of Nova Scotia, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "ad9c1dbdd75bdcdc61948f5324d0b1d54dd4626d94cd146e96d6058e7c0693dc",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Nova Scotia hacked? What the province says",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What was taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What the ransomware group claims",
+      "group": "claim",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who was behind it?",
+      "group": "who",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Were health services affected?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has the province done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Background",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "About the department",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Nova Scotia cyberattack"
+    }
+  ]
+}
