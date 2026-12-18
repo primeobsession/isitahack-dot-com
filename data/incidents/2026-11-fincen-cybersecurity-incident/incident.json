@@ -21,12 +21,12 @@
   "verdict": null,
   "verdict_approved_at": null,
   "service": {
-    "state": "down",
-    "claim_id": "c002"
+    "state": "partly-back",
+    "claim_id": "c011"
   },
   "size": "Nation-level potential",
   "size_basis": "Potential only. FinCEN holds national financial-crime reports, so a breach of its main databases would be a national matter, but FinCEN said on Nov 25 that it had no evidence of that. Known impact: some FinCEN systems offline and filing deadlines extended.",
-  "who_is_affected": "Banks and others that file Bank Secrecy Act reports with FinCEN, people and companies filing beneficial ownership reports or FinCEN ID updates, and users of its BSA E-Filing website. Some services may not work; certain filers have until Dec 30.",
+  "who_is_affected": "Banks and others that file Bank Secrecy Act reports with FinCEN, people and companies filing beneficial ownership reports or FinCEN ID updates, and users of its BSA E-Filing website. Some services may not work, though direct transfer filing is available again; certain filers have until Dec 30.",
   "known": [
     {
       "text": "FinCEN says a cybersecurity incident gave someone unauthorized access to a limited part of its systems.",
@@ -51,7 +51,7 @@
       "question_id": "q003"
     },
     {
-      "text": "When all systems will be back. FinCEN is targeting Dec 14, 2026 for its direct transfer filing service and has given no date for the rest.",
+      "text": "When all systems will be back. FinCEN says its direct transfer filing service is available again, and has given no date for the rest.",
       "question_id": "q004"
     },
     {
