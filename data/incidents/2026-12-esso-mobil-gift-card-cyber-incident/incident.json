@@ -1,0 +1,128 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-esso-mobil-gift-card-cyber-incident",
+  "title": "Esso and Mobil gift cards offline after a cyber incident at Imperial's provider, Dec 2026",
+  "also_called": [
+    "the Esso gift card breach",
+    "the Imperial Oil gift card outage"
+  ],
+  "subject": {
+    "name": "Esso and Mobil",
+    "kind": "energy",
+    "about": "Esso and Mobil are fuel station brands in Canada supplied by Imperial Oil, a Canadian oil company that is majority-owned by ExxonMobil. Their gift cards can be spent on fuel and other purchases at the stations.",
+    "about_url": "https://en.wikipedia.org/wiki/Imperial_Oil"
+  },
+  "lead_image": "esso-station",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-14",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Imperial Oil, Esso, Mobil, ExxonMobil, Loblaw, any news outlet, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Gift card services for Esso and Mobil stations across Canada are offline, and Imperial says an unknown number of activated cards were compromised. It says no payment or contact details appear to have been taken.",
+  "who_is_affected": "Anyone in Canada holding an Esso or Mobil gift card: for now cards cannot be redeemed, activated or checked online. Imperial says it will post information for people whose cards were affected.",
+  "service": {
+    "state": "down",
+    "claim_id": "c002"
+  },
+  "known": [
+    {
+      "text": "Imperial says a cybersecurity incident at its third-party gift card provider compromised some activated Esso and Mobil gift cards.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Gift card redemptions, activations and online balance checks are unavailable while Imperial restores the service.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Imperial says it will post information for people whose cards were affected.",
+      "claim_id": "c005"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many cards were compromised, and how much money was on them.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Which company provides the gift cards, and whether other businesses use it.",
+      "question_id": "q004"
+    },
+    {
+      "text": "When gift card services will be back."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Offline",
+      "label": "Gift card services",
+      "detail": "Redemptions, activations, balance checks",
+      "claim_id": "c002"
+    },
+    {
+      "value": "Dec 14",
+      "label": "First trouble reported",
+      "detail": "By a store on Prince Edward Island",
+      "claim_id": "c007"
+    }
+  ],
+  "images": [
+    {
+      "id": "esso-station",
+      "title": "An Esso station in Richmond Hill, Ontario",
+      "file": "images/esso-station.jpg",
+      "alt": "An Esso fuel station canopy with the red ESSO sign over pumps, with cars filling up on a sunny day.",
+      "caption": "An Esso station in Richmond Hill, Ontario, in 2015. The station itself is not known to be involved in this incident. Licence plates blurred.",
+      "credit": "Open Grid Scheduler / Grid Engine, CC0 1.0, via Wikimedia Commons",
+      "rights": "public-domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:RichmondHillESSO.jpg",
+      "sha256": "bdf918ab483254b9195fccdd0a1688b658d992b39173f01e26a079c244b57444",
+      "width": 1920,
+      "height": 1272
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Were Esso and Mobil gift cards hacked? What Imperial says",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Can gift cards be used?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was personal information taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Which provider was hit?",
+      "group": "who",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has Imperial done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Esso and Mobil gift card incident"
+    }
+  ]
+}
