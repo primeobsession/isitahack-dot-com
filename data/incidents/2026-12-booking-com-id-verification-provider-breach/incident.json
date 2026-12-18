@@ -1,0 +1,125 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-booking-com-id-verification-provider-breach",
+  "title": "Booking.com ID-verification provider breach, Dec 2026",
+  "also_called": [
+    "the Booking.com passport leak",
+    "the Booking.com data breach"
+  ],
+  "subject": {
+    "name": "Booking.com",
+    "kind": "online-service",
+    "about": "Booking.com is a travel booking website and app run by Booking.com B.V. in Amsterdam, part of Booking Holdings. People use it to book hotels, homes and other places to stay, as well as flights, car rentals and attractions.",
+    "about_url": "https://www.booking.com/content/about.html"
+  },
+  "lead_image": "booking-amsterdam-office",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-16",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Booking.com, Booking Holdings, AU10TIX, ANP, BleepingComputer, Cyber Security News, tech-ish, NL Times, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Booking.com calls itself one of the world's leading digital travel companies, and the data involved is ID documents. It has not said how many customers were affected; only people who went through its identity check are, and notices have reached people in at least France and Germany.",
+  "who_is_affected": "Booking.com customers who uploaded an ID card, passport or selfie for its identity check and received a notice from Booking.com. Watch for messages that ask for personal details, money or a new ID photo; go to the app or website directly instead.",
+  "known": [
+    {
+      "text": "Booking.com says an unauthorised third party may have accessed details from ID cards and passports that people gave its outside identity-verification provider.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The notice says images submitted for verification and the results of the checks may also have been accessed.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Booking.com has not named the provider, or said how many people are affected or when it happened.",
+      "claim_id": "c005"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Which company the provider is, and which other organisations use it.",
+      "question_id": "q002"
+    },
+    {
+      "text": "How many people are affected, and in which countries.",
+      "question_id": "q004"
+    },
+    {
+      "text": "When the unauthorised access happened and how.",
+      "question_id": "q005"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 16, 2026",
+      "label": "Notices began",
+      "detail": "Including in France and Germany",
+      "claim_id": "c009"
+    },
+    {
+      "value": "Not given",
+      "label": "People affected",
+      "detail": "Booking.com has not said",
+      "claim_id": "c005"
+    },
+    {
+      "value": "3 kinds",
+      "label": "Data in the notice",
+      "detail": "ID details, images, check results",
+      "claim_id": "c002"
+    }
+  ],
+  "images": [
+    {
+      "id": "booking-amsterdam-office",
+      "title": "Booking.com offices on Rembrandtplein, Amsterdam",
+      "file": "images/booking-amsterdam-office.jpg",
+      "alt": "A tall brick office building with a clock tower and a white Booking.com sign, seen behind trees and a bronze statue on a square in Amsterdam under a clear blue sky.",
+      "caption": "Booking.com's offices on Rembrandtplein in Amsterdam, photographed in September 2015. Booking.com says the breach was at an outside provider, not in its own systems.",
+      "credit": "Wakuwaku99, public domain, via Wikimedia Commons",
+      "rights": "public-domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Booking.com_Headquarters1.JPG",
+      "sha256": "ac8a897aa70360fb67e5182a8a8f454cc5311a1ed66175e50fe0c98e39e37493",
+      "width": 1920,
+      "height": 1440
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was it a hack, and where?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What was exposed, and whose?",
+      "group": "impact",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has Booking.com done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who is the provider?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Booking.com breach"
+    }
+  ]
+}
