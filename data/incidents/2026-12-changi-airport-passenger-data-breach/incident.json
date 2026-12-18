@@ -38,7 +38,7 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "Changi Airport Group says booking data, including passport information, of about 1.7 million passengers was taken, and that flights and critical airport systems were not affected. About six million passengers pass through Changi each month, the BBC reports.",
-  "who_is_affected": "About 1.7 million passengers whose booking data, including passport information, the airport operator says was taken; it has not said when they travelled. Flights are running normally, it says. Be wary of unsolicited emails, calls or messages claiming to be from an airline, airport or government.",
+  "who_is_affected": "About 1.7 million passengers on flights completed before Aug 1, 2026, whose booking data, including passport details, the airport operator says was taken; airlines are to tell them. Flights run normally. Be wary of unsolicited calls or messages claiming to be from an airline, airport or government.",
   "known": [
     {
       "text": "Changi Airport Group says someone gained unauthorised access to one of its cloud computing environments, which hosts support systems; it found this on Dec 6, 2026.",
@@ -49,13 +49,17 @@
       "claim_id": "c002"
     },
     {
+      "text": "It says the data is tied to flights completed before Aug 1, 2026, and contains no image files.",
+      "claim_id": "c013"
+    },
+    {
       "text": "It advises passengers to watch for identity fraud and for emails, calls or messages pretending to be from airlines, airports or government agencies.",
       "claim_id": "c006"
     }
   ],
   "not_known": [
     {
-      "text": "Which passengers are affected, when they travelled, and which booking system the data came from.",
+      "text": "Which flights and passengers are affected, and which booking system the data came from.",
       "question_id": "q005"
     },
     {
