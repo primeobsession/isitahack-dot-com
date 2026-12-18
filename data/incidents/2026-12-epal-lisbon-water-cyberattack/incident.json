@@ -31,8 +31,8 @@
   "incident_type": "breach",
   "answer_group": "hack-stated",
   "service": {
-    "state": "down",
-    "claim_id": "c005"
+    "state": "back",
+    "claim_id": "c013"
   },
   "status": "monitoring",
   "incident_date": "2026-12-08",
@@ -42,7 +42,7 @@
   "verdict_approved_at": null,
   "size": "Regional",
   "size_basis": "EPAL supplies drinking water to about three million people in and around Lisbon. It says water supply was not affected; personal data of an unknown number of its staff and direct customers was reached.",
-  "who_is_affected": "EPAL's employees and direct customers, whose personal data the company says was reached; it has not said how many or which data. Its website is offline, but the MyAqua app, the epalnet online counter and the phone line work.",
+  "who_is_affected": "EPAL's employees and direct customers, whose personal data the company says was reached; it has not said how many or which data. Its website, offline after the attack, was working again on Dec 18, 2026; the MyAqua app, the epalnet online counter and the phone line kept working.",
   "known": [
     {
       "text": "EPAL says a cyberattack on Dec 8, 2026 affected part of its computer systems, and it took its website offline.",
