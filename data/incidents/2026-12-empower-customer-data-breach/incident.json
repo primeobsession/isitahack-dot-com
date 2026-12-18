@@ -1,0 +1,118 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-empower-customer-data-breach",
+  "title": "Empower retirement customer data breach, Dec 2026",
+  "also_called": [
+    "the Empower data breach",
+    "the Empower 401(k) breach"
+  ],
+  "subject": {
+    "name": "Empower",
+    "kind": "finance",
+    "about": "Empower is a US financial services company that administers workplace retirement plans for employers and offers individual investing and wealth services. It says it is the second-largest retirement services company in the US and serves more than 22 million people.",
+    "about_url": "https://www.empower.com/about-us"
+  },
+  "lead_image": "empower-home",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-15",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Empower, Palo Alto Networks, CBS News, 401(k) Specialist, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Empower is one of the largest US retirement companies and says it serves more than 22 million people. It has not said how many of them the unauthorized access affected.",
+  "who_is_affected": "Empower customers whose data was reached; Empower has not said who or how many. It says it will notify affected people once its investigation is complete and offer them free credit monitoring, and that its customer security guarantee remains in effect.",
+  "known": [
+    {
+      "text": "Empower said on Dec 15, 2026 that it had discovered unauthorized access to a subset of customer data.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Empower says it called in Palo Alto Networks' Unit 42 and contacted law enforcement.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Empower says it will notify affected people and offer free credit monitoring once its investigation is complete.",
+      "claim_id": "c006"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Which customer details were reached, and how many people are affected.",
+      "question_id": "q003"
+    },
+    {
+      "text": "How the access happened, when it began and who was behind it.",
+      "question_id": "q004"
+    },
+    {
+      "text": "When Empower will send its notices."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 15",
+      "label": "Breach disclosed",
+      "detail": "In a written statement, 2026",
+      "claim_id": "c001"
+    },
+    {
+      "value": "22 million+",
+      "label": "People Empower serves",
+      "detail": "Empower's own figure; not the number affected",
+      "claim_id": "c007"
+    }
+  ],
+  "images": [
+    {
+      "id": "empower-home",
+      "title": "The top of Empower's home page",
+      "file": "images/empower-home.jpg",
+      "alt": "The top of Empower's website: the Empower name and red stripes on a dark blue header, menus, and the slogan 'Invest well. Live a little.' with an 'Open an account' button.",
+      "caption": "Screenshot of Empower's home page, Dec 18, 2026. Empower has published no notice about the incident on its own site that we could find.",
+      "credit": "Empower, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s004",
+      "sha256": "608d6d1c3390ce0028d625b6c3647bcfb6cda43ce0b7375a59f98e4ed435f99d",
+      "width": 1200,
+      "height": 600
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Empower hacked? What Empower says",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was money or personal data taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has Empower done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How big is Empower?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Empower data breach"
+    }
+  ]
+}
