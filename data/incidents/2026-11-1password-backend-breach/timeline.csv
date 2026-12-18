@@ -10,3 +10,4 @@ t008,2026-11-17,,,stated,"The attacker uses a stolen GitHub token to download 1P
 t009,2026-11-19,,,stated,"The attacker's code is tagged as a release and deployed to a production backend service, which downloads customer account records; 1Password says it rolled the service back 24 minutes later",c010,The roll-back time is in the separate claim on the response.
 t010,2026-11-26,,,stated,"Last evidence of an unauthorised access attempt, according to 1Password",c026,
 t011,2026-12-17,,,stated,1Password publishes its root cause analysis and says it has engaged CrowdStrike to validate its investigation,c022,
+t012,2026-11-19T14:11:00+00:00,,14:11 UTC,stated,"1Password rolls back the attacker's version of the service, 24 minutes after it went live, and suspends its deployment tool",c029,Time from 1Password's technical analysis of Dec 17.
