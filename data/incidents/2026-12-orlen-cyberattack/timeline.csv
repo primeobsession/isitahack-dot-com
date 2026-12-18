@@ -1,10 +1,11 @@
 event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
 t001,2026-12-17,,Before noon,stated,"A serious cyberattack hits Orlen's infrastructure, Orlen says; it shuts down some systems and card payments fail at some stations",c001,
-t002,2026-12-17T11:00:00+02:00,,Shortly before 11:00 Lithuanian time,approximate,"Orlen's Lithuanian unit shuts all 30 of its petrol stations in Lithuania",c005,
-t003,2026-12-17,,Afternoon,approximate,"Orlen tells Reuters it has halted gas trading on the Polish power exchange; its Czech unit says wholesale fuel orders are restricted",c004,
-t004,2026-12-17,,Evening,approximate,"Poland's energy minister says Orlen points to Russia; the government spokesman says some stations still have card payment trouble",c009,
+t002,2026-12-17T11:00:00+02:00,,Shortly before 11:00 Lithuanian time,approximate,Orlen's Lithuanian unit shuts all 30 of its petrol stations in Lithuania,c005,
+t003,2026-12-17,,Afternoon,approximate,Orlen tells Reuters it has halted gas trading on the Polish power exchange; its Czech unit says wholesale fuel orders are restricted,c004,
+t004,2026-12-17,,Evening,approximate,Poland's energy minister says Orlen points to Russia; the government spokesman says some stations still have card payment trouble,c009,
 t005,2026-12-17,,Evening,approximate,"Warsaw Chopin Airport reports delays in refuelling aircraft; its spokesman says that even if one of its three fuel suppliers was hacked, the other two work normally",c014,
 t006,2026-12-17,,Late evening,approximate,Orlen says it is resuming fuel issue at its depots and will restore its electronic systems gradually,c013,Business Insider Polska carried it in an update marked 21:40 Warsaw time.
 t007,2026-12-17,,Evening,approximate,"Orlen's Slovak unit closes all its petrol stations in Slovakia until further notice, TASR reports",c015,TVN24 carried it at 21:15 Warsaw time.
 t008,2026-12-18T09:20:00+02:00,,By 9:20 a.m. Lithuanian time,approximate,Orlen's Lithuanian unit says 7 of its 30 stations have reopened,c021,
 t009,2026-12-18T09:27:00+02:00,,By 09:27 Lithuanian time,approximate,"Orlen's Baltic retail unit says stations in Poland are open but taking cash only, card payments still disrupted; 7 of 30 Lithuanian stations open",c024,
+t010,2026-12-18,,,stated,Orlen's Czech unit says its wholesale fuel terminals are working again,c029,
