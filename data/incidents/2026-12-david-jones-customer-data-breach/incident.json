@@ -32,13 +32,13 @@
   "answer_group": "hack-stated",
   "status": "monitoring",
   "incident_date": "2026-12-11",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by David Jones, Anchorage Capital Partners, Reuters, the ABC, iTnews, any organisation named, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by David Jones, Anchorage Capital Partners, Yotpo, Reuters, the ABC, iTnews, SmartCompany, SBS News, any organisation named, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "David Jones is one of Australia's best-known department store chains, with stores across the country and an online shop and Rewards loyalty programme. It has not said how many customers' details were accessed.",
-  "who_is_affected": "David Jones customers whose details are in its customer information system, in Australia and, 1News reports, New Zealand. Reset your David Jones password when asked, change any other account that uses the same password, and use emailed Rewards vouchers online or in the app for now.",
+  "size_basis": "David Jones is one of Australia's best-known department store chains, with stores across the country and an online shop and Rewards loyalty programme. It has not said how many customers' details were accessed, either in the breach of its own system or in the separate Yotpo breach.",
+  "who_is_affected": "David Jones customers in Australia and New Zealand whose details are in its customer system, and, separately, those whose names, emails and purchases were in data taken from Yotpo. Reset your David Jones password when asked, and use emailed Rewards vouchers online or in the app for now.",
   "known": [
     {
       "text": "David Jones says there was unauthorised access to its customer information system.",
@@ -59,7 +59,7 @@
   ],
   "not_known": [
     {
-      "text": "How many customers were affected.",
+      "text": "How many customers were affected, in the breach of David Jones's own system or in the Yotpo breach.",
       "question_id": "q003"
     },
     {
