@@ -1,0 +1,108 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-linxo-data-breach",
+  "title": "Linxo data breach, Crédit Agricole's money-management app, Dec 2026",
+  "also_called": [
+    "the Linxo cyberattack",
+    "the Linxo IBAN leak"
+  ],
+  "subject": {
+    "name": "Linxo",
+    "kind": "finance",
+    "about": "Linxo is a French company, part of the Crédit Agricole banking group, whose app lets people see accounts from several banks in one place and track their spending. It is a licensed payment institution and also sells this technology to banks and other companies.",
+    "about_url": "https://linxo.com/qui-sommes-nous/"
+  },
+  "no_photo": "Looked on Wikimedia Commons (Linxo): only a small screenshot and a photo of people. Linxo has published no notice about the incident, and its home page shows a person's face, so no screenshot.",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-14",
+  "service": {
+    "state": "partly-back",
+    "claim_id": "c005"
+  },
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Linxo, Crédit Agricole, the ACPR, the CNIL, AFP, Next, Clubic, Journal du Geek, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Crédit Agricole says about 400,000 Linxo users in France may be affected. The data includes bank account numbers, balances and transactions from accounts at many different banks.",
+  "who_is_affected": "People with a Linxo app account, about 400,000 according to Crédit Agricole. Linxo says bank logins were not taken. Expect scam calls, texts or emails that quote your real balance or recent payments; never give a code or approve a payment for someone who calls claiming to be your bank.",
+  "known": [
+    {
+      "text": "Linxo says an intruder got into its systems on Dec 14, 2026 and viewed and collected users' personal data.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Linxo says the data includes names, email addresses, IBANs, account balances and bank transactions.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Because Linxo gathers accounts from many banks, the data can concern accounts at banks other than Crédit Agricole.",
+      "claim_id": "c011"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How the intruder got in, and who it was.",
+      "question_id": "q006"
+    },
+    {
+      "text": "How far back the stolen transaction histories go.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Whether Linxo has notified the CNIL, France's data protection authority, and whether every Linxo service is back.",
+      "question_id": "q007"
+    }
+  ],
+  "figures": [
+    {
+      "value": "~400,000",
+      "label": "Users potentially affected",
+      "detail": "Crédit Agricole, to AFP",
+      "claim_id": "c003"
+    },
+    {
+      "value": "Dec 14, 2026",
+      "label": "Intrusion, per Linxo",
+      "detail": "Users told by email Dec 16",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was it a hack?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What was taken, and whose?",
+      "group": "impact",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What have Linxo and Crédit Agricole done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is Linxo?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Linxo breach"
+    }
+  ]
+}

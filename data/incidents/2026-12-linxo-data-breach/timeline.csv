@@ -1,0 +1,5 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-12-14,,,stated,"An intruder gets into Linxo's systems and collects users' data, according to Linxo",c001,
+t002,2026-12-15,,,stated,"Linxo suspends access to its app and website; it says the incident has been contained since this day",c005,Users reported they could not log in.
+t003,2026-12-16T17:34:00+01:00,,,stated,"Linxo emails its users about the intrusion and lists the data taken",c002,Time as given by Journal du Geek.
+t004,2026-12-17,,,stated,"Crédit Agricole tells AFP about 400,000 users are potentially affected and that it has filed a complaint",c003,
