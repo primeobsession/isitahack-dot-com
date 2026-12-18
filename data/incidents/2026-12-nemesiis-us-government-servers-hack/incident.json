@@ -32,12 +32,12 @@
   "answer_group": "hack-reported",
   "status": "monitoring",
   "incident_date": "2026-12-09",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by NASA, the US Department of Energy, the US Patent and Trademark Office, the National Park Service, the Department of the Interior, CISA, Microsoft, Reuters, TechCrunch, Metacurity, Nextgov/FCW, SOCRadar, Hudson Rock, Infrawatch, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by NASA, the US Department of Energy, the US Patent and Trademark Office, the National Park Service, the Department of the Interior, CISA, Microsoft, Reuters, TechCrunch, Metacurity, Nextgov/FCW, SOCRadar, Hudson Rock, Infrawatch, the US Department of Justice, Gambit Security, the City of Omaha, Douglas County, WOWT, KETV, Cybersecurity Dive, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Nation-level potential",
-  "size_basis": "Potential only. Attackers' own records list backdoors on about 80 to 92 US government web servers, mostly at city, county and state bodies in more than 20 states, with about 10 federal entities. No agency has said it was breached, and no disruption or data theft has been reported.",
+  "size_basis": "Potential only. Attackers' own records list backdoors on about 80 to 92 US government web servers, mostly city, county and state bodies in over 20 states. Omaha and Douglas County say attackers got in this way; their services have been disrupted since Dec 13, 2026.",
   "who_is_affected": "Organisations that run websites on Microsoft's IIS web server with classic ASP.NET and had not installed Microsoft's Dec 8, 2026 fix, government bodies above all. No agency has said that the public's data was taken, and nobody has been told to do anything.",
   "known": [
     {
@@ -55,11 +55,15 @@
     {
       "text": "The firms found no successful break-in on US military servers in the records.",
       "claim_id": "c012"
+    },
+    {
+      "text": "The City of Omaha and Douglas County, Nebraska, say attackers entered their shared IT network through NemesIIS.",
+      "claim_id": "c019"
     }
   ],
   "not_known": [
     {
-      "text": "Whether NASA, the Energy Department or the Park Service will confirm that their servers were reached, and what the Patent Office said about the 'very limited' breach TechCrunch reports."
+      "text": "Whether NASA, the Energy Department or the Park Service will confirm that their servers were reached, and whether the Justice Department will say how its system was reached and what was taken."
     },
     {
       "text": "Whether any data was taken.",
