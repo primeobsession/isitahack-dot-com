@@ -1,0 +1,6 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t000,2023-09-01,,"About Sept 1, 2023",inferred,"The intrusion begins, according to The Record",c014,"The Record dates it a week after Aug 25, 2023; HMRC says late 2023."
+t001,2023-10-25,,Last recorded activity,stated,"The attackers are still active in HMRC's systems, according to The Record's reading of the reprimand",c007,
+t002,2024-01-01,,Some time in January 2024,approximate,The National Cyber Security Centre alerts HMRC to the intrusion,c003,
+t003,2024-02-01,,Some time in February 2024,approximate,HMRC reports the incident to the data protection regulator,c003,
+t004,2026-12-18,,,stated,The regulator publishes its report and reprimands HMRC; HMRC says it accepts the findings in full,c005,
