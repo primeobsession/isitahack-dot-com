@@ -1,0 +1,128 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-seur-pro-customer-data-breach",
+  "title": "SEUR Pro security incident and customer data breach, Spain, Dec 2026",
+  "also_called": [
+    "the SEUR hack",
+    "the SEUR data breach",
+    "the SEUR cyberattack"
+  ],
+  "subject": {
+    "name": "SEUR",
+    "kind": "other",
+    "about": "SEUR is a Spanish express parcel delivery company and part of DPDgroup, the network that also runs DPD and Chronopost. It handled 105 million shipments in 2021 and has 3,500 pickup points and lockers.",
+    "about_url": "https://www.seur.com/en/about-us/corporate-information/"
+  },
+  "lead_image": "seur-notice",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-11",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by SEUR, DPDgroup, Xataka, El Confidencial, ADSLZone, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "SEUR is one of Spain's main parcel companies, handling about 105 million shipments a year. It says SEUR Pro contact, shipment and customer data may have been exposed; how many people that covers is not known.",
+  "who_is_affected": "Businesses that use SEUR Pro to send parcels, and possibly the people whose parcels they sent. SEUR is contacting affected people. Be wary of unexpected texts or calls about a SEUR delivery and check through SEUR's own site or app.",
+  "known": [
+    {
+      "text": "SEUR says an information security incident affected its SEUR Pro website, used by businesses to send parcels.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "SEUR says contact details, shipments created in SEUR Pro and customer data may have been compromised.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "SEUR says it reported the incident to the authorities and the police and is contacting affected people.",
+      "claim_id": "c006"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many customers and parcel recipients are affected.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Who was behind the incident and how they got in.",
+      "question_id": "q004"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 11, 2026",
+      "label": "Attackers got in",
+      "detail": "El Confidencial, via Xataka",
+      "claim_id": "c004"
+    },
+    {
+      "value": "Dec 12, 2026",
+      "label": "SEUR's notice last updated",
+      "detail": "Its own security notice",
+      "claim_id": "c001"
+    },
+    {
+      "value": "105 million",
+      "label": "Shipments in 2021",
+      "detail": "SEUR's own figure",
+      "claim_id": "c010"
+    }
+  ],
+  "images": [
+    {
+      "id": "seur-notice",
+      "title": "SEUR's security notice",
+      "file": "images/seur-notice.jpg",
+      "alt": "SEUR's web page headed 'Security Notice — SEUR / SEUR Pro', last updated December 12, 2026, saying it detected and resolved an information security incident that affected its SEUR Pro website.",
+      "caption": "Screenshot of SEUR's notice, Dec 18, 2026",
+      "credit": "SEUR, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "6917b6aaec4f61920f1e0695df553676e670ffba1fd6365a8af1a81244113f05",
+      "width": 1320,
+      "height": 660
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was it a hack?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was exposed?",
+      "group": "impact",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has SEUR done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "When it happened",
+      "group": "timeline",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is SEUR?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the SEUR incident"
+    }
+  ]
+}
