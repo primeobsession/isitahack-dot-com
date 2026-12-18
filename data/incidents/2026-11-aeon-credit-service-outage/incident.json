@@ -4,7 +4,9 @@
   "title": "AEON Credit Service outage and unauthorized access, Nov 2026",
   "subject": {
     "name": "AEON Credit",
-    "kind": "finance"
+    "kind": "finance",
+    "about": "AEON Credit Service (Asia) is a Hong Kong finance company in Japan's AEON Group, listed in Hong Kong since 1995. It issues credit cards and offers personal loans, card payment processing and insurance services in Hong Kong.",
+    "about_url": "https://www.aeon.com.hk/en/corporate-info/company-profile.html"
   },
   "incident_type": "outage",
   "answer_group": "hack-stated",
@@ -13,7 +15,7 @@
     "the AEON credit card outage",
     "the AEON Credit Service hack"
   ],
-  "status": "resolved",
+  "status": "monitoring",
   "incident_date": "2026-11-18",
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by AEON Credit Service, any government agency, news outlet, company, or anyone else named.",
   "main_question_id": "q001",
