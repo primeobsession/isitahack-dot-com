@@ -1,0 +1,139 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-aena-data-breach",
+  "title": "Aena data breach, Spain's airport operator, Dec 2026",
+  "also_called": [
+    "the Aena cyberattack",
+    "the Aena Parking data leak"
+  ],
+  "subject": {
+    "name": "Aena",
+    "kind": "aviation",
+    "about": "Aena is the Spanish state-owned company that runs 46 airports and 2 heliports in Spain, and through a subsidiary runs or helps run airports abroad. It also runs services at its airports such as Aena Parking.",
+    "about_url": "https://www.aena.es/es/corporativa/sobre-aena/perfil-de-la-compania.html"
+  },
+  "lead_image": "madrid-barajas-t4",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-14",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Aena, Aena Parking, SEUR, Redsys, the Policía Nacional, the Spanish Data Protection Agency, CCN-CERT, Spanish authorities, Xataka, El Español, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Aena runs 46 airports and 2 heliports across Spain. It has not said how much data was taken or whose; parking customers are the only group named so far. Aena says its airports kept operating.",
+  "who_is_affected": "People who booked Aena Parking at a Spanish airport, according to Aena's email to them, and possibly others Aena has not yet named. Flights and airports were not affected, Aena says. Be wary of messages or calls that claim to come from Aena.",
+  "known": [
+    {
+      "text": "Aena says an outside party got into its systems without authorisation and information was leaked from several of its document stores.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Aena says it learned of the incident on Dec 14, 2026.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Aena says it is still working out how much data was taken and whose, and has told the people affected.",
+      "claim_id": "c005"
+    },
+    {
+      "text": "Aena says it reported the incident to the police, Spain's data protection agency and national cyber security bodies.",
+      "claim_id": "c006"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What data was taken and whose, beyond the parking customers named in Aena's email.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Who was behind it and how they got in.",
+      "question_id": "q005"
+    },
+    {
+      "text": "When the intruder first got into Aena's systems.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Whether it is linked to the SEUR and Redsys attacks of the same weeks.",
+      "question_id": "q006"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 14, 2026",
+      "label": "Aena learned of it",
+      "detail": "Made public Dec 16",
+      "claim_id": "c002"
+    },
+    {
+      "value": "46 airports",
+      "label": "Run by Aena in Spain",
+      "detail": "Aena says they were not affected",
+      "claim_id": "c010"
+    },
+    {
+      "value": "Not given",
+      "label": "People affected",
+      "detail": "Aena is still assessing",
+      "claim_id": "c005"
+    }
+  ],
+  "images": [
+    {
+      "id": "madrid-barajas-t4",
+      "title": "Terminal 4 of Madrid-Barajas airport",
+      "file": "images/madrid-barajas-t4.jpg",
+      "alt": "The long departures hall of Madrid-Barajas Terminal 4, with a wavy ceiling of wooden slats held up by blue steel supports, gate signs on the left and a few travellers walking on a polished floor.",
+      "caption": "Terminal 4 of Madrid-Barajas, one of the airports Aena runs, photographed in January 2013. Aena says its airports were not affected by the breach.",
+      "credit": "Diego Delso, CC BY-SA 3.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Terminal_4_del_aeropuerto_de_Madrid-Barajas,_Espa%C3%B1a,_2013-01-09,_DD_11.jpg",
+      "sha256": "1c1a13fbf2b8e7691e6c4b3f115ac3d5a9d954e2da48df5cc8b88170fdae21af",
+      "width": 1920,
+      "height": 1192
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was it a hack?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What was taken, and did it affect the airports?",
+      "group": "impact",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has Aena done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "When it happened",
+      "group": "timeline",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is Aena, and what else was happening?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Aena breach"
+    }
+  ]
+}
