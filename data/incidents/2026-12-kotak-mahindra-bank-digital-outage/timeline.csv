@@ -1,0 +1,5 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-12-13T01:00:00+05:30,2026-12-13T05:00:00+05:30,,stated,"The bank's announced maintenance window, according to Inc42",c007,
+t002,2026-12-13,,Late night,stated,"The bank's security monitoring flags suspicious activity in parts of its cloud infrastructure, it says; customers begin reporting problems",c001,
+t003,2026-12-14,,Morning,stated,"The bank acknowledges problems with net banking, its apps and UPI on social media, Business Today reports",c005,
+t004,2026-12-14,,Evening,stated,The bank says all affected services are restored and that no customer data compromise or financial loss has been found so far,c003,

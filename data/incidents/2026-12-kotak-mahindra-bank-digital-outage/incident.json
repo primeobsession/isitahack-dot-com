@@ -1,0 +1,129 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-kotak-mahindra-bank-digital-outage",
+  "title": "Kotak Mahindra Bank net banking, app and UPI outage, Dec 13-14, 2026",
+  "also_called": [
+    "the Kotak Bank outage",
+    "the Kotak UPI outage"
+  ],
+  "subject": {
+    "name": "Kotak Mahindra Bank",
+    "kind": "finance",
+    "about": "Kotak Mahindra Bank is a private sector bank based in Mumbai, India, part of the Kotak Mahindra group, which began as Kotak Mahindra Finance in 1985. Customers use it for accounts, net banking, its mobile apps and UPI payments.",
+    "about_url": "https://www.kotak.bank.in/en/about-us.html"
+  },
+  "lead_image": "kotak-atm-kolkata",
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "service": {
+    "state": "back",
+    "claim_id": "c003"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-13",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Kotak Mahindra Bank, any news outlet, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "One of India's large private sector banks suspended net banking, its mobile apps and UPI payments for most of a day. How many customers were affected has not been given.",
+  "who_is_affected": "Kotak Mahindra Bank customers who tried to use net banking, the Kotak or Kotak 811 apps or UPI payments from late on Dec 13 to the evening of Dec 14, 2026. The bank says the services are back and it has found no customer data compromise or financial loss so far.",
+  "known": [
+    {
+      "text": "Kotak Mahindra Bank says its security monitoring found suspicious activity in parts of its cloud infrastructure from late on Dec 13, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The bank says it suspended net banking, its mobile apps and UPI as a precaution while it investigated with its cloud provider.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "The bank said on the evening of Dec 14, 2026 that all affected services had been restored.",
+      "claim_id": "c003"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What the suspicious activity was, and whether anyone got into the bank's systems.",
+      "question_id": "q001"
+    },
+    {
+      "text": "That no customer data or money was taken rests on the bank's word alone.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Which cloud provider the bank uses, and how many customers were affected.",
+      "question_id": "q005"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 13",
+      "label": "Suspicious activity flagged",
+      "detail": "Late night, per the bank's filing",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Dec 14",
+      "label": "Services restored",
+      "detail": "Evening, India time, per the bank",
+      "claim_id": "c003"
+    },
+    {
+      "value": "600+",
+      "label": "Downdetector reports",
+      "detail": "By about 08:30 India time on Dec 14, per Inc42",
+      "claim_id": "c006"
+    }
+  ],
+  "images": [
+    {
+      "id": "kotak-atm-kolkata",
+      "title": "A Kotak Mahindra Bank ATM in Kolkata",
+      "file": "images/kotak-atm-kolkata.jpg",
+      "alt": "A shopfront under a large red Kotak Mahindra Bank ATM sign, with glass doors lit from inside, at night.",
+      "caption": "A Kotak Mahindra Bank ATM in Shyambazar, Kolkata, photographed in 2020. The picture is cropped and not of this incident.",
+      "credit": "Indrajit Das, CC BY-SA 4.0, via Wikimedia Commons (cropped)",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:ATM_of_Kotak_in_Shyambazar_01.jpg",
+      "sha256": "6c54bec66575dd0cd34b1c69e3c9f0c4215a28a98d4bd285620946c7255842c0",
+      "width": 1920,
+      "height": 1432
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was it a cyberattack? What the bank has said",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What went down, and is it back?",
+      "group": "outage",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was customer data or money taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "About Kotak Mahindra Bank",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Kotak Mahindra Bank outage"
+    }
+  ]
+}
