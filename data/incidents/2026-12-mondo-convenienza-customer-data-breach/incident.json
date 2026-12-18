@@ -1,0 +1,117 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-mondo-convenienza-customer-data-breach",
+  "title": "Mondo Convenienza customer order data breach, Italy, Dec 2026",
+  "also_called": [
+    "the Mondo Convenienza hacker attack",
+    "the Mondo Convenienza data breach"
+  ],
+  "subject": {
+    "name": "Mondo Convenienza",
+    "kind": "other",
+    "about": "Mondo Convenienza is an Italian chain of furniture and home-furnishing stores, founded in 1985 in Civitavecchia and based in Rome. It sells kitchens, bedrooms, sofas and other furniture through about 50 stores in Italy and online, and has also opened stores in Spain.",
+    "about_url": "https://it.wikipedia.org/wiki/Mondo_Convenienza"
+  },
+  "lead_image": "mondo-convenienza-notice",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-11-29",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Mondo Convenienza, Iris Mobili, ANSA, l'Adige, Quotidiano Nazionale, Open, Punto Informatico, Tom's Hardware Italia, the Garante per la protezione dei dati personali, the Polizia Postale, Wikipedia, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Mondo Convenienza is one of Italy's main furniture chains, with about 50 stores across the country, and the copied data comes from its customers' orders. It has not said how many customers are affected.",
+  "who_is_affected": "Mondo Convenienza customers whose order data was copied; the company says each was told by email which of their details were involved. The main risk it describes is scam emails, texts or calls that mention real orders. It says orders and deliveries go ahead as normal.",
+  "known": [
+    {
+      "text": "Mondo Convenienza says an outside party got into a system holding customer order data and copied some of it; the main activity was on Nov 29, 2026, and it learned of it on Dec 5.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Names, phone numbers, email addresses and order details were copied, the company says.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "For some customers, an IBAN given for a refund, or their tax code, was involved.",
+      "claim_id": "c004"
+    },
+    {
+      "text": "The company has told Italy's data protection authority and filed a complaint with the postal police.",
+      "claim_id": "c006"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many customers are affected, and which platform was entered.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Who carried out the attack, and how they got in.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Whether anyone outside the company has confirmed that card data and passwords were not involved.",
+      "question_id": "q002"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Nov 29, 2026",
+      "label": "Main activity",
+      "detail": "Found on Dec 5; customers told by Dec 15",
+      "claim_id": "c002"
+    }
+  ],
+  "images": [
+    {
+      "id": "mondo-convenienza-notice",
+      "title": "Mondo Convenienza's questions and answers on the security incident",
+      "file": "images/mc-notice.jpg",
+      "alt": "The top of a document with the red Mondo Convenienza logo, headed 'Autenticità della comunicazione e dati coinvolti', explaining in Italian that an outside party accessed a system holding customer order data and copied some of it.",
+      "caption": "Screenshot of Mondo Convenienza's notice, Dec 2026.",
+      "credit": "Mondo Convenienza, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "656e96143509edbcb8e7e0918b34b6454303c4c6506ef9c016ee743ce846d843",
+      "width": 1600,
+      "height": 1200
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Mondo Convenienza hacked? What the company has said",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has Mondo Convenienza done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What should customers do?",
+      "group": "advice",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Mondo Convenienza breach"
+    }
+  ]
+}
