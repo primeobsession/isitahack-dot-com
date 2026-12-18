@@ -17,17 +17,17 @@
   "answer_group": "hack-stated",
   "service": {
     "state": "partly-back",
-    "claim_id": "c026"
+    "claim_id": "c032"
   },
   "status": "monitoring",
   "incident_date": "2026-12-17",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Orlen, Orlen Unipetrol, Orlen Baltics Retail, Tauron, the Polish government, Reuters, LRT, BNS, TVN24, CyberDefence24, Polsat News, RMF24, Business Insider Polska, The Next Web, PAP, Polish Airports, TASR, ČT24, ČTK, OKO.press, Radio Zet, Warsaw Chopin Airport, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Orlen, Orlen Unipetrol, Orlen Baltics Retail, Tauron, the Polish government, Reuters, LRT, BNS, TVN24, CyberDefence24, Polsat News, RMF24, Business Insider Polska, The Next Web, PAP, Polish Airports, TASR, ČT24, ČTK, OKO.press, Radio Zet, Onet, Rzeczpospolita, STVR, Gazeta.pl, Niebezpiecznik, Warsaw Chopin Airport, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Nation-level",
   "size_basis": "Poland's largest fuel and energy company, with nearly 2,000 petrol stations in Poland, says it was attacked; card payments, gas trading and stations in Lithuania, Slovakia and Czechia were affected, and the government convened a crisis team.",
-  "who_is_affected": "Drivers at Orlen stations in Poland, some of which could not take cards on Dec 17; reporters found most taking cards again on Dec 18. In Slovakia all stations were still shut on Dec 18; in Lithuania 25 of 30 had reopened. Czech stations work normally; Warsaw airport saw refuelling delays.",
+  "who_is_affected": "Drivers at Orlen stations in Poland, some of which could not take cards on Dec 17; Orlen said on Dec 18 its stations take cards. In Slovakia about 100 stations were still shut that evening; in Lithuania 25 of 30 had reopened. Czech stations work normally; Warsaw airport saw refuelling delays.",
   "known": [
     {
       "text": "Orlen says a serious cyberattack hit its infrastructure on the morning of Dec 17, 2026.",
@@ -36,11 +36,15 @@
     {
       "text": "Card payments failed at some Orlen petrol stations in Poland; cash was taken.",
       "claim_id": "c003"
+    },
+    {
+      "text": "Orlen says all fuel depots disrupted by the attack were working again on Dec 18, 2026, and that its stations take card payments.",
+      "claim_id": "c036"
     }
   ],
   "not_known": [
     {
-      "text": "Who was behind the attack. Orlen says it likely came from the East and AFP cites an unnamed source naming a Russian group; no official attribution has been made.",
+      "text": "Who was behind the attack. Orlen says it likely came from the East, and two outlets report from unnamed sources that services suspect the Akira group; no official attribution has been made.",
       "question_id": "q002"
     },
     {
@@ -48,7 +52,7 @@
       "question_id": "q007"
     },
     {
-      "text": "When card payments, gas trading and Orlen's stations in Slovakia will be fully back; the Slovak unit gave no date on Dec 18, 2026.",
+      "text": "When Orlen's stations in Slovakia will reopen; its Slovak unit had given no date by the evening of Dec 18, 2026.",
       "question_id": "q005"
     }
   ],
@@ -88,11 +92,38 @@
     }
   ],
   "sections": [
-    { "type": "claims", "title": "Was it a cyberattack, and who was behind it?", "group": "cause", "open": true },
-    { "type": "questions", "title": "Questions people are asking", "open": true },
-    { "type": "claims", "title": "What stopped working, and is it back?", "group": "service", "open": true },
-    { "type": "claims", "title": "What has been done?", "group": "response", "open": true },
-    { "type": "claims", "title": "What is not known yet?", "group": "impact", "open": true },
-    { "type": "timeline", "title": "Timeline of the Orlen cyberattack" }
+    {
+      "type": "claims",
+      "title": "Was it a cyberattack, and who was behind it?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What stopped working, and is it back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has been done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is not known yet?",
+      "group": "impact",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Orlen cyberattack"
+    }
   ]
 }
