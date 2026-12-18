@@ -1,0 +1,5 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-12-09,,Evening,stated,"An attacker uses the NemesIIS flaw to take over an internet-facing IGSS server, then reaches other state servers, the government says",c003,
+t002,2026-12-10,,,stated,Luxembourg's Cyber Risk Assessment Cell holds its first meeting on the incident,c005,
+t003,2026-12-15,,,stated,"The cell meets again; the government publishes its communiqué on the intrusion",c005,
+t004,2026-12-15T16:54:49+01:00,,,stated,"A national protection spokesperson tells L'essentiel it is not yet known whether data was compromised",c006,

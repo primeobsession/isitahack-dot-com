@@ -1,0 +1,131 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-luxembourg-state-servers-nemesiis-intrusion",
+  "title": "Luxembourg state servers breached through the NemesIIS flaw, Dec 2026",
+  "also_called": [
+    "the IGSS cyberattack",
+    "the Luxembourg NemesIIS intrusion"
+  ],
+  "subject": {
+    "name": "Luxembourg IGSS",
+    "kind": "government",
+    "about": "The General Inspectorate of Social Security (IGSS) is a Luxembourg government administration placed under the minister responsible for social security. It publishes social security statistics and studies, and its data feeds supplementary pension services on the state's MyGuichet.lu portal.",
+    "about_url": "https://igss.gouvernement.lu/en.html"
+  },
+  "lead_image": "cerc-communique",
+  "incident_type": "attack",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-09",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Government of Luxembourg, the IGSS, Microsoft, SOCRadar, any news outlet, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Nation-level",
+  "size_basis": "The attacker reached state administration servers and a technical server on Luxembourg's national government network, and the government's cyber crisis cell met twice. No disruption to public services has been reported; whether data was taken is not known.",
+  "who_is_affected": "The Luxembourg state administration: a server of the General Inspectorate of Social Security, other administration servers and a technical server on the state network. The government's communiqué does not say whether personal data was taken and gives no advice to the public.",
+  "known": [
+    {
+      "text": "Luxembourg's government says an attacker used the NemesIIS flaw in Microsoft software to take over an internet-facing social security inspectorate server on the evening of Dec 9, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "From there, the government says, the attacker reached other administration servers and a technical server on the state's IT network.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "The affected systems were isolated, analysed and the servers reinstalled; the government's cyber risk cell met on Dec 10 and Dec 15, 2026.",
+      "claim_id": "c004"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether any data was taken. A national protection spokesperson said on Dec 15, 2026 that this was not yet known.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Who was behind the attack, and whether they are the same attackers using NemesIIS against US government servers.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Whether any public service was interrupted while the servers were isolated and reinstalled.",
+      "question_id": "q005"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 9",
+      "label": "Intrusion",
+      "detail": "Evening of Dec 9, 2026, the government says",
+      "claim_id": "c003"
+    },
+    {
+      "value": "2",
+      "label": "Crisis cell meetings",
+      "detail": "Dec 10 and Dec 15, 2026",
+      "claim_id": "c005"
+    }
+  ],
+  "images": [
+    {
+      "id": "cerc-communique",
+      "title": "The Luxembourg government's communiqué on the NemesIIS intrusion",
+      "file": "images/cerc-communique.jpg",
+      "alt": "The top of a page on gouvernement.lu headed 'Réunion de la Cellule d'évaluation du risque cyber', a communiqué dated 15.12.2026 explaining in French that an attacker exploited the NemesIIS flaw to compromise a server of the Inspection générale de la sécurité sociale.",
+      "caption": "Screenshot of the Luxembourg government's notice, Dec 15, 2026.",
+      "credit": "Government of Luxembourg, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "720896ff8cfa2c7e26cf6bf2c67826451d9efdd3acb4958ddff376932e5b2a5c",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Were Luxembourg's state servers hacked? What the government says",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "When did it happen?",
+      "group": "timeline",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has been done about it?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was any data taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is NemesIIS?",
+      "group": "flaw",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "About the IGSS",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Luxembourg state server intrusion"
+    }
+  ]
+}
