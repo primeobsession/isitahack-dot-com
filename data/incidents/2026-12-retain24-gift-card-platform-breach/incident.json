@@ -43,7 +43,7 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "Retain24's gift cards are used at about 130 retail chains in Scandinavia, and many have not been usable since Dec 1, 2026, in the weeks before Christmas. The company has not said how many cards or people are affected.",
-  "who_is_affected": "People with gift cards that run on Retain24. Some shops, such as SkiStar, sell new cards again from Dec 14, 2026, but older cards need new codes first; Nordstan's still cannot be used. Anyone who gave an email address or phone number with a gift card should be wary of messages about it.",
+  "who_is_affected": "People with gift cards that run on Retain24. Some shops, such as SkiStar, sell new cards again from Dec 14, 2026, but older cards need new codes; Nordstan's cannot be used until January 2027, it says. Anyone who gave an email or phone number with a gift card should be wary of messages about it.",
   "known": [
     {
       "text": "Awardit, which owns Retain24, says an unauthorised party got access to information about gift cards in Retain24's system.",
@@ -58,8 +58,8 @@
       "claim_id": "c004"
     },
     {
-      "text": "Nordstan says the supplier aims to restart the system on Dec 18, 2026, a date it calls provisional.",
-      "claim_id": "c003"
+      "text": "Nordstan says its supplier now expects the gift card system back only in January 2027, a date it calls provisional.",
+      "claim_id": "c027"
     },
     {
       "text": "SkiStar and Naturkompaniet say new gift cards can be bought again from Dec 14, 2026; older cards need new codes or cannot yet be used.",
@@ -88,7 +88,7 @@
     {
       "value": "Dec 1",
       "label": "Gift cards stopped working",
-      "detail": "Still stopped at Nordstan on Dec 15, 2026; some shops sell new cards from Dec 14",
+      "detail": "Still stopped at Nordstan on Dec 18, 2026; some shops sell new cards from Dec 14",
       "claim_id": "c002"
     },
     {
@@ -98,10 +98,10 @@
       "claim_id": "c009"
     },
     {
-      "value": "Dec 18",
+      "value": "Jan 2027",
       "label": "Target restart",
-      "detail": "Provisional, Nordstan says",
-      "claim_id": "c003"
+      "detail": "Provisional, Nordstan said on Dec 17, 2026; an earlier Dec 18 target passed",
+      "claim_id": "c027"
     }
   ],
   "sections": [
