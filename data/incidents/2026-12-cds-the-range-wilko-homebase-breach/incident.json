@@ -1,0 +1,137 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-cds-the-range-wilko-homebase-breach",
+  "title": "CDS Superstores customer data breach at The Range, Wilko and Homebase, Dec 2026",
+  "also_called": [
+    "The Range data breach",
+    "the Wilko and Homebase cyber attack"
+  ],
+  "subject": {
+    "name": "The Range",
+    "kind": "other",
+    "about": "The Range is a British chain of home, garden and leisure shops, run by CDS (Superstores International) Ltd, which also owns the Wilko, Homebase and Bathstore brands and sells online under all of them. It began as one store in Plymouth in 1989.",
+    "about_url": "https://en.wikipedia.org/wiki/The_Range_(retailer)"
+  },
+  "lead_image": "the-range-store-exeter",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-16",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by CDS Superstores, The Range, Wilko, Homebase, Bathstore, Sainsbury's, Lakeland, the Information Commissioner's Office, the Data Protection Commission, The Guardian, AOL, PA Media, BristolLive, Yahoo, The Register, Wikipedia, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "CDS runs one of the UK's larger home and garden chains, with more than 200 The Range stores, and online shops for The Range, Wilko and Homebase. It has not said how many customers are affected; one outlet says thousands were emailed.",
+  "who_is_affected": "People who have an online account with or ordered from The Range, Wilko or Homebase. CDS advises The Range customers to change their password, and everyone to be wary of unexpected emails, texts or calls that claim to come from these shops or their bank.",
+  "known": [
+    {
+      "text": "CDS Superstores, owner of The Range, Wilko and Homebase, says an unauthorised third party got into part of its systems and accessed customer information.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "For The Range, names, email addresses and phone numbers were affected, and order details may have been, CDS says.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "For The Range customers who paid by card, the cardholder name, expiry date, card type and masked card number may have been accessed, CDS says.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "For Wilko and Homebase, names, contact details, order numbers and delivery addresses may have been accessed, CDS says.",
+      "claim_id": "c005"
+    },
+    {
+      "text": "CDS says it shut down the affected systems, brought in outside specialists and told the data protection authorities.",
+      "claim_id": "c008"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many customers are affected.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Who was behind it, how they got in and when.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Whether it is connected to the other UK retail breaches of the same weeks.",
+      "question_id": "q006"
+    },
+    {
+      "text": "Whether CDS's statement that no full card numbers or bank details were taken has been checked by anyone else.",
+      "question_id": "q003"
+    }
+  ],
+  "figures": [
+    {
+      "value": "3 brands",
+      "label": "Customers affected",
+      "detail": "The Range, Wilko and Homebase",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Partial",
+      "label": "Card data, per CDS",
+      "detail": "The Range card payers: name, expiry, card type",
+      "claim_id": "c003"
+    },
+    {
+      "value": "Not given",
+      "label": "Number of customers",
+      "detail": "One outlet says thousands were emailed",
+      "claim_id": "c010"
+    }
+  ],
+  "images": [
+    {
+      "id": "the-range-store-exeter",
+      "title": "The Range store on Alphington Road, Exeter",
+      "file": "images/the-range-store-exeter.jpg",
+      "alt": "A low maroon shop building with a blue sign reading The Range, Home, Leisure, Garden, behind a brick wall, bare winter trees and a main road with a parked car.",
+      "caption": "A The Range store in Exeter, England, photographed in February 2019. The breach involved the company's online accounts and orders, not this shop.",
+      "credit": "David Smith, CC BY-SA 2.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Range_store,_Alphington_Road,_Exeter_-_geograph.org.uk_-_6042702.jpg",
+      "sha256": "42f70ec22afdfa6917db61a376870476573565e4fab75cf9ed35b18dae4e6c16",
+      "width": 1600,
+      "height": 1200
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was it a hack?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What customer information was accessed?",
+      "group": "impact",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has CDS done, and what does it advise?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who is CDS, and what else was happening?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the CDS Superstores breach"
+    }
+  ]
+}
