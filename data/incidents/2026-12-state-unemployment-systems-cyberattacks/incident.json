@@ -33,7 +33,7 @@
   "answer_group": "hack-stated",
   "service": {
     "state": "down",
-    "claim_id": "c027"
+    "claim_id": "c058"
   },
   "status": "monitoring",
   "incident_date": "2026-12-04",
@@ -43,7 +43,7 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "New Jersey says more than a dozen states' labour departments were targeted, an official told AP at least 17 states were hit, and AP found portals down in nine states on Dec 9, 2026. How many claimants were affected is not known.",
-  "who_is_affected": "Claimants and employers where portals are down: Kansas, Maryland, Missouri and Texas were offline on Dec 12, 2026 (AP), Mississippi from Dec 13 and Connecticut from Dec 14. Most offer phone lines. New Jersey, South Carolina and Connecticut say claimants' data was reached.",
+  "who_is_affected": "Claimants and employers where portals are down: Maryland (new claims; weekly certifications resumed Dec 18, 2026), Mississippi from Dec 13 and Connecticut from Dec 14, due back Dec 22. Kansas, Missouri and Texas were offline on Dec 12 (AP). Most offer phone lines.",
   "known": [
     {
       "text": "New Jersey says threat actors targeted its labour department's systems and 112 people's personal information was compromised.",
@@ -58,8 +58,8 @@
       "claim_id": "c019"
     },
     {
-      "text": "Maryland says its unemployment system, BEACON, is offline in response to a cybersecurity incident, to protect user data; on Dec 11, 2026 it said there was still no projected date for its return.",
-      "claim_id": "c003"
+      "text": "Maryland says its unemployment system, BEACON, is still offline after a cybersecurity incident, with no return date; from Dec 18, 2026 existing claimants can file weekly on a new site.",
+      "claim_id": "c058"
     },
     {
       "text": "Maryland's governor declared a state of emergency on Dec 11, 2026 over the attack on its unemployment system, and called in the National Guard.",
