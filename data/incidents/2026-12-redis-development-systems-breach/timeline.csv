@@ -1,0 +1,7 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-12-13,,,stated,"The attacker gets into a service Redis uses to manage software test results and reads stored credentials",c002,
+t002,2026-12-14,,,stated,"Malicious workflows are added to Redis code repositories using compromised GitHub tokens; Redis revokes the tokens",c001,
+t003,2026-12-15,,,stated,"Redis has disabled GitHub Actions across 208 repositories",c007,
+t004,2026-12-16T16:14:00+00:00,,,stated,"Redis publishes its incident post, confirming the attack and the 26 exposed customer backups",c003,
+t005,2026-12-16T18:00:00+00:00,,,stated,"Redis publishes new package signing keys and tells users of packages.redis.io to switch",c006,
+t006,2026-12-17T23:26:00+00:00,,,stated,"Redis says its review found no Redis software was modified",c005,
