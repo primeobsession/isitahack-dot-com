@@ -49,6 +49,10 @@
       "claim_id": "c002"
     },
     {
+      "text": "Akuru says the intruder got in through a known flaw in its Metabase data-analysis tool on Aug 10 to 12, 2026, which it patched on Aug 14 but noticed only on Nov 19.",
+      "claim_id": "c016"
+    },
+    {
       "text": "Names and email addresses may be among the data, according to Akuru.",
       "claim_id": "c003"
     },
@@ -71,8 +75,12 @@
       "question_id": "q005"
     },
     {
-      "text": "How the intruder got in, and who it was.",
+      "text": "Who the intruder was.",
       "question_id": "q006"
+    },
+    {
+      "text": "What the outside forensic investigation finds; Akuru expects its results around late January 2027.",
+      "question_id": "q004"
     }
   ],
   "figures": [
