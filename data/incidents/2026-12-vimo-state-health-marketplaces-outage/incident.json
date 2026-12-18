@@ -30,7 +30,7 @@
     }
   ],
   "incident_type": "outage",
-  "answer_group": "unclear",
+  "answer_group": "hack-stated",
   "service": {
     "state": "back",
     "claim_id": "c008"
@@ -45,6 +45,10 @@
   "size_basis": "Nine states' health insurance sign-up sites went offline in the last week of enrollment for January coverage. Vimo says its platforms support more than 3 million residents a year; how many people could not enroll is not known.",
   "who_is_affected": "People in Pennsylvania, Illinois, New Mexico, Minnesota, Nevada, New Jersey, Oregon, Virginia and Georgia who use their state marketplace. Some deadlines have moved. In Pennsylvania and Illinois, anything done on Dec 10, 2026 must be redone. HealthCare.gov is working, CMS says.",
   "known": [
+    {
+      "text": "Illinois says an unauthorized party accessed personal information of 63,126 of its customers in its Vimo-run enrollment system on Dec 10, 2026.",
+      "claim_id": "c026"
+    },
     {
       "text": "Georgia's insurance commissioner says state technology systems around the country experienced unusual activity late on Dec 10, 2026, and took its portal down to add security measures.",
       "claim_id": "c003"
@@ -62,21 +66,20 @@
       "claim_id": "c009"
     },
     {
-      "text": "Pennsylvania's and Illinois' marketplaces say they were down to address a security incident; neither says what it was.",
+      "text": "Pennsylvania's and Illinois' marketplaces say they were down to address a security incident at their vendor.",
       "claim_id": "c020"
     }
   ],
   "not_known": [
     {
-      "text": "Whether someone got into Vimo's platform. Only unnamed sources and unnamed officials have said so.",
-      "question_id": "q001"
+      "text": "How the unauthorized party got into Vimo's platform. Neither Vimo nor any agency has said.",
+      "question_id": "q006"
     },
     {
-      "text": "Whether any personal information was reached. Illinois and Pennsylvania say they have no sign of it; nobody outside has checked.",
-      "question_id": "q002"
+      "text": "Which personal details were accessed, and whether customers in the other seven states were affected. Pennsylvania says it has no indication its customers were."
     },
     {
-      "text": "Who was behind it, and how.",
+      "text": "Who was behind it.",
       "question_id": "q006"
     }
   ],
@@ -86,6 +89,12 @@
       "label": "States whose sign-up sites went offline",
       "detail": "According to Vimo, as reported by the Wall Street Journal",
       "claim_id": "c001"
+    },
+    {
+      "value": "63,126",
+      "label": "Illinois customers with data accessed",
+      "detail": "Illinois says; Nevada gives about 41,000 (preliminary)",
+      "claim_id": "c026"
     },
     {
       "value": "Dec 10",
