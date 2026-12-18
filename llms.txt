@@ -533,6 +533,8 @@
 - [Travelodge booking system breach, Dec 2026 (HTML)](https://isitahack.com/incidents/2026-12-travelodge-booking-system-breach.html): the same report as a web page.
 - [K-ETA travel authorization website breach, South Korea, Dec 2026](https://isitahack.com/incidents/2026-12-k-eta-korea-travel-authorization-breach.md): the report as Markdown (still monitored). Built from its data folder.
 - [K-ETA travel authorization website breach, South Korea, Dec 2026 (HTML)](https://isitahack.com/incidents/2026-12-k-eta-korea-travel-authorization-breach.html): the same report as a web page.
+- [Aena data breach, Spain's airport operator, Dec 2026](https://isitahack.com/incidents/2026-12-aena-data-breach.md): the report as Markdown (still monitored). Built from its data folder.
+- [Aena data breach, Spain's airport operator, Dec 2026 (HTML)](https://isitahack.com/incidents/2026-12-aena-data-breach.html): the same report as a web page.
 
 ## Data (typed incident format: UTF-8, RFC 4180 CSV with a header row; see Format below)
 - [data/incidents/2026-11-microsoft-365-outage/](https://isitahack.com/data/incidents/2026-11-microsoft-365-outage/): the folder the Microsoft 365 report is built from: incident.json, claims.csv, sources.csv, timeline.csv, questions.csv, update_log.csv and notes/.
@@ -1125,6 +1127,7 @@
 - [data/incidents/2026-12-resy-outage-suspicious-activity/](https://isitahack.com/data/incidents/2026-12-resy-outage-suspicious-activity/): the folder the Resy report is built from.
 - [data/incidents/2026-12-yotpo-shopper-data-breach/](https://isitahack.com/data/incidents/2026-12-yotpo-shopper-data-breach/): the folder the Yotpo report is built from.
 - [data/incidents/2026-12-omaha-douglas-county-cyberattack/](https://isitahack.com/data/incidents/2026-12-omaha-douglas-county-cyberattack/): the folder the Omaha report is built from.
+- [data/incidents/2026-12-aena-data-breach/](https://isitahack.com/data/incidents/2026-12-aena-data-breach/): the folder the Aena data breach, Spain's airport operator, Dec 2026 report is built from.
 
 ## For search engines
 - [sitemap.xml](https://isitahack.com/sitemap.xml): every page, with each incident's last update.
