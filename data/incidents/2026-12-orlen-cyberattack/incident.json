@@ -27,7 +27,7 @@
   "verdict_approved_at": null,
   "size": "Nation-level",
   "size_basis": "Poland's largest fuel and energy company, with nearly 2,000 petrol stations in Poland, says it was attacked; card payments, gas trading and stations in Lithuania, Slovakia and Czechia were affected, and the government convened a crisis team.",
-  "who_is_affected": "Drivers at Orlen stations in Poland, some of which could not take cards on Dec 17, and in Lithuania and Slovakia, where all Orlen stations shut. Late on Dec 17 Orlen said depot fuel issue was resuming. Its Czech stations work normally, its Czech unit says. Warsaw airport had refuelling delays.",
+  "who_is_affected": "Drivers at Orlen stations in Poland, some of which could not take cards on Dec 17, and in Lithuania and Slovakia, where all Orlen stations shut; 7 of 30 in Lithuania reopened by Dec 18 morning. Czech stations work normally, its Czech unit says. Warsaw airport had refuelling delays.",
   "known": [
     {
       "text": "Orlen says a serious cyberattack hit its infrastructure on the morning of Dec 17, 2026.",
@@ -48,7 +48,7 @@
       "question_id": "q007"
     },
     {
-      "text": "When card payments, gas trading and the stations in Lithuania and Slovakia will be fully back.",
+      "text": "When card payments, gas trading and all the stations in Lithuania and Slovakia will be fully back.",
       "question_id": "q005"
     }
   ],
@@ -62,7 +62,7 @@
     {
       "value": "30",
       "label": "Orlen stations shut in Lithuania",
-      "detail": "Orlen's Lithuanian unit, to BNS",
+      "detail": "Dec 17; 7 had reopened by the morning of Dec 18",
       "claim_id": "c005"
     },
     {
