@@ -32,7 +32,7 @@
   "answer_group": "hack-stated",
   "service": {
     "state": "partly-back",
-    "claim_id": "c013"
+    "claim_id": "c015"
   },
   "status": "monitoring",
   "incident_date": "2026-12-07",
@@ -42,7 +42,7 @@
   "verdict_approved_at": null,
   "size": "Local",
   "size_basis": "One university in Brussels and the students and staff who use its IT systems. ULB has not said whether any data was affected.",
-  "who_is_affected": "ULB students and staff. On Dec 14, 2026 ULB said its online learning platform was working again after users reset their passwords, and that other services would return step by step; its status page still listed 24 of 45 services as unavailable. Elections are on hold.",
+  "who_is_affected": "ULB students and staff. By Dec 18, 2026, 28,000 students and teachers had logged in to ULB's learning platform after resetting their passwords; its MonULB portal and voting system were still unavailable on Dec 17, and other services are returning step by step. Elections are on hold.",
   "known": [
     {
       "text": "ULB told staff and students shortly before 10 a.m. on Dec 7, 2026 that a cyberattack was under way.",
@@ -61,8 +61,8 @@
       "claim_id": "c010"
     },
     {
-      "text": "ULB said on Dec 14 that 14,500 users had logged in to its online learning platform after resetting their passwords, and that its other services would return step by step.",
-      "claim_id": "c013"
+      "text": "ULB said that by Dec 18, 2026, 28,000 students and teachers had logged in to its learning platform after resetting their passwords; its MonULB portal was still not available on Dec 17.",
+      "claim_id": "c015"
     }
   ],
   "not_known": [
@@ -95,10 +95,10 @@
       "claim_id": "c001"
     },
     {
-      "value": "14,500",
+      "value": "28,000",
       "label": "Users back on the learning platform",
-      "detail": "By 4 p.m. on Dec 14, 2026, ULB says",
-      "claim_id": "c013"
+      "detail": "By 2 p.m. on Dec 18, 2026, ULB says",
+      "claim_id": "c015"
     }
   ],
   "sections": [
