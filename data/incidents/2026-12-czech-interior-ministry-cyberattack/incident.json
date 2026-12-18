@@ -32,7 +32,7 @@
   "answer_group": "hack-stated",
   "service": {
     "state": "partly-back",
-    "claim_id": "c049"
+    "claim_id": "c053"
   },
   "status": "monitoring",
   "incident_date": "2026-12-10",
@@ -63,7 +63,7 @@
   ],
   "not_known": [
     {
-      "text": "Whether data was taken. Officials say the way in was a trade union's application and that the attacker may have taken data; nothing is confirmed.",
+      "text": "Whether data was taken. Officials say the way in was a police union's server; on Dec 15 a deputy minister said data may have been taken, and on Dec 18 the minister said he had no indication of a leak.",
       "question_id": "q005"
     },
     {
@@ -71,7 +71,7 @@
       "question_id": "q004"
     },
     {
-      "text": "Whether the ministry's internal systems, email and website are back. Officials said on Dec 14 that could take weeks.",
+      "text": "When the ministry's internal systems, email and website will be back. The minister said on Dec 18, 2026 that could take weeks to a few months.",
       "question_id": "q002"
     },
     {
