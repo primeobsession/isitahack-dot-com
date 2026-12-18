@@ -1,0 +1,138 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-brunello-cucinelli-emperador-cyber-incident",
+  "title": "Brunello Cucinelli cyber incident and claims on Gucci, Prada and Loro Piana, Dec 2026",
+  "also_called": [
+    "the Brunello Cucinelli cyberattack",
+    "the Italian luxury brands hack",
+    "the Emperador luxury hack"
+  ],
+  "subject": {
+    "name": "Brunello Cucinelli",
+    "kind": "other",
+    "about": "Brunello Cucinelli is an Italian fashion house founded in 1978 and based in the village of Solomeo in Umbria. Known first for cashmere, it makes luxury clothing, is listed on the Milan stock exchange and employs more than 3,500 people.",
+    "about_url": "https://investor.brunellocucinelli.com/yep-content/media/Cyber_security_incident_no_impact_on_business_operations.pdf"
+  },
+  "lead_image": "cucinelli-release",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-15",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Brunello Cucinelli, Gucci, Kering, Prada, Loro Piana, LVMH, Reuters, Euronext, Drapers, Teleborsa, Umbria24, Punto Informatico, Nestlé, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "Brunello Cucinelli says the incident involved the server hosting its investor website and did not disrupt its business. The group's claims name four luxury houses; how many people's data, if any, was taken is not known.",
+  "who_is_affected": "People who applied for jobs at Brunello Cucinelli between 2016 and 2022, its shipping contacts and investor-alert subscribers, if the group's claim is true. The company says its shops and systems work normally. Whether anyone's data was taken is not yet known.",
+  "known": [
+    {
+      "text": "Brunello Cucinelli says it found the first evidence of a cyber incident on the server hosting its investor website on Dec 15, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "A group calling itself Emperador claims to have stolen the company's data and has made a financial demand.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "The company says it is in contact with Italy's State Police and is investigating with outside specialists.",
+      "claim_id": "c006"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether any data was actually taken from Brunello Cucinelli, and whose.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Whether Gucci, Prada or Loro Piana were hacked, as the group claims.",
+      "question_id": "q002"
+    },
+    {
+      "text": "How the attackers got into the server.",
+      "question_id": "q006"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 15, 2026",
+      "label": "First evidence of the incident",
+      "detail": "Brunello Cucinelli's own release",
+      "claim_id": "c001"
+    },
+    {
+      "value": "83,927",
+      "label": "Job application rows claimed",
+      "detail": "The group's figure, not checked",
+      "claim_id": "c003"
+    },
+    {
+      "value": "~9%",
+      "label": "Share price fall, Dec 16",
+      "detail": "At the close in Milan, Reuters",
+      "claim_id": "c011"
+    }
+  ],
+  "images": [
+    {
+      "id": "cucinelli-release",
+      "title": "Brunello Cucinelli's press release on the incident",
+      "file": "images/cucinelli-release.jpg",
+      "alt": "The top of a press release with the Brunello Cucinelli crest and name, headed 'Cyber security incident: no impact on business operations', dated Solomeo, 16 December 2026.",
+      "caption": "Screenshot of Brunello Cucinelli's notice, Dec 16, 2026",
+      "credit": "Brunello Cucinelli, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "2df5d460dbdf3c6e331469533a849ebc3e27f185ece0bcc2b01e4e8703c96c2f",
+      "width": 1280,
+      "height": 640
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was it a hack?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What does the group say it took?",
+      "group": "impact",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What about Gucci, Prada and Loro Piana?",
+      "group": "others",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has Brunello Cucinelli done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How did the shares react?",
+      "group": "market",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who are Brunello Cucinelli and Emperador?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Brunello Cucinelli incident"
+    }
+  ]
+}
