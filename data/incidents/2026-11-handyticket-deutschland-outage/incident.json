@@ -16,8 +16,8 @@
   "incident_type": "outage",
   "answer_group": "unclear",
   "service": {
-    "state": "down",
-    "claim_id": "c024"
+    "state": "partly-back",
+    "claim_id": "c029"
   },
   "lead_image": "dresden-tram",
   "images": [
@@ -46,7 +46,7 @@
   "who_is_affected": "People with tickets in the HandyTicket Deutschland or Deutschlandticket apps, in transit apps in Dresden, Bielefeld, Mainz, Dormagen and elsewhere that use INIT's ticket shop, or in Berlin-Brandenburg's VBB Bus&Bahn app. Chip cards and ticket machines still work. Carry your purchase confirmation.",
   "known": [
     {
-      "text": "Since Nov 26, 2026, the HandyTicket Deutschland and Deutschlandticket apps and several cities' transit apps have been unable to show or sell digital tickets.",
+      "text": "From Nov 26, 2026, HandyTicket Deutschland, the Deutschlandticket app and several cities' transit apps could not show or sell digital tickets; the Deutschlandticket app shows them again since Dec 16.",
       "claim_id": "c011"
     },
     {
@@ -62,7 +62,7 @@
       "claim_id": "c002"
     },
     {
-      "text": "INIT said on Dec 4, 2026 that tickets still cannot be bought or shown in the affected apps and that it has begun rebuilding its systems, with no date for their return.",
+      "text": "INIT said on Dec 4, 2026 that tickets could not be bought or shown in the affected apps and that it had begun rebuilding; on Dec 16 it said the Deutschlandticket app shows tickets again.",
       "claim_id": "c024"
     }
   ],
@@ -76,7 +76,7 @@
       "question_id": "q002"
     },
     {
-      "text": "When digital tickets will work again. INIT said on Dec 4 that rebuilding has begun but gave no date; on Dec 11, moBiel said the Deutschlandticket app should be first back, with no date.",
+      "text": "When all digital tickets will work again. INIT said on Dec 16 the other apps should be back in December, and moBiel said on Dec 17 its app can return this year; neither gave a date.",
       "question_id": "q003"
     },
     {
@@ -87,7 +87,7 @@
     {
       "value": "Nov 26",
       "label": "Ticket apps down since",
-      "detail": "Still down per INIT's Dec 4 update and Dresden's notice updated Dec 11",
+      "detail": "Deutschlandticket app shows tickets again since Dec 16; other apps still down",
       "claim_id": "c011"
     },
     {
