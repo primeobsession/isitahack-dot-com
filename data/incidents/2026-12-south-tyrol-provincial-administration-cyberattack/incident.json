@@ -43,7 +43,7 @@
   "verdict_approved_at": null,
   "size": "Regional",
   "size_basis": "The attack hit IT systems of a provincial government, and the province, its health service, its university and its municipalities are coordinating the response. The province says no important services were affected; which services went offline and whether data was taken is not known.",
-  "who_is_affected": "People in South Tyrol who use the provincial administration's online services: some were still unreachable early on Dec 14, 2026 (Italian time), and the province has not said which. The province says health care has not been disrupted.",
+  "who_is_affected": "People in South Tyrol who use the provincial administration's online services. The province said on Dec 16, 2026 that most IT services are available again and some are still limited, without saying which. It says health care has not been disrupted.",
   "known": [
     {
       "text": "The Province of Bolzano – South Tyrol says the security centre of its IT company, SIAG, detected a cyberattack on IT systems on Dec 11, 2026.",
@@ -54,12 +54,12 @@
       "claim_id": "c002"
     },
     {
-      "text": "Early on Dec 14 (Italian time), the province's home page said some IT services were still unreachable for security reasons.",
-      "claim_id": "c003"
-    },
-    {
       "text": "The province says required security updates have been installed.",
       "claim_id": "c009"
+    },
+    {
+      "text": "The province said on Dec 16, 2026 that most of its IT services are available again, with some still limited.",
+      "claim_id": "c015"
     }
   ],
   "not_known": [
