@@ -1,0 +1,6 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-12-15,,,stated,Brunello Cucinelli finds the first evidence of a cyber incident on the server hosting its investor website,c001,
+t002,2026-12-15,,,stated,"A group calling itself Emperador publishes a claim that it stole Brunello Cucinelli data, and names Gucci, Prada and Loro Piana too",c002,
+t003,2026-12-16T13:30:00+01:00,,,stated,"Brunello Cucinelli publishes a press release confirming the incident and saying its operations are unaffected",c005,
+t004,2026-12-16,,,stated,Loro Piana says it is investigating and has found no evidence that sensitive information was compromised,c008,
+t005,2026-12-16,,Market close,stated,"Brunello Cucinelli's shares close almost 9% lower",c011,
