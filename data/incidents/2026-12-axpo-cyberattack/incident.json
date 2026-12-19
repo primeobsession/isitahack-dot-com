@@ -1,0 +1,121 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-axpo-cyberattack",
+  "title": "Axpo cyberattack, Switzerland, Dec 2026",
+  "also_called": [
+    "the Axpo cyberattack",
+    "the Axpo hack"
+  ],
+  "subject": {
+    "name": "Axpo",
+    "kind": "energy",
+    "about": "Axpo is Switzerland's largest electricity producer and its largest producer of renewable energy. With partners it runs more than 100 power plants, from hydro, wind, solar and biomass to nuclear.",
+    "about_url": "https://www.axpo.com/ch/de/ueber-uns/axpo-schweiz/portrait.html"
+  },
+  "lead_image": "axpo-domat-ems-plant",
+  "incident_type": "attack",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-16",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Axpo, AWP, cash.ch, Keystone-SDA, Keystone-ATS, blue News, La Télé, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Axpo is Switzerland's largest power producer and matters to the country's electricity supply. It says its grids and power plants were not affected; it has not said which systems the attack reached.",
+  "who_is_affected": "Axpo itself, by its own account. It has not said which systems were hit or whether customers' or staff data are involved. It says its grids and power plants are running normally, so electricity users have been told of no effect on supply.",
+  "known": [
+    {
+      "text": "Axpo said on Dec 16, 2026 that, like other companies worldwide, it had become the target of a cyberattack and was taking all necessary measures to fix the problem.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Axpo says it has informed the responsible authorities and will give more information later.",
+      "claim_id": "c003"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What kind of attack it was, which systems it reached and when it was found.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Whether any data was taken.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Who was behind it, and which other companies were targeted.",
+      "question_id": "q004"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 16",
+      "label": "Attack disclosed",
+      "detail": "In a media release, 2026",
+      "claim_id": "c001"
+    },
+    {
+      "value": "100+",
+      "label": "Power plants Axpo runs with partners",
+      "detail": "Axpo's own figure; not a measure of the attack",
+      "claim_id": "c007"
+    }
+  ],
+  "images": [
+    {
+      "id": "axpo-domat-ems-plant",
+      "title": "Axpo's wood-fired power plant at Domat/Ems",
+      "file": "images/axpo-domat-ems-plant.jpg",
+      "alt": "A large grey box-shaped plant building with the Axpo name and a red sign reading Energie aus Holz, in front of a forested mountainside.",
+      "caption": "Axpo's wood-fired power plant at Domat/Ems, Switzerland, July 2010. The plant is not named in this story.",
+      "credit": "Adrian Michael, CC BY-SA 3.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Axpo.JPG",
+      "sha256": "d1dfe6bf34fe7d41f6655d8735a328673adc8d8773ea0b5295f75f4a78160abb",
+      "width": 1920,
+      "height": 1280
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Axpo hacked? What Axpo says",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is the power supply affected?",
+      "group": "power",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has Axpo done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Were other companies hit?",
+      "group": "others",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How big is Axpo?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Axpo cyberattack"
+    }
+  ]
+}
