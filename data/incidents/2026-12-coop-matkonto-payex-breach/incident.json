@@ -119,6 +119,12 @@
     },
     {
       "type": "claims",
+      "title": "Who uses Payex, and were they affected?",
+      "group": "users",
+      "open": true
+    },
+    {
+      "type": "claims",
       "title": "When it happened",
       "group": "timeline",
       "open": true
