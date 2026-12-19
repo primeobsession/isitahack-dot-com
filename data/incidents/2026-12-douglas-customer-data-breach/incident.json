@@ -1,0 +1,154 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-douglas-customer-data-breach",
+  "title": "Douglas customer data breach, Dec 2026",
+  "also_called": [
+    "the Douglas data leak",
+    "the Douglas Datenleck",
+    "the Douglas wyciek danych"
+  ],
+  "subject": {
+    "name": "Douglas",
+    "kind": "other",
+    "about": "Douglas is a German beauty retailer founded more than 200 years ago. The DOUGLAS Group describes itself as Europe's leading premium beauty retailer, selling perfume, make-up and skincare online and in around 1,970 stores.",
+    "about_url": "https://douglas.group/en"
+  },
+  "lead_image": "douglas-leer",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-09",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Douglas, the DOUGLAS Group, the North Rhine-Westphalia police or data protection authority, any news outlet, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Douglas is Europe's largest premium beauty retailer by its own account, with around 1,970 stores, and says customers in several countries are affected. It has not said how many.",
+  "who_is_affected": "Douglas customers in several countries, including Germany and Poland. Douglas is writing to those affected and has reset some passwords. Be wary of emails or messages about Douglas orders, and change your Douglas password and any reuse of it elsewhere.",
+  "known": [
+    {
+      "text": "Douglas says it found unauthorised access to customer data in one of its IT systems on Dec 9, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Douglas says names and contact details, and in some cases password hashes, may have been taken.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Douglas says customers in several countries are affected, including Germany and Poland.",
+      "claim_id": "c006"
+    },
+    {
+      "text": "Douglas says it reset some passwords and reported the incident to the North Rhine-Westphalia police and data protection authority.",
+      "claim_id": "c005"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many customers are affected, and in which other countries. Douglas has not said.",
+      "question_id": "q003"
+    },
+    {
+      "text": "How the attackers got in, and how long they had access.",
+      "question_id": "q001"
+    },
+    {
+      "text": "Who was behind it. No one has been named and no claim of responsibility has been reported.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Whether payment details were safe: that they were not affected rests on Douglas's own word so far.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Whether dates of birth were taken. One Polish outlet reports so; Douglas's statement does not mention them."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 9, 2026",
+      "label": "Unauthorised access found",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Not given",
+      "label": "Customers affected",
+      "detail": "Douglas has not said",
+      "claim_id": "c007"
+    },
+    {
+      "value": "About 1,970",
+      "label": "Douglas stores",
+      "detail": "by the group's own count",
+      "claim_id": "c009"
+    }
+  ],
+  "images": [
+    {
+      "id": "douglas-leer",
+      "title": "Douglas perfumery shop in Leer, Germany",
+      "file": "images/douglas-leer.jpg",
+      "alt": "The front of a white two-storey shop building with a large turquoise Douglas sign above a glass canopy, shop windows with perfume advertising, and a bicycle parked outside.",
+      "caption": "A Douglas shop in Leer, East Frisia, Germany, April 2018. The breach involved Douglas's customer data systems, not this shop in particular.",
+      "credit": "Donald_Trung, CC BY-SA 4.0, via Wikimedia Commons; cropped",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Douglas,_Leer_(2018).jpg",
+      "sha256": "2d398a1137717b7baf674d7bbe3e4ea8d1056edd22dd41dc57f6719903a26a96",
+      "width": 1640,
+      "height": 1080
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Douglas hacked?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data may have been taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Which countries are affected?",
+      "group": "scope",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How many people are affected?",
+      "group": "impact",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has Douglas done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What customers are told to watch for",
+      "group": "advice",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "About Douglas",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Douglas breach"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-12-09,,Dec 9,stated,"Douglas finds unauthorised access to customer data in one of its IT systems, by its own account",c001,
+t002,2026-12-12T12:24:35+00:00,,,stated,A German IT blog publishes Douglas's letter to customers about the incident,c008,Time of the blog post; heise says Douglas began telling customers in the week before Dec 17.
+t003,2026-12-15,,Dec 15,stated,Douglas's press office confirms the incident to Polish outlets and says Poland is among the countries affected,c006,
+t004,2026-12-17T22:47:00+01:00,,,stated,"heise online reports that Douglas confirmed the incident to it, including that password hashes were affected in some cases",c002,
