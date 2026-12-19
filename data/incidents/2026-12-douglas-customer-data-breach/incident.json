@@ -13,6 +13,7 @@
     "about": "Douglas is a German beauty retailer founded more than 200 years ago. The DOUGLAS Group describes itself as Europe's leading premium beauty retailer, selling perfume, make-up and skincare online and in around 1,970 stores.",
     "about_url": "https://douglas.group/en"
   },
+  "lead_image": "douglas-leer",
   "incident_type": "breach",
   "answer_group": "hack-stated",
   "status": "monitoring",
@@ -80,6 +81,21 @@
       "label": "Douglas stores",
       "detail": "by the group's own count",
       "claim_id": "c009"
+    }
+  ],
+  "images": [
+    {
+      "id": "douglas-leer",
+      "title": "Douglas perfumery shop in Leer, Germany",
+      "file": "images/douglas-leer.jpg",
+      "alt": "The front of a white two-storey shop building with a large turquoise Douglas sign above a glass canopy, shop windows with perfume advertising, and a bicycle parked outside.",
+      "caption": "A Douglas shop in Leer, East Frisia, Germany, April 2018. The breach involved Douglas's customer data systems, not this shop in particular.",
+      "credit": "Donald_Trung, CC BY-SA 4.0, via Wikimedia Commons; cropped",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Douglas,_Leer_(2018).jpg",
+      "sha256": "2d398a1137717b7baf674d7bbe3e4ea8d1056edd22dd41dc57f6719903a26a96",
+      "width": 1640,
+      "height": 1080
     }
   ],
   "sections": [
