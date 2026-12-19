@@ -22,9 +22,21 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Regional",
-  "size_basis": "A provincial government, whose IT systems hold information on Alberta's residents. The government says some residents' personal information was accessed but has not said how many people or what information.",
-  "who_is_affected": "Some Albertans whose personal information is held by the provincial government; the government has not said who. It says it will contact the people affected directly with guidance on protecting themselves. Until then nobody has been told to do anything specific.",
+  "size_basis": "A provincial government, whose IT systems hold information on Alberta's residents. The government says personal information, possibly including health care and social insurance numbers, was released online, but has not said how many people are affected.",
+  "who_is_affected": "Albertans whose information the government holds; it has not said who or how many. The released data may include health care and social insurance numbers. It will notify those affected, and says it will never call, text or email asking for a SIN, bank details or passwords about this.",
   "known": [
+    {
+      "text": "Alberta's government said on Dec 17, 2026 that an unauthorized party got into its systems and has released some data online.",
+      "claim_id": "c009"
+    },
+    {
+      "text": "It says the released data includes personal information, which may include names, dates of birth, addresses, Alberta health care numbers and social insurance numbers.",
+      "claim_id": "c010"
+    },
+    {
+      "text": "It says it has told Alberta's privacy commissioner and will notify the people affected.",
+      "claim_id": "c011"
+    },
     {
       "text": "Alberta's technology minister said on Dec 16, 2026 that the government is responding to a cybersecurity incident involving its IT systems and that some Albertans' personal information was accessed.",
       "claim_id": "c001"
@@ -32,7 +44,7 @@
   ],
   "not_known": [
     {
-      "text": "What personal information was accessed, from which ministries, and how many people are affected.",
+      "text": "How many people are affected, and which ministries' systems were involved.",
       "question_id": "q002"
     },
     {
@@ -40,7 +52,7 @@
       "question_id": "q001"
     },
     {
-      "text": "Whether the incident is the one a group calling itself Azur claims, and whether the data it describes is real.",
+      "text": "Whether the data released online is the 523 GB a group calling itself Azur claims.",
       "question_id": "q003"
     },
     {
