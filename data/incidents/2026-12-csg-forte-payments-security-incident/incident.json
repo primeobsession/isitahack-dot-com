@@ -1,0 +1,68 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-csg-forte-payments-security-incident",
+  "title": "CSG Forte payment processing disrupted by a security incident, Dec 2026",
+  "also_called": [
+    "the Forte payment outage",
+    "the CSG Forte outage"
+  ],
+  "subject": {
+    "name": "CSG Forte",
+    "kind": "finance",
+    "about": "CSG Forte is a US payment processing company. Organisations from government agencies to software companies use it to take card and bank payments online, by phone and in person.",
+    "about_url": "https://www.forte.net/about-csg-forte"
+  },
+  "lead_image": "forte-status",
+  "incident_type": "outage",
+  "answer_group": "hack-stated",
+  "service": { "state": "down", "claim_id": "c003" },
+  "status": "monitoring",
+  "incident_date": "2026-12-16",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by CSG Forte, CSG, Mecklenburg County, Buncombe County, Comcast, Spectrum, DISH, DIRECTV, WLOS, KY3, Cord Cutters News, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "CSG Forte says it serves 175,000 merchants and handles 260 million transactions a year, and county governments in at least two states say payments are down. How many of its customers are affected is not known.",
+  "who_is_affected": "People paying an organisation that uses CSG Forte, such as county taxes, permits and fees, by card or bank transfer. Some counties are taking only cash and checks. Check with the organisation you are paying before a deadline.",
+  "known": [
+    { "text": "CSG Forte says it is responding to a security incident, with outside cybersecurity firms helping on containment.", "claim_id": "c001" },
+    { "text": "Its services have been disrupted since late on Dec 16, 2026, and at its latest update on Dec 18 it gave no restoration time.", "claim_id": "c003" },
+    { "text": "Mecklenburg County, North Carolina, says some of its services are affected.", "claim_id": "c006" }
+  ],
+  "not_known": [
+    { "text": "What happened, how it started and who was behind it.", "question_id": "q001" },
+    { "text": "Whether any card, bank or customer data was taken.", "question_id": "q003" },
+    { "text": "Which other organisations, including cable and satellite companies, are affected.", "question_id": "q005" },
+    { "text": "When payments will be back." }
+  ],
+  "figures": [
+    { "value": "Dec 16", "label": "Problem first reported", "detail": "10:25 PM Pacific, CSG Forte status page", "claim_id": "c004" },
+    { "value": "175,000", "label": "Merchants CSG Forte says it serves", "detail": "Its own figure; not the number affected", "claim_id": "c010" }
+  ],
+  "images": [
+    {
+      "id": "forte-status",
+      "title": "CSG Forte's status page on Dec 18, 2026",
+      "file": "images/forte-status.jpg",
+      "alt": "CSG Forte's status page: a blue banner with the CSG Forte name and the words 'Any payment. Any channel.', then an orange bar reading 'Forte Degraded Performance' above the Dec 18, 3:50 PM update.",
+      "caption": "Screenshot of CSG Forte's notice, Dec 18, 2026. A product picture in the banner has been covered.",
+      "credit": "CSG Forte, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "2f42f7a7a30b6e5eed8075bfe94b1118745459b9303b43eded07f25f67df87c6",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "sections": [
+    { "type": "claims", "title": "Was CSG Forte hacked? What CSG Forte says", "group": "hack", "open": true },
+    { "type": "questions", "title": "Questions people are asking", "open": true },
+    { "type": "claims", "title": "Is it back?", "group": "service", "open": true },
+    { "type": "claims", "title": "What has CSG Forte done?", "group": "response", "open": true },
+    { "type": "claims", "title": "Who uses CSG Forte, and were they affected?", "group": "users", "open": true },
+    { "type": "claims", "title": "What people are saying", "group": "rumor", "open": true },
+    { "type": "claims", "title": "How big is CSG Forte?", "group": "about", "open": true },
+    { "type": "timeline", "title": "Timeline of the CSG Forte incident" }
+  ]
+}
