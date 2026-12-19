@@ -1,6 +1,8 @@
 event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
 t001,2026-12-16T22:25:00-08:00,,,stated,CSG Forte's status page reports an issue that may affect some services,c004,
 t002,2026-12-17T14:45:00-08:00,,,stated,CSG Forte says it is responding to a security incident with outside cybersecurity firms,c001,
-t003,2026-12-18,,"Dec 18",stated,Counties in North Carolina and Missouri say card and electronic payments are down,c006,
+t003,2026-12-18,,Dec 18,stated,Counties in North Carolina and Missouri say card and electronic payments are down,c006,
 t004,2026-12-18T15:50:00-08:00,,,stated,"CSG Forte says restoring connectivity remains its top priority, with no restoration time",c003,
 t005,2026-12-18T17:15:00-08:00,,,stated,CSG Forte says restoration work will continue through the weekend,c003,
+t006,2026-12-18T18:00:00-05:00,,,stated,"CSG, CSG Forte's parent, says it believes it was hit by a sophisticated, AI-assisted cyberattack and took its systems offline",c012,
+t007,2026-12-18T18:48:00-08:00,,,stated,CSG Forte says all further updates will be posted on CSG's update page,c003,
