@@ -1,0 +1,161 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-victorian-health-services-data-breaches",
+  "title": "St Vincent's, Austin Health, Cabrini and other Victorian health breaches, Dec 2026",
+  "also_called": [
+    "the Victorian hospital hacks",
+    "the 2027 Dataleaks health breaches",
+    "the St Vincent's Melbourne data breach"
+  ],
+  "subject": {
+    "name": "St Vincent's Melbourne",
+    "kind": "health",
+    "about": "St Vincent's Hospital Melbourne is a major teaching hospital founded by the Sisters of Charity and part of St Vincent's Health Australia, with campuses in Fitzroy and Kew. It says it has more than 5,000 staff and 880 beds in daily use.",
+    "about_url": "https://www.svhm.org.au/about-us"
+  },
+  "lead_image": "svhm-notice",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-02",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by St Vincent's Hospital Melbourne, St Vincent's Health Australia, Austin Health, Cabrini Health, Victoria's Department of Health, Bendigo Health, Albury Wodonga Health, Latrobe Community Health, Monash IVF, 4Cyte Pathology, Estia Health, Regis Healthcare, NSB Cyber, ABC News, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "At least 10 public and private health providers across Victoria, including major Melbourne hospitals, have reported breaches, according to ABC News. No provider has said how many patients or staff are affected.",
+  "who_is_affected": "Patients, and some staff, of the Victorian health services involved, including St Vincent's, Austin Health and Cabrini, which say they will contact those affected. Hospital services are running. Be wary of unexpected calls or texts claiming to be from a hospital.",
+  "known": [
+    {
+      "text": "St Vincent's Hospital Melbourne says it is responding to a data breach involving unauthorised access to internal information, identified on Dec 2, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "St Vincent's says it understands the breach is part of a broader campaign targeting Victorian health services.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Austin Health says it is responding to unauthorised access to internal information and is working out what was taken.",
+      "claim_id": "c007"
+    },
+    {
+      "text": "Cabrini Health says a single administrative staff account was accessed on Dec 3, 2026, and that some limited patient information was in the data taken.",
+      "claim_id": "c004"
+    },
+    {
+      "text": "Cabrini says data from the incident has been published online.",
+      "claim_id": "c006"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many patients or staff are affected. No provider has given a number.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Who is behind it. A group calling itself 2027 Dataleaks claims it, as reported by ABC News; no government body has named anyone.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Whether data from St Vincent's, Austin Health or the other providers has been published, as Cabrini says its data has been.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Whether core medical records and services were really untouched: that rests on the providers' own word so far.",
+      "question_id": "q005"
+    }
+  ],
+  "figures": [
+    {
+      "value": "At least 10",
+      "label": "Victorian health providers hit",
+      "detail": "According to ABC News, Dec 17",
+      "claim_id": "c008"
+    },
+    {
+      "value": "Dec 2, 2026",
+      "label": "St Vincent's incident identified",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Not given",
+      "label": "Patients affected",
+      "detail": "No provider has said",
+      "claim_id": "c016"
+    }
+  ],
+  "images": [
+    {
+      "id": "svhm-notice",
+      "title": "St Vincent's Hospital Melbourne's notice about the data breach",
+      "file": "images/svhm-notice.jpg",
+      "alt": "The top of a St Vincent's Hospital Melbourne web page headed 'Update: Data breach at St Vincent's Hospital Melbourne', with an update dated 17 December 2026 and the original notice of 8 December 2026 below it.",
+      "caption": "Screenshot of St Vincent's Hospital Melbourne's notice, Dec 17, 2026.",
+      "credit": "St Vincent's Hospital Melbourne, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "93968547342b2b38db8ce9d9814613540969e567a41a502194e1798a5c92113f",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Were the Victorian hospitals hacked?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How many health services were hit?",
+      "group": "scope",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who is behind it?",
+      "group": "who",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How did the attackers get in?",
+      "group": "method",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Were hospital services affected?",
+      "group": "impact",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What officials have said",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "About St Vincent's and Cabrini",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Victorian health breaches"
+    }
+  ]
+}
