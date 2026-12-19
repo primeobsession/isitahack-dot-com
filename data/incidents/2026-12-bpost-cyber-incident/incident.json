@@ -1,0 +1,127 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-bpost-cyber-incident",
+  "title": "bpost cyber incident and online shipping outage, Belgium, Dec 2026",
+  "also_called": [
+    "the bpost cyberattack",
+    "the bpost Shipping Manager outage"
+  ],
+  "subject": {
+    "name": "bpost",
+    "kind": "other",
+    "about": "bpost is the Belgian company responsible for delivering mail in Belgium. It also offers parcel, courier and other services, and web shops use it to send and return parcels.",
+    "about_url": "https://en.wikipedia.org/wiki/Bpost"
+  },
+  "lead_image": "bpost-post-office",
+  "incident_type": "outage",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c004"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-18",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by bpost, bol, PostNL, VRT NWS, RTBF, Belga, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Belgium's national postal company, in the week before Christmas: web shops across the country could not create new bpost shipments. bpost has not said how many shops or customers are affected.",
+  "who_is_affected": "Web shops that create bpost shipments online, people returning parcels through post points, and buyers waiting on new orders, including some from bol. Parcels already sent are still being delivered, bpost says; post offices and Bbox lockers are open.",
+  "known": [
+    {
+      "text": "bpost says unauthorised people got into some of its platforms and that it is investigating a cybersecurity incident.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Web shops cannot create bpost shipments, and its online shop and mobile postcard service are unreachable.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "bpost's website says some functions for new shipments are temporarily unavailable.",
+      "claim_id": "c004"
+    },
+    {
+      "text": "bpost says parcels already in its network are still being delivered and post offices and Bbox lockers are working.",
+      "claim_id": "c005"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether any personal data was taken.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Who was behind it, how they got in, and how long they had access.",
+      "question_id": "q005"
+    },
+    {
+      "text": "When the online services will be back.",
+      "question_id": "q002"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 18",
+      "label": "Suspicious activity noticed",
+      "detail": "Friday evening, by bpost's account",
+      "claim_id": "c002"
+    }
+  ],
+  "images": [
+    {
+      "id": "bpost-post-office",
+      "title": "A bpost post office in Waasmunster, Belgium",
+      "file": "images/bpost-post-office.jpg",
+      "alt": "A two-storey red-brick corner building with a bpost sign and a red post box beside its door, under a clear blue sky with a crane behind.",
+      "caption": "A bpost post office in Waasmunster, February 2025. Post offices stayed open during the incident; this one is not otherwise part of the story.",
+      "credit": "DimiTalen, CC0 1.0 (public domain dedication), via Wikimedia Commons",
+      "rights": "public-domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Post_office,_Gentstraat,_Waasmunster,_2025.jpg",
+      "sha256": "9e7a7facc9cf4ab68c8827771abb2cbde45e07e92a83f00cbf04bd8a3622398f",
+      "width": 1920,
+      "height": 1277
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was bpost hacked? What bpost says",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is down, and what still works?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was personal data taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who did it?",
+      "group": "attacker",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who else is affected?",
+      "group": "impact",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the bpost incident"
+    }
+  ]
+}
