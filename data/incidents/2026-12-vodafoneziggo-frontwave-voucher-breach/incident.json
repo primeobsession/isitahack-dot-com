@@ -1,0 +1,134 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-vodafoneziggo-frontwave-voucher-breach",
+  "title": "VodafoneZiggo customer data leak at voucher partner Frontwave, Dec 2026",
+  "also_called": [
+    "the VodafoneZiggo data leak",
+    "the Frontwave hack"
+  ],
+  "subject": {
+    "name": "VodafoneZiggo",
+    "kind": "telecom",
+    "about": "VodafoneZiggo is a Dutch telecoms company whose brands include Vodafone, Ziggo and hollandsnieuwe, providing mobile, internet and television services. It says it has more than nine million customer connections and over 6,000 staff.",
+    "about_url": "https://www.vodafoneziggo.nl/over-ons/"
+  },
+  "lead_image": "vodafoneziggo-store-gouda",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c006"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-16",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by VodafoneZiggo, Frontwave, Techzine, ANP, Hart van Nederland, DutchNews, NOS, Android Planet, BNR, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "VodafoneZiggo is one of the largest telecoms companies in the Netherlands, with more than nine million customer connections by its own count. It says about 148,000 customers and employees had data leaked. Whether other Frontwave clients' customers were affected is not known.",
+  "who_is_affected": "About 148,000 VodafoneZiggo customers and employees whose names and email addresses, and for some phone and customer numbers, leaked. VodafoneZiggo says it is contacting them and advises watching for fraudulent messages and calls. Vouchers issued through the partner cannot be redeemed for now.",
+  "known": [
+    {
+      "text": "VodafoneZiggo said on Dec 16, 2026 that Frontwave, the outside company that issues its vouchers, was hit by a cyberattack that leaked data on about 148,000 customers and employees.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The leaked data is mainly names and email addresses, and for some people mobile numbers, customer numbers and voucher details.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "VodafoneZiggo has suspended redemption of vouchers issued through the partner and reported the leak to the Dutch data protection authority.",
+      "claim_id": "c006"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How and when the attack on Frontwave happened, and who was behind it.",
+      "question_id": "q006"
+    },
+    {
+      "text": "Whether other Frontwave clients' customers were affected.",
+      "question_id": "q005"
+    },
+    {
+      "text": "When vouchers issued through the partner can be used again."
+    }
+  ],
+  "figures": [
+    {
+      "value": "About 148,000",
+      "label": "Customers and employees affected",
+      "detail": "VodafoneZiggo's figure",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Dec 16",
+      "label": "Leak announced",
+      "detail": "2026",
+      "claim_id": "c001"
+    }
+  ],
+  "images": [
+    {
+      "id": "vodafoneziggo-store-gouda",
+      "title": "A Vodafone Ziggo shop in Gouda",
+      "file": "images/vodafoneziggo-store-gouda.jpg",
+      "alt": "The front of a Vodafone Ziggo shop on a brick shopping street, with red Vodafone and orange Ziggo signs above the glass doors and phone posters in the windows.",
+      "caption": "A Vodafone Ziggo shop in Gouda, the Netherlands, September 2022. The shop is not part of this story.",
+      "credit": "Donald Trung Quoc Don, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Vodafone_Ziggo,_Gouda_(2022)_02.jpg",
+      "sha256": "9639f254b91a12fc2a262ed1903f518a5bc9b223f16e89ae05f31f3ee0b25315",
+      "width": 1920,
+      "height": 1080
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was VodafoneZiggo hacked? What it says",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data leaked?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Can vouchers still be used?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has VodafoneZiggo done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who uses Frontwave, and were they affected?",
+      "group": "users",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How big is VodafoneZiggo?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the VodafoneZiggo data leak"
+    }
+  ]
+}
