@@ -18,7 +18,7 @@
   "answer_group": "hack-stated",
   "status": "monitoring",
   "incident_date": "2026-12-13",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the City of Omaha, Douglas County, DOTComm, the Omaha Police Department, the FBI, the Nebraska State Patrol, Microsoft, WOWT, KMTV, KETV, KFAB, Nebraska Public Media, the Omaha Public Library, Wikimedia Commons, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the City of Omaha, Douglas County, DOTComm, the Omaha Police Department, the FBI, the Nebraska State Patrol, the Nebraska Judicial Branch, Microsoft, WOWT, KMTV, KETV, KFAB, Nebraska Public Media, the Omaha Public Library, Wikimedia Commons, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
@@ -43,6 +43,10 @@
       "claim_id": "c007"
     },
     {
+      "text": "Nebraska's state courts say the courts in Douglas County stayed open, using state equipment in place of the county's systems.",
+      "claim_id": "c014"
+    },
+    {
       "text": "Services were coming back in stages by Dec 18, 2026, with no date given for a full return.",
       "claim_id": "c009"
     }
@@ -53,7 +57,7 @@
       "question_id": "q004"
     },
     {
-      "text": "Whether residents' personal data was taken. The health department and the election office each say, on their own word, that their records were not reached.",
+      "text": "Whether residents' personal data was taken. The health department and the election office each say their records were not reached; the state courts say it is not known for court records.",
       "question_id": "q005"
     },
     {
