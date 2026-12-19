@@ -1,0 +1,173 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-alwaysdata-hosting-intrusion",
+  "title": "alwaysdata hosting intrusion, Dec 2026",
+  "also_called": [
+    "the alwaysdata breach",
+    "the alwaysdata security incident"
+  ],
+  "subject": {
+    "name": "alwaysdata",
+    "kind": "online-service",
+    "about": "alwaysdata is a French managed hosting (PaaS) provider that has run its own infrastructure since 2006, with servers in the Paris region. Its customers use it to host websites, applications, databases and email.",
+    "about_url": "https://www.alwaysdata.com/en/jobs/"
+  },
+  "lead_image": "alwaysdata-bulletin",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "back",
+    "claim_id": "c006"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-15",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by alwaysdata, the CNIL, CERT-FR, Netflix, SNCF, Ubisoft, Canal+, Fnac, Lagardère, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "One hosting provider, but the attacker could reach every customer's data and took their passwords and keys. alwaysdata has not said how many customers it has, and whether any customer's own users were affected is not known.",
+  "who_is_affected": "Every alwaysdata customer. Renew all passwords, SSH keys and keys for outside services stored on alwaysdata, turn on two-factor sign-in, and check files and databases for changes made on Dec 15 and 16, 2026.",
+  "known": [
+    {
+      "text": "alwaysdata says an attacker was inside its infrastructure from 6:55 a.m. on Dec 15, 2026 until about 1:30 p.m. on Dec 16, Paris time.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "alwaysdata says the attacker could access all data on its servers, customers' files, databases, email and account details included.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "alwaysdata says the attacker searched for passwords, keys and tokens and extracted them.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "alwaysdata says all suspended services were restored on Dec 17.",
+      "claim_id": "c006"
+    },
+    {
+      "text": "alwaysdata tells every customer to renew all secrets stored on its servers.",
+      "claim_id": "c007"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How the attacker got in. alwaysdata says it fixed the flaw but has not described it.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Who was behind it. No one has been named and no claim of responsibility is known.",
+      "question_id": "q007"
+    },
+    {
+      "text": "How many customers are affected.",
+      "question_id": "q006"
+    },
+    {
+      "text": "Whether any customer's systems were then broken into with the stolen keys. No customer has said.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Whether customer files and databases were copied: that they were not rests on alwaysdata's own word.",
+      "question_id": "q004"
+    }
+  ],
+  "figures": [
+    {
+      "value": "About 30 hours",
+      "label": "Attacker inside",
+      "detail": "Dec 15, 6:55 a.m. to Dec 16, about 1:30 p.m., Paris time",
+      "claim_id": "c001"
+    },
+    {
+      "value": "All",
+      "label": "Customer data the attacker could reach",
+      "claim_id": "c002"
+    },
+    {
+      "value": "Dec 17",
+      "label": "Services restored",
+      "claim_id": "c006"
+    }
+  ],
+  "images": [
+    {
+      "id": "alwaysdata-bulletin",
+      "title": "alwaysdata's security bulletin on the December 15 intrusion",
+      "file": "images/alwaysdata-bulletin.jpg",
+      "alt": "The top of an alwaysdata help page headed 'Security bulletin — December 15, 2026 intrusion', dated December 18, 2026, with a box of updates and the start of a summary saying an attacker got into the alwaysdata infrastructure.",
+      "caption": "Screenshot of alwaysdata's notice, Dec 19, 2026.",
+      "credit": "alwaysdata, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "ec64bd1f3b1ea1ea626b31a282e4f51412080f06ec8bf685c002ef33ce129b1f",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was alwaysdata hacked?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What could the attacker reach, and what was taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What customers are told to do",
+      "group": "advice",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who uses alwaysdata, and were they affected?",
+      "group": "users",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has alwaysdata done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it back?",
+      "group": "impact",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who was behind it?",
+      "group": "who",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How many customers are affected?",
+      "group": "scope",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "About alwaysdata",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the alwaysdata intrusion"
+    }
+  ]
+}
