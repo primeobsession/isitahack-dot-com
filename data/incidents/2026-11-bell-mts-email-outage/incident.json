@@ -34,7 +34,7 @@
     "Bell MTS email lockout",
     "Manitoba Bell MTS email outage"
   ],
-  "status": "resolved",
+  "status": "monitoring",
   "incident_date": "2026-11-18",
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by Bell MTS, Bell Canada, any news outlet, government agency, company, or anyone else named.",
   "main_question_id": "q001",
@@ -59,6 +59,10 @@
     {
       "text": "Bell says it shared details with the Canadian Centre for Cyber Security and is working with the RCMP's cybercrime unit.",
       "claim_id": "c011"
+    },
+    {
+      "text": "Canada's privacy commissioner said on Dec 17, 2026 that he has opened an investigation into Bell Canada's November breach; the release does not mention Bell MTS email.",
+      "claim_id": "c014"
     }
   ],
   "not_known": [
