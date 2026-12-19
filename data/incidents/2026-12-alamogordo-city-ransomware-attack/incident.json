@@ -1,0 +1,143 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-alamogordo-city-ransomware-attack",
+  "title": "City of Alamogordo ransomware attack, New Mexico, Dec 2026",
+  "also_called": [
+    "the Alamogordo City Hall cyberattack",
+    "the Alamogordo ransomware attack"
+  ],
+  "subject": {
+    "name": "City of Alamogordo",
+    "kind": "government",
+    "about": "Alamogordo is a city in southern New Mexico. It is run by an elected mayor and six commissioners, who appoint a city manager to run its day-to-day services.",
+    "about_url": "https://ci.alamogordo.nm.us/336/City-Commission"
+  },
+  "lead_image": "alamogordo-downtown",
+  "incident_type": "attack",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "partly-back",
+    "claim_id": "c004"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-11",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the City of Alamogordo, Better IT Services, Norton LifeLock, Gen Digital, Mitel, KVIA, KOB 4, Alamogordo Town News, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Local",
+  "size_basis": "One city government's computer systems. The city has bought identity monitoring for up to 30,000 people, but has not said how many people's information may have been accessed.",
+  "who_is_affected": "Residents and city employees whose information the City of Alamogordo holds. The city says LifeLock will write by mail to people it identifies as affected, offering free identity and credit monitoring; enrolment is voluntary. People dealing with City Hall may meet delays while its systems come back.",
+  "known": [
+    {
+      "text": "The City of Alamogordo says it was hit by a sophisticated ransomware attack on Friday, Dec 11, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The city says the attack forced it to take all major systems offline; emergency services, police and dispatch came back first, and on Dec 16 it said other systems were returning one at a time.",
+      "claim_id": "c004"
+    },
+    {
+      "text": "The city says its forensic investigation found that sensitive personal information may have been accessed.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "The city is offering free identity and credit monitoring through LifeLock, which will contact affected people by mail.",
+      "claim_id": "c006"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whose information was accessed, what kind, and how many people.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Who was behind the attack.",
+      "question_id": "q005"
+    },
+    {
+      "text": "How the attackers got in; the city's forensic review has not been published.",
+      "question_id": "q004"
+    },
+    {
+      "text": "When all city systems will be back.",
+      "question_id": "q003"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 11",
+      "label": "Ransomware attack",
+      "detail": "2026, a Friday, by the city's account",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Up to 30,000",
+      "label": "People covered by the monitoring deal",
+      "detail": "What the city paid for, not a count of people affected",
+      "claim_id": "c007"
+    }
+  ],
+  "images": [
+    {
+      "id": "alamogordo-downtown",
+      "title": "Downtown Alamogordo, New Mexico",
+      "file": "images/alamogordo-downtown.jpg",
+      "alt": "A wide main street in downtown Alamogordo under a partly cloudy sky, with low shopfronts and awnings on both sides and cars parked along the kerbs.",
+      "caption": "Downtown Alamogordo, March 2011. The street is not part of this story.",
+      "credit": "Willjay, CC BY 3.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Alamogordo,_New_Mexico.jpg",
+      "sha256": "4cf01c95272b0156eb5dc2dfaf87dfb281a3dfc56afa90c8f889167b78e56b0b",
+      "width": 1920,
+      "height": 1440
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Alamogordo hacked? What the city says",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was personal information taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Are the city's systems back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How did the attackers get in?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has the city done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How is Alamogordo run?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Alamogordo ransomware attack"
+    }
+  ]
+}
