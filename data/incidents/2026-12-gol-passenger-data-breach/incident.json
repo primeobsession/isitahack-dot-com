@@ -1,0 +1,131 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-gol-passenger-data-breach",
+  "title": "GOL Linhas Aéreas passenger data breach, Brazil, Dec 2026",
+  "also_called": [
+    "the GOL hack",
+    "the GOL passenger data leak"
+  ],
+  "subject": {
+    "name": "GOL",
+    "kind": "aviation",
+    "about": "GOL Linhas Aéreas is a Brazilian low-cost airline. By Brazil's civil aviation agency's 2019 figures it was the country's largest domestic airline.",
+    "about_url": "https://en.wikipedia.org/wiki/Gol_Linhas_A%C3%A9reas_Inteligentes"
+  },
+  "lead_image": "gol-boeing-737",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-10",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by GOL, Times Brasil, CNBC, SBT News, Convergência Digital, Brazil's National Data Protection Authority, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Passengers holding tickets for future flights with one of Brazil's largest airlines. GOL has not said how many people that is.",
+  "who_is_affected": "GOL passengers who held tickets for future flights when the access was found on Dec 10, 2026. GOL says it never asks by WhatsApp or text for boarding fees or ticket payments and never sends passengers to outside links; to change a booking, use GOL's app or customer service.",
+  "known": [
+    {
+      "text": "GOL says it found unauthorised access to one of its digital environments on Dec 10, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says names, CPF numbers, phone numbers, booking codes, travel dates and routes of passengers with future tickets were reached.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "It has notified Brazil's National Data Protection Authority, and independent specialists are investigating.",
+      "claim_id": "c006"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many passengers were affected.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Which system was accessed, how, and by whom.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Whether fake boarding-fee messages sent to passengers use data from the breach.",
+      "question_id": "q006"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 10",
+      "label": "Unauthorised access found",
+      "detail": "2026",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Not given",
+      "label": "Passengers affected",
+      "detail": "GOL has not said how many",
+      "claim_id": "c005"
+    }
+  ],
+  "images": [
+    {
+      "id": "gol-boeing-737",
+      "title": "A GOL Boeing 737-800 at São Paulo-Guarulhos airport",
+      "file": "images/gol-boeing-737.jpg",
+      "alt": "A white GOL Boeing 737 with an orange tail parked on the apron at dusk, with other airliners and a ground worker in an orange vest in the distance.",
+      "caption": "A GOL Boeing 737-800 at São Paulo-Guarulhos airport, September 2019. The aircraft is not part of the incident.",
+      "credit": "Ecliptics, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Boeing_737-800_GOL_Linhas_Aereas_Intelligentes.jpg",
+      "sha256": "f5459b04de9922b5fdcc4ea6432da6a98e715173709d5e86610751134af0e2fc",
+      "width": 1920,
+      "height": 1081
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was GOL hacked? What GOL says",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What passenger data was reached?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What should passengers do?",
+      "group": "advice",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has GOL done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who did it, and how?",
+      "group": "attacker",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Are the fake boarding-fee messages linked?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the GOL data breach"
+    }
+  ]
+}
