@@ -1,0 +1,136 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-nojima-mobile-member-data-breach",
+  "title": "Nojima Mobile member data breach, Japan, Dec 2026",
+  "also_called": [
+    "the Nojima data leak",
+    "the Nojima 18 million records breach"
+  ],
+  "subject": {
+    "name": "Nojima",
+    "kind": "other",
+    "about": "Nojima Corporation is a Japanese chain of consumer electronics stores, listed on the Tokyo Stock Exchange. It sells digital home appliances and offers installation, repair and technical support.",
+    "about_url": "https://www.nojima.co.jp/corporation/profile/"
+  },
+  "lead_image": "nojima-notice",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-16",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Nojima, ITmedia, Business+IT, Yahoo! News Japan, Japan's Personal Information Protection Commission, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Up to about 18.48 million member records of one of Japan's big electronics retailers, by Nojima's own count. It counts records, not people.",
+  "who_is_affected": "Nojima Mobile members and 398 Nojima employees. Nojima advises members to be wary of emails, texts and calls about the breach and not to open links or attachments they do not recognise.",
+  "known": [
+    {
+      "text": "Nojima says a third party got unauthorised access to part of an internal data-analysis system; it detected and blocked it on Dec 16, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says up to about 18.48 million Nojima Mobile member records leaked, which it confirmed on Dec 17.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "It says the data is email addresses, dates of birth, gender, postcodes, town-level addresses and point card numbers.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "It says data on 398 employees also leaked.",
+      "claim_id": "c004"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How the attacker got in, and who it was.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Whether it is linked to Nojima's November breach of its online shop.",
+      "question_id": "q006"
+    }
+  ],
+  "figures": [
+    {
+      "value": "18.48 million",
+      "label": "Member records leaked, at most",
+      "detail": "Nojima's own count of records, not people",
+      "claim_id": "c002"
+    },
+    {
+      "value": "398",
+      "label": "Employees' data leaked",
+      "claim_id": "c004"
+    },
+    {
+      "value": "Dec 16",
+      "label": "Access detected and blocked",
+      "detail": "2026",
+      "claim_id": "c001"
+    }
+  ],
+  "images": [
+    {
+      "id": "nojima-notice",
+      "title": "Nojima's notice about the personal data leak",
+      "file": "images/nojima-notice.jpg",
+      "alt": "The top of Nojima's notice dated 18 December 2026, with the Nojima logo and the heading about a personal data leak after unauthorised access to an internal data-analysis system, followed by the first paragraph in Japanese.",
+      "caption": "Screenshot of Nojima's notice, Dec 19, 2026",
+      "credit": "Nojima, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "d5e0c3ea96b13245b79b1d0cdb54c91a169aea83d87c3e967db681fc9a12cb6f",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Nojima hacked? What Nojima says",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What should customers do?",
+      "group": "advice",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has Nojima done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who did it, and how?",
+      "group": "attacker",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it linked to Nojima's November breach?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Nojima data breach"
+    }
+  ]
+}
