@@ -15,6 +15,10 @@
   "lead_image": "nyc-restaurant-sullivan-street",
   "incident_type": "outage",
   "answer_group": "unclear",
+  "service": {
+    "state": "back",
+    "claim_id": "c011"
+  },
   "status": "monitoring",
   "incident_date": "2026-12-16",
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by Resy, American Express, Tock, NBC News, CBS New York, SC Media, BleepingComputer, the New York Post, Yahoo News, Google, Wikipedia, or anyone else named.",
@@ -22,8 +26,8 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "A reservation service used by more than 20,000 restaurants, many of them in US cities, was unavailable to diners and restaurants for most of a day in a busy holiday week. Whether any data was affected is not known.",
-  "who_is_affected": "Diners who book through Resy and restaurants that use it to manage tables, which could not see or make bookings through it while it was down. Resy has not said whether customer data was affected.",
+  "size_basis": "A reservation service used by more than 20,000 restaurants, many of them in US cities, was unavailable to diners and restaurants for about a day in a busy holiday week. Whether any data was affected is not known.",
+  "who_is_affected": "Diners who book through Resy and restaurants that use it to manage tables could not see or make bookings through it on Dec 16, 2026; Resy says services were restored on Dec 17. Resy has not said whether customer data was affected.",
   "known": [
     {
       "text": "Resy says it detected suspicious activity on its systems early on Dec 16, 2026 and took steps to protect customers.",
@@ -42,10 +46,6 @@
     {
       "text": "Whether customer data, such as card details, was affected.",
       "question_id": "q003"
-    },
-    {
-      "text": "Whether every Resy service is working again.",
-      "question_id": "q002"
     }
   ],
   "figures": [
