@@ -1,0 +1,5 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-12-11,,Dec 11,stated,"The incident appears to have begun, according to Renfe's investigation so far",c001,
+t002,2026-12-13,,Dec 13,stated,"Data on users registered on the Renfe Viajeros website is taken, Renfe says",c002,
+t003,2026-12-14,,Dec 14,stated,Renfe detects unauthorised access to some corporate systems by a third party,c001,
+t004,2026-12-18T18:42:45+01:00,,"By 6:42 PM CET, Friday, Dec 18",stated,Renfe's statement on the attack is reported by COPE; Renfe notifies affected users,c002,COPE's publication time.

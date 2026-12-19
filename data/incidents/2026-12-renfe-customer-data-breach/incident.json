@@ -1,0 +1,135 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-renfe-customer-data-breach",
+  "title": "Renfe customer data breach, Spain, Dec 2026",
+  "also_called": [
+    "the Renfe cyberattack",
+    "the Más Renfe data breach"
+  ],
+  "subject": {
+    "name": "Renfe",
+    "kind": "other",
+    "about": "Renfe is Spain's national state-owned railway company. It was created in 2005, when the old national railway was split: Renfe took over the train services and Adif the infrastructure.",
+    "about_url": "https://en.wikipedia.org/wiki/Renfe"
+  },
+  "lead_image": "renfe-notice",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-14",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Renfe, Adif, the Guardia Civil, the Spanish Data Protection Agency, Redsys, the Spanish Tax Agency, COPE, CLM24, RTBF, AFP, Hacker News, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Users registered on the website of Spain's national passenger railway. Renfe has not said how many people are affected.",
+  "who_is_affected": "People with a registered account on Renfe's website, including Más Renfe loyalty members. Renfe advises them to change their password, and the same password elsewhere, and to be wary of messages asking for passwords, codes or bank details.",
+  "known": [
+    {
+      "text": "Renfe says a third party got unauthorised access to some of its corporate systems; it detected this on Dec 14, 2026, and it began on Dec 11.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Renfe says data on users registered on its website was taken on Dec 13.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "It says the data includes email addresses, phone numbers, hashed passwords and Más Renfe card numbers.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "It has filed a complaint with the Guardia Civil and notified Spain's data protection agency.",
+      "claim_id": "c006"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many people's data was taken.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Who was behind the attack and how they got in.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Whether it is connected to the recent incidents at Redsys and Spain's Tax Agency.",
+      "question_id": "q005"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 11",
+      "label": "Incident began",
+      "detail": "2026, by Renfe's investigation so far",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Dec 14",
+      "label": "Unauthorised access detected",
+      "detail": "Data taken on Dec 13, Renfe says",
+      "claim_id": "c001"
+    }
+  ],
+  "images": [
+    {
+      "id": "renfe-notice",
+      "title": "Renfe's notice to people affected by the cybersecurity incident",
+      "file": "images/renfe-notice.jpg",
+      "alt": "The top of a page on Renfe's website headed 'Notificación a las personas afectadas por el incidente de ciberseguridad', with the paragraph saying unauthorised access was detected on 14 December 2026.",
+      "caption": "Screenshot of Renfe's notice, Dec 19, 2026",
+      "credit": "Renfe, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "e92d023070c23d36ec07820ca8f79b3808ccc109a44b73d5e5fba68dd23cff2f",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Renfe hacked? What Renfe says",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What should customers do?",
+      "group": "advice",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has Renfe done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who did it?",
+      "group": "attacker",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it linked to other attacks in Spain?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Renfe data breach"
+    }
+  ]
+}
