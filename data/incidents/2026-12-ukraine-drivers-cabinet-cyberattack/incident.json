@@ -1,0 +1,134 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-ukraine-drivers-cabinet-cyberattack",
+  "title": "Ukraine Driver's Cabinet cyberattack and outage, Dec 2026",
+  "also_called": [
+    "the Kabinet Vodiia cyberattack",
+    "the e-driver outage"
+  ],
+  "subject": {
+    "name": "Driver's Cabinet",
+    "kind": "government",
+    "about": "The Driver's Cabinet (Кабінет водія) is Ukraine's online service for drivers, built by the state IT company Infotech as an official partner of the Interior Ministry's Main Service Center. Drivers use it to see licence and vehicle documents, check a vehicle's history and pay fines.",
+    "about_url": "https://e-driver.mvs.gov.ua/"
+  },
+  "lead_image": "infotech-notice",
+  "incident_type": "outage",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "back",
+    "claim_id": "c003"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-17",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Infotech, Ukraine's Interior Ministry or its Main Service Center, Dev.ua, GSMinfo, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "A national online service for Ukraine's drivers was shut for about a day after an attack its operator confirms. How many people use it, and whether any data was affected, has not been said.",
+  "who_is_affected": "Drivers in Ukraine who use the Driver's Cabinet website or apps. On Dec 17-18, 2026 they could not use its online services; some were available in person at service centres. It works again. Be wary of messages claiming to be from it that ask you to restore access or pay a fine.",
+  "known": [
+    {
+      "text": "Infotech, which runs the Driver's Cabinet, says a cyberattack on the service was recorded on Dec 17, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It restricted access to the service as a precaution while it checked the system.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "It says the service was restored on Dec 18, 2026 and works normally.",
+      "claim_id": "c003"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether any users' personal data was taken or affected.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Who carried out the attack, how, and when it began.",
+      "question_id": "q004"
+    },
+    {
+      "text": "How many people use the Driver's Cabinet; neither Infotech nor the outlets read for this story say."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 17",
+      "label": "Attack recorded, access restricted",
+      "detail": "2026, by Infotech's account",
+      "claim_id": "c002"
+    },
+    {
+      "value": "Dec 18",
+      "label": "Service restored",
+      "detail": "Infotech says it works normally",
+      "claim_id": "c003"
+    }
+  ],
+  "images": [
+    {
+      "id": "infotech-notice",
+      "title": "Infotech's notice that the Driver's Cabinet is temporarily unavailable",
+      "file": "images/infotech-notice.jpg",
+      "alt": "The top of Infotech's news page dated 17.12.2026: the Infotech logo and menu, a green banner reading 'Driver's Cabinet temporarily unavailable' in Ukrainian beside a traffic cone, the headline and the first paragraph of the notice.",
+      "caption": "Screenshot of Infotech's notice, Dec 17, 2026",
+      "credit": "Infotech, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "38e24ef25a76733677f523656ca0a5fa514627e9d74509e8f49aeece49adcb9a",
+      "width": 1600,
+      "height": 1200
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was the Driver's Cabinet hacked? What Infotech says",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is the Driver's Cabinet back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What could drivers not do?",
+      "group": "impact",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was any data taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who did it, and how?",
+      "group": "attacker",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What should drivers watch out for?",
+      "group": "advice",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Driver's Cabinet attack"
+    }
+  ]
+}
