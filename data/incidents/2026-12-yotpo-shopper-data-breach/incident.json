@@ -17,12 +17,12 @@
   "answer_group": "hack-stated",
   "status": "monitoring",
   "incident_date": "2026-12-10",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Yotpo, Barnes & Noble, Liverpool FC, the All England Lawn Tennis Club, Brown Thomas Arnotts, KMD Brands, Kathmandu, Rip Curl, David Jones, Bonds, LSKD, the other brands named, ABC News, SBS News, The Irish Times, the Irish Examiner, The Register, BleepingComputer, Wikimedia Commons, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Yotpo, Barnes & Noble, Liverpool FC, the All England Lawn Tennis Club, Brown Thomas Arnotts, KMD Brands, Kathmandu, Rip Curl, David Jones, Bonds, LSKD, Kmart, Super-Pharm, Ledger, the other brands named, ABC News, SBS News, 1News, SmartCompany, Ynetnews, Unchained, The Irish Times, the Irish Examiner, The Register, BleepingComputer, Wikimedia Commons, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "Yotpo's software runs in the online shops of thousands of brands, and shops in at least five countries, including Barnes & Noble and Liverpool FC, have told customers their data was included. How many shoppers are affected is not known.",
+  "size_basis": "Yotpo's software runs in the online shops of thousands of brands, and shops in at least seven countries, including Barnes & Noble, Liverpool FC and Kmart in New Zealand, have told customers their data was included. How many shoppers are affected is not known.",
   "who_is_affected": "People who bought online from shops that use Yotpo and have said they were affected. Their names, email addresses, phone numbers and order details may be in the stolen data, so messages that mention a real order may be scams. The shops say card details and passwords were not included.",
   "known": [
     {
@@ -64,10 +64,10 @@
       "claim_id": "c003"
     },
     {
-      "value": "5",
+      "value": "7",
       "label": "Countries with affected shops",
-      "detail": "Australia, Finland, Ireland, the UK and the US, as reported",
-      "claim_id": "c017"
+      "detail": "Australia, Finland, Ireland, Israel, New Zealand, the UK and the US, as reported",
+      "claim_id": "c023"
     },
     {
       "value": "35,000+",
