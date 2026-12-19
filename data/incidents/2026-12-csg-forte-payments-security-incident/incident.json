@@ -14,7 +14,7 @@
   },
   "lead_image": "forte-status",
   "incident_type": "outage",
-  "answer_group": "hack-stated",
+  "answer_group": "unclear",
   "service": { "state": "down", "claim_id": "c003" },
   "status": "monitoring",
   "incident_date": "2026-12-16",
@@ -31,7 +31,7 @@
     { "text": "Mecklenburg County, North Carolina, says some of its services are affected.", "claim_id": "c006" }
   ],
   "not_known": [
-    { "text": "What happened, how it started and who was behind it.", "question_id": "q001" },
+    { "text": "What happened, whether anyone got into CSG Forte's systems, and who was behind it.", "question_id": "q001" },
     { "text": "Whether any card, bank or customer data was taken.", "question_id": "q003" },
     { "text": "Which other organisations, including cable and satellite companies, are affected.", "question_id": "q005" },
     { "text": "When payments will be back." }
