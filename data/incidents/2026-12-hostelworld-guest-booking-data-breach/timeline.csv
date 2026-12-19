@@ -1,0 +1,6 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-12-10,,Dec 10,stated,"An unauthorised third party exploits a Hostelworld security weakness connected to guest bookings, by Hostelworld's account",c001,
+t002,2026-12-10,,Evening of Dec 10,approximate,"The first known scam message quoting a real Hostelworld booking reaches a guest, according to a security researcher",c005,
+t003,2026-12-15,,Dec 15,stated,Hostelworld customer service says its investigation has not identified its own systems as the source,c008,
+t004,2026-12-15,,By Dec 15-16,approximate,Hostelworld emails hostels and then guests that a Hostelworld security weakness was exploited,c001,The researcher's blog of Dec 16 (Australian time) has both notices.
+t005,2026-12-17T13:05:00+00:00,,,stated,TechRadar reports Hostelworld has notified Ireland's data protection authority,c004,
