@@ -1,0 +1,143 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-amp-bank-simpology-data-breach",
+  "title": "AMP Bank home loan data breach at loan platform Simpology, Dec 2026",
+  "also_called": [
+    "the AMP Bank data breach",
+    "the Simpology Loanapp breach"
+  ],
+  "subject": {
+    "name": "AMP Bank",
+    "kind": "finance",
+    "about": "AMP Limited is an Australian financial company that provides banking, super and retirement products in Australia and New Zealand; AMP Bank is its bank. AMP says it supports over one million customers.",
+    "about_url": "https://www.amp.com.au/about-amp"
+  },
+  "lead_image": "amp-quay-quarter-tower-sydney",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c008"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-17",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by AMP, AMP Bank, Simpology, Granite Home Loans, Hume Bank, Move Bank, P&N Bank, ubank, Broker Daily, iTnews, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "AMP says information on about 4,950 people connected to AMP Bank home loans was accessed. Simpology's platform serves brokers and more than 70 lenders and other companies, and taking part of it offline affects brokers across them; whether any other lender's customers were affected is not known.",
+  "who_is_affected": "About 4,950 people whose AMP Bank home loan applications went through Simpology; AMP says it will contact them directly with advice and support. Brokers and applicants using Loanapp face delays while parts of it are offline.",
+  "known": [
+    {
+      "text": "AMP said on Dec 18, 2026 that a cyber security breach at Simpology, a technology provider for its mortgage lending, led to unauthorised access to information on about 4,950 people.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Simpology says it found unauthorised activity on its Loanapp lending platform on Dec 17, 2026.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "AMP says the information includes driver's licence, passport and Medicare card details, names, contact details and mortgage application information.",
+      "claim_id": "c004"
+    },
+    {
+      "text": "Simpology took some Loanapp application services offline as a precaution and has given no date for their return.",
+      "claim_id": "c008"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How the attacker got into Loanapp, and who was behind it.",
+      "question_id": "q006"
+    },
+    {
+      "text": "Whether the one lender customer whose data Simpology says was retrieved is AMP Bank; neither company has said so in those words.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Whether any other lender's customers were affected, beyond Simpology's own word that it found no evidence of it.",
+      "question_id": "q005"
+    },
+    {
+      "text": "When the offline Loanapp services will be back.",
+      "question_id": "q004"
+    }
+  ],
+  "figures": [
+    {
+      "value": "About 4,950",
+      "label": "People whose information was accessed",
+      "detail": "AMP's figure, from Simpology's early findings",
+      "claim_id": "c003"
+    },
+    {
+      "value": "Dec 17",
+      "label": "Unauthorised activity found",
+      "detail": "2026, by Simpology",
+      "claim_id": "c002"
+    }
+  ],
+  "images": [
+    {
+      "id": "amp-quay-quarter-tower-sydney",
+      "title": "Quay Quarter Tower in Sydney, with an AMP sign near its top",
+      "file": "images/amp-quay-quarter-tower-sydney.jpg",
+      "alt": "Sydney's city skyline on a clear day, with the stacked glass Quay Quarter Tower in the centre carrying an AMP sign near its top, and older brick buildings and a cruise ship in the foreground.",
+      "caption": "Quay Quarter Tower (centre, with the AMP sign) and the Sydney business district, April 2024. The building is not part of this story.",
+      "credit": "Ymblanter, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sydney_Quay_Quarter_Tower_and_Central_Business_District_seen_from_Cumberland_Street.jpg",
+      "sha256": "6ce7ddec77f9fa8ba23c706d2b8ccc90d762583fbb552081715bee3894cb3695",
+      "width": 1920,
+      "height": 1280
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was AMP Bank hacked? What AMP and Simpology say",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is Loanapp working again?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What have AMP and Simpology done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who uses Simpology, and were they affected?",
+      "group": "users",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What are AMP and Simpology?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the AMP Bank data breach"
+    }
+  ]
+}
