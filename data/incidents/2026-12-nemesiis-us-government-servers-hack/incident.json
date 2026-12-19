@@ -32,13 +32,13 @@
   "answer_group": "hack-reported",
   "status": "monitoring",
   "incident_date": "2026-12-09",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by NASA, the US Department of Energy, the US Patent and Trademark Office, the National Park Service, the Department of the Interior, CISA, Microsoft, Reuters, TechCrunch, Metacurity, Nextgov/FCW, SOCRadar, Hudson Rock, Infrawatch, the US Department of Justice, Gambit Security, the City of Omaha, Douglas County, WOWT, KETV, Cybersecurity Dive, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by NASA, the US Department of Energy, the US Patent and Trademark Office, the National Park Service, the Department of the Interior, CISA, Microsoft, Reuters, TechCrunch, Metacurity, Nextgov/FCW, SOCRadar, Hudson Rock, Infrawatch, the US Department of Justice, Gambit Security, the City of Omaha, Douglas County, WOWT, KETV, Cybersecurity Dive, Trend Micro, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Nation-level potential",
   "size_basis": "Potential only. Attackers' own records list backdoors on about 80 to 92 US government web servers, mostly city, county and state bodies in over 20 states. Omaha and Douglas County say attackers got in this way; their services have been disrupted since Dec 13, 2026.",
-  "who_is_affected": "Organisations that run websites on Microsoft's IIS web server with classic ASP.NET and had not installed Microsoft's Dec 8, 2026 fix, government bodies above all. No agency has said that the public's data was taken, and nobody has been told to do anything.",
+  "who_is_affected": "Organisations running Microsoft IIS websites with classic ASP.NET that had not installed the Dec 8, 2026 fix, government bodies above all. No agency has said the public’s data was taken. Trend Micro says some partner-portal users’ details leaked; it reset their passwords.",
   "known": [
     {
       "text": "Three security firms each found an attacker's exposed server whose own records list backdoors on about 80 to 92 US government web servers, planted on Dec 9 and 10, 2026.",
@@ -59,6 +59,10 @@
     {
       "text": "The City of Omaha and Douglas County, Nebraska, say attackers entered their shared IT network through NemesIIS.",
       "claim_id": "c019"
+    },
+    {
+      "text": "Trend Micro says partner-portal users’ names, company names, email addresses, usernames and passwords leaked from one of its IIS servers in these attacks.",
+      "claim_id": "c022"
     }
   ],
   "not_known": [
@@ -66,7 +70,7 @@
       "text": "Whether NASA, the Energy Department or the Park Service will confirm that their servers were reached, and whether the Justice Department will say how its system was reached and what was taken."
     },
     {
-      "text": "Whether any data was taken.",
+      "text": "Whether any data was taken from government servers.",
       "question_id": "q003"
     },
     {
@@ -125,6 +129,12 @@
       "type": "claims",
       "title": "Was any data taken?",
       "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Which companies say they were hit?",
+      "group": "others",
       "open": true
     },
     {
