@@ -31,8 +31,8 @@
   "incident_type": "breach",
   "answer_group": "hack-stated",
   "service": {
-    "state": "down",
-    "claim_id": "c004"
+    "state": "partly-back",
+    "claim_id": "c015"
   },
   "status": "monitoring",
   "incident_date": "2026-12-11",
@@ -41,8 +41,8 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "Pick n Pay's national online shop and its asap! delivery app have been offline since Dec 12, 2026. Pick n Pay's initial investigation found 34 customers' personal information was accessed. Pick n Pay says its stores and Mr D deliveries are not affected.",
-  "who_is_affected": "Anyone who shops online with Pick n Pay: asap! and pnp.co.za are offline, with no return date. Smart Shopper members cannot reach the app's virtual card, Pick n Pay says; a physical card or the member number still works at tills. The 34 customers whose data was accessed are to be contacted.",
+  "size_basis": "Pick n Pay's national online shop and its asap! delivery app were offline from Dec 12 to Dec 18, 2026. Pick n Pay says 34 customers' personal information was accessed. Pick n Pay says its stores and Mr D deliveries were not affected.",
+  "who_is_affected": "Online shoppers: asap! and pnp.co.za are back since Dec 18, 2026; log in again the first time. The Hypermarkets and Clothing sites were to follow. Smart Shopper points from the offline days can be claimed with till slips. The 34 customers whose data was accessed were contacted.",
   "known": [
     {
       "text": "Pick n Pay says it found various attempts to access the systems behind asap! on Dec 11, 2026, and blocked them.",
@@ -53,8 +53,8 @@
       "claim_id": "c002"
     },
     {
-      "text": "The asap! app and pnp.co.za have been offline since Dec 12, 2026; Pick n Pay gives no date for their return.",
-      "claim_id": "c004"
+      "text": "The asap! app and pnp.co.za were offline from Dec 12 to Dec 18, 2026, when Pick n Pay said they were back online.",
+      "claim_id": "c015"
     },
     {
       "text": "Pick n Pay is contacting the affected customers and notifying South Africa's Information Regulator.",
@@ -71,8 +71,7 @@
       "question_id": "q002"
     },
     {
-      "text": "When asap! and pnp.co.za will be back.",
-      "question_id": "q003"
+      "text": "When the Pick n Pay Hypermarkets and Clothing websites will be back."
     },
     {
       "text": "Whether it is linked to the breach of older delivery-app data Pick n Pay disclosed in May 2026.",
@@ -87,10 +86,10 @@
       "claim_id": "c002"
     },
     {
-      "value": "Dec 12, 2026",
-      "label": "Online shop offline",
-      "detail": "asap! app and pnp.co.za; no return date",
-      "claim_id": "c004"
+      "value": "Dec 18, 2026",
+      "label": "asap! back online",
+      "detail": "After six days offline from Dec 12",
+      "claim_id": "c015"
     }
   ],
   "sections": [
