@@ -1,0 +1,148 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-hostelworld-guest-booking-data-breach",
+  "title": "Hostelworld guest booking data breach, Dec 2026",
+  "also_called": [
+    "the Hostelworld data breach",
+    "the Hostelworld WhatsApp scam"
+  ],
+  "subject": {
+    "name": "Hostelworld",
+    "kind": "online-service",
+    "about": "Hostelworld is an online booking platform for hostels, founded in 1999 by a hostel owner and an IT executive. Hostelworld Group describes it as a leading global online travel agent focused on hostels, used by travellers to find and book beds.",
+    "about_url": "https://www.hostelworldgroup.com/about-us"
+  },
+  "lead_image": "yha-sheringham",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-10",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Hostelworld, Hostelworld Group, Ireland's Data Protection Commission, any news outlet, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Hostelworld is a leading global hostel booking platform by its own account, used by travellers in many countries. It has not said how many guests' bookings were affected.",
+  "who_is_affected": "Guests with Hostelworld bookings that Hostelworld has emailed about the incident. Their names, contact details and booking details may be used in convincing scam messages. Do not pay or enter card details through a WhatsApp message or link about a booking; check it in the app or website.",
+  "known": [
+    {
+      "text": "Hostelworld says an unauthorised third party exploited a Hostelworld IT security weakness connected to guest bookings on Dec 10, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Hostelworld says guests' names, email addresses, phone numbers, booking dates and booked properties were accessed.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Hostelworld says it notified Ireland's data protection authority and added security measures and monitoring.",
+      "claim_id": "c004"
+    },
+    {
+      "text": "Hostelworld says neither it nor its hostels ask for urgent payment details by WhatsApp or email.",
+      "claim_id": "c006"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many guests are affected. Hostelworld has not said.",
+      "question_id": "q004"
+    },
+    {
+      "text": "When Hostelworld found the intrusion, and how the weakness was exploited.",
+      "question_id": "q001"
+    },
+    {
+      "text": "Who was behind it. No one has been named and no claim of responsibility has been reported.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Whether passwords and payment details were safe: that they were not involved rests on Hostelworld's own word so far.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Whether the scam messages guests received used the data taken. Hostelworld has not said so outright.",
+      "question_id": "q002"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 10, 2026",
+      "label": "Weakness exploited",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Not given",
+      "label": "Guests affected",
+      "detail": "Hostelworld has not said",
+      "claim_id": "c007"
+    }
+  ],
+  "images": [
+    {
+      "id": "yha-sheringham",
+      "title": "YHA Sheringham youth hostel, Norfolk, England",
+      "file": "images/yha-sheringham.jpg",
+      "alt": "A two-storey brick hostel building behind a gravel car park with four parked cars, under large oak trees on a sunny day.",
+      "caption": "A youth hostel in Sheringham, Norfolk, England, June 2025. It is shown as an example of a hostel; it is not known to be involved in this incident.",
+      "credit": "Huhorihe2, CC BY-SA 4.0, via Wikimedia Commons; number plates blurred",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:YHA_Sheringham.jpg",
+      "sha256": "ef2f067c63de236850e2618b13f69b29dfb5e827607f13b332caf5a33ff290f8",
+      "width": 1920,
+      "height": 1285
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Hostelworld hacked?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was accessed?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Are the scam messages linked, and how many people are affected?",
+      "group": "impact",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has Hostelworld done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What guests are told to watch for",
+      "group": "advice",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Did Hostelworld first blame the hostels?",
+      "group": "theory",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "About Hostelworld",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Hostelworld breach"
+    }
+  ]
+}
