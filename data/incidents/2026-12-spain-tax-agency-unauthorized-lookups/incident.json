@@ -1,0 +1,131 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-spain-tax-agency-unauthorized-lookups",
+  "title": "Spain's Tax Agency unauthorised name look-ups, Dec 2026",
+  "also_called": [
+    "the Hacienda data breach",
+    "the Agencia Tributaria cyberattack"
+  ],
+  "subject": {
+    "name": "Spain's Tax Agency",
+    "kind": "government",
+    "about": "The Agencia Estatal de Administración Tributaria (AEAT) is Spain's state tax and customs administration, a public body set up in 1992 and based in Madrid. It manages, inspects and collects national taxes such as income tax, corporation tax and VAT.",
+    "about_url": "https://sede.agenciatributaria.gob.es/Sede/gobierno-abierto/transparencia/informacion-institucional-organizativa-planificacion/estructura-funciones.html"
+  },
+  "lead_image": "aeat-notice",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-04",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Agencia Tributaria, Spain's Ministry of Finance, EFE, Infobae, Europa Press, The Objective, Xataka, Moncloa.com, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Spain's national tax administration, and the feature could return the name for any tax ID, including people who never used the form. The agency has not said how many people were looked up.",
+  "who_is_affected": "Anyone in Spain with a tax ID number (NIF), people or companies, whose name may have been looked up between Dec 4 and 9, 2026; the agency has not said who. Be wary of messages that quote your name and tax ID.",
+  "known": [
+    {
+      "text": "Spain's Tax Agency says mass unauthorised look-ups of names from tax ID numbers were made through its online office between Dec 4 and 9, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says they used valid electronic certificates of authorised filers, which may have been stolen.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "It says the feature returned a person's name and surnames, or a company's name, for any tax ID typed in, including people who never filed that form.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "It says it blocked the accesses and closed the form.",
+      "claim_id": "c006"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many people's names were looked up.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Who was behind it and how the certificates were obtained.",
+      "question_id": "q005"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 4-9",
+      "label": "Unauthorised look-ups",
+      "detail": "2026, by the Tax Agency's account",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Dec 17",
+      "label": "Tax Agency notice",
+      "detail": "Published on its online office",
+      "claim_id": "c001"
+    }
+  ],
+  "images": [
+    {
+      "id": "aeat-notice",
+      "title": "Spain's Tax Agency's notice about unauthorised name look-ups",
+      "file": "images/aeat-notice.jpg",
+      "alt": "The top of a page on the Agencia Tributaria's online office dated 17 December 2026, headed 'Consulta no autorizada de nombres y apellidos a partir del NIF en la Sede electrónica', with the paragraph saying mass unauthorised look-ups were made between 4 and 9 December 2026.",
+      "caption": "Screenshot of the Agencia Tributaria's notice, Dec 19, 2026",
+      "credit": "Agencia Tributaria, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "a1dcd5dd1b1f1491f1825aa2829bfcec973b3faba1ad6ecd0202b8ddbc6f6677",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Spain's Tax Agency hacked? What it says",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What could be seen?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How many people were looked up?",
+      "group": "scale",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What should taxpayers do?",
+      "group": "advice",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has the Tax Agency done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who did it?",
+      "group": "attacker",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Tax Agency look-ups"
+    }
+  ]
+}
