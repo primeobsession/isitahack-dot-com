@@ -1,0 +1,6 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-10-12,,Oct 12 to Oct 21,stated,The period in which Quest says an unauthorized third party could access patient information through Quanum LSM,c001,
+t002,2026-10-21,,Oct 21,stated,Quest identifies the unauthorized access and cuts it off,c006,
+t003,2026-10-22,,Oct 22,stated,Quest tells the SEC it believes an unauthorized party accessed certain patient records,c010,
+t004,2026-10-23,,By Oct 23,stated,Quest says it has remediated and restored the Quanum LSM system,c006,
+t005,2026-12-18,,Dec 18,stated,Quest says it is notifying about 2.45 million people and posts its notice; it reports the breach to California's Attorney General,c002,

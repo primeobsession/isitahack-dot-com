@@ -1,0 +1,138 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-quest-diagnostics-quanum-data-breach",
+  "title": "Quest Diagnostics Quanum patient data breach, 2026",
+  "also_called": [
+    "the Quest Diagnostics data breach",
+    "the Quanum LSM breach"
+  ],
+  "subject": {
+    "name": "Quest Diagnostics",
+    "kind": "health",
+    "about": "Quest Diagnostics is a US company that runs medical laboratory tests. It says it serves one in three adult Americans and half the physicians and hospitals in the US each year.",
+    "about_url": "https://www.questdiagnostics.com/our-company/about-us"
+  },
+  "lead_image": "quest-notice",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-10-12",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Quest Diagnostics, Kroll, the US Securities and Exchange Commission, the California Attorney General, Gizmodo, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Quest, one of the largest lab testing companies in the US, says it is notifying about 2.45 million people whose health and personal data, including Social Security numbers for some, could be accessed.",
+  "who_is_affected": "About 2.45 million people whose lab test information passed through Quest's Quanum Lab Services Manager. Quest is mailing letters that offer free identity monitoring through Kroll. Check account statements and credit reports for anything you do not recognise.",
+  "known": [
+    {
+      "text": "Quest says an unauthorized third party got into its Quanum Lab Services Manager system and could access patient information between Oct 12 and Oct 21, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Quest says it is notifying about 2.45 million people.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Quest says the data may include names, contact details, dates of birth, Social Security numbers, test orders and results, and health insurance IDs.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "Quest says it found the access on Oct 21 and restored the system by Oct 23, 2026, resetting user passwords.",
+      "claim_id": "c006"
+    },
+    {
+      "text": "Quest has told federal law enforcement and regulators and is offering identity monitoring through Kroll.",
+      "claim_id": "c007"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who got into the system, and how.",
+      "question_id": "q006"
+    },
+    {
+      "text": "Whether the data has been misused or published; Quest says it has no evidence of that.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Which clinics and practices used Quanum LSM, and in which states the affected people live; Quest has not published a breakdown."
+    }
+  ],
+  "figures": [
+    {
+      "value": "2.45 million",
+      "label": "People being notified",
+      "detail": "About that many, Quest says",
+      "claim_id": "c002"
+    },
+    {
+      "value": "Oct 12-21",
+      "label": "Patient data could be accessed",
+      "detail": "2026, by Quest's account",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Dec 18",
+      "label": "Count and notice made public",
+      "detail": "2026, in an SEC filing",
+      "claim_id": "c002"
+    }
+  ],
+  "images": [
+    {
+      "id": "quest-notice",
+      "title": "Quest Diagnostics' notice of the Quanum LSM data breach",
+      "file": "images/quest-notice.jpg",
+      "alt": "The top of Quest Diagnostics' web page headed 'Notice of Quanum LSM Data Breach', dated as of 4:00 pm ET, December 18, 2026, with the Quest logo, menu and the first two paragraphs of the notice.",
+      "caption": "Screenshot of Quest Diagnostics' notice, Dec 18, 2026",
+      "credit": "Quest Diagnostics, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "166a304b6bb3d87b35a55a953fcf44933789d0faa9db7b4f277a8defc1269a3d",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Quest hacked? What Quest says",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What patient data was exposed?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has Quest done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Did it affect Quest's services?",
+      "group": "impact",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who did it, and how?",
+      "group": "attacker",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Quest Diagnostics breach"
+    }
+  ]
+}
