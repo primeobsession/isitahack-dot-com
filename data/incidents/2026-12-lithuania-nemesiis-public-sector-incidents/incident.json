@@ -1,0 +1,159 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-lithuania-nemesiis-public-sector-incidents",
+  "title": "NemesIIS incidents at Lithuanian municipalities, clinics and defence, Dec 2026",
+  "also_called": [
+    "the Lithuania cyberattacks",
+    "the NemesIIS attacks in Lithuania"
+  ],
+  "subject": {
+    "name": "Lithuania",
+    "kind": "government",
+    "about": "Lithuania is a parliamentary republic and a member of the European Union since 2004, with about 2.9 million people. Its capital is Vilnius, and the country is divided into 60 municipalities with directly elected mayors.",
+    "about_url": "https://european-union.europa.eu/principles-countries-history/eu-countries/lithuania_en"
+  },
+  "lead_image": "kaisiadorys-municipality",
+  "incident_type": "attack",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-17",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Lithuania's National Cyber Security Centre, the Registry Centre (Registrų centras), the municipalities and polyclinics named, Microsoft, LRT, BNS, tv3.lt, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Sixteen organisations across Lithuania, including six municipalities, two Vilnius polyclinics, a national heritage agency and part of the defence system, by the national cyber centre's count. How much data was taken is not yet known.",
+  "who_is_affected": "Residents and patients of the six named municipalities and two Vilnius polyclinics, and some defence staff. The cyber centre says each organisation will tell people whose data was affected; be wary of unexpected messages naming these bodies.",
+  "known": [
+    {
+      "text": "Lithuania's National Cyber Security Centre says 16 organisations have had cyber security incidents linked to the Microsoft flaw known as NemesIIS.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It named the Kaišiadorys, Raseiniai, Trakai, Elektrėnai, Vilnius district and Kazlų Rūda municipalities, the Centro and Karoliniškės polyclinics in Vilnius, and the defence system.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "The defence system was reached through a system for managing staff mobile phones, affecting a limited number of employees, the centre says.",
+      "claim_id": "c005"
+    },
+    {
+      "text": "The centre has asked the EU cyber security agency for help, and European specialists are assisting some of the organisations.",
+      "claim_id": "c009"
+    },
+    {
+      "text": "Microsoft fixed the flaw on Dec 8, 2026 and says it is being exploited.",
+      "claim_id": "c012"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether personal or health data was taken, and how much.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Who is behind the attacks.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Whether the Registry Centre has given the municipalities and polyclinics their access back; no report of it had been found by Dec 19, 2026."
+    },
+    {
+      "text": "Which organisations make up the 16, beyond those the centre named, and whether the 10 others being watched were affected."
+    }
+  ],
+  "figures": [
+    {
+      "value": "16",
+      "label": "Organisations with incidents",
+      "detail": "In Lithuania, by Dec 18, 2026",
+      "claim_id": "c001"
+    },
+    {
+      "value": "6",
+      "label": "Municipalities named",
+      "detail": "Plus two Vilnius polyclinics",
+      "claim_id": "c003"
+    },
+    {
+      "value": "Dec 8",
+      "label": "Microsoft's fix released",
+      "detail": "2026, for CVE-2026-142748",
+      "claim_id": "c012"
+    }
+  ],
+  "images": [
+    {
+      "id": "kaisiadorys-municipality",
+      "title": "Kaišiadorys District Municipality headquarters",
+      "file": "images/kaisiadorys-municipality.jpg",
+      "alt": "A three-storey pale stone office building with a tall glass entrance bay, flags on poles and a sign reading Kaišiadorių rajono savivaldybė, under a cloudy sky, with an empty paved square in front.",
+      "caption": "The headquarters of Kaišiadorys District Municipality, one of the six municipalities the national cyber centre named, photographed in April 2026.",
+      "credit": "CD, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kai%C5%A1iadori%C5%B3_savivalda_2026.jpg",
+      "sha256": "ff71c798d43d52a00faaa354a20fa7c4a7e3105409a7c696542c5d17c4992839",
+      "width": 1920,
+      "height": 1440
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What has Lithuania's cyber security centre said?",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Which organisations were hit?",
+      "group": "who",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was the defence system affected?",
+      "group": "defence",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was data taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has been done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is the NemesIIS flaw?",
+      "group": "flaw",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who did it?",
+      "group": "attacker",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it linked to the Orlen attack?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the NemesIIS incidents in Lithuania"
+    }
+  ]
+}
