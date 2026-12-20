@@ -31,8 +31,8 @@
   "incident_type": "outage",
   "answer_group": "hack-stated",
   "service": {
-    "state": "partly-back",
-    "claim_id": "c013"
+    "state": "back",
+    "claim_id": "c016"
   },
   "status": "monitoring",
   "incident_date": "2026-12-11",
@@ -41,8 +41,8 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "Biznes.gov.pl is the Polish state's national portal for businesses, used across the country to register and change businesses. It was offline from Dec 11, 2026 and partly back from Dec 12; on Dec 13 its e-delivery service was still unavailable. Nobody has said any data was taken.",
-  "who_is_affected": "People in Poland starting or running a business who use biznes.gov.pl. The ministry said registration and registry changes were back on Dec 12, 2026; on Dec 18 its home page showed no problem warning, only notice of more maintenance on Dec 19-20. CEIDG applications can also be made at ceidg.gov.pl.",
+  "size_basis": "Biznes.gov.pl is the Polish state's national portal for businesses, used across the country to register and change businesses. It was offline from Dec 11, 2026 and partly back from Dec 12; the ministry said on Dec 18 it is restored, and that data of about 5,000 people may have been obtained.",
+  "who_is_affected": "People in Poland starting or running a business who use biznes.gov.pl. The ministry said on Dec 18, 2026 that the portal is restored and its main services work again. The ministry says it has told the about 5,000 people whose data may have been obtained.",
   "known": [
     {
       "text": "Poland's development ministry says it detected a cyberattack on biznes.gov.pl on Dec 11, 2026 and told the Internal Security Agency.",
@@ -57,21 +57,21 @@
       "claim_id": "c005"
     },
     {
-      "text": "On the evening of Dec 13, the portal's home page said its online services were unavailable again.",
-      "claim_id": "c008"
-    },
-    {
-      "text": "On Dec 14, the portal's home page said the e-delivery mailbox's \"Sign and send\" function had problems.",
-      "claim_id": "c011"
-    },
-    {
       "text": "On Dec 18, the home page offered its usual services with no problem warning and announced more maintenance for 8 p.m. Dec 19 to 7 a.m. Dec 20.",
       "claim_id": "c013"
+    },
+    {
+      "text": "On Dec 18, 2026 the ministry said the attack may have let unauthorised parties obtain names, email addresses and PESEL numbers of about 5,000 people.",
+      "claim_id": "c014"
+    },
+    {
+      "text": "The ministry said on Dec 18 that the portal has been restored and its main e-services are available again.",
+      "claim_id": "c016"
     }
   ],
   "not_known": [
     {
-      "text": "What kind of attack it was, and whether anyone got into the system or took data.",
+      "text": "What kind of attack it was, how the attackers got in, and whether the data of about 5,000 people was in fact taken or misused.",
       "question_id": "q003"
     },
     {
@@ -98,6 +98,12 @@
       "label": "Gradual restart began",
       "detail": "Some functions may still not work",
       "claim_id": "c005"
+    },
+    {
+      "value": "About 5,000",
+      "label": "People whose data may have been obtained",
+      "detail": "Names, emails and PESEL numbers, by the ministry's account",
+      "claim_id": "c014"
     }
   ],
   "sections": [
