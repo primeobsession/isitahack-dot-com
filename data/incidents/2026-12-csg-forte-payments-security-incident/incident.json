@@ -18,7 +18,7 @@
   "service": { "state": "down", "claim_id": "c003" },
   "status": "monitoring",
   "incident_date": "2026-12-16",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by CSG Forte, CSG, Mecklenburg County, Buncombe County, the Town of North Kingstown, the City of Oxford, CivicPlus, the Town of Southold, the Town of Riverhead, Comcast, Spectrum, DISH, DIRECTV, WLOS, KY3, The Suffolk Times, RiverheadLOCAL, Cord Cutters News, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by CSG Forte, CSG, Mecklenburg County, Buncombe County, the Town of North Kingstown, the City of Oxford, CivicPlus, Emburse, Buildium, Rentvine, the FBI, the Town of Southold, the Town of Riverhead, Comcast, Spectrum, DISH, DIRECTV, WLOS, KY3, The Suffolk Times, RiverheadLOCAL, Cord Cutters News, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
@@ -28,7 +28,8 @@
   "known": [
     { "text": "CSG, CSG Forte's parent company, says it believes it was hit by a sophisticated, AI-assisted cyberattack and took its systems offline because of it.", "claim_id": "c012" },
     { "text": "CSG Forte says it is responding to a security incident, with outside cybersecurity firms helping on containment.", "claim_id": "c001" },
-    { "text": "Its services have been disrupted since late on Dec 16, 2026, and at the latest updates on the evening of Dec 18 no restoration time was given.", "claim_id": "c003" },
+    { "text": "Its services have been disrupted since late on Dec 16, 2026, and at CSG's latest update, on the evening of Dec 19, no restoration time was given.", "claim_id": "c003" },
+    { "text": "CSG says it is working with the FBI and other federal authorities on the attack.", "claim_id": "c020" },
     { "text": "Mecklenburg County, North Carolina, says some of its services are affected.", "claim_id": "c006" }
   ],
   "not_known": [
