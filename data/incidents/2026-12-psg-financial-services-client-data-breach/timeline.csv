@@ -1,0 +1,4 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-12-14,,In the 24 hours before Dec 15,approximate,PSG's security monitoring detects unusual activity in its digital environment,c004,
+t002,2026-12-15T11:28:00+02:00,,,stated,PSG tells the stock exchange it has suspended access to its websites as a precaution and informed regulators,c004,Time of the SENS announcement.
+t003,2026-12-17T08:00:00+02:00,,,stated,"PSG says its websites are restored, and that personal information of a limited subset of clients on its local investment platform was accessed",c002,Time of the SENS announcement.

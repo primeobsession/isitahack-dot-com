@@ -1,0 +1,139 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-psg-financial-services-client-data-breach",
+  "title": "PSG Financial Services client data breach, Dec 2026",
+  "also_called": [
+    "the PSG cybersecurity incident",
+    "the PSG website outage"
+  ],
+  "subject": {
+    "name": "PSG Financial Services",
+    "kind": "finance",
+    "about": "PSG Financial Services is a financial services group in South Africa and Namibia, listed on the Johannesburg Stock Exchange. Through about 270 adviser offices it offers wealth management, investments, stockbroking, insurance and asset management to individuals and businesses.",
+    "about_url": "https://www.psg.co.za/about"
+  },
+  "lead_image": "psg-cybersecurity-notice",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "back",
+    "claim_id": "c005"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-15",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by PSG Financial Services, the JSE, the Information Regulator, the Financial Sector Conduct Authority, the Prudential Authority, TechCentral, Business Day, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "PSG is a national financial services group whose websites were offline for clients across South Africa for about two days. The data access itself is limited to a subset of clients on its local investment platform, a number PSG has not given.",
+  "who_is_affected": "Some clients of PSG's local investment platform, whose personal information PSG says was accessed; PSG is writing to each of them. Other clients only lost the websites from Dec 15 to Dec 17, 2026. Clients with questions can ask their PSG adviser.",
+  "known": [
+    {
+      "text": "PSG took its websites offline on Dec 15, 2026 after detecting unusual activity, and says they were fully working again by Dec 17.",
+      "claim_id": "c005"
+    },
+    {
+      "text": "PSG says attempts to gain unauthorised access to client information through its online services escalated from isolated incidents into what it calls a targeted initiative.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "PSG says personal information of a limited subset of clients, all on its local investment platform, was accessed, and it is notifying each of them in writing.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "PSG says it told the Information Regulator, the Financial Sector Conduct Authority and the Prudential Authority.",
+      "claim_id": "c006"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many clients were affected, and what kinds of personal information were accessed.",
+      "question_id": "q004"
+    },
+    {
+      "text": "How the attackers got in, and who they are.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Whether anyone besides PSG has confirmed that no client money was taken.",
+      "question_id": "q002"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 15-17",
+      "label": "Websites offline",
+      "detail": "2026, by PSG's announcements",
+      "claim_id": "c005"
+    },
+    {
+      "value": "Not given",
+      "label": "Clients whose data was accessed",
+      "detail": "PSG says a limited subset",
+      "claim_id": "c002"
+    }
+  ],
+  "images": [
+    {
+      "id": "psg-cybersecurity-notice",
+      "title": "PSG Financial Services' Dec 17, 2026 announcement on its cybersecurity incident",
+      "file": "images/psg-cybersecurity-notice.jpg",
+      "alt": "The top of a PSG Financial Services web page with the PSG logo and menu, the heading 'PSG FINANCIAL SERVICES LIMITED - Update on cybersecurity incident', the date 17 December 2026, and the opening paragraphs of the announcement.",
+      "caption": "Screenshot of PSG Financial Services' notice, Dec 17, 2026",
+      "credit": "PSG Financial Services, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "aae8da42c6402c3a81c75fd4a01351165543e5c4b9f4803ab048944bfcc97f89",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was PSG Financial Services hacked?",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Were the websites down, and are they back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was any client money taken?",
+      "group": "impact",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who has PSG told?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is still not known?",
+      "group": "open",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "About PSG Financial Services",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the PSG Financial Services incident"
+    }
+  ]
+}
