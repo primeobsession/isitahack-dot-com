@@ -23,7 +23,7 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "Abbott is notifying people across the US. Its report to the Texas Attorney General counts 1,315,174 Texans; breach trackers cited by Dark Reading put the total at about 14.5 million. Abbott has not given a total.",
+  "size_basis": "Abbott is notifying people across the US. Its report to the Texas Attorney General counts 1,315,174 Texans; a regulatory disclosure cited by Dark Reading puts the total at about 14.5 million. Abbott has not given a total.",
   "who_is_affected": "People whose information was held by Exact Sciences, now Abbott's Cancer Diagnostics business, including Cologuard users. Abbott is writing to them from Dec 11, 2026, with 24 months of free identity monitoring; each letter says what was involved.",
   "known": [
     {
@@ -45,7 +45,7 @@
   ],
   "not_known": [
     {
-      "text": "Exactly how many people were affected in all; Abbott has not given a total, and the 14.5 million figure comes from breach trackers Abbott has not confirmed.",
+      "text": "Exactly how many people were affected in all; Abbott has not given a total, and the 14.5 million figure comes from a regulatory disclosure, cited by Dark Reading, that Abbott has not confirmed.",
       "question_id": "q002"
     },
     {
@@ -60,7 +60,7 @@
     {
       "value": "About 14.5M",
       "label": "People reported affected",
-      "detail": "Breach trackers via Dark Reading; Abbott gives no total",
+      "detail": "From a regulatory disclosure, via Dark Reading; Abbott gives no total",
       "claim_id": "c004"
     },
     {
