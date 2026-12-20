@@ -18,12 +18,12 @@
   "answer_group": "hack-stated",
   "status": "monitoring",
   "incident_date": "2026-06-19",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Abbott, Exact Sciences, the California Attorney General, Have I Been Pwned, any news outlet, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Abbott, Exact Sciences, the California and Texas Attorneys General, Have I Been Pwned, any news outlet, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "Abbott is notifying people across the US whose names, Social Security numbers and, for some, health details were involved. A count from regulatory filings puts them at about 14.5 million; Abbott has not given a total.",
+  "size_basis": "Abbott is notifying people across the US. Its report to the Texas Attorney General counts 1,315,174 Texans; breach trackers cited by Dark Reading put the total at about 14.5 million. Abbott has not given a total.",
   "who_is_affected": "People whose information was held by Exact Sciences, now Abbott's Cancer Diagnostics business, including Cologuard users. Abbott is writing to them from Dec 11, 2026, with 24 months of free identity monitoring; each letter says what was involved.",
   "known": [
     {
@@ -45,7 +45,7 @@
   ],
   "not_known": [
     {
-      "text": "Exactly how many people were affected; Abbott has not given a total, and the 14.5 million figure comes from filings Abbott has not confirmed.",
+      "text": "Exactly how many people were affected in all; Abbott has not given a total, and the 14.5 million figure comes from breach trackers Abbott has not confirmed.",
       "question_id": "q002"
     },
     {
@@ -60,8 +60,14 @@
     {
       "value": "About 14.5M",
       "label": "People reported affected",
-      "detail": "From regulatory filings; Abbott gives no total",
+      "detail": "Breach trackers via Dark Reading; Abbott gives no total",
       "claim_id": "c004"
+    },
+    {
+      "value": "1,315,174",
+      "label": "Texans affected",
+      "detail": "Abbott's report to the Texas Attorney General, Dec 15",
+      "claim_id": "c013"
     },
     {
       "value": "June 19",
