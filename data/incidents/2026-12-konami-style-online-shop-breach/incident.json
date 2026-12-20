@@ -1,0 +1,157 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-konami-style-online-shop-breach",
+  "title": "Konami Style online shop data breach, Japan, Dec 2026",
+  "also_called": [
+    "the Konami data breach",
+    "the Konami Style data leak"
+  ],
+  "subject": {
+    "name": "Konami Style",
+    "kind": "online-service",
+    "about": "Konami Style is the online shop run by Konami Digital Entertainment, the Tokyo company that makes Konami's mobile, console and PC games and its card games.",
+    "about_url": "https://www.konami.com/games/corporate/ja/"
+  },
+  "lead_image": "konami-notice",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-16",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Konami Digital Entertainment, Konami Sports, GameBusiness.jp, TechnoEdge, Japan's Personal Information Protection Commission, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Konami says up to about 2.24 million customer registrations from a national online shop in Japan may have leaked, and Konami Sports says about 390,000 more records from its former shop did.",
+  "who_is_affected": "People who registered with or ordered from Konami Style since Jul 24, 2003, and people who registered with Konami Sports' former online shop by Apr 15, 2018. Konami says it will email affected customers once the scope is known, and warns of fake calls, emails and texts posing as Konami.",
+  "known": [
+    {
+      "text": "Konami says a third party got into its Konami Style online shop on Dec 16, 2026, and customer information may have leaked.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says up to about 2.24 million registrations since 2003 may have leaked: names, birth dates, phone numbers, addresses, emails, purchase history and login IDs.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "It says some digital game codes, including ones already sold, may also have leaked.",
+      "claim_id": "c004"
+    },
+    {
+      "text": "Konami Sports says the Dec 16 access at Konami leaked about 390,000 records from its former online shop.",
+      "claim_id": "c009"
+    },
+    {
+      "text": "Konami has reported the breach to Japan's Personal Information Protection Commission.",
+      "claim_id": "c007"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How the attacker got in, and who it was.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Whether passwords and card details from Konami Style were safe, beyond Konami's own word.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Whether the Konami Style shop has reopened.",
+      "question_id": "q004"
+    }
+  ],
+  "figures": [
+    {
+      "value": "2.24 million",
+      "label": "Registrations that may have leaked",
+      "detail": "Konami's maximum, since 2003",
+      "claim_id": "c002"
+    },
+    {
+      "value": "390,000",
+      "label": "Konami Sports shop records leaked",
+      "detail": "Konami Sports' figure",
+      "claim_id": "c009"
+    },
+    {
+      "value": "Dec 16",
+      "label": "Unauthorised access",
+      "detail": "2026",
+      "claim_id": "c001"
+    }
+  ],
+  "images": [
+    {
+      "id": "konami-notice",
+      "title": "Konami's notice of the Konami Style breach",
+      "file": "images/konami-notice.jpg",
+      "alt": "The top of Konami Digital Entertainment's news page, with the red Konami logo and menu, headed in Japanese 'Apology and notice on the leak of customer personal data through unauthorised access to our online shopping service', dated Dec 17, 2026 7:30, with the first sections of the notice below.",
+      "caption": "Screenshot of Konami Digital Entertainment's notice, Dec 17, 2026",
+      "credit": "Konami Digital Entertainment, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "8353de3eb5b8a183d0f7810da0a870fd92419a8a751ab5a4a86aceb2175cc1da",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Konami Style hacked? What Konami says",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data may have been taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Were Konami Sports customers affected?",
+      "group": "sports",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is the shop still closed?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who is affected, and what should they do?",
+      "group": "who",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What have the authorities been told?",
+      "group": "authorities",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is still not known?",
+      "group": "open",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "About Konami Digital Entertainment",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Konami Style breach"
+    }
+  ]
+}

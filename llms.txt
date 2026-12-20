@@ -567,6 +567,8 @@
 - [Kakuyasu Net Shopping customer data breach, Japan, Dec 2026 (HTML)](https://isitahack.com/incidents/2026-12-kakuyasu-net-shopping-data-breach.html): the same report as a web page.
 - [Australian Department of Home Affairs online services cyber incident, Dec 2026](https://isitahack.com/incidents/2026-12-australia-home-affairs-online-services-cyber-incident.md): the report as Markdown (still monitored). Built from its data folder.
 - [Australian Department of Home Affairs online services cyber incident, Dec 2026 (HTML)](https://isitahack.com/incidents/2026-12-australia-home-affairs-online-services-cyber-incident.html): the same report as a web page.
+- [Konami Style online shop data breach, Japan, Dec 2026](https://isitahack.com/incidents/2026-12-konami-style-online-shop-breach.md): the report as Markdown (still monitored). Built from its data folder.
+- [Konami Style online shop data breach, Japan, Dec 2026 (HTML)](https://isitahack.com/incidents/2026-12-konami-style-online-shop-breach.html): the same report as a web page.
 
 ## Data (typed incident format: UTF-8, RFC 4180 CSV with a header row; see Format below)
 - [data/incidents/2026-11-microsoft-365-outage/](https://isitahack.com/data/incidents/2026-11-microsoft-365-outage/): the folder the Microsoft 365 report is built from: incident.json, claims.csv, sources.csv, timeline.csv, questions.csv, update_log.csv and notes/.
@@ -1272,6 +1274,7 @@
 - [data/incidents/2026-12-bank-islam-outage-malaysia-payment-limit/](https://isitahack.com/data/incidents/2026-12-bank-islam-outage-malaysia-payment-limit/): the folder the Bank Islam online banking outage and Malaysia's RM10,000 payment limit, Dec 2026 report is built from.
 - [data/incidents/2026-12-kakuyasu-net-shopping-data-breach/](https://isitahack.com/data/incidents/2026-12-kakuyasu-net-shopping-data-breach/): the folder the Kakuyasu Net Shopping customer data breach, Japan, Dec 2026 report is built from.
 - [data/incidents/2026-12-australia-home-affairs-online-services-cyber-incident/](https://isitahack.com/data/incidents/2026-12-australia-home-affairs-online-services-cyber-incident/): the folder the Australian Department of Home Affairs online services cyber incident, Dec 2026 report is built from.
+- [data/incidents/2026-12-konami-style-online-shop-breach/](https://isitahack.com/data/incidents/2026-12-konami-style-online-shop-breach/): the folder the Konami Style online shop data breach, Japan, Dec 2026 report is built from.
 
 ## For search engines
 - [sitemap.xml](https://isitahack.com/sitemap.xml): every page, with each incident's last update.
