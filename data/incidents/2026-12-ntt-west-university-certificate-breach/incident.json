@@ -1,0 +1,151 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-ntt-west-university-certificate-breach",
+  "title": "NTT West university certificate service breach, Japan, Dec 2026",
+  "also_called": [
+    "the NTT West certificate leak",
+    "the university certificate data leak"
+  ],
+  "subject": {
+    "name": "NTT West",
+    "kind": "telecom",
+    "about": "NTT West is a telecommunications company based in Osaka and wholly owned by NTT. It has branches in 30 prefectures of western Japan.",
+    "about_url": "https://www.ntt-west.co.jp/corporate/about/profile.html"
+  },
+  "lead_image": "ntt-west-head-office",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-10",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by NTT West, NTT, the University of Tokyo, Kindai University, the other universities named, the Sankei Shimbun, ReseMom, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "NTT West says certificates of about 120,000 people at nine universities leaked, and the service it stopped is used by 191 schools across Japan. Which universities were hit has not been announced.",
+  "who_is_affected": "Past users of NTT West's certificate service at nine universities, not yet named. Students at all 191 schools using it cannot order certificates that way while it is stopped. NTT West says it will contact those affected; the University of Tokyo warns of scam messages.",
+  "service": {
+    "state": "down",
+    "claim_id": "c004"
+  },
+  "known": [
+    {
+      "text": "NTT West says a cyberattack exploited a flaw in its certificate issuance service for universities and some certificates leaked.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says certificates of about 120,000 people at nine universities leaked: parts of enrolment, graduation and transcript PDFs.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "It found suspicious access and stopped the service on Dec 10, 2026, and confirmed the leak from Dec 14.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "The University of Tokyo says NTT West told it some of its information leaked.",
+      "claim_id": "c007"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Which nine universities were affected; NTT West says it will name them once ready.",
+      "question_id": "q003"
+    },
+    {
+      "text": "When the service will restart.",
+      "question_id": "q004"
+    },
+    {
+      "text": "What the flaw was and who was behind the attack.",
+      "question_id": "q005"
+    }
+  ],
+  "figures": [
+    {
+      "value": "About 120,000",
+      "label": "People whose certificates leaked",
+      "detail": "At nine universities, NTT West says",
+      "claim_id": "c002"
+    },
+    {
+      "value": "191",
+      "label": "Schools using the service",
+      "detail": "End of June 2026",
+      "claim_id": "c006"
+    },
+    {
+      "value": "Dec 10",
+      "label": "Service stopped",
+      "detail": "2026, still stopped",
+      "claim_id": "c004"
+    }
+  ],
+  "images": [
+    {
+      "id": "ntt-west-head-office",
+      "title": "NTT West head office in Miyakojima, Osaka",
+      "file": "images/ntt-west-head-office.jpg",
+      "alt": "A tall white office building with horizontal bands of louvres, seen from the street below against a grey sky, with power lines and a parking sign in front.",
+      "caption": "NTT West's head office in Miyakojima, Osaka, in March 2022. The building is not part of the incident; the breach was of the company's online certificate service.",
+      "credit": "IGAUENO1557, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:NTT_West_Miyakojima_Head_Office_2022.jpg",
+      "sha256": "8705267f8aec37c4b3e21446c39c71df401c6dbf9ac149f732e209261285dbe4",
+      "width": 1280,
+      "height": 720
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was NTT West's certificate service hacked? What it says",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data leaked?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Which organisations use NTT West's certificate service, and were they affected?",
+      "group": "users",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is the service back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What should students and graduates do?",
+      "group": "who",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is still not known?",
+      "group": "open",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "About NTT West",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the NTT West certificate breach"
+    }
+  ]
+}
