@@ -18,7 +18,7 @@
   "answer_group": "hack-stated",
   "service": {
     "state": "partly-back",
-    "claim_id": "c046"
+    "claim_id": "c050"
   },
   "status": "monitoring",
   "incident_date": "2026-11-27",
@@ -28,7 +28,7 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "DWP serves around 20 million claimants and customers in the UK, and its online services went offline on Nov 27; Universal Credit's is back since Dec 2. It says regular benefit and pension payments are not affected, and it has not said how many people the outage reaches or whether any data was taken.",
-  "who_is_affected": "Users of DWP online services not back yet (Universal Credit, State Pension, Pension Credit, PIP and several other services are back); Northern Ireland's online benefits; Healthy Start applicants. DWP says payments go out as normal; since Dec 3 sanctions apply unless there is good reason.",
+  "who_is_affected": "Users of any DWP online service not yet back (DWP said on Dec 18, 2026 the vast majority are restored, Tell Us Once included); Northern Ireland's online benefits; Healthy Start applicants. DWP says payments go out as normal; since Dec 3 sanctions apply unless there is good reason.",
   "known": [
     {
       "text": "DWP says it identified a cyber incident affecting its systems and took some online services offline as a precaution.",
@@ -39,8 +39,8 @@
       "claim_id": "c026"
     },
     {
-      "text": "DWP online services went offline on Nov 27. DWP says Universal Credit was back on Dec 2, State Pension, Child Maintenance and Pension Credit on Dec 4, and PIP, Access to Work and others on Dec 8.",
-      "claim_id": "c039"
+      "text": "DWP online services went offline on Nov 27. DWP says they came back in stages from Dec 2, and that by Dec 18, 2026, with Tell Us Once back, the vast majority were restored.",
+      "claim_id": "c050"
     },
     {
       "text": "DWP said on Dec 3 that the deliberate, AI-enabled cyber-attack reached some back-end digital credentials of its systems.",
@@ -65,7 +65,7 @@
       "question_id": "q005"
     },
     {
-      "text": "When DWP's other online services will be back.",
+      "text": "Which DWP online services, if any, are still offline, and when they will be back. On Dec 18, 2026 DWP said the vast majority were restored but did not list the rest.",
       "question_id": "q004"
     }
   ],
@@ -73,8 +73,8 @@
     {
       "value": "Partly back",
       "label": "DWP online services, down from Nov 27",
-      "detail": "Universal Credit Dec 2; State Pension etc. Dec 4; PIP etc. Dec 8",
-      "claim_id": "c046"
+      "detail": "UC Dec 2; State Pension Dec 4; PIP Dec 8; most others by Dec 18",
+      "claim_id": "c050"
     },
     {
       "value": "Not affected",
