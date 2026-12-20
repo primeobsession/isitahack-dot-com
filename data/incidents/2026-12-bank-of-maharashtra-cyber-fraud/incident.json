@@ -1,0 +1,107 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-bank-of-maharashtra-cyber-fraud",
+  "title": "Bank of Maharashtra cyberattack and Rs 92.5 crore fraud, Dec 2026",
+  "also_called": [
+    "the Bank of Maharashtra OTP hack",
+    "the Bank of Maharashtra cyber fraud",
+    "the BCCI account cyber fraud"
+  ],
+  "subject": {
+    "name": "Bank of Maharashtra",
+    "kind": "finance",
+    "about": "Bank of Maharashtra is an Indian public sector bank with its head office in Pune. It offers deposits, loans and digital banking to individuals, companies, small businesses and non-resident Indians.",
+    "about_url": "https://bankofmaharashtra.bank.in/about-us"
+  },
+  "lead_image": "bank-of-maharashtra-pune-branch",
+  "incident_type": "attack",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-14",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Bank of Maharashtra, the Board of Control for Cricket in India, the Pune police, the Government of Maharashtra, The Hindu BusinessLine, The Indian Express, The Logical Indian, the Times of India, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "About Rs 92.5 crore was taken from a major public sector bank, much of it from a Maharashtra state government scheme's account, according to the Pune police. The bank says it does not expect a material impact on its operations, and no harm to ordinary customers has been reported.",
+  "who_is_affected": "Two large account holders named by the police: the cricket board BCCI, whose Rs 3.92 crore has been returned, and an account linked to Maharashtra's rural roads scheme. Nothing published so far says ordinary customers' accounts were touched, and the bank's services have not been reported down.",
+  "known": [
+    {
+      "text": "Bank of Maharashtra reported a cybersecurity incident to the stock exchanges on Dec 19, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Pune's police commissioner says cyber criminals got into the bank's network and its OTP system and took about Rs 92.5 crore between Dec 14 and 17, 2026.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Most of it came from an account linked to Maharashtra's rural roads scheme (about Rs 88 crore) and one of the cricket board BCCI, police say.",
+      "claim_id": "c004"
+    },
+    {
+      "text": "The BCCI says its Rs 3.92 crore has been reversed in full.",
+      "claim_id": "c003"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How the attackers got past the bank's OTP and approval checks, and who they are.",
+      "question_id": "q003"
+    },
+    {
+      "text": "How much of the rest of the money, including the roads scheme's Rs 88 crore, has been frozen or recovered.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Whether any ordinary customers' accounts or personal data were affected.",
+      "question_id": "q002"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Rs 92.5 crore",
+      "label": "Taken, police say",
+      "detail": "Rs 92,54,71,502 by the police's count",
+      "claim_id": "c002"
+    },
+    {
+      "value": "Dec 14-17",
+      "label": "When it happened",
+      "detail": "2026, police say",
+      "claim_id": "c002"
+    },
+    {
+      "value": "Rs 3.92 crore",
+      "label": "Returned to the BCCI",
+      "detail": "The board says it lost nothing",
+      "claim_id": "c003"
+    }
+  ],
+  "images": [
+    {
+      "id": "bank-of-maharashtra-pune-branch",
+      "title": "Bank of Maharashtra's Pune main branch",
+      "file": "images/bank-of-maharashtra-pune-branch.jpg",
+      "alt": "A large blue and white office building with a Bank of Maharashtra sign along its roof, seen from across a road with trees, a lorry and motorbikes in front.",
+      "caption": "Bank of Maharashtra's main branch in Pune, the city where the bank has its head office, photographed in 2023.",
+      "credit": "DesiBoy101, CC BY 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bank_of_Maharashtra_Pune_Main_branch.jpg",
+      "sha256": "d9f54560d252c9150ba45e0ad4fe5e25735d436c45753c295d3b0f9ce18ebde2",
+      "width": 1280,
+      "height": 720
+    }
+  ],
+  "sections": [
+    { "type": "claims", "title": "Was Bank of Maharashtra hit by a cyberattack?", "group": "hack", "open": true },
+    { "type": "questions", "title": "Questions people are asking", "open": true },
+    { "type": "claims", "title": "Whose money was taken?", "group": "money", "open": true },
+    { "type": "claims", "title": "How was it done?", "group": "how", "open": true },
+    { "type": "claims", "title": "Are ordinary customers affected?", "group": "who", "open": true },
+    { "type": "claims", "title": "What does the bank say about its services?", "group": "impact", "open": true },
+    { "type": "claims", "title": "What are the police doing?", "group": "response", "open": true },
+    { "type": "claims", "title": "What is still not known?", "group": "open", "open": true },
+    { "type": "claims", "title": "About Bank of Maharashtra", "group": "about", "open": true },
+    { "type": "timeline", "title": "Timeline of the Bank of Maharashtra cyberattack" }
+  ]
+}
