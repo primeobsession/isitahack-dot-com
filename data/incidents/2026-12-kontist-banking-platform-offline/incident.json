@@ -42,7 +42,7 @@
   "verdict_approved_at": null,
   "size": "Regional",
   "size_basis": "A German online business account used by self-employed people and small businesses was taken offline on Dec 5, 2026 and is only partly back. Kontist has not said how many customers it has or how many are affected.",
-  "who_is_affected": "Kontist customers, mostly self-employed people and small firms in Germany. Transfers work in the mobile app, within Germany only, on a phone linked before the incident; logins from outside Germany are blocked, some transfers still fail, and cards stay at 500 euros a day.",
+  "who_is_affected": "Kontist customers, mostly self-employed people and small firms in Germany. Transfers work in the mobile app, across the EU, on a phone linked before the incident; others cannot send transfers, and cards are limited to 1,000 euros a day.",
   "known": [
     {
       "text": "Kontist took its app and online banking offline on Dec 5, 2026, as a precaution after finding an incident affecting some of its systems.",
@@ -57,8 +57,8 @@
       "claim_id": "c015"
     },
     {
-      "text": "Kontist says that since Dec 14, 2026 customers on a phone linked before the incident can send transfers within Germany without an amount limit, by app only; cards stay at 500 euros a day.",
-      "claim_id": "c020"
+      "text": "Kontist says that since Dec 18, 2026 customers on a phone linked before the incident can send transfers across the EU, by app only, and pay by card up to 1,000 euros a day.",
+      "claim_id": "c021"
     },
     {
       "text": "Kontist warns customers about fake emails, texts and calls, and says it will never ask for a password, PIN, TAN or full card details.",
@@ -93,10 +93,10 @@
       "claim_id": "c004"
     },
     {
-      "value": "500 euros",
+      "value": "1,000 euros",
       "label": "Daily card limit",
-      "detail": "Still in place on Dec 14, 2026, per Kontist",
-      "claim_id": "c020"
+      "detail": "Raised from 500 euros on Dec 18, 2026, per Kontist",
+      "claim_id": "c021"
     }
   ],
   "sections": [
