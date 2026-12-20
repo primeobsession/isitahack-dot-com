@@ -1,5 +1,6 @@
 event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
 t001,2026-12-13T12:20:00-05:00,,About 12:20 PM ET,approximate,Part of Azure Storage starts failing across multiple regions (about 17:20 UTC),c001,"Microsoft first said about 1 PM ET, then 12:30 PM ET; its summary on the status history page gives about 17:20 UTC."
+t011,2026-12-13T13:25:00-05:00,,About 1:25 PM ET,approximate,"The internal Microsoft security scan that set off the defect ends (about 18:25 UTC), Microsoft says",c013,
 t002,2026-12-13T14:43:00-05:00,,,stated,"Microsoft adds Azure SQL Database, App Service web apps, Container Registry and Data Explorer to the affected services, per JBizNews",c006,
 t003,2026-12-13T15:56:00-05:00,,,stated,"Microsoft says its initial analysis has found no evidence of a cybersecurity event, per JBizNews",c002,
 t004,2026-12-13T17:23:00-05:00,,,stated,Microsoft says recovery is uneven and full recovery will take at least three more hours (22:23 UTC update),c004,
@@ -9,3 +10,4 @@ t007,2026-12-13T20:31:00-05:00,,,stated,"Microsoft says about 80% of affected vi
 t008,2026-12-13T21:40:00-05:00,,,stated,"Microsoft says the activity that triggered the issue has been identified and stopped, and its recovery procedure has been applied across affected storage; a tail of resources still needs recovery (02:40 UTC update)",c008,
 t009,2026-12-13T19:28:00-05:00,,,stated,"About 97.8% of affected storage nodes restored, Microsoft says (00:28 UTC Dec 14)",c010,
 t010,2026-12-13T23:30:00-05:00,,,stated,"Recovery reaches the remaining affected storage and affected resources recover, Microsoft says (04:30 UTC Dec 14)",c010,
+t012,2026-12-14T06:55:00-05:00,,,stated,"All affected storage is available again and all customer impact mitigated, Microsoft says (11:55 UTC)",c014,
