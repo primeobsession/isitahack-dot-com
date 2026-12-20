@@ -1,0 +1,159 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-kakuyasu-net-shopping-data-breach",
+  "title": "Kakuyasu Net Shopping customer data breach, Japan, Dec 2026",
+  "also_called": [
+    "the HitoMile data breach",
+    "the Kakuyasu data leak"
+  ],
+  "subject": {
+    "name": "Kakuyasu Net Shopping",
+    "kind": "online-service",
+    "about": "Kakuyasu Net Shopping is the online shop of HitoMile, the Tokyo company formerly known as the Kakuyasu Group. HitoMile is listed on the Tokyo Stock Exchange.",
+    "about_url": "https://www.hitomile.co.jp/corporate/about.html"
+  },
+  "lead_image": "hitomile-notice",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-11",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by HitoMile, Kakuyasu, NHK, TechnoEdge, Japan's Personal Information Protection Commission, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "HitoMile says details from 1,291,116 customer accounts of a national online shop in Japan were taken.",
+  "who_is_affected": "Kakuyasu Net Shopping customers. HitoMile says it emailed each affected customer by Dec 16, 2026; members who got no email were not affected. It warns of fake emails, texts, calls and delivery notices posing as HitoMile, Kakuyasu or couriers.",
+  "known": [
+    {
+      "text": "HitoMile says a third party got into the Kakuyasu Net Shopping customer system on Dec 11, 2026 and customer data leaked.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Names, dates of birth, sex, addresses, phone numbers and emails from 1,291,116 accounts were taken, it says.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "It says the attacker exploited a flaw in a program that a July 2026 security test had not found.",
+      "claim_id": "c004"
+    },
+    {
+      "text": "It has reported the breach to Japan's Personal Information Protection Commission and is preparing to go to the police.",
+      "claim_id": "c008"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who carried out the attack.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Whether passwords and card details were safe, beyond HitoMile's own word.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Whether the data has been misused, beyond HitoMile's word that it has seen no sign of it.",
+      "question_id": "q003"
+    }
+  ],
+  "figures": [
+    {
+      "value": "1,291,116",
+      "label": "Accounts whose details leaked",
+      "detail": "HitoMile's figure",
+      "claim_id": "c002"
+    },
+    {
+      "value": "Dec 11",
+      "label": "Unauthorised access",
+      "detail": "2026, 8:40 pm to 10:47 pm Japan time",
+      "claim_id": "c005"
+    },
+    {
+      "value": "Dec 14",
+      "label": "Breach announced",
+      "detail": "2026",
+      "claim_id": "c001"
+    }
+  ],
+  "images": [
+    {
+      "id": "hitomile-notice",
+      "title": "HitoMile's notice of the Kakuyasu Net Shopping breach",
+      "file": "images/hitomile-notice.jpg",
+      "alt": "The top of HitoMile's news release page with its pink logo and menu, headed in Japanese 'Important notice: on the leak of personal information through unauthorised access to our online shop (added Dec 18, 9:00)', with the first paragraphs of the notice below.",
+      "caption": "Screenshot of HitoMile's notice, Dec 14, 2026 (updated Dec 18)",
+      "credit": "HitoMile, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "76cfa07f36eda0765aa0b0dda48a4559d116cfb526506dd1e2534f66ae46fb4c",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Kakuyasu Net Shopping hacked? What HitoMile says",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How did the attacker get in?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Has the data been misused?",
+      "group": "misuse",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who is affected, and what should they do?",
+      "group": "who",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is the online shop still open?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What have the authorities been told?",
+      "group": "authorities",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is still not known?",
+      "group": "open",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "About HitoMile",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Kakuyasu Net Shopping breach"
+    }
+  ]
+}
