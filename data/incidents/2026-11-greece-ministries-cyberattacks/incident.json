@@ -15,7 +15,7 @@
   "lead_image": "syggros-mansion",
   "incident_type": "attack",
   "answer_group": "hack-reported",
-  "status": "resolved",
+  "status": "monitoring",
   "incident_date": "2026-11-30",
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Hellenic Ministry of Foreign Affairs, the Greek Ministry of Justice, the Greek government, any news outlet, or anyone else named.",
   "main_question_id": "q001",
@@ -32,6 +32,10 @@
     {
       "text": "Greece's national cybersecurity authority said on Dec 1, 2026 that there had been attempted cyberattacks on the foreign and justice ministries and that they were dealt with.",
       "claim_id": "c013"
+    },
+    {
+      "text": "On Dec 18, 2026 the national cybersecurity authority said the evidence points with very high certainty to an attack of Chinese origin on the foreign ministry, not necessarily by the Chinese state.",
+      "claim_id": "c020"
     }
   ],
   "not_known": [
@@ -48,7 +52,7 @@
       "question_id": "q005"
     },
     {
-      "text": "Who carried out the attacks, and when. The cybersecurity authority's head said on Dec 1 it appeared to be a Chinese group; Greek media name Vapor Panda. No official finding names it.",
+      "text": "Who carried out the attacks. On Dec 18, 2026 the cybersecurity authority said the foreign ministry attack was of Chinese origin, not necessarily the Chinese state; no group is named.",
       "question_id": "q004"
     }
   ],
