@@ -27,7 +27,7 @@
   },
   "size": "Large",
   "size_basis": "Meitetsu Kanko Service says up to about 4 million records registered on its travel booking site since 2008, passport numbers included, may have leaked. It has not said how many people that is or how much data actually left its systems.",
-  "who_is_affected": "People who registered with Meitetsu World Travel to book travel online, and people in programmes it ran for public bodies, including Aichi Prefecture's Tabiro Aichi site and three Gifu Prefecture programmes. Online booking is stopped; phone and shop bookings go on. Watch for fake calls and emails.",
+  "who_is_affected": "People who registered with Meitetsu World Travel to book travel online, and people in programmes it ran for public bodies, including Aichi's Tabiro Aichi site, three Gifu programmes and a Niigata study trip. Online booking is stopped; phone and shop bookings go on. Watch for fake calls and emails.",
   "known": [
     {
       "text": "Meitetsu Kanko Service (Meitetsu World Travel) says its travel booking website was accessed without authorisation on Dec 10, 2026.",
@@ -48,6 +48,10 @@
     {
       "text": "Gifu Prefecture says data of about 980 people from three programmes the company ran for it may have leaked, including passport numbers for 114 past student exchange participants.",
       "claim_id": "c012"
+    },
+    {
+      "text": "Niigata Prefecture says up to 85 records of participants in its high school study trip to Korea, passport numbers included, may have leaked.",
+      "claim_id": "c013"
     }
   ],
   "not_known": [
@@ -104,15 +108,62 @@
     }
   ],
   "sections": [
-    { "type": "claims", "title": "Was Meitetsu World Travel hacked? What it says", "group": "hack", "open": true },
-    { "type": "questions", "title": "Questions people are asking", "open": true },
-    { "type": "claims", "title": "What data may have leaked?", "group": "data", "open": true },
-    { "type": "claims", "title": "What has the company done?", "group": "response", "open": true },
-    { "type": "claims", "title": "Can people still book?", "group": "service", "open": true },
-    { "type": "claims", "title": "Who is affected, and what should they do?", "group": "who", "open": true },
-    { "type": "claims", "title": "Is it connected to the Meitetsu Muse Point leak?", "group": "related", "open": true },
-    { "type": "claims", "title": "What is still not known?", "group": "open", "open": true },
-    { "type": "claims", "title": "About Meitetsu World Travel", "group": "about", "open": true },
-    { "type": "timeline", "title": "Timeline of the Meitetsu World Travel breach" }
+    {
+      "type": "claims",
+      "title": "Was Meitetsu World Travel hacked? What it says",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data may have leaked?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has the company done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Can people still book?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who is affected, and what should they do?",
+      "group": "who",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it connected to the Meitetsu Muse Point leak?",
+      "group": "related",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is still not known?",
+      "group": "open",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "About Meitetsu World Travel",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Meitetsu World Travel breach"
+    }
   ]
 }
