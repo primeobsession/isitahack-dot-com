@@ -34,7 +34,7 @@
   "status": "monitoring",
   "incident_date": "2026-12-09",
   "service": {
-    "state": "partly-back",
+    "state": "back",
     "claim_id": "c018"
   },
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by ExamSoft, Turnitin, Microsoft, CISA, the New York State Board of Law Examiners, Boston University, or anyone else named.",
@@ -43,7 +43,7 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "ExamSoft runs exams for schools and licensing bodies; Turnitin says it serves over 2,400 programs. It went down during end-of-term exams, and law and medical schools have had to move exams.",
-  "who_is_affected": "Students and staff at schools and exam boards using ExamSoft. Both portals have worked again since Dec 15, 2026; Boston University says its law, medical and dental schools resumed exams on Dec 16. Schools using single sign-on may need to load its new certificate; other users must reset passwords.",
+  "who_is_affected": "Students and staff at schools and exam boards using ExamSoft. ExamSoft says all known issues from the outage were resolved on Dec 18, 2026. Schools using single sign-on may need to load its new certificate; other users must reset passwords.",
   "known": [
     {
       "text": "Turnitin says it took ExamSoft offline after Microsoft disclosed a .NET Framework flaw on Dec 8, 2026.",
@@ -54,7 +54,7 @@
       "claim_id": "c002"
     },
     {
-      "text": "ExamSoft says both its portals have been available again in all regions since Dec 15, 2026; viewing some assessment file types still did not work on Dec 18.",
+      "text": "ExamSoft says both its portals have been available again in all regions since Dec 15, 2026, and that all known issues from the outage were resolved on Dec 18.",
       "claim_id": "c018"
     },
     {
@@ -74,9 +74,6 @@
     {
       "text": "Whether it is linked to Turnitin's earlier breach.",
       "question_id": "q004"
-    },
-    {
-      "text": "When the document viewer for all assessment file types will work again."
     },
     {
       "text": "How many schools and students are affected."
