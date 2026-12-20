@@ -31,8 +31,8 @@
   "incident_type": "breach",
   "answer_group": "hack-stated",
   "service": {
-    "state": "partly-back",
-    "claim_id": "c005"
+    "state": "back",
+    "claim_id": "c012"
   },
   "status": "monitoring",
   "incident_date": "2026-12-09",
@@ -42,7 +42,7 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "Gakken says up to 2,625,279 records of personal data leaked, from services run by nine companies of a nationwide Japanese education group, some of them children's. It has not said how many separate people that is.",
-  "who_is_affected": "People in Japan who used Gakken group services with a Gakken ID, including some children. Gakken says passwords and card details were not included. Gakken Co. said on Dec 11 that forgotten-password help was off, no restart date; on Dec 16 the Gakken Mall shop was suspended.",
+  "who_is_affected": "People in Japan who used Gakken group services with a Gakken ID, including some children. Gakken says passwords and card details were not included. It began telling affected customers individually on Dec 15, 2026, by email or post, and says all Gakken ID functions were back on Dec 17.",
   "known": [
     {
       "text": "Gakken says a third party exploited a vulnerability in its Gakken ID members' portal and personal data leaked; it found this on Dec 9, 2026.",
@@ -57,12 +57,8 @@
       "claim_id": "c004"
     },
     {
-      "text": "Sites began restarting one by one on Dec 11, Gakken says.",
-      "claim_id": "c005"
-    },
-    {
-      "text": "Gakken Mall, the group's online shop, was still suspended on Dec 16, 2026, its own notice says.",
-      "claim_id": "c011"
+      "text": "Sites began restarting one by one on Dec 11, and Gakken says all Gakken ID functions were restored on Dec 17, 2026.",
+      "claim_id": "c012"
     }
   ],
   "not_known": [
