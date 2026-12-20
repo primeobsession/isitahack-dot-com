@@ -26,7 +26,7 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "Belgium's national postal company, in the week before Christmas: web shops across the country could not create new bpost shipments. bpost has not said how many shops or customers are affected.",
+  "size_basis": "Belgium's national postal company, in the week before Christmas: web shops across the country could not create new bpost shipments. bpost's spokesperson put the shops affected at several hundred and the parcels at about a quarter of expected volume; it has not said how many customers are affected.",
   "who_is_affected": "Web shops that create bpost shipments online, people returning parcels through post points, and buyers waiting on new orders, including some from bol. Parcels already sent are still being delivered, bpost says; post offices and Bbox lockers are open.",
   "known": [
     {
@@ -70,6 +70,12 @@
       "label": "Suspicious activity noticed",
       "detail": "Friday evening, by bpost's account",
       "claim_id": "c002"
+    },
+    {
+      "value": "About 75%",
+      "label": "Expected parcels still handled normally",
+      "detail": "bpost's spokesperson, Dec 20, 2026",
+      "claim_id": "c012"
     }
   ],
   "images": [
