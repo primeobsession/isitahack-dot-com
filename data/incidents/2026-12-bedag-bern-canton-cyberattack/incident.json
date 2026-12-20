@@ -42,7 +42,7 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Regional",
-  "size_basis": "The attack hit systems Bedag runs for the canton of Bern's administration, which serves the whole canton. Bedag says the effect on the public has been small: on Dec 13, 2026 only the electronic fishing and hunting administration was still unavailable. Whether any data was taken is not known.",
+  "size_basis": "The attack hit systems Bedag runs for the canton of Bern's administration, which serves the whole canton. Bedag says the effect on the public has been small: on Dec 16, 2026 only the electronic fishing and hunting administration was still unavailable. Whether any data was taken is not known.",
   "who_is_affected": "People who use the canton of Bern's electronic fishing and hunting administration, still stopped on Dec 16, 2026. A system shared by six cantons also went offline on Dec 11; a link to Bedag is unclear. Bedag says its other customers are not affected.",
   "known": [
     {
@@ -94,7 +94,7 @@
     {
       "value": "1",
       "label": "Application still down",
-      "detail": "Fishing and hunting administration, Dec 13",
+      "detail": "Fishing and hunting administration, Dec 16",
       "claim_id": "c003"
     },
     {
