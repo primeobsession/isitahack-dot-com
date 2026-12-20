@@ -1,0 +1,143 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-woori-bank-partner-system-breach",
+  "title": "Woori Bank partner-service system breach, South Korea, Dec 2026",
+  "also_called": [
+    "the Woori Bank hacking",
+    "the Woori Bank data leak"
+  ],
+  "subject": {
+    "name": "Woori Bank",
+    "kind": "finance",
+    "about": "Woori Bank is a South Korean commercial bank that traces its history to Korea's first national bank. It serves individuals and businesses through its branches, the Woori WON app and a network abroad.",
+    "about_url": "https://spot.wooribank.com/pot/Dream?withyou=BPBKI0069"
+  },
+  "lead_image": "woori-bank-gupo-branch",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c010"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-16",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Woori Bank, Yonhap, SBS Biz, ZDNet Korea, Dealsite, The Korea Herald, Digital Today, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Woori is one of South Korea's biggest banks, and its change to internet-banking login affects customers across the country. The leak itself covers 14,175 people, most of them the bank's own staff.",
+  "who_is_affected": "13,437 Woori Bank employees and 738 people who applied for its partner services, whose names, user IDs, phone numbers and emails leaked; Woori says it is emailing each of them. Customers who log in with an ID and password must use a certificate login for now.",
+  "known": [
+    {
+      "text": "Woori Bank says a hacking incident hit its system for partner-service applications, not its banking system.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "14,175 people's data leaked: 13,437 employees and 738 partner-service applicants.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "The leaked data includes names, user IDs, phone numbers and email addresses.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "Woori shut the system and says it will notify and compensate those affected.",
+      "claim_id": "c008"
+    },
+    {
+      "text": "Woori suspended ID login for internet banking from Dec 18, 2026 until further notice.",
+      "claim_id": "c010"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who carried out the attack.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Whether it is linked to the other Korean bank hacks since October.",
+      "question_id": "q006"
+    },
+    {
+      "text": "Whether anyone besides the bank has confirmed that no customers' data leaked.",
+      "question_id": "q002"
+    }
+  ],
+  "figures": [
+    {
+      "value": "14,175",
+      "label": "People whose data leaked",
+      "detail": "13,437 employees and 738 applicants",
+      "claim_id": "c002"
+    },
+    {
+      "value": "Dec 18",
+      "label": "ID login suspended",
+      "detail": "2026, until further notice",
+      "claim_id": "c010"
+    }
+  ],
+  "images": [
+    {
+      "id": "woori-bank-gupo-branch",
+      "title": "Woori Bank's Gupo branch in Busan",
+      "file": "images/woori-bank-gupo-branch.jpg",
+      "alt": "A street in Busan with a low building carrying a blue Woori Bank sign, a road with cars in front, apartment blocks behind and green hills in the background.",
+      "caption": "A Woori Bank branch in Gupo, Busan, in 2015. The branch is not part of this incident.",
+      "credit": "hyolee2, CC BY-SA 3.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Woori_Bank_Gupo_Branch.JPG",
+      "sha256": "d59f026d16d7a00ab7b2c46c342f05c2268b118cecba1ceea312d40d5148ae5b",
+      "width": 1920,
+      "height": 1161
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Woori Bank hacked?",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Whose data leaked, and what was in it?",
+      "group": "impact",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has Woori done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Can customers still log in?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is this part of a wider wave of bank hacks?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "About Woori Bank",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Woori Bank breach"
+    }
+  ]
+}
