@@ -18,7 +18,7 @@
   "answer_group": "hack-stated",
   "status": "monitoring",
   "incident_date": "2026-12-11",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by SEUR, DPDgroup, Xataka, El Confidencial, ADSLZone, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by SEUR, DPDgroup, Xataka, El Confidencial, ADSLZone, Escudo Digital, Roams, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
@@ -37,6 +37,10 @@
     {
       "text": "SEUR says it reported the incident to the authorities and the police and is contacting affected people.",
       "claim_id": "c006"
+    },
+    {
+      "text": "SEUR has told customers that attackers used a vulnerability at a third party to view and download information, and that it confirmed a leak of personal data on Dec 11, 2026.",
+      "claim_id": "c011"
     }
   ],
   "not_known": [
@@ -45,7 +49,7 @@
       "question_id": "q002"
     },
     {
-      "text": "Who was behind the incident and how they got in.",
+      "text": "Who was behind the incident, and which supplier's vulnerability was used.",
       "question_id": "q004"
     }
   ],
