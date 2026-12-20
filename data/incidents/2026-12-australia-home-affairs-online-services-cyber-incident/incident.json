@@ -1,0 +1,119 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-australia-home-affairs-online-services-cyber-incident",
+  "title": "Australian Department of Home Affairs online services cyber incident, Dec 2026",
+  "also_called": [
+    "the Home Affairs cyber attack",
+    "the Home Affairs portals outage"
+  ],
+  "subject": {
+    "name": "Home Affairs",
+    "kind": "government",
+    "about": "The Department of Home Affairs is an Australian federal government department. It brings together immigration and border functions, federal law enforcement, national and transport security, emergency management and multicultural affairs.",
+    "about_url": "https://www.homeaffairs.gov.au/about-us/who-we-are"
+  },
+  "no_photo": "Wikimedia Commons refused every request on Dec 20, 2026 (HTTP 429, also on a retry a minute later). The department's sites refused our headless browser (Access Denied), so no screenshot of its notice could be taken.",
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "service": {
+    "state": "down",
+    "claim_id": "c002"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-20",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Australian Department of Home Affairs, ABC News, SBS News, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "A national government department has taken some of its online forms and portals offline. It calls them non-core services and has not said which ones, or how many people use them.",
+  "who_is_affected": "People who use some of the Department of Home Affairs' online forms and portals. The department has not named them; it says other arrangements are available for the affected services.",
+  "known": [
+    {
+      "text": "Home Affairs says it is responding to a cyber incident involving a public-facing system.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "As a precaution it has taken some online forms and portals offline while it investigates, with other arrangements for the affected services.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Which forms and portals are offline, and when they will be back.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Whether anyone got into the department's systems, or reached personal data.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Who was behind it, and whether it is linked to the attacks on other Australian organisations.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Whether the system is outside the department's core systems and the incident contained, beyond its own word."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 20",
+      "label": "Online forms and portals taken offline",
+      "detail": "2026, by the department's notice",
+      "claim_id": "c002"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What has Home Affairs said?",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is offline?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How far did it reach?",
+      "group": "scope",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who could be behind it?",
+      "group": "rumor",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it part of a wider wave of attacks?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is still not known?",
+      "group": "open",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "About the Department of Home Affairs",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Home Affairs cyber incident"
+    }
+  ]
+}
