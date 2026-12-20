@@ -1,0 +1,115 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-sbi-neo-banking-app-breach",
+  "title": "SBI Neo Banking System bank app breach, Japan, Dec 2026",
+  "also_called": [
+    "the SBI bank app data leak",
+    "the Volt MX bank app breach"
+  ],
+  "subject": {
+    "name": "SBI Neo Banking System",
+    "kind": "finance",
+    "about": "SBI Neo Banking System is a Tokyo company owned by SBI Holdings. It builds and provides banking apps and financial platforms that banks and other financial institutions offer to their customers.",
+    "about_url": "https://www.sbineobanking.co.jp/company"
+  },
+  "lead_image": "sbi-neo-notice",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-16",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by SBI Neo Banking System, SBI Holdings, SoftBank, HCL, Nanto Bank, Ehime Bank, Miyazaki Bank, Yamaguchi Bank, Momiji Bank, Kitakyushu Bank, SBI Shinsei Bank, Shimane Bank, ITmedia, TechnoEdge, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "service": {
+    "state": "down",
+    "claim_id": "c009"
+  },
+  "size": "Large",
+  "size_basis": "Customers of the banking apps SBI Neo Banking System runs for 13 Japanese financial institutions, all of which are stopped. The company has not said how many customers' data was taken; the only count so far is Nanto Bank's 19 customers.",
+  "who_is_affected": "People who use the smartphone banking apps of the banks served by SBI Neo Banking System, including Nanto, Ehime, Miyazaki and Yamaguchi banks. The apps are stopped; the banks point customers to branches, ATMs and internet banking, and warn of fake calls, emails and texts in their name.",
+  "known": [
+    {
+      "text": "SBI Neo Banking System says an outsider got into the banking app system it runs for 13 Japanese financial institutions and took data that included customers' personal information.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The data includes names, birth dates, email addresses, account numbers, some transfer destinations and transaction memos, it says.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "It says the cause was a flaw in Volt MX, the app platform it uses from SoftBank and HCL, and it stopped all 13 apps on Dec 18, 2026.",
+      "claim_id": "c005"
+    },
+    {
+      "text": "Nanto Bank says account numbers of 19 of its customers were taken; Ehime, Miyazaki and Yamaguchi banks say their customers' data was or may have been included.",
+      "claim_id": "c010"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many customers were affected in all, and which of the 13 institutions.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Whether any money was taken, beyond the company's and Nanto Bank's word that none has been found.",
+      "question_id": "q003"
+    },
+    {
+      "text": "When the apps will be back.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Who was behind the attack.",
+      "question_id": "q005"
+    }
+  ],
+  "figures": [
+    {
+      "value": "13",
+      "label": "Banks whose apps are stopped",
+      "detail": "SBI Neo Banking System's clients",
+      "claim_id": "c005"
+    },
+    {
+      "value": "Dec 16",
+      "label": "Access detected",
+      "detail": "2026",
+      "claim_id": "c001"
+    },
+    {
+      "value": "19",
+      "label": "Nanto Bank customers affected",
+      "detail": "The only count published so far",
+      "claim_id": "c010"
+    }
+  ],
+  "images": [
+    {
+      "id": "sbi-neo-notice",
+      "title": "SBI Neo Banking System's notice",
+      "file": "images/sbi-neo-notice.jpg",
+      "alt": "A white web page with the SBI Neo Banking System header, headed in large dark blue Japanese text 'On the leak of customer information through unauthorised access to a system we provide to financial institutions', dated 2026.12.17, with the first paragraphs of the notice below.",
+      "caption": "Screenshot of SBI Neo Banking System's notice, Dec 17, 2026",
+      "credit": "SBI Neo Banking System, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "388825d2dba08e8a387694dd12b3691188444ec99407765fb521fb9fe0f04d67",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "sections": [
+    { "type": "claims", "title": "Was SBI Neo Banking System hacked? What it says", "group": "hack", "open": true },
+    { "type": "questions", "title": "Questions people are asking", "open": true },
+    { "type": "claims", "title": "What data was taken?", "group": "data", "open": true },
+    { "type": "claims", "title": "How did the attacker get in?", "group": "how", "open": true },
+    { "type": "claims", "title": "Which banks use SBI Neo Banking System, and were they affected?", "group": "users", "open": true },
+    { "type": "claims", "title": "Was money taken?", "group": "money", "open": true },
+    { "type": "claims", "title": "Are the apps back?", "group": "service", "open": true },
+    { "type": "claims", "title": "What do SoftBank and HCL say?", "group": "platform", "open": true },
+    { "type": "claims", "title": "What is still not known?", "group": "open", "open": true },
+    { "type": "claims", "title": "About SBI Neo Banking System", "group": "about", "open": true },
+    { "type": "timeline", "title": "Timeline of the SBI Neo Banking System breach" }
+  ]
+}
