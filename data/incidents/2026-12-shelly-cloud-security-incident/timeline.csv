@@ -1,0 +1,4 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-12-16,,,inferred,"Attack attempts begin, according to an earlier Shelly post on Facebook described by heise",c010,"heise: by Friday, attempts had been seen for two days."
+t002,2026-12-17,,,stated,"Shelly finds that an unauthorised third party has got into part of the systems that run Shelly Cloud, and acts the same day to stop the access",c001,
+t003,2026-12-18T19:49:00+01:00,,,stated,"Shelly posts its security notice: account database backups reached, passwords to be changed, firmware updates paused",c002,"Time as shown on the forum post (Friday, 19:49), taken to be Central European Time."
