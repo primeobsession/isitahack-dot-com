@@ -1,4 +1,4 @@
 event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
-t001,2026-11-20T07:00:00-05:00,,,approximate,Tracker reports for Starbucks start to rise,c003,12 PM UTC on the Instatus page as read Dec 14 (3 PM UTC when read Nov 25).
+t001,2026-11-20T07:00:00-05:00,,,approximate,Tracker reports for Starbucks start to rise,c003,12 PM UTC on the Instatus page as read Dec 14 and Dec 20 (3 PM UTC when read Nov 25).
 t002,2026-11-20,,,stated,Starbucks acknowledges 'an issue with Mobile Order & Pay' and apologizes,c001,Time of day not stated.
-t003,2026-11-20T21:00:00-05:00,,,approximate,Tracker reports settle back to their usual level,c003,2 AM UTC Nov 21 on the Instatus page as read Dec 14 (9 PM UTC when read Nov 25).
+t003,2026-11-20T22:00:00-05:00,,,approximate,Tracker reports settle back to their usual level,c003,3 AM UTC Nov 21 on the Instatus page as read Dec 20 (2 AM UTC when read Dec 14; 9 PM UTC when read Nov 25).
