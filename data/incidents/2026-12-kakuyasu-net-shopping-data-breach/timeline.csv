@@ -1,0 +1,5 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-12-11T20:40:00+09:00,2026-12-11T22:47:00+09:00,,stated,"A third party exploits a flaw in the Kakuyasu Net Shopping customer system and takes customer details, HitoMile says; it detects the access at 10:27 pm and blocks it by 10:47 pm",c005,Japan time.
+t002,2026-12-14,,,stated,"HitoMile announces the breach of 1,291,116 accounts",c002,
+t003,2026-12-16,,,stated,"HitoMile's deadline for emailing every affected customer",c009,The date HitoMile gave in advance; whether every email went out by then has not been confirmed.
+t004,2026-12-18T09:00:00+09:00,,,stated,HitoMile adds to its notice and opens a free phone line for the breach,c009,
