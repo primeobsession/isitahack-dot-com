@@ -1,0 +1,145 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-gatherwell-lottery-websites-breach",
+  "title": "Gatherwell council and charity lottery websites breach, UK, Dec 2026",
+  "also_called": [
+    "the Gloucester Lottery data breach",
+    "the Gatherwell cyber incident"
+  ],
+  "subject": {
+    "name": "Gatherwell",
+    "kind": "online-service",
+    "about": "Gatherwell is a UK company, owned by the Australian lottery business Jumbo Interactive, that runs online fundraising lotteries for charities, community groups and local councils. Players buy weekly tickets on each organisation's own lottery website.",
+    "about_url": "https://www.jumbointeractive.com/solutions/gatherwell/"
+  },
+  "lead_image": "jumbo-gatherwell-notice",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "back",
+    "claim_id": "c003"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-09",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Gatherwell, Jumbo Interactive, Gloucester City Council, North Yorkshire Council, South Holland District Council, East Lindsey District Council, Boston Borough Council, Havant Borough Council, London & Zurich, Microsoft, the UK National Cyber Security Centre, the Australian Securities Exchange, Hits Radio, the BBC, the Local Democracy Reporting Service, Yahoo News, The Record, Reuters, The Daily Guardian, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "A UK company that runs online lotteries for councils and charities had a number of its lottery websites accessed; one council lottery says 3,086 players' details were affected. How many other lotteries and players were affected is not known, so the reach through its customers is not established.",
+  "who_is_affected": "Players of Gatherwell's council and charity lotteries. Gloucester City Council says 3,086 Gloucester Lottery players' details were affected; it is contacting them. Gatherwell says it has told every affected lottery client but has not named them. The websites have been up since Dec 10, 2026.",
+  "known": [
+    {
+      "text": "Gatherwell found unauthorised access to the administration functions of a number of its lottery websites on Dec 9, 2026, its owner Jumbo Interactive says.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Jumbo says the access is believed to be linked to an actively exploited Microsoft .NET Framework vulnerability.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "The affected websites were offline for about five hours overnight and back to normal on Dec 10, 2026, Jumbo says.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "Gatherwell has notified UK regulators and is working with its lottery clients to support affected players, Jumbo says.",
+      "claim_id": "c007"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many lotteries and players were affected beyond the Gloucester Lottery.",
+      "question_id": "q003"
+    },
+    {
+      "text": "What the intruders did with access to the websites' administration functions.",
+      "question_id": "q006"
+    },
+    {
+      "text": "Whether anyone outside the company has confirmed that no passwords or bank or card details were accessed.",
+      "question_id": "q002"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 9, 2026",
+      "label": "Access found",
+      "detail": "UK time",
+      "claim_id": "c001"
+    },
+    {
+      "value": "3,086",
+      "label": "Gloucester Lottery players affected",
+      "detail": "Current and former players, according to the council",
+      "claim_id": "c005"
+    },
+    {
+      "value": "About 5 hours",
+      "label": "Websites offline",
+      "detail": "Overnight; back on Dec 10, 2026",
+      "claim_id": "c003"
+    }
+  ],
+  "images": [
+    {
+      "id": "jumbo-gatherwell-notice",
+      "title": "Jumbo Interactive's announcement of the Gatherwell incident",
+      "file": "images/jumbo-gatherwell-notice.jpg",
+      "alt": "The top of a Jumbo Interactive ASX announcement dated 18 December 2026, headed 'Gatherwell UK cyber security incident', saying that on 9 December 2026 Gatherwell identified unauthorised access to the administration functions of a number of its lottery websites.",
+      "caption": "Screenshot of Jumbo Interactive's notice, Dec 18, 2026.",
+      "credit": "Jumbo Interactive, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "8dff3452c4c31123f46e936ef2ab2ae17ef375c4c00eb9dc9d439b41f6a04566",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was it a hack?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was affected?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who uses Gatherwell, and were they affected?",
+      "group": "users",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How far did it spread?",
+      "group": "impact",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What have Gatherwell, Jumbo and Gloucester said and done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Has Gatherwell had a breach before?",
+      "group": "background",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Gatherwell incident"
+    }
+  ]
+}
