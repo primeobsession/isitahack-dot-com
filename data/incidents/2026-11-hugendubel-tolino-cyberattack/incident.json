@@ -11,8 +11,8 @@
   "incident_type": "outage",
   "answer_group": "hack-stated",
   "service": {
-    "state": "partly-back",
-    "claim_id": "c022"
+    "state": "down",
+    "claim_id": "c024"
   },
   "lead_image": "hugendubel-marienplatz",
   "also_called": [
@@ -26,8 +26,8 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Regional",
-  "size_basis": "A major German bookseller with more than 100 stores had its web shop, service center, email and tolino e-book cloud offline for about a week from Nov 19, 2026. Number of affected customers not published.",
-  "who_is_affected": "Hugendubel and ebook.de customers and tolino e-reader owners who buy through them. The company says downloads and sync work again since Nov 27, 2026, and pickup orders and phone support since Dec 7; in-store reservations are not back. heise reports other tolino shops were not affected.",
+  "size_basis": "A major German bookseller with more than 100 stores: its web shop, service center and tolino e-book cloud were offline for about a week from Nov 19, 2026, and its web shop, app and downloads again from Dec 19. Number of affected customers not published.",
+  "who_is_affected": "Hugendubel and ebook.de customers and tolino e-reader owners who buy through them. Since a second attack on Dec 19, 2026 the web shop, app and e-book downloads are offline; e-books already on a device still work, shops are open and pickup orders go through customer service.",
   "known": [
     {
       "text": "A Hugendubel spokesperson told dpa it was a hacker attack in the night of Nov 18 to 19.",
@@ -42,15 +42,23 @@
       "claim_id": "c004"
     },
     {
-      "text": "Hugendubel says the tolino cloud, sync and email support work since Nov 27, and pickup orders and phone support since Dec 7.",
-      "claim_id": "c022"
+      "text": "Hugendubel says its online shop was hit by a second cyberattack in the night to Dec 19, 2026, and that unauthorised people got into selected online systems.",
+      "claim_id": "c023"
     },
     {
-      "text": "Free return labels are available again through a link on Hugendubel's help page, and return deadlines are extended.",
-      "claim_id": "c014"
+      "text": "Since then its web shop, app and e-book downloads have been offline; its bookshops are open.",
+      "claim_id": "c024"
     }
   ],
   "not_known": [
+    {
+      "text": "Whether customer data was taken in the December attack.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Whether the two attacks are linked.",
+      "question_id": "q008"
+    },
     {
       "text": "Whether it was ransomware.",
       "question_id": "q004"
@@ -64,7 +72,7 @@
       "question_id": "q006"
     },
     {
-      "text": "When reserving titles in stock at a shop will be possible again, and on which day the web shop returned."
+      "text": "When the web shop, app and e-book downloads will be back after the Dec 19 attack."
     }
   ],
   "figures": [
@@ -73,6 +81,12 @@
       "label": "Systems taken offline",
       "detail": "After an attack the night before, per the company",
       "claim_id": "c001"
+    },
+    {
+      "value": "Dec 19",
+      "label": "Shop offline again",
+      "detail": "After a second attack, per the company",
+      "claim_id": "c023"
     },
     {
       "value": "100+",
