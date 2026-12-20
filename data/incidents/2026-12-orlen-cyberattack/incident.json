@@ -17,17 +17,17 @@
   "answer_group": "hack-stated",
   "service": {
     "state": "partly-back",
-    "claim_id": "c043"
+    "claim_id": "c044"
   },
   "status": "monitoring",
   "incident_date": "2026-12-17",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Orlen, Orlen Unipetrol, Orlen Baltics Retail, Tauron, the Polish government, Reuters, LRT, BNS, TVN24, CyberDefence24, Polsat News, RMF24, Business Insider Polska, The Next Web, PAP, Polish Airports, TASR, ČT24, ČTK, OKO.press, Radio Zet, Onet, Rzeczpospolita, STVR, Gazeta.pl, Niebezpiecznik, Warsaw Chopin Airport, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Orlen, Orlen Unipetrol, Orlen Baltics Retail, Tauron, the Polish government, Reuters, LRT, BNS, TVN24, CyberDefence24, Polsat News, RMF24, Business Insider Polska, The Next Web, PAP, Polish Airports, TASR, ČT24, ČTK, OKO.press, Radio Zet, Onet, Rzeczpospolita, STVR, Gazeta.pl, Niebezpiecznik, Warsaw Chopin Airport, Hospodárske noviny, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Nation-level",
   "size_basis": "Poland's largest fuel and energy company, with nearly 2,000 petrol stations in Poland, says it was attacked; card payments, gas trading and stations in Lithuania, Slovakia and Czechia were affected, and the government convened a crisis team.",
-  "who_is_affected": "Drivers at Orlen stations in Poland, some of which could not take cards on Dec 17; Orlen said on Dec 18 its stations take cards. About 100 Slovak stations stayed shut on Dec 19; all 30 in Lithuania had reopened, Polish media say. Czech stations work normally; Warsaw airport had refuelling delays.",
+  "who_is_affected": "Drivers at Orlen stations in Poland, some of which could not take cards on Dec 17; Orlen said on Dec 18 its stations take cards. Only self-service stations in Slovakia had reopened by Dec 19; all 30 in Lithuania had. Czech stations work normally; Warsaw airport had refuelling delays.",
   "known": [
     {
       "text": "Orlen says a serious cyberattack hit its infrastructure on the morning of Dec 17, 2026.",
@@ -52,7 +52,7 @@
       "question_id": "q007"
     },
     {
-      "text": "When Orlen's stations in Slovakia will reopen; they were still closed at midday on Dec 19, 2026, with no date given."
+      "text": "When Orlen's staffed stations in Slovakia will reopen; only its self-service stations there had reopened by the evening of Dec 19, 2026."
     }
   ],
   "figures": [
@@ -65,7 +65,7 @@
     {
       "value": "30",
       "label": "Orlen stations shut in Lithuania",
-      "detail": "Dec 17; all had reopened by Dec 19, Polish media report",
+      "detail": "Dec 17; all had reopened by Dec 19",
       "claim_id": "c042"
     },
     {
