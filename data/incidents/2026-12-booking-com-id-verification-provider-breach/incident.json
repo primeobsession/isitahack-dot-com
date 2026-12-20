@@ -17,7 +17,7 @@
   "answer_group": "hack-stated",
   "status": "monitoring",
   "incident_date": "2026-12-16",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Booking.com, Booking Holdings, AU10TIX, ANP, BleepingComputer, Cyber Security News, tech-ish, NL Times, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Booking.com, Booking Holdings, AU10TIX, Coinbase, ANP, BleepingComputer, Cyber Security News, tech-ish, NL Times, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
@@ -40,7 +40,7 @@
   ],
   "not_known": [
     {
-      "text": "Which company the provider is, and which other organisations use it.",
+      "text": "Which company the provider is. AU10TIX, which outlets suggest, names Booking.com as a customer and says it was breached in November; Coinbase says that breach reached its customers.",
       "question_id": "q002"
     },
     {
@@ -115,6 +115,12 @@
       "type": "claims",
       "title": "Who is the provider?",
       "group": "context",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who uses AU10TIX, and were they affected?",
+      "group": "users",
       "open": true
     },
     {
