@@ -1,7 +1,8 @@
 source_id,source_url,source_name,source_tier,independence_group,source_date,retrieved_at,archive_url,link_status,last_checked
-s001,https://redis.io/blog/security-incident-redis-development-systems-122026/,"Redis: Security Incident: Update on Redis development systems and software releases (Dec 16, last updated Dec 17 2026)",1,redis,2026-12-16T16:14:00+00:00,2026-12-18T07:31:59-05:00,,ok,2026-12-18T07:31:59-05:00
+s001,https://redis.io/blog/security-incident-redis-development-systems-122026/,"Redis: Security Incident: Update on Redis development systems and software releases (Dec 16, last updated Dec 17 2026)",1,redis,2026-12-16T16:14:00+00:00,2026-12-18T07:31:59-05:00,,ok,2026-12-20T15:13:27-05:00
 s002,https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html,"The Hacker News: Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key, Dec 16",2,thehackernews,2026-12-16,2026-12-18T07:31:59-05:00,,ok,2026-12-18T07:31:59-05:00
-s003,https://redis.io/customers/ulta-beauty/,"Redis case study: Ulta Beauty builds digital store of the future with Redis Cloud",1,redis,,2026-12-18T07:31:59-05:00,,ok,2026-12-18T07:31:59-05:00
-s004,https://redis.io/customers/sonyliv/,"Redis case study: SonyLIV processes two billion viewer entries in under 30 milliseconds",1,redis,,2026-12-18T07:31:59-05:00,,ok,2026-12-18T07:31:59-05:00
-s005,https://redis.io/customers/plivo/,"Redis case study: Plivo optimizes infrastructure and performance with Active-Active Redis",1,redis,,2026-12-18T07:31:59-05:00,,ok,2026-12-18T07:31:59-05:00
-s006,https://news.ycombinator.com/item?id=50923985,"Hacker News: discussion of Redis's incident post",5,hn,2026-12-16,2026-12-18T07:31:59-05:00,,ok,2026-12-18T07:31:59-05:00
+s003,https://redis.io/customers/ulta-beauty/,Redis case study: Ulta Beauty builds digital store of the future with Redis Cloud,1,redis,,2026-12-18T07:31:59-05:00,,ok,2026-12-18T07:31:59-05:00
+s004,https://redis.io/customers/sonyliv/,Redis case study: SonyLIV processes two billion viewer entries in under 30 milliseconds,1,redis,,2026-12-18T07:31:59-05:00,,ok,2026-12-18T07:31:59-05:00
+s005,https://redis.io/customers/plivo/,Redis case study: Plivo optimizes infrastructure and performance with Active-Active Redis,1,redis,,2026-12-18T07:31:59-05:00,,ok,2026-12-18T07:31:59-05:00
+s006,https://news.ycombinator.com/item?id=50923985,Hacker News: discussion of Redis's incident post,5,hn,2026-12-16,2026-12-18T07:31:59-05:00,,ok,2026-12-18T07:31:59-05:00
+s007,https://redis.io/docs/latest/operate/oss_and_stack/install/install-stack/apt/,Redis documentation: Install Redis Open Source on Linux with APT (signing key change notice),1,redis,,2026-12-20T15:13:27-05:00,,ok,2026-12-20T15:13:27-05:00
