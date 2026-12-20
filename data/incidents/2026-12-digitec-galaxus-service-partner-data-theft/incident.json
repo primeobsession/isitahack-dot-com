@@ -1,0 +1,140 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-digitec-galaxus-service-partner-data-theft",
+  "title": "Digitec Galaxus customer data stolen from a device insurance partner, Dec 2026",
+  "also_called": [
+    "the Galaxus Syntax hack",
+    "the second Galaxus partner data leak"
+  ],
+  "subject": {
+    "name": "Digitec Galaxus",
+    "kind": "online-service",
+    "about": "Digitec Galaxus is the biggest online retailer in Switzerland, 70% owned by Migros. It runs the Digitec electronics shop and the Galaxus online department store in Switzerland and neighbouring EU countries.",
+    "about_url": "https://en.wikipedia.org/wiki/Digitec_Galaxus"
+  },
+  "lead_image": "galaxus-wohlen-warehouse",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-18",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Digitec Galaxus, Migros, the Federal Data Protection and Information Commissioner, watson, Inside IT, SwissCybersecurity.net, the AWP news agency, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Galaxus is Switzerland's biggest online retailer; the theft concerns customers who bought device insurance through it. The attackers claim 450,000 records, which Galaxus has not confirmed.",
+  "who_is_affected": "Galaxus and Digitec customers who took out device insurance, such as phone cover, through the shops before 2024. Galaxus is informing those who may be affected. Be wary of texts, calls or emails asking for personal or payment details.",
+  "known": [
+    {
+      "text": "Galaxus says its customers' data was stolen in a cyberattack on a former service partner.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Everyone in the attackers' sample had a contract with that partner through Galaxus or Digitec, Galaxus says.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "A sample of eight records from 2019 held names, addresses, emails, birth dates and phone numbers, Galaxus says.",
+      "claim_id": "c005"
+    },
+    {
+      "text": "Galaxus is informing customers who may be affected and has told the federal data protection commissioner.",
+      "claim_id": "c008"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many customers are affected; 450,000 is the attackers' claim.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Which company the service partner is.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Whether the data will be published; the group has threatened to do so at Christmas."
+    }
+  ],
+  "figures": [
+    {
+      "value": "450,000",
+      "label": "Records the attackers claim",
+      "detail": "Not confirmed by Galaxus",
+      "claim_id": "c004"
+    },
+    {
+      "value": "2024",
+      "label": "Partnership ended",
+      "detail": "So the data is likely older, Galaxus says",
+      "claim_id": "c007"
+    },
+    {
+      "value": "Dec 18",
+      "label": "Theft confirmed",
+      "detail": "2026, by Galaxus",
+      "claim_id": "c001"
+    }
+  ],
+  "images": [
+    {
+      "id": "galaxus-wohlen-warehouse",
+      "title": "Digitec Galaxus warehouse in Wohlen",
+      "file": "images/galaxus-wohlen-warehouse.jpg",
+      "alt": "Inside a large warehouse: a long conveyor belt carrying parcels runs between packing stations with computer screens and wire shelving, with staff working at the stations.",
+      "caption": "Packing stations at the Digitec Galaxus warehouse in Wohlen, Switzerland, in 2019. The warehouse is not known to be involved in this incident.",
+      "credit": "Rednaxela3, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Wohlen26.jpg",
+      "sha256": "966984e9e8d1c3e92a198d8bf67073ac9c119528abce3e81924f980909c6d5f7",
+      "width": 1920,
+      "height": 1281
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What does Galaxus say happened?",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What do the attackers claim?",
+      "group": "claim",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who is affected?",
+      "group": "who",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has Galaxus done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Has this happened before?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Galaxus partner data theft"
+    }
+  ]
+}
