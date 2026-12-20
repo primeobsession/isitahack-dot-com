@@ -33,12 +33,12 @@
   "answer_group": "hack-stated",
   "status": "monitoring",
   "incident_date": "2026-12-08",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by bravesoft, eventos, Oriental Land, Tokyo Disney Resort, Milial Resort Hotels, Maihama Resort Line, Chugoku Shimbun, Everidge, TechGALA Japan, Aichi Prefecture, the Hokkaido Marathon organising committee, NHK, Kyodo News, Chunichi Shimbun, Daily Sports, MediaDogs, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by bravesoft, eventos, Oriental Land, Tokyo Disney Resort, Milial Resort Hotels, Maihama Resort Line, Chugoku Shimbun, Hiroshima City, Everidge, TechGALA Japan, Aichi Prefecture, the Hokkaido Marathon organising committee, NHK, Kyodo News, Chunichi Shimbun, Daily Sports, MediaDogs, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "bravesoft says about 1.98 million records of members registered for events run by 74 client companies may have leaked. How many separate people that is, and which companies beyond the four that have spoken, is not known.",
+  "size_basis": "bravesoft says about 1.98 million records of members registered for events run by 74 client companies may have leaked. How many separate people that is, and which companies beyond those that have spoken, is not known.",
   "who_is_affected": "People who signed up for events, fan-club services or ticket draws run through eventos by 74 organisations in Japan, including some Tokyo Disney Resort services. They are to be contacted. bravesoft says card numbers and passwords were not taken; beware of fake messages.",
   "known": [
     {
@@ -58,7 +58,7 @@
       "claim_id": "c013"
     },
     {
-      "text": "bravesoft has consulted the police and says it will report to Japan's privacy regulator.",
+      "text": "bravesoft has consulted the police, sent a preliminary report to Japan's privacy regulator on Dec 14, 2026 and plans a final report by Feb 8, 2027.",
       "claim_id": "c010"
     }
   ],
@@ -72,7 +72,7 @@
       "question_id": "q006"
     },
     {
-      "text": "Which of the 74 client companies are affected, beyond the four that have said so."
+      "text": "Which of the 74 client companies are affected, beyond those that have said so, and how many separate people."
     },
     {
       "text": "What data was altered, and for which clients."
@@ -82,7 +82,7 @@
     {
       "value": "1.98 million",
       "label": "Records that may have leaked",
-      "detail": "Confirmed so far; may change",
+      "detail": "Counting repeats; may change",
       "claim_id": "c004"
     },
     {
