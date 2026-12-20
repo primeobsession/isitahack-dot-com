@@ -37,8 +37,8 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Regional",
-  "size_basis": "A Queensland state government department. About 11,300 documents were accessed, the government says, including court files that name victims; how many people are named in them is not yet known.",
-  "who_is_affected": "People named in Department of Justice documents, including some Beenleigh Magistrates Court files and liquor and gaming regulation records. The government says it is working to identify and notify them. Be wary of calls, texts or emails that mention the incident and ask for details.",
+  "size_basis": "A Queensland state government department. The government said about 11,300 documents were accessed, and on Dec 18 the Attorney-General put it at more than 11,600 files, including court files on 199 victims of crime; reviews continue.",
+  "who_is_affected": "People named in Department of Justice documents, including 199 victims of crime in Beenleigh Magistrates Court cases and people in liquor and gaming records. The government says it is contacting them directly. Be wary of calls, texts or emails that mention the incident and ask for details.",
   "known": [
     {
       "text": "The Queensland Government says a cyber incident targeted the Department of Justice after a phishing scam.",
@@ -71,10 +71,10 @@
       "question_id": "q003"
     },
     {
-      "text": "How many people are named in the documents."
+      "text": "How many people in all are named in the documents; more victims than the 199 found so far have not been ruled out."
     },
     {
-      "text": "The final document count once duplicates are cross-checked."
+      "text": "The final count of files and what they contain, once further reviews are finished."
     },
     {
       "text": "Whether anyone outside the government has confirmed that other databases were not affected."
@@ -82,16 +82,16 @@
   ],
   "figures": [
     {
-      "value": "11,300",
-      "label": "Documents accessed",
-      "detail": "The government's Dec 12 figure, up from 11,200",
-      "claim_id": "c003"
+      "value": "11,600+",
+      "label": "Files accessed",
+      "detail": "The Attorney-General's Dec 18 figure, reported by ABC",
+      "claim_id": "c020"
     },
     {
-      "value": "12",
-      "label": "Sensitive court matters",
-      "detail": "Found so far, up from three",
-      "claim_id": "c005"
+      "value": "199",
+      "label": "Victims of crime",
+      "detail": "Details in Beenleigh court files, reported Dec 18",
+      "claim_id": "c020"
     },
     {
       "value": "Dec 9, 2026",
