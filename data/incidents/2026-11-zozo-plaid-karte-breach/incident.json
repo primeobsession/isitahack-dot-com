@@ -23,16 +23,16 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "About 15.18 million ZOZOTOWN users and 13.93 million WEAR users, per ZOZO. The two groups overlap by an unpublished amount. The same vendor breach hit hundreds of other companies. Separately, up to about 5.94 million people's order data may have leaked from ZOZO's own systems.",
-  "who_is_affected": "ZOZOTOWN and WEAR by ZOZO users, including former ZOZOTOWN members, and current and former staff of brands on ZOZOTOWN. Leaked: member ID, age, gender, postal code; for about 47,000, also display name, email and phone. Passwords were not, per ZOZO. Expect fake emails and texts.",
+  "size_basis": "About 15.24 million ZOZOTOWN users and 13.93 million WEAR users, per ZOZO. The two groups overlap by an unpublished amount. The same vendor breach hit hundreds of other companies. Separately, up to about 5.94 million people's order data may have leaked from ZOZO's own systems.",
+  "who_is_affected": "ZOZOTOWN and WEAR by ZOZO users, including former ZOZOTOWN members, staff of brands on ZOZOTOWN and 673 ZOZO staff. Leaked: member ID, age, gender, postal code; for about 47,000, also display name, email and phone. Passwords were not, per ZOZO. Expect fake emails and texts.",
   "known": [
     {
       "text": "An outside party got into PLAID's KARTE service on Nov 13, and ZOZO data held there leaked.",
       "claim_id": "c001"
     },
     {
-      "text": "About 15.18M ZOZOTOWN users (former members too) had member ID, age, gender and postal code leaked.",
-      "claim_id": "c003"
+      "text": "About 15.24M ZOZOTOWN users (former members too) had data leaked: member ID, age, gender and postal code, or member ID alone for about 63,000 found later.",
+      "claim_id": "c050"
     },
     {
       "text": "About 13.93M WEAR users and about 24,000 brand staff were also hit.",
@@ -66,10 +66,10 @@
   ],
   "figures": [
     {
-      "value": "15.18M",
+      "value": "15.24M",
       "label": "ZOZOTOWN users",
-      "detail": "Former members included, per ZOZO",
-      "claim_id": "c003"
+      "detail": "Former members included, per ZOZO (Dec 9)",
+      "claim_id": "c050"
     },
     {
       "value": "13.93M",
