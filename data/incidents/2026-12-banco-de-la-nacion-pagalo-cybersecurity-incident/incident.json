@@ -1,0 +1,135 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-banco-de-la-nacion-pagalo-cybersecurity-incident",
+  "title": "Banco de la Nación Págalo.pe cybersecurity incident, Peru, Dec 2026",
+  "also_called": [
+    "the Págalo.pe suspension",
+    "the Págalo.pe outage"
+  ],
+  "subject": {
+    "name": "Banco de la Nación",
+    "kind": "finance",
+    "about": "Banco de la Nación is Peru's state-owned bank, attached to the Ministry of Economy and Finance. It provides banking services to the government, collects taxes and makes payments, and runs Págalo.pe, a website and app for paying fees, fines and taxes owed to public bodies.",
+    "about_url": "https://www.gob.pe/institucion/bn/institucional"
+  },
+  "lead_image": "pagalo-gob-pe-page",
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "service": {
+    "state": "down",
+    "claim_id": "c005"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-08",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Banco de la Nación, the Government of Peru, Reniec, Sunarp, Sunedu, Caretas, NTN24, Diario Correo, Infobae, La República, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Págalo.pe is the national online channel for paying fees to some 60 public bodies across Peru, run by the state bank, and it has been suspended since mid-December 2026. Whether anyone's data was affected is not known.",
+  "who_is_affected": "People in Peru who pay fees for public procedures online, such as ID cards, passports and certificates. Until Págalo.pe returns they can pay at Banco de la Nación agencies, through Agentes BN or cash machines for some fees, or by each body's own channels.",
+  "known": [
+    {
+      "text": "Banco de la Nación says it detected a cybersecurity incident on Págalo.pe on Dec 8, 2026 and suspended access to the platform as a precaution.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The bank says it told the competent authorities.",
+      "claim_id": "c004"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What kind of incident it was, and whether anyone got into the platform.",
+      "question_id": "q001"
+    },
+    {
+      "text": "Whether users' personal or card data was exposed.",
+      "question_id": "q004"
+    },
+    {
+      "text": "When Págalo.pe will be back.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Whether anyone besides the bank has confirmed that no customer money was affected.",
+      "question_id": "q002"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 8",
+      "label": "Incident detected",
+      "detail": "2026, by the bank's statement",
+      "claim_id": "c001"
+    },
+    {
+      "value": "60",
+      "label": "Public bodies whose fees it takes",
+      "detail": "More than 7,000 procedures, per Infobae",
+      "claim_id": "c007"
+    },
+    {
+      "value": "Not given",
+      "label": "Date for Págalo.pe's return",
+      "detail": "Still suspended on Dec 19, 2026",
+      "claim_id": "c005"
+    }
+  ],
+  "images": [
+    {
+      "id": "pagalo-gob-pe-page",
+      "title": "Banco de la Nación's Págalo.pe page on the Peruvian government portal",
+      "file": "images/pagalo-gob-pe-page.jpg",
+      "alt": "The top of a gob.pe web page with the breadcrumb 'Inicio > El Estado > MEF > BN', the heading 'Pagar online trámites y servicios del Estado - Págalo.pe', a button 'Ir al servicio', and text saying the platform developed by Banco de la Nación lets people pay fees, fines and services of public bodies.",
+      "caption": "Screenshot of Banco de la Nación's Págalo.pe page on gob.pe, Dec 20, 2026. The bank's own incident notice could not be opened from here.",
+      "credit": "Banco de la Nación, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "1538fdcc90f00e8191ae3a5467b9fc95594cd065b77769845b75dccd9155f2a3",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Págalo.pe hacked?",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is Págalo.pe down, and when will it be back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who is affected, and was any money taken?",
+      "group": "impact",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has the bank done, and who has it told?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "About Banco de la Nación and Págalo.pe",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Págalo.pe suspension"
+    }
+  ]
+}
