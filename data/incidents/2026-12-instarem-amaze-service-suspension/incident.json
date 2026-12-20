@@ -32,7 +32,7 @@
   "answer_group": "unclear",
   "service": {
     "state": "down",
-    "claim_id": "c004"
+    "claim_id": "c010"
   },
   "status": "monitoring",
   "incident_date": "2026-12-03",
@@ -41,8 +41,8 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "Every Instarem and amaze service is suspended, so customers cannot log in, send money or pay with the amaze card, which The Straits Times says is widely used by Singapore residents for spending abroad. Instarem has not said how many customers it has.",
-  "who_is_affected": "Instarem customers who send money abroad through its app or website, and people who pay with the amaze card. They cannot log in, make transfers or use the card until services return; Instarem asks them to use another way to pay meanwhile.",
+  "size_basis": "Every Instarem and amaze service has been off since Dec 5, 2026, and consumer services close for good on Jan 31, 2027. The Straits Times says the amaze card is widely used by Singapore residents for spending abroad. Instarem has not said how many customers it has.",
+  "who_is_affected": "Instarem customers who send money abroad through its app or website, and people who pay with the amaze card. Transfers and the card will not work again: consumer services close on Jan 31, 2027, balances are refunded by PayNow, and the app shows past transactions until then.",
   "known": [
     {
       "text": "Instarem told customers on Dec 5, 2026 that it suspended all its services as a precaution after detecting irregular activity in its systems.",
@@ -55,6 +55,10 @@
     {
       "text": "It first cited maintenance on Dec 3 and suspended amaze card payments on the morning of Dec 4.",
       "claim_id": "c005"
+    },
+    {
+      "text": "On Dec 18, 2026 Instarem said its services for individual customers, including the amaze card, will close for good on Jan 31, 2027, with balances refunded in full.",
+      "claim_id": "c010"
     }
   ],
   "not_known": [
@@ -67,8 +71,7 @@
       "question_id": "q004"
     },
     {
-      "text": "When services will return.",
-      "question_id": "q003"
+      "text": "Whether the irregular activity had any part in the decision to close."
     }
   ],
   "figures": [
@@ -83,6 +86,12 @@
       "label": "Irregular activity disclosed",
       "detail": "in an email to customers",
       "claim_id": "c001"
+    },
+    {
+      "value": "Jan 31, 2027",
+      "label": "Consumer services close",
+      "detail": "announced Dec 18, 2026",
+      "claim_id": "c010"
     }
   ],
   "sections": [
