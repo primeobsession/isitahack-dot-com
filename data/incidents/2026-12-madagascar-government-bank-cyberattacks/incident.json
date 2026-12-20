@@ -1,0 +1,160 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-madagascar-government-bank-cyberattacks",
+  "title": "Cyberattacks on Madagascar's finance ministry, banks and public websites, Dec 2026",
+  "also_called": [
+    "the Madagascar cyberattacks",
+    "the MEF Madagascar cyberattack",
+    "the BNI app suspension"
+  ],
+  "subject": {
+    "name": "Madagascar",
+    "kind": "government",
+    "about": "Madagascar is an island country in the Indian Ocean off the southeastern coast of Africa. Its capital and largest city is Antananarivo.",
+    "about_url": "https://en.wikipedia.org/wiki/Madagascar"
+  },
+  "lead_image": "antananarivo-lake-anosy",
+  "incident_type": "attack",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c005"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-10",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Government of Madagascar, its Ministry of Economy and Finance, Banky Foiben'i Madagasikara, BNI Madagascar, the Commission électorale nationale indépendante, the Police nationale, RFI, L'Express de Madagascar, NewsMada, Madagascar Tribune, Midi Madagasikara, Deutsche Welle, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Nation-level",
+  "size_basis": "The national finance ministry, the electoral commission, the national police and banks across the country are involved, and the central bank warned the whole financial sector. How much was actually broken into, and whether data was taken, is not known.",
+  "who_is_affected": "People in Madagascar who declare or pay taxes online, apply to join the voter roll online, book passport appointments online, or bank with BNI through its app. Bank branches stay open and passport files are still handled in person. Other banks' online services may be briefly limited.",
+  "known": [
+    {
+      "text": "Madagascar's finance ministry says it was hit by a cyberattack on its computer systems, announced on Dec 10, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The central bank and the country's financial institutions said on Dec 14 that a wave of cyberattacks was targeting public and financial institutions.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "The ministry took several online platforms offline, including two for declaring and paying taxes.",
+      "claim_id": "c004"
+    },
+    {
+      "text": "The electoral commission suspended its website, halting online voter registration, and the national police suspended theirs.",
+      "claim_id": "c005"
+    },
+    {
+      "text": "BNI Madagascar suspended its app and other digital services, with no date to restore them.",
+      "claim_id": "c007"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Which institutions besides the finance ministry were actually broken into, and who is behind the attacks.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Whether personal data was taken; one outlet reports, from unnamed sources, that some has been posted online.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Whether the tax platforms, online voter registration and the BNI app are back; no announcement was found by Dec 20, 2026.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Whether the attacks caused the delay to civil servants' December pay.",
+      "question_id": "q005"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 10",
+      "label": "Finance ministry says it was hit",
+      "detail": "2026",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Dec 14",
+      "label": "Central bank warns of a wave of attacks",
+      "detail": "With all the country's financial institutions",
+      "claim_id": "c002"
+    },
+    {
+      "value": "2",
+      "label": "Online tax platforms suspended",
+      "detail": "Among several finance ministry platforms",
+      "claim_id": "c004"
+    }
+  ],
+  "images": [
+    {
+      "id": "antananarivo-lake-anosy",
+      "title": "Lake Anosy in central Antananarivo",
+      "file": "images/antananarivo-lake-anosy.jpg",
+      "alt": "A view over Antananarivo: a lake with a monument on an island in the middle, surrounded by trees, office blocks and houses, with hills in the distance.",
+      "caption": "Lake Anosy in central Antananarivo, Madagascar's capital, in 2013. A general view of the city, not a place involved in this incident.",
+      "credit": "Lemurbaby, CC BY-SA 3.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:View_of_lake_anosy_in_Antananarivo_Madagascar_2013.JPG",
+      "sha256": "8fab29c2930fe09bb3d0a3d81969a7f0b461d0e7a739eda81ee81a3d81f7204d",
+      "width": 1280,
+      "height": 960
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Were Madagascar's institutions hit by cyberattacks?",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What went down, and is it back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was personal data taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Did it delay civil servants' pay?",
+      "group": "salaries",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who is behind it?",
+      "group": "theory",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has the government done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is still not known?",
+      "group": "open",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Madagascar cyberattacks"
+    }
+  ]
+}
