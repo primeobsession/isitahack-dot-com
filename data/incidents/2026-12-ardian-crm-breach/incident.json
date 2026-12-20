@@ -1,0 +1,108 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-ardian-crm-breach",
+  "title": "Ardian cybersecurity incident and CRM breach, Dec 2026",
+  "also_called": [
+    "the Ardian cyberattack",
+    "the Ardian WhiteArmor breach"
+  ],
+  "subject": {
+    "name": "Ardian",
+    "kind": "finance",
+    "about": "Ardian is a Paris-based private markets investment firm. It manages or advises about $200 billion for governments, institutions, pension funds and wealthy investors.",
+    "about_url": "https://www.ardian.com/firm"
+  },
+  "lead_image": "ardian-notice",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-17",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Ardian, Reuters, Euronext, AFP, MoneyVox, France's Autorité des marchés financiers, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Ardian is one of France's largest investment firms, with about $200 billion managed or advised for investors around the world. It has not said how many people's details were in the system that was accessed.",
+  "who_is_affected": "People whose details Ardian holds in its customer relationship system, such as investors' and partners' contacts, Ardian says, including people in Korea. It has not said how many. It asks everyone to be wary of messages claiming to come from Ardian and to check them with a known Ardian contact.",
+  "known": [
+    {
+      "text": "Ardian says an unauthorised third party accessed its customer relationship management system; it found this at 8:50 AM Paris time on Dec 17, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says names, job titles, business contact details and email correspondence may have leaked.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "It says it is responding to a major cybersecurity incident involving some internal systems, and is in contact with the authorities.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "It warns of fraudulent messages impersonating it.",
+      "claim_id": "c010"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether data was copied out, and how much. The 500 GB figure is the group's claim; Reuters could not verify it.",
+      "question_id": "q003"
+    },
+    {
+      "text": "How many people's details were in the system, and whose.",
+      "question_id": "q002"
+    },
+    {
+      "text": "How the intruder got in."
+    },
+    {
+      "text": "Whether the Trustview investor platform, unavailable on Dec 17, is back.",
+      "question_id": "q005"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 17",
+      "label": "Intrusion found",
+      "detail": "8:50 AM Paris time, by Ardian's account",
+      "claim_id": "c001"
+    },
+    {
+      "value": "500 GB+",
+      "label": "Data the group claims to hold",
+      "detail": "WhiteArmor's claim, not verified",
+      "claim_id": "c005"
+    },
+    {
+      "value": "$10M",
+      "label": "Ransom demanded",
+      "detail": "The group's demand, deadline Jan 5",
+      "claim_id": "c005"
+    }
+  ],
+  "images": [
+    {
+      "id": "ardian-notice",
+      "title": "Ardian's notice of the cybersecurity incident",
+      "file": "images/ardian-notice.jpg",
+      "alt": "The top of Ardian's website: a grey 'Cybersecurity incident alert' banner warning of fraudulent messages, a link for Korean individuals, the red ARDIAN logo and menu, a photo of a street lamp, and the start of the notice in Korean.",
+      "caption": "Screenshot of Ardian's notice, Dec 20, 2026",
+      "credit": "Ardian, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "796225f793329f657a95b2976d268744b55480f4597b4c7ef787ecf104c10bae",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "sections": [
+    { "type": "claims", "title": "Was Ardian hacked? What the firm says", "group": "hack", "open": true },
+    { "type": "questions", "title": "Questions people are asking", "open": true },
+    { "type": "claims", "title": "What data may have been exposed?", "group": "data", "open": true },
+    { "type": "claims", "title": "What does the group behind the claim say?", "group": "claim", "open": true },
+    { "type": "claims", "title": "Who is affected, and what should they do?", "group": "scope", "open": true },
+    { "type": "claims", "title": "What have the authorities said?", "group": "authorities", "open": true },
+    { "type": "claims", "title": "What is still not known?", "group": "open", "open": true },
+    { "type": "claims", "title": "About Ardian", "group": "about", "open": true },
+    { "type": "timeline", "title": "Timeline of the Ardian incident" }
+  ]
+}
