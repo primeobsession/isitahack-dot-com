@@ -1,0 +1,110 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-bank-islam-outage-malaysia-payment-limit",
+  "title": "Bank Islam online banking outage and Malaysia's RM10,000 payment limit, Dec 2026",
+  "also_called": [
+    "the BIMB Mobile outage",
+    "the DuitNow RM10,000 limit"
+  ],
+  "subject": {
+    "name": "Bank Islam",
+    "kind": "finance",
+    "about": "Bank Islam Malaysia Berhad is a bank in Malaysia listed on the stock exchange. Its customers bank online through its BIMB Web site and BIMB Mobile app.",
+    "about_url": "https://www.bankislam.com/corporate-info/about-us/"
+  },
+  "lead_image": "bankislam-notice",
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "service": {
+    "state": "down",
+    "claim_id": "c002"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-18",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Bank Islam, PayNet, the Association of Banks in Malaysia, the Association of Islamic Banking and Financial Institutions Malaysia, the Association of Development Finance Institutions of Malaysia, Bank Negara Malaysia, Malaysia's National Security Council, the National Cyber Security Agency, Standard Chartered, The Edge Malaysia, The Star, Free Malaysia Today, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Bank Islam's online banking has been unavailable to its customers across Malaysia since about Dec 18, 2026, and the RM10,000 limit on DuitNow and Instant Transfer payments applies to every bank customer in the country.",
+  "who_is_affected": "Bank Islam customers cannot bank online; ATMs, cards and branches still work, the bank says. Every bank customer in Malaysia can send at most RM10,000 per DuitNow or Instant Transfer payment; larger payments can go through Interbank GIRO or RENTAS.",
+  "known": [
+    {
+      "text": "Bank Islam's BIMB Web and BIMB Mobile online banking became unavailable around Dec 18, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "On Dec 20 Bank Islam said BIMB Mobile was temporarily unavailable while it restores services in stages.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Bank Islam says it is carrying out additional security measures and system checks.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "Since Dec 19, DuitNow Transfer, DuitNow QR and Instant Transfer payments are limited to RM10,000 each at every Malaysian bank, until further notice.",
+      "claim_id": "c006"
+    },
+    {
+      "text": "Malaysia's National Security Council is raising the national cyber threat level to caution from Dec 24.",
+      "claim_id": "c008"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What caused Bank Islam's outage, and whether an attack was involved.",
+      "question_id": "q001"
+    },
+    {
+      "text": "When BIMB Web and BIMB Mobile will be fully back."
+    },
+    {
+      "text": "How long the RM10,000 limit will last.",
+      "question_id": "q004"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 18",
+      "label": "Online banking unavailable",
+      "detail": "BIMB Web and BIMB Mobile, about this date",
+      "claim_id": "c001"
+    },
+    {
+      "value": "RM10,000",
+      "label": "Limit per transfer",
+      "detail": "All Malaysian banks, from Dec 19",
+      "claim_id": "c006"
+    },
+    {
+      "value": "Dec 24",
+      "label": "Threat level raised to caution",
+      "detail": "National Security Council",
+      "claim_id": "c008"
+    }
+  ],
+  "images": [
+    {
+      "id": "bankislam-notice",
+      "title": "Bank Islam's notice of the BIMB Mobile disruption, Dec 20, 2026",
+      "file": "images/bankislam-notice.jpg",
+      "alt": "The top of a Bank Islam notice with the Bank Islam logo, a red 'Important notice' tab and the heading 'Notice of temporary BIMB Mobile service disruption for progressive service restoration', saying BIMB Mobile is currently temporarily unavailable.",
+      "caption": "Screenshot of Bank Islam's notice, Dec 20, 2026",
+      "credit": "Bank Islam, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "bce013a5fed16b2c19b74c14730081d50d9c7bc97540a40882e38e110ef13541",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "sections": [
+    { "type": "claims", "title": "Was it a cyberattack? What Bank Islam says", "group": "cause", "open": true },
+    { "type": "questions", "title": "Questions people are asking", "open": true },
+    { "type": "claims", "title": "What went down, and is it back?", "group": "outage", "open": true },
+    { "type": "claims", "title": "Why is there an RM10,000 limit?", "group": "limit", "open": true },
+    { "type": "claims", "title": "What have the authorities said?", "group": "authorities", "open": true },
+    { "type": "claims", "title": "About Bank Islam", "group": "about", "open": true },
+    { "type": "timeline", "title": "Timeline of the Bank Islam outage and the payment limit" }
+  ]
+}
