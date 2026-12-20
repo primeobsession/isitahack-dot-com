@@ -33,8 +33,8 @@
   "status": "monitoring",
   "incident_date": "2026-11-26",
   "service": {
-    "state": "down",
-    "claim_id": "c010"
+    "state": "partly-back",
+    "claim_id": "c018"
   },
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by easyDNS, Amazon Web Services, BleepingComputer, the National Vulnerability Database, or anyone else named.",
   "main_question_id": "q001",
@@ -53,8 +53,8 @@
       "claim_id": "c002"
     },
     {
-      "text": "easyDNS switched off its easyRoute53 service on Nov 26; it expected it back on Nov 30 but had not said by Dec 18 that it was.",
-      "claim_id": "c010"
+      "text": "easyDNS switched off its easyRoute53 service on Nov 26, 2026; it says the service was back online by Dec 1. Its crypto payments are still offline.",
+      "claim_id": "c018"
     },
     {
       "text": "easyDNS is forcing all customers to reset their control panel password and promises a fuller post-mortem.",
@@ -69,6 +69,10 @@
     {
       "text": "Which organisations use easyDNS and whether any of them was affected.",
       "question_id": "q005"
+    },
+    {
+      "text": "What the post-mortem will say about how the attacker got in. easyDNS said on Dec 18, 2026 that it will likely be out in the New Year.",
+      "question_id": "q004"
     }
   ],
   "figures": [
