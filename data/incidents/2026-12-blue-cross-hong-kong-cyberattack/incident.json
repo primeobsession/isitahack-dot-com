@@ -1,0 +1,133 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-blue-cross-hong-kong-cyberattack",
+  "title": "Blue Cross Hong Kong cyberattack and online services suspension, Dec 2026",
+  "also_called": [
+    "the Blue Cross app outage",
+    "the Blue Cross insurance cyberattack"
+  ],
+  "subject": {
+    "name": "Blue Cross Hong Kong",
+    "kind": "finance",
+    "about": "Blue Cross (Asia-Pacific) Insurance is a Hong Kong insurer and a subsidiary of AIA Group. It sells medical, travel and general insurance to individuals and companies.",
+    "about_url": "https://www.bluecross.com.hk/en/AboutBlueCross/Information/CompanyProfile"
+  },
+  "lead_image": "blue-cross-about-page",
+  "incident_type": "outage",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-16",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Blue Cross (Asia-Pacific) Insurance, AIA Group, The Standard, RTHK, the South China Morning Post, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "Blue Cross insures individuals and companies across Hong Kong, and every one of its online platforms and its app was suspended. It has not said how many customers it has, and says it has no evidence so far that customer data was accessed.",
+  "who_is_affected": "Blue Cross customers in Hong Kong who use its online customer portal or the Blue Cross HK app to manage policies, make claims, renew or use an electronic medical card. Blue Cross has not said whether existing cover or claims already made are affected.",
+  "known": [
+    {
+      "text": "Blue Cross says it found a cyberattack on its computer systems on Dec 16, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says it suspended all its digital platforms and mobile apps, and will restore them once it confirms its systems are secure. It gave no date.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether the online platforms and the app are working again; no statement that they are back was found by Dec 20, 2026.",
+      "question_id": "q003"
+    },
+    {
+      "text": "What kind of attack it was, which systems it reached, and who was behind it.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Whether any customer data was taken, beyond Blue Cross's word that it has found no evidence of it so far.",
+      "question_id": "q002"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 16",
+      "label": "Attack found",
+      "detail": "2026, Blue Cross says",
+      "claim_id": "c001"
+    },
+    {
+      "value": "All",
+      "label": "Online platforms and apps suspended",
+      "detail": "No restart date given",
+      "claim_id": "c002"
+    }
+  ],
+  "images": [
+    {
+      "id": "blue-cross-about-page",
+      "title": "Blue Cross's 'About Blue Cross' page",
+      "file": "images/blue-cross-about-page.jpg",
+      "alt": "The top of Blue Cross's website: a blue bar of three notices, the Blue Cross logo with its menu, and the heading 'About Blue Cross' over the company profile text.",
+      "caption": "Screenshot of Blue Cross (Asia-Pacific) Insurance's company profile page, Dec 20, 2026. The insurer's notice about the attack no longer appeared on its home page that day.",
+      "credit": "Blue Cross (Asia-Pacific) Insurance, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s003",
+      "sha256": "d62dc8ef0e3aaea2bceaca05e8e575a13bdadf86c2c87bd1b015dff995cd74cb",
+      "width": 1280,
+      "height": 640
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Blue Cross hit by a cyberattack? What it says",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What went down, and is it back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was customer data taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who is affected?",
+      "group": "who",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has Blue Cross done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is still not known?",
+      "group": "open",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "About Blue Cross",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Blue Cross cyberattack"
+    }
+  ]
+}
