@@ -1,0 +1,143 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-justsystems-just-myshop-breach",
+  "title": "JustSystems Just MyShop member data breach, Japan, Dec 2026",
+  "also_called": [
+    "the JustSystems data breach",
+    "the Just MyShop data leak"
+  ],
+  "subject": {
+    "name": "Just MyShop",
+    "kind": "online-service",
+    "about": "Just MyShop is the online shop for members of JustSystems, a Tokyo software company listed on the Prime market of the Tokyo Stock Exchange.",
+    "about_url": "https://prtimes.jp/main/html/rd/p/000000589.000007597.html"
+  },
+  "lead_image": "just-myshop-notice",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-08",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by JustSystems, TechnoEdge, GameBusiness.jp, PR TIMES, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "JustSystems says details of up to 1,485,216 members of its online shop in Japan were viewable. It says it has not confirmed that anyone viewed them.",
+  "who_is_affected": "Members of Just MyShop, JustSystems' online shop. JustSystems says it will contact affected members individually, and asks customers to watch for suspicious emails and phone calls.",
+  "known": [
+    {
+      "text": "JustSystems says someone got into its Just MyShop online shop from outside, leaving some customer information viewable.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It found this on Dec 8, 2026, and announced it on Dec 14.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Up to 1,485,216 members' names, birth dates, addresses, phone numbers, emails, member type and company names were concerned, it says.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether anyone actually viewed or copied the data, beyond JustSystems' word that it has not confirmed it.",
+      "question_id": "q002"
+    },
+    {
+      "text": "How the attacker got in, how long the data was viewable, and who it was.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Whether passwords and card details were safe, beyond JustSystems' own word.",
+      "question_id": "q003"
+    }
+  ],
+  "figures": [
+    {
+      "value": "1,485,216",
+      "label": "Members whose details were viewable",
+      "detail": "JustSystems' maximum",
+      "claim_id": "c002"
+    },
+    {
+      "value": "Dec 8",
+      "label": "Access found",
+      "detail": "2026",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Dec 14",
+      "label": "Announced",
+      "detail": "2026",
+      "claim_id": "c001"
+    }
+  ],
+  "images": [
+    {
+      "id": "just-myshop-notice",
+      "title": "JustSystems' Just MyShop notice",
+      "file": "images/just-myshop-notice.jpg",
+      "alt": "A plain white page headed in blue Japanese text 'On the possibility that customer information was viewable through unauthorised access', dated 2026.12.14, with the notice's first sections below: what information and how many, guidance for customers, and the state of the response.",
+      "caption": "Screenshot of JustSystems' notice on Just MyShop, Dec 14, 2026",
+      "credit": "JustSystems, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "2d2ce756e340c4a8c6455de745ec2d6a07633344e8546f95eb79179dab9a36ec",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Just MyShop hacked? What JustSystems says",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was exposed?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was the data actually seen?",
+      "group": "viewed",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who is affected, and what should they do?",
+      "group": "who",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has JustSystems done since?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is still not known?",
+      "group": "open",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "About JustSystems",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Just MyShop breach"
+    }
+  ]
+}
