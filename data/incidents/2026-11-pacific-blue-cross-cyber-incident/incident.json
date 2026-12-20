@@ -17,7 +17,7 @@
   "answer_group": "unclear",
   "service": {
     "state": "partly-back",
-    "claim_id": "c017"
+    "claim_id": "c019"
   },
   "status": "monitoring",
   "incident_date": "2026-11-25",
@@ -27,7 +27,7 @@
   "verdict_approved_at": null,
   "size": "Regional",
   "size_basis": "A health benefits provider serving about 1.7 million people in British Columbia and Yukon. How many members are directly affected, and whether any data was reached, has not been said.",
-  "who_is_affected": "Pacific Blue Cross members in British Columbia and Yukon, and the health-care providers who bill it. Online access returned on Dec 11, 2026, but the company paused it again on Dec 13 for further checks and has given no date for its return; dentists and pharmacies can still bill it directly.",
+  "who_is_affected": "Pacific Blue Cross members in British Columbia and Yukon, and the health-care providers who bill it. Online access is back as of Dec 19, 2026, but some functions may be limited; dentists and pharmacies can bill it directly, other providers not yet.",
   "known": [
     {
       "text": "Pacific Blue Cross says a cyber incident has affected some of its systems.",
@@ -42,8 +42,8 @@
       "claim_id": "c015"
     },
     {
-      "text": "Online access for members and providers, restored on Dec 11, 2026, was paused again on Dec 13 for further technical checks, it says.",
-      "claim_id": "c017"
+      "text": "Online access for members and providers, paused from Dec 13, 2026 for further checks, was restored by Dec 19, though some functions may be limited, it says.",
+      "claim_id": "c019"
     }
   ],
   "not_known": [
