@@ -1,0 +1,146 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-myrepublic-singapore-customer-data-breach",
+  "title": "MyRepublic Singapore customer data breach, Dec 2026",
+  "also_called": [
+    "the MyRepublic Mobile data breach",
+    "the MyRepublic cyberattack"
+  ],
+  "subject": {
+    "name": "MyRepublic",
+    "kind": "telecom",
+    "about": "MyRepublic is a Singapore telecoms company that sells fibre broadband and mobile phone plans. Its mobile service is an MVNO, meaning it sells plans that run on another operator's network.",
+    "about_url": "https://myrepublic.net/sg/about-us/"
+  },
+  "lead_image": "myrepublic-notice",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-14",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by MyRepublic, The Straits Times, Yahoo, Singapore's Personal Data Protection Commission, the Cyber Security Agency of Singapore, the Infocomm Media Development Authority, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "MyRepublic sells mobile and broadband service across Singapore, and says past and present mobile customers' identity numbers were affected. It has not said how many people are affected.",
+  "who_is_affected": "Past and present MyRepublic mobile customers in Singapore. MyRepublic says those affected were emailed on Dec 17, 2026. It advises caution with unexpected calls, messages and emails, and checking a sender through official channels.",
+  "known": [
+    {
+      "text": "MyRepublic says an attack on its customer support systems on Dec 14, 2026 led to a breach of customer information.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Names, NRIC/FIN numbers, phone numbers and emails of past and present customers were affected, it says.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "It emailed affected customers on Dec 17, 2026.",
+      "claim_id": "c008"
+    },
+    {
+      "text": "It says it has notified the PDPC and the IMDA.",
+      "claim_id": "c006"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many customers are affected.",
+      "question_id": "q003"
+    },
+    {
+      "text": "How the attackers got in, and who they were."
+    },
+    {
+      "text": "Whether card, banking or password data was safe, beyond MyRepublic's own word.",
+      "question_id": "q002"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 14",
+      "label": "Attack on support systems",
+      "detail": "2026, by MyRepublic's account",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Under 20",
+      "label": "Customers whose documents leaked",
+      "detail": "MyRepublic's figure",
+      "claim_id": "c002"
+    },
+    {
+      "value": "Dec 17",
+      "label": "Affected customers emailed",
+      "detail": "2026",
+      "claim_id": "c008"
+    }
+  ],
+  "images": [
+    {
+      "id": "myrepublic-notice",
+      "title": "MyRepublic's notice of the attack and data breach",
+      "file": "images/myrepublic-notice.jpg",
+      "alt": "The top of MyRepublic's web page with its purple menu bar, headed 'Disclosure of Cybersecurity Attack on MyRepublic Mobile and Data Breach', dated Singapore, 18 December 2026, with the notice's paragraphs below.",
+      "caption": "Screenshot of MyRepublic's notice, Dec 18, 2026",
+      "credit": "MyRepublic, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "14c588290df90ea489622a924af8be58785ad8cb4cbe46be1d4357af8f8639e8",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was MyRepublic hacked? What the company says",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was exposed?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who is affected, and was the service disrupted?",
+      "group": "scope",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What have the authorities said?",
+      "group": "authorities",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is still not known?",
+      "group": "open",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Has this happened before?",
+      "group": "history",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "About MyRepublic",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the MyRepublic data breach"
+    }
+  ]
+}
