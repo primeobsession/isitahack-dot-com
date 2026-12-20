@@ -33,7 +33,7 @@
   "answer_group": "hack-stated",
   "service": {
     "state": "partly-back",
-    "claim_id": "c002"
+    "claim_id": "c025"
   },
   "status": "monitoring",
   "incident_date": "2026-11-24",
@@ -43,7 +43,7 @@
   "verdict_approved_at": null,
   "size": "Regional",
   "size_basis": "The clerk's online portal and case search serve courts across Chicago and suburban Cook County. The clerk's office has not said how many people could not use them.",
-  "who_is_affected": "Lawyers, people with court cases and the public who use the clerk's online portal, case search and e-filing in Cook County, Illinois. The case system is back, but e-filing and the portal stay down with no return date; filings are made on paper at a courthouse, and hearings go ahead.",
+  "who_is_affected": "Lawyers, people with court cases and the public who use the clerk's online portal, case search and e-filing in Cook County, Illinois. The clerk says e-filing and the portal were restored on Dec 18, 2026, with processing delays of up to a week; Search Hearings is still being tested.",
   "known": [
     {
       "text": "The clerk says ransomware was found in the attack on the court's systems, first discovered on Thanksgiving Day, Nov 26, 2026, and that her office is working with the FBI.",
@@ -58,8 +58,8 @@
       "claim_id": "c001"
     },
     {
-      "text": "The clerk's website says Odyssey has been reinstated for court operations, and that the CCC Portal and e-filing remain offline until further notice.",
-      "claim_id": "c002"
+      "text": "The clerk says e-filing and the CCC Portal were restored on Friday, Dec 18, 2026; the portal's Search Hearings feature is still being tested.",
+      "claim_id": "c025"
     },
     {
       "text": "The court's Chief Judge says every Cook County courthouse is open in the week of Nov 30, 2026, with delays expected while court users and staff work on paper.",
@@ -80,7 +80,7 @@
       "question_id": "q004"
     },
     {
-      "text": "When e-filing and the CCC Portal will be back; the clerk's office still had \"no timetable\" on Dec 8, Law360 says.",
+      "text": "When the portal's Search Hearings feature will be back; the clerk says only that it is expected soon.",
       "question_id": "q002"
     },
     {
@@ -96,10 +96,10 @@
       "claim_id": "c003"
     },
     {
-      "value": "Partly back",
-      "label": "Court systems, Dec 11",
-      "detail": "The clerk's website: Odyssey is back; the portal and e-filing are still offline",
-      "claim_id": "c002"
+      "value": "Mostly back",
+      "label": "E-filing and portal, Dec 18",
+      "detail": "The clerk: restored, with Search Hearings still in testing",
+      "claim_id": "c025"
     },
     {
       "value": "Nov 30",
@@ -110,7 +110,7 @@
     {
       "value": "Dec 5, 8 a.m.",
       "label": "Planned Odyssey restart",
-      "detail": "The clerk's office; e-filing and the portal stay offline",
+      "detail": "The clerk's office; e-filing and the portal stayed offline until Dec 18",
       "claim_id": "c021"
     }
   ],
