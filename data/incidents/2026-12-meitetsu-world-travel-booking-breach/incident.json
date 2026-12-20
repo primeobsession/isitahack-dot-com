@@ -104,62 +104,15 @@
     }
   ],
   "sections": [
-    {
-      "type": "claims",
-      "title": "Was Meitetsu World Travel hacked? What it says",
-      "group": "hack",
-      "open": true
-    },
-    {
-      "type": "questions",
-      "title": "Questions people are asking",
-      "open": true
-    },
-    {
-      "type": "claims",
-      "title": "What data may have leaked?",
-      "group": "data",
-      "open": true
-    },
-    {
-      "type": "claims",
-      "title": "What has the company done?",
-      "group": "response",
-      "open": true
-    },
-    {
-      "type": "claims",
-      "title": "Can people still book?",
-      "group": "service",
-      "open": true
-    },
-    {
-      "type": "claims",
-      "title": "Who is affected, and what should they do?",
-      "group": "who",
-      "open": true
-    },
-    {
-      "type": "claims",
-      "title": "Is it connected to the Meitetsu Muse Point leak?",
-      "group": "related",
-      "open": true
-    },
-    {
-      "type": "claims",
-      "title": "What is still not known?",
-      "group": "open",
-      "open": true
-    },
-    {
-      "type": "claims",
-      "title": "About Meitetsu World Travel",
-      "group": "about",
-      "open": true
-    },
-    {
-      "type": "timeline",
-      "title": "Timeline of the Meitetsu World Travel breach"
-    }
+    { "type": "claims", "title": "Was Meitetsu World Travel hacked? What it says", "group": "hack", "open": true },
+    { "type": "questions", "title": "Questions people are asking", "open": true },
+    { "type": "claims", "title": "What data may have leaked?", "group": "data", "open": true },
+    { "type": "claims", "title": "What has the company done?", "group": "response", "open": true },
+    { "type": "claims", "title": "Can people still book?", "group": "service", "open": true },
+    { "type": "claims", "title": "Who is affected, and what should they do?", "group": "who", "open": true },
+    { "type": "claims", "title": "Is it connected to the Meitetsu Muse Point leak?", "group": "related", "open": true },
+    { "type": "claims", "title": "What is still not known?", "group": "open", "open": true },
+    { "type": "claims", "title": "About Meitetsu World Travel", "group": "about", "open": true },
+    { "type": "timeline", "title": "Timeline of the Meitetsu World Travel breach" }
   ]
 }
