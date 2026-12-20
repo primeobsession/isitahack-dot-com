@@ -17,13 +17,13 @@
   "answer_group": "hack-stated",
   "status": "monitoring",
   "incident_date": "2026-12-10",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by NTT West, NTT, the University of Tokyo, Kindai University, Kansai University, the other universities named, the Sankei Shimbun, ReseMom, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by NTT West, NTT, the University of Tokyo, Kindai University, Kansai University, Nagoya University, the other universities named, the Sankei Shimbun, ReseMom, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "NTT West says certificates of about 120,000 people at nine universities leaked, and the service it stopped is used by 191 schools across Japan. NTT West has not named the nine; two have named themselves.",
-  "who_is_affected": "Past users of NTT West's certificate service at nine universities, including the University of Tokyo and Kansai University by their own account. Students at all 191 schools using it cannot order certificates that way while it is stopped. NTT West says it will contact those affected.",
+  "size_basis": "NTT West says certificates of about 120,000 people at nine universities leaked, and the service it stopped is used by 191 schools across Japan. NTT West has not named the nine; three have named themselves.",
+  "who_is_affected": "Past users of NTT West's certificate service at nine universities, including the Universities of Tokyo, Kansai and Nagoya by their own account. Students at all 191 schools using it cannot order certificates that way while it is stopped. NTT West says it will contact those affected.",
   "service": {
     "state": "down",
     "claim_id": "c004"
@@ -48,11 +48,15 @@
     {
       "text": "Kansai University says NTT West told it that certificate PDFs of its students and graduates leaked.",
       "claim_id": "c014"
+    },
+    {
+      "text": "Nagoya University says investigation confirmed that some of its certificates leaked.",
+      "claim_id": "c015"
     }
   ],
   "not_known": [
     {
-      "text": "Which nine universities were affected; NTT West says it will name them once ready. The University of Tokyo and Kansai University have said they are among them.",
+      "text": "Which nine universities were affected; NTT West says it will name them once ready. The University of Tokyo, Kansai University and Nagoya University have said they are among them.",
       "question_id": "q003"
     },
     {
