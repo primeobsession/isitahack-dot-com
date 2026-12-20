@@ -21,32 +21,32 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Local",
-  "size_basis": "One organisation: the employees of the Port of Rotterdam Authority, whose work contact details and job titles were accessed. The Authority says shipping is not affected and has no indication that other firms or customers were hit; that is its own word.",
-  "who_is_affected": "Employees of the Port of Rotterdam Authority, whose names, job titles, work phone numbers and email addresses were accessed; the Authority says it has informed them. The Authority says shipping in the port is not affected.",
+  "size_basis": "One organisation: the employees of the Port of Rotterdam Authority, whose work contact details, job titles and some business information were accessed. The Authority says shipping is not affected and that it found no sign other firms or customers were hit; that is its own word.",
+  "who_is_affected": "Employees of the Port of Rotterdam Authority, whose names, job titles, work phone numbers, email addresses and some business information relating to them were accessed; the Authority says it has informed them. It says shipping in the port is not affected.",
   "known": [
     {
       "text": "The Port of Rotterdam Authority says a cyber incident let someone access employees' personal data; it announced this on Nov 30, 2026.",
       "claim_id": "c001"
     },
     {
-      "text": "The data was employees' names, job titles, work phone numbers and email addresses.",
-      "claim_id": "c002"
+      "text": "The data included employees' names, job titles, work phone numbers and email addresses, and business information relating to employees.",
+      "claim_id": "c014"
     },
     {
-      "text": "The Authority took steps to protect its internal systems and is investigating with outside specialists.",
-      "claim_id": "c003"
+      "text": "On Dec 18, 2026 the Authority said its investigation was complete: the attacker got in through a flaw on a service provider's platform that had not been updated in time.",
+      "claim_id": "c013"
     }
   ],
   "not_known": [
     {
-      "text": "What kind of incident it was, how the attacker got in and who was behind it.",
+      "text": "Who was behind the attack, and which service provider and platform were involved.",
       "question_id": "q004"
     },
     {
-      "text": "How many employees' details were accessed."
+      "text": "How many employees' details were accessed, and what business information was involved."
     },
     {
-      "text": "When the incident started and when it was found."
+      "text": "When the attacker first got in and when it was found."
     }
   ],
   "figures": [
@@ -55,6 +55,12 @@
       "label": "Incident announced",
       "detail": "2026, by the Port Authority",
       "claim_id": "c001"
+    },
+    {
+      "value": "Dec 18",
+      "label": "Investigation completed",
+      "detail": "2026, by the Port Authority",
+      "claim_id": "c013"
     },
     {
       "value": "About 1,440",
