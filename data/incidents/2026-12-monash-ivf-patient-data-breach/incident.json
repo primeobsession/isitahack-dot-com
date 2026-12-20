@@ -22,7 +22,7 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "Monash IVF is Australia's second-largest fertility provider and reported about 20,000 IVF treatments in 2025/26, according to AAP. It has not said how many people's data was copied.",
-  "who_is_affected": "Some Monash IVF patients and people who contacted it through its website. It has confirmed 53 patients whose bank or card details were affected and began contacting patients on Dec 5, 2026. Treatment continues, it says. Watch for messages claiming to be from Monash IVF.",
+  "who_is_affected": "Some Monash IVF patients and people who contacted it through its website, including 53 patients whose bank or card details were affected. It says stolen data was published online on Dec 13, 2026 and it is contacting patients as it confirms who was affected. Watch for messages claiming to be from it.",
   "known": [
     {
       "text": "Monash IVF says attackers got into its IT environment through a social engineering attempt and a website vulnerability.",
@@ -45,8 +45,8 @@
       "claim_id": "c007"
     },
     {
-      "text": "On Dec 11, 2026 Monash IVF said it had obtained an interim injunction from the NSW Supreme Court against the attacker, to protect the information accessed.",
-      "claim_id": "c016"
+      "text": "On Dec 13, 2026 Monash IVF said data stolen in the incident had been published online; it holds an NSW Supreme Court injunction against further sharing.",
+      "claim_id": "c018"
     }
   ],
   "not_known": [
@@ -60,7 +60,7 @@
       "text": "Whether anyone outside Monash IVF has checked its statement that treatment and stored embryos were not affected."
     },
     {
-      "text": "Whether the copied data will be published or used. The group claiming the attack says it will publish data on Dec 13, 2026 unless paid."
+      "text": "How much of the stolen data was published, and by whom; Monash IVF has not said."
     }
   ],
   "figures": [
