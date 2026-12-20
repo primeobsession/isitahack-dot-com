@@ -42,7 +42,7 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "NHK Culture Center runs classes at centres across Japan, and the personal data of about 1.21 million people who signed up for its classes leaked, the company says. Bank and card details were not involved, it says.",
-  "who_is_affected": "People who registered on NHK Culture Center's website, or applied for one of its classes by phone or at a centre's counter in the past five years. Be wary of calls, emails, texts or letters that quote your details; do not give passwords or payment details in reply.",
+  "who_is_affected": "People who used NHK Culture Center's website or applied for its classes in the past five years, and possibly earlier students. If you reused its password elsewhere, change it there. Be wary of calls, emails, texts or letters that quote your details.",
   "known": [
     {
       "text": "NHK Culture Center says its website was hit by a cyberattack and the personal data of about 1.21 million people leaked.",
@@ -53,14 +53,21 @@
       "claim_id": "c003"
     },
     {
-      "text": "The website was taken offline on the night of Nov 28, 2026, and still showed only a notice page on Dec 18, Japan time.",
+      "text": "The website was taken offline on the night of Nov 28, 2026, and still showed only a notice page on Dec 20, Japan time, with no reopening date.",
       "claim_id": "c005"
+    },
+    {
+      "text": "NHK Culture Center says people who took its classes in the past may also be affected, and it is still working out whose data leaked.",
+      "claim_id": "c010"
     }
   ],
   "not_known": [
     {
       "text": "How the attackers got in, and who they were.",
       "question_id": "q004"
+    },
+    {
+      "text": "Whether website login passwords were exposed; the company says it is still looking into this."
     },
     {
       "text": "Whether anyone outside the company has checked that bank and card details were not reached."
