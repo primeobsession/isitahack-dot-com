@@ -1,0 +1,114 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-meitetsu-world-travel-booking-breach",
+  "title": "Meitetsu World Travel booking site breach, Japan, Dec 2026",
+  "also_called": [
+    "the Meitetsu Kanko Service data leak",
+    "the Meitetsu travel passport data leak"
+  ],
+  "subject": {
+    "name": "Meitetsu World Travel",
+    "kind": "online-service",
+    "about": "Meitetsu Kanko Service, which trades in English as Meitetsu World Travel, is a travel company based in Nagoya and part of the Meitetsu group of Nagoya Railroad. It sells domestic and overseas tours, hotel stays and individual travel.",
+    "about_url": "https://www.meitetsu.co.jp/profile/group/travel_leisure/index.html"
+  },
+  "lead_image": "meitetsu-kanko-kanayama",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-10",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Meitetsu Kanko Service, Nagoya Railroad, Aichi Prefecture, Tokai TV, Yahoo! News Japan, TechnoEdge, ScanNetSecurity, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "service": {
+    "state": "down",
+    "claim_id": "c005"
+  },
+  "size": "Large",
+  "size_basis": "Meitetsu Kanko Service says up to about 4 million records registered on its travel booking site since 2008, passport numbers included, may have leaked. It has not said how many people that is or how much data actually left its systems.",
+  "who_is_affected": "People who registered with Meitetsu World Travel to book travel online, including bookers on Aichi Prefecture's Tabiro Aichi tourism site. Online booking is stopped; phone and shop bookings continue. The company and Aichi Prefecture warn of fake calls, emails, texts and post in the company's name.",
+  "known": [
+    {
+      "text": "Meitetsu Kanko Service (Meitetsu World Travel) says its travel booking website was accessed without authorisation on Dec 10, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Up to about 4 million records, with names, birth dates, addresses, contact details and passport numbers, may have leaked, it says.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Online booking has been stopped since Dec 10, with no restart date; phone and shop bookings continue.",
+      "claim_id": "c005"
+    },
+    {
+      "text": "Aichi Prefecture says up to 3,407 people who booked tourism programmes through its site may be affected.",
+      "claim_id": "c006"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How the attacker got in, and who it was.",
+      "question_id": "q006"
+    },
+    {
+      "text": "How many people's data actually left the company's systems.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Whether the data has been misused, beyond the company's word that it has found none.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Whether this is linked to the Meitetsu Muse Point leak announced by Nagoya Railroad the next day.",
+      "question_id": "q005"
+    }
+  ],
+  "figures": [
+    {
+      "value": "4 million",
+      "label": "Records that may have leaked",
+      "detail": "About; the company's maximum",
+      "claim_id": "c002"
+    },
+    {
+      "value": "Dec 10",
+      "label": "Booking site accessed",
+      "detail": "2026",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Dec 15",
+      "label": "Announced",
+      "detail": "2026",
+      "claim_id": "c002"
+    }
+  ],
+  "images": [
+    {
+      "id": "meitetsu-kanko-kanayama",
+      "title": "Meitetsu World Travel shop at Kanayama, Nagoya",
+      "file": "images/meitetsu-kanko-kanayama.jpg",
+      "alt": "A small travel agency shop in a station concourse, with the sign 'Meitetsu Kanko' in blue Japanese letters and 'MEITETSU WORLD TRAVEL' on a red band above racks of travel brochures.",
+      "caption": "A Meitetsu World Travel shop at Kanayama, Nagoya, in March 2023. The shop itself is not part of the incident; the breach was of the company's booking website.",
+      "credit": "HQA02330, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Meitetsu-Kanko-Kanayama.jpg",
+      "sha256": "03dace494eaee320666b63d522c51ecc1a205571e68d84915e945dd306ea3047",
+      "width": 1920,
+      "height": 1446
+    }
+  ],
+  "sections": [
+    { "type": "claims", "title": "Was Meitetsu World Travel hacked? What it says", "group": "hack", "open": true },
+    { "type": "questions", "title": "Questions people are asking", "open": true },
+    { "type": "claims", "title": "What data may have leaked?", "group": "data", "open": true },
+    { "type": "claims", "title": "What has the company done?", "group": "response", "open": true },
+    { "type": "claims", "title": "Can people still book?", "group": "service", "open": true },
+    { "type": "claims", "title": "Who is affected, and what should they do?", "group": "who", "open": true },
+    { "type": "claims", "title": "Is it connected to the Meitetsu Muse Point leak?", "group": "related", "open": true },
+    { "type": "claims", "title": "What is still not known?", "group": "open", "open": true },
+    { "type": "claims", "title": "About Meitetsu World Travel", "group": "about", "open": true },
+    { "type": "timeline", "title": "Timeline of the Meitetsu World Travel breach" }
+  ]
+}
