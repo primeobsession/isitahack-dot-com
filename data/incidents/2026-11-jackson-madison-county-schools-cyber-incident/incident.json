@@ -31,8 +31,8 @@
   "incident_type": "outage",
   "answer_group": "hack-stated",
   "service": {
-    "state": "down",
-    "claim_id": "c002"
+    "state": "partly-back",
+    "claim_id": "c019"
   },
   "status": "monitoring",
   "incident_date": "2026-11-29",
@@ -42,7 +42,7 @@
   "verdict_approved_at": null,
   "size": "Local",
   "size_basis": "One school system in West Tennessee. The district told WBBJ roughly 13,000 students, and its staff, are affected. Classes continue, and the district's cloud services still work.",
-  "who_is_affected": "Students, families and staff of the Jackson-Madison County School System. Schools are open and cloud services work; the local network and internet access were disrupted, and the district has not said whether it met its Dec 7, 2026 restoration goal. It will notify anyone whose data was compromised.",
+  "who_is_affected": "Students, families and staff of the Jackson-Madison County School System. Schools are open and cloud services work; on Dec 16, 2026 the district said about 75% of devices were restored, with full network operations expected by Jan 5. It will notify anyone whose data was compromised.",
   "known": [
     {
       "text": "The district says cyberattacks hit the school system and that it learned on Dec 4, 2026 that the attack resulted in the unauthorized release of confidential data.",
@@ -57,8 +57,8 @@
       "claim_id": "c014"
     },
     {
-      "text": "The district said its goal was to have its systems fully restored by Monday, Dec 7, 2026. It has not said publicly whether it met that goal.",
-      "claim_id": "c015"
+      "text": "On Dec 16, 2026 the district said about 75% of its devices were restored and that it expects full network operations when the new semester begins on Jan 5.",
+      "claim_id": "c019"
     }
   ],
   "not_known": [
@@ -71,7 +71,7 @@
       "question_id": "q002"
     },
     {
-      "text": "Whether the district's systems are fully back. On Dec 16 it said about 75% of devices were restored, with full network operations expected by Jan 5.",
+      "text": "Whether the district will have every device and its full network back by Jan 5, 2026, as it expects.",
       "question_id": "q003"
     }
   ],
