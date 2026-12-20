@@ -17,7 +17,7 @@
   "answer_group": "unclear",
   "service": {
     "state": "partly-back",
-    "claim_id": "c029"
+    "claim_id": "c033"
   },
   "lead_image": "dresden-tram",
   "images": [
@@ -43,10 +43,10 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "A ticketing platform used across Germany: INIT says more than a million people buy tickets through it, and the Deutschlandticket app and transit apps in several cities are affected. How many people could not use their tickets is not known.",
-  "who_is_affected": "People with tickets in the HandyTicket Deutschland or Deutschlandticket apps, in transit apps in Dresden, Bielefeld, Mainz, Dormagen and elsewhere that use INIT's ticket shop, or in Berlin-Brandenburg's VBB Bus&Bahn app. Chip cards and ticket machines still work. Carry your purchase confirmation.",
+  "who_is_affected": "People with tickets in the HandyTicket Deutschland app or in city transit apps that use INIT's ticket shop, such as Dresden's and Berlin-Brandenburg's. The Deutschlandticket app works fully again since Dec 18, 2026. Chip cards and ticket machines still work. Carry your purchase confirmation.",
   "known": [
     {
-      "text": "From Nov 26, 2026, HandyTicket Deutschland, the Deutschlandticket app and several cities' transit apps could not show or sell digital tickets; the Deutschlandticket app shows them again since Dec 16.",
+      "text": "From Nov 26, 2026, HandyTicket Deutschland, the Deutschlandticket app and several cities' transit apps could not show or sell digital tickets.",
       "claim_id": "c011"
     },
     {
@@ -64,6 +64,10 @@
     {
       "text": "INIT said on Dec 4, 2026 that tickets could not be bought or shown in the affected apps and that it had begun rebuilding; on Dec 16 it said the Deutschlandticket app shows tickets again.",
       "claim_id": "c024"
+    },
+    {
+      "text": "INIT says the Deutschlandticket app has worked fully again since Dec 18, 2026 and the Mainzer Mobilität app since Dec 17; Bielefeld's moBiel app returned with limited functions on Dec 19.",
+      "claim_id": "c033"
     }
   ],
   "not_known": [
@@ -76,7 +80,7 @@
       "question_id": "q002"
     },
     {
-      "text": "When all digital tickets will work again. INIT said on Dec 16 the other apps should be back in December, and moBiel said on Dec 17 its app can return this year; neither gave a date.",
+      "text": "When the HandyTicket Deutschland app and the remaining city transit apps, such as Dresden's and Berlin-Brandenburg's, will work again. INIT aims for the end of the year.",
       "question_id": "q003"
     },
     {
@@ -87,7 +91,7 @@
     {
       "value": "Nov 26",
       "label": "Ticket apps down since",
-      "detail": "Deutschlandticket app shows tickets again since Dec 16; other apps still down",
+      "detail": "Deutschlandticket app fully back Dec 18; other apps partly back",
       "claim_id": "c011"
     },
     {
