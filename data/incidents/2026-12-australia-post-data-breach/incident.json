@@ -17,7 +17,7 @@
   "answer_group": "hack-stated",
   "status": "monitoring",
   "incident_date": "2026-12-04",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Australia Post, the ABC, iTnews, the Office of the Australian Information Commissioner, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Australia Post, the ABC, iTnews, the Office of the Australian Information Commissioner, the Supreme Court of New South Wales, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
@@ -42,12 +42,12 @@
       "claim_id": "c007"
     },
     {
-      "text": "It began contacting affected customers and staff on Dec 8, 2026.",
-      "claim_id": "c008"
-    },
-    {
       "text": "From Dec 11, 2026 it began emailing affected people it had not reached at first, and says this is not a new incident.",
       "claim_id": "c015"
+    },
+    {
+      "text": "On Dec 17, 2026 a New South Wales court granted Australia Post interim orders forbidding anyone to publish, sell or use the data, until a further hearing on Dec 23.",
+      "claim_id": "c020"
     }
   ],
   "not_known": [
@@ -60,7 +60,7 @@
       "question_id": "q002"
     },
     {
-      "text": "Whether the data has been published or used by anyone."
+      "text": "Whether the data advertised for sale online is genuine, and whether anyone has bought or used it."
     }
   ],
   "figures": [
