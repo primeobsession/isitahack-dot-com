@@ -1,0 +1,140 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-majica-don-quijote-data-breach",
+  "title": "Don Quijote majica e-money data breach, Japan, Dec 2026",
+  "also_called": [
+    "the majica data leak",
+    "the Donki e-money breach"
+  ],
+  "subject": {
+    "name": "Don Quijote",
+    "kind": "other",
+    "about": "Don Quijote is a chain of discount stores in Japan. It belongs to Pan Pacific International Holdings (PPIH), a Tokyo-based retail group whose companies also include UNY, Nagasakiya and stores in the US and Asia.",
+    "about_url": "https://ppih.co.jp/corp/outline/"
+  },
+  "lead_image": "don-quijote-hikone",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-16",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Pan Pacific International Holdings, Don Quijote, PPIH Financial Service, Securitize Japan, ITmedia, Nippon TV, Yahoo! Japan, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "PPIH, which runs one of Japan's biggest discount store chains, says records covering 748,515 customers leaked from its majica e-money service, including some card, bank account and passport numbers.",
+  "who_is_affected": "People in Japan whose details were in records of inquiries to Don Quijote stores or the majica call centre: 748,515 customers, PPIH says, and it will contact them one by one. Be wary of unexpected calls, texts and emails, and do not give out personal details or open links you are unsure of.",
+  "known": [
+    {
+      "text": "PPIH says a third party got into majica's servers and customer and business partner data leaked.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "PPIH says it detected the access on Dec 16, 2026 and that several databases were entered.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "PPIH believes the intruder used a vulnerability in a server it manages.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "PPIH says the leaked inquiry records cover 748,515 customers.",
+      "claim_id": "c004"
+    },
+    {
+      "text": "PPIH says the records include phone numbers, names, majica numbers and emails, and for smaller numbers of people addresses, birth dates and card, bank account and passport numbers.",
+      "claim_id": "c005"
+    },
+    {
+      "text": "PPIH says it will contact affected customers individually.",
+      "claim_id": "c010"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who got into the servers, and which vulnerability was used.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Whether the leaked data has been misused or published; PPIH says it had no reports of harm as of Dec 18, 2026.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Whether this is connected to the breach at PPIH's digital bond vendor in November 2026.",
+      "question_id": "q006"
+    },
+    {
+      "text": "Whether the police or Japan's Personal Information Protection Commission have been told; PPIH's notice does not say."
+    }
+  ],
+  "figures": [
+    {
+      "value": "748,515",
+      "label": "Customers in the leaked records",
+      "detail": "From inquiry records, PPIH says; counts of each item overlap",
+      "claim_id": "c004"
+    },
+    {
+      "value": "Dec 16",
+      "label": "Access detected",
+      "detail": "2026, by PPIH's account",
+      "claim_id": "c002"
+    },
+    {
+      "value": "645",
+      "label": "Business partners whose contacts leaked",
+      "detail": "Staff names, phone numbers and emails",
+      "claim_id": "c006"
+    }
+  ],
+  "images": [
+    {
+      "id": "don-quijote-hikone",
+      "title": "Don Quijote Hikone store, Shiga Prefecture, Japan",
+      "file": "images/don-quijote-hikone.jpg",
+      "alt": "A Don Quijote discount store in Hikone, Japan: a grey building with the chain's black and yellow sign and penguin mascot on the roof, seen from the road on a clear day.",
+      "caption": "A Don Quijote store in Hikone, Japan, in January 2024. The store itself is not part of this incident.",
+      "credit": "先従隗始, CC0, via Wikimedia Commons",
+      "rights": "public-domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Don_Quijote_Hikone_Store_20240119.jpg",
+      "sha256": "e4c770aa3c43f8ae0f963d20644f47f9c52664015dc0c5d9351e39915d409110",
+      "width": 1920,
+      "height": 1280
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was majica hacked? What PPIH says",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What customer data leaked?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has PPIH done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who did it, and how?",
+      "group": "attacker",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the majica breach"
+    }
+  ]
+}
