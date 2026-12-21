@@ -1,0 +1,8 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-12-05,,,stated,Interbank customers report trouble getting into the app; the bank acknowledges intermittent problems,c014,Reported by DSN.
+t002,2026-12-20,,Afternoon of Dec 20,approximate,"Customers begin reporting that Interbank's app, online banking, ATMs and card payments are not working",c001,No exact start time has been given.
+t003,2026-12-20,,Before 5:50 PM,inferred,Interbank says its channels are unavailable while it does preventive work to reinforce their stability and security,c002,Time of DSN's report of the statement (Peru time).
+t004,2026-12-20T19:00:00-05:00,,About 7 PM,approximate,"Interbank says its ATMs, agents and card payments in shops work again; the app is still down",c007,"Peru time, per Infobae."
+t005,2026-12-20,,By 10:18 PM,inferred,Indecopi says it has opened a preliminary investigation into the information Interbank gave customers,c010,Time of El Comercio's report (Peru time).
+t006,2026-12-21T08:20:00-05:00,,,stated,"Interbank apologises again, says teams are working to restore all services and that savings are safe",c003,"Peru time, per Bloomberg Línea."
+t007,2026-12-21T08:45:28-05:00,,,stated,DSN reports the app still not working more than 24 hours after the problems began,c008,Peru time.
