@@ -1,0 +1,129 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-orlando-health-cyber-event-outage",
+  "title": "Orlando Health cyber event and systems outage, Dec 2026",
+  "also_called": [
+    "the Orlando Health cyberattack",
+    "the Orlando Health outage",
+    "the Orlando Health cyber event"
+  ],
+  "subject": {
+    "name": "Orlando Health",
+    "kind": "health",
+    "about": "Orlando Health is a private, not-for-profit hospital network based in Orlando, Florida, with hospitals in Florida, Alabama and Puerto Rico. It is the second-largest health system in Florida.",
+    "about_url": "https://en.wikipedia.org/wiki/Orlando_Health"
+  },
+  "no_photo": "Wikimedia Commons refused every search this run (HTTP 429), so no photograph of its hospitals could be checked. Orlando Health's website refused us (429), and its only statement is a social media post, so no screenshot of its own notice.",
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "service": {
+    "state": "down",
+    "claim_id": "c002"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-21",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Orlando Health, Baptist Health, WESH, FOX 35, WFTV, ABC 33/40, WVTM 13, IONTB, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Orlando Health is the second-largest health system in Florida, with nearly 29,000 employees and hospitals in Florida, Alabama and Puerto Rico. It has not said which hospitals or how many patients are affected.",
+  "who_is_affected": "Patients, families and staff of Orlando Health, including its Orlando-area hospitals, Bayfront Hospital in St. Petersburg and its Baptist Health hospitals in Alabama. Phone lines and several electronic systems were down on Dec 21, 2026. It has not said which sites or services are affected.",
+  "known": [
+    {
+      "text": "Orlando Health says a 'cyber event' on Dec 21, 2026 caused an outage of several electronic systems and phone lines.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says it is working to restore the affected systems, and has given no time for their return.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "It has not said which hospitals or how many patients are affected.",
+      "claim_id": "c005"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What the cyber event was, and whether anyone got into Orlando Health's systems.",
+      "question_id": "q001"
+    },
+    {
+      "text": "Which hospitals, clinics and systems are affected.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Whether emergency care, surgeries and appointments are affected.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Whether any patient information was reached.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Whether it is linked to a ransomware group's November claim against Orlando Health.",
+      "question_id": "q006"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 21, 2026",
+      "label": "Outage announced",
+      "detail": "Early morning, by Orlando Health",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Not given",
+      "label": "Hospitals affected",
+      "detail": "Orlando Health has not said",
+      "claim_id": "c005"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was it a cyberattack? What Orlando Health says",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Which hospitals are affected?",
+      "group": "scope",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is patient care affected?",
+      "group": "care",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was patient data affected?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it linked to the earlier ransomware claim?",
+      "group": "earlier",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Orlando Health outage"
+    }
+  ]
+}
