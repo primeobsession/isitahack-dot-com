@@ -1,0 +1,5 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-12-21T14:19:52+01:00,,,stated,BankID's status page reports a disturbance affecting the use of BankID,c002,EFN says Downdetector reports began shortly before 2 PM.
+t002,2026-12-21T14:55:30+01:00,,,stated,BankID's status page marks the disturbance resolved,c002,
+t003,2026-12-21,,Afternoon,stated,BankID's press officer tells SVT and TT the outage was a DDoS attack,c001,
+t004,2026-12-21T18:07:08+01:00,2026-12-21T18:15:24+01:00,,stated,"BankID's status page reports a second disturbance, resolved eight minutes later; no cause given",c003,
