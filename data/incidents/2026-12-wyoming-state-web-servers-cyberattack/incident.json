@@ -1,0 +1,139 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-wyoming-state-web-servers-cyberattack",
+  "title": "Wyoming state web servers cyberattack, Dec 20, 2026",
+  "also_called": [
+    "the Wyoming state website outage",
+    "the Wyoming cyberattack"
+  ],
+  "subject": {
+    "name": "Wyoming",
+    "kind": "government",
+    "about": "The State of Wyoming's government runs its agencies' websites and online services, which it lists on its official portal, wyo.gov: state agencies, road conditions, birth, death and marriage certificates, election results and more.",
+    "about_url": "https://www.wyo.gov"
+  },
+  "lead_image": "wyoming-capitol",
+  "images": [
+    {
+      "id": "wyoming-capitol",
+      "title": "Wyoming State Capitol, Cheyenne",
+      "file": "images/wyoming-capitol.jpg",
+      "alt": "The Wyoming State Capitol, a sandstone building with a gold dome, seen up a tree-lined avenue under a blue sky.",
+      "caption": "The Wyoming State Capitol in Cheyenne, where the governor's office sits, July 2012. The state's web servers are not pictured.",
+      "credit": "Postdlf, CC BY-SA 3.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Wyoming_Capitol-2012-07-15_1434.jpg",
+      "sha256": "8e93bdc9d01676a316090860aa18117ec5a8276a40551fa3e514eae312deb530",
+      "width": 1920,
+      "height": 1275
+    }
+  ],
+  "incident_type": "attack",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c003"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-20",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the State of Wyoming, the Office of Governor Mark Gordon, the Wyoming Secretary of State, the Wyoming State Auditor, CGI, Sheridan Media, Wyoming News Now, Cowboy State Daily, County 10, the Archive of Political Emails, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "Some of one state government's websites, including the governor's site and several Secretary of State online services, were taken offline on Dec 20, 2026, and more might follow. The state has not said how many sites or people are affected.",
+  "who_is_affected": "People trying to use the governor's website or Secretary of State online services, taken offline on Dec 20, 2026; other agency sites may follow. The state says many sites remain available and it will share updates as services return.",
+  "known": [
+    {
+      "text": "Wyoming says it detected unauthorized activity on a group of state web servers early on Sunday, Dec 20, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The state took those servers offline, which made the governor's website and several Secretary of State online services unavailable.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "The governor's office calls it a cyberattack and says government organisations across the country have faced similar attacks in recent weeks.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who was behind it and how they got in.",
+      "question_id": "q006"
+    },
+    {
+      "text": "Whether any personal information was taken. The state says there is no indication so far, which is its own word.",
+      "question_id": "q003"
+    },
+    {
+      "text": "When the websites will be back, and which other agency sites were taken down.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Whether it is part of the wider wave of attacks on US government web servers.",
+      "question_id": "q005"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 20",
+      "label": "Unauthorized activity detected",
+      "detail": "Early on Sunday morning, the state says",
+      "claim_id": "c001"
+    },
+    {
+      "value": "2",
+      "label": "Cyber events in two weeks",
+      "detail": "The State Auditor says the early-December CGI attack was a separate event",
+      "claim_id": "c009"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was it a cyberattack? What the state has said",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What went offline, and is it back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was any personal information taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who did it, and how?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What the state is doing",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it linked to the CGI payroll attack?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Wyoming cyberattack"
+    }
+  ]
+}
