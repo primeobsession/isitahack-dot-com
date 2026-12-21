@@ -27,7 +27,7 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "AdvancedMD says 65,000 practitioners at 13,000 US practices use its software, and its whole platform, including health records and e-prescribing, has been offline since Dec 17, 2026. Whether any data was reached is not known.",
-  "who_is_affected": "Doctors and staff at practices that use AdvancedMD, and their patients: records, prescribing, telehealth, the patient portal, scheduling and billing are offline. If your practice uses it, ask how it is handling appointments and prescriptions, and beware calls or emails claiming to be AdvancedMD.",
+  "who_is_affected": "Doctors and staff at practices that use AdvancedMD, and their patients: records, prescribing, telehealth, the patient portal, scheduling and billing are offline. Users will need a new password when it returns. Beware calls or emails claiming to be AdvancedMD.",
   "known": [
     {
       "text": "AdvancedMD's software has been offline since Dec 17, 2026 while it investigates what it calls a security concern; sign-ins are paused.",
@@ -38,7 +38,7 @@
       "claim_id": "c005"
     },
     {
-      "text": "On the evening of Dec 19, 2026 it said it still had no restoration time and would likely stay offline through at least the end of Sunday, Dec 20.",
+      "text": "On the evening of Dec 20, 2026 AdvancedMD said it was targeting midday on Monday, Dec 21 to begin a phased restoration, starting with limited functions; all users will need a new password.",
       "claim_id": "c004"
     },
     {
@@ -60,7 +60,7 @@
       "question_id": "q003"
     },
     {
-      "text": "When the service will be back."
+      "text": "When AdvancedMD will actually be back, and when all of its functions will return. Its target for a limited first phase is midday on Dec 21, 2026."
     }
   ],
   "figures": [
