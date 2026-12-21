@@ -1,0 +1,125 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-guitar-center-payment-card-breach",
+  "title": "Guitar Center payment card data breach, Dec 2026",
+  "also_called": [
+    "the Guitar Center data breach",
+    "the Guitar Center hack"
+  ],
+  "subject": {
+    "name": "Guitar Center",
+    "kind": "other",
+    "about": "Guitar Center is an American chain of musical instrument stores, headquartered in Westlake Village, California. It is owned by the investment firm Ares Management.",
+    "about_url": "https://en.wikipedia.org/wiki/Guitar_Center"
+  },
+  "lead_image": "guitar-center-clearwater",
+  "images": [
+    {
+      "id": "guitar-center-clearwater",
+      "title": "Guitar Center store, Clearwater, Florida",
+      "file": "images/guitar-center-clearwater.jpg",
+      "alt": "The front of a grey single-storey store with a large red Guitar Center sign, seen across an empty parking lot under a blue sky.",
+      "caption": "A Guitar Center store in Clearwater, Florida, in January 2021. Guitar Center has not said which stores or systems were involved.",
+      "credit": "MatthewHoobin, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Guitar_Center_at_Drew_19_Shopping_Center_in_Clearwater,_Florida,_Jan_2021.jpg",
+      "sha256": "82439d6a34d85e40a3444a87489d3c5a8a2ea090c931c76c9b63852b4359fd9a",
+      "width": 1920,
+      "height": 1080
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "unclear",
+  "status": "monitoring",
+  "incident_date": "2026-11-27",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Guitar Center, Ares Management, Equifax, the Oregon Department of Justice, the Vermont Attorney General, the Massachusetts Office of Consumer Affairs and Business Regulation, SecurityWeek, ClaimDepot, ForeThreat, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Guitar Center told Oregon that 4,372,397 people were affected, and its filings list payment card numbers among the data exposed.",
+  "who_is_affected": "People whose payment card details Guitar Center holds, 4,372,397 by its count to Oregon. It sends letters from Dec 23, 2026 and offers a year of free credit monitoring. The letter explains fraud alerts and security freezes.",
+  "known": [
+    {
+      "text": "Guitar Center reported a data breach affecting 4,372,397 people to Oregon on Dec 16, 2026, and says it found it on Nov 27.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Its letter to customers says their personal information may have been affected by a data security incident.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Its filings list credit and debit card numbers among the information exposed.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "It offers affected people a year of free Equifax credit monitoring.",
+      "claim_id": "c008"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How it happened, and whether an outsider got in.",
+      "question_id": "q001"
+    },
+    {
+      "text": "Whether online or in-store purchases were involved, and over what dates.",
+      "question_id": "q004"
+    }
+  ],
+  "figures": [
+    {
+      "value": "4,372,397",
+      "label": "People affected",
+      "detail": "Guitar Center's first report to Oregon",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Nov 27",
+      "label": "Breach found",
+      "detail": "When it began is not given",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Dec 23",
+      "label": "Notices to customers",
+      "detail": "Date given to Oregon",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Guitar Center hacked? What it says",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was exposed?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How many people are affected?",
+      "group": "scale",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is Guitar Center doing?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Guitar Center breach"
+    }
+  ]
+}
