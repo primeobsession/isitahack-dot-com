@@ -1,0 +1,149 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-sig-geneva-customer-data-theft",
+  "title": "SIG Geneva customer data theft, Dec 2026",
+  "also_called": [
+    "the Services industriels data theft",
+    "the SIG data breach"
+  ],
+  "subject": {
+    "name": "SIG Geneva",
+    "kind": "energy",
+    "about": "SIG (Services industriels de Genève) is a Swiss company serving more than 500,000 people in the canton of Geneva. It supplies water, gas, electricity and heat, treats wastewater and handles waste.",
+    "about_url": "https://ww2.sig-ge.ch/a-propos-de-sig"
+  },
+  "lead_image": "sig-chene-bourg",
+  "images": [
+    {
+      "id": "sig-chene-bourg",
+      "title": "SIG building in Chêne-Bourg, Geneva",
+      "file": "images/sig-chene-bourg.jpg",
+      "alt": "A pale grey industrial building with flat roofs and tall stair towers behind a metal fence and gate, on a sunny day with a blue sky.",
+      "caption": "An SIG building in Chêne-Bourg, Geneva, December 2020, shown as an example. The data was stolen through one of SIG's online services, not at this site.",
+      "credit": "Guilhem Vellut, CC BY 2.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bâtiment_SIG_@_Chêne-Bourg_(50832222118).jpg",
+      "sha256": "550f71186f9074e8c6772981f7403152a54d87c4ded98776d199cdc22bef8187",
+      "width": 1920,
+      "height": 1280
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "partly-back",
+    "claim_id": "c008"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-16",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by SIG (Services industriels de Genève), Keystone-ATS, La Télé, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Local",
+  "size_basis": "One public utility in the canton of Geneva and several thousand of its private customers, by SIG's account. SIG serves more than 500,000 people; it has not given an exact count of those affected.",
+  "who_is_affected": "Several thousand of SIG's private customers in Geneva, who have been told by email. Their names, contact details and customer and contract numbers may be used in phishing. SIG says it never asks for bank details or passwords.",
+  "known": [
+    {
+      "text": "SIG says private customers' data was stolen through one of its online services, which it found on Dec 16, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says the data is mainly customer and contract numbers, names, postal and email addresses and phone numbers.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "It says several thousand private customers are concerned and all have been told by email.",
+      "claim_id": "c004"
+    },
+    {
+      "text": "It disabled the online form and says some online services, notably creating new customer accounts, stay unavailable for several days.",
+      "claim_id": "c008"
+    },
+    {
+      "text": "It reported the theft to the Swiss federal authorities.",
+      "claim_id": "c009"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How the data was taken through the online form, and who took it.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Exactly how many customers were affected.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Whether bank details or passwords were taken. SIG says not, which is its own word.",
+      "question_id": "q003"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Thousands",
+      "label": "Private customers affected",
+      "detail": "Several thousand private customers, by SIG's account; no exact number given",
+      "claim_id": "c004"
+    },
+    {
+      "value": "Dec 16, 2026",
+      "label": "When SIG found the theft",
+      "detail": "By SIG's account",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was SIG hacked? What it says",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was stolen?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How many customers were affected?",
+      "group": "scale",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Are SIG's online services back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who has been told?",
+      "group": "regulator",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What should customers do?",
+      "group": "advice",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is SIG?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the SIG data theft"
+    }
+  ]
+}
