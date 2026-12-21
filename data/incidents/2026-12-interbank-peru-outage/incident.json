@@ -31,8 +31,8 @@
   "incident_type": "outage",
   "answer_group": "unclear",
   "service": {
-    "state": "partly-back",
-    "claim_id": "c017"
+    "state": "back",
+    "claim_id": "c019"
   },
   "status": "monitoring",
   "incident_date": "2026-12-20",
@@ -42,7 +42,7 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "Bloomberg Línea describes Interbank as Peru's third-largest bank by assets and deposits, and the outage stopped its app, online banking and, for some hours, its ATMs and card payments. No count of affected customers has been given.",
-  "who_is_affected": "Interbank customers in Peru. Since Dec 20, 2026 the app, Plin from the app and online banking have not worked reliably; by the afternoon of Dec 21 users said they could log in and use Plin again, though some functions still failed. ATMs, agents and card payments work.",
+  "who_is_affected": "Interbank customers in Peru. From Dec 20, 2026 the app, Plin from the app and online banking did not work reliably; Peru's state news agency reported the app working normally again on the evening of Dec 21. ATMs, agents and card payments work.",
   "known": [
     {
       "text": "Interbank's app, online banking, ATMs and card payments stopped working on the afternoon of Dec 20, 2026.",
@@ -71,12 +71,12 @@
       "question_id": "q001"
     },
     {
-      "text": "When the app, Plin and online banking will be fully back.",
-      "question_id": "q002"
-    },
-    {
       "text": "Whether any customer data was affected.",
       "question_id": "q004"
+    },
+    {
+      "text": "Whether Plin and online banking are fully back; Interbank has not said so itself.",
+      "question_id": "q002"
     }
   ],
   "figures": [
@@ -87,10 +87,10 @@
       "claim_id": "c001"
     },
     {
-      "value": "24+ hours",
-      "label": "App still failing",
-      "detail": "As reported by late morning on Dec 21",
-      "claim_id": "c008"
+      "value": "Dec 21",
+      "label": "App back to normal, Andina reports",
+      "detail": "Evening, Peru time; the bank has not said so itself",
+      "claim_id": "c019"
     },
     {
       "value": "About 986",
