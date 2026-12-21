@@ -41,8 +41,8 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "At least 25 banks across Bangladesh suspended or limited online banking, The Daily Star counted on Dec 21, 2026, among them Sonali Bank, which UNB says serves about 25 million customers. Branch banking and ATMs kept working. Money reported taken so far is from a few customer accounts.",
-  "who_is_affected": "Customers of Sonali, City, UCB, Rupali, BDBL and other Bangladeshi banks who bank online, and bKash users moving money to or from banks. Sonali and BRAC Bank said on Dec 21, 2026 that some services were back. Branches and ATMs work. Check for transfers you did not make.",
+  "size_basis": "At least 34 lenders across Bangladesh suspended online banking, The Daily Star counted on Dec 21, 2026, among them Sonali Bank, which UNB says serves about 25 million customers. Branch banking and ATMs kept working. Krishi Bank says 3,600 of its customers' accounts were hit.",
+  "who_is_affected": "Customers of Sonali, Krishi Bank, City, UCB, Rupali, BDBL and other Bangladeshi banks who bank online, and bKash users moving money to or from banks. Sonali and BRAC Bank said on Dec 21, 2026 that some services were back. Branches and ATMs work. Check for transfers you did not make.",
   "known": [
     {
       "text": "Several Bangladeshi banks, among them Sonali, City, UCB, Rupali and Prime, suspended or restricted digital banking in December 2026 as a precaution against cyberattacks.",
@@ -67,7 +67,7 @@
       "question_id": "q001"
     },
     {
-      "text": "How money was taken from BDBL customers' accounts, and how many customers lost money.",
+      "text": "How money was taken from Krishi Bank and BDBL customers' accounts, and how much was lost in all.",
       "question_id": "q004"
     },
     {
@@ -81,10 +81,16 @@
   ],
   "figures": [
     {
-      "value": "25+",
-      "label": "Banks that cut back online services",
-      "detail": "The Daily Star's count, Dec 21, 2026; Bangladesh Post counted 30",
-      "claim_id": "c019"
+      "value": "34+",
+      "label": "Lenders that suspended online banking",
+      "detail": "The Daily Star's count, late on Dec 21, 2026; it had counted 25 earlier that day",
+      "claim_id": "c032"
+    },
+    {
+      "value": "3,600",
+      "label": "Krishi Bank customer accounts hit",
+      "detail": "Dec 16 and 17, 2026, by the bank chairman's account",
+      "claim_id": "c029"
     },
     {
       "value": "~Tk 1.3m",
