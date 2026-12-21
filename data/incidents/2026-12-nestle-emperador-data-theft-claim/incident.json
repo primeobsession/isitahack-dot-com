@@ -31,15 +31,15 @@
   ],
   "incident_type": "breach",
   "answer_group": "hack-stated",
-  "status": "resolved",
+  "status": "monitoring",
   "incident_date": "2026-12-06",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Nestlé, the Emperador group, AFP, AWP, BNN Bloomberg, cash.ch, Blick, BleepingComputer, Help Net Security, The Record, Fox Business, FrenchBreaches, Cyberattaque.org, Holcim, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Nestlé, the Emperador group, AFP, AWP, BNN Bloomberg, cash.ch, Blick, BleepingComputer, Help Net Security, The Record, Fox Business, FrenchBreaches, Cyberattaque.org, Holcim, Have I Been Pwned, LOG, FoodNavigator, Bloomberg Law, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "Nestlé is one of the world's largest companies. It says hackers reached data of its employees, consumers and business partners, but it has not said how many people are affected.",
-  "who_is_affected": "Nestlé employees, consumers and business partners whose data the hackers reached; Nestlé says it is notifying them directly and has not said how many there are. It advises being wary of messages asking for login details or payment information. Nestlé says its operations are unaffected.",
+  "size_basis": "Nestlé is one of the world's largest companies. It says hackers reached data of employees, consumers and partners; it has given no group-wide count, but its Turkish arm reported about 122,540 people there.",
+  "who_is_affected": "Nestlé employees, job applicants, consumers and partners whose data was reached. Nestlé Türkiye reported about 122,540 people there; Have I Been Pwned lists over 1 million directory email addresses people can check. Be wary of messages asking for logins or payment.",
   "known": [
     {
       "text": "Nestlé said on Dec 10, 2026 that hackers gained unauthorised access to data of its employees, consumers and business partners, and that it is notifying authorities and the people affected.",
@@ -52,10 +52,10 @@
   ],
   "not_known": [
     {
-      "text": "How the hackers got in, and when."
+      "text": "How the hackers got in. Nestlé Türkiye's notice puts the attack between Nov 19 and Nov 28, 2026."
     },
     {
-      "text": "Which details the hackers reached or took, and how many people are affected."
+      "text": "How many people are affected across the group, and which details were taken from each."
     },
     {
       "text": "Whether the files the groups say they hold are genuine, and whether the Emperador group will publish them around Dec 26, 2026 as it threatens."
@@ -68,6 +68,18 @@
     }
   ],
   "figures": [
+    {
+      "value": "1,048,287",
+      "label": "Email addresses in leaked directory",
+      "detail": "Have I Been Pwned's count, Dec 20, 2026",
+      "claim_id": "c017"
+    },
+    {
+      "value": "About 122,540",
+      "label": "People affected in Türkiye",
+      "detail": "Nestlé Türkiye's notice to its regulator",
+      "claim_id": "c018"
+    },
     {
       "value": "US$80M",
       "label": "Ransom the group demands",
@@ -92,6 +104,12 @@
       "type": "claims",
       "title": "Was Nestlé hacked? What Nestlé says and what the groups claim",
       "group": "hack",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How many people are affected?",
+      "group": "scale",
       "open": true
     },
     {
