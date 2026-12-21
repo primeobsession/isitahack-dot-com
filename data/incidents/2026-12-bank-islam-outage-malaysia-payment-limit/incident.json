@@ -16,8 +16,8 @@
   "incident_type": "outage",
   "answer_group": "unclear",
   "service": {
-    "state": "down",
-    "claim_id": "c002"
+    "state": "partly-back",
+    "claim_id": "c016"
   },
   "status": "monitoring",
   "incident_date": "2026-12-18",
@@ -26,8 +26,8 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "Bank Islam's online banking has been unavailable to its customers across Malaysia since about Dec 18, 2026, and the RM10,000 limit on DuitNow and Instant Transfer payments applies to every bank customer in the country.",
-  "who_is_affected": "Bank Islam customers cannot bank online; ATMs, cards and branches still work, the bank says. Every bank customer in Malaysia can send at most RM10,000 per DuitNow or Instant Transfer payment; larger payments can go through Interbank GIRO or RENTAS.",
+  "size_basis": "Bank Islam's online banking was unavailable to its customers across Malaysia from about Dec 18, 2026 and was only partly back on Dec 21, and the RM10,000 limit on DuitNow and Instant Transfer payments applies to every bank customer in the country.",
+  "who_is_affected": "Bank Islam customers can again pay by DuitNow QR and DuitNow Transfer in the BIMB Mobile app, up to RM10,000 each, but not from abroad; BIMB Web is not yet back. Every bank customer in Malaysia can send at most RM10,000 per DuitNow or Instant Transfer payment.",
   "known": [
     {
       "text": "Bank Islam's BIMB Web and BIMB Mobile online banking became unavailable around Dec 18, 2026.",
