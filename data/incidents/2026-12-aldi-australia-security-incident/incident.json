@@ -1,0 +1,129 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-aldi-australia-security-incident",
+  "title": "Aldi Australia security incident, Dec 19, 2026",
+  "also_called": [
+    "the Aldi cyber incident",
+    "the Aldi supplier systems incident"
+  ],
+  "subject": {
+    "name": "Aldi Australia",
+    "kind": "other",
+    "about": "Aldi Australia is the Australian arm of the Aldi discount supermarket chain. It says it has more than 16,000 staff across more than 590 stores and has traded in Australia for over 20 years.",
+    "about_url": "https://www.aldi.com.au/what-makes-us-good-different"
+  },
+  "lead_image": "aldi-midland-gate",
+  "images": [
+    {
+      "id": "aldi-midland-gate",
+      "title": "Aldi store at Midland Gate Shopping Centre, Western Australia",
+      "file": "images/aldi-midland-gate.jpg",
+      "alt": "The entrance to an Aldi supermarket inside a shopping centre, with the blue Aldi sign above it, produce displays and red price banners inside.",
+      "caption": "An Aldi store at Midland Gate Shopping Centre, Western Australia, March 2024, shown as an example. Aldi says the Dec 2026 incident affected internal applications and supplier systems.",
+      "credit": "Photographs by Gnangarra...commons.wikimedia.org, CC BY 2.5 AU, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Midland_gnangarra_0324-319.jpg",
+      "sha256": "61af3503e517670d0e8c98b4ea4f28e57299e63b115043181ca9f03164ca9de4",
+      "width": 1920,
+      "height": 1281
+    }
+  ],
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "service": {
+    "state": "down",
+    "claim_id": "c003"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-19",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Aldi, Kmart, Yotpo, Woolworths, the Australian Government, SBS, AAP, iTnews, Reuters, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "A national supermarket chain with more than 590 stores says some internal applications and supplier systems were affected. It says customer data and supply chains were not, and has not said how many systems or suppliers were hit.",
+  "who_is_affected": "Aldi's own teams and some of its suppliers, who lost access to some internal applications and supplier systems, Aldi said on Dec 19, 2026. Aldi says customer data was not affected and supply chains were not disrupted; it has not asked shoppers to do anything.",
+  "known": [
+    {
+      "text": "Aldi Australia confirmed on Dec 19, 2026 that a security incident affected some internal applications and supplier systems.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Aldi says it is working to restore access to the affected systems.",
+      "claim_id": "c003"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What the incident was, whether anyone got into Aldi's systems, and who was behind it.",
+      "question_id": "q001"
+    },
+    {
+      "text": "Whether customer data was affected. Aldi says it was not, which is its own word.",
+      "question_id": "q002"
+    },
+    {
+      "text": "When access will be restored.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Whether it is linked to the other cyber incidents at Australian companies in December 2026.",
+      "question_id": "q005"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 19",
+      "label": "Aldi confirms a security incident",
+      "detail": "Saturday, 2026",
+      "claim_id": "c001"
+    },
+    {
+      "value": "590+",
+      "label": "Aldi stores in Australia",
+      "detail": "By Aldi's own account; not the number affected",
+      "claim_id": "c008"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Aldi hacked? What Aldi has said",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What was affected, and is it back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was customer data affected?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it linked to the other attacks on Australian companies?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How big is Aldi Australia?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Aldi incident"
+    }
+  ]
+}
