@@ -17,7 +17,7 @@
   "answer_group": "hack-stated",
   "status": "monitoring",
   "incident_date": "2026-12-16",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by SBI Neo Banking System, SBI Holdings, SoftBank, HCL, Nanto Bank, Ehime Bank, Miyazaki Bank, Yamaguchi Bank, Momiji Bank, Kitakyushu Bank, SBI Shinsei Bank, Shimane Bank, ITmedia, TechnoEdge, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by SBI Neo Banking System, SBI Holdings, SoftBank, HCL, Nanto Bank, Ehime Bank, Miyazaki Bank, Yamaguchi Bank, Momiji Bank, Kitakyushu Bank, SBI Shinsei Bank, Tsukuba Bank, Shimane Bank, ITmedia, TechnoEdge, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
@@ -27,7 +27,7 @@
   },
   "size": "Large",
   "size_basis": "Customers of the banking apps SBI Neo Banking System runs for 13 Japanese financial institutions, all of which are stopped. The company has not said how many customers' data was taken; the only count so far is Nanto Bank's 19 customers.",
-  "who_is_affected": "Users of the banking apps of the banks served by SBI Neo Banking System, including Nanto, Ehime, Miyazaki, Yamaguchi, Momiji and Kitakyushu banks. The apps are stopped; the banks point customers to branches, ATMs and internet banking, and warn of fake calls, emails and texts in their name.",
+  "who_is_affected": "Users of the banking apps of the banks served by SBI Neo Banking System, including Nanto, Ehime, Miyazaki, Yamaguchi, Momiji, Kitakyushu and Tsukuba banks. The apps are stopped; the banks point customers to branches, ATMs and internet banking, and warn of fake calls, emails and texts in their name.",
   "known": [
     {
       "text": "SBI Neo Banking System says an outsider got into the banking app system it runs for 13 Japanese financial institutions and took data that included customers' personal information.",
