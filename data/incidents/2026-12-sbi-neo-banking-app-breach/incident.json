@@ -27,7 +27,7 @@
   },
   "size": "Large",
   "size_basis": "Customers of the banking apps SBI Neo Banking System runs for 13 Japanese financial institutions, all of which are stopped. The company has not said how many customers' data was taken; the only count so far is Nanto Bank's 19 customers.",
-  "who_is_affected": "Users of the banking apps of the banks served by SBI Neo Banking System, including Nanto, Ehime, Miyazaki, Yamaguchi, Momiji, Kitakyushu and Tsukuba banks. The apps are stopped; the banks point customers to branches, ATMs and internet banking, and warn of fake calls, emails and texts in their name.",
+  "who_is_affected": "Users of the banking apps of the banks served by SBI Neo Banking System, including Nanto, Ehime, Miyazaki, Yamaguchi, Momiji, Kitakyushu, Tsukuba and Towa banks. The apps are stopped; the banks point customers to branches, ATMs and internet banking, and warn of fake calls, emails and texts.",
   "known": [
     {
       "text": "SBI Neo Banking System says an outsider got into the banking app system it runs for 13 Japanese financial institutions and took data that included customers' personal information.",
@@ -100,16 +100,68 @@
     }
   ],
   "sections": [
-    { "type": "claims", "title": "Was SBI Neo Banking System hacked? What it says", "group": "hack", "open": true },
-    { "type": "questions", "title": "Questions people are asking", "open": true },
-    { "type": "claims", "title": "What data was taken?", "group": "data", "open": true },
-    { "type": "claims", "title": "How did the attacker get in?", "group": "how", "open": true },
-    { "type": "claims", "title": "Which banks use SBI Neo Banking System, and were they affected?", "group": "users", "open": true },
-    { "type": "claims", "title": "Was money taken?", "group": "money", "open": true },
-    { "type": "claims", "title": "Are the apps back?", "group": "service", "open": true },
-    { "type": "claims", "title": "What do SoftBank and HCL say?", "group": "platform", "open": true },
-    { "type": "claims", "title": "What is still not known?", "group": "open", "open": true },
-    { "type": "claims", "title": "About SBI Neo Banking System", "group": "about", "open": true },
-    { "type": "timeline", "title": "Timeline of the SBI Neo Banking System breach" }
+    {
+      "type": "claims",
+      "title": "Was SBI Neo Banking System hacked? What it says",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How did the attacker get in?",
+      "group": "how",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Which banks use SBI Neo Banking System, and were they affected?",
+      "group": "users",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was money taken?",
+      "group": "money",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Are the apps back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What do SoftBank and HCL say?",
+      "group": "platform",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is still not known?",
+      "group": "open",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "About SBI Neo Banking System",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the SBI Neo Banking System breach"
+    }
   ]
 }
