@@ -1,5 +1,8 @@
 event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t005,2026-12-15T01:00:00+09:00,,About 1 AM,approximate,"Woori Bank's partner-service application system is hacked, according to reports",c014,"Time from Seoul Economic Daily and Seoul Finance, which do not name their source."
 t001,2026-12-16,,,stated,Woori Bank confirms that personal data leaked from its partner-service application system,c002,Date from ZDNet Korea.
+t006,2026-12-16,,,stated,"Woori Bank reports the leak to the Financial Supervisory Service and KISA, according to Seoul Finance",c015,
 t002,2026-12-17,,,stated,The leak is reported; Woori's chief executive tells staff it was a hacking incident,c001,
+t007,2026-12-17,,Afternoon,stated,"The Financial Security Institute inspects Woori Bank on site, at the bank's request, according to Seoul Finance",c015,"Seoul Finance, Dec 18, says ""the previous afternoon""."
 t003,2026-12-17,,,stated,Woori announces it will suspend ID login for electronic banking,c010,
 t004,2026-12-18T17:00:00+09:00,,,stated,ID login for Woori's electronic banking is suspended until further notice,c010,Time from the bank's notice.
