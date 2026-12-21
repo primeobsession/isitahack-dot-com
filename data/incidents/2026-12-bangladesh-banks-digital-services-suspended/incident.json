@@ -31,18 +31,18 @@
   "incident_type": "outage",
   "answer_group": "unclear",
   "service": {
-    "state": "down",
-    "claim_id": "c003"
+    "state": "partly-back",
+    "claim_id": "c015"
   },
   "status": "monitoring",
   "incident_date": "2026-12-15",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Sonali Bank, BDBL, City Bank, UCB, Islami Bank, the other banks named, Bangladesh Bank, BGD e-GOV CIRT, the Bangladesh Computer Council, The Financial Express, bdnews24.com, The Business Standard, UNB, Hacker News, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Sonali Bank, BDBL, City Bank, UCB, Islami Bank, the other banks named, Bangladesh Bank, BGD e-GOV CIRT, the Bangladesh Computer Council, The Financial Express, bdnews24.com, The Business Standard, UNB, The Daily Star, Prothom Alo, Hacker News, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "At least eleven banks across Bangladesh suspended or limited online banking, among them Sonali Bank, which UNB says serves about 25 million customers. Branch banking and ATMs kept working. Money reported taken so far is from a few customer accounts.",
-  "who_is_affected": "Customers of Sonali, City, UCB, Rupali, Prime, BDBL and other Bangladeshi banks who bank online or by app, pay online or transfer money, and families receiving money from abroad through Sonali. Branches and ATMs work. Check accounts for transfers you did not make.",
+  "who_is_affected": "Customers of Sonali, City, UCB, Rupali, Prime, BDBL and other Bangladeshi banks who bank online or by app, pay online or transfer money. Sonali's RTGS and BEFTN transfers were still suspended on Dec 21, 2026. Branches and ATMs work. Check accounts for transfers you did not make.",
   "known": [
     {
       "text": "Several Bangladeshi banks, among them Sonali, City, UCB, Rupali and Prime, suspended or restricted digital banking in December 2026 as a precaution against cyberattacks.",
@@ -71,7 +71,7 @@
       "question_id": "q004"
     },
     {
-      "text": "When the banks' online services will be fully back. Sonali planned a limited restart from Dec 21, 2026.",
+      "text": "When the banks' online services will be fully back. On Dec 21, 2026 Sonali said some services were being gradually restored.",
       "question_id": "q003"
     },
     {
