@@ -1,4 +1,5 @@
 event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
 t001,2026-12-18,,Friday,stated,Argenta takes its public Belgian website offline after a cyberattack; online banking and the app keep working,c005,
 t002,2026-12-20,,Evening,stated,Argenta announces the attack in a press release and says information from contact forms was accessed,c001,Belga's report went out at 9:21 PM Belgian time.
-t003,2026-12-21T15:25:32-05:00,,,stated,Argenta's Belgian home page loads again; its contact form page does not,c010,Observed on the bank's own site; Argenta had not announced the site was back.
+t003,2026-12-21T15:25:32-05:00,,,stated,Argenta's Belgian home page is loading again; its contact form page is not,c010,Observed on the bank's own site at 3:25 PM ET; the contact form page was still not found at 5:18 PM ET.
+t004,2026-12-21T20:25:00+01:00,,,stated,Belga reports that Argenta has announced its public website is accessible again,c015,Time is Belga's publication time.
