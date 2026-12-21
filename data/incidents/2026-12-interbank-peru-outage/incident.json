@@ -1,0 +1,173 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-interbank-peru-outage",
+  "title": "Interbank app and ATM outage, Peru, Dec 2026",
+  "also_called": [
+    "the Interbank outage",
+    "caída de Interbank"
+  ],
+  "subject": {
+    "name": "Interbank",
+    "kind": "finance",
+    "about": "Interbank is a Peruvian bank, founded in Lima in 1897 as Banco Internacional. It is owned by Intercorp Financial Services, part of the Intercorp group.",
+    "about_url": "https://en.wikipedia.org/wiki/Interbank"
+  },
+  "lead_image": "torre-interbank-lima",
+  "images": [
+    {
+      "id": "torre-interbank-lima",
+      "title": "Torre Interbank, Lima",
+      "file": "images/torre-interbank-lima.jpg",
+      "alt": "A tall oval glass office tower lit at night with the Interbank name in green near the top, above a busy road with light trails.",
+      "caption": "The Torre Interbank office tower in Lima at night. Interbank has not said where the systems involved in the outage are located.",
+      "credit": "Interbank, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Torre_de_noche.jpg",
+      "sha256": "5885ca9875d3dac52bc9c28b1fe81fdd13223748a92bdc9210f3f014ef5ceb13",
+      "width": 1715,
+      "height": 1139
+    }
+  ],
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "service": {
+    "state": "partly-back",
+    "claim_id": "c008"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-20",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Interbank, Intercorp, Indecopi, Plin, Downdetector, Caretas, Infobae, El Comercio, Gestión, DSN, Bloomberg Línea, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Bloomberg Línea describes Interbank as Peru's third-largest bank by assets and deposits, and the outage stopped its app, online banking and, for some hours, its ATMs and card payments. No count of affected customers has been given.",
+  "who_is_affected": "Interbank customers in Peru. Since Dec 20, 2026 the app, Plin from the app and online banking have not worked reliably. ATMs, agents and card payments in shops work again, and the bank says branches are open longer.",
+  "known": [
+    {
+      "text": "Interbank's app, online banking, ATMs and card payments stopped working on the afternoon of Dec 20, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Interbank said its channels were down while it did preventive work to reinforce their stability and security.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "ATMs, agents and card payments in shops worked again from about 7 PM on Dec 20; the app was still failing on the morning of Dec 21.",
+      "claim_id": "c008"
+    },
+    {
+      "text": "Interbank has not said whether a cyberattack was involved.",
+      "claim_id": "c004"
+    },
+    {
+      "text": "Indecopi has opened a preliminary investigation into whether Interbank told customers enough about the outage.",
+      "claim_id": "c010"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What caused the outage, and whether an attack was involved.",
+      "question_id": "q001"
+    },
+    {
+      "text": "When the app, Plin and online banking will be fully back.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Whether any customer data was affected.",
+      "question_id": "q004"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 20",
+      "label": "Outage begins",
+      "detail": "Sunday afternoon, Peru time",
+      "claim_id": "c001"
+    },
+    {
+      "value": "24+ hours",
+      "label": "App still failing",
+      "detail": "As reported on the morning of Dec 21",
+      "claim_id": "c008"
+    },
+    {
+      "value": "About 986",
+      "label": "Downdetector reports, night of Dec 20",
+      "detail": "Reports, not a count of customers",
+      "claim_id": "c012"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Interbank hacked? What the bank says",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what-happened",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has Interbank said caused it?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is customers' money safe?",
+      "group": "money",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was customer data affected?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What are the authorities doing?",
+      "group": "regulator",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has Interbank done for customers?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How big is it?",
+      "group": "scale",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Has this happened before?",
+      "group": "history",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Interbank outage"
+    }
+  ]
+}
