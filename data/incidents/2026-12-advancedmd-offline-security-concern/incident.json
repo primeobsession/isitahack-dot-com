@@ -14,7 +14,7 @@
   },
   "lead_image": "advancedmd-status",
   "incident_type": "outage",
-  "answer_group": "unclear",
+  "answer_group": "hack-stated",
   "service": {
     "state": "down",
     "claim_id": "c004"
@@ -26,9 +26,13 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "AdvancedMD says 65,000 practitioners at 13,000 US practices use its software, and its whole platform, including health records and e-prescribing, has been offline since Dec 17, 2026. Whether any data was reached is not known.",
+  "size_basis": "AdvancedMD says 65,000 practitioners at 13,000 US practices use its software, and its whole platform, including health records and e-prescribing, has been offline since Dec 17, 2026. AdvancedMD says it does not currently believe patient data was involved; nobody else has said so.",
   "who_is_affected": "Doctors and staff at practices that use AdvancedMD, and their patients: records, prescribing, telehealth, the patient portal, scheduling and billing are offline. Users will need a new password when it returns. Beware calls or emails claiming to be AdvancedMD.",
   "known": [
+    {
+      "text": "AdvancedMD says it found unauthorized activity within its systems and took its platform offline as a precaution.",
+      "claim_id": "c002"
+    },
     {
       "text": "AdvancedMD's software has been offline since Dec 17, 2026 while it investigates what it calls a security concern; sign-ins are paused.",
       "claim_id": "c001"
@@ -52,11 +56,11 @@
   ],
   "not_known": [
     {
-      "text": "What the security concern is, and whether anyone got into AdvancedMD's systems.",
+      "text": "Who got into AdvancedMD's systems, how, and what they reached.",
       "question_id": "q001"
     },
     {
-      "text": "Whether any patient or practice data was reached.",
+      "text": "Whether any patient or practice data was reached; AdvancedMD says it does not currently believe so, but its investigation continues.",
       "question_id": "q003"
     },
     {
