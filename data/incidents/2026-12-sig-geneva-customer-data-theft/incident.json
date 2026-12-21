@@ -41,7 +41,7 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Local",
-  "size_basis": "One public utility in the canton of Geneva and several thousand of its private customers, by SIG's account. SIG serves more than 500,000 people; it has not given an exact count of those affected.",
+  "size_basis": "One public utility in the canton of Geneva and several thousand of its private customers, by SIG's account; Tribune de Genève reports 13,130. SIG serves more than 500,000 people.",
   "who_is_affected": "Several thousand of SIG's private customers in Geneva, who have been told by email. Their names, contact details and customer and contract numbers may be used in phishing. SIG says it never asks for bank details or passwords.",
   "known": [
     {
@@ -67,11 +67,11 @@
   ],
   "not_known": [
     {
-      "text": "How the data was taken through the online form, and who took it.",
+      "text": "How the data was taken through the online form, and who took it. A link to the Infomaniak attack has been suggested but not shown.",
       "question_id": "q005"
     },
     {
-      "text": "Exactly how many customers were affected.",
+      "text": "SIG's own count of affected customers. Tribune de Genève reports 13,130; SIG says several thousand.",
       "question_id": "q004"
     },
     {
@@ -83,7 +83,7 @@
     {
       "value": "Thousands",
       "label": "Private customers affected",
-      "detail": "Several thousand private customers, by SIG's account; no exact number given",
+      "detail": "Several thousand by SIG's account; Tribune de Genève reports 13,130",
       "claim_id": "c004"
     },
     {
