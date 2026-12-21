@@ -1,0 +1,160 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-sumeria-lydia-cyberattack",
+  "title": "Sumeria and Lydia cyberattack and app disruption, France, Dec 2026",
+  "also_called": [
+    "the Sumeria cyberattack",
+    "the Lydia app outage"
+  ],
+  "subject": {
+    "name": "Sumeria and Lydia",
+    "kind": "finance",
+    "about": "Sumeria is a French online current account and Lydia a payment app for sending money between friends. Both are run by Lydia Solutions, an e-money institution supervised in France by the ACPR, which says it has 5 million users.",
+    "about_url": "https://sumeria.eu/a-propos/"
+  },
+  "lead_image": "sumeria-notice",
+  "incident_type": "outage",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "partly-back",
+    "claim_id": "c006"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-21",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Lydia Solutions, Sumeria, Lydia, the CNIL, the ACPR, LinkedIn, DPO Partage, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Lydia Solutions says it has 5 million users of its Sumeria and Lydia apps, and its services were disrupted for several hours on Dec 21, 2026. The data the company says was taken concerns fewer than 300 customers.",
+  "who_is_affected": "Sumeria and Lydia users, who were logged out or could not use some services on Dec 21, 2026; cards kept working in shops. Fewer than 300 customers had their name, email and balance taken; the company says it has told them.",
+  "known": [
+    {
+      "text": "Lydia Solutions says several of its services were the target of a cyberattack on Dec 21, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It suspended services in turn as a precaution; cards kept working for payments in shops.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "It says the first name, surname, email address and account balance of fewer than 300 customers were taken, and those customers have been told.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "It says it informed the CNIL and other authorities and filed a criminal complaint.",
+      "claim_id": "c007"
+    },
+    {
+      "text": "By the evening of Dec 21 it said the very large majority of its services work normally.",
+      "claim_id": "c006"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How the attackers got in, when the attack began and who they are.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Whether any money was affected. The company says no financial impact has been found so far, which is its own word.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Which secondary features are still not working."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Fewer than 300",
+      "label": "Customers whose data was taken",
+      "detail": "The company's own count: name, email, account balance",
+      "claim_id": "c003"
+    },
+    {
+      "value": "5 million",
+      "label": "Users of Sumeria and Lydia",
+      "detail": "The size of the company, not the number affected",
+      "claim_id": "c009"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Were Sumeria and Lydia hacked? What the company says",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is customers' money safe?",
+      "group": "money",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What stopped working?",
+      "group": "outage",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What kept working?",
+      "group": "working",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it back?",
+      "group": "restore",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has the company done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How did it happen, and who was behind it?",
+      "group": "how",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What are Sumeria and Lydia?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Sumeria and Lydia cyberattack"
+    }
+  ],
+  "images": [
+    {
+      "id": "sumeria-notice",
+      "title": "Sumeria's notice about the cyberattack, Dec 21, 2026",
+      "file": "images/sumeria-notice.jpg",
+      "alt": "Sumeria's help centre page with two blue update boxes dated Monday, Dec 21, in French, saying most services work normally and data on fewer than 300 customers was recorded.",
+      "caption": "Screenshot of Sumeria's notice, Dec 21, 2026",
+      "credit": "Lydia Solutions, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "d5ed1edd43e9c542f66df45236d237518514c4d679135d8e1d962aef4c16f5e3",
+      "width": 1600,
+      "height": 800
+    }
+  ]
+}
