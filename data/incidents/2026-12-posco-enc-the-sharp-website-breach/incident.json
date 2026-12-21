@@ -1,0 +1,157 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-posco-enc-the-sharp-website-breach",
+  "title": "POSCO E&C The Sharp apartment website data breach, South Korea, Dec 2026",
+  "also_called": [
+    "the POSCO E&C hack",
+    "the 더샵 data leak"
+  ],
+  "subject": {
+    "name": "POSCO E&C",
+    "kind": "other",
+    "about": "POSCO E&C is a South Korean construction and engineering company, launched in 1994 and majority-owned by POSCO Holdings. Its work includes steelworks facilities, general building and housing.",
+    "about_url": "https://ko.wikipedia.org/wiki/%ED%8F%AC%EC%8A%A4%EC%BD%94%EC%9D%B4%EC%95%A4%EC%94%A8"
+  },
+  "lead_image": "the-sharp-breach-notice",
+  "images": [
+    {
+      "id": "the-sharp-breach-notice",
+      "title": "POSCO E&C's breach notice on The Sharp website",
+      "file": "images/the-sharp-breach-notice.jpg",
+      "alt": "The Sharp website with a white pop-up in Korean titled 'Notice of a personal data leak', giving Dec 17, 2026 as the day the leak was found and listing member ID, name, date of birth, mobile phone number and encrypted password.",
+      "caption": "Screenshot of POSCO E&C's notice on The Sharp website, Dec 21, 2026. Contact details below it are cropped out.",
+      "credit": "POSCO E&C, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "b83f09a7f5c9af2b575e284d6a46c12797fd550cb2ae561cf5d63e186031fe56",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "partly-back",
+    "claim_id": "c008"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-17",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by POSCO E&C, POSCO Holdings, POSCO DX, GS E&C, the Korea Internet & Security Agency, the Personal Information Protection Commission, Boan News, Etoday, NewDaily, Newsian, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Local",
+  "size_basis": "One company's customer website. POSCO E&C has not said how many members' data leaked, so the real reach is not known.",
+  "who_is_affected": "Members of The Sharp website, who include buyers and residents of POSCO E&C apartments. POSCO E&C asks them to be careful with links in unexpected text messages and with suspicious calls.",
+  "known": [
+    {
+      "text": "POSCO E&C says it learned on Dec 17, 2026 that members' personal data leaked through The Sharp website, and suspects an outside hack.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says member IDs, names, dates of birth, mobile phone numbers and encrypted passwords were taken.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "It reported the incident to the Korea Internet & Security Agency.",
+      "claim_id": "c004"
+    },
+    {
+      "text": "The website was taken offline; its home page was back on Dec 21, 2026 with the breach notice on top.",
+      "claim_id": "c008"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many members are affected.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Who got the data, and how.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Whether log-in and contract look-ups on the website work again.",
+      "question_id": "q005"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 17",
+      "label": "POSCO E&C finds the leak",
+      "detail": "From its own notice",
+      "claim_id": "c001"
+    },
+    {
+      "value": "5",
+      "label": "Kinds of member data taken",
+      "detail": "ID, name, date of birth, mobile number, encrypted password",
+      "claim_id": "c002"
+    },
+    {
+      "value": "Not given",
+      "label": "Members affected",
+      "detail": "POSCO E&C has not given a number",
+      "claim_id": "c003"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was The Sharp website hacked? What POSCO E&C says",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How many people are affected?",
+      "group": "scale",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has POSCO E&C done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is the website back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who did it?",
+      "group": "attribution",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What should members do?",
+      "group": "advice",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is The Sharp website, and have other builders been hit?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of The Sharp website breach"
+    }
+  ]
+}
