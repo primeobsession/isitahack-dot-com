@@ -13,7 +13,7 @@
     "about": "Orlando Health is a private, not-for-profit hospital network based in Orlando, Florida, with hospitals in Florida, Alabama and Puerto Rico. It is the second-largest health system in Florida.",
     "about_url": "https://en.wikipedia.org/wiki/Orlando_Health"
   },
-  "no_photo": "Commons has photos of its Orlando hospital but refused every download on Dec 21, 2026 (HTTP 429). Orlando Health's website showed a security check, and its statement is known only as a social media post, so no screenshot.",
+  "lead_image": "baptist-health-notice",
   "incident_type": "outage",
   "answer_group": "unclear",
   "service": {
@@ -124,6 +124,21 @@
     {
       "type": "timeline",
       "title": "Timeline of the Orlando Health outage"
+    }
+  ],
+  "images": [
+    {
+      "id": "baptist-health-notice",
+      "title": "Baptist Health's service outage notice on its website, Dec 21, 2026",
+      "file": "images/baptist-health-notice.jpg",
+      "alt": "The top of Baptist Health's website, with a red banner headed 'Service Outage' saying Baptist Health experienced a cyber event and is working to restore affected systems, and that the outage is affecting several electronic systems and phone lines.",
+      "caption": "Screenshot of Baptist Health's notice, Dec 21, 2026. A photograph on the page has been removed.",
+      "credit": "Baptist Health, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s009",
+      "sha256": "81cf8fd858e052f67d7475ec18a8faeea15a269e4d6d9f8fa21671ea097c3a6d",
+      "width": 1600,
+      "height": 800
     }
   ]
 }
