@@ -1,0 +1,6 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-12-18T23:00:00+09:00,,"About 11 PM, Dec 18 (Korea time)",approximate,"An outside attack on the mobile website's non-login lookup service begins, the company says",c001,
+t002,2026-12-18T23:30:00+09:00,,"About 11:30 PM, Dec 18 (Korea time)",approximate,The company spots repeated abnormal access attempts and blocks the IP address,c006,
+t003,2026-12-19T15:30:00+09:00,,"About 3:30 PM, Dec 19 (Korea time)",approximate,The company confirms the leak during a system check,c006,
+t004,2026-12-20T14:05:00+09:00,,,stated,Hyundai Motor Securities suspends its website for an emergency inspection,c010,Start time from the notice on the website.
+t005,2026-12-21,,"Dec 21, 2026",stated,"The company announces that the data of 19,225 customers leaked and tells affected customers by text message",c002,
