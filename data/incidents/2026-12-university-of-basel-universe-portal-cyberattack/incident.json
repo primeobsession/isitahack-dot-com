@@ -1,0 +1,155 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-university-of-basel-universe-portal-cyberattack",
+  "title": "University of Basel research portal cyberattack, Dec 2026",
+  "also_called": [
+    "the Uni Basel cyberattack",
+    "the Universe research portal data theft"
+  ],
+  "subject": {
+    "name": "University of Basel",
+    "kind": "other",
+    "about": "The University of Basel, founded in 1460, is the oldest university in Switzerland. It is a research university with an emphasis on life sciences and medicine.",
+    "about_url": "https://www.unibas.ch/en/University/About-University.html"
+  },
+  "lead_image": "basel-kollegienhaus",
+  "images": [
+    {
+      "id": "basel-kollegienhaus",
+      "title": "Kollegienhaus of the University of Basel, Petersplatz",
+      "file": "images/basel-kollegienhaus.jpg",
+      "alt": "The pale stone main building of the University of Basel, with square pillars, a wide flight of steps and a large colourful mosaic at the entrance; bicycles are parked to the left.",
+      "caption": "The University of Basel's Kollegienhaus on Petersplatz, October 2012. The attack hit the university's online research portal, not this building.",
+      "credit": "Mattes, CC BY 2.0 DE, via Wikimedia Commons (cropped)",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Basel_2012-10-02_Mattes_(148).JPG",
+      "sha256": "70fbc3fd8c15ed1f6d6193d5bb24232260b3b3e0894e531ed1ad96ffd864bac5",
+      "width": 1920,
+      "height": 1067
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c004"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-17",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the University of Basel, SWITCH, the Federal Office for Cyber Security, Keystone-SDA, Nau.ch, Badische Zeitung, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Local",
+  "size_basis": "One university's online research portal and the people whose records it held: about 54,000 personal data records, by the university's count. It has not said how many people that is or who they are.",
+  "who_is_affected": "People whose details were in the University of Basel's Universe research portal: about 54,000 records, including private phone numbers and email addresses. The university advises them to be wary of unexpected emails, texts and calls. It has not said whose records they are.",
+  "known": [
+    {
+      "text": "The University of Basel says it detected a cyberattack on its Universe research portal at 11:42 p.m. on Dec 17, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says about 54,000 personal data records were stolen, including private phone numbers and email addresses.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "It blocked access to the portal and brought in forensic specialists from SWITCH.",
+      "claim_id": "c004"
+    },
+    {
+      "text": "It informed the Federal Office for Cyber Security and the cantonal data protection authority.",
+      "claim_id": "c005"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whose records were stolen, and how many people they belong to.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Who was behind the attack.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Whether the stolen data has been published.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Whether any other university system was reached. The university says not, on current findings, which is its own word.",
+      "question_id": "q006"
+    }
+  ],
+  "figures": [
+    {
+      "value": "About 54,000",
+      "label": "Personal data records stolen",
+      "detail": "By the university's count; records, not people",
+      "claim_id": "c002"
+    },
+    {
+      "value": "Dec 17, 2026",
+      "label": "When the attack was detected",
+      "detail": "Detected at 11:42 p.m. Swiss time, by the university's account",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was the University of Basel hacked? What it says",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was stolen?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Were other systems hit?",
+      "group": "scale",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has the university done?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who has been told?",
+      "group": "regulator",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What should people do?",
+      "group": "advice",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Have there been other attacks in the region?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is the University of Basel?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the University of Basel attack"
+    }
+  ]
+}
