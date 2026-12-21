@@ -27,7 +27,7 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "A national government department has taken some of its online forms and portals offline. It calls them non-core services and has not said which ones, or how many people use them.",
-  "who_is_affected": "People who use some of the Department of Home Affairs' online forms and portals. The department has not named them; it says other arrangements are available for the affected services.",
+  "who_is_affected": "People who use some of the Department of Home Affairs' online forms and portals. The department has not named them; it says other arrangements are available, and that ImmiAccount is still working.",
   "known": [
     {
       "text": "Home Affairs says it is responding to a cyber incident involving a public-facing system.",
@@ -40,7 +40,7 @@
   ],
   "not_known": [
     {
-      "text": "Which forms and portals are offline, and when they will be back.",
+      "text": "Which forms and portals are offline, and when they will be back. The department says ImmiAccount is not among them.",
       "question_id": "q002"
     },
     {
