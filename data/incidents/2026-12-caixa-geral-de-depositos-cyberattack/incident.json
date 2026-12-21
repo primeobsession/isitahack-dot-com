@@ -1,0 +1,166 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-caixa-geral-de-depositos-cyberattack",
+  "title": "Caixa Geral de Depósitos cyberattack and app outage, Portugal, Dec 2026",
+  "also_called": [
+    "the CGD cyberattack",
+    "the Caixadirecta outage"
+  ],
+  "subject": {
+    "name": "CGD",
+    "kind": "finance",
+    "about": "Caixa Geral de Depósitos (CGD) is a bank owned by the Portuguese state and the largest bank in Portugal, founded in Lisbon in 1876. Its customers use its branches, cards and Caixadirecta online and app banking.",
+    "about_url": "https://en.wikipedia.org/wiki/Caixa_Geral_de_Dep%C3%B3sitos"
+  },
+  "lead_image": "cgd-headquarters-lisbon",
+  "incident_type": "outage",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "partly-back",
+    "claim_id": "c007"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-20",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Caixa Geral de Depósitos, Portugal's National Cybersecurity Centre, Banco de Portugal, RTP, Reuters, Lusa, Observador, Diário de Notícias, ECO, Jornal Económico, Expresso, SAPO Tek, Wikipedia, Hacker News, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "CGD is Portugal's largest bank and is owned by the state; its website, app and online banking, which customers use every day, were suspended for at least a day. Cards and cash machines kept working, and the bank says it has found no sign that customer data or accounts were compromised.",
+  "who_is_affected": "CGD customers who bank online or in the Caixadirecta app, which were suspended on Dec 21, 2026 after problems from Dec 18. Cards, cash machines and MB WAY kept working. Distrust any contact about the incident asking for codes or passwords.",
+  "known": [
+    {
+      "text": "CGD says it was the target of a cyberattack on Dec 20, 2026, detected by its own security systems, and informed the authorities.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It suspended access to its website and app as a precaution.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Cards, Multibanco cash machines and MB WAY kept working, according to the bank and Portugal's National Cybersecurity Centre.",
+      "claim_id": "c005"
+    },
+    {
+      "text": "On the evening of Dec 21 the bank said its institutional website was back and its other services were being restored step by step; the cybersecurity centre expects the app back by about Dec 23.",
+      "claim_id": "c007"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How the attackers got in, what they reached and who they are.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Whether any customer data or money was taken. The bank says it has found no sign of it so far, which is its own word.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Whether the app problems from Dec 18, 2026 were part of the attack the bank dates to Dec 20."
+    },
+    {
+      "text": "When the app and online banking will be fully back.",
+      "question_id": "q004"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 20, 2026",
+      "label": "Cyberattack detected",
+      "detail": "According to CGD",
+      "claim_id": "c001"
+    },
+    {
+      "value": "About Dec 23",
+      "label": "Expected return of website and app",
+      "detail": "Portugal's cybersecurity centre: progressively over two days from Dec 21",
+      "claim_id": "c006"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Caixa Geral de Depósitos hacked? What the bank says",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What stopped working?",
+      "group": "outage",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What kept working?",
+      "group": "working",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it back?",
+      "group": "restore",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was customer data taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How did it happen, and who was behind it?",
+      "group": "how",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What officials have said",
+      "group": "official",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What should customers do?",
+      "group": "advice",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "The wider wave of attacks",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is Caixa Geral de Depósitos?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the CGD cyberattack"
+    }
+  ],
+  "images": [
+    {
+      "id": "cgd-headquarters-lisbon",
+      "title": "Caixa Geral de Depósitos headquarters in Lisbon",
+      "file": "images/cgd-headquarters-lisbon.jpg",
+      "alt": "A large pale stone office complex with tall columns, a bronze dome and roof gardens, beside a city street, with the Caixa Geral de Depósitos name on a curved wall.",
+      "caption": "The head office of Caixa Geral de Depósitos in Lisbon, August 2009. The building is shown to identify the bank.",
+      "credit": "Yusuke Kawasaki, CC BY 2.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Caixa_Geral_de_Dep%C3%B3sitos_(CGD)_(3779646223).jpg",
+      "sha256": "b14f21a1cce4107ac008efbb1d4c1d71cd09e5c17ddbed6b7cee51926987d576",
+      "width": 1280,
+      "height": 849
+    }
+  ]
+}
