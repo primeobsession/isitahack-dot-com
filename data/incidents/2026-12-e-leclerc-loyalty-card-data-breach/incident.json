@@ -1,0 +1,164 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-e-leclerc-loyalty-card-data-breach",
+  "title": "E.Leclerc loyalty card data breach, Dec 2026",
+  "also_called": [
+    "the Leclerc cyberattack",
+    "the E.Leclerc data leak",
+    "the Leclerc loyalty card hack"
+  ],
+  "subject": {
+    "name": "E.Leclerc",
+    "kind": "other",
+    "about": "E.Leclerc is a French retailers' cooperative and hypermarket chain, founded in 1948 and based in Ivry-sur-Seine, with more than 720 stores in France. Shoppers collect rewards on an E.Leclerc loyalty card.",
+    "about_url": "https://en.wikipedia.org/wiki/E.Leclerc"
+  },
+  "lead_image": "leclerc-bellerive",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-18",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by E.Leclerc, Le Parisien, Ouest-France, CNews, Clubic, Imaz Press Réunion, Journal de l'Économie, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "France's largest supermarket chain and its loyalty programme, which a 2024 bank report cited in the press puts at about 18 million cards issued. E.Leclerc has not said how many customers are affected, so the number of people involved is not known.",
+  "who_is_affected": "E.Leclerc loyalty-card holders who received its email from Dec 19, 2026. Their names, dates of birth, addresses, phone numbers, emails and card numbers may be used to make scam messages look genuine. E.Leclerc says card codes, bank details and passwords are not concerned.",
+  "known": [
+    {
+      "text": "E.Leclerc says it found unauthorised access to a database of loyalty-card holders' personal data on Dec 18, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says the data includes names, dates of birth, postal and email addresses, phone numbers and loyalty card numbers.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "It began telling the customers concerned by email on Dec 19, 2026.",
+      "claim_id": "c008"
+    },
+    {
+      "text": "It says it has begun reporting the incident to France's data protection authority, the CNIL.",
+      "claim_id": "c005"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many customers are affected. E.Leclerc has not given a number.",
+      "question_id": "q004"
+    },
+    {
+      "text": "How the database was accessed, for how long, and who was behind it.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Whether card codes, bank details and passwords were really untouched. E.Leclerc says so, which is its own word.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Whether this is linked to the August 2026 breach at a supplier of Allo E.Leclerc.",
+      "question_id": "q006"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 18, 2026",
+      "label": "When E.Leclerc found the access",
+      "detail": "By its own account",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Not given",
+      "label": "Customers affected",
+      "detail": "About 18 million cards issued by 2024; that is not the number affected",
+      "claim_id": "c006"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was E.Leclerc hacked? What it says",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was exposed?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How many customers are affected?",
+      "group": "scale",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How did it happen?",
+      "group": "how",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it over?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How were customers told?",
+      "group": "notice",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who has been told?",
+      "group": "regulator",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What should customers do?",
+      "group": "advice",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it linked to the August breach?",
+      "group": "earlier",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is E.Leclerc?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the E.Leclerc data breach"
+    }
+  ],
+  "images": [
+    {
+      "id": "leclerc-bellerive",
+      "title": "E.Leclerc hypermarket in Bellerive-sur-Allier",
+      "file": "images/leclerc-bellerive.jpg",
+      "alt": "The glass entrance of a large grey supermarket building with big blue letters reading E.LECLERC above it, a car park in front and a clear blue sky.",
+      "caption": "An E.Leclerc hypermarket in Bellerive-sur-Allier, France, August 2020, shown as an example. The breach concerns a loyalty-card database, not this store.",
+      "credit": "TCY, CC BY 3.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hypermarché_Leclerc_Bellerive-sur-Allier.jpg",
+      "sha256": "682346f9246b6fa9268641840aeb48cdedd5f51e3ef41a95b3703d09b856fcb4",
+      "width": 1920,
+      "height": 1440
+    }
+  ]
+}
