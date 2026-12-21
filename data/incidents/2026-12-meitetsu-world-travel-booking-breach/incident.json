@@ -26,7 +26,7 @@
     "claim_id": "c005"
   },
   "size": "Large",
-  "size_basis": "Meitetsu Kanko Service says up to about 4 million records registered on its travel booking site since 2008, passport numbers included, may have leaked. It has not said how many people that is or how much data actually left its systems.",
+  "size_basis": "Meitetsu Kanko Service says the data it is investigating comes to up to about 4 million records registered on its travel booking site since 2008, passport numbers included. It has not said how many people that is or how much data actually left its systems.",
   "who_is_affected": "People who registered with Meitetsu World Travel to book travel online, and people in programmes it ran for public bodies: Aichi's Tabiro Aichi site and skills-competition shuttle buses, three Gifu programmes and a Niigata study trip. Online booking is stopped; phone and shop bookings go on.",
   "known": [
     {
@@ -34,7 +34,7 @@
       "claim_id": "c001"
     },
     {
-      "text": "Up to about 4 million records, with names, birth dates, addresses, contact details and passport numbers, may have leaked, it says.",
+      "text": "Names, birth dates, addresses, contact details and passport numbers may have leaked, from data it puts at up to about 4 million records under investigation, it says.",
       "claim_id": "c002"
     },
     {
@@ -75,8 +75,8 @@
   "figures": [
     {
       "value": "4 million",
-      "label": "Records that may have leaked",
-      "detail": "About; the company's maximum",
+      "label": "Records under investigation",
+      "detail": "Up to about; the company's own count",
       "claim_id": "c002"
     },
     {
