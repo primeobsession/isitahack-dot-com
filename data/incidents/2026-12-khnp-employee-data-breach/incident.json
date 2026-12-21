@@ -1,0 +1,157 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-khnp-employee-data-breach",
+  "title": "Korea Hydro & Nuclear Power employee data breach, Dec 2026",
+  "also_called": [
+    "the KHNP hack",
+    "the Korean nuclear operator data leak"
+  ],
+  "subject": {
+    "name": "KHNP",
+    "kind": "energy",
+    "about": "Korea Hydro & Nuclear Power (KHNP) runs South Korea's nuclear power plants and a number of hydro plants. It describes itself as the country's largest electric power company, generating about 32% of the electricity produced in South Korea.",
+    "about_url": "https://www.khnp.co.kr/eng/contents.do?key=414"
+  },
+  "lead_image": "khnp-headquarters-gyeongju",
+  "images": [
+    {
+      "id": "khnp-headquarters-gyeongju",
+      "title": "KHNP headquarters in Gyeongju, South Korea",
+      "file": "images/khnp-headquarters-gyeongju.jpg",
+      "alt": "A tall office building with rows of glass windows and the Korea Hydro & Nuclear Power name in Korean on top, with a lawn and a large metal sculpture in front.",
+      "caption": "KHNP's headquarters in Gyeongju, March 2016. The hacked system was an internet-facing supplier registration system, KHNP says.",
+      "credit": "Roadgo, CC BY-SA 3.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Korea_Hydro_%26_Nuclear_Power_Headquarters_Gyeongju.jpg",
+      "sha256": "f363962c5abe223c9652047a6acffae9291ff0381cb2a89652ccf6d8e773ce5d",
+      "width": 1920,
+      "height": 1080
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c007"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-12",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Korea Hydro & Nuclear Power, the South Korean government, Yonhap, Korea JoongAng Daily, News S, Nocut News, Safe Times, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "South Korea's main nuclear and hydro power operator says personal data of about 17,000 current and former employees was viewed. It says its plants' control network was not affected, which is its own word; no customers' data is reported involved.",
+  "who_is_affected": "About 17,000 current and former KHNP employees, whose names, employee numbers, departments and phone extensions were viewed; KHNP says it has told them. Companies that use KHNP's supplier registration system, which is suspended. No effect on electricity supply has been reported.",
+  "known": [
+    {
+      "text": "KHNP says an outside hacker used an authentication flaw in one of its web systems to view personal data of about 17,000 current and former employees.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The data includes names, employee numbers, departments and internal phone extensions.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "The hacked system is KHNP's internet-based system for registering qualified suppliers.",
+      "claim_id": "c006"
+    },
+    {
+      "text": "KHNP blocked the attackers' IP addresses, suspended the related service and reported the incident to the authorities.",
+      "claim_id": "c007"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who carried out the hack.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Whether the nuclear plants' systems were touched. KHNP says they are on a separate network and were not, which is its own word.",
+      "question_id": "q002"
+    },
+    {
+      "text": "When the suspended supplier system will be back.",
+      "question_id": "q006"
+    }
+  ],
+  "figures": [
+    {
+      "value": "About 17,000",
+      "label": "Current and former staff affected",
+      "detail": "16,993, by one report",
+      "claim_id": "c001"
+    },
+    {
+      "value": "5 days",
+      "label": "From the intrusion to KHNP finding it",
+      "detail": "Dec 12 to Dec 17, 2026, as reported",
+      "claim_id": "c005"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was KHNP hacked? What KHNP has said",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Were the nuclear plants affected?",
+      "group": "plants",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was leaked?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "When did it happen, and how was it found?",
+      "group": "timing",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is down, and what has KHNP done?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who has KHNP told, and what is it reviewing?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who was behind it?",
+      "group": "attacker",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Has KHNP been hacked before?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is KHNP?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the KHNP hack"
+    }
+  ]
+}
