@@ -49,8 +49,8 @@
       "claim_id": "c001"
     },
     {
-      "text": "The first intrusion attempt was at about 5:25 a.m. on Nov 29, 2026, Korean time, through a flaw in some NVIDIA GPU drivers in its Gwangju region, according to NHN Cloud.",
-      "claim_id": "c003"
+      "text": "The first intrusion attempt was at about 5:25 a.m. on Nov 29, 2026, Korean time, according to NHN Cloud.",
+      "claim_id": "c002"
     },
     {
       "text": "Some customers' virtual servers on the breached machine show signs of communicating with outside servers, NHN Cloud says.",
@@ -71,7 +71,7 @@
   ],
   "not_known": [
     {
-      "text": "Whether customer data was taken from NHN Cloud itself: NHN Payco says its members' data leaked, but NHN Cloud's Dec 6 notice said no leak was confirmed then.",
+      "text": "How much customer data was taken in all: NHN Cloud's corrected notice, as reported, says some customers confirmed leaks but gives no numbers.",
       "question_id": "q002"
     },
     {
