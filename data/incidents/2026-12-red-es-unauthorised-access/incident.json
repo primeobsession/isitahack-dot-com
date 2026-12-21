@@ -1,0 +1,147 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-red-es-unauthorised-access",
+  "title": "Red.es unauthorised access, Spain, Dec 2026",
+  "also_called": [
+    "the Red.es cyberattack",
+    "the .es domain registry hack"
+  ],
+  "subject": {
+    "name": "Red.es",
+    "kind": "government",
+    "about": "Red.es is a Spanish public body that runs programmes to digitise public services, small businesses and citizens. It is the national authority for .es internet domain names and runs RedIRIS, the network linking Spain's universities and research centres.",
+    "about_url": "https://www.red.es/es/sobre-nosotros/quienes-somos"
+  },
+  "lead_image": "redes-notice",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-19",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Red.es, Europa Press, Xataka, El Mundo, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Nation-level potential",
+  "size_basis": "Nation-level only potentially: Red.es runs the .es domain registry and the research network RedIRIS. What is known is access to some of its systems and some affected services; it has not said whether either was touched.",
+  "who_is_affected": "Users of the Red.es services that were affected, which it has not named. Nothing public says .es websites or domain owners need to do anything; Red.es's statement asks nothing of them.",
+  "known": [
+    {
+      "text": "Red.es says an outside party gained unauthorised access to some of its technology systems. It announced this on Dec 19, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says some services were affected and it is working to restore them safely.",
+      "claim_id": "c004"
+    },
+    {
+      "text": "It has told the National Police, the data protection agency (AEPD) and CCN-CERT.",
+      "claim_id": "c005"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Which systems and services were affected, including whether the .es domain registry was one of them.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Whether the affected services are back.",
+      "question_id": "q004"
+    },
+    {
+      "text": "When the access began, how it happened and who was behind it.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Whether personal data was taken. Red.es says it has detected none so far, which is its own word.",
+      "question_id": "q002"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 19, 2026",
+      "label": "When Red.es announced the intrusion",
+      "detail": "It has not said when the access was detected",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Red.es hacked? What it says",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Are .es domains affected?",
+      "group": "domains",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Which services were hit?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was personal data taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it contained?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How did it happen?",
+      "group": "how",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it linked to other attacks on Spain's administration?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who has been told?",
+      "group": "regulator",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is Red.es?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Red.es intrusion"
+    }
+  ],
+  "images": [
+    {
+      "id": "redes-notice",
+      "title": "Red.es statement on a cybersecurity incident",
+      "file": "images/redes-notice.jpg",
+      "alt": "The top of a Red.es web page headed Comunicado institucional, Información sobre un incidente de ciberseguridad, published Dec 19, 2026, with three paragraphs of the statement.",
+      "caption": "Screenshot of Red.es's notice, Dec 19, 2026",
+      "credit": "Red.es, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "fe4f37cc490c6f8fe66c909249c7833c0eec14cacd582df2587d63acfdd57005",
+      "width": 1600,
+      "height": 800
+    }
+  ]
+}
