@@ -153,6 +153,12 @@
     },
     {
       "type": "claims",
+      "title": "What was known about its security before the breach?",
+      "group": "before",
+      "open": true
+    },
+    {
+      "type": "claims",
       "title": "Is this part of a run of hacks at Korean financial firms?",
       "group": "context",
       "open": true
