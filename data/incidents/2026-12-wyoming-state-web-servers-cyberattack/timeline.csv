@@ -1,5 +1,5 @@
 event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
 t001,2026-12-20,,Early morning,approximate,Wyoming detects unauthorized activity on a group of state web servers,c001,
 t002,2026-12-20,,Early morning,approximate,State cybersecurity teams take the servers offline; the governor's website and several Secretary of State online services become unavailable,c003,
-t003,2026-12-20,,Sunday,approximate,The governor's office announces a cyberattack on state government servers,c002,
+t003,2026-12-20T14:15:00-07:00,,,stated,The governor's office announces a cyberattack on state government servers,c002,Time the governor's office sent its bulletin.
 t004,2026-12-20T15:24:00-07:00,,,stated,"The governor's website is still down and the Secretary of State's site limited, Cowboy State Daily reports",c004,Time is the article's publication time.
