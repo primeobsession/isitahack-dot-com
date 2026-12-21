@@ -1,0 +1,165 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-hyundai-motor-securities-customer-data-breach",
+  "title": "Hyundai Motor Securities customer data breach, South Korea, Dec 2026",
+  "also_called": [
+    "the Hyundai Motor Securities hack",
+    "the 현대차증권 data leak"
+  ],
+  "subject": {
+    "name": "Hyundai Motor Sec.",
+    "kind": "finance",
+    "about": "Hyundai Motor Securities is a South Korean securities firm in the Hyundai Motor Group, listed on the Korea Exchange. It offers general brokerage services such as cash management accounts and bonds.",
+    "about_url": "https://ko.wikipedia.org/wiki/%ED%98%84%EB%8C%80%EC%B0%A8%EC%A6%9D%EA%B6%8C"
+  },
+  "lead_image": "hmsec-website-notice",
+  "images": [
+    {
+      "id": "hmsec-website-notice",
+      "title": "Hyundai Motor Securities website suspension notice",
+      "file": "images/hmsec-website-notice.jpg",
+      "alt": "A plain white web page in Korean headed '[Hyundai Motor Securities] Notice of temporary suspension of website service', saying the website is suspended for an emergency inspection from Dec 20, 2026 at 14:05 until it is back to normal.",
+      "caption": "Screenshot of Hyundai Motor Securities' website notice, Dec 21, 2026. The notice does not mention the breach.",
+      "credit": "Hyundai Motor Securities, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "3058912cc0b7fb18b9e73fdd5f6a4814bea3e6d0fb03efbb0cdc760a98dd46d5",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c010"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-18",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Hyundai Motor Securities, the Hyundai Motor Group, the Financial Supervisory Service, Boan News, Digital Today, Etoday, Point Economy, SEN Money, Seoul Economic Daily, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Local",
+  "size_basis": "One securities firm. It says the data of 19,225 of its customers leaked, and its website has been suspended since Dec 20, 2026; its mobile trading app is still the way to reach it.",
+  "who_is_affected": "The 19,225 Hyundai Motor Securities customers told by text that their data leaked. The company advises them to change their account passwords and to beware of calls and texts pretending to be from it. Its website has been suspended since Dec 20, 2026; customers can use its mobile trading app.",
+  "known": [
+    {
+      "text": "Hyundai Motor Securities says an outside attack on a lookup service on its mobile website leaked customers' personal data on the night of Dec 18, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says the data of 19,225 customers leaked, including account numbers, names, dates of birth, phone numbers, home addresses and email addresses.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Encrypted resident registration numbers and account passwords were among the details taken, the company says.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "It has reported the leak to the Financial Supervisory Service and told affected customers by text message.",
+      "claim_id": "c007"
+    },
+    {
+      "text": "Its website has been suspended for an emergency inspection since 2:05 PM on Dec 20, 2026 (Korea time).",
+      "claim_id": "c010"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who carried out the attack, and exactly how the lookup service was abused.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Whether it is linked to the other 2026 hacks at Korean financial firms.",
+      "question_id": "q006"
+    },
+    {
+      "text": "Whether the leaked data really cannot be used to take money. The company says so, which is its own word.",
+      "question_id": "q003"
+    },
+    {
+      "text": "What compensation customers will get, and when the website will be back.",
+      "question_id": "q007"
+    }
+  ],
+  "figures": [
+    {
+      "value": "19,225",
+      "label": "Customers whose data leaked",
+      "detail": "The company's figure",
+      "claim_id": "c002"
+    },
+    {
+      "value": "Dec 18",
+      "label": "Attack began, about 11 PM Korea time",
+      "detail": "Spotted and blocked 30 minutes later",
+      "claim_id": "c006"
+    },
+    {
+      "value": "Dec 20",
+      "label": "Website suspended",
+      "detail": "From 2:05 PM Korea time, for an emergency inspection",
+      "claim_id": "c010"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Hyundai Motor Securities hacked? What it says",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How many people are affected?",
+      "group": "scale",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has the company done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is the website back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who did it?",
+      "group": "attribution",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What should customers do?",
+      "group": "advice",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is this part of a run of hacks at Korean financial firms?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Hyundai Motor Securities breach"
+    }
+  ]
+}
