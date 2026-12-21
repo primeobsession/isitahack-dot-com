@@ -1,0 +1,172 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-bankid-sweden-ddos-outage",
+  "title": "BankID outage after a DDoS attack, Sweden, Dec 2026",
+  "also_called": [
+    "the BankID outage",
+    "the Bank-id attack"
+  ],
+  "subject": {
+    "name": "BankID",
+    "kind": "finance",
+    "about": "BankID is a Swedish electronic identification that people use to log in and sign with banks, authorities and companies. It is run by a company jointly owned by six Swedish banks and says it had 8.7 million users in 2025.",
+    "about_url": "https://www.bankid.com/en/legal/privacy-policy-bankid"
+  },
+  "lead_image": "bankid-status-page",
+  "incident_type": "outage",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "back",
+    "claim_id": "c009"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-21",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by BankID, Finansiell ID-Teknik, SVT, TT, TV4, Privata Affärer, EFN, Mobil.se, Downdetector, Swish, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Nation-level",
+  "size_basis": "BankID is the electronic ID most people in Sweden use to log in to banks, Swish and government services, with 8.7 million users. It was out for about half an hour on Dec 21, 2026; nobody has said how many people were affected.",
+  "who_is_affected": "People in Sweden who tried to log in, sign or pay with BankID or Swish on the afternoon of Dec 21, 2026. BankID was working again the same afternoon. It says no data leaked, which is its own word.",
+  "known": [
+    {
+      "text": "BankID's status page reported a disturbance from 2:19 PM to 2:55 PM Swedish time on Dec 21, 2026.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "BankID says it was a DDoS attack, which overloads a service with traffic.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "A second disturbance from 6:07 to 6:15 PM that evening has no stated cause.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "BankID's status page showed all systems operational by 8:55 PM.",
+      "claim_id": "c009"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who carried out the attack.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Whether the evening disturbance was also an attack.",
+      "question_id": "q005"
+    },
+    {
+      "text": "How many people were affected. Nearly 5,000 problem reports were made, which is not the number of people."
+    },
+    {
+      "text": "Whether any data was taken. BankID says none leaked, which is its own word.",
+      "question_id": "q002"
+    }
+  ],
+  "figures": [
+    {
+      "value": "2:19-2:55 PM",
+      "label": "Disturbance on BankID's status page",
+      "detail": "Swedish time, Dec 21, 2026",
+      "claim_id": "c002"
+    },
+    {
+      "value": "Nearly 5,000",
+      "label": "Downdetector problem reports at 2:20 PM",
+      "detail": "As reported by TT; not a count of people",
+      "claim_id": "c005"
+    },
+    {
+      "value": "8.7 million",
+      "label": "BankID users in 2025",
+      "detail": "How many use it, not how many were affected",
+      "claim_id": "c011"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was it a cyberattack? What BankID says",
+      "group": "attack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How long was BankID down?",
+      "group": "outage",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What could people not do?",
+      "group": "impact",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How many people reported problems?",
+      "group": "scale",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was any data taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who was behind it?",
+      "group": "who",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What about the second disruption that evening?",
+      "group": "second",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it back?",
+      "group": "back",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has BankID done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is BankID?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the BankID outage"
+    }
+  ],
+  "images": [
+    {
+      "id": "bankid-status-page",
+      "title": "BankID's status page on Dec 21, 2026",
+      "file": "images/bankid-status-page.jpg",
+      "alt": "BankID's status page showing All Systems Operational and, under Past Incidents for Dec 21, 2026, a BankID disturbance marked resolved.",
+      "caption": "Screenshot of BankID's status page, Dec 21, 2026",
+      "credit": "BankID, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "2fe23c8aeab7814778e6a53e083ccd0575daf10c17af0fb7e98f144d43364c18",
+      "width": 1600,
+      "height": 840
+    }
+  ]
+}
