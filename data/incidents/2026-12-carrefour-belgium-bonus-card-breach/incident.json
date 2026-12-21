@@ -1,0 +1,169 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-carrefour-belgium-bonus-card-breach",
+  "title": "Carrefour Belgium Bonus Card data breach, Dec 2026",
+  "also_called": [
+    "the Carrefour Bonus Card hack",
+    "the Carrefour cyberattack in Belgium"
+  ],
+  "subject": {
+    "name": "Carrefour Belgium",
+    "kind": "other",
+    "about": "Carrefour Belgium is a supermarket chain with more than 700 stores, from Carrefour hypermarkets to Carrefour Market supermarkets and Carrefour Express convenience shops, plus 150 Carrefour Drive pick-up points. It is part of the French Carrefour group.",
+    "about_url": "https://newsroom.carrefour.be/"
+  },
+  "lead_image": "carrefour-express-brussels",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-20",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Carrefour, VRT, RTBF, RetailDetail, Argenta, Eurostar, bpost, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "The Bonus Card is the loyalty card of Belgium's Carrefour chain, with more than 700 stores across the country. Carrefour has not said how many cardholders are affected, so the number of people involved is not known.",
+  "who_is_affected": "Carrefour Bonus Card holders in Belgium whom Carrefour contacts by email. Their contact details could be used to make fake offers or messages look genuine. Carrefour says cards can be used as normal and passwords need not be changed.",
+  "known": [
+    {
+      "text": "Carrefour Belgium says hackers got into a system of its Bonus Card loyalty programme and announced it on Dec 20, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says names, addresses, dates of birth, phone numbers, email addresses and language preference may have been copied.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "It says the investigation continues, the competent authorities have been told and affected customers will be emailed.",
+      "claim_id": "c007"
+    },
+    {
+      "text": "It warns customers about fake offers and messages, and says it never asks for passwords, PINs or bank details.",
+      "claim_id": "c010"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many cardholders are affected. Carrefour has not given a number.",
+      "question_id": "q004"
+    },
+    {
+      "text": "How the intruders got in, when the access began, and who they are.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Whether bank details, passwords and points were really untouched. Carrefour says so, which is its own word.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Whether Bonus Card numbers were among the data copied. One outlet says so; the others do not list them.",
+      "question_id": "q002"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 20, 2026",
+      "label": "When Carrefour announced it",
+      "detail": "In a press release on Sunday evening",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Not given",
+      "label": "Cardholders affected",
+      "detail": "Carrefour Belgium has more than 700 stores; that is not the number affected",
+      "claim_id": "c008"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Carrefour's Bonus Card hacked? What it says",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Has the data been misused?",
+      "group": "misuse",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How many customers are affected?",
+      "group": "scale",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How did it happen?",
+      "group": "how",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who was behind it?",
+      "group": "who",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has Carrefour done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How are customers told?",
+      "group": "notice",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What should cardholders do?",
+      "group": "advice",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it linked to the other attacks in Belgium that weekend?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is Carrefour Belgium?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Carrefour Bonus Card breach"
+    }
+  ],
+  "images": [
+    {
+      "id": "carrefour-express-brussels",
+      "title": "A Carrefour Express shop in Brussels",
+      "file": "images/carrefour-express-brussels.jpg",
+      "alt": "The glass entrance of a Carrefour Express convenience shop in a Brussels metro station, with a red wall reading 'welcome' and opening-hours signs.",
+      "caption": "A Carrefour Express shop at Delta metro station, Brussels, June 2026. The shop is not itself part of this incident.",
+      "credit": "Wikimedia Commons contributor, CC0, via Wikimedia Commons",
+      "rights": "public-domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Carrefour_Express,_Delta_metro_station,_Brussels,_June_2026.jpg",
+      "sha256": "78f18700df01b6a235378c1db0dcf0d927cfb4e06a63cdead047596167da1772",
+      "width": 1920,
+      "height": 1440
+    }
+  ]
+}
