@@ -1,0 +1,184 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-argenta-bank-website-cyberattack",
+  "title": "Argenta bank website cyberattack, Belgium, Dec 2026",
+  "also_called": [
+    "the Argenta cyberattack",
+    "the Argenta website outage"
+  ],
+  "subject": {
+    "name": "Argenta",
+    "kind": "finance",
+    "about": "Argenta is a Belgian banking and insurance group for private customers and families, founded in 1956 and active in Belgium, the Netherlands and Luxembourg. It is not listed on the stock market and says it had more than 1.8 million customers in 2025.",
+    "about_url": "https://www.argenta.be/nl/over-argenta.html"
+  },
+  "lead_image": "argenta-branch-waremme",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "partly-back",
+    "claim_id": "c010"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-18",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Argenta, VRT, Belga, ANP, RTBF, AFP, Brussels Signal, Carrefour, bpost, Eurostar, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Argenta is one of Belgium's main retail banks, with more than 1.8 million customers, and its public website was offline for several days. The data reached is much narrower: information from contact forms, about 3,000 of which the bank says carry a higher phishing risk.",
+  "who_is_affected": "People who once sent Argenta a question through the contact forms on its Belgian website; the bank says it is telling them individually. Anyone may get messages pretending to be Argenta: the bank says it never asks for personal information by phone or email.",
+  "known": [
+    {
+      "text": "Argenta says it took its public Belgian website offline on Dec 18, 2026 in response to a cyberattack.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says intruders got at information customers had written in contact forms on that website, and that about 3,000 forms hold details that could aid targeted phishing.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "It says it opened an investigation and informed the competent authorities, and is telling the people concerned individually.",
+      "claim_id": "c007"
+    },
+    {
+      "text": "Online banking and the app kept working, according to the bank's notice.",
+      "claim_id": "c006"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How the attackers got in, when the access began and who they are.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Whether online banking, the app and internal systems were really untouched. Argenta says so, which is its own word.",
+      "question_id": "q002"
+    },
+    {
+      "text": "How many forms and people were reached in all, beyond the roughly 3,000 forms the bank calls higher-risk."
+    },
+    {
+      "text": "Whether the attack is connected to the other attacks disclosed in Belgium the same weekend.",
+      "question_id": "q006"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 18, 2026",
+      "label": "Public website taken offline",
+      "detail": "According to the bank, as reported by VRT and Belga",
+      "claim_id": "c005"
+    },
+    {
+      "value": "About 3,000",
+      "label": "Contact forms with higher-risk details",
+      "detail": "Argenta's own estimate",
+      "claim_id": "c003"
+    },
+    {
+      "value": "1.8 million",
+      "label": "Argenta customers in 2025",
+      "detail": "The size of the bank, not the number affected",
+      "claim_id": "c014"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Argenta hacked? What the bank says",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was reached?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How many people are affected?",
+      "group": "scale",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Were online banking and the app affected?",
+      "group": "banking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How long was the website down?",
+      "group": "outage",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is the website back?",
+      "group": "restore",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was the Dutch website affected?",
+      "group": "nl",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How did it happen, and who was behind it?",
+      "group": "how",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has Argenta done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What should customers do?",
+      "group": "advice",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it linked to the other attacks in Belgium?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is Argenta?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Argenta website attack"
+    }
+  ],
+  "images": [
+    {
+      "id": "argenta-branch-waremme",
+      "title": "An Argenta bank branch in Waremme, Belgium",
+      "file": "images/argenta-branch-waremme.jpg",
+      "alt": "The brick front of a small Argenta bank branch on a town street, with the green Argenta name above its glass doors and a cash machine set into the wall.",
+      "caption": "An Argenta branch in Waremme, Belgium, September 2019 (cropped). The branch is not itself part of this incident.",
+      "credit": "Jean Housen, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20190922_083_waremme.jpg",
+      "sha256": "5c86d0e4975d51a8f42aa7750ff06b2944b0c0cca2cd4f4f40db209db02d5ab7",
+      "width": 1760,
+      "height": 1320
+    }
+  ]
+}
