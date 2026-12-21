@@ -22,8 +22,8 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Regional",
-  "size_basis": "A provincial government, whose IT systems hold information on Alberta's residents. The government says personal information, possibly including health care and social insurance numbers, was released online, but has not said how many people are affected.",
-  "who_is_affected": "Albertans whose information the government holds; it has not said who or how many. The released data may include health care and social insurance numbers. It will notify those affected, and says it will never call, text or email asking for a SIN, bank details or passwords about this.",
+  "size_basis": "A provincial government, whose IT systems hold information on Alberta's residents. The government estimated on Dec 19, 2026 that approximately 350,000 people could be affected, and says personal information, possibly including health care and social insurance numbers, was released online.",
+  "who_is_affected": "About 350,000 people, by the government's Dec 19, 2026 estimate. The data may include health care and social insurance numbers. Those confirmed will be contacted directly and offered credit protection; the government will never call, text or email asking for a SIN, bank details or passwords.",
   "known": [
     {
       "text": "Alberta's government said on Dec 17, 2026 that an unauthorized party got into its systems and has released some data online.",
@@ -32,6 +32,10 @@
     {
       "text": "It says the released data includes personal information, which may include names, dates of birth, addresses, Alberta health care numbers and social insurance numbers.",
       "claim_id": "c010"
+    },
+    {
+      "text": "It estimated on Dec 19, 2026 that approximately 350,000 people could be affected, and says those confirmed will be contacted directly and offered credit protection.",
+      "claim_id": "c013"
     },
     {
       "text": "It says it has told Alberta's privacy commissioner and will notify the people affected.",
@@ -44,7 +48,7 @@
   ],
   "not_known": [
     {
-      "text": "How many people are affected, and which ministries' systems were involved.",
+      "text": "The exact number of people affected, and which ministries' systems were involved.",
       "question_id": "q002"
     },
     {
@@ -61,6 +65,12 @@
     }
   ],
   "figures": [
+    {
+      "value": "About 350,000",
+      "label": "People who could be affected",
+      "detail": "The government's estimate, Dec 19, 2026; it may change",
+      "claim_id": "c013"
+    },
     {
       "value": "Dec 16, 2026",
       "label": "Personal information accessed",
