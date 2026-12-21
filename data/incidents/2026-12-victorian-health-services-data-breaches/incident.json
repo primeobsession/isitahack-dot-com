@@ -45,6 +45,10 @@
     {
       "text": "Cabrini says data from the incident has been published online.",
       "claim_id": "c006"
+    },
+    {
+      "text": "Albury Wodonga Health says data relating to it has been published online by the party that got into its systems.",
+      "claim_id": "c020"
     }
   ],
   "not_known": [
@@ -57,7 +61,7 @@
       "question_id": "q003"
     },
     {
-      "text": "Whether data from St Vincent's, Austin Health or the other providers has been published, as Cabrini says its data has been.",
+      "text": "Whether data from St Vincent's, Austin Health or the other providers has been published, as Cabrini and Albury Wodonga Health say theirs has been.",
       "question_id": "q002"
     },
     {
