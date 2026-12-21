@@ -1,0 +1,149 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-bangladesh-banks-digital-services-suspended",
+  "title": "Bangladeshi banks suspend online banking over cyberattack fears, Dec 2026",
+  "also_called": [
+    "the Sonali Bank online services shutdown",
+    "the Bangladesh bank cyberattack scare"
+  ],
+  "subject": {
+    "name": "Sonali Bank",
+    "kind": "finance",
+    "about": "Sonali Bank is the largest state-owned commercial bank in Bangladesh. It became a nationalised commercial bank in 1972 and has its head office in Motijheel, Dhaka.",
+    "about_url": "https://www.sonalibank.com.bd/profile.php"
+  },
+  "lead_image": "motijheel-bank-buildings",
+  "images": [
+    {
+      "id": "motijheel-bank-buildings",
+      "title": "Bank buildings at Shapla Chattar, Motijheel, Dhaka",
+      "file": "images/motijheel-bank-buildings.jpg",
+      "alt": "Tall office buildings covered in strings of coloured lights at night around a traffic circle, with cars passing in the foreground.",
+      "caption": "Bangladesh Bank, Jiban Bima Bhaban and Sonali Bank buildings in Motijheel, Dhaka's banking district, lit up for Victory Day in December 2011.",
+      "credit": "Abu Nayeem, CC BY 3.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shapla_Chattar_night_view_with_The_BD._Bank,_Jiban_Bima_Bhaban_and_Sonali_Bank_Bhaban.jpg",
+      "sha256": "b26f5f02c3eb8f200dfc72664352d6d62c02377aac55f8fe53e3f36fec240b7b",
+      "width": 2048,
+      "height": 1536
+    }
+  ],
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "service": {
+    "state": "down",
+    "claim_id": "c003"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-15",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Sonali Bank, BDBL, City Bank, UCB, Islami Bank, the other banks named, Bangladesh Bank, BGD e-GOV CIRT, the Bangladesh Computer Council, The Financial Express, bdnews24.com, The Business Standard, UNB, Hacker News, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "At least eleven banks across Bangladesh suspended or limited online banking, among them Sonali Bank, which UNB says serves about 25 million customers. Branch banking and ATMs kept working. Money reported taken so far is from a few customer accounts.",
+  "who_is_affected": "Customers of Sonali, City, UCB, Rupali, Prime, BDBL and other Bangladeshi banks who bank online or by app, pay online or transfer money, and families receiving money from abroad through Sonali. Branches and ATMs work. Check accounts for transfers you did not make.",
+  "known": [
+    {
+      "text": "Several Bangladeshi banks, among them Sonali, City, UCB, Rupali and Prime, suspended or restricted digital banking in December 2026 as a precaution against cyberattacks.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Sonali Bank, the largest state-owned bank, shut its e-Wallet, fund transfers, e-challan and QR payments on the advice of the government's cyber response team; branches and ATMs kept working.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "City Bank and UCB suspended all digital banking and e-commerce transactions until further notice.",
+      "claim_id": "c004"
+    },
+    {
+      "text": "The government's cyber response team warned on Dec 15, 2026 of intrusions into poorly secured servers.",
+      "claim_id": "c009"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether attackers got into any bank's own systems.",
+      "question_id": "q001"
+    },
+    {
+      "text": "How money was taken from BDBL customers' accounts, and how many customers lost money.",
+      "question_id": "q004"
+    },
+    {
+      "text": "When the banks' online services will be fully back. Sonali planned a limited restart from Dec 21, 2026.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Whether AI tools were used against the banks. Officials say AI agents were used in attacks on government systems.",
+      "question_id": "q006"
+    }
+  ],
+  "figures": [
+    {
+      "value": "11",
+      "label": "Banks that cut back online services",
+      "detail": "Listed by The Business Standard, Dec 20, 2026",
+      "claim_id": "c001"
+    },
+    {
+      "value": "~Tk 1.3m",
+      "label": "Reported taken from 3 BDBL customers",
+      "detail": "On Dec 19, 2026, by the bank's account",
+      "claim_id": "c005"
+    },
+    {
+      "value": "Dec 15",
+      "label": "Sonali Bank's online services stopped",
+      "detail": "Reports differ: Dec 15 or Dec 17",
+      "claim_id": "c002"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Were the banks hacked? What has been said",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Which services stopped, and are they back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was customer money taken?",
+      "group": "money",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What led up to the shutdowns?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Were AI tools involved?",
+      "group": "ai",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is Sonali Bank?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the bank shutdowns"
+    }
+  ]
+}
