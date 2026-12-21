@@ -32,7 +32,7 @@
   "answer_group": "unclear",
   "service": {
     "state": "partly-back",
-    "claim_id": "c008"
+    "claim_id": "c017"
   },
   "status": "monitoring",
   "incident_date": "2026-12-20",
@@ -42,7 +42,7 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "Bloomberg Línea describes Interbank as Peru's third-largest bank by assets and deposits, and the outage stopped its app, online banking and, for some hours, its ATMs and card payments. No count of affected customers has been given.",
-  "who_is_affected": "Interbank customers in Peru. Since Dec 20, 2026 the app, Plin from the app and online banking have not worked reliably. ATMs, agents and card payments in shops work again, and the bank says branches are open longer.",
+  "who_is_affected": "Interbank customers in Peru. Since Dec 20, 2026 the app, Plin from the app and online banking have not worked reliably; by the afternoon of Dec 21 users said they could log in and use Plin again, though some functions still failed. ATMs, agents and card payments work.",
   "known": [
     {
       "text": "Interbank's app, online banking, ATMs and card payments stopped working on the afternoon of Dec 20, 2026.",
