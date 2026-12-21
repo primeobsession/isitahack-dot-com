@@ -1,0 +1,147 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-ohiohealth-data-breach",
+  "title": "OhioHealth data breach, July 2026 (disclosed Dec 2026)",
+  "also_called": [
+    "the OhioHealth hack",
+    "the OhioHealth security incident"
+  ],
+  "subject": {
+    "name": "OhioHealth",
+    "kind": "health",
+    "about": "OhioHealth is a not-for-profit system of hospitals and healthcare providers based in Columbus, Ohio. It runs 16 hospitals and more than 300 outpatient sites across 55 Ohio counties.",
+    "about_url": "https://en.wikipedia.org/wiki/OhioHealth"
+  },
+  "lead_image": "riverside-methodist-hospital",
+  "images": [
+    {
+      "id": "riverside-methodist-hospital",
+      "title": "OhioHealth Riverside Methodist Hospital, Columbus",
+      "file": "images/riverside-methodist-hospital.jpg",
+      "alt": "Large glass and pale concrete hospital buildings, one marked Neuroscience Center and another Riverside Methodist, behind a car park, young trees and a lawn.",
+      "caption": "OhioHealth's Riverside Methodist Hospital in Columbus, August 2018. OhioHealth has not said which of its systems or sites were involved in the breach.",
+      "credit": "Sixflashphoto, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Riverside_Methodist_Hospital_1.jpg",
+      "sha256": "69f7ef00adc91fc96d66f609d63e18f29e8be0168a8a997e70d1923c26e84b66",
+      "width": 1920,
+      "height": 1270
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-07-20",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by OhioHealth, WOSU, WYSO, WSYX, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "About 3 million people are being notified, by OhioHealth's count: patients, physicians and other providers of one of Ohio's largest health systems.",
+  "who_is_affected": "About 3 million OhioHealth patients, physicians and advanced practice providers, who are being told by letter. OhioHealth offers them free credit monitoring and says anyone without a letter by mid-January who thinks they are affected should check its website.",
+  "known": [
+    {
+      "text": "OhioHealth says an unauthorised individual accessed its systems and a business associate's between July 20 and July 24, 2026, and copied information.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "OhioHealth says it is notifying about 3 million people.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "OhioHealth says the data may include names, dates of birth, Social Security numbers and medical record numbers.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "OhioHealth says it confirmed on Nov 2, 2026 that personal information was involved.",
+      "claim_id": "c004"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who was behind the breach.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Which business associate's systems were also reached.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Whether the data has been misused or published. OhioHealth says it has no indication of misuse, which is its own word.",
+      "question_id": "q006"
+    }
+  ],
+  "figures": [
+    {
+      "value": "About 3M",
+      "label": "People being notified",
+      "detail": "Patients, physicians and advanced practice providers, by OhioHealth's count",
+      "claim_id": "c002"
+    },
+    {
+      "value": "Jul 20-24",
+      "label": "When the systems were accessed",
+      "detail": "2026, by OhioHealth's account",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Dec 18",
+      "label": "When OhioHealth announced it",
+      "detail": "Notification letters are being mailed",
+      "claim_id": "c002"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was OhioHealth hacked? What it says",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How many people are affected?",
+      "group": "scale",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Why did it take until December?",
+      "group": "timeline",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has OhioHealth done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who did it?",
+      "group": "attribution",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What should people do?",
+      "group": "advice",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the OhioHealth breach"
+    }
+  ]
+}
