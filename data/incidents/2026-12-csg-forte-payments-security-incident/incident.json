@@ -16,7 +16,7 @@
   "incident_type": "outage",
   "answer_group": "hack-stated",
   "service": {
-    "state": "down",
+    "state": "partly-back",
     "claim_id": "c003"
   },
   "status": "monitoring",
@@ -38,7 +38,7 @@
       "claim_id": "c001"
     },
     {
-      "text": "Its services have been disrupted since late on Dec 16, 2026, and at CSG's latest update, at 4:00 PM Eastern on Dec 20, no restoration time was given.",
+      "text": "CSG says its services began coming back online in stages on the afternoon of Dec 20, 2026, with timing varying by customer and platform.",
       "claim_id": "c003"
     },
     {
@@ -64,7 +64,7 @@
       "question_id": "q005"
     },
     {
-      "text": "When payments will be back."
+      "text": "When CSG Forte payments will be fully back, and which customers are restored first."
     }
   ],
   "figures": [
