@@ -32,7 +32,7 @@
   "answer_group": "hack-stated",
   "service": {
     "state": "down",
-    "claim_id": "c003"
+    "claim_id": "c011"
   },
   "status": "monitoring",
   "incident_date": "2026-12-20",
@@ -42,7 +42,7 @@
   "verdict_approved_at": null,
   "size": "Regional",
   "size_basis": "Some of one state government's websites, including the governor's site and several Secretary of State online services, were taken offline on Dec 20, 2026, and more might follow. The state has not said how many sites or people are affected.",
-  "who_is_affected": "People trying to use the governor's website or Secretary of State online services, taken offline on Dec 20, 2026; other agency sites may follow. The state says many sites remain available and it will share updates as services return.",
+  "who_is_affected": "People trying to use the governor's website or the Secretary of State's online Business Filing, UCC, Lobbyist and Administrative Rules sites, taken offline on Dec 20, 2026; other agency sites may follow. The state says many sites remain available.",
   "known": [
     {
       "text": "Wyoming says it detected unauthorized activity on a group of state web servers early on Sunday, Dec 20, 2026.",
