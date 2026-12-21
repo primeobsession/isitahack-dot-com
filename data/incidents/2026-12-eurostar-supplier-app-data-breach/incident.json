@@ -1,0 +1,170 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-eurostar-supplier-app-data-breach",
+  "title": "Eurostar supplier app data breach, Dec 2026",
+  "also_called": [
+    "the Eurostar data breach",
+    "the Eurostar cyberattack",
+    "the Eurostar hack"
+  ],
+  "subject": {
+    "name": "Eurostar",
+    "kind": "other",
+    "about": "Eurostar runs high-speed passenger trains linking the United Kingdom, France, Belgium, the Netherlands and Germany, with 51 trains serving more than 20 destinations. Its largest shareholder is a subsidiary of SNCF Voyageurs, part of France's national railway group.",
+    "about_url": "https://press.eurostar.com/information-on-data-security-incident/?lang=eng&country=UK"
+  },
+  "lead_image": "eurostar-notice",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-17",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Eurostar, FrenchBreaches, The Record, BleepingComputer, Renfe, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Eurostar carried 20 million passengers in 2025 across five countries, and the exposed records concern journeys booked for December, its busy holiday season. Eurostar has not said how many passengers are affected, so the number of people involved is not known.",
+  "who_is_affected": "Eurostar passengers whom Eurostar has contacted about the incident, mostly people with journeys booked in December 2026. Their names, emails and booking details could be used to make scam messages look genuine. Eurostar says payment, passport and password details were not exposed.",
+  "known": [
+    {
+      "text": "Eurostar says it detected unauthorised activity on Dec 17, 2026 in an app supplied by an outside provider and used by its operational teams.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says names, emails and December journey details may have been exposed, and for some passengers phone numbers, dates of birth and assistance requests.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "It says all affected customers have been informed.",
+      "claim_id": "c006"
+    },
+    {
+      "text": "It advises customers to be wary of unexpected messages about their journey and to check bookings only on its own website or app.",
+      "claim_id": "c009"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many passengers are affected. Eurostar has not given a number.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Which supplier and app were involved, and how the unauthorised activity began.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Whether payment, passport and password details were really untouched. Eurostar says so, which is its own word.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Whether this is linked to the Renfe breach disclosed on Dec 19, 2026.",
+      "question_id": "q007"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 17, 2026",
+      "label": "When Eurostar detected the activity",
+      "detail": "By its own account",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Not given",
+      "label": "Passengers affected",
+      "detail": "Eurostar carried 20 million passengers in 2025; that is not the number affected",
+      "claim_id": "c007"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Eurostar hacked? What it says",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was exposed?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How many passengers are affected?",
+      "group": "scale",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How did it happen?",
+      "group": "how",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who was behind it?",
+      "group": "who",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it over?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Were trains affected?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How were customers told?",
+      "group": "notice",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What should passengers do?",
+      "group": "advice",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it linked to the Renfe breach?",
+      "group": "earlier",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is Eurostar?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Eurostar data breach"
+    }
+  ],
+  "images": [
+    {
+      "id": "eurostar-notice",
+      "title": "Eurostar's notice on the data security incident",
+      "file": "images/eurostar-notice.jpg",
+      "alt": "The top of a Eurostar press web page with a dark blue header and the Eurostar name, dated 19 December 2026, headed 'Information on data security incident', with the first paragraphs of the notice below.",
+      "caption": "Screenshot of Eurostar's notice, Dec 19, 2026.",
+      "credit": "Eurostar, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "0a4d5870e21b2c745f64c719d4d73327020cf1a628d2562695fe46f9b15f0079",
+      "width": 1600,
+      "height": 800
+    }
+  ]
+}
