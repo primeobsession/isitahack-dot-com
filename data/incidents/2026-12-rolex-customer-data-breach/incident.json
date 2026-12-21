@@ -1,0 +1,157 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-rolex-customer-data-breach",
+  "title": "Rolex customer data breach, Dec 2026",
+  "also_called": [
+    "the Rolex hack",
+    "the Rolex data leak"
+  ],
+  "subject": {
+    "name": "Rolex",
+    "kind": "other",
+    "about": "Rolex SA is a Swiss luxury watchmaker based in Geneva. It was founded in 1905 and has been owned since 1960 by the Hans Wilsdorf Foundation, a private family trust.",
+    "about_url": "https://en.wikipedia.org/wiki/Rolex"
+  },
+  "lead_image": "rolex-headquarters-geneva",
+  "images": [
+    {
+      "id": "rolex-headquarters-geneva",
+      "title": "Rolex headquarters building, Geneva",
+      "file": "images/rolex-headquarters-geneva.jpg",
+      "alt": "A green glass office building with the Rolex name on its roof rises above a band of trees, with mountains and a blue sky behind it.",
+      "caption": "Rolex's headquarters in Geneva, seen from Lancy in October 2020. Rolex has not said where the systems that were reached are located.",
+      "credit": "Guilhem Vellut, CC BY 2.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rolex_headquarters_@_Promenade_Nicolas_Bouvier_@_Lancy_(50516280087).jpg",
+      "sha256": "56acd86e378eae0caeb78f7c236fe1d8f071fc523423ea41b8feb757c14fe1c2",
+      "width": 1920,
+      "height": 1280
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-01",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Rolex, the Swiss Federal Data Protection and Information Commissioner, the Federal Office for Cyber Security, Le Temps, Blick, Nau.ch, t-online, Coronet, the Tages-Anzeiger, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Rolex is one of the best-known watch brands in the world, and it says customers' personal data was taken. It has not said how many customers are affected or in which countries, so the real reach is not known.",
+  "who_is_affected": "Rolex customers who received its warning email. Rolex says their names and email addresses, and in some cases phone numbers and postal addresses, may have been taken. It advises them to be wary of unexpected emails, calls and texts that mention Rolex or the breach.",
+  "known": [
+    {
+      "text": "Rolex says an outsider gained unauthorised access to some of its systems, and that a personal data breach was confirmed in early December 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Rolex emailed affected customers on Dec 18, 2026, saying an unknown third party had exported data.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Rolex says names and email addresses were among the data taken.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "Rolex says it reported the breach to the Swiss Federal Data Protection and Information Commissioner.",
+      "claim_id": "c009"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many customers are affected, and in which countries.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Who got in, and how.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Which systems were reached. Rolex does not sell watches online itself.",
+      "question_id": "q006"
+    },
+    {
+      "text": "Whether passwords and payment details were really untouched. Rolex says they were, which is its own word.",
+      "question_id": "q007"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Early Dec",
+      "label": "When Rolex confirmed the breach",
+      "detail": "Rolex gives no exact day",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Dec 18",
+      "label": "Rolex emails affected customers",
+      "detail": "According to Coronet, which read the email",
+      "claim_id": "c002"
+    },
+    {
+      "value": "Not given",
+      "label": "Customers affected",
+      "detail": "Rolex has not given a number",
+      "claim_id": "c007"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Rolex hacked? What it says",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How many people are affected?",
+      "group": "scale",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has Rolex done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who has been told?",
+      "group": "regulator",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who did it?",
+      "group": "attribution",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What should customers do?",
+      "group": "advice",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is this part of a wider wave of attacks in Switzerland?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Rolex breach"
+    }
+  ]
+}
