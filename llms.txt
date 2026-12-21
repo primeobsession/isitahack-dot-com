@@ -593,6 +593,8 @@
 - [OMEGA online store data breach, Nov 2026 (HTML)](https://isitahack.com/incidents/2026-12-omega-online-store-data-breach.html): the same report as a web page.
 - [Bangladeshi banks suspend online banking over cyberattack fears, Dec 2026](https://isitahack.com/incidents/2026-12-bangladesh-banks-digital-services-suspended.md): the report as Markdown (still monitored). Built from its data folder.
 - [Bangladeshi banks suspend online banking over cyberattack fears, Dec 2026 (HTML)](https://isitahack.com/incidents/2026-12-bangladesh-banks-digital-services-suspended.html): the same report as a web page.
+- [Cyberattack on Libya Telecom and Technology servers disrupts government websites, Dec 2026](https://isitahack.com/incidents/2026-12-libya-ltt-servers-cyberattack.md): the report as Markdown (still monitored). Built from its data folder.
+- [Cyberattack on Libya Telecom and Technology servers disrupts government websites, Dec 2026 (HTML)](https://isitahack.com/incidents/2026-12-libya-ltt-servers-cyberattack.html): the same report as a web page.
 
 ## Data (typed incident format: UTF-8, RFC 4180 CSV with a header row; see Format below)
 - [data/incidents/2026-11-microsoft-365-outage/](https://isitahack.com/data/incidents/2026-11-microsoft-365-outage/): the folder the Microsoft 365 report is built from: incident.json, claims.csv, sources.csv, timeline.csv, questions.csv, update_log.csv and notes/.
@@ -1323,6 +1325,7 @@
 - [data/incidents/2026-12-khnp-employee-data-breach/](https://isitahack.com/data/incidents/2026-12-khnp-employee-data-breach/): the folder the Korea Hydro & Nuclear Power employee data breach, Dec 2026 report is built from.
 - [data/incidents/2026-12-omega-online-store-data-breach/](https://isitahack.com/data/incidents/2026-12-omega-online-store-data-breach/): the folder the OMEGA online store data breach, Nov 2026 report is built from.
 - [data/incidents/2026-12-bangladesh-banks-digital-services-suspended/](https://isitahack.com/data/incidents/2026-12-bangladesh-banks-digital-services-suspended/): the folder the Bangladeshi banks suspend online banking over cyberattack fears, Dec 2026 report is built from.
+- [data/incidents/2026-12-libya-ltt-servers-cyberattack/](https://isitahack.com/data/incidents/2026-12-libya-ltt-servers-cyberattack/): the folder the Cyberattack on Libya Telecom and Technology servers disrupts government websites, Dec 2026 report is built from.
 
 ## For search engines
 - [sitemap.xml](https://isitahack.com/sitemap.xml): every page, with each incident's last update.

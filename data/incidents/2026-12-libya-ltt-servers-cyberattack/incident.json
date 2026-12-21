@@ -1,0 +1,127 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-libya-ltt-servers-cyberattack",
+  "title": "Cyberattack on Libya Telecom and Technology servers disrupts government websites, Dec 2026",
+  "also_called": [
+    "the Libya government website cyberattack",
+    "the LTT cyberattack"
+  ],
+  "subject": {
+    "name": "Libya Telecom (LTT)",
+    "kind": "telecom",
+    "about": "Libya Telecom & Technology (LTT) is a government-owned company founded in 1997 and based in Tripoli. It is Libya's most used internet service provider, offering DSL and 4G internet.",
+    "about_url": "https://en.wikipedia.org/wiki/Libya_Telecom_%26_Technology"
+  },
+  "lead_image": "tripoli-jar-square",
+  "images": [
+    {
+      "id": "tripoli-jar-square",
+      "title": "A fountain square in Tripoli, Libya",
+      "file": "images/tripoli-jar-square.jpg",
+      "alt": "A fountain of large sand-coloured mosaic jars, one tipped on its side pouring water, in front of trees and a pale building.",
+      "caption": "A fountain of mosaic jars in Tripoli, where LTT is based, shown as an example of the city. The place is not part of this incident.",
+      "credit": "HussinAiad, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:LIBYA-Tripoli.jpg",
+      "sha256": "ca339ea15fb26d502e6bc92bdff7d2b857c56a3b8d0c9805303c0344074a3ad2",
+      "width": 1920,
+      "height": 1080
+    }
+  ],
+  "incident_type": "outage",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c003"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-19",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Libya Telecom and Technology, the General Authority for Communications and Informatics, the National Information Security and Safety Authority, LY-CERT, the Libya Herald, the Libya Observer, Al Jazeera, Reuters, Wikipedia, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Nation-level",
+  "size_basis": "Access to several of Libya's national government websites was partly disrupted, according to the authorities. The websites have not been named, and no report says the public's internet or phone service was affected.",
+  "who_is_affected": "People in Libya and abroad trying to use Libyan government websites hosted by LTT, some of which were partly unreachable from Dec 19, 2026. No report says LTT's internet or phone customers were affected, and nobody has been asked to do anything.",
+  "known": [
+    {
+      "text": "Libya's telecoms regulator, its information security authority and the state-owned LTT say a cyberattack targeted LTT's hosting servers.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The attack partly disrupted access to several government websites.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "It was detected on Dec 19, 2026, and the national computer emergency team is working with LTT to contain it.",
+      "claim_id": "c004"
+    },
+    {
+      "text": "The affected services were not yet fully restored at the last reports, on Dec 21, 2026.",
+      "claim_id": "c003"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who carried out the attack. Nobody has claimed it.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Which government websites were affected.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Whether LTT's internet or phone service for the public was affected.",
+      "question_id": "q005"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 19",
+      "label": "Attack detected",
+      "detail": "2026, by the authorities' joint statement",
+      "claim_id": "c004"
+    },
+    {
+      "value": "Not fully",
+      "label": "Services restored at last report",
+      "detail": "Dec 21, 2026, NISSA as cited by Al Jazeera",
+      "claim_id": "c003"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was it a cyberattack? What the authorities say",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What stopped working, and is it back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who did it?",
+      "group": "who",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is LTT?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the LTT cyberattack"
+    }
+  ]
+}
