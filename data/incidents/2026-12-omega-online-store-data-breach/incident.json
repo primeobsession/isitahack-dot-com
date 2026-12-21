@@ -1,0 +1,141 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-omega-online-store-data-breach",
+  "title": "OMEGA online store data breach, Nov 2026",
+  "also_called": [
+    "the Omega watches data breach",
+    "the Swatch Group OMEGA breach"
+  ],
+  "subject": {
+    "name": "OMEGA",
+    "kind": "other",
+    "about": "OMEGA is a Swiss watch brand founded in 1848 and owned by the Swatch Group, based in Biel/Bienne. It has been the official timekeeper of the Olympic Games since 1932.",
+    "about_url": "https://www.swatchgroup.com/en/companies-brands/watches-jewelry/omega"
+  },
+  "lead_image": "omega-boutique-madrid",
+  "images": [
+    {
+      "id": "omega-boutique-madrid",
+      "title": "OMEGA boutique on Calle de Ortega y Gasset, Madrid",
+      "file": "images/omega-boutique-madrid.jpg",
+      "alt": "The lit shop windows of an OMEGA watch boutique on a pale stone street front, with watches on display stands and the OMEGA name above the windows.",
+      "caption": "An OMEGA boutique in Madrid, January 2022, shown as an example. The breach affected OMEGA's online store, not its shops.",
+      "credit": "Zarateman, CC0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Madrid_-_OMEGA_Boutique_(Ortega_y_Gasset_6).jpg",
+      "sha256": "1635c8f05c71d0f437ffd6e22a957a861a5c9f7a360efd8d58b8872317a9f8a6",
+      "width": 2048,
+      "height": 1536
+    }
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-11-27",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by OMEGA, the Swatch Group, the California Attorney General, eSecurity Planet, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Local",
+  "size_basis": "One watch brand's online store and the people who ordered from it between 2017 and 2021. The Swatch Group has not said how many customers were affected or in which countries. It reported the breach to the California Attorney General.",
+  "who_is_affected": "People who ordered from the OMEGA online store between 2017 and 2021: their names, emails, phone numbers and purchase amounts may be affected. The Swatch Group advises them to be wary of unexpected emails and to change any password they also used for MyOmega.",
+  "known": [
+    {
+      "text": "The Swatch Group says unauthorized third parties exploited a flaw in a module linking the OMEGA online store to payment providers between Nov 27 and 29, 2026, and reached customer data.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The data may include names, email addresses, phone numbers and purchase amounts for online orders placed from 2017 to 2021.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "The flaw came from a third-party software component, which the Swatch Group has not named.",
+      "claim_id": "c004"
+    },
+    {
+      "text": "The Swatch Group reported the breach to the California Attorney General on Dec 15, 2026.",
+      "claim_id": "c007"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many customers were affected, and in which countries.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Who was behind it, and which third-party software had the flaw.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Whether card details or passwords were taken. The Swatch Group says they were not, which is its own word.",
+      "question_id": "q003"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Nov 27–29",
+      "label": "When the store was breached",
+      "detail": "2026, by the Swatch Group's account",
+      "claim_id": "c001"
+    },
+    {
+      "value": "2017–2021",
+      "label": "Orders whose data may be affected",
+      "detail": "Placed through the OMEGA online store",
+      "claim_id": "c002"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was the OMEGA store hacked? What the Swatch Group says",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What customer data was affected?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How many people were affected?",
+      "group": "scale",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What did OMEGA do about it?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What should customers do?",
+      "group": "advice",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Where was it reported?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is OMEGA?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the OMEGA breach"
+    }
+  ]
+}
