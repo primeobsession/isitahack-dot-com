@@ -31,8 +31,8 @@
   "incident_type": "breach",
   "answer_group": "hack-stated",
   "service": {
-    "state": "partly-back",
-    "claim_id": "c008"
+    "state": "down",
+    "claim_id": "c013"
   },
   "status": "monitoring",
   "incident_date": "2026-12-17",
@@ -57,8 +57,8 @@
       "claim_id": "c004"
     },
     {
-      "text": "The website was taken offline; its home page was back on Dec 21, 2026 with the breach notice on top.",
-      "claim_id": "c008"
+      "text": "The website was taken offline; on the evening of Dec 21, 2026 it showed only the breach notice, with no menus or log-in link.",
+      "claim_id": "c013"
     }
   ],
   "not_known": [
