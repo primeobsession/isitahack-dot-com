@@ -36,7 +36,7 @@
   },
   "status": "monitoring",
   "incident_date": "2026-12-15",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Sonali Bank, BDBL, City Bank, UCB, Islami Bank, the other banks named, Bangladesh Bank, Nagad, Meridian Finance, BGD e-GOV CIRT, the Bangladesh Computer Council, The Financial Express, bdnews24.com, The Business Standard, UNB, The Daily Star, Prothom Alo, Ajker Patrika, Risingbd, Hacker News, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Sonali Bank, BDBL, City Bank, UCB, Islami Bank, the other banks named, Bangladesh Bank, the ICT Division, the National Cyber Security Agency, Nagad, Meridian Finance, BGD e-GOV CIRT, the Bangladesh Computer Council, The Financial Express, bdnews24.com, The Business Standard, UNB, The Daily Star, Prothom Alo, Ajker Patrika, Risingbd, Hacker News, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
@@ -83,7 +83,7 @@
       "question_id": "q003"
     },
     {
-      "text": "Whether AI tools were used against the banks. Officials say AI agents were used in attacks on government systems.",
+      "text": "Whether AI tools were used against the banks. The government says an attack on state servers appears to have been AI-assisted; it does not link that to the banks.",
       "question_id": "q006"
     }
   ],
