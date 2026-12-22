@@ -22,7 +22,7 @@
   "verdict_approved_at": null,
   "size": "Nation-level potential",
   "size_basis": "The Postal Service is a national service, but what is known is an incident it says it contained, with services running. It would be nation-level only if a large theft of data were shown.",
-  "who_is_affected": "The Postal Service says its systems remain available for the holiday season. Nobody has said publicly whose data, if any, was taken. Be wary of unexpected texts or emails about a package that ask for a password or payment.",
+  "who_is_affected": "The Postal Service says its systems remain available for the holiday season. Nobody has said publicly whose data, if any, was taken.",
   "known": [
     {
       "text": "USPS says it moved to investigate, contain and remediate what it calls an incident.",
@@ -47,12 +47,6 @@
       "value": "Dec 19",
       "label": "Day the group posted its claim",
       "detail": "2026",
-      "claim_id": "c004"
-    },
-    {
-      "value": "10",
-      "label": "Databases the group claims to hold",
-      "detail": "Unverified claim",
       "claim_id": "c004"
     }
   ],
