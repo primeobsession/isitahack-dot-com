@@ -45,8 +45,8 @@
   "who_is_affected": "Online customers of Sonali, Krishi Bank, BDBL and other banks, and wallet users moving money to or from banks. BRAC, City, Eastern, Mutual Trust, Islami, Dhaka Bank and UCB's app were reported back by Dec 22, 2026, some with lower limits; Sonali partly. Check for transfers you did not make.",
   "known": [
     {
-      "text": "Bangladesh Bank says cyberattacks hit 12 banks, a finance company and the Nagad wallet; Sonali, Islami and Dutch-Bangla are listed. Citizens Bank, also listed, denies it.",
-      "claim_id": "c061"
+      "text": "Bangladesh Bank is inspecting 12 banks, a finance company and Nagad first; it says being on that list does not necessarily mean being hit.",
+      "claim_id": "c072"
     },
     {
       "text": "The ICT minister said on Dec 22, 2026 that Tk 48 lakh had been stolen from three banks through cyberattacks.",
@@ -108,9 +108,9 @@
     },
     {
       "value": "14",
-      "label": "Institutions named as affected",
-      "detail": "12 banks, a finance company and Nagad, by Bangladesh Bank, Dec 22, 2026",
-      "claim_id": "c061"
+      "label": "Institutions picked for inspection",
+      "detail": "12 banks, a finance company and Nagad; not all confirmed hit",
+      "claim_id": "c072"
     }
   ],
   "sections": [
