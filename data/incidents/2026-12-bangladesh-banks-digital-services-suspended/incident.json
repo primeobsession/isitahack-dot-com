@@ -29,7 +29,7 @@
     }
   ],
   "incident_type": "outage",
-  "answer_group": "unclear",
+  "answer_group": "hack-stated",
   "service": {
     "state": "partly-back",
     "claim_id": "c017"
@@ -44,6 +44,10 @@
   "size_basis": "At least 34 lenders across Bangladesh suspended online banking, The Daily Star counted on Dec 21, 2026, among them Sonali Bank, which UNB says serves about 25 million customers. Branch banking and ATMs kept working. Krishi Bank says 3,600 of its customers' accounts were hit.",
   "who_is_affected": "Online customers of Sonali, Krishi Bank, BDBL and other banks, and wallet users moving money to or from banks. BRAC, City, Eastern, Mutual Trust, Islami Bank and UCB's app were reported back by Dec 22, 2026, some with lower limits; Sonali partly. Check for transfers you did not make.",
   "known": [
+    {
+      "text": "The ICT minister says Tk 48 lakh was stolen from three banks through cyberattacks; Bangladesh Bank says five to seven banks reported attacks to it.",
+      "claim_id": "c055"
+    },
     {
       "text": "Several Bangladeshi banks, among them Sonali, City, UCB, Rupali and Prime, suspended or restricted digital banking in December 2026 as a precaution against cyberattacks.",
       "claim_id": "c001"
@@ -63,7 +67,7 @@
   ],
   "not_known": [
     {
-      "text": "Whether attackers got into any bank's own systems.",
+      "text": "How the attackers got in, which banks were hit and whether any bank's core systems were broken into.",
       "question_id": "q001"
     },
     {
@@ -93,10 +97,10 @@
       "claim_id": "c029"
     },
     {
-      "value": "~Tk 1.3m",
-      "label": "Reported taken from 3 BDBL customers",
-      "detail": "On Dec 19, 2026, by the bank's account",
-      "claim_id": "c005"
+      "value": "Tk 48 lakh",
+      "label": "Stolen from three banks",
+      "detail": "The ICT minister's figure, Dec 22, 2026",
+      "claim_id": "c055"
     },
     {
       "value": "Dec 15",
