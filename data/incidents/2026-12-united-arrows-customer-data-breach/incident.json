@@ -1,0 +1,116 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-united-arrows-customer-data-breach",
+  "title": "United Arrows customer data breach, Japan, Dec 2026",
+  "also_called": [
+    "the United Arrows data leak"
+  ],
+  "subject": {
+    "name": "United Arrows",
+    "kind": "other",
+    "about": "United Arrows Ltd. is a Japanese company that plans, buys and sells men's and women's clothing and accessories. It also runs an online store.",
+    "about_url": "https://www.united-arrows.co.jp/en/about/company-info/"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-05",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by United Arrows, NHK, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "About 5.42 million people's data, by United Arrows' own count.",
+  "who_is_affected": "Customers of the United Arrows online store, including some who have since left. The company says it is emailing those affected. Do not open links or attachments in unexpected messages in its name, and change the password anywhere else you used the same one.",
+  "known": [
+    {
+      "text": "United Arrows says an outsider got into its system and took data on Dec 5 and 6.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "About 5.42 million people are affected, by its count.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Parts of card numbers and hashed passwords are among the leaked items.",
+      "claim_id": "c005"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who carried out the intrusion.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Whether the data has been misused. United Arrows says it has found no misuse so far."
+    },
+    {
+      "text": "The name of the outside company that manages the system."
+    }
+  ],
+  "figures": [
+    {
+      "value": "5.42 million",
+      "label": "People affected",
+      "detail": "United Arrows' count, Dec 22",
+      "claim_id": "c002"
+    },
+    {
+      "value": "Dec 5-6",
+      "label": "When the data was taken",
+      "detail": "2026",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "How did it happen?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is the online store still open?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has United Arrows done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "images": [
+    {
+      "id": "montbell-notice",
+      "title": "United Arrows' second notice",
+      "alt": "Top of United Arrows' Japanese notice about the personal data leak, dated Dec 22, 2026",
+      "caption": "Screenshot of United Arrows' notice, Dec 22, 2026",
+      "credit": "United Arrows, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "file": "images/united-arrows-notice.jpg",
+      "sha256": "ea6a5168d9f594af0c1551e1f0d795fb02e58a0d942ee7cafa7db8b041c14b77",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "lead_image": "montbell-notice"
+}
