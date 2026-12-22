@@ -1,7 +1,8 @@
 event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
 t001,2026-12-17,,,stated,"First suspicious activity in Ivanti's WAZ cloud environment, according to Ivanti",c005,
 t002,2026-12-18T13:57:00+00:00,,,stated,Ivanti reports a global VPN connectivity problem for cloud ITSM,c006,
-t003,2026-12-19T15:49:29+00:00,,,stated,Ivanti says it is investigating a security matter in WAZ and has disabled access to it,c006,
 t006,2026-12-19,,,stated,Microsoft dates the start of the campaign it tracks as Storm-3429 against Ivanti app integrations in Entra ID tenants,c018,
+t003,2026-12-19T15:49:29+00:00,,,stated,Ivanti says it is investigating a security matter in WAZ and has disabled access to it,c006,
 t004,2026-12-20T01:38:00+00:00,,,approximate,Nomios sees credentials tied to Ivanti ITSM integrations used in sign-ins to customer environments,c004,
 t005,2026-12-21T03:22:43+00:00,,,stated,Ivanti suspends its cloud ITSM service to contain a security incident,c001,
+t007,2026-12-22,,,stated,Ivanti tells all commercial customers to treat shared credentials as compromised and reports attempts to use them seen by hundreds of customers,c027,

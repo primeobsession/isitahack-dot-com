@@ -26,8 +26,8 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "Every customer of Ivanti's cloud-hosted ITSM has been without the service since Dec 21, 2026. Ivanti says only a handful of customers' data may have been affected; how many organisations use the cloud service is not known.",
-  "who_is_affected": "Organisations that run their help desk on Ivanti's cloud-hosted ITSM, which is suspended, and the handful whose shared credentials Ivanti says were used against them. Customers are being told to rotate the credentials they gave the service and check their sign-in logs from Dec 20, 2026.",
+  "size_basis": "Ivanti's cloud ITSM customers have been without it since Dec 21, 2026. Hundreds reported attempts to use shared credentials; a handful may have had data affected. The number of users is not known.",
+  "who_is_affected": "Organisations using Ivanti's cloud-hosted ITSM help desk, which is suspended. Ivanti says all commercial customers should treat credentials given to it as compromised: rotate them, block inbound traffic that appears to come from ITSM, and check sign-in logs from Dec 20, 2026.",
   "known": [
     {
       "text": "Ivanti suspended its cloud ITSM service at 03:22 UTC on Dec 21, 2026 to contain a security incident.",
@@ -38,8 +38,12 @@
       "claim_id": "c002"
     },
     {
-      "text": "It says the credentials were used against a limited number of customer environments and a handful of customers' data may have been affected.",
+      "text": "It says the credentials were used against a limited number of customer environments and that a handful of customers' data may have been affected.",
       "claim_id": "c003"
+    },
+    {
+      "text": "On Dec 22, 2026 Ivanti said all commercial customers should treat the shared credentials as compromised, and that hundreds had reported seeing attempts to use them.",
+      "claim_id": "c027"
     },
     {
       "text": "Ivanti dates the first suspicious activity to Dec 17, 2026.",
@@ -78,10 +82,10 @@
       "claim_id": "c001"
     },
     {
-      "value": "A handful",
-      "label": "Customers whose data may be affected",
-      "detail": "Ivanti's own description; no number",
-      "claim_id": "c003"
+      "value": "Hundreds",
+      "label": "Customers reporting attempts",
+      "detail": "attempts to use the credentials, per Ivanti on Dec 22; not break-ins",
+      "claim_id": "c027"
     }
   ],
   "sections": [
