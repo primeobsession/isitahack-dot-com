@@ -1,0 +1,102 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-x-outage",
+  "title": "X outage, Dec 22, 2026",
+  "also_called": [
+    "the Twitter outage",
+    "the X down outage"
+  ],
+  "subject": {
+    "name": "X (Twitter)",
+    "kind": "online-service",
+    "about": "X, formerly Twitter, is a social network owned by X Corp. People use it to post short messages, pictures and videos, follow news and send direct messages.",
+    "about_url": "https://en.wikipedia.org/wiki/Twitter"
+  },
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "service": {
+    "state": "back",
+    "claim_id": "c004"
+  },
+  "incident_date": "2026-12-22",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by X Corp, Verisign, CSC, ICANN, Downdetector or anyone else named.",
+  "size": "Large",
+  "size_basis": "A widely used social network. Downdetector, as cited by news outlets, logged thousands of user reports; the number of people affected is not known.",
+  "who_is_affected": "People who use X. Many could not load the site, or saw posts without pictures and videos, on the afternoon of Dec 22, 2026 (US Eastern time). It was loading again the same afternoon.",
+  "known": [
+    {
+      "text": "Many people could not load X, or its pictures and videos, on Dec 22.",
+      "claim_id": "c001"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What caused the outage.",
+      "question_id": "q001"
+    },
+    {
+      "text": "Whether an attack played any part.",
+      "question_id": "q001"
+    },
+    {
+      "text": "How many people were affected."
+    }
+  ],
+  "figures": [
+    {
+      "value": "9,000+",
+      "label": "Downdetector reports at 1:46 p.m. ET",
+      "detail": "User reports, not a count of people affected",
+      "claim_id": "c002"
+    }
+  ],
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "outage",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What caused it?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is X back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "images": [
+    {
+      "id": "x-hq",
+      "title": "X's former headquarters in San Francisco",
+      "alt": "A tall grey office building on a city street, seen from below",
+      "caption": "The San Francisco building that was X's headquarters, photographed in June 2024 with the old sign removed. It is not part of this outage.",
+      "credit": "9yz, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:X_(Twitter)_Headquarters,_San_Francisco_-_Debadged.jpg",
+      "file": "images/x-headquarters.jpg",
+      "sha256": "7d1f9af511a9096b306de9cc0738cd6de99a02e829f9d7093758de5fbb282fe3",
+      "width": 1280,
+      "height": 854
+    }
+  ],
+  "lead_image": "x-hq"
+}
