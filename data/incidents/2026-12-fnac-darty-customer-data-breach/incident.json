@@ -1,0 +1,138 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-fnac-darty-customer-data-breach",
+  "title": "Fnac Darty customer data breach, France, Dec 2026",
+  "also_called": [
+    "the Darty data leak",
+    "the Fnac Darty cyberattack"
+  ],
+  "subject": {
+    "name": "Fnac Darty",
+    "kind": "other",
+    "about": "Fnac Darty is a European retailer of books, music, electronics and home appliances, formed when Fnac and Darty joined in 2016. It runs about 1,500 stores, mainly in France, and online shops.",
+    "about_url": "https://www.fnacdarty.com/en/group/"
+  },
+  "lead_image": "fnac-darty-newsroom",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-21",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Fnac Darty, Fnac, Darty, the Paris public prosecutor's office, the CNIL, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Fnac Darty is one of France's largest retailers and says customers' contact details may have been taken. It has not said how many people are affected. Nothing was reported as shut down.",
+  "who_is_affected": "Darty customers who received Fnac Darty's email of Dec 21, 2026; whether Fnac customers are also affected is not known. The company warns of fake emails, texts and letters in the name of Fnac or Darty.",
+  "known": [
+    {
+      "text": "Fnac Darty told customers on Dec 21, 2026 that an attacker exploited an application flaw to extract data from a group server.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The data that may have leaked is surname, first name, email address and postal address.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Fnac Darty says it isolated and secured its servers and reported the breach to the CNIL.",
+      "claim_id": "c005"
+    },
+    {
+      "text": "It has not said how many people are affected or when the intrusion happened.",
+      "claim_id": "c008"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many customers are affected.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Whether Fnac customers are affected as well as Darty customers.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Whether bank details or passwords were taken. Fnac Darty says not, which is its own word.",
+      "question_id": "q003"
+    },
+    {
+      "text": "When the intrusion happened, and who was behind it."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 21",
+      "label": "Customers told",
+      "detail": "2026, by email",
+      "claim_id": "c001"
+    },
+    {
+      "value": "4",
+      "label": "Kinds of data at risk",
+      "detail": "Surname, first name, email, postal address",
+      "claim_id": "c002"
+    },
+    {
+      "value": "Not given",
+      "label": "People affected",
+      "detail": "Fnac Darty has given no number",
+      "claim_id": "c008"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Fnac Darty hacked? What the company says",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who is affected, and how many?",
+      "group": "scope",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has Fnac Darty done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is Fnac Darty?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Fnac Darty breach"
+    }
+  ],
+  "images": [
+    {
+      "id": "fnac-darty-newsroom",
+      "title": "Fnac Darty's newsroom page, Dec 22, 2026",
+      "file": "images/fnac-darty-newsroom.jpg",
+      "alt": "The top of Fnac Darty's corporate newsroom page, with the Fnac Darty name, the menu and the heading News; it lists no item about the breach.",
+      "caption": "Screenshot of Fnac Darty's newsroom, Dec 22, 2026; the group has posted no notice about the breach there",
+      "credit": "Fnac Darty, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s006",
+      "sha256": "9286fb33fc9335b835ce9fda2f1f1de2d0977f099b70c6dc048d6ea5dca43e77",
+      "width": 1600,
+      "height": 800
+    }
+  ]
+}
