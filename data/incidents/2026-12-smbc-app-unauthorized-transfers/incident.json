@@ -1,0 +1,117 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-smbc-app-unauthorized-transfers",
+  "title": "SMBC banking app fraudulent transfers, Dec 2026",
+  "also_called": [
+    "the SMBC app fraud"
+  ],
+  "subject": {
+    "name": "SMBC",
+    "kind": "finance",
+    "about": "Sumitomo Mitsui Banking Corporation (SMBC) is a large Japanese bank owned by Sumitomo Mitsui Financial Group. Customers use its smartphone app to manage accounts and send money.",
+    "about_url": "https://www.smbc.co.jp/aboutus/profile/gaiyo.html"
+  },
+  "incident_type": "attack",
+  "answer_group": "unclear",
+  "status": "monitoring",
+  "incident_date": "2026-12-17",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by SMBC, MUFG Bank, Mizuho Bank, Resona, the Japanese Bankers Association, Apple, any news outlet, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Japan's three largest banking groups changed how their apps work on older iPhones. The number of customers who lost money and the total have not been published.",
+  "who_is_affected": "Customers of SMBC, MUFG Bank, Mizuho Bank and Resona using iPhones below the new minimum versions. Update iOS and check account records. The bankers' association says to contact your bank at once about any transfer you did not make.",
+  "known": [
+    {
+      "text": "SMBC is ending app support for iPhones below iOS 18, in stages from Dec 23, 2026.",
+      "claim_id": "c004"
+    },
+    {
+      "text": "Japan's bankers' association warns that phones may be infected through ads or fake apps.",
+      "claim_id": "c010"
+    },
+    {
+      "text": "MUFG Bank and Mizuho Bank announced limits on older iPhones on Dec 22.",
+      "claim_id": "c012"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How the money was taken.",
+      "question_id": "q001"
+    },
+    {
+      "text": "How many customers lost money, and how much in total."
+    },
+    {
+      "text": "Whether customers will be repaid.",
+      "question_id": "q004"
+    }
+  ],
+  "figures": [
+    {
+      "value": "iOS 18",
+      "label": "New minimum for the SMBC app",
+      "detail": "In stages from Dec 23",
+      "claim_id": "c004"
+    },
+    {
+      "value": "¥5m or more",
+      "label": "Lost by each of two more customers",
+      "detail": "Kobe Shimbun, Dec 21",
+      "claim_id": "c002"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "How was the money taken?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What have customers reported?",
+      "group": "losses",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What are the banks doing?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What warnings have been issued?",
+      "group": "warnings",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "lead_image": "smbc-notice",
+  "images": [
+    {
+      "id": "smbc-notice",
+      "title": "SMBC's notice on ending support for older iOS",
+      "alt": "SMBC's Japanese web page announcing that support for devices below iOS 18 ends in stages from December 23, 2026.",
+      "caption": "Screenshot of SMBC's notice, Dec 21, 2026.",
+      "credit": "SMBC, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "file": "images/smbc-notice.jpg",
+      "sha256": "3f935765e7608812e4ae3265321f3a7cba589da2e38432061b475efcd082c457",
+      "width": 1600,
+      "height": 800
+    }
+  ]
+}
