@@ -24,8 +24,8 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "About 3.12 million people's personal details, by Montbell's own count.",
-  "who_is_affected": "People who were Montbell Club members, or applied for something on its website, from Oct 2015 to Dec 3, 2026. Montbell says it will contact them by email or letter. Be wary of emails or calls that quote your details, and change the password anywhere else you used the same one.",
+  "size_basis": "About 3.12 million people's personal details on the Japanese website and about 209,000 on the global one, by Montbell's own counts; it does not say whether the two overlap.",
+  "who_is_affected": "Montbell Club members and people who applied or bought on its Japanese or global (montbell.com) websites, Oct 2015 to Dec 3, 2026. Montbell says it will contact them. Be wary of emails or calls quoting your details, and change the password anywhere else you used it.",
   "known": [
     {
       "text": "Montbell says an attack through a file upload flaw took customer data.",
@@ -34,6 +34,10 @@
     {
       "text": "About 3.12 million people are affected, by its count.",
       "claim_id": "c002"
+    },
+    {
+      "text": "It says about 209,000 people's data was also taken from its global website, montbell.com, which was still unavailable on Dec 22, 2026.",
+      "claim_id": "c009"
     },
     {
       "text": "Part of the website restarted on Dec 18; some services are still stopped.",
@@ -57,8 +61,14 @@
     {
       "value": "3.12 million",
       "label": "People affected",
-      "detail": "Montbell's count, Dec 11",
+      "detail": "Japanese website, Montbell's count, Dec 11",
       "claim_id": "c002"
+    },
+    {
+      "value": "About 209,000",
+      "label": "Global website users affected",
+      "detail": "Montbell's count, Dec 15",
+      "claim_id": "c009"
     },
     {
       "value": "Dec 3",
