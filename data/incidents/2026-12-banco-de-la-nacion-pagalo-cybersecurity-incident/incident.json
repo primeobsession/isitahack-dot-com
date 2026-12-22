@@ -16,8 +16,8 @@
   "incident_type": "outage",
   "answer_group": "unclear",
   "service": {
-    "state": "down",
-    "claim_id": "c005"
+    "state": "back",
+    "claim_id": "c012"
   },
   "status": "monitoring",
   "incident_date": "2026-12-08",
@@ -26,12 +26,16 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "Págalo.pe is the national online channel for paying fees to some 60 public bodies across Peru, run by the state bank, and it has been suspended since mid-December 2026. Whether anyone's data was affected is not known.",
-  "who_is_affected": "People in Peru who pay fees for public procedures online, such as ID cards, passports and certificates. Until Págalo.pe returns they can pay at Banco de la Nación agencies, through Agentes BN or cash machines for some fees, or by each body's own channels.",
+  "size_basis": "Págalo.pe is the national online channel for paying fees to some 60 public bodies across Peru, run by the state bank; it was suspended in mid-December 2026 and restored on Dec 22. Whether anyone's data was affected is not known.",
+  "who_is_affected": "People in Peru who pay fees for public procedures online, such as ID cards, passports and certificates. The bank said on Dec 22, 2026 that Págalo.pe is available again.",
   "known": [
     {
       "text": "Banco de la Nación says it detected a cybersecurity incident on Págalo.pe on Dec 8, 2026 and suspended access to the platform as a precaution.",
       "claim_id": "c001"
+    },
+    {
+      "text": "Banco de la Nación announced on Dec 22, 2026 that Págalo.pe is available again after technical and security checks.",
+      "claim_id": "c012"
     },
     {
       "text": "The bank says it told the competent authorities.",
@@ -46,10 +50,6 @@
     {
       "text": "Whether users' personal or card data was exposed.",
       "question_id": "q004"
-    },
-    {
-      "text": "When Págalo.pe will be back.",
-      "question_id": "q003"
     },
     {
       "text": "Whether anyone besides the bank has confirmed that no customer money was affected.",
@@ -70,10 +70,10 @@
       "claim_id": "c007"
     },
     {
-      "value": "Not given",
-      "label": "Date for Págalo.pe's return",
-      "detail": "Still suspended on Dec 19, 2026",
-      "claim_id": "c005"
+      "value": "Dec 22",
+      "label": "Págalo.pe announced back",
+      "detail": "2026, by the bank",
+      "claim_id": "c012"
     }
   ],
   "images": [
