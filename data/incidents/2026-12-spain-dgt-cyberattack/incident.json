@@ -1,0 +1,153 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-spain-dgt-cyberattack",
+  "title": "Spain's DGT traffic authority cyberattack and miDGT outage, Dec 2026",
+  "also_called": [
+    "the DGT cyberattack",
+    "the miDGT app outage"
+  ],
+  "subject": {
+    "name": "DGT",
+    "kind": "government",
+    "about": "The DGT (Dirección General de Tráfico) is Spain's traffic authority, part of the Interior Ministry. Drivers use it for licences, vehicle registration, fines and other paperwork, online and through its miDGT app.",
+    "about_url": "https://www.dgt.es/conoce-la-dgt/quienes-somos/nuestros-valores/"
+  },
+  "lead_image": "dgt-home",
+  "incident_type": "attack",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c003"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-21",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the DGT, Spain's Interior Ministry, the National Cryptologic Centre, Renfe, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Nation-level",
+  "size_basis": "A national government service: the DGT's app and online office are used by drivers across Spain, and both were limited at the start of the Christmas travel period. Nobody has said whether data was taken.",
+  "who_is_affected": "Drivers in Spain who use the miDGT app or the DGT's online office for licences, vehicle papers, fines and other paperwork. While the app cannot sync, a driver relying on it may need to carry paper documents. DGT has not said whether anyone's data was taken.",
+  "known": [
+    {
+      "text": "Spain's traffic authority says a cybersecurity incident, which its officials called a cyberattack, forced it to limit some services from Dec 21, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The miDGT app and DGT's online office are affected.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "DGT is working with the National Cryptologic Centre and the government's cyber operations centre, and has informed the relevant authorities.",
+      "claim_id": "c004"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether personal data was taken, and whose.",
+      "question_id": "q003"
+    },
+    {
+      "text": "How the attackers got in and who they were. Unnamed sources point to a DGT chat site; DGT has not said.",
+      "question_id": "q004"
+    },
+    {
+      "text": "When the app and online office will be fully back.",
+      "question_id": "q002"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 21",
+      "label": "Services limited",
+      "detail": "2026; the miDGT app and the online office",
+      "claim_id": "c002"
+    },
+    {
+      "value": "Dec 6",
+      "label": "When the intrusion began",
+      "detail": "Per unnamed sources quoted by EFE; DGT has not said",
+      "claim_id": "c005"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was it a cyberattack? What the DGT says",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What stopped working?",
+      "group": "outage",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it back?",
+      "group": "restore",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was any data taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How did the attackers get in?",
+      "group": "how",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has the DGT done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who uses the miDGT app?",
+      "group": "people",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it linked to other attacks in Spain?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is the DGT?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the DGT cyberattack"
+    }
+  ],
+  "images": [
+    {
+      "id": "dgt-home",
+      "title": "The DGT's home page, Dec 21, 2026",
+      "file": "images/dgt-home.jpg",
+      "alt": "The top of the DGT's home page with its logo, menu, a yellow banner about roads affected by bad weather and a photograph of a snowy road. The page carries no notice about the cyberattack.",
+      "caption": "Screenshot of the DGT's home page, Dec 21, 2026. The DGT has published no notice about the incident on its website.",
+      "credit": "DGT, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s006",
+      "sha256": "032d0c2dcaf61ec31068b4cb42e609a8c25552d112cb2545a3ee3a44175b89da",
+      "width": 1600,
+      "height": 800
+    }
+  ]
+}
