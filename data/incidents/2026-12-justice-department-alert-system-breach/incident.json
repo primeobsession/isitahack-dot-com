@@ -1,0 +1,102 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-justice-department-alert-system-breach",
+  "title": "US Justice Department alert system breach, Dec 2026",
+  "also_called": [
+    "the DOJ hack"
+  ],
+  "subject": {
+    "name": "Justice Department",
+    "kind": "government",
+    "about": "The US Department of Justice is the federal department responsible for upholding the law, keeping the country safe and protecting civil rights. It has more than 115,000 employees.",
+    "about_url": "https://www.justice.gov/about"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-reported",
+  "status": "monitoring",
+  "incident_date": "2026-12-10",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the US Department of Justice, Microsoft, Gambit Security, Reuters, The Register, SecurityWeek, Forbes, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "A system of a national government department. The department reports no significant service disruptions, and how much data was taken has not been confirmed.",
+  "who_is_affected": "Reports point to department and federal law enforcement staff whose details were in the system. The department has not said whose data, if any, was taken, and reports no significant service disruptions.",
+  "known": [
+    {
+      "text": "The department says an incident hit a legacy system, which it has taken offline and is investigating.",
+      "claim_id": "c001"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether the system was the emergency alert system; the department has not named it."
+    },
+    {
+      "text": "Whether data was taken, and whose. The department has not confirmed any theft."
+    },
+    {
+      "text": "Who carried out the intrusion.",
+      "question_id": "q005"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 10",
+      "label": "When files were copied",
+      "detail": "2026, per researchers",
+      "claim_id": "c004"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What was broken into?",
+      "group": "breach",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has the Justice Department said?",
+      "group": "dept",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was data taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How did it happen?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "images": [
+    {
+      "id": "about-page",
+      "title": "The Justice Department's About page",
+      "alt": "Top of the US Department of Justice's About page, showing its header and a sepia photograph of its headquarters building",
+      "caption": "Screenshot of the Justice Department's About page, Dec 22, 2026. The department has published no notice about the incident.",
+      "credit": "US Department of Justice, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s004",
+      "file": "images/justice-about-page.jpg",
+      "width": 1600,
+      "height": 800,
+      "sha256": "0e61ef78e55d97960b61f974eae65fecc4c65014be507d8069fa845e39fb4a2b"
+    }
+  ],
+  "lead_image": "about-page"
+}
