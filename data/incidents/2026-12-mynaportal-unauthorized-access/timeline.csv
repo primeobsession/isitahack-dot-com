@@ -1,0 +1,5 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-12-19,,,stated,The Digital Agency detects unauthorized access to two systems reached through Mynaportal and cuts them off,c001,
+t002,2026-12-19T23:30:00+09:00,,About 11:30 PM JST,approximate,"Emergency maintenance begins and some Mynaportal services stop, according to city notices",c006,
+t003,2026-12-21,,,stated,"Cities tell residents Mynaportal is under emergency maintenance, with no restart date",c006,
+t004,2026-12-22,,"Morning, JST",stated,Digital Minister Toshiharu Furukawa announces the unauthorized access and says its cause and scope are being investigated,c003,
