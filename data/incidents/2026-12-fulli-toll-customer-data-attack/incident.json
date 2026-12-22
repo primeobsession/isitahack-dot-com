@@ -1,0 +1,87 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-fulli-toll-customer-data-attack",
+  "title": "Fulli toll customer database attack, Dec 2026",
+  "also_called": [
+    "Fulli data breach",
+    "fuite de données Fulli",
+    "Mobilis cyberattack"
+  ],
+  "subject": {
+    "name": "Fulli",
+    "kind": "other",
+    "about": "Fulli is the French motorway group APRR's brand for toll badges, electric charging cards and related driving services. Drivers use its badge to pay road tolls.",
+    "about_url": "https://fr.wikipedia.org/wiki/Fulli"
+  },
+  "incident_type": "attack",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-21",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Fulli, Mobilis, APRR, SlimPay or anyone else named.",
+  "size": "Large",
+  "size_basis": "A toll-badge service used by drivers across France. How many customers are affected has not been made public.",
+  "who_is_affected": "Fulli customers whose details are in the database: names, email and postal addresses and bank account numbers (IBAN). Fulli says passwords are not involved.",
+  "known": [
+    {
+      "text": "Fulli has told customers it detected a computer attack on a database holding some of their personal data.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The data concerned includes names, email and postal addresses and bank account numbers.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether any data was viewed or copied."
+    },
+    {
+      "text": "How many customers are affected."
+    },
+    {
+      "text": "When the attack happened, how, and who did it."
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What information was involved?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "images": [
+    {
+      "id": "toll-station",
+      "title": "A toll station on the A6 motorway near Auxerre",
+      "alt": "A motorway toll plaza with a red canopy under a grey sky",
+      "caption": "A toll station on France's A6 motorway near Auxerre, photographed in December 2022. It is not part of this incident.",
+      "credit": "Benoît Prieur, CC0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:P%C3%A9age_d%27Auxerre_Sud_(A6)_sortie_20_(d%C3%A9cembre_2022).JPG",
+      "width": 1280,
+      "height": 960,
+      "file": "images/a6-toll-station-auxerre.jpg",
+      "sha256": "233e83bd147775704913ba277aad91e54166948ea93996b947485b910082b9ad"
+    }
+  ],
+  "lead_image": "toll-station",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null
+}
