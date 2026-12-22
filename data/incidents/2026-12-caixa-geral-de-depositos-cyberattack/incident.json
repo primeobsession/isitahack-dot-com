@@ -21,13 +21,13 @@
   },
   "status": "monitoring",
   "incident_date": "2026-12-20",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Caixa Geral de Depósitos, Portugal's National Cybersecurity Centre, Banco de Portugal, RTP, Reuters, Lusa, Observador, Diário de Notícias, ECO, Jornal Económico, Expresso, SAPO Tek, Wikipedia, Hacker News, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Caixa Geral de Depósitos, Portugal's National Cybersecurity Centre, Banco de Portugal, RTP, Reuters, Lusa, Observador, Diário de Notícias, ECO, Jornal Económico, Expresso, SAPO Tek, Wikipedia, Rádio Observador, Hacker News, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "CGD is Portugal's largest bank and is owned by the state; its website, app and online banking, which customers use every day, were suspended for at least a day. Cards and cash machines kept working, and the bank says it has found no sign that customer data or accounts were compromised.",
-  "who_is_affected": "CGD customers who bank online or in the Caixadirecta app, which were suspended on Dec 21, 2026 after problems from Dec 18. Cards, cash machines and MB WAY kept working. Distrust any contact about the incident asking for codes or passwords.",
+  "who_is_affected": "CGD customers who bank online or in the Caixadirecta app, which were suspended on Dec 21, 2026; branch service was also reported constrained. Cards, cash machines and MB WAY kept working. Distrust any contact about the incident asking for codes or passwords.",
   "known": [
     {
       "text": "CGD says it was the target of a cyberattack on Dec 20, 2026, detected by its own security systems, and informed the authorities.",
@@ -52,11 +52,11 @@
       "question_id": "q005"
     },
     {
-      "text": "Whether any customer data or money was taken. The bank says it has found no sign of it so far, which is its own word.",
+      "text": "Whether any customer data or money was taken. The bank says it has found no sign of it so far, which is its own word; Observador's unnamed sources say data may have been viewed.",
       "question_id": "q002"
     },
     {
-      "text": "Whether the app problems from Dec 18, 2026 were part of the attack the bank dates to Dec 20."
+      "text": "Whether the app problems from Dec 18, 2026 were part of the attack the bank dates to Dec 20. Observador's unnamed sources say they came from updates; the bank has not said."
     },
     {
       "text": "When the app and online banking will be fully back.",
