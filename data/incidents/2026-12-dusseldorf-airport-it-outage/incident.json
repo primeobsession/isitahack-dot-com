@@ -1,0 +1,102 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-dusseldorf-airport-it-outage",
+  "title": "Düsseldorf Airport IT outage, Dec 21, 2026",
+  "also_called": [
+    "the Düsseldorf airport IT failure"
+  ],
+  "subject": {
+    "name": "Düsseldorf Airport",
+    "kind": "aviation",
+    "about": "Düsseldorf Airport (DUS) is a German international airport and, by its own description, the largest airport in the state of North Rhine-Westphalia.",
+    "about_url": "https://www.dus.com/de-de/konzern"
+  },
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "service": {
+    "state": "back",
+    "claim_id": "c003"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-21",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Düsseldorf Airport, aeroTELEGRAPH, t-online, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "A major regional airport stopped taking arrivals for about an hour; flights to and from several places were cancelled, diverted or delayed.",
+  "who_is_affected": "Passengers flying to or from Düsseldorf on the evening of Dec 21, 2026. Operations have restarted. Anyone whose flight was cancelled or diverted should ask their airline.",
+  "known": [
+    {
+      "text": "An IT network failure disrupted the airport from about 5:15 PM on Dec 21.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Systems were working again by 6:45 PM, after a restart.",
+      "claim_id": "c003"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What caused the failure.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Whether an attack was behind it. The airport says it sees no sign so far.",
+      "question_id": "q001"
+    }
+  ],
+  "figures": [
+    {
+      "value": "1.5 hours",
+      "label": "From failure to all systems working",
+      "detail": "5:15 PM to 6:45 PM, Dec 21",
+      "claim_id": "c003"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What caused it?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What was disrupted?",
+      "group": "outage",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is the airport running again?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "lead_image": "dus-home",
+  "images": [
+    {
+      "id": "dus-home",
+      "title": "Düsseldorf Airport's home page",
+      "alt": "The top of Düsseldorf Airport's German home page with its logo, menu and a holiday greeting; its photograph is left blank.",
+      "caption": "Screenshot of Düsseldorf Airport's home page, Dec 22, 2026, with photographs hidden. The airport had posted no notice there about the outage.",
+      "credit": "Düsseldorf Airport, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "file": "images/dus-home.jpg",
+      "sha256": "b3b14529131a43386435c363d193ced7ef691a988659a0c326f9133896bd152c",
+      "width": 1600,
+      "height": 800
+    }
+  ]
+}
