@@ -26,7 +26,7 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "Ivanti's cloud ITSM customers have been without it since Dec 21, 2026. Hundreds reported attempts to use shared credentials; a handful may have had data affected. The number of users is not known.",
+  "size_basis": "Ivanti's cloud ITSM customers have been without it since Dec 21, 2026. Hundreds reported attempts to use shared credentials; Ivanti says it knows of one whose data may have been affected. The number of users is not known.",
   "who_is_affected": "Organisations using Ivanti's cloud-hosted ITSM help desk, which is suspended. Ivanti says all commercial customers should treat credentials given to it as compromised: rotate them, block inbound traffic that appears to come from ITSM, and check sign-in logs from Dec 20, 2026.",
   "known": [
     {
@@ -38,7 +38,7 @@
       "claim_id": "c002"
     },
     {
-      "text": "It says the credentials were used against a limited number of customer environments and that a handful of customers' data may have been affected.",
+      "text": "It says the credentials were used on a limited number of customers' environments.",
       "claim_id": "c003"
     },
     {
