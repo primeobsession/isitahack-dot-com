@@ -1,12 +1,21 @@
 {
-  "updated": "2026-12-21T13:45:37-05:00",
+  "updated": "2026-12-21T20:47:20-05:00",
   "lead": [
     "2026-12-orlando-health-cyber-event-outage",
     "2026-12-au10tix-coinbase-id-verification-breach",
     "2026-12-advancedmd-offline-security-concern",
     "2026-12-sbi-neo-banking-app-breach"
   ],
-  "keep": [],
+  "keep": [
+    {
+      "slug": "2026-12-sigma-i-entry-customer-data-breach",
+      "until": "2026-12-28"
+    },
+    {
+      "slug": "2026-12-yotpo-shopper-data-breach",
+      "until": "2026-12-28"
+    }
+  ],
   "hold": [],
   "lines": []
 }
