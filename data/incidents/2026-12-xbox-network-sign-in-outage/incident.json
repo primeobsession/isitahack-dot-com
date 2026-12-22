@@ -13,10 +13,10 @@
     "about_url": "https://en.wikipedia.org/wiki/Xbox_network"
   },
   "incident_type": "outage",
-  "answer_group": "unclear",
+  "answer_group": "no-sign-of-hack",
   "service": {
-    "state": "down",
-    "claim_id": "c003"
+    "state": "back",
+    "claim_id": "c010"
   },
   "status": "monitoring",
   "incident_date": "2026-12-22",
@@ -25,29 +25,28 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "Sign-in to a gaming service used on consoles, PCs and phones in many countries failed, which Microsoft says stops most games and apps that need it. Microsoft has not said how many players are affected.",
-  "who_is_affected": "People trying to sign in to Xbox on consoles, Windows, cloud gaming or the mobile apps on Dec 22, 2026. Microsoft says most games, apps and social features that need sign-in are not available. Its status page shows whether it is back. Nothing published says accounts or data were affected.",
+  "size_basis": "Sign-in to a gaming service used on consoles, PCs and phones in many countries failed, which Microsoft said stopped most games and apps that need it. Microsoft has not said how many players were affected.",
+  "who_is_affected": "People who tried to sign in to Xbox on consoles, Windows, cloud gaming or the mobile apps on Dec 22, 2026. Microsoft's status page showed all services running again that afternoon. Nothing published says accounts or data were affected.",
   "known": [
     {
-      "text": "Microsoft's status page shows a major outage of Xbox sign-in from 10:30 UTC on Dec 22, 2026.",
+      "text": "Sign-in to the Xbox network failed on Dec 22, 2026, from 10:30 UTC by Microsoft's status page.",
       "claim_id": "c001"
     },
     {
-      "text": "Microsoft says most games, apps and social features that need sign-in are not available.",
-      "claim_id": "c002"
+      "text": "Microsoft's status page showed all services up and running again early that afternoon.",
+      "claim_id": "c010"
+    },
+    {
+      "text": "Xbox Support says a syncing error in Microsoft's servers caused it.",
+      "claim_id": "c011"
     }
   ],
   "not_known": [
     {
-      "text": "What caused the outage.",
-      "question_id": "q003"
+      "text": "How the syncing error happened."
     },
     {
-      "text": "Whether it was an attack. Nothing published says either way.",
-      "question_id": "q001"
-    },
-    {
-      "text": "How many players are affected. Microsoft has not said."
+      "text": "How many players were affected. Microsoft has not said."
     }
   ],
   "figures": [
