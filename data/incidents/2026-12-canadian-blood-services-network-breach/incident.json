@@ -1,0 +1,92 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-canadian-blood-services-network-breach",
+  "title": "Canadian Blood Services network breach, Dec 2026",
+  "also_called": [
+    "Canadian Blood Services cyberattack",
+    "blood.ca outage"
+  ],
+  "subject": {
+    "name": "Blood.ca",
+    "kind": "health",
+    "about": "Canadian Blood Services is a non-profit that collects and supplies blood in every Canadian province and territory except Quebec. It also runs transfusion and stem cell registry services.",
+    "about_url": "https://en.wikipedia.org/wiki/Canadian_Blood_Services"
+  },
+  "incident_type": "attack",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-21",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Canadian Blood Services, Héma-Québec or anyone else named.",
+  "size": "Large",
+  "size_basis": "It is the blood supplier for Canada outside Quebec. Some of its online services were unavailable on Dec 22, 2026; it says donor centres stayed open.",
+  "who_is_affected": "People booking blood donations: future appointments could not be booked online on Dec 22, 2026. Existing appointments and walk-ins were being accepted. Whether donors' information is affected is not known.",
+  "known": [
+    {
+      "text": "Canadian Blood Services says technical issues found on Dec 21 turned out to involve unauthorised access to its network.",
+      "claim_id": "c001"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who got in, and how."
+    },
+    {
+      "text": "Whether donor information was viewed or taken."
+    },
+    {
+      "text": "When online booking will return."
+    }
+  ],
+  "service": {
+    "state": "down",
+    "claim_id": "c003"
+  },
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is working and what is not?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is donor information or the blood supply affected?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "images": [
+    {
+      "id": "cbs-centre",
+      "title": "A Canadian Blood Services building in Brampton, Ontario",
+      "alt": "A brick storefront with a Canadian Blood Services sign under a cloudy blue sky",
+      "caption": "A Canadian Blood Services location in Brampton, Ontario, in an earlier photograph. It is shown to identify the organisation.",
+      "credit": "Kazuha1029, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Canadian_Blood_Services_Brampton.jpg",
+      "width": 1280,
+      "height": 826,
+      "file": "images/canadian-blood-services-brampton.jpg",
+      "sha256": "12b872b4e26863a169bb783ee92c5ba0112251ff47568744c8f3210b3bd5e375"
+    }
+  ],
+  "lead_image": "cbs-centre",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null
+}
