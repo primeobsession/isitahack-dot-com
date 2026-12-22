@@ -1,0 +1,153 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-cainz-member-data-breach",
+  "title": "Cainz member data breach, Japan, Dec 2026",
+  "also_called": [
+    "the Cainz data leak",
+    "the CAINZ Reform breach"
+  ],
+  "subject": {
+    "name": "Cainz",
+    "kind": "other",
+    "about": "Cainz is a Japanese home-improvement store chain founded in 1978. It says it has 263 stores in 29 prefectures and 5.91 million members of its app, as of February 2026.",
+    "about_url": "https://www.cainz.co.jp/about/numbers/"
+  },
+  "lead_image": "cainz-notice",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c007"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-05",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Cainz, the Personal Information Protection Commission, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Cainz says data on up to 1,758,036 member records and 17,344 online shop records may have leaked. These are records, not a count of people.",
+  "who_is_affected": "Some Cainz members, including some who left after May 17, 2025, people who used its online shop without joining, and CAINZ Reform renovation customers. Cainz says it is emailing those affected, or writing to them, and warns of suspicious emails. It says card details and passwords were not taken.",
+  "known": [
+    {
+      "text": "Cainz says a third party got unauthorized access to its systems between Dec 5 and Dec 8, 2026, and customer data may have leaked.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Data on up to 1,758,036 member records may have leaked, including names, addresses, phone numbers and email addresses.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "Data on up to 17,344 online shop customers, with what they bought, may also have leaked.",
+      "claim_id": "c004"
+    },
+    {
+      "text": "The CAINZ Reform renovation website has been shut since Dec 7.",
+      "claim_id": "c007"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Which vulnerability the attacker used and who it was.",
+      "question_id": "q004"
+    },
+    {
+      "text": "How many people are affected; the figures are records, and Cainz has not said how its three counts overlap."
+    },
+    {
+      "text": "Whether card details or passwords were taken. Cainz says not, which is its own word.",
+      "question_id": "q003"
+    },
+    {
+      "text": "When the CAINZ Reform website will be back."
+    }
+  ],
+  "figures": [
+    {
+      "value": "1,758,036",
+      "label": "Member records",
+      "detail": "Up to this many; Cainz's own count, Dec 21",
+      "claim_id": "c003"
+    },
+    {
+      "value": "17,344",
+      "label": "Online shop records",
+      "detail": "Mostly people without a membership",
+      "claim_id": "c004"
+    },
+    {
+      "value": "Dec 5-8",
+      "label": "When the access happened",
+      "detail": "2026, per Cainz",
+      "claim_id": "c002"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Cainz hacked? What the company says",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data may have leaked?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "When did it happen?",
+      "group": "timeline",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is still shut?",
+      "group": "restore",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has Cainz done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How did it happen, and who was behind it?",
+      "group": "how",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is Cainz?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Cainz data breach"
+    }
+  ],
+  "images": [
+    {
+      "id": "cainz-notice",
+      "title": "Cainz's third notice about the unauthorized access, Dec 21, 2026",
+      "file": "images/cainz-notice.jpg",
+      "alt": "The top of Cainz's corporate news page with its third notice, in Japanese, apologising for a customer data leak after unauthorized access by a third party, dated 2026.12.21.",
+      "caption": "Screenshot of Cainz's notice, Dec 21, 2026",
+      "credit": "Cainz, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "b3589c666c75b33addb315b4fc66a9a95af586e2d852401c504aec45b3eb0449",
+      "width": 1600,
+      "height": 800
+    }
+  ]
+}
