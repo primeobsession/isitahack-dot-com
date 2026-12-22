@@ -9,6 +9,12 @@
       var gtm = document.createElement("script");
       gtm.async = true;
       gtm.src = "https://www.googletagmanager.com/gtm.js?id=GTM-M6WWGDJ5";
+      // What readers use on the page, once Google's script is there to receive it (assets/track.js).
+      gtm.onload = function () {
+        var track = document.createElement("script");
+        track.src = "/assets/track.js";
+        document.head.appendChild(track);
+      };
       document.head.appendChild(gtm);
     });
   }

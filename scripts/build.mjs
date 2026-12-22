@@ -174,6 +174,7 @@ ${body}
 ${WORDMARK}
 <p class="disclaimer-short">${esc(disclaimer)}</p>
 <p class="meta">A person approves only the final verdict. Not security, legal, financial or safety advice.</p>
+<p class="meta">This site uses Google Analytics. <a href="${root}about.html#analytics">What it collects</a></p>
 </div>
 <nav class="footer-nav" aria-label="Footer">
 <a href="${home}#incidents">Incidents</a>

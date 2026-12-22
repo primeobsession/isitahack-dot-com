@@ -74,7 +74,20 @@ chrome --headless=new --hide-scrollbars --force-device-scale-factor=1 --window-s
 
 ## partials/head.html
 
-Shared `<head>` snippet inserted verbatim into every generated page. It holds the Google Tag Manager loader for container `GTM-M6WWGDJ5`, which loads only when the page is served from `isitahack.com`, so previews and local builds are not counted as visits. Edit it here, not in the generated HTML.
+Shared `<head>` snippet inserted verbatim into every generated page. It holds the Google Tag Manager loader for container `GTM-M6WWGDJ5`, which loads only when the page is served from `isitahack.com`, so previews and local builds are not counted as visits. Once that has loaded it adds `assets/track.js`. Edit it here, not in the generated HTML.
+
+## assets/track.js
+
+What readers use, sent to Google Analytics (property `G-1ZB3K94CEC`) with `gtag("event", ...)`. It needs no trigger in Tag Manager. It never changes the page, and a reader who blocks Google never loads it.
+
+| Event | Sent when | Fields |
+|---|---|---|
+| `section_read` | A section stays in the middle half of the screen for a full second, once per page view | `section`: `answer`, `what-happened`, `sources` and so on |
+| `search` | Typing in the home page's search box stops for 1.5 seconds, or a link is clicked first | `search_term`; `search_found`: `yes`, `close` or `no` |
+| `follow_click` | A link to the email sign-up is clicked | `click_type`: where on the page; `click_target`: the story, or `daily` |
+| `page_click` | Any other link or button is clicked | `click_type`: where on the page; `click_target`: the page, site, section or button |
+
+`section`, `search_found`, `click_type` and `click_target` are registered in Analytics as event-scoped custom dimensions; a new field shows in reports only after it is registered there. A search that looks like an email address, a web address or a phone number is sent as `(removed)`. The script finds parts of the page by class name, so `scripts/tests/track.test.mjs` fails if one it names is no longer in the templates. If what is collected changes, change "What we measure" on the About page with it.
 
 ## Page scripts
 
