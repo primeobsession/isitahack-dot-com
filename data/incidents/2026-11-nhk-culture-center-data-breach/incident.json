@@ -41,36 +41,37 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "NHK Culture Center runs classes at centres across Japan, and the personal data of about 1.21 million people who signed up for its classes leaked, the company says. Bank and card details were not involved, it says.",
-  "who_is_affected": "People who used NHK Culture Center's website or applied for its classes in the past five years, and possibly earlier students. If you reused its password elsewhere, change it there. Be wary of calls, emails, texts or letters that quote your details.",
+  "size_basis": "NHK Culture Center runs classes at centres across Japan, and about 1.21 million records of its customers' personal data leaked, about 1.18 million without invalid and duplicate entries, the company says. Bank and card details were not involved, it says.",
+  "who_is_affected": "People who applied for an NHK Culture Center course from its January 2020 term onward, even if they no longer attend, and people registered on its website. If you used the same password elsewhere, change it there. Be wary of calls, emails, texts or letters in its name.",
   "known": [
     {
-      "text": "NHK Culture Center says its website was hit by a cyberattack and the personal data of about 1.21 million people leaked.",
+      "text": "NHK Culture Center says attackers exploited a weakness in its website system and took data from its customer database.",
+      "claim_id": "c013"
+    },
+    {
+      "text": "It puts the leak at about 1.21 million records, about 1.18 million once invalid and duplicate entries are removed.",
       "claim_id": "c001"
     },
     {
-      "text": "The leaked data includes names, addresses, phone numbers, dates of birth, gender and email addresses.",
+      "text": "Names, addresses, phone numbers, dates of birth, email addresses and, in processed form, website passwords are among the leaked data.",
+      "claim_id": "c011"
+    },
+    {
+      "text": "It covers people who applied for a course from the January 2020 term onward and people registered on the website.",
       "claim_id": "c003"
     },
     {
-      "text": "The website was taken offline on the night of Nov 28, 2026, and still showed only a notice page on Dec 20, Japan time, with no reopening date.",
+      "text": "The website was taken offline on the night of Nov 28, 2026, and still showed only a notice page on Dec 23, Japan time, with no reopening date.",
       "claim_id": "c005"
-    },
-    {
-      "text": "NHK Culture Center says people who took its classes in the past may also be affected, and it is still working out whose data leaked.",
-      "claim_id": "c010"
     }
   ],
   "not_known": [
     {
-      "text": "How the attackers got in, and who they were.",
+      "text": "Which weakness was exploited, and who the attackers were.",
       "question_id": "q004"
     },
     {
-      "text": "Whether website login passwords were exposed; the company says it is still looking into this."
-    },
-    {
-      "text": "Whether anyone outside the company has checked that bank and card details were not reached."
+      "text": "Whether an outside body has checked the company's finding that bank and card details were not included."
     },
     {
       "text": "Whether the company has told the police or Japan's data protection regulator."
@@ -79,8 +80,8 @@
   "figures": [
     {
       "value": "1.21 million",
-      "label": "People whose data leaked",
-      "detail": "About; everything it held, the company says",
+      "label": "Records of personal data leaked",
+      "detail": "Estimate; about 1.18 million without invalid and duplicate entries",
       "claim_id": "c001"
     },
     {
