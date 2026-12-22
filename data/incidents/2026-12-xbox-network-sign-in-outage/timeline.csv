@@ -1,0 +1,4 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-12-22T05:20:00-05:00,,,approximate,"Reports of sign-in trouble begin appearing on Downdetector, Tom's Guide reports",c005,
+t002,2026-12-22T05:30:00-05:00,,,stated,The time Microsoft's status page gives for the sign-in outage being reported (10:30 UTC),c001,
+t003,2026-12-22T06:56:00-05:00,,,stated,"Microsoft's status page still shows the outage, with the resolution pending",c003,
