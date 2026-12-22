@@ -21,7 +21,7 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "About 5.42 million people's data, by United Arrows' own count.",
-  "who_is_affected": "Customers of the United Arrows online store, including some who have since left. The company says it is emailing those affected. Do not open links or attachments in unexpected messages in its name, and change the password anywhere else you used the same one.",
+  "who_is_affected": "Customers of the United Arrows online store, including some who have since left. The company says it is emailing those affected. Do not open links or attachments in unexpected messages in its name. It says it will never ask for passwords or card numbers.",
   "known": [
     {
       "text": "United Arrows says an outsider got into its system and took data on Dec 5 and 6.",
@@ -32,7 +32,7 @@
       "claim_id": "c002"
     },
     {
-      "text": "Parts of card numbers and hashed passwords are among the leaked items.",
+      "text": "Parts of card numbers, with holder names and expiry dates, are among the leaked items.",
       "claim_id": "c005"
     }
   ],
@@ -99,7 +99,7 @@
   ],
   "images": [
     {
-      "id": "montbell-notice",
+      "id": "united-arrows-notice",
       "title": "United Arrows' second notice",
       "alt": "Top of United Arrows' Japanese notice about the personal data leak, dated Dec 22, 2026",
       "caption": "Screenshot of United Arrows' notice, Dec 22, 2026",
@@ -112,5 +112,5 @@
       "height": 800
     }
   ],
-  "lead_image": "montbell-notice"
+  "lead_image": "united-arrows-notice"
 }
