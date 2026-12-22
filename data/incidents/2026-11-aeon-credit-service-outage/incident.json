@@ -23,7 +23,7 @@
   "verdict_approved_at": null,
   "size": "Local",
   "size_basis": "One Hong Kong credit card lender. AEON has not said how many customers were affected; its portal and app were down for more than 40 hours.",
-  "who_is_affected": "AEON credit card customers in Hong Kong, who could not use the online portal and app from Nov 18. AEON says affected customers will be told individually.",
+  "who_is_affected": "AEON credit cardholders in Hong Kong, who could not use the portal and app from Nov 18, and former customers, whose data AEON says may be among the records affected. It says it set affected cardholders' online-card limit to HK$0 and is replacing their cards.",
   "known": [
     {
       "text": "AEON says its system was accessed without authorization.",
@@ -36,6 +36,14 @@
     {
       "text": "AEON says it hired outside cybersecurity and forensics experts.",
       "claim_id": "c004"
+    },
+    {
+      "text": "AEON says the access reached systems supporting member account management and member services.",
+      "claim_id": "c017"
+    },
+    {
+      "text": "AEON says former customers' personal data may be among the records affected, and that it is still investigating.",
+      "claim_id": "c018"
     }
   ],
   "not_known": [
