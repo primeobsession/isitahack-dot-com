@@ -1,0 +1,89 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-hyundai-card-merchant-data-breach",
+  "title": "Hyundai Card merchant data breach, Dec 2026",
+  "also_called": [
+    "the Hyundai Card hack",
+    "현대카드 개인정보 유출"
+  ],
+  "subject": {
+    "name": "Hyundai Card",
+    "kind": "finance",
+    "about": "Hyundai Card is a South Korean credit card company and part of Hyundai Motor Group. People use its cards to pay, and shops take them as merchants.",
+    "about_url": "https://www.hyundaimotorgroup.com/en/group/hyundai-card"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-06",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Hyundai Card, Hyundai Motor Group, South Korea's Financial Supervisory Service, the Personal Information Protection Commission or anyone else named.",
+  "size": "Large",
+  "size_basis": "A major South Korean card company says data on merchant owners leaked, about 800,000 items by the figure it gave.",
+  "who_is_affected": "Owners of businesses that are Hyundai Card merchants. Names, phone numbers, home addresses, email addresses and encrypted account numbers were among the data.",
+  "known": [
+    {
+      "text": "Hyundai Card says merchant owners' personal data leaked after unusual access to a page on its website.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It put the number at about 800,000.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "The data included names, phone numbers, home and email addresses and encrypted account numbers.",
+      "claim_id": "c003"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who did it."
+    },
+    {
+      "text": "Whether the data has been misused. Hyundai Card said on Dec 8 it had found no case."
+    },
+    {
+      "text": "What the regulator's inspection and the police investigation will find."
+    }
+  ],
+  "figures": [
+    {
+      "value": "About 800,000",
+      "label": "Merchant owner records",
+      "detail": "Hyundai Card's figure as of Dec 8, 2026",
+      "claim_id": "c002"
+    }
+  ],
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "no_photo": "Searched Wikimedia Commons for Hyundai Card and its headquarters and found nothing usable; Hyundai Card's own website returned an error, so its notice could not be captured.",
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What information was involved?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has Hyundai Card done since?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ]
+}
