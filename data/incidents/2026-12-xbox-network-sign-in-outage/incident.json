@@ -1,0 +1,118 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-xbox-network-sign-in-outage",
+  "title": "Xbox network sign-in outage, Dec 22, 2026",
+  "also_called": [
+    "the Xbox outage",
+    "the Xbox Live outage"
+  ],
+  "subject": {
+    "name": "Xbox",
+    "kind": "online-service",
+    "about": "The Xbox network, long known as Xbox Live, is Microsoft's online service for Xbox. Players use it to sign in, play with others online and get games and other media.",
+    "about_url": "https://en.wikipedia.org/wiki/Xbox_network"
+  },
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "service": {
+    "state": "down",
+    "claim_id": "c003"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-22",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Microsoft, Xbox, Downdetector, Pure Xbox, Tom's Guide, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Sign-in to a gaming service used on consoles, PCs and phones in many countries failed, which Microsoft says stops most games and apps that need it. Microsoft has not said how many players are affected.",
+  "who_is_affected": "People trying to sign in to Xbox on consoles, Windows, cloud gaming or the mobile apps on Dec 22, 2026. Microsoft says most games, apps and social features that need sign-in are not available. Its status page shows whether it is back. Nothing published says accounts or data were affected.",
+  "known": [
+    {
+      "text": "Microsoft's status page shows a major outage of Xbox sign-in from 10:30 UTC on Dec 22, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Microsoft says most games, apps and social features that need sign-in are not available.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What caused the outage.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Whether it was an attack. Nothing published says either way.",
+      "question_id": "q001"
+    },
+    {
+      "text": "How many players are affected. Microsoft has not said."
+    }
+  ],
+  "figures": [
+    {
+      "value": "10:30 UTC",
+      "label": "Outage reported",
+      "detail": "Dec 22, on Microsoft's status page",
+      "claim_id": "c001"
+    },
+    {
+      "value": "3,533",
+      "label": "Downdetector reports",
+      "detail": "As Tom's Guide reported on the morning of Dec 22",
+      "claim_id": "c005"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What caused the Xbox outage?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What went down?",
+      "group": "outage",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is Xbox sign-in back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How widespread is it?",
+      "group": "impact",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Xbox outage"
+    }
+  ],
+  "lead_image": "xbox-status-page",
+  "images": [
+    {
+      "id": "xbox-status-page",
+      "title": "Microsoft's Xbox status page on Dec 22, 2026",
+      "alt": "The top of Microsoft's XBOX Status page, showing Account and profile with a red major outage mark for Sign-in, reported 12/22/2026 at 10:30 AM.",
+      "caption": "Screenshot of Microsoft's notice, Dec 22, 2026: the Xbox status page. Times shown are UTC.",
+      "credit": "Microsoft, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "file": "images/xbox-status-page.jpg",
+      "sha256": "1894c6855868061748a5c639b62309ba8d37104ee8f6fa6755eaa80e09c3e1fc",
+      "width": 1600,
+      "height": 800
+    }
+  ]
+}
