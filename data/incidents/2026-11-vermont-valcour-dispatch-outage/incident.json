@@ -11,8 +11,8 @@
   "incident_type": "outage",
   "answer_group": "unclear",
   "service": {
-    "state": "down",
-    "claim_id": "c027"
+    "state": "partly-back",
+    "claim_id": "c030"
   },
   "also_called": [
     "the Vermont police software outage",
@@ -26,7 +26,7 @@
   "verdict_approved_at": null,
   "size": "Regional",
   "size_basis": "Valcour runs dispatch and records for nearly all Vermont police and many fire and EMS agencies, 97 agencies by one count. It is statewide, but 911 still works and no use outside Vermont is known.",
-  "who_is_affected": "Vermont police, fire and EMS agencies, which are working on paper, radio and phone. The public can still call 911 and non-emergency lines. Some records work, such as reports, may be slower.",
+  "who_is_affected": "Vermont police, fire and EMS agencies. An interim system was operating for dispatch and field users by Dec 18, 2026, with the rollout still in phases. The public can still call 911 and non-emergency lines. Some records work may be slower.",
   "known": [
     {
       "text": "The vendor told the state late on Nov 16 of a potential security incident, and the state took Valcour offline as a precaution.",
@@ -41,8 +41,8 @@
       "claim_id": "c014"
     },
     {
-      "text": "On Dec 7, 2026 the state said it will not pursue full restoration of Valcour and will move to an interim dispatch and records system as soon as possible.",
-      "claim_id": "c027"
+      "text": "The state is not pursuing full restoration of Valcour. On Dec 18, 2026 it said agencies had begun using an interim system, Spillman Flex, rolled out in phases.",
+      "claim_id": "c030"
     }
   ],
   "not_known": [
@@ -59,7 +59,7 @@
       "text": "Whether it is connected to the national outages of mid-November 2026."
     },
     {
-      "text": "When the interim dispatch and records system will be running."
+      "text": "When every agency will be using all of the interim system."
     }
   ],
   "figures": [
