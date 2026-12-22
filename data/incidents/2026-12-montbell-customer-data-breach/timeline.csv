@@ -1,0 +1,5 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-12-03T08:01:00+09:00,,,stated,"Customer data is taken from the website, Montbell says",c002,
+t002,2026-12-08,,,stated,Montbell discloses the leak and says suspicious emails have been reported,c007,
+t003,2026-12-11,,,stated,Montbell says the attack used a file upload flaw and counts about 3.12 million people,c001,
+t004,2026-12-18T16:00:00+09:00,,,stated,Part of the website restarts,c006,

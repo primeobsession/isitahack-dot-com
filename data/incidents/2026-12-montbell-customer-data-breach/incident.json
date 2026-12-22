@@ -1,0 +1,121 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-montbell-customer-data-breach",
+  "title": "Montbell customer data breach, Dec 2026",
+  "also_called": [
+    "the mont-bell data leak"
+  ],
+  "subject": {
+    "name": "Montbell",
+    "kind": "other",
+    "about": "Montbell (mont-bell) is a Japanese company founded in 1975 that develops outdoor gear and clothing. It runs an online store and a members' club.",
+    "about_url": "https://about.montbell.jp/"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "partly-back",
+    "claim_id": "c006"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-03",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Montbell, Apple, Impress Watch, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "About 3.12 million people's personal details, by Montbell's own count.",
+  "who_is_affected": "People who were Montbell Club members, or applied for something on its website, from Oct 2015 to Dec 3, 2026. Montbell says it will contact them by email or letter. Be wary of emails or calls that quote your details, and change the password anywhere else you used the same one.",
+  "known": [
+    {
+      "text": "Montbell says an attack through a file upload flaw took customer data.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "About 3.12 million people are affected, by its count.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Part of the website restarted on Dec 18; some services are still stopped.",
+      "claim_id": "c006"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who carried out the attack.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Whether the suspicious emails some customers received come from this leak.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Whether the data has been misused. Montbell has not reported that it has."
+    }
+  ],
+  "figures": [
+    {
+      "value": "3.12 million",
+      "label": "People affected",
+      "detail": "Montbell's count, Dec 11",
+      "claim_id": "c002"
+    },
+    {
+      "value": "Dec 3",
+      "label": "Day the data was taken",
+      "detail": "2026, Japan time",
+      "claim_id": "c002"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "How did it happen?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is the website back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What are customers being warned about?",
+      "group": "warnings",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "lead_image": "montbell-notice",
+  "images": [
+    {
+      "id": "montbell-notice",
+      "title": "Montbell's second notice on the data leak",
+      "alt": "The top of Montbell's Japanese notice, second report, dated 2026/12/11, on personal information leaked through unauthorised access to its website.",
+      "caption": "Screenshot of Montbell's notice, Dec 11, 2026.",
+      "credit": "Montbell, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "file": "images/montbell-notice.jpg",
+      "sha256": "3d36b6d58bd6c7aeb6f2b4b90636cdbec651f875639dc71eb5f5611e8e59893f",
+      "width": 1600,
+      "height": 800
+    }
+  ]
+}
