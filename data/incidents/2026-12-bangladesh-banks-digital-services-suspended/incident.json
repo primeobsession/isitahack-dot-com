@@ -36,7 +36,7 @@
   },
   "status": "monitoring",
   "incident_date": "2026-12-15",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Sonali Bank, BDBL, City Bank, UCB, Islami Bank, the other banks named, Bangladesh Bank, BGD e-GOV CIRT, the Bangladesh Computer Council, The Financial Express, bdnews24.com, The Business Standard, UNB, The Daily Star, Prothom Alo, Ajker Patrika, Risingbd, Hacker News, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Sonali Bank, BDBL, City Bank, UCB, Islami Bank, the other banks named, Bangladesh Bank, Nagad, Meridian Finance, BGD e-GOV CIRT, the Bangladesh Computer Council, The Financial Express, bdnews24.com, The Business Standard, UNB, The Daily Star, Prothom Alo, Ajker Patrika, Risingbd, Hacker News, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
@@ -45,7 +45,11 @@
   "who_is_affected": "Online customers of Sonali, Krishi Bank, BDBL and other banks, and wallet users moving money to or from banks. BRAC, City, Eastern, Mutual Trust, Islami Bank and UCB's app were reported back by Dec 22, 2026, some with lower limits; Sonali partly. Check for transfers you did not make.",
   "known": [
     {
-      "text": "The ICT minister says Tk 48 lakh was stolen from three banks through cyberattacks; Bangladesh Bank says five to seven banks reported attacks to it.",
+      "text": "Bangladesh Bank says cyberattacks have affected 12 banks, among them Sonali, Krishi, Islami Bank, Dutch-Bangla and Prime, as well as a finance company and the Nagad wallet.",
+      "claim_id": "c061"
+    },
+    {
+      "text": "The ICT minister said on Dec 22, 2026 that Tk 48 lakh had been stolen from three banks through cyberattacks.",
       "claim_id": "c055"
     },
     {
@@ -67,7 +71,7 @@
   ],
   "not_known": [
     {
-      "text": "How the attackers got in, which banks were hit and whether any bank's core systems were broken into.",
+      "text": "How the attackers got in, who they are and what they reached at each bank, including its core systems.",
       "question_id": "q001"
     },
     {
@@ -103,10 +107,10 @@
       "claim_id": "c055"
     },
     {
-      "value": "Dec 15",
-      "label": "Sonali Bank's online services stopped",
-      "detail": "Reports differ: Dec 15 or Dec 17",
-      "claim_id": "c002"
+      "value": "14",
+      "label": "Institutions named as affected",
+      "detail": "12 banks, a finance company and Nagad, by Bangladesh Bank, Dec 22, 2026",
+      "claim_id": "c061"
     }
   ],
   "sections": [
