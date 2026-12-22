@@ -1,0 +1,164 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-sumitomo-mitsui-trust-life-guide-breach",
+  "title": "Sumitomo Mitsui Trust Bank LIFE GUIDE breach, Japan, Dec 2026",
+  "also_called": [
+    "the SMTB data leak",
+    "the LIFE GUIDE unauthorized access"
+  ],
+  "subject": {
+    "name": "Sumitomo Mitsui Trust",
+    "kind": "finance",
+    "about": "Sumitomo Mitsui Trust Bank is a Japanese bank headquartered in Tokyo, founded in 1925, with 129 branches in Japan and about 13,800 employees.",
+    "about_url": "https://www.smtb.jp/english/company/summary"
+  },
+  "lead_image": "smtb-notice",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c007"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-18",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Sumitomo Mitsui Trust Bank, Nippon Record Keeping Network, Japan Investor Solutions & Technologies, ITmedia, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "The bank says data on up to about 3.77 million records may have leaked: about 3.6 million pension plan participants and about 170,000 savings applicants. These are records, not a count of people, and the bank is still working out what actually left its systems.",
+  "who_is_affected": "Members of the bank's defined contribution pension plans and people who applied for its installment savings through LIFE GUIDE. LIFE GUIDE is suspended; pension balances can still be checked through each plan's record keeper. The bank says it will contact affected customers by email or post.",
+  "known": [
+    {
+      "text": "The bank says a third party got unauthorized access to LIFE GUIDE and related systems, detected on Dec 18, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "On Dec 19 it found evidence that information held by LIFE GUIDE had been accessed.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Names, dates of birth and basic pension numbers of about 3.6 million pension plan participants may have leaked, with payout account numbers for about 210,000.",
+      "claim_id": "c004"
+    },
+    {
+      "text": "The cash card PIN of about 850 savings customers may have been viewed; the bank is putting protective measures on those accounts.",
+      "claim_id": "c005"
+    },
+    {
+      "text": "LIFE GUIDE is suspended, with no restart date.",
+      "claim_id": "c007"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How the attackers got in and who they are.",
+      "question_id": "q005"
+    },
+    {
+      "text": "How much data actually left the bank's systems, and how many people that is. The figures given are records the systems hold."
+    },
+    {
+      "text": "Whether any money was taken or misused. The bank says none has been found so far, which is its own word.",
+      "question_id": "q003"
+    },
+    {
+      "text": "When LIFE GUIDE will be back.",
+      "question_id": "q004"
+    }
+  ],
+  "figures": [
+    {
+      "value": "3.6 million",
+      "label": "Pension plan records",
+      "detail": "Name, date of birth, basic pension number; the bank's own count",
+      "claim_id": "c003"
+    },
+    {
+      "value": "210,000",
+      "label": "Records with payout bank account",
+      "detail": "DC benefit recipients, part of the 3.6 million",
+      "claim_id": "c004"
+    },
+    {
+      "value": "170,000",
+      "label": "Savings applicant records",
+      "detail": "Including about 850 cash card PINs",
+      "claim_id": "c005"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Sumitomo Mitsui Trust Bank hacked? What the bank says",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data may have leaked?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is customers' money safe?",
+      "group": "money",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "When did it happen?",
+      "group": "timeline",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is LIFE GUIDE back?",
+      "group": "restore",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What should customers watch for?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How did it happen, and who was behind it?",
+      "group": "how",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is Sumitomo Mitsui Trust Bank?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Sumitomo Mitsui Trust Bank LIFE GUIDE breach"
+    }
+  ],
+  "images": [
+    {
+      "id": "smtb-notice",
+      "title": "Sumitomo Mitsui Trust Bank notice on LIFE GUIDE access, Dec 21, 2026",
+      "file": "images/smtb-notice.jpg",
+      "alt": "The top of Sumitomo Mitsui Trust Bank's English notice dated December 21, 2026, titled Notice of Unauthorized Access of Sumitomo Mitsui Trust LIFE GUIDE and Possible Data Leakage.",
+      "caption": "Screenshot of Sumitomo Mitsui Trust Bank's notice, Dec 21, 2026",
+      "credit": "Sumitomo Mitsui Trust Bank, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "40b4d245ad9c86a0fde00a65a697e534da9ea20fdc9b24e280e9d5f764d3c15c",
+      "width": 1600,
+      "height": 800
+    }
+  ]
+}
