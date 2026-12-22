@@ -1,0 +1,124 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-erie-insurance-data-breach",
+  "title": "Erie Insurance data theft and online account outage, Dec 2026",
+  "also_called": [
+    "the Erie Insurance hack",
+    "the Erie Insurance data breach"
+  ],
+  "subject": {
+    "name": "Erie Insurance",
+    "kind": "finance",
+    "about": "Erie Insurance is a US insurer based in Erie, Pennsylvania. It sells auto, home, business and life insurance through independent agents in 12 states and the District of Columbia.",
+    "about_url": "https://en.wikipedia.org/wiki/Erie_Insurance_Group"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c003"
+  },
+  "incident_date": "2026-12-16",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Erie Insurance, Erie Indemnity Company, the US Securities and Exchange Commission or anyone else named.",
+  "size": "Large",
+  "size_basis": "A large insurer operating in 12 states and the District of Columbia says policy and claims information may be among data taken. The number of people affected is not known.",
+  "who_is_affected": "Erie Insurance customers who use the online account or mobile app, which are unavailable, and possibly people whose policy or claims information was in the data. Erie says late payments will be accepted and claims can be reported to an Erie agent.",
+  "known": [
+    {
+      "text": "Erie says an unauthorized outsider accessed and took some information.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says some may be private and tied to policies and claims.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Its online account services and mobile app are unavailable.",
+      "claim_id": "c003"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many people are affected.",
+      "question_id": "q003"
+    },
+    {
+      "text": "What details about each person were taken."
+    },
+    {
+      "text": "Who did it."
+    },
+    {
+      "text": "When online accounts will be back."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 16",
+      "label": "Earliest event date in the filing",
+      "detail": "2026",
+      "claim_id": "c001"
+    }
+  ],
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What information was involved?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Are Erie accounts and the app back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is Erie doing?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Has this happened before?",
+      "group": "earlier",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "images": [
+    {
+      "id": "erie-notice",
+      "title": "Screenshot of Erie Insurance's website notice, Dec 22, 2026",
+      "alt": "Erie Insurance's home page with a notice that online account services and the mobile app are temporarily unavailable",
+      "caption": "Screenshot of Erie Insurance's notice, Dec 22, 2026",
+      "credit": "Erie Insurance, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s002",
+      "file": "images/erie-notice.jpg",
+      "sha256": "3264e065cb9f7551d79c3ccad5d43bed59d22cc7249b743db1b0afbfc86edba1",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "lead_image": "erie-notice"
+}
