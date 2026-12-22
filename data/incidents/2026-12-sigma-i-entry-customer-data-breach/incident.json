@@ -30,15 +30,15 @@
   ],
   "incident_type": "breach",
   "answer_group": "hack-stated",
-  "status": "resolved",
+  "status": "monitoring",
   "incident_date": "2026-12-04",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by SIGMA, Scala Communications, Sompo Japan, Curves Holdings, Japan's Personal Information Protection Commission, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Toho University, ITmedia, SIGMA, Scala Communications, Sompo Japan, Curves Holdings, Japan's Personal Information Protection Commission, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
-  "size": "Local",
-  "size_basis": "SIGMA says data on 79,798 of its customers in Japan may have leaked. Scala says form data from eight companies using i-entry was taken. Sompo Japan and Curves Holdings (up to 328,453 inquirers) say their people may be affected too. Scala has not named the eight.",
-  "who_is_affected": "People in Japan who registered SIGMA products online, used its professional members' page or applied for its trial offers: 79,798 people, SIGMA says. Anyone who reused the password elsewhere should change it there, and not open links in messages claiming to be from SIGMA.",
+  "size": "Large",
+  "size_basis": "Sompo Japan, one of Japan's largest insurers, says up to about 27.57 million records may have leaked through i-entry, counted per kind of record. SIGMA counts 79,798 customers, Curves up to 328,453 people and Toho University over 50,000 entries.",
+  "who_is_affected": "People in Japan whose details were in i-entry forms: SIGMA's 79,798 customers, Sompo Japan policyholders and staff who answered its surveys, people who asked Curves or Toho University about its services. Do not open links in messages claiming to come from these companies.",
   "known": [
     {
       "text": "SIGMA says an outside party got into i-entry, the online registration service run by Scala Communications that SIGMA uses in Japan, on Dec 4, 2026.",
@@ -71,7 +71,7 @@
       "question_id": "q004"
     },
     {
-      "text": "Which of the eight companies using i-entry are affected beyond SIGMA, Sompo Japan and Curves Holdings, and how many people in total. Scala has not named them or given counts.",
+      "text": "Which of the eight companies using i-entry are affected beyond SIGMA, Sompo Japan, Curves Holdings and Toho University, and how many people in total. Scala has not named them.",
       "question_id": "q003"
     },
     {
