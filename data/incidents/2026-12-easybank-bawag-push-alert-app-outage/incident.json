@@ -1,0 +1,134 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-easybank-bawag-push-alert-app-outage",
+  "title": "easybank and BAWAG app outage after a strange push message, Austria, Dec 2026",
+  "also_called": [
+    "the easybank ARX10868 push message",
+    "the BAWAG app outage"
+  ],
+  "subject": {
+    "name": "easybank",
+    "kind": "finance",
+    "about": "easybank is an Austrian bank that calls itself the country's largest direct bank. It belongs to BAWAG Group, which also runs the BAWAG and PayLife brands and says it serves more than 4 million customers in seven markets.",
+    "about_url": "https://www.bawaggroup.com/en/about-us"
+  },
+  "lead_image": "easybank-home",
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "service": {
+    "state": "back",
+    "claim_id": "c003"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-21",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by easybank, BAWAG Group, PayLife, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "The apps and online banking of three Austrian banking brands, including the country's largest direct bank, were down for several hours. Nobody has said how many customers were affected.",
+  "who_is_affected": "Customers of easybank, BAWAG and PayLife in Austria, who could not use the banking apps or online banking for several hours on Dec 21, 2026. Cards and shop payments kept working, BAWAG says. TechnikNews advises ignoring the message and not entering data or following links in it.",
+  "known": [
+    {
+      "text": "easybank app users received push messages reading \"ARX10868 Test\" and \"ARX10868 Angreifer-kontrollierter Inhalt\" (attacker-controlled content) from around midday on Dec 21, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "BAWAG then disabled the apps and online banking of easybank, BAWAG and PayLife for several hours.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Everything was fully available again by the evening of Dec 21.",
+      "claim_id": "c003"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What sent the messages, and whether anyone got into the bank's systems.",
+      "question_id": "q001"
+    },
+    {
+      "text": "Whether customer data on the bank's side was affected. BAWAG has spoken only about customers' devices.",
+      "question_id": "q003"
+    },
+    {
+      "text": "How many customers received the messages or were locked out."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Several hours",
+      "label": "Apps and online banking down",
+      "detail": "Dec 21, 2026, until the evening",
+      "claim_id": "c002"
+    },
+    {
+      "value": "3",
+      "label": "Brands affected",
+      "detail": "easybank, BAWAG and PayLife",
+      "claim_id": "c002"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was it a hack? What the bank and others say",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What stopped working?",
+      "group": "outage",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it back?",
+      "group": "restore",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What are customers saying?",
+      "group": "people",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What are easybank and BAWAG?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the easybank push message and outage"
+    }
+  ],
+  "images": [
+    {
+      "id": "easybank-home",
+      "title": "easybank's home page, Dec 21, 2026",
+      "file": "images/easybank-home.jpg",
+      "alt": "The top of easybank's home page with its green logo, a menu and a promotion for a metal bank card. easybank has published no notice about the incident.",
+      "caption": "Screenshot of easybank's home page, Dec 21, 2026. The bank has published no notice about the incident.",
+      "credit": "easybank, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "83ae1dccb566b40637fc8ac8207096fc012b47951cb874a5c03790b813faca90",
+      "width": 1600,
+      "height": 800
+    }
+  ]
+}
