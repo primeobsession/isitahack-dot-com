@@ -1,0 +1,122 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-erkafarm-ozerki-pharmacy-shutdown",
+  "title": "Ozerki and Doctor Stoletov pharmacy shutdown, Russia, Dec 2026",
+  "also_called": [
+    "the Erkapharm pharmacy outage",
+    "the Ozerki pharmacy outage"
+  ],
+  "subject": {
+    "name": "Erkapharm",
+    "kind": "health",
+    "about": "Erkapharm is a Russian group that runs the Ozerki, Doctor Stoletov, Samson-Pharma and Superapteka pharmacy chains, one of the largest pharmacy operators in the country. People buy medicines in its shops and order them online.",
+    "about_url": "https://therecord.media/russia-pharmacies-cyberattack-outage"
+  },
+  "incident_type": "outage",
+  "answer_group": "hack-reported",
+  "status": "monitoring",
+  "incident_date": "2026-12-21",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Erkapharm, Ozerki, Doctor Stoletov, Samson-Pharma, Superapteka, Tabletka.ru, Vademecum, Fontanka, Kommersant, The Record or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "A national pharmacy group reported to have more than 1,100 shops. How many of them closed has not been published.",
+  "who_is_affected": "Customers of the Ozerki, Doctor Stoletov, Samson-Pharma and Superapteka chains, mainly reported in St Petersburg and Moscow. Shops, websites and apps were reported closed or unavailable on Dec 21 and 22. If you need a medicine urgently, use another pharmacy.",
+  "known": [
+    {
+      "text": "The chains say their website, mobile app and pharmacies are temporarily suspended.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Pharmacies of the group were still closed on Dec 22, 2026.",
+      "claim_id": "c003"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What caused the shutdown. The company has not confirmed an attack.",
+      "question_id": "q001"
+    },
+    {
+      "text": "Whether any customer data was taken.",
+      "question_id": "q003"
+    },
+    {
+      "text": "When the pharmacies will reopen.",
+      "question_id": "q002"
+    },
+    {
+      "text": "How many pharmacies are closed."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 21",
+      "label": "Day it stopped",
+      "detail": "2026",
+      "claim_id": "c004"
+    },
+    {
+      "value": "Over 1,100",
+      "label": "Shops in the group",
+      "detail": "As reported; not a count of closed shops",
+      "claim_id": "c008"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What caused it?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Are the pharmacies open?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How many pharmacies are there?",
+      "group": "scale",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What about other chains and customer data?",
+      "group": "other",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "images": [
+    {
+      "id": "ozerki-notice",
+      "title": "The notice on the Ozerki pharmacy website",
+      "alt": "Ozerki pharmacy website showing a Russian notice that the site, app and pharmacies are temporarily suspended",
+      "caption": "Screenshot of Ozerki's notice, Dec 22, 2026",
+      "credit": "Ozerki, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "file": "images/ozerki-notice.jpg",
+      "sha256": "e485eff760c73acf9f991a649a559b5e132025a03842fefe6fde33f44f1c9369",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "lead_image": "ozerki-notice",
+  "service": {
+    "state": "down",
+    "claim_id": "c003"
+  }
+}
