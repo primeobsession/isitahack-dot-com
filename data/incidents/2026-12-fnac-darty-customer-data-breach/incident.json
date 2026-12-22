@@ -12,7 +12,7 @@
     "about": "Fnac Darty is a European retailer of books, music, electronics and home appliances, formed when Fnac and Darty joined in 2016. It runs about 1,500 stores, mainly in France, and online shops.",
     "about_url": "https://www.fnacdarty.com/en/group/"
   },
-  "lead_image": "fnac-darty-newsroom",
+  "lead_image": "darty-store",
   "incident_type": "breach",
   "answer_group": "hack-stated",
   "status": "monitoring",
@@ -121,6 +121,19 @@
     }
   ],
   "images": [
+    {
+      "id": "darty-store",
+      "title": "A Darty store in Crêches-sur-Saône, France",
+      "file": "images/darty-store.jpg",
+      "alt": "The front of a Darty electronics and appliance store with a large red and white Darty sign and the slogan 'le contrat de confiance' above the entrance, two parked cars in front under a grey sky.",
+      "caption": "A Darty store at Crêches-sur-Saône, France, in October 2021. The store itself is not part of this incident; the cars' licence plates have been blurred.",
+      "credit": "Chabe01, CC BY-SA 4.0, via Wikimedia Commons (cropped, licence plates blurred)",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Magasin_Darty_Centre_Commercial_Bouchardes_-_Cr%C3%AAches-sur-Sa%C3%B4ne_(FR71)_-_2021-10-30_-_1.jpg",
+      "sha256": "328cd3beacc23f661203fc9b6dc2c12cbf9d35e699a53acff5e040ec33b5e24e",
+      "width": 1280,
+      "height": 720
+    },
     {
       "id": "fnac-darty-newsroom",
       "title": "Fnac Darty's newsroom page, Dec 22, 2026",
