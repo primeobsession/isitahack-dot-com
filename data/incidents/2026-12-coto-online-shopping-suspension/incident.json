@@ -1,0 +1,99 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-coto-online-shopping-suspension",
+  "title": "Coto online shopping suspension, Argentina, Dec 2026",
+  "also_called": [
+    "the Coto Digital hack",
+    "the Coto cyberattack"
+  ],
+  "subject": {
+    "name": "Coto",
+    "kind": "other",
+    "about": "Coto is a privately owned Argentine supermarket chain based in Buenos Aires, with most of its stores in and around the city. Coto Digital is its online shopping service.",
+    "about_url": "https://en.wikipedia.org/wiki/Coto_Supermarkets"
+  },
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "service": {
+    "state": "down",
+    "claim_id": "c004"
+  },
+  "incident_date": "2026-12-20",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Coto, La Anónima or anyone else named.",
+  "size": "Large",
+  "size_basis": "A major Argentine supermarket chain stopped all online sales in the days before Christmas. How many customers or orders are affected is not known.",
+  "who_is_affected": "People who shop with Coto online: new online orders are suspended. Coto says orders already placed will be delivered as planned, and physical stores are reported to be open as usual.",
+  "known": [
+    {
+      "text": "Coto suspended online shopping, citing unusual activity that could affect IT security.",
+      "claim_id": "c001"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether anyone got into the company's systems.",
+      "question_id": "q001"
+    },
+    {
+      "text": "Whether customer or payment data was affected.",
+      "question_id": "q003"
+    },
+    {
+      "text": "When online shopping will return."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 20",
+      "label": "Online sales suspended",
+      "detail": "2026",
+      "claim_id": "c001"
+    }
+  ],
+  "no_photo": "No photograph yet: on Dec 22, 2026 Wikimedia Commons refused picture searches as too busy, after one search for the chain returned nothing, and Coto's own website would not load for a screenshot of its notice.",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is online shopping back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is Coto saying to customers?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was any data taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is another supermarket affected?",
+      "group": "other",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ]
+}
