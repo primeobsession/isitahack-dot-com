@@ -16,8 +16,8 @@
   "incident_type": "outage",
   "answer_group": "hack-stated",
   "service": {
-    "state": "partly-back",
-    "claim_id": "c006"
+    "state": "back",
+    "claim_id": "c010"
   },
   "status": "monitoring",
   "incident_date": "2026-12-21",
@@ -46,8 +46,8 @@
       "claim_id": "c007"
     },
     {
-      "text": "By the evening of Dec 21 it said the very large majority of its services work normally.",
-      "claim_id": "c006"
+      "text": "On Dec 22 it said all its services are restored, though some may still be slow.",
+      "claim_id": "c010"
     }
   ],
   "not_known": [
@@ -58,9 +58,6 @@
     {
       "text": "Whether any money was affected. The company says no financial impact has been found so far, which is its own word.",
       "question_id": "q003"
-    },
-    {
-      "text": "Which secondary features are still not working."
     }
   ],
   "figures": [
