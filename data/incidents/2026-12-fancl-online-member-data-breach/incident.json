@@ -1,0 +1,150 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-fancl-online-member-data-breach",
+  "title": "Fancl Online member data breach, Japan, Dec 2026",
+  "also_called": [
+    "the Fancl data leak",
+    "the Fancl Online unauthorized access"
+  ],
+  "subject": {
+    "name": "Fancl",
+    "kind": "other",
+    "about": "Fancl is a Japanese company, founded in Yokohama in 1981, that develops, makes and sells cosmetics and health foods. Its parent company is Kirin Holdings, and it runs an online shop, Fancl Online.",
+    "about_url": "https://www.fancl.jp/en/about/outline/"
+  },
+  "lead_image": "fancl-notice",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-15",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Fancl, Attenir, Kirin Holdings, the Personal Information Protection Commission, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Fancl says the personal data of 670,712 members of its online shop was viewed. Nothing has been reported as shut down.",
+  "who_is_affected": "Members of Fancl's online shop, Fancl Online. Fancl is contacting each person affected, asks members to check their account details and warns of fake emails and texts in its name. It says it never asks for passwords or card numbers.",
+  "known": [
+    {
+      "text": "Fancl says a third party got unauthorized access to its online shop and viewed members' personal data on Dec 15 and 16, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The data of 670,712 members was viewed: name, address, phone number, email address, date of birth, sex and customer number.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "Fancl has reported it to the Personal Information Protection Commission and the police.",
+      "claim_id": "c005"
+    },
+    {
+      "text": "It is Fancl's third data breach notice since October 2026, after its online shop and Attenir's were breached in early October and a supplier's skin check database in November.",
+      "claim_id": "c007"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How the attacker got in and who it was. Fancl is withholding the details.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Whether the December access is linked to the October breach.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Whether payment details or passwords were taken. Fancl says payment details were not involved, which is its own word, and its notice does not mention passwords.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Whether any of the data has been misused."
+    }
+  ],
+  "figures": [
+    {
+      "value": "670,712",
+      "label": "Members whose data was viewed",
+      "detail": "Fancl's own count, Dec 21, 2026",
+      "claim_id": "c003"
+    },
+    {
+      "value": "Dec 15-16",
+      "label": "When the data was viewed",
+      "detail": "2026, per Fancl; found Dec 17",
+      "claim_id": "c002"
+    },
+    {
+      "value": "3",
+      "label": "Fancl breach notices since October",
+      "detail": "Oct 16, Nov 27 and Dec 21, 2026",
+      "claim_id": "c007"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Fancl hacked? What the company says",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was viewed?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "When did it happen?",
+      "group": "timeline",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has Fancl done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How did it happen, and who was behind it?",
+      "group": "how",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Has Fancl been breached before?",
+      "group": "earlier",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is Fancl?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Fancl data breaches"
+    }
+  ],
+  "images": [
+    {
+      "id": "fancl-notice",
+      "title": "Fancl's notice about unauthorized access to Fancl Online, Dec 21, 2026",
+      "file": "images/fancl-notice.jpg",
+      "alt": "The top of Fancl's notice, in Japanese, dated Dec 21, 2026, titled as an apology and notice about unauthorized access to Fancl Online, saying part of members' personal information was viewed by a third party.",
+      "caption": "Screenshot of Fancl's notice, Dec 21, 2026",
+      "credit": "Fancl, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "b81ef928bcb69aef330bd9e12ee11399f79dad22d9e176f862c05475e19b7228",
+      "width": 1600,
+      "height": 800
+    }
+  ]
+}
