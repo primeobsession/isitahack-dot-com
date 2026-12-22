@@ -1,0 +1,104 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-usps-cyber-incident-data-theft-claim",
+  "title": "US Postal Service cyber incident, Dec 2026",
+  "also_called": [
+    "the USPS hack",
+    "the Postal Service data theft claim"
+  ],
+  "subject": {
+    "name": "USPS",
+    "kind": "government",
+    "about": "The United States Postal Service is the US government's mail service. It delivers letters and packages to nearly 167 million homes, businesses and post office boxes.",
+    "about_url": "https://about.usps.com/who/profile/"
+  },
+  "incident_type": "attack",
+  "answer_group": "hack-reported",
+  "status": "monitoring",
+  "incident_date": "2026-12-19",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the United States Postal Service, Reuters, KELO, The Record, Microsoft or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Nation-level potential",
+  "size_basis": "The Postal Service is a national service, but what is known is an incident it says it contained, with services running. It would be nation-level only if a large theft of data were shown.",
+  "who_is_affected": "The Postal Service says its systems remain available for the holiday season. Nobody has said publicly whose data, if any, was taken. Be wary of unexpected texts or emails about a package that ask for a password or payment.",
+  "known": [
+    {
+      "text": "USPS says it moved to investigate, contain and remediate what it calls an incident.",
+      "claim_id": "c001"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether any data was taken, and whose.",
+      "question_id": "q002"
+    },
+    {
+      "text": "How anyone got in, and when USPS found out."
+    },
+    {
+      "text": "Whether it is linked to the recent Microsoft server software weakness.",
+      "question_id": "q004"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 19",
+      "label": "Day the group posted its claim",
+      "detail": "2026",
+      "claim_id": "c004"
+    },
+    {
+      "value": "10",
+      "label": "Databases the group claims to hold",
+      "detail": "Unverified claim",
+      "claim_id": "c004"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What has the Postal Service said?",
+      "group": "statement",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What does The Cabal claim?",
+      "group": "claim",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is not known?",
+      "group": "open",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "images": [
+    {
+      "id": "usps-about",
+      "title": "Screenshot of the Postal Service's page about itself, Dec 22, 2026",
+      "alt": "The Postal Service's About page, headed About the United States Postal Service",
+      "caption": "Screenshot of the Postal Service's page about itself, Dec 22, 2026",
+      "credit": "United States Postal Service, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s003",
+      "file": "images/usps-about.jpg",
+      "sha256": "a711af1aa113d7aff8de6fe190bc81aa460e4181fbd560ef86ae5296123d1370",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "lead_image": "usps-about"
+}
