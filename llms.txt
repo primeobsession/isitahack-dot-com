@@ -15,6 +15,8 @@
 - [About](https://isitahack.com/about.html): why the site exists, who is behind it, and how to report an error.
 
 ## Incident pages (HTML, plus a Markdown version built from the same data)
+- [United Arrows customer data breach, Japan, Dec 2026](https://isitahack.com/incidents/2026-12-united-arrows-customer-data-breach.md): the report as Markdown (still monitored). Built from its data folder.
+- [United Arrows customer data breach, Japan, Dec 2026 (HTML)](https://isitahack.com/incidents/2026-12-united-arrows-customer-data-breach.html): the same report as a web page.
 - [Microsoft 365 outage, Nov 12-13 2026](https://isitahack.com/incidents/2026-11-microsoft-365-outage.md): the report as Markdown (still monitored). Built from its data folder.
 - [Microsoft 365 outage, Nov 12-13 2026 (HTML)](https://isitahack.com/incidents/2026-11-microsoft-365-outage.html): the same report as a web page.
 - [FAA ground stop, Nov 13 2026](https://isitahack.com/incidents/2026-11-faa-ground-stop.md): the report as Markdown (still monitored). Built from the data below; front-matter gives slug, title, status, dates and size.
@@ -1407,6 +1409,7 @@
 - [data/incidents/2026-12-fancl-online-member-data-breach/](https://isitahack.com/data/incidents/2026-12-fancl-online-member-data-breach/): the folder the Fancl Online member data breach, Japan, Dec 2026 report is built from.
 - [data/incidents/2026-12-easybank-bawag-push-alert-app-outage/](https://isitahack.com/data/incidents/2026-12-easybank-bawag-push-alert-app-outage/): the folder the easybank and BAWAG app outage after a strange push message, Austria, Dec 2026 report is built from.
 - [data/incidents/2026-12-spain-dgt-cyberattack/](https://isitahack.com/data/incidents/2026-12-spain-dgt-cyberattack/): the folder the Spain's DGT traffic authority cyberattack and miDGT outage, Dec 2026 report is built from.
+- [data/incidents/2026-12-united-arrows-customer-data-breach/](https://isitahack.com/data/incidents/2026-12-united-arrows-customer-data-breach/): the folder the United Arrows customer data breach, Japan, Dec 2026 report is built from.
 
 ## For search engines
 - [sitemap.xml](https://isitahack.com/sitemap.xml): every page, with each incident's last update.
