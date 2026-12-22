@@ -1,0 +1,124 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-cathay-united-bank-online-banking-attack",
+  "title": "Cathay United Bank online banking attack, Taiwan, Dec 2026",
+  "also_called": [
+    "the Cathay United Bank hack"
+  ],
+  "subject": {
+    "name": "Cathay United Bank",
+    "kind": "finance",
+    "about": "Cathay United Bank is a bank in Taiwan and part of Cathay Financial Holdings, a large financial group. People use it for accounts, cards and online and mobile banking.",
+    "about_url": "https://www.cathayholdings.com/holdings/about"
+  },
+  "incident_type": "attack",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-20",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Cathay United Bank, Cathay Financial Holdings, the Financial Supervisory Commission, Central News Agency, United Daily News, ETtoday or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "A major Taiwanese bank suspended its web banking. The number of customers affected has not been published.",
+  "who_is_affected": "Cathay United Bank customers who use web banking or the bank's assistant, Ah-Fa. Some had their web banking ID or password locked. The bank says locked adult customers can reset it through its ATMs, the CUBE App or a branch. Do not give a verification code you did not ask for to anyone.",
+  "known": [
+    {
+      "text": "The bank says its monitoring detected outside attempts on web banking and its assistant on Dec 20, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Some customers had IDs or passwords locked, or received codes they had not asked for.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "The regulator wants a report from the bank by Dec 30.",
+      "claim_id": "c006"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How the attackers tried to get in.",
+      "question_id": "q004"
+    },
+    {
+      "text": "How many customers were affected."
+    },
+    {
+      "text": "When web banking will return.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Who was behind the attempts."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 20",
+      "label": "Day of the attack",
+      "detail": "2026",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Dec 30",
+      "label": "Report due to the regulator",
+      "detail": "2026",
+      "claim_id": "c006"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is web banking working?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was money or data taken?",
+      "group": "impact",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What are the bank and the regulator doing?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "images": [
+    {
+      "id": "cathay-notice",
+      "title": "The bank's Dec 20 notice",
+      "alt": "Cathay United Bank's Chinese notice, dated Dec 20, 2026, on suspended web banking and assistant services",
+      "caption": "Screenshot of Cathay United Bank's notice, Dec 20, 2026",
+      "credit": "Cathay United Bank, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "file": "images/cathay-notice.jpg",
+      "sha256": "b05272f44ed44f45236c803208b8f6bcaccf49057337e52e096b3a3cec93d24a",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "lead_image": "cathay-notice",
+  "service": {
+    "state": "down",
+    "claim_id": "c003"
+  }
+}
