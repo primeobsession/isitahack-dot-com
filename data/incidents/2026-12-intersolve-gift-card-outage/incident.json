@@ -17,7 +17,7 @@
   "answer_group": "hack-stated",
   "service": {
     "state": "partly-back",
-    "claim_id": "c044"
+    "claim_id": "c047"
   },
   "status": "monitoring",
   "incident_date": "2026-12-02",
@@ -27,7 +27,7 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "Intersolve says more than 80% of Dutch gift card transactions go through its platform, so cards from many well-known shops cannot be bought or used anywhere in the Netherlands, days before Sinterklaas. Intersolve says some personal data leaked; which data, and whose, it has not said.",
-  "who_is_affected": "People in the Netherlands holding or buying gift cards run through Intersolve, such as HEMA, Albert Heijn, bol, Primera and VVV cards, and city passes for low-income residents. Red Cross grocery cards and Amsterdam carer passes work again; gift cards are not expected back on Dec 19 or 20, 2026.",
+  "who_is_affected": "People in the Netherlands holding or buying gift cards run through Intersolve, such as HEMA, Albert Heijn, bol, Primera and VVV cards, and city passes for low-income residents. Intersolve said on Dec 21, 2026 that gift cards will most likely work again only after the new year.",
   "known": [
     {
       "text": "Intersolve says a critical security incident made it take its platform offline at about 10 p.m. on Dec 2, 2026.",
@@ -64,7 +64,7 @@
       "question_id": "q004"
     },
     {
-      "text": "When gift cards will work again: on Dec 18, 2026 Intersolve said not on the weekend of Dec 19 and 20, and gave no date.",
+      "text": "When gift cards will work again: on Dec 21, 2026 Intersolve said most likely only after the new year, and gave no date.",
       "question_id": "q003"
     },
     {
@@ -86,10 +86,10 @@
       "claim_id": "c001"
     },
     {
-      "value": "No date",
+      "value": "After new year",
       "label": "Expected return of gift cards",
-      "detail": "Intersolve said on Dec 18, 2026: not on the weekend of Dec 19 and 20",
-      "claim_id": "c044"
+      "detail": "Intersolve's expectation on Dec 21, 2026 for existing gift cards; no date",
+      "claim_id": "c047"
     }
   ],
   "sections": [
