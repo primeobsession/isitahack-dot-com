@@ -50,7 +50,6 @@
       "claim_id": "c001"
     }
   ],
-  "no_photo": "No photograph yet: on Dec 22, 2026 Wikimedia Commons refused picture searches as too busy, after one search for the chain returned nothing, and Coto's own website would not load for a screenshot of its notice.",
   "status": "monitoring",
   "main_question_id": "q001",
   "verdict": null,
@@ -95,5 +94,21 @@
       "type": "timeline",
       "title": "Timeline"
     }
-  ]
+  ],
+  "images": [
+    {
+      "id": "coto-flores",
+      "title": "Coto supermarket in Flores, Buenos Aires",
+      "alt": "A grey supermarket building on a street corner with large Coto signs",
+      "caption": "A Coto supermarket in Flores, Buenos Aires, photographed on Dec 5, 2026, before the suspension",
+      "credit": "Just a Man, CC BY 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Supermercado_Coto_en_Flores,_Ciudad_de_Buenos_Aires.jpg",
+      "file": "images/coto-flores.jpg",
+      "sha256": "1e8941f6acb55f12bc31451c0141f4328e9f33e21bec3fd7235711a2cb4eda8d",
+      "width": 1920,
+      "height": 1158
+    }
+  ],
+  "lead_image": "coto-flores"
 }
