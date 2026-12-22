@@ -32,8 +32,8 @@
   "incident_type": "outage",
   "answer_group": "hack-stated",
   "service": {
-    "state": "partly-back",
-    "claim_id": "c025"
+    "state": "back",
+    "claim_id": "c026"
   },
   "status": "monitoring",
   "incident_date": "2026-11-24",
@@ -43,7 +43,7 @@
   "verdict_approved_at": null,
   "size": "Regional",
   "size_basis": "The clerk's online portal and case search serve courts across Chicago and suburban Cook County. The clerk's office has not said how many people could not use them.",
-  "who_is_affected": "Lawyers, people with court cases and the public who use the clerk's online portal, case search and e-filing in Cook County, Illinois. The clerk says e-filing and the portal were restored on Dec 18, 2026, with processing delays of up to a week; Search Hearings is still being tested.",
+  "who_is_affected": "Lawyers, people with court cases and the public who use the clerk's online portal, case search and e-filing in Cook County, Illinois. The clerk says e-filing and the portal are operational again; on Dec 18, 2026 it warned that processing filings may take up to a week.",
   "known": [
     {
       "text": "The clerk says ransomware was found in the attack on the court's systems, first discovered on Thanksgiving Day, Nov 26, 2026, and that her office is working with the FBI.",
@@ -58,8 +58,8 @@
       "claim_id": "c001"
     },
     {
-      "text": "The clerk says e-filing and the CCC Portal were restored on Friday, Dec 18, 2026; the portal's Search Hearings feature is still being tested.",
-      "claim_id": "c025"
+      "text": "The clerk's website says its e-filing system and portal are fully operational; e-filing and the portal were restored on Dec 18, 2026.",
+      "claim_id": "c026"
     },
     {
       "text": "The court's Chief Judge says every Cook County courthouse is open in the week of Nov 30, 2026, with delays expected while court users and staff work on paper.",
@@ -80,10 +80,6 @@
       "question_id": "q004"
     },
     {
-      "text": "When the portal's Search Hearings feature will be back; the clerk says only that it is expected soon.",
-      "question_id": "q002"
-    },
-    {
       "text": "Whether any information was taken; the office's word that personal information was not compromised has not been checked by anyone else.",
       "question_id": "q003"
     }
@@ -96,10 +92,10 @@
       "claim_id": "c003"
     },
     {
-      "value": "Mostly back",
-      "label": "E-filing and portal, Dec 18",
-      "detail": "The clerk: restored, with Search Hearings still in testing",
-      "claim_id": "c025"
+      "value": "Back",
+      "label": "E-filing and portal",
+      "detail": "Restored Dec 18, 2026; the clerk says both are fully operational",
+      "claim_id": "c026"
     },
     {
       "value": "Nov 30",
