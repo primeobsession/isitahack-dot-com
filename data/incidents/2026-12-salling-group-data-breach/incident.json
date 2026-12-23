@@ -1,0 +1,93 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-salling-group-data-breach",
+  "title": "Salling Group staff and customer data breach, Denmark, Dec 2026",
+  "also_called": [
+    "the Netto data breach",
+    "the Føtex and Bilka leak"
+  ],
+  "subject": {
+    "name": "Salling Group",
+    "kind": "other",
+    "about": "Salling Group is Denmark’s largest retailer, owned by the Salling Foundations. It runs the Netto, Føtex, Bilka and Rimi stores, among others, in several European countries.",
+    "about_url": "https://en.sallinggroup.com/"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-23",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Salling Group, Netto, Føtex, Bilka, Sprinting Software, DR, Ritzau or anyone else named.",
+  "size": "Large",
+  "size_basis": "DR reports, citing the company’s press chief, that details of up to 175,000 current and former staff in Denmark, Germany and Poland are involved, and up to about 7,000 customers in a separate supplier leak.",
+  "who_is_affected": "Current and former Salling Group employees, and customers who ordered catering food from Føtex or Bilka. Salling says it is informing those it has identified. Be wary of unexpected messages that use your details.",
+  "known": [
+    {
+      "text": "Salling Group says it was hit by a hacker attack and outsiders had access to personal details of some current and former staff.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Salling Group says a data leak at its partner Sprinting Software exposed customer details such as email addresses and phone numbers.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who carried out the attack and how they got in.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Whether the information has been misused or published.",
+      "question_id": "q004"
+    }
+  ],
+  "figures": [],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "breach",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Whose data is involved?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Are stores affected?",
+      "group": "stores",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "images": [
+    {
+      "id": "salling-release",
+      "title": "Salling Group’s press release, Dec 23, 2026",
+      "alt": "Salling Group’s press release headed Salling Group udsat for hackerangreb, with a photograph of its buildings",
+      "caption": "Screenshot of Salling Group’s notice, Dec 23, 2026",
+      "credit": "Salling Group, screenshot by isitahack.com",
+      "source_url": "https://via.ritzau.dk/pressemeddelelse/15368184/salling-group-udsat-for-hackerangreb?lang=da&publisherId=3307957",
+      "source_id": "s001",
+      "width": 1600,
+      "height": 800,
+      "rights": "screenshot",
+      "file": "images/salling-release.jpg",
+      "sha256": "15eb10a1bf8653f102e2701b8dbd8f9b0feee8f8ab5a97b9408d33c16b80e390"
+    }
+  ],
+  "lead_image": "salling-release",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null
+}

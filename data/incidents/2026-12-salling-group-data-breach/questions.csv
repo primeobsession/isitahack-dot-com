@@ -1,0 +1,6 @@
+question_id,kind,question_text,state,answer_text,label,claim_ids,rumor_type,what_would_settle_it,opened_at,answered_at
+q001,question,Were Netto owner Salling Group’s systems hacked?,answered,"Yes, by its own account: Salling Group says hackers attacked it and outsiders had access to personal information about current and former staff. A separate leak at a partner exposed some customers’ details.",Confirmed,c001;c002,,,2026-12-23T13:30:35-05:00,2026-12-23T13:30:35-05:00
+q002,question,"Are Netto, Føtex and Bilka stores affected?",answered,"No, according to Salling Group, which says stores and activities are running normally.",Reported,c008,,,2026-12-23T13:30:35-05:00,2026-12-23T13:30:35-05:00
+q003,question,"Who attacked Salling Group, and how did they get in?",open,,,,,"A statement from Salling Group, police or a regulator.",2026-12-23T13:30:35-05:00,
+q004,question,Has the Salling Group data been misused or published?,open,,,,,"A statement from Salling Group, police or a regulator, or reporting with its own evidence.",2026-12-23T13:30:35-05:00,
+q005,question,Were other companies affected by the Sprinting Software leak?,open,,,,,A statement from Sprinting Software or from another of its customers.,2026-12-23T13:30:35-05:00,
