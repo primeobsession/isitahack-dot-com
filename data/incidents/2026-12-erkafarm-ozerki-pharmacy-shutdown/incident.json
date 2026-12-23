@@ -22,15 +22,11 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "A national pharmacy group reported to have more than 1,100 shops. How many of them closed has not been published.",
-  "who_is_affected": "Customers of the Ozerki, Doctor Stoletov, Samson-Pharma and Superapteka chains, mostly reported in St Petersburg, Moscow and Tolyatti. Sites and apps were down from Dec 21 and still down on Dec 23; some shops elsewhere were open. If you need a medicine urgently, use another pharmacy.",
+  "who_is_affected": "Customers of the Ozerki, Doctor Stoletov, Samson-Pharma and Superapteka chains. Shops, sites and apps stopped on Dec 21. On Dec 23 the company said more than 200 pharmacies had reopened; others and the websites had not. Check a shop is open before going for a medicine.",
   "known": [
     {
       "text": "The chains say their website, mobile app and pharmacies are temporarily suspended.",
       "claim_id": "c001"
-    },
-    {
-      "text": "The pharmacies were still suspended on Dec 23, 2026, according to the chains’ websites.",
-      "claim_id": "c014"
     }
   ],
   "not_known": [
@@ -43,11 +39,11 @@
       "question_id": "q003"
     },
     {
-      "text": "When the pharmacies will reopen.",
+      "text": "When all the pharmacies and the websites will be working again.",
       "question_id": "q002"
     },
     {
-      "text": "How many pharmacies are closed."
+      "text": "How many pharmacies are still closed."
     }
   ],
   "figures": [
@@ -116,7 +112,7 @@
   ],
   "lead_image": "ozerki-notice",
   "service": {
-    "state": "down",
-    "claim_id": "c014"
+    "state": "partly-back",
+    "claim_id": "c015"
   }
 }
