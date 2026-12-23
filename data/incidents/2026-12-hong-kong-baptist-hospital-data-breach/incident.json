@@ -37,8 +37,8 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Local",
-  "size_basis": "One private hospital. Hong Kong's privacy commissioner, as reported by one outlet, says two cases may affect about 102 patients and staff; the hospital has given no number.",
-  "who_is_affected": "About 102 patients and staff of Hong Kong Baptist Hospital, according to the privacy commissioner as reported by HK01; one person's bank account number was involved. The hospital says it has told those affected. Nobody has said whether medical information was involved.",
+  "size_basis": "One private hospital. Hong Kong's privacy commissioner says two cases may affect about 102 patients and staff; the hospital has given no number.",
+  "who_is_affected": "About 102 patients and staff of Hong Kong Baptist Hospital may be affected, according to the privacy commissioner; one person's bank account number was involved. The hospital says it has told those affected. Nobody has said whether medical information was involved.",
   "known": [
     {
       "text": "Hong Kong Baptist Hospital says personal data on its website was accessed without authorisation in November 2026.",
@@ -51,6 +51,10 @@
     {
       "text": "Hong Kong's Department of Health is investigating and wants a detailed report from the hospital within four weeks.",
       "claim_id": "c003"
+    },
+    {
+      "text": "Hong Kong's privacy commissioner says about 102 patients and staff may be affected, and has opened a compliance check.",
+      "claim_id": "c008"
     },
     {
       "text": "The hospital says it has told law enforcement, regulators and the people affected.",
