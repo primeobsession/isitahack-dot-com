@@ -31,8 +31,8 @@
   "incident_type": "outage",
   "answer_group": "hack-stated",
   "service": {
-    "state": "down",
-    "claim_id": "c004"
+    "state": "partly-back",
+    "claim_id": "c017"
   },
   "status": "monitoring",
   "incident_date": "2026-12-03",
@@ -41,8 +41,8 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Regional",
-  "size_basis": "Hokurink has about 676,000 members across the Hokuriku region, and its website and app have been stopped for all of them since Dec 3, 2026. Points were lost in nine accounts, and Hokuriku Electric says 45 members' personal data may have leaked.",
-  "who_is_affected": "Hokurink users could not check bills or exchange points online while the site was stopped; on Dec 11 the company said it was preparing a Dec 14 restart; the app stays stopped. The 45 members whose data may have leaked are being contacted individually. Power supply is not affected, the company says.",
+  "size_basis": "Hokurink has about 676,000 members across the Hokuriku region. Its website and app were stopped from Dec 3, 2026; the website reopened on Dec 14. Points were lost in nine accounts, and Hokuriku Electric says 45 members’ personal data may have leaked.",
+  "who_is_affected": "Hokurink members. The website has been open again since Dec 14, 2026, but the app was still stopped and some point exchanges need it. The 45 members whose data may have leaked are being contacted. Power supply is not affected, the company says.",
   "known": [
     {
       "text": "Hokuriku Electric says unauthorised access to the Hokurink app may have leaked personal data of 45 members, and is contacting them.",
@@ -57,8 +57,8 @@
       "claim_id": "c003"
     },
     {
-      "text": "On Dec 11 the company said the Hokurink app stays stopped and it was preparing to restart the website from Dec 14, 2026.",
-      "claim_id": "c004"
+      "text": "The Hokurink website reopened on Dec 14, 2026. The app was still stopped, with no restart date.",
+      "claim_id": "c017"
     }
   ],
   "not_known": [
