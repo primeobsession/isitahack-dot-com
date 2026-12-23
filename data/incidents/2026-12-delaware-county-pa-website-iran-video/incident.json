@@ -1,0 +1,104 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-delaware-county-pa-website-iran-video",
+  "title": "Delaware County, Pa. website defacement and outage, Dec 2026",
+  "also_called": [
+    "the Delco website hack",
+    "delcopa.gov Iranian military video"
+  ],
+  "subject": {
+    "name": "Delco",
+    "kind": "government",
+    "about": "Delaware County, often called Delco, is a county in Pennsylvania next to Philadelphia, with about 585,000 residents. Its county government serves them, and delcopa.gov is that government's website.",
+    "about_url": "https://en.wikipedia.org/wiki/Delaware_County,_Pennsylvania"
+  },
+  "incident_type": "attack",
+  "answer_group": "hack-reported",
+  "service": {
+    "state": "down",
+    "claim_id": "c006"
+  },
+  "incident_date": "2026-12-21",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Delaware County, CBS News Philadelphia, The Philadelphia Inquirer, 6abc, PhillyVoice or anyone else named.",
+  "size": "Local",
+  "size_basis": "One county government's website. The county says its critical systems kept running; nobody outside the county has checked that.",
+  "who_is_affected": "Residents who use delcopa.gov for county information and services. On Dec 22, 2026, the county's All Access Center was taking questions by phone.",
+  "known": [
+    {
+      "text": "Delaware County took its website, delcopa.gov, offline on Monday, Dec 21, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The site showed videos of the Iranian military.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "The website was still not working on the afternoon of Dec 22.",
+      "claim_id": "c006"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who was behind it, and whether anyone tied to Iran was involved.",
+      "question_id": "q002"
+    },
+    {
+      "text": "How the site was changed."
+    },
+    {
+      "text": "Whether any residents' information was accessed."
+    },
+    {
+      "text": "When the website will be back."
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "event",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who did it, and what else was touched?",
+      "group": "scope",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is the website back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "images": [
+    {
+      "id": "courthouse",
+      "title": "The Delaware County Courthouse in Media, Pennsylvania",
+      "alt": "A stone courthouse with a row of columns behind a monument, with snow on the ground",
+      "caption": "The Delaware County Courthouse in Media, Pa., in an earlier photograph. It is shown to identify the county.",
+      "credit": "Smallbones, public domain, via Wikimedia Commons",
+      "rights": "public-domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Delaware_Co_PA_Courthouse.JPG",
+      "width": 1280,
+      "height": 853,
+      "file": "images/delaware-county-courthouse.jpg",
+      "sha256": "8868eb3c87adbe98ebffa9670038599d103cf3b4783bd24f24a54bf7678e0552"
+    }
+  ],
+  "lead_image": "courthouse",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null
+}
