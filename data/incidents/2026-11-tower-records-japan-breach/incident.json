@@ -4,7 +4,9 @@
   "title": "Tower Records Japan data breach, Nov 2026",
   "subject": {
     "name": "Tower Records",
-    "kind": "online-service"
+    "kind": "online-service",
+    "about": "Tower Records is a music retailer. In Japan it is run by Tower Records Japan, which has been independent of the international chain since 2002 and operates its own stores across the country.",
+    "about_url": "https://en.wikipedia.org/wiki/Tower_Records"
   },
   "incident_type": "breach",
   "answer_group": "hack-stated",
@@ -32,7 +34,7 @@
       "claim_id": "c001"
     },
     {
-      "text": "The company stopped the shop at about 5:10 PM JST on Nov 19; it was still offline at our check on Dec 18, 2026, and its notice, last updated that day, gives no reopening date.",
+      "text": "The company stopped the shop at about 5:10 PM JST on Nov 19; it was still offline at our check on Dec 23, 2026, and its notice, last updated Dec 18, gives no reopening date.",
       "claim_id": "c002"
     },
     {
