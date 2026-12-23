@@ -38,7 +38,7 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "The provider sends text messages for many Danish organisations, among them TDC Brands (YouSee, Telmore), four regions, five transport companies and several municipalities. Known figures run to hundreds of thousands of people and texts; the lists may overlap and the total is not known.",
+  "size_basis": "The provider sends texts for many Danish public bodies and companies. The Agency for Digital Government is reported to have told 900,500 citizens they were covered. Other figures may overlap with that, and no total is known.",
   "who_is_affected": "People in Denmark who got automated texts from organisations using OnlineCity.io, such as residents of four regions, Flextrafik riders, students, scouts, and some YouSee, Telmore, Semler and TREFOR customers. Do not click links in unexpected texts.",
   "known": [
     {
@@ -84,6 +84,12 @@
   ],
   "figures": [
     {
+      "value": "900,500",
+      "label": "Citizens told by the digital agency",
+      "detail": "As reported on Dec 15, 2026",
+      "claim_id": "c041"
+    },
+    {
       "value": "Oct 22-Nov 22",
       "label": "When intruders had access",
       "detail": "By the provider's account to customers",
@@ -100,12 +106,6 @@
       "label": "Semler Gruppen customers",
       "detail": "As Semler told TV 2",
       "claim_id": "c010"
-    },
-    {
-      "value": "15,338",
-      "label": "Students' phone numbers",
-      "detail": "At 23 schools, per Gymnasiefællesskabet",
-      "claim_id": "c009"
     }
   ],
   "sections": [
