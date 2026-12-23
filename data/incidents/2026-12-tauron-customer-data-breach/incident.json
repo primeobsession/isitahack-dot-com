@@ -16,7 +16,7 @@
   "incident_type": "breach",
   "answer_group": "hack-stated",
   "service": {
-    "state": "down",
+    "state": "partly-back",
     "claim_id": "c012"
   },
   "status": "monitoring",
@@ -27,7 +27,7 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "One of Poland's biggest electricity sellers, whose sales company has nearly 6 million customers, says personal data of a large part of its customer base may have been taken. It has not said how many people are affected.",
-  "who_is_affected": "Customers of Tauron Sprzedaż and Tauron Sprzedaż GZE, Tauron's electricity sellers in Poland. Payments in the Mój TAURON account and app are switched off; bills can be paid by bank transfer. Tauron advises freezing your PESEL number and never giving passwords or bank details to callers.",
+  "who_is_affected": "Customers of Tauron Sprzedaż and Tauron Sprzedaż GZE, Tauron's electricity sellers in Poland. Mój TAURON payments were switched off on Dec 17, 2026; bills can be paid by bank transfer. Tauron advises freezing your PESEL number and never giving passwords or bank details to callers.",
   "known": [
     {
       "text": "Tauron said on Dec 17, 2026 that someone may have had unauthorised access to data in systems used by its two electricity sales companies.",
@@ -58,10 +58,6 @@
     {
       "text": "When and how the systems were reached, and who was behind it.",
       "question_id": "q005"
-    },
-    {
-      "text": "Whether it is linked to the cyberattack on Orlen the same day.",
-      "question_id": "q006"
     }
   ],
   "figures": [
