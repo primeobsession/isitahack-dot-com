@@ -14,13 +14,13 @@
   "incident_type": "outage",
   "answer_group": "unclear",
   "service": {
-    "state": "down",
-    "claim_id": "c001"
+    "state": "partly-back",
+    "claim_id": "c009"
   },
   "incident_date": "2026-12-22",
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by BGL BNP Paribas, BNP Paribas, Spuerkeess, Caixa Geral de Depósitos, Argenta, L'essentiel, RTL Today, Delano, Wikipedia or anyone else named.",
   "size": "Large",
-  "size_basis": "One of Luxembourg's largest banks, with its website and app unavailable two days before Christmas. How many customers tried to use them is not known.",
+  "size_basis": "One of Luxembourg's largest banks, with its website and app unavailable two days before Christmas and the app still down on the evening of Dec 23. How many customers tried to use them is not known.",
   "who_is_affected": "BGL BNP Paribas customers who bank online or by app. Some had trouble making Wero transfers, RTL Today reports, and POST said transfers to and from BGL accounts could be affected. The bank has not said how cards or transfers are affected.",
   "known": [
     {
@@ -28,8 +28,8 @@
       "claim_id": "c003"
     },
     {
-      "text": "The bank's website was still unavailable on the afternoon of Dec 23.",
-      "claim_id": "c001"
+      "text": "The bank's website and web banking returned on the afternoon of Dec 23, with restrictions, while its mobile app stayed unavailable.",
+      "claim_id": "c009"
     }
   ],
   "not_known": [
@@ -42,7 +42,7 @@
       "question_id": "q003"
     },
     {
-      "text": "When online banking will be back."
+      "text": "When the mobile app and full service will be back."
     }
   ],
   "figures": [],
