@@ -15,8 +15,8 @@
   "incident_type": "attack",
   "answer_group": "hack-reported",
   "service": {
-    "state": "down",
-    "claim_id": "c006"
+    "state": "partly-back",
+    "claim_id": "c010"
   },
   "incident_date": "2026-12-21",
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by Delaware County, CBS News Philadelphia, The Philadelphia Inquirer, 6abc, PhillyVoice or anyone else named.",
@@ -33,8 +33,8 @@
       "claim_id": "c002"
     },
     {
-      "text": "The website was still not working on the afternoon of Dec 22.",
-      "claim_id": "c006"
+      "text": "The website's home page was loading again early on Dec 23, 2026.",
+      "claim_id": "c010"
     }
   ],
   "not_known": [
@@ -49,7 +49,7 @@
       "text": "Whether any residents' information was accessed."
     },
     {
-      "text": "When the website will be back."
+      "text": "Whether everything on the website works again."
     }
   ],
   "sections": [
