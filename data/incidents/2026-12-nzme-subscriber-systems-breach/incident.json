@@ -15,8 +15,8 @@
   "incident_type": "breach",
   "answer_group": "hack-stated",
   "service": {
-    "state": "down",
-    "claim_id": "c003"
+    "state": "back",
+    "claim_id": "c012"
   },
   "status": "monitoring",
   "incident_date": "2026-12-03",
@@ -26,15 +26,15 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "NZME is one of New Zealand's biggest media companies and owns the New Zealand Herald, read across the country. It says the access touched a limited number of subscriber systems and has not said how many people are affected.",
-  "who_is_affected": "New Zealand Herald subscribers and people who use its online comments, which are switched off for now. NZME says, the Herald reports, that a limited number of email addresses and usernames were accessed. Subscribers with concerns have been told to contact the Herald's subscriptions team.",
+  "who_is_affected": "New Zealand Herald subscribers and people who use its online comments, which were switched off for a time and were open again on Dec 23, 2026. NZME says, the Herald reports, that a limited number of email addresses and usernames were accessed. The Herald's subscriptions team takes concerns.",
   "known": [
     {
       "text": "NZME says it is investigating unauthorised access to a limited number of subscriber systems, including its online commenting feature.",
       "claim_id": "c001"
     },
     {
-      "text": "NZME has temporarily switched off commenting on the New Zealand Herald.",
-      "claim_id": "c003"
+      "text": "Comments on the New Zealand Herald, switched off after the access, were open again on Dec 23, 2026.",
+      "claim_id": "c012"
     }
   ],
   "not_known": [
@@ -47,9 +47,6 @@
     },
     {
       "text": "Whether it is linked to the cyber incidents at RNZ and Allied Media in the previous 11 days."
-    },
-    {
-      "text": "When comments will be back."
     }
   ],
   "figures": [
@@ -60,10 +57,10 @@
       "claim_id": "c001"
     },
     {
-      "value": "Off",
+      "value": "Open",
       "label": "NZ Herald online comments",
-      "detail": "Switched off as a precaution",
-      "claim_id": "c003"
+      "detail": "Open again on Dec 23, 2026",
+      "claim_id": "c012"
     }
   ],
   "sections": [
