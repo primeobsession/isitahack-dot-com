@@ -3,3 +3,5 @@ t001,2026-10-01,,October 2026,approximate,RadNet learns that a flaw in older eRA
 t002,2026-11-01,,November 2026,approximate,RadNet learns of an incident at a third-party server used for eRAD data exchange,c002,RadNet gives only the month.
 t003,2026-12-01,,December 2026,approximate,"RadNet learns of an incident in DeepHealth's cloud environment and takes some services offline, interrupting some customers and RadNet centers",c003,RadNet gives only the month.
 t004,2026-12-11T16:15:15-05:00,,,stated,RadNet discloses the three incidents in a filing with the SEC,c004,Time is the SEC's acceptance time.
+t005,2026-12-19,,,stated,DeepHealth takes hosted eRAD PACS offline after identifying suspicious activity,c013,
+t006,2026-12-22,,,stated,DeepHealth begins a phased restoration of its hosted eRAD PACS version 7,c011,
