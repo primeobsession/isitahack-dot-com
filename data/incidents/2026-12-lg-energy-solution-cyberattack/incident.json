@@ -32,7 +32,7 @@
   "answer_group": "hack-stated",
   "service": {
     "state": "partly-back",
-    "claim_id": "c029"
+    "claim_id": "c047"
   },
   "status": "monitoring",
   "incident_date": "2026-12-06",
@@ -42,7 +42,7 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "One of the world's large battery makers, with factories in North America, Europe and Asia, says production stopped at all its plants after the attack; by Dec 8, 2026 it said 13 of its 15 plants had restarted. Whether its customers or any data were affected is not known.",
-  "who_is_affected": "LG Energy Solution, its staff and its plants, where production stopped on Dec 6, 2026. It says all 15 plants had restarted by 10 p.m. Korea time on Dec 9 and is raising output plant by plant. Whether carmakers it supplies will see delays is not known.",
+  "who_is_affected": "LG Energy Solution, its staff and its plants, where production stopped on Dec 6, 2026. Its 15 plants had restarted by Dec 9; staff work computers in the cloud were reported still blocked on Dec 23. Whether carmakers it supplies will see delays is not known.",
   "known": [
     {
       "text": "LG Energy Solution says it found an external cyberattack early on Dec 6, 2026 and shut down its systems in Korea and overseas as a precaution.",
