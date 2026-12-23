@@ -1,0 +1,117 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-kelag-customer-data-cyberattack",
+  "title": "Kelag customer data theft, Austria, Dec 2026",
+  "also_called": [
+    "the Kelag cyberattack",
+    "the Kelag data leak"
+  ],
+  "subject": {
+    "name": "Kelag",
+    "kind": "energy",
+    "about": "Kelag is an energy company based in Klagenfurt, Austria. Its business is mainly in the state of Carinthia, in energy, power networks and heat.",
+    "about_url": "https://de.wikipedia.org/wiki/Kelag"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "back",
+    "claim_id": "c004"
+  },
+  "incident_date": "2026-12-20",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Kelag, ORF, MeinBezirk, Der Standard or anyone else named.",
+  "size": "Large",
+  "size_basis": "Kelag says up to 240,000 customer records may be affected. That is an upper estimate, and it includes bank details for 121 customers.",
+  "who_is_affected": "Kelag customers. Kelag says it has emailed those whose data was in the affected systems and contacted the 121 whose bank details were taken. Be wary of messages about bills, refunds, meter readings or tariffs, and do not follow their links.",
+  "known": [
+    {
+      "text": "Kelag says unknown people gained unauthorised access to customer data through its website on Dec 20.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Kelag says bank details of 121 customers were taken.",
+      "claim_id": "c003"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who did it and how they got in.",
+      "question_id": "q004"
+    },
+    {
+      "text": "How many records were actually taken, within the estimate of up to 240,000."
+    },
+    {
+      "text": "Whether the data has been misused or published."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Up to 240,000",
+      "label": "Customer records",
+      "detail": "Kelag's estimate",
+      "claim_id": "c002"
+    },
+    {
+      "value": "121",
+      "label": "Customers whose bank details were taken",
+      "detail": "Kelag's count",
+      "claim_id": "c003"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "breach",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data is involved?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Are services affected?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has Kelag done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "images": [
+    {
+      "id": "kelag-building",
+      "title": "Kelag head office in Klagenfurt",
+      "alt": "A tall grey office block seen between trees, with cars parked in front",
+      "caption": "Kelag's head office in Klagenfurt, photographed in 2008",
+      "credit": "JJ55, CC BY-SA 3.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kelag-Geb%C3%A4ude.JPG",
+      "width": 1280,
+      "height": 853,
+      "file": "images/kelag-building.jpg",
+      "sha256": "96375521a8853c6efc47736995785a6dcd76979102bcd497919fbcfea182f675"
+    }
+  ],
+  "lead_image": "kelag-building",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null
+}

@@ -1,0 +1,5 @@
+question_id,kind,question_text,state,answer_text,label,claim_ids,rumor_type,what_would_settle_it,opened_at,answered_at
+q001,question,Was the Kelag customer data theft a hack?,answered,"Yes, by its own account: Kelag says unknown people gained unauthorised access to customer data through its website on Dec 20. Who did it and how is not known.",Confirmed,c001;c002;c008,,,2026-12-23T15:28:53-05:00,2026-12-23T15:28:53-05:00
+q002,question,Were Kelag customers’ bank details taken?,answered,"Yes, for some: Kelag says bank details of 121 customers were taken and that it has contacted them.",Confirmed,c003,,,2026-12-23T15:28:53-05:00,2026-12-23T15:28:53-05:00
+q003,question,Was Kelag’s power supply affected?,answered,"No, according to Kelag: it says operations and customers’ energy supply carried on as normal.",Reported,c005,,An official body saying the same.,2026-12-23T15:28:53-05:00,2026-12-23T15:28:53-05:00
+q004,question,"Who attacked Kelag, and how?",answered,Nobody has said: the attackers are described as unknown and no method has been given.,Not established,c008,,"Findings from Kelag, police or a regulator.",2026-12-23T15:28:53-05:00,2026-12-23T15:28:53-05:00
