@@ -1,0 +1,104 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-paycenter-card-payment-outage",
+  "title": "PayCenter card and online banking outage, Dec 2026",
+  "also_called": [
+    "the PayCenter outage"
+  ],
+  "subject": {
+    "name": "PayCenter",
+    "kind": "finance",
+    "about": "PayCenter is a German electronic-money institution licensed by the financial supervisor BaFin. It issues prepaid Mastercard cards and accounts for private people and businesses, and payment cards that public bodies use to pay out benefits.",
+    "about_url": "https://paycenter.de/ueber-uns/"
+  },
+  "incident_type": "outage",
+  "answer_group": "hack-reported",
+  "service": {
+    "state": "partly-back",
+    "claim_id": "c002"
+  },
+  "incident_date": "2026-12-22",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by PayCenter, BaFin, Freisinger Tagblatt, Meine Anzeigenzeitung, t-online, IT Finanzmagazin, dpa, Fränkischer Tag, the Freising district office or anyone else named.",
+  "size": "Large",
+  "size_basis": "PayCenter's website says it has more than 500,000 active cards or accounts, and its managing director told a local newspaper that about half a million people were affected. No outside count has been published.",
+  "who_is_affected": "People with PayCenter cards and accounts, including asylum seekers with its payment cards. Cards work again since Dec 23; the online account and apps did not that day. BaFin advised not retrying failed payments at once and checking balances when services return.",
+  "known": [
+    {
+      "text": "PayCenter cards could not be used for payments or cash withdrawals for about a day from Dec 22.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Card payments and cash withdrawals work again since the morning of Dec 23.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "The online account and apps were still unavailable on Dec 23.",
+      "claim_id": "c003"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether anyone besides the company will confirm a cyberattack, and who was behind it.",
+      "question_id": "q001"
+    },
+    {
+      "text": "Whether any customer data or money was taken.",
+      "question_id": "q003"
+    },
+    {
+      "text": "When the online account and apps will be back.",
+      "question_id": "q002"
+    }
+  ],
+  "figures": [],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "outage",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What caused it?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who uses PayCenter, and were they affected?",
+      "group": "users",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "images": [
+    {
+      "id": "paycenter-notice",
+      "title": "PayCenter's notice, Dec 23, 2026",
+      "alt": "The PayCenter home page with a yellow banner saying its products are only partly available",
+      "caption": "Screenshot of PayCenter's notice, Dec 23, 2026",
+      "credit": "PayCenter, screenshot by isitahack.com",
+      "source_url": "https://paycenter.de/",
+      "source_id": "s001",
+      "width": 1600,
+      "height": 800,
+      "rights": "screenshot",
+      "file": "images/paycenter-notice.jpg",
+      "sha256": "ef010b72a552b95e5a7308b0d15aef3a890c5ddb641b32617ddebb1bb2f100e7"
+    }
+  ],
+  "lead_image": "paycenter-notice",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null
+}
