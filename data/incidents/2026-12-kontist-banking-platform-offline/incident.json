@@ -28,11 +28,11 @@
       "height": 800
     }
   ],
-  "incident_type": "outage",
-  "answer_group": "unclear",
+  "incident_type": "attack",
+  "answer_group": "hack-stated",
   "service": {
     "state": "partly-back",
-    "claim_id": "c021"
+    "claim_id": "c023"
   },
   "status": "monitoring",
   "incident_date": "2026-12-05",
@@ -42,14 +42,18 @@
   "verdict_approved_at": null,
   "size": "Regional",
   "size_basis": "A German online business account used by self-employed people and small businesses was taken offline on Dec 5, 2026 and is only partly back. Kontist has not said how many customers it has or how many are affected.",
-  "who_is_affected": "Kontist customers, mostly self-employed people and small firms in Germany. Transfers work in the mobile app, across the EU, on a phone linked before the incident; others cannot send transfers, and cards are limited to 1,000 euros a day.",
+  "who_is_affected": "Kontist customers, mostly self-employed people and small firms in Germany. Those with a phone linked before the incident can send transfers by app; others cannot. Cards are limited to 1,000 euros a day, and 3D Secure payments have problems.",
   "known": [
     {
-      "text": "Kontist took its app and online banking offline on Dec 5, 2026, as a precaution after finding an incident affecting some of its systems.",
+      "text": "Kontist told customers that unauthorised third parties got into its IT environment on Dec 3, 2026 and reached some customer data and accounts, according to rbb24 and heise, which saw the notice.",
+      "claim_id": "c014"
+    },
+    {
+      "text": "Kontist took its app and online banking offline on Dec 5, 2026, as a precaution.",
       "claim_id": "c001"
     },
     {
-      "text": "Kontist says it is working with outside experts to assess the incident and cannot yet say when service will be back.",
+      "text": "Kontist says it is working with outside experts and its investigation continues.",
       "claim_id": "c002"
     },
     {
@@ -57,25 +61,20 @@
       "claim_id": "c015"
     },
     {
-      "text": "Kontist says that since Dec 18, 2026 customers on a phone linked before the incident can send transfers across the EU, by app only, and pay by card up to 1,000 euros a day.",
-      "claim_id": "c021"
+      "text": "Kontist said on Dec 23, 2026 that key account functions are restored, though limits remain and 3D Secure card payments have problems.",
+      "claim_id": "c023"
     },
     {
-      "text": "Kontist warns customers about fake emails, texts and calls, and says it will never ask for a password, PIN, TAN or full card details.",
+      "text": "Kontist warns customers about fake emails, texts and calls, and says it will never ask for a password or login details.",
       "claim_id": "c008"
-    },
-    {
-      "text": "Kontist says it is notifying affected people where necessary.",
-      "claim_id": "c013"
     }
   ],
   "not_known": [
     {
-      "text": "What the incident was, and whether it was a cyberattack.",
-      "question_id": "q001"
+      "text": "Who got in, and how."
     },
     {
-      "text": "Whether any customer's personal data was accessed or taken.",
+      "text": "Whether any customer's personal data was taken.",
       "question_id": "q004"
     },
     {
