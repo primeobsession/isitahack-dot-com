@@ -16,8 +16,8 @@
   "incident_type": "breach",
   "answer_group": "hack-stated",
   "status": "monitoring",
-  "incident_date": "2026-12-15",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Empower, Palo Alto Networks, CBS News, 401(k) Specialist, or anyone else named.",
+  "incident_date": "2026-12-14",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Empower, Palo Alto Networks, CBS News, 401(k) Specialist, The Current, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
@@ -26,7 +26,7 @@
   "who_is_affected": "Empower customers whose data was reached; Empower has not said who or how many. It says it will notify affected people once its investigation is complete and offer them free credit monitoring, and that its customer security guarantee remains in effect.",
   "known": [
     {
-      "text": "Empower said on Dec 15, 2026 that it had discovered unauthorized access to a subset of customer data.",
+      "text": "Empower says it discovered unauthorized access to a subset of customer data.",
       "claim_id": "c001"
     },
     {
@@ -44,7 +44,7 @@
       "question_id": "q003"
     },
     {
-      "text": "How the access happened, when it began and who was behind it.",
+      "text": "When the access began and who was behind it. One outlet reports an Empower email saying it came through a flaw in an API.",
       "question_id": "q004"
     },
     {
@@ -53,10 +53,10 @@
   ],
   "figures": [
     {
-      "value": "Dec 15",
-      "label": "Breach disclosed",
-      "detail": "In a written statement, 2026",
-      "claim_id": "c001"
+      "value": "Dec 14",
+      "label": "First confirmed",
+      "detail": "2026, as reported by The Current",
+      "claim_id": "c008"
     },
     {
       "value": "22 million+",
@@ -71,7 +71,7 @@
       "title": "The top of Empower's home page",
       "file": "images/empower-home.jpg",
       "alt": "The top of Empower's website: the Empower name and red stripes on a dark blue header, menus, and the slogan 'Invest well. Live a little.' with an 'Open an account' button.",
-      "caption": "Screenshot of Empower's home page, Dec 18, 2026. Empower has published no notice about the incident on its own site that we could find.",
+      "caption": "Screenshot of Empower's home page, Dec 18, 2026. Empower has published no notice about the incident on its own public pages that we could find.",
       "credit": "Empower, screenshot by isitahack.com",
       "rights": "screenshot",
       "source_id": "s004",
