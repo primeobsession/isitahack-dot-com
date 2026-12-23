@@ -1,0 +1,100 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-australia-government-online-services-christmas-shutdown",
+  "title": "Australian government online services switched off over Christmas, Dec 2026",
+  "also_called": [
+    "the ASIC shutdown",
+    "the ATO online services shutdown"
+  ],
+  "subject": {
+    "name": "ASIC",
+    "kind": "government",
+    "about": "ASIC, the Australian Securities and Investments Commission, is Australia's national corporate regulator. It keeps registers of companies that the public can search online. This page also covers the Australian Taxation Office (ATO).",
+    "about_url": "https://en.wikipedia.org/wiki/Australian_Securities_and_Investments_Commission"
+  },
+  "incident_type": "outage",
+  "answer_group": "no-sign-of-hack",
+  "service": {
+    "state": "down",
+    "claim_id": "c002"
+  },
+  "incident_date": "2026-12-23",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Australian Securities and Investments Commission, the Australian Taxation Office, the Australian Signals Directorate, business.gov.au, SBS, ABC, The Indian Sun or anyone else named.",
+  "size": "Large",
+  "size_basis": "National government services that businesses rely on, switched off for up to 12 days. No count of people affected has been given.",
+  "who_is_affected": "People and businesses that need ASIC registers, the Australian Business Register or some other federal online services between Dec 23, 2026 and Jan 4, 2027. ASIC says it will not charge late fees caused only by the shutdown. The ATO says tax can still be lodged and paid online.",
+  "known": [
+    {
+      "text": "Some business.gov.au online services are unavailable from Dec 24, 2026 to Jan 4, 2027.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "ASIC's online registers, portals and transaction services are suspended from 5pm Dec 23 until 9am Jan 4, Australian eastern daylight time.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "The ATO is taking some of its services offline from Dec 24 to Jan 4.",
+      "claim_id": "c003"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether anyone outside the agencies has checked that none of these systems was broken into."
+    },
+    {
+      "text": "Whether every service will be back on Jan 4.",
+      "question_id": "q004"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Jan 4",
+      "label": "Planned return for most services",
+      "detail": "2027; the ATO says services for non-residents stay off longer",
+      "claim_id": "c002"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What is switched off?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Why are the services offline?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "images": [
+    {
+      "id": "business-notice",
+      "title": "business.gov.au service availability notice",
+      "alt": "The top of the business.gov.au service availability page, with a yellow banner saying some online services will be unavailable from 24 December 2026 to 4 January 2027",
+      "caption": "Screenshot of the business.gov.au service notice, Dec 23, 2026",
+      "credit": "business.gov.au, screenshot by isitahack.com",
+      "source_id": "s001",
+      "rights": "screenshot",
+      "width": 1600,
+      "height": 800,
+      "file": "images/business-notice.jpg",
+      "sha256": "b3ecfe65763a6b31b09f96d504c579a8ba9cbce8f98f69ecb3a75a8cc81fa7b9"
+    }
+  ],
+  "lead_image": "business-notice",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null
+}
