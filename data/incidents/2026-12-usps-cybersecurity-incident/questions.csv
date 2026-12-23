@@ -1,0 +1,6 @@
+question_id,kind,question_text,state,answer_text,label,claim_ids,rumor_type,what_would_settle_it,opened_at,answered_at
+q001,question,Was the US Postal Service hacked?,answered,"It appears so, though USPS has not put it that way: it says it investigated and contained an incident after suspicious activity, and news outlets call it a cyberattack. Whether data was taken is not known.",Reported,c001;c003;c005,,,2026-12-23T13:30:35-05:00,2026-12-23T13:30:35-05:00
+q002,question,Was data stolen from USPS?,open,,,,,"A statement or breach notice from USPS, or an official finding.",2026-12-23T13:30:35-05:00,
+q003,question,"When did the USPS incident happen, and how did they get in?",open,,,,,"A statement from USPS, the FBI or a cybersecurity agency.",2026-12-23T13:30:35-05:00,
+q004,question,Is USPS mail delivery affected?,answered,"No, according to USPS, which says its systems remain available through the holidays.",Reported,c006,,,2026-12-23T13:30:35-05:00,2026-12-23T13:30:35-05:00
+q005,question,Is this linked to the Microsoft software flaw used against other US agencies?,open,,,,,A statement from USPS or a federal cybersecurity agency; USPS did not answer a reporter’s question about it.,2026-12-23T13:30:35-05:00,

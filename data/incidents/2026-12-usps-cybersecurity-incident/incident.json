@@ -1,0 +1,89 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-usps-cybersecurity-incident",
+  "title": "US Postal Service cybersecurity incident, Dec 2026",
+  "also_called": [
+    "the USPS cyberattack",
+    "the USPS data theft claim"
+  ],
+  "subject": {
+    "name": "USPS",
+    "kind": "government",
+    "about": "The United States Postal Service is the US government’s postal delivery service. It says it reaches nearly 167 million homes, businesses and post office boxes.",
+    "about_url": "https://about.usps.com/who/profile/"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-reported",
+  "incident_date": "2026-12-22",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the United States Postal Service, CyberScoop, BleepingComputer, Reuters, The Next Web or anyone else named.",
+  "size": "Large",
+  "size_basis": "A national government service. What was reached, and how many people or businesses are affected, has not been published.",
+  "who_is_affected": "Not established. The group’s claim concerns business mailers, staff and addresses, and is unverified. Be wary of unexpected texts and emails that claim to be from USPS.",
+  "known": [
+    {
+      "text": "USPS says it has had a cybersecurity incident.",
+      "claim_id": "c001"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether any data was taken.",
+      "question_id": "q002"
+    },
+    {
+      "text": "When the activity happened and how anyone got in.",
+      "question_id": "q003"
+    }
+  ],
+  "figures": [],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "incident",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is claimed to be stolen?",
+      "group": "claim",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is mail affected?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "images": [
+    {
+      "id": "usps-about",
+      "title": "USPS About page, Dec 23, 2026",
+      "alt": "The United States Postal Service web page headed About the United States Postal Service",
+      "caption": "Screenshot of the Postal Service’s About page, Dec 23, 2026; it has published no notice about the incident",
+      "credit": "United States Postal Service, screenshot by isitahack.com",
+      "source_url": "https://about.usps.com/who/profile/",
+      "source_id": "s003",
+      "width": 1600,
+      "height": 800,
+      "rights": "screenshot",
+      "file": "images/usps-about.jpg",
+      "sha256": "a711af1aa113d7aff8de6fe190bc81aa460e4181fbd560ef86ae5296123d1370"
+    }
+  ],
+  "lead_image": "usps-about",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null
+}
