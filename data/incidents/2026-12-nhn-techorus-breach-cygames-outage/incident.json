@@ -17,8 +17,8 @@
   "incident_type": "outage",
   "answer_group": "hack-stated",
   "service": {
-    "state": "down",
-    "claim_id": "c005"
+    "state": "partly-back",
+    "claim_id": "c042"
   },
   "status": "monitoring",
   "incident_date": "2026-12-06",
@@ -27,8 +27,8 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "Five of Cygames's best-known games in Japan, including Uma Musume Pretty Derby and Granblue Fantasy, are offline. NHN Techorus says 12 hosting customers and 34 email-service customers were affected; how many people's data that covers has not been said.",
-  "who_is_affected": "Players of five Cygames games in Japan, including Uma Musume and Granblue Fantasy, cannot play. Cygames says some game-usage data leaked. Customers of NHN Techorus's MMDS email service, such as LivePocket and Disk Union, and the people they email may have had data leaked.",
+  "size_basis": "Five of Cygames's best-known games in Japan went offline on Dec 7, 2026; two were back by Dec 23. LivePocket alone treats 10,399,360 email addresses as leaked. No total across all affected organisations has been given.",
+  "who_is_affected": "Cygames players in Japan: Granblue Fantasy and Uma Musume are back, three games were still offline on Dec 23, 2026. People emailed by users of NHN Techorus's MMDS service, such as LivePocket and Disk Union, should watch for phishing.",
   "known": [
     {
       "text": "NHN Techorus says a third party got unauthorised access to a management server in its data centre on Dec 6, 2026.",
@@ -39,8 +39,8 @@
       "claim_id": "c003"
     },
     {
-      "text": "On Dec 10 the five games were still offline; Cygames aims to restart three of them from Dec 21.",
-      "claim_id": "c005"
+      "text": "Granblue Fantasy was back on Dec 21, 2026 and Uma Musume on Dec 23.",
+      "claim_id": "c042"
     },
     {
       "text": "It said the intruder exploited a vulnerability and took administrator rights on a management server.",
@@ -57,29 +57,28 @@
   ],
   "not_known": [
     {
-      "text": "How much game-usage data leaked, from which Cygames games, and whether game data itself was affected.",
+      "text": "How much game data was exposed or taken, and from which Cygames games.",
       "question_id": "q002"
     },
     {
-      "text": "A restart date for Starlight Stage and an exact one for Rage of Bahamut, and whether the Dec 21 to 24 targets hold.",
-      "question_id": "q004"
+      "text": "When Starlight Stage and Rage of Bahamut will be back."
     },
     {
       "text": "Who was behind the access and which flaw in the email service's admin console was used; NHN Techorus says login details were first stolen from a customer's own system."
     },
     {
-      "text": "How many people's data was leaked."
+      "text": "How many people in total had data leaked across all affected organisations."
     },
     {
-      "text": "Who the 12 hosting and 34 email-service customers NHN Techorus counts are, beyond the six organisations that have said so."
+      "text": "Who most of the 12 hosting and 34 email-service customers NHN Techorus counts are."
     }
   ],
   "figures": [
     {
-      "value": "5",
-      "label": "Cygames games offline",
-      "detail": "In Japan, from Dec 7",
-      "claim_id": "c003"
+      "value": "2 of 5",
+      "label": "Cygames games back online",
+      "detail": "Granblue Fantasy and Uma Musume, by Dec 23 Japan time",
+      "claim_id": "c042"
     },
     {
       "value": "Dec 6, 6:05 PM",
@@ -92,6 +91,12 @@
       "label": "NHN Techorus customers affected",
       "detail": "12 hosting and 34 email-service customers, by its Dec 18 account",
       "claim_id": "c038"
+    },
+    {
+      "value": "10,399,360",
+      "label": "Addresses LivePocket treats as leaked",
+      "detail": "One affected customer's count, Dec 23",
+      "claim_id": "c046"
     }
   ],
   "images": [
