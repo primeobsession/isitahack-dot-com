@@ -1,0 +1,111 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-convercus-loyalty-card-data-breach",
+  "title": "Convercus loyalty card data breach (toom, Intersport, Obi, Euronics), Germany, Dec 2026",
+  "also_called": [
+    "the toom data leak",
+    "the Intersport Club data leak",
+    "the Obi and Euronics loyalty card hack"
+  ],
+  "subject": {
+    "name": "Convercus",
+    "kind": "online-service",
+    "about": "Convercus is a company based in Munich that runs loyalty card and coupon software for retailers.",
+    "about_url": "https://www.convercus.com/ueber-uns"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "partly-back",
+    "claim_id": "c004"
+  },
+  "incident_date": "2026-12-19",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Convercus, toom, Intersport, Obi, Euronics, t-online, Schwarzwälder Bote, wortfilter.de, mobiFlip, Born’s IT and Windows blog or anyone else named.",
+  "size": "Large",
+  "size_basis": "Several well-known retail chains in Germany are involved. How many people's data was copied has not been published.",
+  "who_is_affected": "Members of the toom and Intersport loyalty programmes, and possibly users of the Euronics app. Obi coupons are also disrupted. Be wary of messages or calls that use your name or card number, and open the retailer's app or website yourself instead of following links.",
+  "known": [
+    {
+      "text": "Convercus says it found unauthorised access to its loyalty platform on Dec 19 and that data was copied.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Intersport has told club members that their personal data was copied at a technical service provider.",
+      "claim_id": "c005"
+    },
+    {
+      "text": "toom has told customers that names and loyalty card numbers got into unauthorised hands at an outside service provider.",
+      "claim_id": "c006"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many people are affected.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Who did it and how they got in.",
+      "question_id": "q005"
+    },
+    {
+      "text": "When each retailer's loyalty features will work fully again."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 19",
+      "label": "Unauthorised access found",
+      "detail": "Convercus's date",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "breach",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Which retailers are affected, and what data?",
+      "group": "users",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Are cards, coupons and apps working?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "images": [
+    {
+      "id": "convercus-notice",
+      "title": "Convercus's notice about the incident",
+      "alt": "A Convercus web page headed, in German, current information on a security incident, dated Dec 23, 2026",
+      "caption": "Screenshot of Convercus's notice, Dec 23, 2026",
+      "credit": "Convercus, screenshot by isitahack.com",
+      "source_id": "s001",
+      "sha256": "3b50f19bf66fe60e8e9e9d162cacae9d1cf6d5808948e59eb82662fb77983aa2",
+      "width": 1600,
+      "height": 800,
+      "file": "images/convercus-notice.jpg",
+      "rights": "screenshot"
+    }
+  ],
+  "lead_image": "convercus-notice",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null
+}
