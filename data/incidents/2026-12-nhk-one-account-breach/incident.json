@@ -1,0 +1,113 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-nhk-one-account-breach",
+  "title": "NHK ONE account breach, Dec 2026",
+  "also_called": [
+    "the NHK account leak"
+  ],
+  "subject": {
+    "name": "NHK ONE",
+    "kind": "online-service",
+    "about": "NHK ONE is the internet service in Japan of NHK, the country's public broadcaster. It streams NHK's television and radio programmes, live and catch-up.",
+    "about_url": "https://ja.wikipedia.org/wiki/NHK_ONE"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-21",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by NHK, ITmedia, Niigata Nippo or anyone else named.",
+  "size": "Large",
+  "size_basis": "Japan's national public broadcaster. By its count 1,871 accounts had information leaked and 1,937 had passwords reset.",
+  "who_is_affected": "NHK ONE users whose passwords were reset. NHK asks people to be careful of suspicious calls and emails, and not to give personal details or open links in them.",
+  "known": [
+    {
+      "text": "NHK says the system managing NHK ONE accounts was accessed without authorisation.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says information leaked from 1,871 accounts, including email addresses.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "It says it will delete the accounts whose passwords were reset so their owners can make new ones.",
+      "claim_id": "c006"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How the passwords were reset, and by whom.",
+      "question_id": "q004"
+    },
+    {
+      "text": "When password resets and email changes will be turned back on."
+    }
+  ],
+  "figures": [
+    {
+      "value": "1,871",
+      "label": "Accounts with information leaked",
+      "detail": "NHK's count",
+      "claim_id": "c003"
+    },
+    {
+      "value": "1,937",
+      "label": "Passwords reset without the owner",
+      "detail": "NHK's count",
+      "claim_id": "c002"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "event",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What information was involved?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has NHK done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is not known?",
+      "group": "open",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "images": [
+    {
+      "id": "nhk-center",
+      "title": "NHK Broadcasting Center, Tokyo",
+      "alt": "NHK's headquarters buildings in Tokyo, a tall glass tower beside lower blocks under a blue sky",
+      "caption": "NHK Broadcasting Center in Shibuya, Tokyo, photographed in 2016",
+      "credit": "Kakidai, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:NHK_Broadcasting_Center_2016.jpg",
+      "width": 1280,
+      "height": 863,
+      "file": "images/nhk-center.jpg",
+      "sha256": "645df353c557b9cc80a0c00914f7d940c8fd7a2db6fc8f5cbce947c7b486e736"
+    }
+  ],
+  "lead_image": "nhk-center",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null
+}
