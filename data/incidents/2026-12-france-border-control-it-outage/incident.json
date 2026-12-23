@@ -1,0 +1,96 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-france-border-control-it-outage",
+  "title": "French border control IT outage, Dec 2026",
+  "also_called": [
+    "the Paris passport control outage",
+    "the Dover border delays"
+  ],
+  "subject": {
+    "name": "French border police",
+    "kind": "government",
+    "about": "The French Border Police is a directorate of the French National Police that checks passports at certain border crossing points, including airports. It also works at the Port of Dover, where French checks are done on the English side.",
+    "about_url": "https://en.wikipedia.org/wiki/French_Border_Police"
+  },
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "service": {
+    "state": "back",
+    "claim_id": "c004"
+  },
+  "incident_date": "2026-12-23",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the French Border Police, Aéroports de Paris, the Port of Dover, The Local, Sortiraparis, PA, Yahoo, Wikipedia or anyone else named.",
+  "size": "Large",
+  "size_basis": "Passport checks at both main Paris airports were slowed two days before Christmas, and the Port of Dover reported long waits the same morning. How many travellers were delayed has not been published.",
+  "who_is_affected": "Travellers who passed through French passport control on the morning of Dec 23, at the Paris airports and at the Port of Dover. Anyone who missed a flight or ferry should contact the airline or ferry company.",
+  "known": [
+    {
+      "text": "A failure in French border control slowed passport checks at Charles de Gaulle and Orly on Dec 23.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The failure was resolved the same day.",
+      "claim_id": "c004"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What caused the failure, and whether it was an attack.",
+      "question_id": "q001"
+    },
+    {
+      "text": "Whether one fault was behind the delays in both Paris and Dover.",
+      "question_id": "q003"
+    }
+  ],
+  "figures": [
+    {
+      "value": "90 minutes",
+      "label": "Reported wait at Charles de Gaulle",
+      "claim_id": "c002"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "outage",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What caused it?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "images": [
+    {
+      "title": "Port of Dover Eastern Docks",
+      "alt": "Ferries, lorry lanes and roads at the Eastern Docks of the Port of Dover",
+      "caption": "The Port of Dover's Eastern Docks, where delays were reported on Dec 23, 2026. Photographed in an earlier year",
+      "credit": "DeFacto, CC BY-SA 4.0, via Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dover_Eastern_Docks.jpg",
+      "width": 1920,
+      "height": 1294,
+      "id": "dover-eastern-docks",
+      "rights": "licensed",
+      "file": "images/dover-eastern-docks.jpg",
+      "sha256": "a9b950bdba686439aff836302d350b63198f25db9565b50491d42481ea82c50e"
+    }
+  ],
+  "lead_image": "dover-eastern-docks",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null
+}
