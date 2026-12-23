@@ -1,0 +1,129 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-cu-answers-credit-union-banking-outage",
+  "title": "CU*Answers credit union online banking disruption, US, Dec 2026",
+  "also_called": [
+    "the It's Me 247 outage",
+    "the CU Answers outage",
+    "the credit union mobile app outage"
+  ],
+  "subject": {
+    "name": "CU*Answers",
+    "kind": "finance",
+    "about": "CU*Answers is a cooperative company in Grand Rapids, Michigan, that supplies computer systems to credit unions, including the It's Me 247 online banking platform their members use.",
+    "about_url": "https://www.cuanswers.com/about/"
+  },
+  "incident_type": "outage",
+  "answer_group": "hack-reported",
+  "service": {
+    "state": "partly-back",
+    "claim_id": "c007"
+  },
+  "incident_date": "2026-12-18",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by CU*Answers, MEMBERS1st Community Credit Union, Quest Federal Credit Union, TruNorth Federal Credit Union, Notre Dame Federal Credit Union, eDOC, DysruptionHub or anyone else named.",
+  "size": "Regional",
+  "size_basis": "Credit unions in Iowa, Michigan, Ohio and Indiana have reported disruption. CU*Answers says it serves 222 credit unions in 33 states; how many of them were affected is not known.",
+  "who_is_affected": "Members of credit unions whose online and mobile banking runs on CU*Answers. Check your credit union's own notice. MEMBERS1st and Quest say cards, ATMs and branches kept working.",
+  "known": [
+    {
+      "text": "MEMBERS1st, an affected credit union in Iowa, says CU*Answers restricted online and mobile banking after what it calls a targeted cybersecurity incident.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Quest Federal Credit Union in Ohio says its processor disabled its mobile app and then online banking on Dec 18 after noticing unusual activity.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether anyone got into CU*Answers’ systems.",
+      "question_id": "q001"
+    },
+    {
+      "text": "Whether any member information was accessed or taken.",
+      "question_id": "q004"
+    },
+    {
+      "text": "How many credit unions were affected."
+    },
+    {
+      "text": "When every service will be back."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 18",
+      "label": "Disruption began",
+      "detail": "2026",
+      "claim_id": "c002"
+    },
+    {
+      "value": "222",
+      "label": "Credit unions CU*Answers serves",
+      "detail": "As of May 2026; not the number affected",
+      "claim_id": "c012"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is online banking back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was member data affected?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who uses CU*Answers, and were they affected?",
+      "group": "users",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is the eDOC data incident connected?",
+      "group": "other",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "images": [
+    {
+      "id": "members1st-notice",
+      "title": "MEMBERS1st notice on the service interruption",
+      "alt": "A MEMBERS1st Community Credit Union web page headed Mobile App Service Interruption, with a message from its chief executive",
+      "caption": "Screenshot of MEMBERS1st Community Credit Union's notice, Dec 23, 2026",
+      "credit": "MEMBERS1st Community Credit Union, screenshot by isitahack.com",
+      "source_url": "https://www.members1st.com/12-18-2026-service-interruption/",
+      "source_id": "s001",
+      "width": 1600,
+      "height": 800,
+      "rights": "screenshot",
+      "file": "images/members1st-notice.jpg",
+      "sha256": "d30d86d5cf75d064aeafebc784de09dc513330aeaf524ebbdd26ade09a0d6881"
+    }
+  ],
+  "lead_image": "members1st-notice",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null
+}
