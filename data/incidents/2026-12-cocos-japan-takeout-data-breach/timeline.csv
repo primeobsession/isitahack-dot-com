@@ -1,0 +1,5 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-12-17T10:51:00+09:00,,,stated,The company detects unauthorised access to the file and begins stopping servers,c001,
+t002,2026-12-17T11:30:00+09:00,,,stated,The company says it blocked the access,c007,
+t003,2026-12-18T18:10:00+09:00,,,stated,The takeout website is restored,c006,
+t004,2026-12-22,,,stated,The company announces the leak,c002,

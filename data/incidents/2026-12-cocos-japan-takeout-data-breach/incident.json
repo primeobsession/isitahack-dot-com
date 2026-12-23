@@ -1,0 +1,120 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-cocos-japan-takeout-data-breach",
+  "title": "Coco's Japan takeout site data breach, Dec 2026",
+  "also_called": [
+    "the Coco's takeout data leak"
+  ],
+  "subject": {
+    "name": "Coco's",
+    "kind": "other",
+    "about": "Coco's is a family restaurant chain in Japan, run by Coco's Japan Co., Ltd., which also runs El Torito Mexican restaurants.",
+    "about_url": "https://www.cocos-jpn.co.jp/company/"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-17",
+  "service": {
+    "state": "back",
+    "claim_id": "c006"
+  },
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Coco's Japan, Kyodo News, Tokyo Shimbun or anyone else named.",
+  "size": "Large",
+  "size_basis": "The company counts 1,149,405 records from a restaurant chain that serves the public. A record is not necessarily a different person.",
+  "who_is_affected": "People who registered details on the \"Coco's takeout\" website. The company says it will text or email those whose name and phone number were in the file, and asks customers to be wary of emails, texts and calls posing as the company.",
+  "known": [
+    {
+      "text": "Coco's Japan says someone without permission accessed a file of takeout customers' details on Dec 17, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says 1,149,405 records were probably viewed and treats this as a leak.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "It says the takeout website was restored on Dec 18.",
+      "claim_id": "c006"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who got in, and how.",
+      "question_id": "q004"
+    },
+    {
+      "text": "How many different people the records belong to."
+    },
+    {
+      "text": "Whether the data has been published or misused. The company says it has not confirmed any."
+    }
+  ],
+  "figures": [
+    {
+      "value": "1,149,405",
+      "label": "Records probably viewed",
+      "detail": "The company's count",
+      "claim_id": "c002"
+    },
+    {
+      "value": "65,869",
+      "label": "With email or partial card number",
+      "detail": "Part of the records with names and phone numbers",
+      "claim_id": "c003"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "event",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was involved?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is the takeout site back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is not known?",
+      "group": "open",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "images": [
+    {
+      "id": "cocos-notice",
+      "title": "Coco's Japan's notice of Dec 22, 2026",
+      "alt": "The top of a Coco's restaurant news page in Japanese apologising for a personal information leak, dated 2026/12/22",
+      "caption": "Screenshot of Coco's Japan's notice, Dec 22, 2026",
+      "credit": "Coco's Japan, screenshot by isitahack.com",
+      "source_id": "s001",
+      "rights": "screenshot",
+      "width": 1600,
+      "height": 800,
+      "file": "images/cocos-notice.jpg",
+      "sha256": "9c580307f1a4dd0aa85d1f1eac4f66482502d110f812fc146f54db0f3278be7f"
+    }
+  ],
+  "lead_image": "cocos-notice",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null
+}
