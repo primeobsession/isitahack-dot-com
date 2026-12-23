@@ -1,0 +1,104 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-neon-pix-key-data-exposure",
+  "title": "Neon Pix key data exposure in Brazil, Dec 2026",
+  "also_called": [
+    "the Neon Pix leak"
+  ],
+  "subject": {
+    "name": "Neon",
+    "kind": "finance",
+    "about": "Neon is a Brazilian digital bank, run by Neon Pagamentos, whose app offers accounts, cards, investments and credit. Pix is the instant payment system run by Brazil's central bank, and a Pix key is the identifier people use to receive money.",
+    "about_url": "https://neon.com.br/"
+  },
+  "incident_type": "breach",
+  "answer_group": "unclear",
+  "incident_date": "2026-11-27",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Neon, Banco Central do Brasil, Agência Brasil, Olhar Digital or anyone else named.",
+  "size": "Large",
+  "size_basis": "Data tied to 471,843 Pix keys at a digital bank used across Brazil. One person can have more than one key.",
+  "who_is_affected": "Neon customers whose Pix key data was exposed. The central bank says they will be told only in their bank's app or internet banking, so treat calls, texts, chat messages or emails about it with suspicion.",
+  "known": [
+    {
+      "text": "Brazil's central bank lists data tied to 471,843 Pix keys at Neon Pagamentos as potentially exposed from Aug 1 to Nov 27, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The data listed includes names, CPF taxpayer numbers and bank account details.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "The central bank says passwords, balances and statements were not exposed.",
+      "claim_id": "c004"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who made the queries, and whether anyone broke into a system.",
+      "question_id": "q003"
+    },
+    {
+      "text": "How many different people are affected."
+    },
+    {
+      "text": "Whether the data has been used by anyone."
+    }
+  ],
+  "figures": [
+    {
+      "value": "471,843",
+      "label": "Pix keys with data potentially exposed",
+      "detail": "The central bank's count",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Aug 1-Nov 27",
+      "label": "When it happened",
+      "detail": "2026",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "event",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What caused it?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "images": [
+    {
+      "id": "bcb-register",
+      "title": "Banco Central do Brasil's register of personal data incidents",
+      "alt": "A table in Portuguese on the Brazilian central bank's site whose first row names Neon Pagamentos and 471,843 Pix keys",
+      "caption": "Screenshot of Banco Central do Brasil's incident register, Dec 23, 2026",
+      "credit": "Banco Central do Brasil, screenshot by isitahack.com",
+      "source_id": "s001",
+      "rights": "screenshot",
+      "width": 1600,
+      "height": 800,
+      "file": "images/bcb-register.jpg",
+      "sha256": "cd56ebad125d0efe28a54ae75258a643bbc1cbd2a9d3c2bee269e38d7a9072f8"
+    }
+  ],
+  "lead_image": "bcb-register",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null
+}
