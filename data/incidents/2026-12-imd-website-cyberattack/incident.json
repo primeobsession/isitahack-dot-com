@@ -12,7 +12,7 @@
     "about_url": "https://en.wikipedia.org/wiki/India_Meteorological_Department"
   },
   "incident_type": "attack",
-  "answer_group": "hack-stated",
+  "answer_group": "hack-reported",
   "incident_date": "2026-12-21",
   "service": {
     "state": "partly-back",
@@ -24,16 +24,8 @@
   "who_is_affected": "People who use the department's website for forecasts, warnings, radar and satellite pictures. Some features may still be unavailable.",
   "known": [
     {
-      "text": "The department says its website has been hit by cyberattacks over the past week.",
-      "claim_id": "c001"
-    },
-    {
       "text": "On Dec 23 the website still warned that some features may be unavailable.",
       "claim_id": "c005"
-    },
-    {
-      "text": "The department says it reported the incident to CERT-In.",
-      "claim_id": "c007"
     }
   ],
   "not_known": [
