@@ -1,9 +1,10 @@
 event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
-t001,2026-12-10,,,stated,"Trinity's IT Services posts an alert that some services are affected by server maintenance after a global Microsoft alert",c007,Date as shown on the alert. Trinity has not linked it to the incident.
+t001,2026-12-10,,,stated,Trinity's IT Services posts an alert that some services are affected by server maintenance after a global Microsoft alert,c007,Date as shown on the alert. Trinity has not linked it to the incident.
 t002,2026-12-12T14:50:00-05:00,,,stated,"Student Wi-Fi, taken offline during the incident, is restored (7:50 p.m. Irish time)",c003,Time from Trinity's notice.
-t003,2026-12-13T09:56:00-05:00,,,stated,"Trinity posts a notice on its website that an external cybersecurity incident has disrupted some systems and been contained (2:56 p.m. Irish time)",c001,Time from the banner on Trinity's site.
+t003,2026-12-13T09:56:00-05:00,,,stated,Trinity posts a notice on its website that an external cybersecurity incident has disrupted some systems and been contained (2:56 p.m. Irish time),c001,Time from the banner on Trinity's site.
 t004,2026-12-13T10:00:00-05:00,,,stated,"Trinity says exams will go ahead as scheduled, with computer-based exams moved to paper (3 p.m. Irish time)",c005,
-t005,2026-12-13T15:30:00-05:00,,,stated,"Trinity lists its main services as available again; some website sections and staff wired connections are not (8:30 p.m. Irish time)",c003,
+t005,2026-12-13T15:30:00-05:00,,,stated,Trinity lists its main services as available again; some website sections and staff wired connections are not (8:30 p.m. Irish time),c003,
 t006,2026-12-13T17:55:00-05:00,,Just before 11 p.m. Irish time,stated,The full Trinity website is restored,c003,
 t007,2026-12-14T03:00:00-05:00,,,stated,Trinity restores its exam information and library websites and staff Wi-Fi; printing is still unavailable (8 a.m. Irish time),c003,
 t008,2026-12-14T07:50:00-05:00,,,stated,Trinity says past exam papers are back online and campus cafés take cash only until further notice (12:50 p.m. Irish time),c003,
+t009,2026-12-23,,,stated,"Trinity still lists its staff wired network, VPN, student records system and printing as unavailable",c003,
