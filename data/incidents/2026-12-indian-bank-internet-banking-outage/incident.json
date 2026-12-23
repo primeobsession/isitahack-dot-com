@@ -1,0 +1,97 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-indian-bank-internet-banking-outage",
+  "title": "Indian Bank internet banking outage, Dec 2026",
+  "also_called": [
+    "the Indian Bank net banking outage"
+  ],
+  "subject": {
+    "name": "Indian Bank",
+    "kind": "finance",
+    "about": "Indian Bank is a bank headquartered in India that opened for business in 1907. People and companies use it for accounts, payments and online banking.",
+    "about_url": "https://indianbank.bank.in/en/bank-s-profile"
+  },
+  "incident_type": "outage",
+  "answer_group": "no-sign-of-hack",
+  "service": {
+    "state": "back",
+    "claim_id": "c001"
+  },
+  "incident_date": "2026-12-20",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Indian Bank, Bank of India, Bank of Maharashtra, PTI, DT Next, The Hindu BusinessLine, The Times of India or anyone else named.",
+  "size": "Large",
+  "size_basis": "A large Indian public sector bank. It has reported 1.2 crore (12 million) internet banking users; how many tried to use the service while it was down is not known.",
+  "who_is_affected": "Retail and corporate customers who use Indian Bank's internet banking. The bank says the service is restored and that its IndSMART mobile app kept working.",
+  "known": [
+    {
+      "text": "Indian Bank says on its website that internet banking is restored and available.",
+      "claim_id": "c001"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether anyone outside the bank has checked that there was no attack or intrusion.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Exactly when the outage began and why the work took several days."
+    }
+  ],
+  "figures": [
+    {
+      "value": "1.2 crore",
+      "label": "Internet banking users",
+      "detail": "The bank's own figure, as reported; not a count of people affected",
+      "claim_id": "c006"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "outage",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Why was it down?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What else is being reported?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "images": [
+    {
+      "id": "indian-bank-notice",
+      "title": "Indian Bank website notice",
+      "alt": "Indian Bank's home page with a notice saying internet banking services are now restored and available",
+      "caption": "Screenshot of Indian Bank's notice, Dec 23, 2026",
+      "credit": "Indian Bank, screenshot by isitahack.com",
+      "source_id": "s001",
+      "rights": "screenshot",
+      "width": 1600,
+      "height": 800,
+      "file": "images/indian-bank-notice.jpg",
+      "sha256": "fd1886475f2a8a553bdee5a5cc8ab7461abb443b5628dea527dd72da34ce7ed1"
+    }
+  ],
+  "lead_image": "indian-bank-notice",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null
+}
