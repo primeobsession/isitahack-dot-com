@@ -42,8 +42,8 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "The government confirms an attack on systems run by the secretariat that hosts most of Greece's public digital services. Which systems were hit is not known; the only service reported down was the asset-declaration platform, back on Dec 16, and whether that is linked is unclear.",
-  "who_is_affected": "Not yet clear. The asset-declaration platform was down from Dec 4 to Dec 16, 2026, and now asks for a one-time code by text message; filers have until Dec 31. Officials said on Dec 10 no data leak has been confirmed so far, and Taxisnet passwords must be changed every six months from early 2027.",
+  "size_basis": "The government confirms an attack on systems run by the secretariat that hosts most of Greece's public digital services. Which systems were hit is not known; the asset-declaration platform was switched off and reopened on Dec 16.",
+  "who_is_affected": "People who file asset declarations: the platform was down from Dec 4 to Dec 16, 2026, now asks for a one-time code by text message, and the deadline moved to Jan 14, 2027. Officials said on Dec 10 no data leak had been confirmed. Taxisnet passwords must be changed every six months from early 2027.",
   "known": [
     {
       "text": "Greece's Ministry of Digital Governance says its General Secretariat for Information Systems detected a cyberattack on systems it runs.",
@@ -62,10 +62,6 @@
     {
       "text": "Which systems were hit, and whether any data was taken. Officials said on Dec 10, 2026 that no leak has been confirmed so far; a newspaper reported, citing no sources, that login details were stolen.",
       "question_id": "q002"
-    },
-    {
-      "text": "Why the asset-declaration platform went down. Real.gr reports the minister saying the technical team chose to stop it to add security measures; he has not said whether the attack caused that.",
-      "question_id": "q003"
     },
     {
       "text": "Who was behind it. Officials said on Dec 10, 2026 they have no indication; reports of North Korean hackers rest on unnamed sources.",
