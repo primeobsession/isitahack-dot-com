@@ -18,7 +18,7 @@
   "answer_group": "hack-stated",
   "service": {
     "state": "partly-back",
-    "claim_id": "c003"
+    "claim_id": "c019"
   },
   "status": "monitoring",
   "incident_date": "2026-12-04",
@@ -28,7 +28,7 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "Munich Re calls itself one of the world's top providers of reinsurance and primary insurance, and it took internet-facing systems offline across the group, including at its consumer insurer ERGO. It has not said how many customers or which countries are affected.",
-  "who_is_affected": "Customers of ERGO and, according to a German IT blog, its health insurer DKV, whose websites have been down or limited since about Dec 4 or 5, 2026. ERGO says phone and email work and claims are handled. Munich Re has not said if customers must act.",
+  "who_is_affected": "Customers of ERGO in Germany: its website, app and customer portal are offline over the holidays, with the website due back from Dec 28, 2026. ERGO says email, phone and local advisers remain available.",
   "known": [
     {
       "text": "Munich Re says some of its group companies were hit by cyberattacks in the week before Dec 7, 2026.",
@@ -43,12 +43,8 @@
       "claim_id": "c005"
     },
     {
-      "text": "ERGO's website says its online services are only partly available; its phone customer service can be reached.",
-      "claim_id": "c004"
-    },
-    {
-      "text": "On Dec 12 ERGO's Estonian and Lithuanian websites loaded normally and its Latvian site was partly back; ERGO Germany and DKV still showed maintenance pages.",
-      "claim_id": "c016"
+      "text": "On Dec 23, 2026 ERGO said it is taking its German website, app and customer portal offline over the holidays as a precaution, with the website due back from Dec 28.",
+      "claim_id": "c019"
     }
   ],
   "not_known": [
