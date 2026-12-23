@@ -1,0 +1,108 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-bokus-akademibokhandeln-data-breach",
+  "title": "Bokus and Akademibokhandeln data breach, Dec 2026",
+  "also_called": [
+    "the Bokusgruppen breach",
+    "the Bokus data leak"
+  ],
+  "subject": {
+    "name": "Bokus",
+    "kind": "online-service",
+    "about": "Bokus is a Swedish online bookshop and Akademibokhandeln a Swedish chain of bookshops. Both belong to Bokusgruppen, which calls itself Sweden's leading bookseller.",
+    "about_url": "https://www.bokusgruppen.com/"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-08",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Bokusgruppen, Bokus, Akademibokhandeln, Integritetsskyddsmyndigheten, SVT, TT, Computer Sweden or anyone else named.",
+  "size": "Large",
+  "size_basis": "Sweden's market-leading bookseller. By its count the data includes 2.1 million Bokus email addresses.",
+  "who_is_affected": "Customers of Bokus and Akademibokhandeln, and some staff and suppliers. The company says it will contact those affected. Be careful with unexpected messages that mention your purchases or ask for payment or passwords.",
+  "known": [
+    {
+      "text": "Bokusgruppen says an unauthorised party got into parts of its IT systems on Dec 8, 2026 and reached personal data.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says the data includes 2.1 million Bokus email addresses, with e-book purchases for about 470,000 of them.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "It says it has reported the breach to Sweden's data protection authority and to the police.",
+      "claim_id": "c006"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who was behind the intrusion and how they got in.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Whether the data has been published or misused."
+    }
+  ],
+  "figures": [
+    {
+      "value": "2.1 million",
+      "label": "Bokus email addresses",
+      "detail": "The company's count",
+      "claim_id": "c003"
+    },
+    {
+      "value": "About 960,000",
+      "label": "Akademibokhandeln member numbers",
+      "detail": "The company says they cannot be linked to individuals",
+      "claim_id": "c005"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "event",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What information was involved?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has the company done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "images": [
+    {
+      "id": "bokus-notice",
+      "title": "Bokusgruppen press release",
+      "alt": "The top of Bokusgruppen's Swedish press release saying two of its subsidiaries were hit by a data breach, dated Dec 12, 2026",
+      "caption": "Screenshot of Bokusgruppen's notice, Dec 12, 2026",
+      "credit": "Bokusgruppen, screenshot by isitahack.com",
+      "source_id": "s001",
+      "rights": "screenshot",
+      "width": 1600,
+      "height": 800,
+      "file": "images/bokus-notice.jpg",
+      "sha256": "dc73a659c651d3e92526992d318af6a79df959c22bf0999e67f5a669cce6515a"
+    }
+  ],
+  "lead_image": "bokus-notice",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null
+}
