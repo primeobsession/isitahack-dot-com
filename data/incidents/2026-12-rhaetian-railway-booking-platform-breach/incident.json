@@ -32,8 +32,8 @@
   "incident_type": "breach",
   "answer_group": "hack-stated",
   "service": {
-    "state": "down",
-    "claim_id": "c008"
+    "state": "partly-back",
+    "claim_id": "c017"
   },
   "status": "monitoring",
   "incident_date": "2026-12-10",
@@ -43,7 +43,7 @@
   "verdict_approved_at": null,
   "size": "Regional",
   "size_basis": "RhB has told about 22,000 customers with upcoming bookings; anyone who booked through its online platform may be affected. Tickets are still sold through SBB and at station counters, RhB says.",
-  "who_is_affected": "People who booked RhB, Glacier Express, Bernina Express or Landwasserwelt tickets online, with or without an account. Orders already placed stay valid, RhB says. Buy new tickets through SBB or at a station counter. Be wary of calls or emails claiming to be from RhB.",
+  "who_is_affected": "People who booked RhB, Glacier Express, Bernina Express or Landwasserwelt tickets online. Glacier Express says old voucher codes must be reissued, by emailing the voucher to it. Be wary of calls or emails claiming to be from RhB.",
   "known": [
     {
       "text": "RhB says unauthorised people got into its online booking platform, which an outside partner runs.",
@@ -62,8 +62,8 @@
       "claim_id": "c006"
     },
     {
-      "text": "RhB's online shop was still unavailable on Dec 13, 2026.",
-      "claim_id": "c008"
+      "text": "Glacier Express says its webshop is back online, and that previously valid voucher codes have been deactivated and must be reissued.",
+      "claim_id": "c017"
     }
   ],
   "not_known": [
@@ -82,7 +82,8 @@
       "text": "How many customers' details were reached in all, beyond the 22,000 RhB has told."
     },
     {
-      "text": "When the online shop will be back. RhB told RTR on Dec 11, 2026 that the platform is being rebuilt and that it cannot yet give a date."
+      "text": "Whether every part of the RhB online shop is back. RhB has published no notice of a return that could be found.",
+      "question_id": "q002"
     }
   ],
   "figures": [
