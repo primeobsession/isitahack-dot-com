@@ -5,3 +5,5 @@ t003,2026-12-15,,,stated,"Redis has disabled GitHub Actions across 208 repositor
 t004,2026-12-16T16:14:00+00:00,,,stated,"Redis publishes its incident post, confirming the attack and the 26 exposed customer backups",c003,
 t005,2026-12-16T18:00:00+00:00,,,stated,"Redis publishes new package signing keys and tells users of packages.redis.io to switch",c006,
 t006,2026-12-17T23:26:00+00:00,,,stated,"Redis says its review found no Redis software was modified",c005,
+t007,2026-12-21,,,stated,Redis detects and blocks automated password guessing against Redis Cloud sign-in,c018,
+t008,2026-12-22T20:33:00+00:00,,,stated,Redis says it restricted access obtained with some exposed credentials and that attempts to use them continue,c017,

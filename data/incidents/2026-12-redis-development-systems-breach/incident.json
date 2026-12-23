@@ -23,7 +23,7 @@
   "verdict_approved_at": null,
   "size": "Regional",
   "size_basis": "Backups of 26 entry-level customer databases were taken, and Redis's build systems and code repositories were reached. Redis software is very widely used, but Redis says none of it was changed; who owns the affected databases is not known.",
-  "who_is_affected": "The owners of 26 entry-level Redis databases bought through third-party services, whom Redis says it has contacted. Anyone who installs Redis from packages.redis.io needs to switch to Redis's new signing key. Redis says other customers and users need do nothing.",
+  "who_is_affected": "Owners of 26 entry-level Redis databases, whom Redis says it has contacted. People installing from packages.redis.io need the new signing key. Redis advises Redis Cloud users to turn on multi-factor sign-in and use a unique password.",
   "known": [
     {
       "text": "Redis says an attacker used compromised GitHub tokens on Dec 14, 2026 to add malicious workflows to its code repositories, exposing credentials.",
@@ -40,6 +40,10 @@
     {
       "text": "Redis replaced its package signing keys, and users of packages.redis.io must switch to the new one.",
       "claim_id": "c006"
+    },
+    {
+      "text": "Redis said on Dec 22, 2026 that it had restricted access obtained using some of the exposed credentials, and that attempts to use them continued.",
+      "claim_id": "c017"
     }
   ],
   "not_known": [
@@ -52,7 +56,7 @@
       "question_id": "q004"
     },
     {
-      "text": "Which organisations own the 26 affected databases, and what the backups held.",
+      "text": "Which organisations own the 26 affected databases, what the backups held, and what the access gained with exposed credentials reached.",
       "question_id": "q007"
     }
   ],
