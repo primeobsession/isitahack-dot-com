@@ -1,0 +1,98 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-bgl-bnp-paribas-online-banking-outage",
+  "title": "BGL BNP Paribas online banking outage, Dec 2026",
+  "also_called": [
+    "the BGL outage"
+  ],
+  "subject": {
+    "name": "BGL BNP Paribas",
+    "kind": "finance",
+    "about": "BGL BNP Paribas is the Luxembourg subsidiary of the French banking group BNP Paribas, founded in 1919 as Banque Générale du Luxembourg. It was Luxembourg's second-largest bank by total assets at the end of 2023.",
+    "about_url": "https://en.wikipedia.org/wiki/BGL_BNP_Paribas"
+  },
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "service": {
+    "state": "down",
+    "claim_id": "c001"
+  },
+  "incident_date": "2026-12-22",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by BGL BNP Paribas, BNP Paribas, Spuerkeess, Caixa Geral de Depósitos, Argenta, L'essentiel, RTL Today, Delano, Wikipedia or anyone else named.",
+  "size": "Large",
+  "size_basis": "One of Luxembourg's largest banks, with its website and app unavailable two days before Christmas. How many customers tried to use them is not known.",
+  "who_is_affected": "BGL BNP Paribas customers who bank online or by app. Delano notes that card payments, cash withdrawals and scheduled transfers can run separately from online banking; the bank has not said how they are affected.",
+  "known": [
+    {
+      "text": "BGL BNP Paribas says it suspended access to its website as a precaution after detecting unusual connections.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "The bank's website was still unavailable on the afternoon of Dec 23.",
+      "claim_id": "c001"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What the unusual connections were, and whether anyone got in.",
+      "question_id": "q001"
+    },
+    {
+      "text": "Whether any money or customer data was taken.",
+      "question_id": "q003"
+    },
+    {
+      "text": "When online banking will be back."
+    }
+  ],
+  "figures": [],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "outage",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Why did the bank block access?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What else is being reported?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "images": [
+    {
+      "title": "BGL BNP Paribas branch",
+      "alt": "The entrance of a BGL BNP Paribas branch, with a cash machine beside the doors",
+      "caption": "A BGL BNP Paribas branch on Allée Scheffer in Luxembourg City, photographed in January 2026",
+      "credit": "GilPe, CC BY-SA 4.0, via Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Luxembourg,_BGL_BNP_Paribas_all%C3%A9e_Scheffer_(101).jpg",
+      "width": 1920,
+      "height": 1080,
+      "id": "bgl-branch",
+      "rights": "licensed",
+      "file": "images/bgl-branch.jpg",
+      "sha256": "b7cd36c70d64ee77e9eeb9b86f2598156500b35953d3a4390dda9bf6d12604c5"
+    }
+  ],
+  "lead_image": "bgl-branch",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null
+}
