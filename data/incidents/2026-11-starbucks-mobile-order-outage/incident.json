@@ -4,7 +4,9 @@
   "title": "Starbucks Mobile Order & Pay outage, Nov 20, 2026",
   "subject": {
     "name": "Starbucks",
-    "kind": "online-service"
+    "kind": "online-service",
+    "about": "Starbucks is an American chain of coffeehouses and roasteries with its headquarters in Seattle. Customers can order ahead from its mobile app.",
+    "about_url": "https://en.wikipedia.org/wiki/Starbucks"
   },
   "incident_type": "outage",
   "answer_group": "unclear",
