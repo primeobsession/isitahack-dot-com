@@ -27,7 +27,7 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "Ivanti's cloud ITSM customers have been without it since Dec 21, 2026. Hundreds reported attempts to use shared credentials; Ivanti says it knows of one whose data may have been affected. The number of users is not known.",
-  "who_is_affected": "Organisations using Ivanti's cloud-hosted ITSM help desk, which is suspended. Ivanti says all commercial customers should treat credentials given to it as compromised: rotate them, block inbound traffic that appears to come from ITSM, and check sign-in logs from Dec 20, 2026.",
+  "who_is_affected": "Organisations using Ivanti's cloud help desk, which is suspended. Ivanti says to treat credentials given to it as compromised: rotate them and check sign-in logs. Microsoft advises checking from Dec 17, 2026 and removing credentials added to other applications.",
   "known": [
     {
       "text": "Ivanti suspended its cloud ITSM service at 03:22 UTC on Dec 21, 2026 to contain a security incident.",
