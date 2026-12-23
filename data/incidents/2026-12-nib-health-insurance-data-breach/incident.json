@@ -1,0 +1,112 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-nib-health-insurance-data-breach",
+  "title": "nib health insurance data breach, Australia, Dec 2026",
+  "also_called": [
+    "the nib cyber incident",
+    "the GU Health data breach"
+  ],
+  "subject": {
+    "name": "nib",
+    "kind": "health",
+    "about": "nib Group is an Australian company that provides health and medical insurance to almost 2 million residents of Australia and New Zealand. It also sells travel insurance and owns GU Health, a corporate health insurer.",
+    "about_url": "https://www.nib.com.au/about-us"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-22",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by nib, GU Health, iTnews or anyone else named.",
+  "size": "Large",
+  "size_basis": "A national health insurer says one of the two incidents involved data on about 60,000 policyholders.",
+  "who_is_affected": "About 60,000 people who were nib policyholders in 2020 or 2021, and fewer than 50 GU Health policyholders from 2017 to 2022. nib said on Dec 22, 2026, that it was notifying them.",
+  "known": [
+    {
+      "text": "nib says someone got into an internal document storage system holding data on about 60,000 policyholders.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "nib says a technology provider's old support ticketing system had a separate incident involving fewer than 50 GU Health policyholders.",
+      "claim_id": "c003"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "When the access happened."
+    },
+    {
+      "text": "Who got in, and how."
+    },
+    {
+      "text": "Whether the information has been published or misused."
+    }
+  ],
+  "figures": [
+    {
+      "value": "About 60,000",
+      "label": "Policyholders whose data was involved",
+      "detail": "nib's figure for its document storage system, data from 2020 and 2021",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Under 50",
+      "label": "GU Health policyholders",
+      "detail": "The separate incident at a technology provider",
+      "claim_id": "c003"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "event",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What does nib say is not affected?",
+      "group": "company",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is not known?",
+      "group": "open",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is this the same as the travel insurance incident?",
+      "group": "other",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "images": [
+    {
+      "id": "nib-notice",
+      "title": "nib's announcement of Dec 22, 2026",
+      "alt": "The top of an nib announcement headed Cyber Update, dated 22 December 2026",
+      "caption": "Screenshot of nib's announcement, Dec 22, 2026",
+      "credit": "nib Group, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "width": 1600,
+      "height": 800,
+      "file": "images/nib-announcement.jpg",
+      "sha256": "fd3dcc72650f7ed9f1e78166a4b400c9d2758e03a746eacf1c54f3306b6d711c"
+    }
+  ],
+  "lead_image": "nib-notice",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null
+}
