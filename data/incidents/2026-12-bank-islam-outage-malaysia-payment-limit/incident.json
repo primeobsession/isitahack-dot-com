@@ -27,7 +27,7 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "Bank Islam's online banking was unavailable to its customers across Malaysia from about Dec 18, 2026 and was only partly back on Dec 21, and the RM10,000 limit on DuitNow and Instant Transfer payments applies to every bank customer in the country.",
-  "who_is_affected": "Bank Islam customers can again pay by DuitNow QR and DuitNow Transfer in the BIMB Mobile app, up to RM10,000 each, but not from abroad; BIMB Web is not yet back. Every bank customer in Malaysia can send at most RM10,000 per DuitNow or Instant Transfer payment.",
+  "who_is_affected": "Bank Islam customers can pay by DuitNow again in BIMB Mobile, up to RM10,000 each, and the app is reported open only 6am to midnight. BIMB Web is not yet back. Every bank customer in Malaysia can send at most RM10,000 per DuitNow or Instant Transfer payment.",
   "known": [
     {
       "text": "Bank Islam's BIMB Web and BIMB Mobile online banking became unavailable around Dec 18, 2026.",
@@ -103,12 +103,44 @@
     }
   ],
   "sections": [
-    { "type": "claims", "title": "Was it a cyberattack? What Bank Islam says", "group": "cause", "open": true },
-    { "type": "questions", "title": "Questions people are asking", "open": true },
-    { "type": "claims", "title": "What went down, and is it back?", "group": "outage", "open": true },
-    { "type": "claims", "title": "Why is there an RM10,000 limit?", "group": "limit", "open": true },
-    { "type": "claims", "title": "What have the authorities said?", "group": "authorities", "open": true },
-    { "type": "claims", "title": "About Bank Islam", "group": "about", "open": true },
-    { "type": "timeline", "title": "Timeline of the Bank Islam outage and the payment limit" }
+    {
+      "type": "claims",
+      "title": "Was it a cyberattack? What Bank Islam says",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What went down, and is it back?",
+      "group": "outage",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Why is there an RM10,000 limit?",
+      "group": "limit",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What have the authorities said?",
+      "group": "authorities",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "About Bank Islam",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Bank Islam outage and the payment limit"
+    }
   ]
 }
