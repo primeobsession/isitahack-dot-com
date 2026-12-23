@@ -23,8 +23,8 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "About Rs 92.5 crore was taken from a major public sector bank, much of it from a Maharashtra state government scheme's account, according to the Pune police. The bank says it does not expect a material impact on its operations, and no harm to ordinary customers has been reported.",
-  "who_is_affected": "Two large account holders named by the police: the cricket board BCCI, whose Rs 3.92 crore has been returned, and an account linked to Maharashtra's rural roads scheme. Nothing published so far says ordinary customers' accounts were touched, and the bank's services have not been reported down.",
+  "size_basis": "About Rs 92.5 crore was taken from a major public sector bank, much of it from a Maharashtra state government scheme's account, according to the Pune police. The named account holders have been repaid. The bank says it does not expect a material impact on its operations.",
+  "who_is_affected": "Institutional account holders, including the cricket board BCCI and Maharashtra's rural roads scheme; both say they have been repaid. Police said on Dec 20 that the effect on individual accounts seemed limited. The bank's services have not been reported down.",
   "known": [
     {
       "text": "Bank of Maharashtra reported a cybersecurity incident to the stock exchanges on Dec 19, 2026.",
@@ -41,6 +41,10 @@
     {
       "text": "The BCCI says its Rs 3.92 crore has been reversed in full.",
       "claim_id": "c003"
+    },
+    {
+      "text": "Police detained six people for questioning, with no formal arrests as of Dec 21, 2026, and had frozen about Rs 15 crore.",
+      "claim_id": "c012"
     }
   ],
   "not_known": [
@@ -49,7 +53,7 @@
       "question_id": "q003"
     },
     {
-      "text": "How much of the rest of the money, including the roads scheme's Rs 88 crore, has been frozen or recovered.",
+      "text": "How much of the stolen money, beyond the roughly Rs 15 crore frozen, can be recovered.",
       "question_id": "q004"
     },
     {
@@ -71,10 +75,10 @@
       "claim_id": "c002"
     },
     {
-      "value": "Rs 3.92 crore",
-      "label": "Returned to the BCCI",
-      "detail": "The board says it lost nothing",
-      "claim_id": "c003"
+      "value": "~Rs 15 crore",
+      "label": "Frozen so far",
+      "detail": "Police, Dec 22, 2026",
+      "claim_id": "c013"
     }
   ],
   "images": [
