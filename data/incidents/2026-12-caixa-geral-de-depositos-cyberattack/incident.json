@@ -27,7 +27,7 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "CGD is Portugal's largest, state-owned bank; its website, app and online banking, used daily, were suspended on Dec 21, 2026; online banking was still being restored on Dec 23. Cards and cash machines kept working, and the bank says there is no evidence customer data was compromised.",
-  "who_is_affected": "CGD customers who bank online or in the Caixadirecta app, with digital services still reported down on the evening of Dec 23, 2026; ECO reports the bank has over 2.6 million digital customers. Most operations can be done at branches. Cards, cash machines and MB WAY kept working. Never share codes.",
+  "who_is_affected": "CGD customers who bank online or in the Caixadirecta app, still reported unavailable on the night of Dec 23, 2026. Branches are closed Dec 24 and open again Dec 28, Dinheiro Vivo reports. Cards, cash machines and MB WAY kept working. ECO reports over 2.6 million digital customers. Never share codes.",
   "known": [
     {
       "text": "CGD says it was the target of a cyberattack on Dec 20, 2026, detected by its own security systems, and informed the authorities.",
@@ -59,7 +59,7 @@
       "text": "Whether the app problems from Dec 18, 2026 were part of the attack the bank dates to Dec 20. Observador's unnamed sources say they came from updates; the bank has not said."
     },
     {
-      "text": "When the app and online banking will be fully back. They were reported still down on the evening of Dec 23, 2026, the day access had been expected.",
+      "text": "When the app and online banking will be fully back. They were reported still down on the night of Dec 23, 2026, the day access had been expected, and no new date had been found.",
       "question_id": "q004"
     }
   ],
@@ -73,7 +73,7 @@
     {
       "value": "About Dec 23",
       "label": "Expected return of access",
-      "detail": "Expected on Dec 21; still reported down on the evening of Dec 23",
+      "detail": "Expected on Dec 21; still reported down on the night of Dec 23",
       "claim_id": "c006"
     }
   ],
