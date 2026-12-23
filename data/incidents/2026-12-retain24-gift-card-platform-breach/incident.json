@@ -43,7 +43,7 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "Retain24's gift cards are used at about 130 retail chains in Scandinavia, and many have not been usable since Dec 1, 2026, in the weeks before Christmas. The company has not said how many cards or people are affected.",
-  "who_is_affected": "People with gift cards that run on Retain24. Some shops, such as SkiStar, sell new cards again from Dec 14, 2026, but older cards need new codes; Nordstan's cannot be used until January 2027, it says. Anyone who gave an email or phone number with a gift card should be wary of messages about it.",
+  "who_is_affected": "People with gift cards that run on Retain24. Some shops sell new cards again, but older cards need new codes; SkiStar paused sales on Dec 23, 2026, and Nordstan expects its cards back only in January 2027. Be wary of messages about your card.",
   "known": [
     {
       "text": "Awardit, which owns Retain24, says an unauthorised party got access to information about gift cards in Retain24's system.",
@@ -62,7 +62,7 @@
       "claim_id": "c027"
     },
     {
-      "text": "SkiStar and Naturkompaniet say new gift cards can be bought again from Dec 14, 2026; older cards need new codes or cannot yet be used.",
+      "text": "Some shops sell new gift cards again, but older cards need new codes or cannot yet be used; SkiStar paused its sales again on Dec 23, 2026.",
       "claim_id": "c021"
     }
   ],
@@ -80,7 +80,7 @@
       "question_id": "q005"
     },
     {
-      "text": "Exactly which chains are affected: the company has published no list; a gift card seller lists 42 Swedish brands, citing it, and only some chains have said so themselves.",
+      "text": "Exactly which chains are affected: the company has published no list; a gift card seller lists dozens of Swedish brands, citing it, and only some chains have said so themselves.",
       "question_id": "q006"
     }
   ],
@@ -88,7 +88,7 @@
     {
       "value": "Dec 1",
       "label": "Gift cards stopped working",
-      "detail": "Still stopped at Nordstan on Dec 18, 2026; some shops sell new cards from Dec 14",
+      "detail": "Still stopped at Nordstan; SkiStar paused sales again on Dec 23, 2026",
       "claim_id": "c002"
     },
     {
