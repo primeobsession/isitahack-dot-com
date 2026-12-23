@@ -4,7 +4,9 @@
   "title": "Samsung Securities customer data breach, Nov 2026",
   "subject": {
     "name": "Samsung Securities",
-    "kind": "finance"
+    "kind": "finance",
+    "about": "Samsung Securities is a South Korean financial services company based in Seoul and part of the Samsung Group. It is one of the largest securities companies in South Korea.",
+    "about_url": "https://en.wikipedia.org/wiki/Samsung_Securities"
   },
   "incident_type": "breach",
   "answer_group": "hack-stated",
