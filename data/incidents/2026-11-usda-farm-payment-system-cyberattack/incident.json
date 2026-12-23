@@ -4,7 +4,9 @@
   "title": "USDA farm payment system cyberattack, Nov 2026",
   "subject": {
     "name": "USDA",
-    "kind": "government"
+    "kind": "government",
+    "about": "The US Department of Agriculture is the federal department that provides leadership on food, agriculture, natural resources and related issues.",
+    "about_url": "https://www.usa.gov/agencies/u-s-department-of-agriculture"
   },
   "incident_type": "outage",
   "answer_group": "hack-reported",
