@@ -38,7 +38,7 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "Vestwell runs savings accounts for more than 1.5 million people and lists 14 state programmes in its notice. Oregon alone is reported to have more than 650,000 people affected; Colorado, Illinois and New York say their savers were affected but give no count. No total has been published.",
+  "size_basis": "Vestwell runs savings accounts for more than 1.5 million people and lists 14 state programmes in its notice. Oregon's Justice Department lists 675,416 affected, without saying if that is the total. Other states give no count.",
   "who_is_affected": "Savers in state retirement programmes run by Vestwell, such as OregonSaves, Colorado SecureSavings and My Illinois Savings, and staff of firms whose 401(k) plans it runs. A letter from Vestwell means you were affected and explains free credit monitoring.",
   "known": [
     {
@@ -68,7 +68,7 @@
       "question_id": "q004"
     },
     {
-      "text": "How many people were affected in all, and in each state other than Oregon.",
+      "text": "Whether the 675,416 on Oregon's breach list is the total, and the count in each state.",
       "question_id": "q005"
     },
     {
@@ -78,10 +78,10 @@
   ],
   "figures": [
     {
-      "value": "650,000+",
-      "label": "OregonSaves records reported affected",
-      "detail": "Local report; Oregon's release gives no count",
-      "claim_id": "c007"
+      "value": "675,416",
+      "label": "People on Oregon's breach list",
+      "detail": "Oregon Justice Department; scope not stated",
+      "claim_id": "c022"
     },
     {
       "value": "14",
