@@ -42,7 +42,7 @@
   "verdict_approved_at": null,
   "size": "Local",
   "size_basis": "One company's specialist online shop for car parts: up to 38,510 members, plus 117,170 delivery-address entries, by Autobacs Seven's count. Its stores and main shopping site are not named as affected.",
-  "who_is_affected": "Autostyle members and people whose addresses were on past orders. Autobacs is emailing them from Dec 4, 2026. It asks people to delete unexpected Autostyle emails without opening links and to beware of scam emails, texts or calls. The shop is closed for now.",
+  "who_is_affected": "Autostyle members and people with addresses on past orders, told from Dec 4, 2026. In a separate incident, 20,953 Autobacs members who may be told from Dec 23. Be wary of unexpected emails, texts or calls; do not open their links.",
   "known": [
     {
       "text": "Autobacs Seven says an outsider exploited a vulnerability in its Autostyle web shop between Nov 28 and Nov 30, 2026.",
@@ -59,6 +59,10 @@
     {
       "text": "The shop is shut, with no date given for reopening.",
       "claim_id": "c006"
+    },
+    {
+      "text": "Autobacs Seven says a separate intrusion into its pit camera system may have exposed data on 20,953 members.",
+      "claim_id": "c014"
     }
   ],
   "not_known": [
