@@ -20,12 +20,12 @@
   "incident_date": "2026-12-22",
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by PayCenter, BaFin, the Bavarian Interior Ministry, Freisinger Tagblatt, Meine Anzeigenzeitung, t-online, IT Finanzmagazin, dpa, Fränkischer Tag, the Freising district office or anyone else named.",
   "size": "Large",
-  "size_basis": "PayCenter's website says it has more than 500,000 active cards or accounts, and its managing director told a local newspaper that about half a million people were affected. No outside count has been published.",
+  "size_basis": "PayCenter's website says it has more than 500,000 active cards or accounts, and its managing director told a local newspaper that about half a million people were affected. t-online, citing the company's statements, gives about 200,000 active accounts and cards. No outside count has been published.",
   "who_is_affected": "People with PayCenter cards and accounts, including asylum seekers with its payment cards. Cards work again since Dec 23; the online account and apps did not that day. BaFin advised not retrying failed payments at once and checking balances when services return.",
   "known": [
     {
-      "text": "PayCenter was hit by a cyberattack, according to its managing director and, as dpa reports, Bavaria's Interior Ministry.",
-      "claim_id": "c012"
+      "text": "PayCenter says it was hit by a criminal cyberattack and took the affected systems offline.",
+      "claim_id": "c005"
     },
     {
       "text": "PayCenter cards could not be used for payments or cash withdrawals for about a day from Dec 22.",
