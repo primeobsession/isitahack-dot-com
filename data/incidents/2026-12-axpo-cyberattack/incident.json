@@ -22,25 +22,24 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "Axpo is Switzerland's largest power producer and matters to the country's electricity supply. It says its grids and power plants were not affected; it has not said which systems the attack reached.",
-  "who_is_affected": "Axpo itself, by its own account. It has not said which systems were hit or whether customers' or staff data are involved. It says its grids and power plants are running normally, so electricity users have been told of no effect on supply.",
+  "size_basis": "Axpo is Switzerland's largest power producer. It says data on customers in Poland and on employees was stolen, with no count given, and that its grids and power plants were not affected.",
+  "who_is_affected": "Customers in Poland and Axpo Group employees, whose data Axpo says was stolen; it says it is telling those affected and has not given a number. It says grids, power plants and electricity and gas supply are unaffected.",
   "known": [
     {
       "text": "Axpo said on Dec 16, 2026 that, like other companies worldwide, it had become the target of a cyberattack and was taking all necessary measures to fix the problem.",
       "claim_id": "c001"
     },
     {
-      "text": "Axpo says it has informed the responsible authorities and will give more information later.",
-      "claim_id": "c003"
+      "text": "Axpo said on Dec 22, 2026 that customer data in Poland and data of Group employees was stolen.",
+      "claim_id": "c008"
     }
   ],
   "not_known": [
     {
-      "text": "What kind of attack it was, which systems it reached and when it was found."
+      "text": "What kind of attack it was, how the attacker got in and when it was found."
     },
     {
-      "text": "Whether any data was taken.",
-      "question_id": "q003"
+      "text": "How many people's data was taken."
     },
     {
       "text": "Who was behind it, and which other companies were targeted.",
@@ -53,6 +52,12 @@
       "label": "Attack disclosed",
       "detail": "In a media release, 2026",
       "claim_id": "c001"
+    },
+    {
+      "value": "Dec 22",
+      "label": "Data theft stated",
+      "detail": "Poland customers and Group staff, 2026",
+      "claim_id": "c008"
     },
     {
       "value": "100+",
