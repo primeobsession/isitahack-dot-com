@@ -23,7 +23,7 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Regional",
-  "size_basis": "The attack hit the shared IT network of the City of Omaha and Douglas County, Nebraska, which serves about 70 government bodies; city and county offices lost phones and systems while 911 kept working. Whether any personal data was taken is not known.",
+  "size_basis": "The attack hit the shared IT network of the City of Omaha and Douglas County, Nebraska, which serves about 70 government bodies; city and county offices lost phones and systems while 911 kept working. Officials say data was stolen but not whose.",
   "who_is_affected": "People in Omaha and Douglas County who need city or county services: some offices closed and payments and records were delayed. Douglas County Court is postponing routine hearings until Jan 4, 2027, WOWT reports. 911, police and fire kept working; residents should check before visiting an office.",
   "service": {
     "state": "partly-back",
@@ -33,6 +33,10 @@
     {
       "text": "Officials say the outage that began on Dec 13, 2026 was a cyberattack, and it is a criminal investigation involving the FBI.",
       "claim_id": "c001"
+    },
+    {
+      "text": "The city and county say it was a ransomware attack and that data was stolen.",
+      "claim_id": "c019"
     },
     {
       "text": "Officials say the attackers got in through NemesIIS, a flaw in Microsoft software also used against other government bodies.",
@@ -47,17 +51,17 @@
       "claim_id": "c014"
     },
     {
-      "text": "Services were coming back in stages by Dec 18, 2026, with no date given for a full return.",
+      "text": "Services were still coming back in stages on Dec 22, 2026, with no date given for a full return.",
       "claim_id": "c009"
     }
   ],
   "not_known": [
     {
-      "text": "Who carried out the attack, and whether a ransom was demanded.",
+      "text": "Who carried out the attack, and how much was demanded.",
       "question_id": "q004"
     },
     {
-      "text": "Whether residents' personal data was taken. The health department and the election office each say their records were not reached; the state courts say it is not known for court records.",
+      "text": "What data was stolen, and whether it includes residents' personal information.",
       "question_id": "q005"
     },
     {
