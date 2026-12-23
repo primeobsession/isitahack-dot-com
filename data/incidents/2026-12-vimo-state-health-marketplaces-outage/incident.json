@@ -46,6 +46,10 @@
   "who_is_affected": "People in Pennsylvania, Illinois, New Mexico, Minnesota, Nevada, New Jersey, Oregon, Virginia and Georgia who use their state marketplace. Some deadlines have moved. In Pennsylvania and Illinois, anything done on Dec 10, 2026 must be redone. HealthCare.gov is working, CMS says.",
   "known": [
     {
+      "text": "Vimo says consumer data was exposed in the Illinois and Nevada marketplaces.",
+      "claim_id": "c028"
+    },
+    {
       "text": "Illinois says an unauthorized party accessed personal information of 63,126 of its customers in its Vimo-run enrollment system on Dec 10, 2026.",
       "claim_id": "c026"
     },
@@ -64,10 +68,6 @@
     {
       "text": "Pennsylvania and Georgia moved the deadline for Jan 1 coverage to Dec 22, 2026; Illinois and Nevada give Dec 31, and Nevada has extended open enrollment to Jan 31, 2027.",
       "claim_id": "c009"
-    },
-    {
-      "text": "Pennsylvania's and Illinois' marketplaces say they were down to address a security incident at their vendor.",
-      "claim_id": "c020"
     }
   ],
   "not_known": [
@@ -76,7 +76,7 @@
       "question_id": "q006"
     },
     {
-      "text": "Which personal details were accessed, and whether customers in the other seven states were affected. Pennsylvania says it has no indication its customers were."
+      "text": "Which personal details were accessed. Vimo says it is confident data in the other seven states stayed secure, but is still checking."
     },
     {
       "text": "Who was behind it.",
@@ -103,9 +103,9 @@
       "claim_id": "c001"
     },
     {
-      "value": "Dec 22",
-      "label": "New deadline for Jan 1 coverage",
-      "detail": "Pennsylvania and Georgia; Illinois and Nevada Dec 31",
+      "value": "Dec 31",
+      "label": "Jan 1 coverage deadline",
+      "detail": "Illinois and Nevada; Dec 22 elsewhere has passed",
       "claim_id": "c009"
     }
   ],
