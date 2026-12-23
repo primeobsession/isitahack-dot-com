@@ -31,8 +31,8 @@
   "incident_type": "outage",
   "answer_group": "hack-stated",
   "service": {
-    "state": "down",
-    "claim_id": "c003"
+    "state": "partly-back",
+    "claim_id": "c012"
   },
   "status": "monitoring",
   "incident_date": "2026-12-03",
@@ -42,14 +42,14 @@
   "verdict_approved_at": null,
   "size": "Regional",
   "size_basis": "One Texas state agency's online member portal, used by current and former state employees across Texas. ERS says it provides health insurance for more than 552,500 people; how many of them the incident affects beyond losing the portal is not known.",
-  "who_is_affected": "Current and former Texas state employees and retirees who use ERS OnLine to manage their health and retirement benefits. The portal is offline, and ERS asks members to phone it for help. ERS says its trust fund, annuity payments and benefits have not been interrupted.",
+  "who_is_affected": "Texas state employees and retirees who use ERS OnLine. The Texas Tribune reported on Dec 23, 2026 that access was restored, but ERS’s website still showed it offline and asked members to phone. ERS says trust fund and annuity payments were not affected.",
   "known": [
     {
       "text": "ERS says it took its member portal offline in response to a cyber incident.",
       "claim_id": "c001"
     },
     {
-      "text": "ERS's member portal, which state employees and retirees use to manage their benefits, is offline, and ERS gives no date for its return.",
+      "text": "ERS’s website still said on Dec 23, 2026 that its member portal was offline, although the Texas Tribune reported that day that access had been restored.",
       "claim_id": "c003"
     }
   ],
@@ -63,7 +63,7 @@
       "question_id": "q003"
     },
     {
-      "text": "When ERS OnLine will be back."
+      "text": "Whether ERS OnLine is working again for members. The Texas Tribune reports ERS announced it was; ERS’s website did not yet say so."
     },
     {
       "text": "Whether the incident is linked to the cyber incident reported by the Texas Commission on Environmental Quality the day before.",
