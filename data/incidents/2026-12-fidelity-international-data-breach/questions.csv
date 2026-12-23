@@ -1,0 +1,4 @@
+question_id,kind,question_text,state,answer_text,label,claim_ids,rumor_type,what_would_settle_it,opened_at,answered_at
+q001,question,Was Fidelity International hacked?,answered,"Yes, by its own account: Fidelity says an outsider obtained some customers' names, email addresses, birth dates and postcodes. It has not said how many, or who did it.",Confirmed,c001;c002;c003,,,2026-12-23T03:32:42-05:00,2026-12-23T03:32:42-05:00
+q002,question,Is money held with Fidelity safe?,answered,"Yes, according to Fidelity: it says money and investments are safe, and that the platform involved is separate from those that manage investments. Nobody outside has checked.",Reported,c005;c003,,A finding by a regulator or another body outside the company.,2026-12-23T03:32:42-05:00,2026-12-23T03:32:42-05:00
+q003,question,How many Fidelity customers are affected?,open,,Not established,c007,,A count from Fidelity or a regulator.,2026-12-23T03:32:42-05:00,
