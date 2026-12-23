@@ -26,16 +26,16 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "One of Poland's biggest electricity sellers, whose sales company has nearly 6 million customers, says personal data of a large part of its customer base may have been taken. It has not said how many people are affected.",
-  "who_is_affected": "Customers of Tauron Sprzedaż and Tauron Sprzedaż GZE, Tauron's electricity sellers in Poland. Mój TAURON payments were switched off on Dec 17, 2026; bills can be paid by bank transfer. Tauron advises freezing your PESEL number and never giving passwords or bank details to callers.",
+  "size_basis": "One of Poland's biggest electricity sellers, whose sales company has nearly 6 million customers, says customers' personal data was caught in a breach and first described it as a large part of its customer base. It has not said how many people are affected.",
+  "who_is_affected": "Customers of Tauron Sprzedaż and Tauron Sprzedaż GZE in Poland; Tauron says it is telling those affected individually. Mój TAURON payments were switched off on Dec 17, 2026; pay by bank transfer. Freeze your PESEL number and give no passwords or bank details to callers.",
   "known": [
     {
       "text": "Tauron said on Dec 17, 2026 that someone may have had unauthorised access to data in systems used by its two electricity sales companies.",
       "claim_id": "c001"
     },
     {
-      "text": "Tauron says early findings suggest personal data of a large part of its customer base may have been taken.",
-      "claim_id": "c002"
+      "text": "Tauron says the breach covered customers' identification, contact and billing data and information about their correspondence with the company, among others.",
+      "claim_id": "c020"
     },
     {
       "text": "Tauron has reported the incident to Poland's national computer emergency team and its data protection authority.",
@@ -50,10 +50,6 @@
     {
       "text": "How many customers are affected.",
       "question_id": "q003"
-    },
-    {
-      "text": "Which personal details may have been taken.",
-      "question_id": "q004"
     },
     {
       "text": "When and how the systems were reached, and who was behind it.",
