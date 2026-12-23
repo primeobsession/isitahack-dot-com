@@ -27,7 +27,7 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "PSG is a national financial services group whose websites were offline for clients across South Africa for about two days. The data access itself is limited to a subset of clients on its local investment platform, a number PSG has not given.",
-  "who_is_affected": "Some clients of PSG's local investment platform, whose personal information PSG says was accessed; PSG is writing to each of them. Other clients only lost the websites from Dec 15 to Dec 17, 2026. Clients with questions can ask their PSG adviser.",
+  "who_is_affected": "Some clients of PSG's local investment platform, whose personal information PSG says was accessed; News24 reports this may include ID and bank account numbers, so be wary of messages quoting them. Other clients only lost the websites from Dec 15 to 17, 2026.",
   "known": [
     {
       "text": "PSG took its websites offline on Dec 15, 2026 after detecting unusual activity, and says they were fully working again by Dec 17.",
@@ -48,7 +48,7 @@
   ],
   "not_known": [
     {
-      "text": "How many clients were affected, and what kinds of personal information were accessed.",
+      "text": "How many clients were affected, and exactly what was accessed for each.",
       "question_id": "q004"
     },
     {
