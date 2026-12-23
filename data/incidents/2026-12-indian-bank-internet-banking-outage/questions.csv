@@ -1,0 +1,4 @@
+question_id,kind,question_text,state,answer_text,label,claim_ids,rumor_type,what_would_settle_it,opened_at,answered_at
+q001,question,Was Indian Bank's internet banking outage a cyberattack?,answered,"No, according to Indian Bank: it says the disruption was part of precautionary security maintenance on its systems and firewalls. Nobody outside the bank has checked that.",Reported,c003;c004,,,2026-12-23T07:35:58-05:00,2026-12-23T07:35:58-05:00
+q002,question,Is Indian Bank internet banking working again?,answered,Yes. The bank's website says internet banking services are restored and available.,Confirmed,c001,,,2026-12-23T07:35:58-05:00,2026-12-23T07:35:58-05:00
+q003,question,Has anyone independent checked Indian Bank's explanation?,open,,,,,"A statement from a regulator or CERT-In, or an independent finding about the cause.",2026-12-23T07:35:58-05:00,
