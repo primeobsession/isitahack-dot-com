@@ -41,12 +41,16 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "Osaka Gas supplies city gas across the Kansai region. Its stopped household service My Osaka Gas has about 1.79 million registrations, and five business services are also down. Whether any customer data was taken is not known.",
-  "who_is_affected": "Osaka Gas household customers who use My Osaka Gas, スマイLINK, the スマぴこ settings screen or the Daigas Online Store, and business customers of five of its online services, cannot use them for now. Osaka Gas says gas and electricity keep flowing. It has set up a phone line for questions.",
+  "size_basis": "Osaka Gas supplies city gas across the Kansai region. Its stopped household service My Osaka Gas has about 1.79 million registrations, and five business services are also down. The company says information on 1,816 business accounts leaked.",
+  "who_is_affected": "Household and business users of Osaka Gas's stopped online services. Information on 1,816 business-portal accounts leaked, and more may have, by the company's account. Gas and power keep flowing, it says. It has set up a phone line.",
   "known": [
     {
       "text": "Osaka Gas says a third party gained unauthorised access to its systems, which it found on Dec 3, 2026.",
       "claim_id": "c001"
+    },
+    {
+      "text": "Osaka Gas says information on 1,816 accounts on its business portal Hello OG! leaked, without bank or card details.",
+      "claim_id": "c011"
     },
     {
       "text": "It has stopped nine online services for households and businesses, including My Osaka Gas, with no restart date.",
@@ -67,7 +71,7 @@
   ],
   "not_known": [
     {
-      "text": "What other data was taken beyond the 1,816 business-portal accounts. Osaka Gas says it is still investigating.",
+      "text": "Whether anything beyond the 1,816 business-portal accounts was in fact taken, including information on 532 companies and 8 individuals that may have leaked.",
       "question_id": "q002"
     },
     {
