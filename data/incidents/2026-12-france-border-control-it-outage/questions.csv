@@ -1,0 +1,4 @@
+question_id,kind,question_text,state,answer_text,label,claim_ids,rumor_type,what_would_settle_it,opened_at,answered_at
+q001,question,Was the French border control outage a cyberattack?,answered,"Nobody has shown this either way: no cause had been given on Dec 23, and no source read says it was an attack.",Not established,c005;c006,,A statement from the French border police or Interior Ministry on the cause.,2026-12-23T09:30:22-05:00,2026-12-23T09:30:22-05:00
+q002,question,Are French border checks working again?,answered,"Yes. The Paris outage was over by about 8:30 a.m. on Dec 23, and the Port of Dover said later that day the French system was running again. Queues took longer to clear.",Confirmed,c004,,,2026-12-23T09:30:22-05:00,2026-12-23T09:30:22-05:00
+q003,question,Did one fault cause the delays both in Paris and at Dover?,open,,,,,A statement from French authorities saying which systems failed and where.,2026-12-23T09:30:22-05:00,

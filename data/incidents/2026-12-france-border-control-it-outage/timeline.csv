@@ -1,0 +1,4 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-12-23T06:30:00+01:00,,,approximate,"The border control system fails at the Paris airports, according to the airports operator",c001,
+t002,2026-12-23T08:30:00+01:00,,,approximate,The Paris outage is reported resolved,c004,
+t003,2026-12-23T10:30:00+00:00,,,approximate,The Port of Dover says the IT issue is resolved and waits have fallen to 75 minutes,c003,
