@@ -1,0 +1,102 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-carnegie-mellon-university-cyberattack",
+  "title": "Carnegie Mellon University cyberattack, Dec 2026",
+  "also_called": [
+    "the CMU cyberattack"
+  ],
+  "subject": {
+    "name": "Carnegie Mellon",
+    "kind": "other",
+    "about": "Carnegie Mellon University is a university with campuses in Pittsburgh, Miami, Silicon Valley, Qatar and Africa.",
+    "about_url": "https://www.cmu.edu/about/"
+  },
+  "incident_type": "attack",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-18",
+  "service": {
+    "state": "partly-back",
+    "claim_id": "c005"
+  },
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Carnegie Mellon University, Duke University, CBS News, WTAE, NBC News, WPXI or anyone else named.",
+  "size": "Regional",
+  "size_basis": "One university. Its own page gives more than 16,000 students; how many people lost access, and whether any data was reached beyond the university's finding, is not known from outside it.",
+  "who_is_affected": "Students and staff who use the university's systems, above all from off campus. The university's status page says to connect to the VPN for your role before using services restricted to the campus network.",
+  "known": [
+    {
+      "text": "Carnegie Mellon says it found an AI-assisted attack on its computing systems on Dec 18.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "On Dec 23 its status page said access to critical on-campus services was available again over VPN.",
+      "claim_id": "c005"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who attacked, and how they got in.",
+      "question_id": "q004"
+    },
+    {
+      "text": "When remote access will be fully restored."
+    },
+    {
+      "text": "Whether any data was taken. The university says it has no evidence of that."
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "attack",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Are the systems back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was data taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it connected to the Duke attack?",
+      "group": "duke",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "images": [
+    {
+      "id": "hall",
+      "title": "Hamerschlag Hall, Carnegie Mellon University",
+      "alt": "A stone university building with a round tower, beside a glass-fronted modern building, under a pale sky",
+      "caption": "Hamerschlag Hall at Carnegie Mellon University, photographed in 2015",
+      "credit": "Dllu, CC BY-SA 4.0, via Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Carnegie_Mellon_Hamerschlag_Hall_and_Scott_Hall.jpg",
+      "rights": "licensed",
+      "width": 1280,
+      "height": 720,
+      "file": "images/hamerschlag-hall.jpg",
+      "sha256": "322e391ac97adf5cc3d90fbcd0f7e740cba7a82cc00c80db3c4d714fb4d3d677"
+    }
+  ],
+  "lead_image": "hall",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null
+}
