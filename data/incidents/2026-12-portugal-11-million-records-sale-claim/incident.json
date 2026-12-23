@@ -38,18 +38,18 @@
   "verdict_approved_at": null,
   "size": "Nation-level potential",
   "size_basis": "Potential only: if the seller's claim were true, it would cover nearly everyone in Portugal. What is actually known is an advert and a few sample records; no theft has been shown and no organisation has said its data was taken.",
-  "who_is_affected": "Nobody is known to be affected. People in Portugal can be wary of calls, texts or emails that quote their tax or health service number and ask for money or more details.",
+  "who_is_affected": "Sábado reports that the database contains real data, but it is not known whose or how much. People in Portugal can be wary of calls, texts or emails that quote their tax or health service number and ask for money or more details.",
   "known": [
     {
       "text": "Since Dec 7, 2026 a seller on a cybercrime forum has advertised what it says are records on more than 11 million people in Portugal.",
       "claim_id": "c001"
     },
     {
-      "text": "Portugal's National Cybersecurity Centre is checking whether the advert is genuine.",
+      "text": "Portugal's National Cybersecurity Centre said on Dec 10, 2026 that it was checking whether the advert is genuine.",
       "claim_id": "c004"
     },
     {
-      "text": "The centre says it has found no sign so far of such a theft in incidents reported to it.",
+      "text": "The centre said then that it had found no sign of such a theft in incidents reported to it.",
       "claim_id": "c005"
     },
     {
@@ -59,7 +59,7 @@
   ],
   "not_known": [
     {
-      "text": "Whether the records are genuine, current or recycled from earlier leaks.",
+      "text": "How much of the database is real (Sábado reports that it holds real data), whether it is current or recycled, and whether there are 11 million records.",
       "question_id": "q002"
     },
     {
