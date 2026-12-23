@@ -37,8 +37,8 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Nation-level",
-  "size_basis": "An attack on the UK's national energy infrastructure that the government attributes to a Russian state agency and has answered with sanctions. The government says its impact was limited and supplies were never at risk; what was hit has not been made public.",
-  "who_is_affected": "No effect on households or businesses has been reported: the government says energy supplies were never at risk and there was no risk of a blackout. Which energy company or site was attacked, in June 2026, has not been made public. Nothing needs doing by the public.",
+  "size_basis": "An attack on part of the UK’s energy sector that the government attributes to a Russian state agency and has answered with sanctions. A minister describes the target as small-scale, and the government says the impact was limited and supplies were never at risk.",
+  "who_is_affected": "No effect on households or businesses has been reported: the government says energy supplies were never at risk and there was no risk of a blackout. A minister describes the June 2026 target as small-scale; it has not been named. Nothing needs doing by the public.",
   "known": [
     {
       "text": "The UK prime minister said in remarks reported on Dec 14, 2026 that Britain is almost certain Russia's FSB carried out a cyberattack on the UK energy sector in June 2026.",
@@ -59,7 +59,7 @@
   ],
   "not_known": [
     {
-      "text": "Which energy company or site was attacked, how long the attack lasted and who was affected.",
+      "text": "The name of the energy company or site attacked, how long the attack lasted and who was affected.",
       "question_id": "q003"
     },
     {
