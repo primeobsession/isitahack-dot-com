@@ -1,0 +1,6 @@
+question_id,kind,question_text,state,answer_text,label,claim_ids,rumor_type,what_would_settle_it,opened_at,answered_at
+q001,question,Was Poland's clearing house KIR hacked?,answered,"Yes, by its own account: a hacker attack on Dec 15 reached part of its certificate renewal service, and some customers' personal data was exposed. How many people is not known.",Confirmed,c001;c002,,,2026-12-22T23:25:45-05:00,2026-12-22T23:25:45-05:00
+q002,question,Were bank transfers or other KIR services affected?,answered,"No, according to KIR: it says the incident was limited to part of one sales service. No one outside has confirmed that.",Reported,c004,,,2026-12-22T23:25:45-05:00,2026-12-22T23:25:45-05:00
+q003,question,Do KIR e-signature certificates still work?,answered,"Yes, according to KIR: it says no certificate was taken over and none needs to be revoked.",Reported,c003,,,2026-12-22T23:25:45-05:00,2026-12-22T23:25:45-05:00
+q004,question,How many people's data was exposed?,open,,Not established,c009,,A number from KIR or the data protection office.,2026-12-22T23:25:45-05:00,
+q005,question,"Who attacked KIR, and how?",open,,Not established,c009,,"A statement from KIR, CERT Polska or police.",2026-12-22T23:25:45-05:00,

@@ -1,0 +1,118 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-kir-poland-certificate-portal-attack",
+  "title": "KIR (Poland) cyberattack and customer data breach, Dec 2026",
+  "also_called": [
+    "the Krajowa Izba Rozliczeniowa data leak",
+    "the Szafir e-signature data leak"
+  ],
+  "subject": {
+    "name": "KIR",
+    "kind": "finance",
+    "about": "KIR (Krajowa Izba Rozliczeniowa) is a Polish company that runs the systems, such as Elixir, that carry transfers between banks in Poland. It also provides electronic signature and online identity services.",
+    "about_url": "https://www.kir.pl/o-kir/poznaj-nas"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-15",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by KIR, CERT Polska, the KNF, the UODO, Gazeta Prawna, Sekurak or anyone else named.",
+  "size": "Large",
+  "size_basis": "KIR is a key part of Poland's payment system. It has not said how many customers' data was involved.",
+  "who_is_affected": "Some customers who applied online to renew a signature certificate on a card. KIR says it is telling each person concerned. It advises blocking your PESEL national ID number (gov.pl or the mObywatel app) and watching for loans in your name and for phishing.",
+  "known": [
+    {
+      "text": "KIR says a hacker attack on Dec 15, 2026, hit part of its online sales service for renewing certificates on cards.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says personal data of some customers was exposed, which may include PESEL numbers and ID document details.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "It says it reported the breach to the data protection office and is informing the people concerned.",
+      "claim_id": "c006"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many people's data was involved.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Who attacked, and how.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Whether the data has been misused or published. KIR says it has seen no sign of that."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 15",
+      "label": "Date of the attack",
+      "detail": "As given by KIR",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "event",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was involved?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Are e-signatures and bank transfers affected?",
+      "group": "services",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has KIR done, and what should customers do?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is not known?",
+      "group": "open",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "images": [
+    {
+      "id": "kir-notice",
+      "title": "KIR's notice on the incident",
+      "alt": "The top of a KIR web page in Polish headed with information about a security incident and personal data breach",
+      "caption": "Screenshot of KIR's notice, taken Dec 23, 2026",
+      "credit": "Krajowa Izba Rozliczeniowa, screenshot by isitahack.com",
+      "source_id": "s001",
+      "rights": "screenshot",
+      "width": 1600,
+      "height": 800,
+      "file": "images/kir-notice.jpg",
+      "sha256": "413d4a3bf83c9eb25c4f26ba2cb7e542c7bbdbd910f609b8a58cac012f5c6090"
+    }
+  ],
+  "lead_image": "kir-notice",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null
+}
