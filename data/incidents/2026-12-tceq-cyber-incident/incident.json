@@ -25,8 +25,8 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Local",
-  "size_basis": "One state agency and the people and businesses who deal with it: its website, phones and email were out. The agency has not said how many people or which services are affected.",
-  "who_is_affected": "People and businesses dealing with TCEQ online, by phone or email, such as permit applicants. Comment periods ending Nov 30 to Dec 20, 2026 get 7 to 21 extra days, and a permit renewal deadline moves to Feb 9, 2027. Air readings are not online. TCEQ has not said if data was taken.",
+  "size_basis": "One state agency and the people and businesses who deal with it: its website, phones, email and online applications were disrupted. The agency has not said how many people were affected.",
+  "who_is_affected": "People and businesses dealing with TCEQ online, such as permit applicants. TCEQ said on Dec 23, 2026 that public participation applications are restored, and comment periods due to close Nov 30 to Jan 21 now close Jan 22, 2027. TCEQ has not said if data was taken.",
   "known": [
     {
       "text": "TCEQ says a \"cyber incident\" caused the outage that began on the morning of Dec 2, 2026, and that it is working on it with Texas Cyber Command and the governor's office.",
@@ -49,7 +49,7 @@
       "claim_id": "c024"
     },
     {
-      "text": "By Dec 16 TCEQ's website opens again, but its outage page says some applications are still down; core work continues.",
+      "text": "On Dec 23, 2026 TCEQ said its public comment and permit participation applications are fully restored and most systems are back, with some still down.",
       "claim_id": "c028"
     }
   ],
@@ -63,7 +63,7 @@
       "question_id": "q002"
     },
     {
-      "text": "When the applications still down will be back; TCEQ gives no date."
+      "text": "When the remaining systems will be back; TCEQ gives no date and has not listed them."
     },
     {
       "text": "Whether the cyber incident that took down the state employees' benefits portal, ERS OnLine, on Dec 3, 2026 has anything to do with TCEQ's.",
