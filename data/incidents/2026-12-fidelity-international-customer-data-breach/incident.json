@@ -1,0 +1,93 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-fidelity-international-customer-data-breach",
+  "title": "Fidelity International customer data breach, Dec 2026",
+  "also_called": [
+    "the Fidelity data breach",
+    "the Fidelity hack"
+  ],
+  "subject": {
+    "name": "Fidelity International",
+    "kind": "finance",
+    "about": "Fidelity International is a family and management-owned investment company. People and employers in the UK and other countries use it for investment accounts and pensions.",
+    "about_url": "https://www.fidelity.co.uk/about-fidelity/"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-22",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Fidelity International, PA Media, AOL, UPI, Yahoo, Scottish Financial News or anyone else named.",
+  "size": "Large",
+  "size_basis": "Fidelity reportedly has 1.7 million customers in its UK business. It has not said how many had information taken.",
+  "who_is_affected": "UK Personal Investing customers, whom Fidelity says it is contacting. Be wary of unexpected emails, calls or messages claiming to be from Fidelity, especially any asking for passwords, security codes or money.",
+  "known": [
+    {
+      "text": "Fidelity says an unauthorised third party obtained some customers’ personal information.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Fidelity says names, email addresses, dates of birth and postcodes were obtained.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many customers had information taken.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Who did it and how they got in.",
+      "question_id": "q003"
+    }
+  ],
+  "figures": [],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "breach",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is my money safe?",
+      "group": "money",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who is affected?",
+      "group": "users",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "images": [
+    {
+      "id": "fidelity-notice",
+      "title": "Fidelity International’s notice, Dec 23, 2026",
+      "alt": "Fidelity International’s web page headed Information about a security issue",
+      "caption": "Screenshot of Fidelity International’s notice, Dec 23, 2026",
+      "credit": "Fidelity International, screenshot by isitahack.com",
+      "source_url": "https://www.fidelity.co.uk/customer-communication/",
+      "source_id": "s001",
+      "width": 1600,
+      "height": 800,
+      "rights": "screenshot",
+      "file": "images/fidelity-notice.jpg",
+      "sha256": "1bbcb348e7e8e55e330ae3699823d02130258e484984fe1dd32162c6c8d0b431"
+    }
+  ],
+  "lead_image": "fidelity-notice",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null
+}
