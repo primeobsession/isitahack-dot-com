@@ -32,7 +32,7 @@
   "answer_group": "unclear",
   "service": {
     "state": "partly-back",
-    "claim_id": "c024"
+    "claim_id": "c032"
   },
   "status": "monitoring",
   "incident_date": "2026-12-05",
@@ -61,8 +61,8 @@
       "claim_id": "c003"
     },
     {
-      "text": "Its Malaysian home page said on Dec 18, 2026 that online banking is being restored step by step, and that the SC Mobile app is still unavailable except for approving transactions.",
-      "claim_id": "c030"
+      "text": "Its Malaysian home page, read on Dec 23, 2026, says digital banking is restored across all channels, though some functions may still be unavailable.",
+      "claim_id": "c032"
     },
     {
       "text": "Its Hong Kong home page says mobile and online banking there have resumed normal operations, after it finished adding security measures; the page first said so early on Dec 8, 2026, Hong Kong time.",
@@ -79,7 +79,7 @@
       "question_id": "q002"
     },
     {
-      "text": "When online and mobile banking will be fully back in Malaysia and India, and in any other market the bank has not reported on.",
+      "text": "When every function will be back in Malaysia, and how things stand in India and any other market the bank has not reported on.",
       "question_id": "q003"
     },
     {
