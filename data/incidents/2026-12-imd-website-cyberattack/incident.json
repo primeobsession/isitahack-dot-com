@@ -1,0 +1,112 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-imd-website-cyberattack",
+  "title": "India weather department website cyberattacks, Dec 2026",
+  "also_called": [
+    "the IMD website attack"
+  ],
+  "subject": {
+    "name": "IMD",
+    "kind": "government",
+    "about": "The India Meteorological Department is an agency of India's Ministry of Earth Sciences. It is the country's main agency for weather observation and forecasting.",
+    "about_url": "https://en.wikipedia.org/wiki/India_Meteorological_Department"
+  },
+  "incident_type": "attack",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-21",
+  "service": {
+    "state": "partly-back",
+    "claim_id": "c005"
+  },
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the India Meteorological Department, CERT-In, PTI, The Daily Pioneer or anyone else named.",
+  "size": "Large",
+  "size_basis": "A national government weather service used by the public and government agencies. How many people were affected has not been said.",
+  "who_is_affected": "People who use the department's website for forecasts, warnings, radar and satellite pictures. Some features may still be unavailable.",
+  "known": [
+    {
+      "text": "The department says its website has been hit by cyberattacks over the past week.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "On Dec 23 the website still warned that some features may be unavailable.",
+      "claim_id": "c005"
+    },
+    {
+      "text": "The department says it reported the incident to CERT-In.",
+      "claim_id": "c007"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who attacked the website, and how.",
+      "question_id": "q004"
+    },
+    {
+      "text": "When the website will be fully restored."
+    },
+    {
+      "text": "Whether any data was reached. The department says no loss has been reported."
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "attack",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is the website back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was data taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who is looking into it?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is not known?",
+      "group": "open",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "images": [
+    {
+      "id": "imd-home",
+      "title": "India Meteorological Department's website, Dec 23, 2026",
+      "alt": "The top of the department's Hindi home page with a notice in English that the website is undergoing maintenance",
+      "caption": "Screenshot of the India Meteorological Department's notice, Dec 23, 2026",
+      "credit": "India Meteorological Department, screenshot by isitahack.com",
+      "source_id": "s004",
+      "rights": "screenshot",
+      "width": 1600,
+      "height": 800,
+      "file": "images/imd-home.jpg",
+      "sha256": "37506161e4a75b0cdb8a3916194b6ff4934fd132b44d03bce461d155a434d299"
+    }
+  ],
+  "lead_image": "imd-home",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null
+}
