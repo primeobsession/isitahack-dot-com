@@ -32,7 +32,7 @@
   "answer_group": "hack-stated",
   "service": {
     "state": "partly-back",
-    "claim_id": "c002"
+    "claim_id": "c009"
   },
   "status": "monitoring",
   "incident_date": "2026-12-06",
@@ -51,6 +51,10 @@
     {
       "text": "My Account stayed offline; on Dec 11 LADWP opened a temporary page for seeing balances and paying.",
       "claim_id": "c002"
+    },
+    {
+      "text": "LADWP says some self-service features are restored, while some online applications, forms and other tools are still unavailable.",
+      "claim_id": "c009"
     }
   ],
   "not_known": [
