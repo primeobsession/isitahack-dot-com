@@ -1,0 +1,117 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-philippines-banks-gcash-payday-outage",
+  "title": "Philippine bank apps and GCash disruption on payday, Dec 2026",
+  "also_called": [
+    "the Dec 15 online banking outage",
+    "the BPI app outage",
+    "the payday bank outage"
+  ],
+  "subject": {
+    "name": "Philippine banking",
+    "kind": "finance",
+    "about": "GCash is a mobile money service in the Philippines, operated by the company Mynt. It and the apps of large banks such as BPI and BDO are used there to pay and move money.",
+    "about_url": "https://www.gcash.com/about-us"
+  },
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "service": {
+    "state": "partly-back",
+    "claim_id": "c009"
+  },
+  "incident_date": "2026-12-15",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Bangko Sentral ng Pilipinas, BPI, BDO, PNB, GCash, the news outlets or anyone else named.",
+  "size": "Large",
+  "size_basis": "At least five banks and the GCash e-wallet reported problems on the same payday. No count of affected customers has been published.",
+  "who_is_affected": "Customers of several Philippine banks and GCash on Dec 15, 2026. BPI's VYBE wallet was still suspended on Dec 22. BPI asks VYBE users to watch for suspicious calls and messages and never to share passwords, PINs or one-time codes.",
+  "known": [
+    {
+      "text": "Apps or online transfers at several banks and GCash were down or intermittent on Dec 15.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The central bank says recent disruptions had different causes: capacity, upgrades or cybersecurity.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether a cyberattack caused any of the Dec 15 disruptions.",
+      "question_id": "q001"
+    },
+    {
+      "text": "Which banks had the disruptions the central bank links to cybersecurity."
+    },
+    {
+      "text": "What caused the surge in traffic that BPI reported.",
+      "question_id": "q003"
+    },
+    {
+      "text": "What customer information, if any, was accessed in the VYBE incident.",
+      "question_id": "q004"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 15",
+      "label": "Day of the disruptions",
+      "detail": "The last regular payday before Christmas for many employees",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "event",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What caused it?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Are the services back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What about BPI's VYBE and BanKo?",
+      "group": "other",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "images": [
+    {
+      "id": "bsp-statement",
+      "title": "The central bank's statement on the disruptions",
+      "alt": "The top of a Bangko Sentral ng Pilipinas page headed BSP statement on digital banking disruptions",
+      "caption": "Screenshot of the Bangko Sentral ng Pilipinas' statement, dated Dec 20, 2026 on its page",
+      "credit": "Bangko Sentral ng Pilipinas, screenshot by isitahack.com",
+      "source_id": "s001",
+      "rights": "screenshot",
+      "width": 1600,
+      "height": 800,
+      "file": "images/bsp-statement.jpg",
+      "sha256": "c8d74adbfc0d0ec2a541695c57f6d770c2a5f8d51f218c90fca77d7c8e179848"
+    }
+  ],
+  "lead_image": "bsp-statement",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null
+}
