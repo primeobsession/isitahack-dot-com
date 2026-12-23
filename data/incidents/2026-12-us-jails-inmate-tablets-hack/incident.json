@@ -30,7 +30,7 @@
   ],
   "incident_type": "attack",
   "answer_group": "hack-reported",
-  "status": "resolved",
+  "status": "monitoring",
   "incident_date": "2026-11-16",
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by Prodigy Solutions, Tech Friends, Wapello, Canadian or Zapata County, the FBI, or anyone else named.",
   "main_question_id": "q001",
@@ -41,7 +41,7 @@
   "who_is_affected": "People held at, and people who message or call, jails served by the affected technology: Reuters found inmates' names, messages and call recordings in the data. Which jails and how many people is not known.",
   "known": [
     {
-      "text": "A bomb threat appeared on inmate tablets at the Wapello County Jail in Iowa, one of several jails to receive it, its sheriff confirmed.",
+      "text": "A bomb threat reached the Wapello County Jail in Iowa, one of several jails to receive it, its sheriff confirmed.",
       "claim_id": "c002"
     }
   ],
