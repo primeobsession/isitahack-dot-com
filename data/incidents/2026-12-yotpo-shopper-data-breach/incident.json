@@ -17,12 +17,12 @@
   "answer_group": "hack-stated",
   "status": "monitoring",
   "incident_date": "2026-12-10",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Yotpo, Holdsport, Sportsmans Warehouse, Barnes & Noble, Liverpool FC, the All England Lawn Tennis Club, Brown Thomas Arnotts, KMD Brands, Kathmandu, Rip Curl, David Jones, Bonds, LSKD, Kmart, Super-Pharm, Ledger, IKEA, Ingka Group, VRT NWS, the other brands named, ABC News, SBS News, TechCentral, eNCA, 1News, SmartCompany, Ynetnews, Unchained, The Irish Times, the Irish Examiner, The Register, BleepingComputer, Wikimedia Commons, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Third Wave, Dospara, Indigo, Patagonia, Endy, Nau.ch, Keystone-SDA, CBC News, Yotpo, Holdsport, Sportsmans Warehouse, Barnes & Noble, Liverpool FC, the All England Lawn Tennis Club, Brown Thomas Arnotts, KMD Brands, Kathmandu, Rip Curl, David Jones, Bonds, LSKD, Kmart, Super-Pharm, Ledger, IKEA, Ingka Group, VRT NWS, the other brands named, ABC News, SBS News, TechCentral, eNCA, 1News, SmartCompany, Ynetnews, Unchained, The Irish Times, the Irish Examiner, The Register, BleepingComputer, Wikimedia Commons, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "Yotpo's software runs in thousands of online shops, and shops in at least eight countries, including IKEA, Barnes & Noble, Liverpool FC and Kmart, have told customers their data was included. IKEA alone counts about 935,000 in Belgium; the total is not known.",
+  "size_basis": "Yotpo's software runs in thousands of online shops, and shops in at least thirteen countries, including IKEA, Barnes & Noble, Liverpool FC and Kmart, have told customers their data was included. Single shops count hundreds of thousands of customers or more; the total across shops is not known.",
   "who_is_affected": "People who bought online from shops that use Yotpo and have said they were affected. Their names, email addresses, phone numbers and order details may be in the stolen data, so messages that mention a real order may be scams. The shops say card details and passwords were not included.",
   "known": [
     {
@@ -44,6 +44,10 @@
     {
       "text": "Brown Thomas Arnotts in Ireland says its customers' names, email addresses and order details may have been accessed.",
       "claim_id": "c013"
+    },
+    {
+      "text": "IKEA Germany says IKEA Family customers in Germany are among those affected.",
+      "claim_id": "c029"
     }
   ],
   "not_known": [
@@ -64,9 +68,9 @@
       "claim_id": "c003"
     },
     {
-      "value": "8",
+      "value": "13",
       "label": "Countries with affected shops",
-      "detail": "Australia, Finland, Ireland, Israel, NZ, South Africa, UK and US, as reported",
+      "detail": "As reported, among them Australia, Germany, Japan, the UK and the US",
       "claim_id": "c023"
     },
     {
