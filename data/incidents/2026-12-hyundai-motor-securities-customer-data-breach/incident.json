@@ -19,7 +19,7 @@
       "title": "Hyundai Motor Securities website suspension notice",
       "file": "images/hmsec-website-notice.jpg",
       "alt": "A plain white web page in Korean headed '[Hyundai Motor Securities] Notice of temporary suspension of website service', saying the website is suspended for an emergency inspection from Dec 20, 2026 at 14:05 until it is back to normal.",
-      "caption": "Screenshot of Hyundai Motor Securities' website notice, Dec 21, 2026. The notice does not mention the breach.",
+      "caption": "Screenshot of Hyundai Motor Securities' website notice, Dec 21, 2026, before the notice mentioned the breach.",
       "credit": "Hyundai Motor Securities, screenshot by isitahack.com",
       "rights": "screenshot",
       "source_id": "s001",
@@ -42,7 +42,7 @@
   "verdict_approved_at": null,
   "size": "Local",
   "size_basis": "One securities firm. It says the data of 19,225 of its customers leaked, and its website has been suspended since Dec 20, 2026; its mobile trading app is still the way to reach it.",
-  "who_is_affected": "The 19,225 Hyundai Motor Securities customers told by text that their data leaked. The company advises them to change their account passwords and to beware of calls and texts pretending to be from it. Its website has been suspended since Dec 20, 2026; customers can use its mobile trading app.",
+  "who_is_affected": "The 19,225 customers told by text that their data leaked. The firm advises them to change account passwords and beware of calls or texts posing as it. Customers can check in its mobile app whether their data leaked. The website has been suspended since Dec 20, 2026.",
   "known": [
     {
       "text": "Hyundai Motor Securities says an outside attack on a lookup service on its mobile website leaked customers' personal data on the night of Dec 18, 2026.",
