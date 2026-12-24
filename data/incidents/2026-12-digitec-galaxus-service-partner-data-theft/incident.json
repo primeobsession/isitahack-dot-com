@@ -17,17 +17,21 @@
   "answer_group": "hack-stated",
   "status": "monitoring",
   "incident_date": "2026-12-18",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Digitec Galaxus, Migros, the Federal Data Protection and Information Commissioner, watson, Inside IT, SwissCybersecurity.net, the AWP news agency, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Digitec Galaxus, Migros, Bolttech, the Federal Data Protection and Information Commissioner, watson, Inside IT, SwissCybersecurity.net, the AWP news agency, 20 Minuten, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "Galaxus is Switzerland's biggest online retailer; the theft concerns customers who bought device insurance through it. The attackers claim 450,000 records, which Galaxus has not confirmed.",
-  "who_is_affected": "Galaxus and Digitec customers who took out device insurance, such as phone cover, through the shops while that partnership ran; it ended in 2024. Galaxus is informing those who may be affected. Be wary of texts, calls or emails asking for personal or payment details.",
+  "size_basis": "Galaxus is Switzerland's biggest online retailer; the theft concerns customers who bought device insurance through it from Bolttech. The attackers' figure for Galaxus and Digitec, about 36,000 records as of Dec 21, 2026, has not been confirmed.",
+  "who_is_affected": "Galaxus and Digitec customers who took out Bolttech device insurance, such as phone cover, through the shops; the partnership ended in 2024. Galaxus says it emailed them on Dec 18. Be wary of texts, calls or emails asking for personal or payment details.",
   "known": [
     {
       "text": "Galaxus says its customers' data was stolen in a cyberattack on a former service partner.",
       "claim_id": "c001"
+    },
+    {
+      "text": "Galaxus says the data was taken at Bolttech, a device insurance provider formerly called I-Surance.",
+      "claim_id": "c013"
     },
     {
       "text": "Everyone in the attackers' sample had a contract with that partner through Galaxus or Digitec, Galaxus says.",
@@ -40,16 +44,16 @@
     {
       "text": "Galaxus is informing customers who may be affected and has told the federal data protection commissioner.",
       "claim_id": "c008"
+    },
+    {
+      "text": "Galaxus says IBAN bank account numbers were in some of the records.",
+      "claim_id": "c006"
     }
   ],
   "not_known": [
     {
-      "text": "How many customers are affected; 450,000 is the attackers' claim.",
+      "text": "How many customers are affected; about 36,000 is the attackers' latest claim for Galaxus and Digitec.",
       "question_id": "q003"
-    },
-    {
-      "text": "Which company the service partner is.",
-      "question_id": "q005"
     },
     {
       "text": "Whether the data will be published; the group has threatened to do so at Christmas."
@@ -57,10 +61,10 @@
   ],
   "figures": [
     {
-      "value": "450,000",
-      "label": "Records the attackers claim",
-      "detail": "Not confirmed by Galaxus",
-      "claim_id": "c004"
+      "value": "36,000",
+      "label": "Records the attackers now claim",
+      "detail": "Down from 450,000; not confirmed",
+      "claim_id": "c014"
     },
     {
       "value": "2024",
