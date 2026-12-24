@@ -1,0 +1,101 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-signal-iduna-online-services-shutdown",
+  "title": "Signal Iduna app and customer portal shutdown, Germany, Dec 2026",
+  "also_called": [
+    "the Meine SI app outage"
+  ],
+  "subject": {
+    "name": "Signal Iduna",
+    "kind": "finance",
+    "about": "SIGNAL IDUNA is a German group of insurance and finance companies, formed in 1999 by insurers based in Dortmund and Hamburg.",
+    "about_url": "https://signal-iduna.de/unternehmen/geschichte/"
+  },
+  "incident_type": "outage",
+  "answer_group": "no-sign-of-hack",
+  "incident_date": "2026-12-22",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by SIGNAL IDUNA, ZDF, heise, Handelsblatt, FONDS professionell or anyone else named.",
+  "size": "Large",
+  "size_basis": "A nationwide insurer's app, customer portal and other online services are switched off for two weeks. The company has not said how many customers use them.",
+  "who_is_affected": "Customers who use the Meine SI app, the Meine SI customer portal or the insurer's other online services. They are off through Jan 4, 2027. The company asks customers not to post documents meanwhile and to use them again from Jan 5. Be wary of messages or calls asking for your password or codes.",
+  "known": [
+    {
+      "text": "Signal Iduna's app, customer portal and other online services are switched off from Dec 22, 2026 through Jan 4, 2027.",
+      "claim_id": "c001"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether anyone outside the company can confirm that nothing happened before the shutdown."
+    },
+    {
+      "text": "Which threats in particular led the company to switch the services off."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Jan 5, 2027",
+      "label": "When the company says it will be back",
+      "claim_id": "c001"
+    }
+  ],
+  "service": {
+    "state": "down",
+    "claim_id": "c001"
+  },
+  "images": [
+    {
+      "id": "signal-iduna-hamburg",
+      "title": "A Signal Iduna building in Hamburg",
+      "alt": "A low office building with Signal Iduna lettering on its roof, seen from a tree-lined street with parked cars",
+      "caption": "A Signal Iduna building on Neue Rabenstraße in Hamburg, photographed in 2019",
+      "credit": "Pauli-Pirat, CC BY-SA 4.0, via Wikimedia Commons (cropped, number plates covered)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Signal_Iduna_Neue_Rabenstra%C3%9Fe_15_in_Rotherbaum.jpg",
+      "rights": "licensed",
+      "width": 1280,
+      "height": 680,
+      "file": "images/signal-iduna-hamburg.jpg",
+      "sha256": "1bb9c92f29a15f4a7d2376b6d57bec1e1f4da0d0c566cf63fc6d16c086547506"
+    }
+  ],
+  "lead_image": "signal-iduna-hamburg",
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "event",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Why is it down?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What should customers do?",
+      "group": "users",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What else is going on?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null
+}
