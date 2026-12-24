@@ -1,0 +1,104 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-taiwan-line-pay-cloudfront-block-outage",
+  "title": "LINE Pay and website outage in Taiwan, Dec 23, 2026",
+  "also_called": [
+    "the CloudFront block",
+    "the LINE Pay outage"
+  ],
+  "subject": {
+    "name": "LINE Pay",
+    "kind": "finance",
+    "about": "LINE Pay is a mobile payment service used in Taiwan, offered through an app published by LINE Pay Taiwan Limited. People use it to pay in shops and online.",
+    "about_url": "https://apps.apple.com/tw/app/id1563230455"
+  },
+  "incident_type": "outage",
+  "answer_group": "no-sign-of-hack",
+  "service": {
+    "state": "back",
+    "claim_id": "c004"
+  },
+  "incident_date": "2026-12-23",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by LINE Pay, Amazon, TWNIC, the Criminal Investigation Bureau, PTS, Shopline, any news outlet or anyone else named.",
+  "size": "Large",
+  "size_basis": "A widely used payment service, an online shop platform, a public broadcaster's website and several online games had trouble at the same time. No count of users or sites affected has been published.",
+  "who_is_affected": "People in Taiwan who could not pay with LINE Pay or open some websites and games on the evening of Dec 23. Services came back the same evening, and users are not being asked to do anything.",
+  "known": [
+    {
+      "text": "Taiwan's Criminal Investigation Bureau says it mistakenly put Amazon's shared CloudFront domain on a list of scam websites to be blocked.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "The block ran from 4:51 p.m. until 6:25 p.m. Taiwan time on Dec 23, when name lookups were restored.",
+      "claim_id": "c003"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "The full list of websites and services that were cut off."
+    },
+    {
+      "text": "How many people could not pay."
+    },
+    {
+      "text": "Exactly when every internet provider stopped applying the block."
+    }
+  ],
+  "figures": [
+    {
+      "value": "1 h 34 min",
+      "label": "From block to restoration",
+      "detail": "Taiwan time, Dec 23",
+      "claim_id": "c003"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "event",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What caused it?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Has this happened before?",
+      "group": "before",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "images": [
+    {
+      "title": "A convenience store in Taipei",
+      "alt": "The front of a small convenience store with a large sign, glass doors and two wooden benches",
+      "caption": "A convenience store in Taipei, photographed in September 2024. It is shown as an example of an everyday place to pay and was not involved in this incident.",
+      "credit": "Solomon203, CC BY-SA 4.0, via Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:TSC_Million_Taipei_Xinsheng_2nd_Store_20240907.jpg",
+      "rights": "licensed",
+      "id": "taipei-convenience-store",
+      "file": "images/taipei-convenience-store.jpg",
+      "width": 1280,
+      "height": 960,
+      "sha256": "19184a3b289fd669a07efdf17e45e9e13df9fe06e88e70cdd73df158f68f1da1"
+    }
+  ],
+  "lead_image": "taipei-convenience-store"
+}

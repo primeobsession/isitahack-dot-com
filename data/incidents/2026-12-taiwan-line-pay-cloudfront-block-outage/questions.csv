@@ -1,0 +1,4 @@
+question_id,kind,question_text,state,answer_text,label,claim_ids,rumor_type,what_would_settle_it,opened_at,answered_at
+q001,question,Was the LINE Pay outage in Taiwan a cyberattack?,answered,"No. Taiwan's Criminal Investigation Bureau says it blocked Amazon's shared CloudFront domain by mistake while blocking scam websites, which cut off LINE Pay and other services on Dec 23 until it was undone.",Confirmed,c001;c002;c003,,,2026-12-24T17:42:50-05:00,2026-12-24T17:42:50-05:00
+q002,question,Is LINE Pay working again?,answered,Yes. Services began coming back from 6:25 p.m. Taiwan time on Dec 23.,Confirmed,c004,,,2026-12-24T17:42:50-05:00,2026-12-24T17:42:50-05:00
+q003,question,Was it a fault in LINE Pay's own system?,answered,"No, according to LINE Pay. The police bureau has said its block caused the disruption.",Reported,c005;c002,,,2026-12-24T17:42:50-05:00,2026-12-24T17:42:50-05:00
