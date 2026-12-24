@@ -19,7 +19,7 @@
       "title": "Guitar Center store, Clearwater, Florida",
       "file": "images/guitar-center-clearwater.jpg",
       "alt": "The front of a grey single-storey store with a large red Guitar Center sign, seen across an empty parking lot under a blue sky.",
-      "caption": "A Guitar Center store in Clearwater, Florida, in January 2021. Guitar Center has not said which stores or systems were involved.",
+      "caption": "A Guitar Center store in Clearwater, Florida, in January 2021. The company's account concerns its online shop, not this store.",
       "credit": "MatthewHoobin, CC BY-SA 4.0, via Wikimedia Commons",
       "rights": "licensed",
       "source_url": "https://commons.wikimedia.org/wiki/File:Guitar_Center_at_Drew_19_Shopping_Center_in_Clearwater,_Florida,_Jan_2021.jpg",
@@ -29,28 +29,28 @@
     }
   ],
   "incident_type": "breach",
-  "answer_group": "unclear",
+  "answer_group": "hack-stated",
   "status": "monitoring",
   "incident_date": "2026-11-27",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Guitar Center, Ares Management, Equifax, the Oregon Department of Justice, the Vermont Attorney General, the Massachusetts Office of Consumer Affairs and Business Regulation, SecurityWeek, ClaimDepot, ForeThreat, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Guitar Center, Ares Management, Equifax, the Oregon Department of Justice, the Iowa Attorney General, The Record, the Vermont Attorney General, the Massachusetts Office of Consumer Affairs and Business Regulation, SecurityWeek, ClaimDepot, ForeThreat, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "Guitar Center told Oregon that 4,372,397 people were affected, and its filings list payment card numbers among the data exposed.",
-  "who_is_affected": "People whose payment card details Guitar Center holds, 4,372,397 by its count to Oregon. It sends letters from Dec 23, 2026 and offers a year of free credit monitoring. The letter explains fraud alerts and security freezes.",
+  "who_is_affected": "People who ordered online from Guitar Center from 2015 to Nov 27, 2026 may be affected. Check card statements, ask your card issuer about a new card and be wary of messages about the breach. A year of free Equifax monitoring is offered.",
   "known": [
     {
       "text": "Guitar Center reported a data breach affecting 4,372,397 people to Oregon on Dec 16, 2026, and says it found it on Nov 27.",
       "claim_id": "c001"
     },
     {
-      "text": "Its letter to customers says their personal information may have been affected by a data security incident.",
-      "claim_id": "c002"
+      "text": "Guitar Center says an outside party got into its online-shop systems and copied a file on Nov 27, 2026.",
+      "claim_id": "c006"
     },
     {
-      "text": "Its filings list credit and debit card numbers among the information exposed.",
-      "claim_id": "c003"
+      "text": "The file held online orders from 2015 to Nov 27, 2026, including card numbers, and the key to decrypt them was taken too.",
+      "claim_id": "c009"
     },
     {
       "text": "It offers affected people a year of free Equifax credit monitoring.",
@@ -59,12 +59,10 @@
   ],
   "not_known": [
     {
-      "text": "How it happened, and whether an outsider got in.",
-      "question_id": "q001"
+      "text": "Who did it."
     },
     {
-      "text": "Whether online or in-store purchases were involved, and over what dates.",
-      "question_id": "q004"
+      "text": "Whether in-store purchases or other brands were involved."
     }
   ],
   "figures": [
@@ -76,15 +74,15 @@
     },
     {
       "value": "Nov 27",
-      "label": "Breach found",
-      "detail": "When it began is not given",
-      "claim_id": "c001"
+      "label": "File copied and breach found",
+      "detail": "2026, by the company's account",
+      "claim_id": "c006"
     },
     {
-      "value": "Dec 23",
-      "label": "Notices to customers",
-      "detail": "Date given to Oregon",
-      "claim_id": "c001"
+      "value": "2015 on",
+      "label": "Online orders in the file",
+      "detail": "Up to Nov 27, 2026",
+      "claim_id": "c009"
     }
   ],
   "sections": [
