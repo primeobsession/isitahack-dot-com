@@ -1,0 +1,112 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-daimaru-matsuzakaya-id-unauthorized-access",
+  "title": "Daimaru Matsuzakaya ID unauthorised access, Japan, Dec 2026",
+  "also_called": [
+    "the Conesligne data leak",
+    "the 大丸松坂屋ID unauthorised access"
+  ],
+  "subject": {
+    "name": "Daimaru Matsuzakaya",
+    "kind": "other",
+    "about": "Daimaru Matsuzakaya Department Stores runs 15 department stores across Japan, mainly under the Daimaru and Matsuzakaya names, and sells online through the Daimaru Matsuzakaya Online Store. It belongs to the J. Front Retailing group.",
+    "about_url": "https://www.daimaru-matsuzakaya.com/business/location.html"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-16",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Daimaru Matsuzakaya, J. Front Retailing, NHK or anyone else named.",
+  "size": "Large",
+  "size_basis": "A national department store company. It says up to 571,999 records from one of its services, and 199 accounts' fuller details, may have been viewed. Records are not necessarily separate people.",
+  "who_is_affected": "Holders of a Daimaru Matsuzakaya ID and users of the services that share it, including the Conesligne service. The company says it is contacting affected customers one by one. It asks people not to open links or give passwords in unexpected calls, texts or emails, and not to reuse passwords.",
+  "known": [
+    {
+      "text": "A third party got unauthorised access to Daimaru Matsuzakaya ID and services using it between the evening of Dec 16 and Dec 17.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The company says details tied to 199 accounts, and up to 571,999 records from Conesligne, may have been viewed.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who got in and how."
+    },
+    {
+      "text": "Whether any information was actually viewed or has been misused.",
+      "question_id": "q003"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Up to 571,999",
+      "label": "Conesligne records possibly viewed",
+      "claim_id": "c003"
+    },
+    {
+      "value": "199",
+      "label": "Accounts with fuller details at risk",
+      "claim_id": "c002"
+    }
+  ],
+  "images": [
+    {
+      "id": "matsuzakaya-nagoya",
+      "title": "The main building of the Matsuzakaya Nagoya store",
+      "file": "images/matsuzakaya-nagoya.jpg",
+      "alt": "A large pale department store building on a city street corner, with red awnings over the ground-floor windows and a tall vertical sign reading Matsuzakaya in Japanese.",
+      "caption": "The main building of the Matsuzakaya department store in Nagoya, one of the company's stores, photographed in March 2025. The unauthorised access was to online services, not to this building.",
+      "credit": "Asturio Cantabrio, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Matsuzakaya_Nagoya_Main_Building_ac.jpg",
+      "sha256": "f76913695461e27240838f92a5f64b6163496a820c76319a879f6afa9e49dc46",
+      "width": 1920,
+      "height": 1277
+    }
+  ],
+  "lead_image": "matsuzakaya-nagoya",
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "event",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What information may have been seen?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Are the services working again?",
+      "group": "back",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is this the November breach?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "service": {
+    "state": "partly-back",
+    "claim_id": "c005"
+  }
+}
