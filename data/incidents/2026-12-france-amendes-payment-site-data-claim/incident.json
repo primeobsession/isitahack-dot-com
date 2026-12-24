@@ -1,0 +1,117 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-france-amendes-payment-site-data-claim",
+  "title": "France's amendes.gouv.fr fine payment site suspension, Dec 2026",
+  "also_called": [
+    "the ANTAI data leak claim",
+    "the French fines hack"
+  ],
+  "subject": {
+    "name": "amendes.gouv.fr",
+    "kind": "government",
+    "about": "Amendes.gouv.fr is the French state's official website for paying fines online, including traffic fines. ANTAI, the national agency that processes automated traffic offences, sends drivers there to pay.",
+    "about_url": "https://www.antai.gouv.fr/"
+  },
+  "incident_type": "attack",
+  "answer_group": "unclear",
+  "service": {
+    "state": "down",
+    "claim_id": "c001"
+  },
+  "incident_date": "2026-12-24",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the French Interior Ministry, ANTAI, the Directorate General of Public Finances, FrenchBreaches, any news outlet or anyone else named.",
+  "size": "Large",
+  "size_basis": "A national government payment site used by drivers across France was taken offline. The claimed data covers about 2.7 million fine references; how many people that is, and whether the data is genuine, has not been established.",
+  "who_is_affected": "People who need to pay a French fine. While the site is offline, the Interior Ministry says to pay by post with a cheque, through the phone payment service, at tobacconists or at national lottery (Française des Jeux) terminals.",
+  "known": [
+    {
+      "text": "The online fine payment site was suspended on Dec 24 and showed a maintenance message.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The Interior Ministry says other ways of paying remain available.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether the data offered online is genuine, and where it came from.",
+      "question_id": "q001"
+    },
+    {
+      "text": "How many people it concerns."
+    },
+    {
+      "text": "When the site will be back."
+    }
+  ],
+  "figures": [
+    {
+      "value": "2.7 million",
+      "label": "Fine references claimed",
+      "detail": "A hacker's claim as analysed by FrenchBreaches; not verified",
+      "claim_id": "c003"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "event",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is being claimed?",
+      "group": "claim",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What does the ministry say?",
+      "group": "ministry",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How do I pay a fine now?",
+      "group": "pay",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What else happened at the ministry that day?",
+      "group": "other",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "images": [
+    {
+      "title": "Speed cameras on a French road",
+      "alt": "A two-lane road with several cars and camera posts on both verges under a blue sky",
+      "caption": "Average-speed cameras on the D570 road in the Camargue, southern France, photographed in June 2017. They illustrate traffic fines and are not part of this incident. Number plates have been blurred.",
+      "credit": "Marc Mongenet, CC BY-SA 4.0, via Wikimedia Commons (number plates blurred)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Radar_de_tron%C3%A7on_D570_en_Camargue.jpg",
+      "rights": "licensed",
+      "id": "camargue-speed-cameras",
+      "file": "images/camargue-speed-cameras.jpg",
+      "width": 1280,
+      "height": 960,
+      "sha256": "40f103600ee3cd120ce79fe8d8aedf07296ac0265165c9369f3f2ed7ff2dc537"
+    }
+  ],
+  "lead_image": "camargue-speed-cameras"
+}
