@@ -26,7 +26,7 @@
   "verdict_approved_at": null,
   "size": "Regional",
   "size_basis": "The hospital says all three of its sites are affected with varying impact. On Nov 22 it cancelled non-urgent care through Nov 27. It has not given patient numbers.",
-  "who_is_affected": "Patients and staff of the CHU de la Guadeloupe, in Guadeloupe, France. On Nov 22 and 23 the hospital said urgent care continued, that scheduled surgery, consultations and imaging would be cancelled through Nov 27, and that patients should call the emergency dispatch line before coming.",
+  "who_is_affected": "Patients and staff of the CHU de la Guadeloupe, in Guadeloupe, France. Scheduled care was cancelled at first. Imaging, chemotherapy, radiotherapy and records access have since resumed, some only partly. On Dec 14 the health agency asked people to call 15 before going to an emergency room.",
   "known": [
     {
       "text": "The hospital's director says a cyberattack began Saturday evening, Nov 21, and blocked its IT systems and phones.",
@@ -37,7 +37,7 @@
       "claim_id": "c002"
     },
     {
-      "text": "The hospital is on paper procedures, with phones, imaging, lab and software disrupted.",
+      "text": "In the first days the hospital fell back on paper, with phones, imaging, lab work and software disrupted.",
       "claim_id": "c003"
     },
     {
@@ -49,7 +49,7 @@
       "claim_id": "c011"
     },
     {
-      "text": "On Dec 10, 2026 the regional health agency said radiotherapy was restarting gradually and medical records could be consulted again; it gave no date for a full return.",
+      "text": "The regional health agency said imaging worked again from Dec 5, and on Dec 10 that radiotherapy was restarting and medical records could be read; it gave no date for a full return.",
       "claim_id": "c015"
     }
   ],
@@ -78,10 +78,10 @@
       "claim_id": "c003"
     },
     {
-      "value": "Nov 27",
-      "label": "Non-urgent care cancelled through",
-      "detail": "Guadeloupe La 1ère",
-      "claim_id": "c004"
+      "value": "Dec 5",
+      "label": "Imaging tool working again",
+      "detail": "Per the regional health agency's Dec 7 update",
+      "claim_id": "c018"
     },
     {
       "value": "9 PM",
