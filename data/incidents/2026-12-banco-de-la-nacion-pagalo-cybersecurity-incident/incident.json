@@ -14,7 +14,7 @@
   },
   "lead_image": "pagalo-gob-pe-page",
   "incident_type": "outage",
-  "answer_group": "unclear",
+  "answer_group": "hack-reported",
   "service": {
     "state": "back",
     "claim_id": "c012"
@@ -44,7 +44,7 @@
   ],
   "not_known": [
     {
-      "text": "What kind of incident it was, and whether anyone got into the platform.",
+      "text": "What kind of attack or incident it was, and whether anyone got into the platform.",
       "question_id": "q001"
     },
     {
