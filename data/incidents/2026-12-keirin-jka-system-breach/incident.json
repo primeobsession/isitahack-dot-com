@@ -1,0 +1,123 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-keirin-jka-system-breach",
+  "title": "Keirin race cancellations after system intrusion, Japan, Dec 2026",
+  "also_called": [
+    "the JKA hack",
+    "the KEIRIN.JP outage"
+  ],
+  "subject": {
+    "name": "Keirin (JKA)",
+    "kind": "other",
+    "about": "Keirin is a form of track cycling racing in Japan that the public can bet on. It is regulated by the JKA Foundation.",
+    "about_url": "https://en.wikipedia.org/wiki/Keirin"
+  },
+  "incident_type": "attack",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-24",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the JKA, KEIRIN.JP, any velodrome or anyone else named.",
+  "size": "Large",
+  "size_basis": "Every keirin race scheduled for Dec 24, at eight tracks across Japan, was called off and the official KEIRIN.JP site was taken out of service. How many customers' data may be involved has not been said.",
+  "who_is_affected": "People who follow or bet on keirin, and members of the official online betting service, whose information may have leaked. The JKA has not yet said whose or what.",
+  "known": [
+    {
+      "text": "The JKA says servers in keirin's core system were accessed from outside without permission.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "All keirin races set for Dec 24, at eight tracks, were called off.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "The JKA says customers' personal information may have leaked.",
+      "claim_id": "c004"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether any data was actually taken, and how many people it concerns.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Who got in, and how.",
+      "question_id": "q003"
+    },
+    {
+      "text": "When racing and KEIRIN.JP will be back to normal.",
+      "question_id": "q004"
+    }
+  ],
+  "figures": [
+    {
+      "value": "8",
+      "label": "Race meetings called off on Dec 24",
+      "detail": "Every meeting scheduled that day",
+      "claim_id": "c002"
+    }
+  ],
+  "service": {
+    "state": "down",
+    "claim_id": "c003"
+  },
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "event",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it still down?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was involved?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has been done about it?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is not known?",
+      "group": "open",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "images": [
+    {
+      "id": "keirin-jp",
+      "title": "KEIRIN.JP on Dec 24, 2026",
+      "alt": "A plain KEIRIN.JP page with a message in Japanese saying the site cannot be accessed at this time",
+      "caption": "Screenshot of KEIRIN.JP, keirin's official site, showing that it could not be accessed, Dec 24, 2026",
+      "credit": "JKA (KEIRIN.JP), screenshot by isitahack.com",
+      "source_id": "s005",
+      "rights": "screenshot",
+      "width": 1600,
+      "height": 800,
+      "file": "images/keirin-jp.jpg",
+      "sha256": "fed7f2140573b98bbba4a3f2a1cc0ca492a825d469e1d59c9bc43a5c0b16d3f0"
+    }
+  ],
+  "lead_image": "keirin-jp"
+}
