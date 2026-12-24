@@ -31,8 +31,8 @@
   "incident_type": "breach",
   "answer_group": "hack-stated",
   "service": {
-    "state": "down",
-    "claim_id": "c013"
+    "state": "partly-back",
+    "claim_id": "c014"
   },
   "status": "monitoring",
   "incident_date": "2026-12-17",
@@ -57,8 +57,8 @@
       "claim_id": "c004"
     },
     {
-      "text": "The website was taken offline; on the evening of Dec 21, 2026 it showed only the breach notice, with no menus or log-in link.",
-      "claim_id": "c013"
+      "text": "On Dec 24, 2026 the website was up again, with member services such as logging in restricted during a security check.",
+      "claim_id": "c014"
     }
   ],
   "not_known": [
@@ -71,7 +71,7 @@
       "question_id": "q004"
     },
     {
-      "text": "Whether log-in and contract look-ups on the website work again.",
+      "text": "When logging in and contract and payment look-ups will return.",
       "question_id": "q005"
     }
   ],
