@@ -1,0 +1,4 @@
+question_id,kind,question_text,state,answer_text,label,claim_ids,rumor_type,what_would_settle_it,opened_at,answered_at
+q001,question,Is the Signal Iduna app and portal outage a cyberattack?,answered,"No, according to Signal Iduna: it switched its app and portal off itself as a precaution against current cyber threats, and says there was no incident. They are due back on Jan 5, 2027.",Reported,c002;c003,,,2026-12-24T05:33:10-05:00,2026-12-24T05:33:10-05:00
+q002,question,When will the Signal Iduna app and portal be back?,answered,"On Jan 5, 2027, according to the company. They are off from Dec 22 through Jan 4.",Confirmed,c001,,,2026-12-24T05:33:10-05:00,2026-12-24T05:33:10-05:00
+q003,question,Is Signal Iduna customer data safe?,answered,"Yes, the company says: there has been no incident. Nobody outside it has checked that.",Reported,c003,,,2026-12-24T05:33:10-05:00,2026-12-24T05:33:10-05:00
