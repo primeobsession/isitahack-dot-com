@@ -1,0 +1,102 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-rhb-online-banking-outage",
+  "title": "RHB online banking outage, Malaysia, Dec 24, 2026",
+  "also_called": [
+    "the RHB Mobile Banking disruption"
+  ],
+  "subject": {
+    "name": "RHB Bank",
+    "kind": "finance",
+    "about": "RHB Bank is a bank based in Kuala Lumpur, Malaysia, with branches across the country. It provides banking products and services to individuals, small businesses and companies.",
+    "about_url": "https://en.wikipedia.org/wiki/RHB_Bank"
+  },
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "incident_date": "2026-12-24",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by RHB, Maybank, The Star, SoyaCincau, Lowyat.NET, New Straits Times, Free Malaysia Today or anyone else named.",
+  "size": "Large",
+  "size_basis": "RHB is a large Malaysian bank, and both its website banking and its app were disrupted on Christmas Eve. No count of affected customers has been published.",
+  "who_is_affected": "People who bank online with RHB, on its website or app, on Dec 24, 2026. Users said they could not make payments at restaurants or check balances. Be wary of messages or calls asking for your password or codes.",
+  "known": [
+    {
+      "text": "RHB's internet banking and mobile banking were disrupted on Dec 24.",
+      "claim_id": "c001"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What caused the disruption.",
+      "question_id": "q001"
+    },
+    {
+      "text": "How many customers were affected and for how long."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 24",
+      "label": "Disrupted, then reported restored",
+      "claim_id": "c004"
+    }
+  ],
+  "images": [
+    {
+      "id": "rhb-seremban",
+      "title": "An RHB bank branch in Seremban 2, Malaysia",
+      "file": "images/rhb-seremban.jpg",
+      "alt": "A row of shop buildings with an RHB bank branch and its blue sign",
+      "caption": "An RHB branch in Seremban 2, Malaysia, photographed in November 2021; the disruption was to online banking, not to this branch",
+      "credit": "PulauKakatua19, CC BY-SA 4.0, via Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Seremban_2_RHB.jpg",
+      "rights": "licensed",
+      "width": 1920,
+      "height": 1067,
+      "sha256": "056f6aab73841eee583fb6044d2ad167dc175c51298e270980f777c027ba3df7"
+    }
+  ],
+  "lead_image": "rhb-seremban",
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "event",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What caused it?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it working again?",
+      "group": "back",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What else is going on?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "service": {
+    "state": "back",
+    "claim_id": "c004"
+  }
+}
