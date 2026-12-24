@@ -16,7 +16,7 @@
   "incident_type": "outage",
   "answer_group": "hack-stated",
   "service": {
-    "state": "down",
+    "state": "partly-back",
     "claim_id": "c004"
   },
   "status": "monitoring",
@@ -26,23 +26,23 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "AdvancedMD says 65,000 practitioners at 13,000 US practices use its software, and its whole platform, including health records and e-prescribing, has been offline since Dec 17, 2026. AdvancedMD says it does not currently believe patient data was involved; nobody else has said so.",
-  "who_is_affected": "Doctors and staff at practices that use AdvancedMD, and their patients: records, prescribing, telehealth, the patient portal, scheduling and billing are offline. Users will need a new password when it returns. Beware calls or emails claiming to be AdvancedMD.",
+  "size_basis": "AdvancedMD says 65,000 practitioners at 13,000 US practices use its software, and its platform, including health records and e-prescribing, was offline from Dec 17, 2026 until restoration began on Dec 22. It says it does not currently believe patient data was involved; nobody else has said so.",
+  "who_is_affected": "Staff and patients of practices that use AdvancedMD. Records, prescribing, telehealth, the patient portal, scheduling and billing were offline from Dec 17 and much of this was back by Dec 23; reporting was not. Users need a new password. Beware calls or emails claiming to be AdvancedMD.",
   "known": [
     {
       "text": "AdvancedMD says it found unauthorized activity within its systems and took its platform offline as a precaution.",
       "claim_id": "c002"
     },
     {
-      "text": "AdvancedMD's software has been offline since Dec 17, 2026 while it investigates what it calls a security concern; sign-ins are paused.",
+      "text": "AdvancedMD's software was taken offline on Dec 17, 2026 while it investigated what it called a security concern.",
       "claim_id": "c001"
     },
     {
-      "text": "Health records, e-prescribing, telehealth, the patient portal, scheduling and billing are all marked as a major outage.",
+      "text": "Health records, e-prescribing, telehealth, the patient portal, scheduling and billing were all offline.",
       "claim_id": "c005"
     },
     {
-      "text": "On the evening of Dec 20, 2026 AdvancedMD said it was targeting midday on Monday, Dec 21 to begin a phased restoration, starting with limited functions; all users will need a new password.",
+      "text": "AdvancedMD began restoring services on Dec 22 and had brought back many of them by Dec 23; reporting was still unavailable.",
       "claim_id": "c004"
     },
     {
@@ -64,7 +64,7 @@
       "question_id": "q003"
     },
     {
-      "text": "When AdvancedMD will actually be back, and when all of its functions will return. Its target for a limited first phase is midday on Dec 21, 2026."
+      "text": "When all of its functions will be back. AdvancedMD says it has no confirmed timeline."
     }
   ],
   "figures": [
