@@ -1,7 +1,7 @@
 {
   "format_version": 1,
   "slug": "2026-12-bpost-cyber-incident",
-  "title": "bpost cyber incident and online shipping outage, Belgium, Dec 2026",
+  "title": "bpost cyberattack, data theft and shipping outage, Belgium, Dec 2026",
   "also_called": [
     "the bpost cyberattack",
     "the bpost Shipping Manager outage"
@@ -17,7 +17,7 @@
   "answer_group": "hack-stated",
   "service": {
     "state": "partly-back",
-    "claim_id": "c013"
+    "claim_id": "c018"
   },
   "status": "monitoring",
   "incident_date": "2026-12-18",
@@ -26,8 +26,8 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "Belgium's national postal company, in the week before Christmas: web shops across the country could not create new bpost shipments. bpost's spokesperson put the shops affected at several hundred and the parcels at about a quarter of expected volume; it has not said how many customers are affected.",
-  "who_is_affected": "Web shops that create bpost shipments online, mainly smaller shops using its Shipping Manager tool, and buyers waiting on new orders, including some from bol. bpost expected the remaining shops to reconnect by the morning of Dec 22, 2026; nothing found yet confirms it.",
+  "size_basis": "Belgium's national postal company: web shops across the country could not create new bpost shipments in the week before Christmas, and bpost says identity card data of 292,000 people and about 100,000 business contacts were taken.",
+  "who_is_affected": "People who used Sign4Me to receive registered mail, business contacts in a separate bpost database, and web shops that ship with bpost. bpost says it will contact those whose data was taken and advises caution with unexpected requests.",
   "known": [
     {
       "text": "bpost says unauthorised people got into some of its platforms and that it is investigating a cybersecurity incident.",
@@ -46,21 +46,24 @@
       "claim_id": "c005"
     },
     {
-      "text": "bpost says the affected services were still not restored on Dec 20, 2026, and that it reported the incident to the Centre for Cybersecurity Belgium.",
-      "claim_id": "c010"
+      "text": "bpost says identity card data of 292,000 people who used its Sign4Me service was taken.",
+      "claim_id": "c006"
+    },
+    {
+      "text": "It says about 100,000 business contacts in a separate database were taken too.",
+      "claim_id": "c016"
     }
   ],
   "not_known": [
     {
-      "text": "Whether any personal data was taken.",
-      "question_id": "q003"
+      "text": "Which identity card details were taken, and whether any have been misused."
     },
     {
       "text": "Who was behind it, how they got in, and how long they had access.",
       "question_id": "q005"
     },
     {
-      "text": "When all web shops will be able to create bpost shipments again.",
+      "text": "When Shipping Manager will be fully back.",
       "question_id": "q002"
     }
   ],
@@ -72,10 +75,16 @@
       "claim_id": "c002"
     },
     {
-      "value": "About 75%",
-      "label": "Expected parcels still handled normally",
-      "detail": "bpost's spokesperson, Dec 20, 2026",
-      "claim_id": "c012"
+      "value": "292,000",
+      "label": "People whose ID card data was taken",
+      "detail": "Sign4Me users, by bpost's account",
+      "claim_id": "c006"
+    },
+    {
+      "value": "About 100,000",
+      "label": "Business contacts taken",
+      "detail": "From a separate database",
+      "claim_id": "c016"
     }
   ],
   "images": [
