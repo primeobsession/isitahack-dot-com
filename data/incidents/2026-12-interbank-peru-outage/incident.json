@@ -19,7 +19,7 @@
       "title": "Torre Interbank, Lima",
       "file": "images/torre-interbank-lima.jpg",
       "alt": "A tall oval glass office tower lit at night with the Interbank name in green near the top, above a busy road with light trails.",
-      "caption": "The Torre Interbank office tower in Lima at night. Interbank has not said where the systems involved in the outage are located.",
+      "caption": "The Torre Interbank office tower in Lima at night.",
       "credit": "Interbank, CC BY-SA 4.0, via Wikimedia Commons",
       "rights": "licensed",
       "source_url": "https://commons.wikimedia.org/wiki/File:Torre_de_noche.jpg",
@@ -29,36 +29,36 @@
     }
   ],
   "incident_type": "outage",
-  "answer_group": "unclear",
+  "answer_group": "hack-stated",
   "service": {
     "state": "back",
-    "claim_id": "c019"
+    "claim_id": "c022"
   },
   "status": "monitoring",
   "incident_date": "2026-12-20",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Interbank, Intercorp, Indecopi, Plin, Downdetector, Caretas, Infobae, El Comercio, Gestión, DSN, Bloomberg Línea, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Interbank, Intercorp, Indecopi, Plin, Downdetector, Caretas, Infobae, El Comercio, Gestión, DSN, Bloomberg Línea, RPP, Andina, Peru's central bank, the SBS, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "Bloomberg Línea describes Interbank as Peru's third-largest bank by assets and deposits, and the outage stopped its app, online banking and, for some hours, its ATMs and card payments. No count of affected customers has been given.",
-  "who_is_affected": "Interbank customers in Peru. From Dec 20, 2026 the app, Plin from the app and online banking did not work reliably; Peru's state news agency reported the app working normally again on the evening of Dec 21. ATMs, agents and card payments work.",
+  "who_is_affected": "Interbank customers in Peru, who could not rely on the app, online banking and at first ATMs and cards from Dec 20, 2026. The bank says services are reconnected and it will refund costs incurred from Dec 20 to 22.",
   "known": [
     {
       "text": "Interbank's app, online banking, ATMs and card payments stopped working on the afternoon of Dec 20, 2026.",
       "claim_id": "c001"
     },
     {
-      "text": "Interbank said its channels were down while it did preventive work to reinforce their stability and security.",
-      "claim_id": "c002"
+      "text": "Interbank says it shut its channels after detecting a threat to its systems on Dec 20.",
+      "claim_id": "c020"
     },
     {
-      "text": "ATMs, agents and card payments in shops worked again from about 7 PM on Dec 20; the app and online banking were still not fully back by late morning on Dec 21.",
-      "claim_id": "c008"
+      "text": "Peru's central bank says there was a cyberattack threat.",
+      "claim_id": "c005"
     },
     {
-      "text": "Interbank has not said whether a cyberattack was involved.",
-      "claim_id": "c004"
+      "text": "Interbank says it has reconnected its services.",
+      "claim_id": "c022"
     },
     {
       "text": "Indecopi has opened a preliminary investigation into whether Interbank told customers enough about the outage and whether its service was adequate.",
@@ -67,16 +67,12 @@
   ],
   "not_known": [
     {
-      "text": "What caused the outage, and whether an attack was involved.",
-      "question_id": "q001"
+      "text": "Whether the attackers got into any system, and who they were.",
+      "question_id": "q006"
     },
     {
-      "text": "Whether any customer data was affected.",
+      "text": "Whether customer data was affected: the banking superintendent's answer, that it was not, is preliminary.",
       "question_id": "q004"
-    },
-    {
-      "text": "Whether Plin and online banking are fully back; Interbank has not said so itself.",
-      "question_id": "q002"
     }
   ],
   "figures": [
@@ -87,10 +83,10 @@
       "claim_id": "c001"
     },
     {
-      "value": "Dec 21",
-      "label": "App back to normal, Andina reports",
-      "detail": "Evening, Peru time; the bank has not said so itself",
-      "claim_id": "c019"
+      "value": "Dec 23",
+      "label": "Threat made public by the bank",
+      "detail": "It says it detected it on Dec 20",
+      "claim_id": "c020"
     },
     {
       "value": "About 986",
