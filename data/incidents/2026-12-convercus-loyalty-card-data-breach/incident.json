@@ -19,11 +19,11 @@
     "state": "partly-back",
     "claim_id": "c004"
   },
-  "incident_date": "2026-12-19",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Convercus, toom, Intersport, Obi, Euronics, t-online, Schwarzwälder Bote, wortfilter.de, mobiFlip, Born’s IT and Windows blog or anyone else named.",
+  "incident_date": "2026-12-18",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by ADLER, Modepark Röther, Convercus, toom, Intersport, Obi, Euronics, t-online, Schwarzwälder Bote, wortfilter.de, mobiFlip, Born’s IT and Windows blog or anyone else named.",
   "size": "Large",
   "size_basis": "Several well-known retail chains in Germany are involved. How many people's data was copied has not been published.",
-  "who_is_affected": "Members of the toom and Intersport loyalty programmes, and possibly users of the Euronics app. Obi coupons are also disrupted. Be wary of messages or calls that use your name or card number, and open the retailer's app or website yourself instead of following links.",
+  "who_is_affected": "Members of the toom, Intersport, ADLER and Modepark Röther loyalty programmes, and possibly users of the Euronics app. Obi coupons are also disrupted. ADLER and Modepark users should change the same password elsewhere. Be wary of messages that use your name or card number.",
   "known": [
     {
       "text": "Convercus says it found unauthorised access to its loyalty platform on Dec 19 and that data was copied.",
@@ -36,6 +36,10 @@
     {
       "text": "toom has told customers that names and loyalty card numbers got into unauthorised hands at an outside service provider.",
       "claim_id": "c006"
+    },
+    {
+      "text": "ADLER and Modepark Röther say hashed passwords were among the customer data an intruder could reach, and have reset them.",
+      "claim_id": "c013"
     }
   ],
   "not_known": [
