@@ -17,7 +17,7 @@
   "answer_group": "hack-stated",
   "service": {
     "state": "partly-back",
-    "claim_id": "c033"
+    "claim_id": "c035"
   },
   "lead_image": "dresden-tram",
   "images": [
@@ -66,8 +66,8 @@
       "claim_id": "c033"
     },
     {
-      "text": "Bielefeld's moBiel said on Dec 21, 2026 that most functions of its app are back.",
-      "claim_id": "c038"
+      "text": "Berlin-Brandenburg's VBB said on Dec 23, 2026 that its Bus&Bahn app sells tickets again, while the HandyTicket Deutschland app still does not.",
+      "claim_id": "c035"
     }
   ],
   "not_known": [
@@ -79,7 +79,7 @@
       "question_id": "q002"
     },
     {
-      "text": "When the HandyTicket Deutschland app and the remaining city transit apps, such as Dresden's and Berlin-Brandenburg's, will work again. INIT aims for the end of the year.",
+      "text": "When the HandyTicket Deutschland app and the remaining city transit apps, such as Dresden's, will work again. INIT aimed for the end of 2026.",
       "question_id": "q003"
     },
     {
