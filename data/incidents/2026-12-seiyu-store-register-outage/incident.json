@@ -1,0 +1,100 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-seiyu-store-register-outage",
+  "title": "Seiyu supermarket register outage, Japan, Dec 23 to 24, 2026",
+  "also_called": [
+    "the SEIYU system failure"
+  ],
+  "subject": {
+    "name": "Seiyu",
+    "kind": "other",
+    "about": "Seiyu is a Japanese supermarket chain that sells food and daily goods, in its stores and through an online supermarket.",
+    "about_url": "https://www.seiyu.co.jp/company/about/"
+  },
+  "incident_type": "outage",
+  "answer_group": "no-sign-of-hack",
+  "incident_date": "2026-12-23",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Seiyu, khb, TBC or anyone else named.",
+  "size": "Large",
+  "size_basis": "A register failure at stores of a large supermarket chain across Japan, on the morning of Christmas Eve. No count of stores or shoppers has been published.",
+  "who_is_affected": "People shopping at Seiyu from the night of Dec 23 to the morning of Dec 24, 2026. At affected stores credit cards and barcode payments could not be used, and some stores closed for a time. Both reports say service was restored on the morning of Dec 24.",
+  "known": [
+    {
+      "text": "A system failure hit the registers at Seiyu stores.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "All stores were working again by the morning of Dec 24.",
+      "claim_id": "c004"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What caused the failure.",
+      "question_id": "q002"
+    },
+    {
+      "text": "How many stores closed or could not take card payments."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 24",
+      "label": "Stores working again that morning",
+      "claim_id": "c004"
+    }
+  ],
+  "images": [
+    {
+      "id": "seiyu-chofu-store",
+      "title": "A Seiyu store in Chofu, Tokyo",
+      "alt": "A white supermarket building at a street crossing with a red SEIYU sign on its roof",
+      "caption": "A Seiyu store in Chofu, Tokyo, photographed in March 2020; not necessarily one affected",
+      "credit": "Suikotei, CC BY-SA 4.0, via Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Seiyu_Chofu.jpg",
+      "rights": "licensed",
+      "width": 1280,
+      "height": 960,
+      "file": "images/seiyu-chofu-store.jpg",
+      "sha256": "65d3227ab6a19b4dbd66a0dca9d945ad33ba176822f259970cbaccba7ff3c350"
+    }
+  ],
+  "lead_image": "seiyu-chofu-store",
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "event",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What caused it?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it working again?",
+      "group": "back",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "service": {
+    "state": "back",
+    "claim_id": "c004"
+  }
+}
