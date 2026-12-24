@@ -45,7 +45,7 @@
       "text": "How many customers were affected."
     },
     {
-      "text": "When web banking will return.",
+      "text": "When the bank's assistant will return.",
       "question_id": "q002"
     },
     {
@@ -118,7 +118,7 @@
   ],
   "lead_image": "cathay-notice",
   "service": {
-    "state": "down",
-    "claim_id": "c003"
+    "state": "partly-back",
+    "claim_id": "c013"
   }
 }
