@@ -1,0 +1,116 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-janpara-customer-data-breach",
+  "title": "Janpara customer data breach, Japan, Dec 2026",
+  "also_called": [
+    "the Janpara data leak"
+  ],
+  "subject": {
+    "name": "Janpara",
+    "kind": "other",
+    "about": "Janpara is a Japanese retailer that buys and sells used computers, smartphones and other electronics. It is owned by the retailer Sofmap.",
+    "about_url": "https://ja.wikipedia.org/wiki/%E3%81%98%E3%82%83%E3%82%93%E3%81%B1%E3%82%89"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-11",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Janpara, Sofmap, ITmedia, Impress, NHK or anyone else named.",
+  "size": "Large",
+  "size_basis": "The company says 780,673 records leaked, covering members, people who asked for a free valuation and staff. It is a count of records, which may not be a count of different people.",
+  "who_is_affected": "Janpara members, past users of its free valuation or home collection services, some early mail-order customers and some staff. Change the password anywhere else you used the same one, use only Janpara's real site, and be wary of messages that know your details.",
+  "known": [
+    {
+      "text": "Janpara says someone got into its server through a web contractor's development environment and that personal data leaked.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The company puts the total at 780,673 records.",
+      "claim_id": "c003"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who was behind the intrusion."
+    },
+    {
+      "text": "Whether anyone has misused the data."
+    },
+    {
+      "text": "How many different people the 780,673 records belong to."
+    },
+    {
+      "text": "When the company's own online store will reopen."
+    }
+  ],
+  "figures": [
+    {
+      "value": "780,673",
+      "label": "Records leaked, by the company's count",
+      "claim_id": "c003"
+    },
+    {
+      "value": "690,642",
+      "label": "Member records among them",
+      "claim_id": "c004"
+    }
+  ],
+  "service": {
+    "state": "down",
+    "claim_id": "c010"
+  },
+  "images": [
+    {
+      "id": "janpara-notice",
+      "title": "Janpara's notice page, Dec 24, 2026",
+      "alt": "A plain Japanese page from Janpara saying its online sales site is suspended and linking to three notices about unauthorised access, the last dated Dec 23",
+      "caption": "Screenshot of Janpara's notice page, Dec 24, 2026",
+      "credit": "Janpara, screenshot by isitahack.com",
+      "source_id": "s001",
+      "rights": "screenshot",
+      "width": 1600,
+      "height": 800,
+      "file": "images/janpara-notice.jpg",
+      "sha256": "3a44b08f151030edac99d8a751cee194553d9ee43526eff6b4a6c76c9a12d3af"
+    }
+  ],
+  "lead_image": "janpara-notice",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "event",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has the company done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What else is going on?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ]
+}
