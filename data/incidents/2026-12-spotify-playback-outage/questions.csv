@@ -1,0 +1,4 @@
+question_id,kind,question_text,state,answer_text,label,claim_ids,rumor_type,what_would_settle_it,opened_at,answered_at
+q001,question,Was the Christmas Eve Spotify outage a cyberattack?,answered,"Nobody has shown this either way: Spotify says it is aware of playback problems and is looking into them, but has given no cause. No source we read says it was an attack.",Not established,c001;c004;c005,,"A Spotify statement naming the cause, or a report from an outside investigator.",2026-12-24T07:32:58-05:00,2026-12-24T07:32:58-05:00
+q002,question,What caused Spotify to stop playing?,open,,,,,A Spotify statement or post-incident report naming the cause.,2026-12-24T07:32:58-05:00,
+q003,question,Is the Sonos problem connected to the Spotify outage?,open,,,,,A statement from Sonos or Spotify.,2026-12-24T07:32:58-05:00,
