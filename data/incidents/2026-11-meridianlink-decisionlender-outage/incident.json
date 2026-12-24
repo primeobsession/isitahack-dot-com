@@ -14,14 +14,14 @@
   },
   "lead_image": "meridianlink-status-notice",
   "incident_type": "outage",
-  "answer_group": "unclear",
+  "answer_group": "hack-reported",
   "service": {
     "state": "back",
     "claim_id": "c011"
   },
   "status": "monitoring",
   "incident_date": "2026-11-23",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by MeridianLink, Greater Iowa Credit Union, American Banker, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by MeridianLink, Greater Iowa Credit Union, American Banker, FocusOne Auto, RouteOne, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
@@ -44,8 +44,8 @@
   ],
   "not_known": [
     {
-      "text": "What kind of security incident it was, and whether anyone got into the system.",
-      "question_id": "q001"
+      "text": "Who got in and how. MeridianLink's own public updates do not say anyone did.",
+      "question_id": "q005"
     },
     {
       "text": "Whether any data was taken.",
