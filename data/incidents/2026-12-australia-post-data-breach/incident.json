@@ -22,19 +22,19 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "Australia Post is the national postal service. The ABC reports that about 5 million customers' sender and receiver data and 335,000 current and former staff's details were exposed; Information Age and AAP put the staff figure at about 388,000. Australia Post's own notice gives no number.",
-  "who_is_affected": "Australia Post customers whose names, addresses and email addresses were involved, and current and former staff. It began contacting them on Dec 8, 2026, and from Dec 11 is emailing or writing to those it missed. It says its services run as normal and advises watching for scam calls and emails.",
+  "size_basis": "Australia Post is the national postal service. Court orders obtained by Australia Post put affected current and former staff at about 335,000. The ABC reports that about 5 million customers' sender and receiver data was exposed; Australia Post has given no number of customers.",
+  "who_is_affected": "Customers whose names, contact details and delivery instructions may have been involved, and current and former staff. Australia Post began contacting them on Dec 8, 2026, and those it missed from Dec 11. It says services run as normal and advises watching for scams.",
   "known": [
     {
       "text": "Australia Post says it found unauthorised access to customer and staff data on Dec 4, 2026.",
       "claim_id": "c001"
     },
     {
-      "text": "It says the customer data involved was names, addresses and email addresses.",
+      "text": "It says the customer data involved may include names, addresses, email addresses, phone numbers and delivery instructions.",
       "claim_id": "c002"
     },
     {
-      "text": "For current and former staff, contact details, dates of birth and employment information, in some cases salary and superannuation fund name, may have been involved.",
+      "text": "For current and former staff, contact details, dates of birth, employment information, emergency contacts, salary and, for visa holders, visa details may have been involved.",
       "claim_id": "c004"
     },
     {
@@ -46,7 +46,7 @@
       "claim_id": "c015"
     },
     {
-      "text": "On Dec 17, 2026 a New South Wales court granted Australia Post interim orders forbidding anyone to publish, sell or use the data, until a further hearing on Dec 23.",
+      "text": "A New South Wales court has forbidden anyone to publish, sell or use the data. On Dec 23, 2026 it continued the orders until further order; the case is next heard on Feb 3, 2027.",
       "claim_id": "c020"
     }
   ],
@@ -56,11 +56,11 @@
       "question_id": "q004"
     },
     {
-      "text": "How many people are affected, by Australia Post's own count.",
+      "text": "How many customers are affected, by Australia Post's own count.",
       "question_id": "q002"
     },
     {
-      "text": "Whether the data advertised for sale online is genuine, and whether anyone has bought or used it."
+      "text": "Whether anyone has bought or used the data that was offered for sale online."
     }
   ],
   "figures": [
@@ -79,8 +79,8 @@
     {
       "value": "335,000",
       "label": "Current and former staff affected",
-      "detail": "As reported by the ABC; Information Age and AAP report about 388,000",
-      "claim_id": "c005"
+      "detail": "Australia Post's own figure, in court orders",
+      "claim_id": "c021"
     }
   ],
   "images": [
