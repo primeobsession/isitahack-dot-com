@@ -15,14 +15,14 @@
   "incident_type": "breach",
   "answer_group": "hack-stated",
   "service": {
-    "state": "down",
-    "claim_id": "c004"
+    "state": "back",
+    "claim_id": "c012"
   },
   "incident_date": "2026-12-21",
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by REALITY, Inc., Panora or anyone else named.",
   "size": "Large",
   "size_basis": "The company gives a maximum of about 7 million user IDs viewed or leaked, and the app was taken offline.",
-  "who_is_affected": "REALITY users. The app was offline for maintenance from Dec 22, 2026. The company asks users not to open links, reply or enter IDs or passwords if contacted by someone posing as REALITY.",
+  "who_is_affected": "REALITY users. The app was offline for maintenance from Dec 22 to Dec 24, 2026. The company asks users not to open links, reply or enter IDs or passwords if contacted by someone posing as REALITY.",
   "known": [
     {
       "text": "REALITY says outsiders got into its servers and infrastructure on Dec 21.",
@@ -33,18 +33,14 @@
       "claim_id": "c002"
     },
     {
-      "text": "It took the app into emergency maintenance.",
-      "claim_id": "c004"
+      "text": "It took the app into maintenance on Dec 22 and says the service resumed on Dec 24.",
+      "claim_id": "c012"
     }
   ],
   "not_known": [
     {
       "text": "Who got in, and how.",
       "question_id": "q005"
-    },
-    {
-      "text": "When the app will be available again.",
-      "question_id": "q004"
     },
     {
       "text": "Whether the data has been published or misused."
