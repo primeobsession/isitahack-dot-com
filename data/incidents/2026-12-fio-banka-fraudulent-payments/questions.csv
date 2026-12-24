@@ -1,0 +1,5 @@
+question_id,kind,question_text,state,answer_text,label,claim_ids,rumor_type,what_would_settle_it,opened_at,answered_at
+q001,question,"Was Fio banka hacked, and was money taken from accounts?",answered,"Yes, by its own account: an attacker made fraudulent payments from about 30 clients' accounts on Dec 21, using the public numbers of transparent accounts. The bank says it is refunding them. How the payments went through is not known.",Confirmed,c001,,,2026-12-23T23:33:18-05:00,2026-12-23T23:33:18-05:00
+q002,question,Will Fio banka clients get their money back?,answered,Fio banka says it is refunding the affected clients in full.,Reported,c003,,,2026-12-23T23:33:18-05:00,2026-12-23T23:33:18-05:00
+q003,question,Did client data leak from Fio banka?,answered,The bank says nothing so far suggests it. Nobody outside the bank has checked.,Reported,c004,,,2026-12-23T23:33:18-05:00,2026-12-23T23:33:18-05:00
+q004,question,"How did the payments go through, and who made them?",open,,Not established,c006;c007,,"A technical explanation from Fio banka, or findings from police or the Czech or Slovak central bank.",2026-12-23T23:33:18-05:00,

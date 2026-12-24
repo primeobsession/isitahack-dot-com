@@ -1,0 +1,126 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-fio-banka-fraudulent-payments",
+  "title": "Fio banka fraudulent payments, Czech Republic and Slovakia, Dec 2026",
+  "also_called": [
+    "the Fio banka cyberattack",
+    "the Fio banka transparent account attack"
+  ],
+  "subject": {
+    "name": "Fio banka",
+    "kind": "finance",
+    "about": "Fio banka is a Czech bank that offers accounts and brokerage for investing in securities.",
+    "about_url": "https://www1.fio.cz/"
+  },
+  "incident_type": "attack",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-21",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Fio banka, TASR, Sme, e15.cz, Finsider or anyone else named.",
+  "size": "Large",
+  "size_basis": "Fio banka serves clients in the Czech Republic and Slovakia. The bank counts about 30 affected clients and estimates the loss at about 500,000 euros.",
+  "who_is_affected": "About 30 Fio banka clients, by the bank's count. Check your recent account movements and tell the bank at once about any payment you did not make. Be wary of calls or messages about this asking for passwords or codes.",
+  "known": [
+    {
+      "text": "Fio banka says an attacker made fraudulent payments from the accounts of about 30 clients on Dec 21, using the public numbers of transparent accounts.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The bank estimates the loss at about 500,000 euros.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How the payments went through, and who made them.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Whether all the money has been refunded."
+    }
+  ],
+  "figures": [
+    {
+      "value": "About 30",
+      "label": "Clients affected",
+      "detail": "The bank's count",
+      "claim_id": "c001"
+    },
+    {
+      "value": "€500,000",
+      "label": "Estimated loss",
+      "detail": "The bank's estimate",
+      "claim_id": "c002"
+    }
+  ],
+  "service": {
+    "state": "back",
+    "claim_id": "c005"
+  },
+  "images": [
+    {
+      "id": "fio-home",
+      "title": "Fio banka's home page",
+      "alt": "The top of Fio banka's Czech home page with its logo, menu and boxes for accounts, investing and loans",
+      "caption": "Screenshot of Fio banka's home page, Dec 24, 2026; it is not a notice about the attack",
+      "credit": "Fio banka, screenshot by isitahack.com",
+      "source_id": "s004",
+      "rights": "screenshot",
+      "width": 1600,
+      "height": 800,
+      "file": "images/fio-home.jpg",
+      "sha256": "db920c2541a13cc8c4f7541dbd4656b69b8453427229d3c6f7fd81d939bd1e0e"
+    }
+  ],
+  "lead_image": "fio-home",
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "event",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Will clients get their money back?",
+      "group": "money",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Did any data leak?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Are the bank's services working?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is not known?",
+      "group": "open",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is a transparent account?",
+      "group": "background",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null
+}
