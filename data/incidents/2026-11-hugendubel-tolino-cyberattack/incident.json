@@ -11,8 +11,8 @@
   "incident_type": "outage",
   "answer_group": "hack-stated",
   "service": {
-    "state": "down",
-    "claim_id": "c024"
+    "state": "partly-back",
+    "claim_id": "c030"
   },
   "lead_image": "hugendubel-marienplatz",
   "also_called": [
@@ -27,7 +27,7 @@
   "verdict_approved_at": null,
   "size": "Regional",
   "size_basis": "A major German bookseller with more than 100 stores: its web shop, service center and tolino e-book cloud were offline for about a week from Nov 19, 2026, and its web shop, app and downloads again from Dec 19. Number of affected customers not published.",
-  "who_is_affected": "Hugendubel and ebook.de customers and tolino e-reader owners who buy through them. Since a second attack on Dec 19, 2026 the web shop, app and e-book downloads are offline; e-books already on a device still work, shops are open and pickup orders go through customer service.",
+  "who_is_affected": "Hugendubel and ebook.de customers and tolino e-reader owners who buy through them. The shop website was showing again on Dec 24, 2026; help pages still said the tolino cloud was unreachable. E-books already on a device work and bookshops are open.",
   "known": [
     {
       "text": "A Hugendubel spokesperson told dpa it was a hacker attack in the night of Nov 18 to 19.",
@@ -46,8 +46,8 @@
       "claim_id": "c023"
     },
     {
-      "text": "Since then its web shop, app and e-book downloads have been offline; its bookshops are open.",
-      "claim_id": "c024"
+      "text": "The online shop's website was showing again on Dec 24, 2026, while help pages still said the tolino cloud was unreachable. Bookshops are open.",
+      "claim_id": "c030"
     }
   ],
   "not_known": [
@@ -72,7 +72,7 @@
       "question_id": "q006"
     },
     {
-      "text": "When the web shop, app and e-book downloads will be back after the Dec 19 attack."
+      "text": "Whether ordering, the app, e-book downloads and the tolino cloud all work again after the Dec 19 attack."
     }
   ],
   "figures": [
