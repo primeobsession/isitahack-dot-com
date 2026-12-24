@@ -31,10 +31,6 @@
       "claim_id": "c001"
     },
     {
-      "text": "St Vincent's says it understands the breach is part of a broader campaign targeting Victorian health services.",
-      "claim_id": "c002"
-    },
-    {
       "text": "Austin Health says it is responding to unauthorised access to internal information and is working out what was taken.",
       "claim_id": "c007"
     },
@@ -49,6 +45,10 @@
     {
       "text": "Albury Wodonga Health says data relating to it has been published online by the party that got into its systems.",
       "claim_id": "c020"
+    },
+    {
+      "text": "Latrobe Community Health Service says data about some people who use or work in its services has been published online.",
+      "claim_id": "c021"
     }
   ],
   "not_known": [
@@ -61,7 +61,7 @@
       "question_id": "q003"
     },
     {
-      "text": "Whether data from St Vincent's, Austin Health or the other providers has been published, as Cabrini and Albury Wodonga Health say theirs has been.",
+      "text": "Whether data from St Vincent's, Austin Health, Bendigo Health or the other providers has been published, as Cabrini, Albury Wodonga Health and Latrobe Community Health say theirs has been.",
       "question_id": "q002"
     },
     {
