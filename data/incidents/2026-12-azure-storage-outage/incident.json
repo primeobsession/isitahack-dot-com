@@ -26,7 +26,7 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "Azure is one of the largest cloud platforms; Microsoft says storage failed in multiple regions, taking 26 services with it. Most was back within about 11 hours and all within about 18.5. India's largest airline, IndiGo, cancelled 287 flights, reportedly because of it.",
+  "size_basis": "Azure is one of the largest cloud platforms; Microsoft says storage failed in multiple regions, taking many other services with it. Most was back within about 11 hours and all within about 18.5. India's largest airline, IndiGo, cancelled 287 flights, reportedly because of it.",
   "who_is_affected": "Businesses running apps and data on Azure in the affected regions, and the people who use those apps. In India, IndiGo cancelled 287 flights for Dec 14, 2026; the aviation ministry blamed the Azure disruption, a report says. Microsoft's notice does not mention Microsoft 365, Outlook or Xbox.",
   "known": [
     {
@@ -46,14 +46,11 @@
       "claim_id": "c014"
     },
     {
-      "text": "Microsoft has published a preliminary post-incident review and says a final one will follow, generally within 14 days.",
-      "claim_id": "c015"
+      "text": "Microsoft's post-incident review puts a configuration change in January 2027 and a permanent fix in April 2027.",
+      "claim_id": "c013"
     }
   ],
   "not_known": [
-    {
-      "text": "What Microsoft's final review adds; it says it generally publishes one within 14 days, which would be by about Dec 28, 2026."
-    },
     {
       "text": "Whether anyone outside Microsoft will confirm that it was not an attack."
     },
@@ -61,7 +58,7 @@
       "text": "How many customers were affected, and which well-known apps and websites besides IndiGo's."
     },
     {
-      "text": "Whether any customer data was lost, for example by customers moving to a backup region."
+      "text": "Whether any customer lost data by moving to a backup region; Microsoft says the outage itself put none at risk."
     }
   ],
   "figures": [
