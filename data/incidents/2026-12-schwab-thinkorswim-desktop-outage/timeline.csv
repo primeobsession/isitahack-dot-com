@@ -1,4 +1,5 @@
 event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
-t001,2026-12-16,,,stated,"thinkorswim Desktop stops working for Schwab clients; Schwab takes it offline after its security monitoring flags activity for review",c003,
-t002,2026-12-17,,Morning,stated,"Schwab says in a statement that it expects to begin restoring thinkorswim Desktop in stages as early as that day",c006,Bloomberg published the statement at 10:38 AM ET.
-t003,2026-12-17,,Evening,stated,"Some users say thinkorswim Desktop is working again while others still cannot log in; Schwab has not said it is fully back",c006,
+t001,2026-12-16,,,stated,thinkorswim Desktop stops working for Schwab clients; Schwab takes it offline after its security monitoring flags activity for review,c003,
+t002,2026-12-17,,Morning,stated,Schwab says in a statement that it expects to begin restoring thinkorswim Desktop in stages as early as that day,c006,Bloomberg published the statement at 10:38 AM ET.
+t003,2026-12-17,,Evening,stated,Some users say thinkorswim Desktop is working again while others still cannot log in; Schwab has not said it is fully back,c006,
+t004,2026-12-21,,"Monday, Dec 21, 2026",stated,Users report new thinkorswim problems; Schwab says an earlier issue on its platforms is resolved,c009,
