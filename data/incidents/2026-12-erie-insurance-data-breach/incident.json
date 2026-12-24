@@ -91,6 +91,12 @@
     },
     {
       "type": "claims",
+      "title": "Is there a lawsuit?",
+      "group": "lawsuit",
+      "open": true
+    },
+    {
+      "type": "claims",
       "title": "Has this happened before?",
       "group": "earlier",
       "open": true
