@@ -27,7 +27,7 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "A national school platform that, by the company's figures, about 2.5 million students and 350,000 teachers in Kazakhstan use. The attack changed some subject names and the platform was restricted for several hours overnight on Nov 29; on Dec 2 BilimClass said user data may have leaked.",
-  "who_is_affected": "Students, parents and teachers in Kazakhstan who use BilimClass. Some saw altered subject names, and access was restricted early on Nov 29 until about 9 AM local time; some functions were still off on Dec 3. On Dec 2 BilimClass said user data may have leaked; its check is still under way.",
+  "who_is_affected": "Students, parents and teachers in Kazakhstan who use BilimClass. Access was restricted early on Nov 29 until about 9 AM; some functions were still off on Dec 3, and cashback for grades was reported back on Dec 8. BilimClass said on Dec 2 user data may have leaked.",
   "known": [
     {
       "text": "BilimClass says an attacker got into its text translation service at 1:09 AM local time on Nov 29 and changed the names of some school subjects.",
@@ -46,7 +46,7 @@
       "claim_id": "c012"
     },
     {
-      "text": "BilimClass said on Dec 3, 2026 that it had restored several functions, but some, including cashback for grades, were still unavailable.",
+      "text": "BilimClass said on Dec 3, 2026 that it had restored several functions, but not yet all of them.",
       "claim_id": "c014"
     }
   ],
