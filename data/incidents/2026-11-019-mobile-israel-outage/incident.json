@@ -19,7 +19,7 @@
     "state": "back",
     "claim_id": "c004"
   },
-  "status": "resolved",
+  "status": "monitoring",
   "incident_date": "2026-11-30",
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by 019 Mobile, Telzar, Israel's Ministry of Communications, Ogen, GeoCables, any news outlet, or anyone else named.",
   "main_question_id": "q001",
@@ -27,7 +27,7 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "A mobile network used across Israel: 019 Mobile customers nationwide lost calls and mobile data for several hours on the morning of Nov 30. The company has not said how many customers were affected.",
-  "who_is_affected": "019 Mobile customers across Israel, who could not make or receive calls or use mobile data from the early hours of Nov 30 until about 9:30 AM Israel time. Service is back. Nothing published says customers' accounts or data were affected.",
+  "who_is_affected": "019 Mobile customers across Israel, who lost calls and mobile data early on Nov 30 until about 9:30 AM Israel time. Service is back. ice reported on Dec 12 that 019 is giving them double data for a month. Nothing published says accounts or data were affected.",
   "known": [
     {
       "text": "019 Mobile customers across Israel could not make or receive calls or use mobile data on the morning of Nov 30, and the company's website went down.",
