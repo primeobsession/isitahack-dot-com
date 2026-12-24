@@ -2,3 +2,4 @@ event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,note
 t001,2026-12-20,,,stated,The bank detects outside attempts on web banking and its assistant and suspends functions,c001,
 t002,2026-12-21,,,stated,The regulator says the bank reported a hacker attack and asks for a report by Dec 30,c004,
 t003,2026-12-21,,,stated,"The bank is reported to say the attackers may hold some customer information, from a source still being investigated",c010,
+t004,2026-12-24,,,stated,The bank has a notice up that web banking login will be paused from Dec 25 to 27,c012,The notice is read on Dec 24; it carries no posting time.
