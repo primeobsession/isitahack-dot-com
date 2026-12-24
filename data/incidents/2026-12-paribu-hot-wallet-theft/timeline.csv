@@ -1,0 +1,5 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-12-22,,Evening,stated,A security incident hits Paribu's hot wallets,c001,
+t002,2026-12-23T00:24:00+03:00,,,stated,Paribu's status page says deposits and withdrawals are paused for security,c006,
+t003,2026-12-23T05:17:00+03:00,,,stated,Deposits restart,c006,
+t004,2026-12-23T20:26:00+03:00,,,stated,The status page says deposits and withdrawals are open,c006,
