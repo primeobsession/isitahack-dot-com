@@ -1,0 +1,92 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-maybank2u-website-shutdown",
+  "title": "Maybank2u website shutdown, Malaysia, Dec 2026",
+  "also_called": [
+    "the Maybank2u outage",
+    "the Maybank2u maintenance"
+  ],
+  "subject": {
+    "name": "Maybank",
+    "kind": "finance",
+    "about": "Maybank, the trading name of Malayan Banking Berhad, is a banking and financial services group based in Kuala Lumpur. Maybank2u is its online banking website.",
+    "about_url": "https://www.maybank.com/en/about-us.page"
+  },
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "incident_date": "2026-12-23",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Maybank, Bank Negara Malaysia, The Star, SoyaCincau, Bernama or anyone else named.",
+  "size": "Large",
+  "size_basis": "Maybank is described as Malaysia's largest lender by assets, and its personal banking website is off over Christmas. The mobile app still works, by the bank's account.",
+  "who_is_affected": "Personal banking customers who use the Maybank2u website. The bank says the MAE app, self-service machines and branches are still available. Be wary of messages or calls asking for your password or codes.",
+  "known": [
+    {
+      "text": "The Maybank2u personal banking website is unavailable, and the bank has given 8 a.m. on Dec 26 as the time it stays off until.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Maybank announced nightly shutdowns of the website, 10 p.m. to 8 a.m., until Jan 4, 2027.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether Maybank itself has been attacked.",
+      "question_id": "q001"
+    },
+    {
+      "text": "Which cyber incidents the bank means."
+    }
+  ],
+  "figures": [
+    {
+      "value": "8 a.m., Dec 26",
+      "label": "Website off until",
+      "claim_id": "c001"
+    }
+  ],
+  "service": {
+    "state": "down",
+    "claim_id": "c001"
+  },
+  "no_photo": "Looked on Flickr (reuse licences): pictures of Menara Maybank are under 1200 pixels wide. Maybank's site did not load for a screenshot. Wikimedia Commons refused requests on Dec 24, so look there again.",
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "event",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Why is it down?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What still works, and is money safe?",
+      "group": "money",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What else is going on?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null
+}
