@@ -1,0 +1,111 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-yahoo-mail-sign-in-outage",
+  "title": "Yahoo Mail sign-in outage, Dec 24 2026",
+  "also_called": [
+    "Yahoo Mail down on Christmas Eve",
+    "Yahoo and AOL mail outage",
+    "cannot sign in to Yahoo"
+  ],
+  "subject": {
+    "name": "Yahoo Mail",
+    "kind": "online-service",
+    "about": "Yahoo Mail is Yahoo's email service. People use it to send, receive and store email on the web and in apps.",
+    "about_url": "https://help.yahoo.com/kb/new-mail-for-desktop/overview-yahoo-mail-sln28078.html"
+  },
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "service": {
+    "state": "down",
+    "claim_id": "c001"
+  },
+  "incident_date": "2026-12-24",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Yahoo, AOL, Downdetector, teltarif.de, The News International, USA Today or anyone else named.",
+  "size": "Large",
+  "size_basis": "Yahoo Mail is a widely used email service, and outlets reported thousands of complaints from several countries. Yahoo's notice mentions only some users in the European Union and gives no number.",
+  "who_is_affected": "People who cannot sign in to their Yahoo accounts. Yahoo's notice names users in the EU; outlets reported complaints from the UK, the US and elsewhere too. Yahoo's notice does not ask anyone to change a password. Treat unexpected messages offering to restore your account with care.",
+  "known": [
+    {
+      "text": "Yahoo says some EU users are having trouble signing into their accounts and that it is working to fix it.",
+      "claim_id": "c001"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What caused the problem.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Whether it was a cyberattack. Yahoo's notice says nothing either way."
+    },
+    {
+      "text": "How many people are affected, and whether users outside the EU are part of the same fault."
+    },
+    {
+      "text": "When it will be fixed."
+    }
+  ],
+  "figures": [
+    {
+      "value": "7,000+",
+      "label": "Downdetector reports",
+      "detail": "As read by The News; reports, not a count of people",
+      "claim_id": "c003"
+    }
+  ],
+  "images": [
+    {
+      "id": "yahoo-help-notice",
+      "title": "Yahoo's notice on its help page",
+      "file": "images/yahoo-help-notice.jpg",
+      "alt": "The Yahoo Mail help page with an orange notice saying some EU users are having issues signing into their Yahoo accounts and that Yahoo is working to resolve it.",
+      "caption": "Screenshot of Yahoo's notice on its help page, Dec 24, 2026",
+      "credit": "Yahoo, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "ef9fcf557d85a7e88f18a2013088174b184e9edcbc282a4804224065840e5536",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "lead_image": "yahoo-help-notice",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what-happened",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was it a cyberattack?",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What caused it?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who is affected?",
+      "group": "impact",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ]
+}
