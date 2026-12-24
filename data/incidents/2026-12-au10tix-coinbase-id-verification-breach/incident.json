@@ -23,8 +23,8 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "Coinbase is one of the world's largest cryptocurrency exchanges, and the data exposed is the ID documents its customers used to sign up. It has not given a total; one state filing counts 17,382 Texans. Which other AU10TIX customers were hit, and how many people in all, is not known.",
-  "who_is_affected": "Coinbase customers who received a notice letter dated Dec 18, 2026, and customers of other businesses that use AU10TIX, which have not been named. Their ID details could be used to impersonate them or make scam messages convincing. Coinbase says funds and logins were not affected.",
+  "size_basis": "Coinbase is one of the world's largest cryptocurrency exchanges, and the data exposed is the ID documents its customers used to sign up. It has not given a total; one state filing counts 17,382 Texans. How many people were affected in all is not known.",
+  "who_is_affected": "Coinbase customers sent a notice dated Dec 18, 2026 and, news reports say, some customers of Saxo and Payoneer. Other AU10TIX customers may not yet be known. Stolen ID details could be used for impersonation or convincing scams. Coinbase says funds and logins were not affected.",
   "known": [
     {
       "text": "AU10TIX says an attacker exploited a vulnerability in its platform and reached identity verification data of a limited number of its customer organisations; it found this on Nov 25, 2026.",
@@ -49,7 +49,7 @@
       "question_id": "q004"
     },
     {
-      "text": "Which other AU10TIX customers were affected. AU10TIX has not named them.",
+      "text": "Which other AU10TIX customers were affected. AU10TIX has not named any.",
       "question_id": "q005"
     },
     {
