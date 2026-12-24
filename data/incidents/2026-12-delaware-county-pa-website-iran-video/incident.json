@@ -15,14 +15,14 @@
   "incident_type": "attack",
   "answer_group": "hack-reported",
   "service": {
-    "state": "partly-back",
-    "claim_id": "c010"
+    "state": "back",
+    "claim_id": "c011"
   },
   "incident_date": "2026-12-21",
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by Delaware County, CBS News Philadelphia, The Philadelphia Inquirer, 6abc, PhillyVoice or anyone else named.",
   "size": "Local",
   "size_basis": "One county government's website. The county says its critical systems kept running; nobody outside the county has checked that.",
-  "who_is_affected": "Residents who use delcopa.gov for county information and services. On Dec 22, 2026, the county's All Access Center was taking questions by phone.",
+  "who_is_affected": "Residents who use delcopa.gov for county information and services. The county says public access to the site was restored on Dec 23, 2026.",
   "known": [
     {
       "text": "Delaware County took its website, delcopa.gov, offline on Monday, Dec 21, 2026.",
@@ -33,8 +33,8 @@
       "claim_id": "c002"
     },
     {
-      "text": "The website's home page was loading again early on Dec 23, 2026.",
-      "claim_id": "c010"
+      "text": "The county says public access to the website was restored on Dec 23, 2026.",
+      "claim_id": "c011"
     }
   ],
   "not_known": [
@@ -47,9 +47,6 @@
     },
     {
       "text": "Whether any residents' information was accessed."
-    },
-    {
-      "text": "Whether everything on the website works again."
     }
   ],
   "sections": [
