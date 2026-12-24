@@ -1,0 +1,110 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-dospara-customer-data-breach",
+  "title": "Dospara computer store customer data breach, Japan, Dec 2026",
+  "also_called": [
+    "the Thirdwave data leak"
+  ],
+  "subject": {
+    "name": "Dospara",
+    "kind": "other",
+    "about": "Dospara is a chain of computer shops and an online store in Japan, run by Thirdwave Co., Ltd. It sells new and used PCs and parts, buys used equipment and repairs computers.",
+    "about_url": "https://info.twave.co.jp/business/retail.html"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-18",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Thirdwave, Dospara, Yotpo or anyone else named.",
+  "size": "Large",
+  "size_basis": "The company counts 7,275,328 customers whose information may have leaked, at a computer retailer with shops across Japan and an online store.",
+  "who_is_affected": "Dospara members, safety service subscribers, buyers, people who asked for quotes or about used goods, and AI Art Grand Prix entrants, going back to 2000. The company says it is contacting them and asks people to beware of messages posing as it.",
+  "known": [
+    {
+      "text": "Thirdwave, which runs Dospara, says a third party got into its systems on Dec 18 and 19, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says information on 7,275,328 customers may have leaked.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "The data listed includes names, addresses, phone numbers, dates of birth and bank account details.",
+      "claim_id": "c003"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who got in, and how.",
+      "question_id": "q004"
+    },
+    {
+      "text": "How much of the data was actually taken. The company says the information may have leaked."
+    },
+    {
+      "text": "Whether the data has been published or misused. The company says it has not confirmed any."
+    }
+  ],
+  "figures": [
+    {
+      "value": "7,275,328",
+      "label": "Customers whose data may have leaked",
+      "detail": "The company's count",
+      "claim_id": "c002"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "event",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was involved?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has the company done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is not known?",
+      "group": "open",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "images": [
+    {
+      "id": "dospara-notice",
+      "title": "Thirdwave's notice of Dec 23, 2026",
+      "alt": "The top of a Dospara web page in Japanese, dated Dec 23, 2026, with a notice and apology about information leaking through unauthorised access",
+      "caption": "Screenshot of Thirdwave's notice on the Dospara site, Dec 23, 2026; a name has been covered",
+      "credit": "Thirdwave, screenshot by isitahack.com",
+      "source_id": "s001",
+      "rights": "screenshot",
+      "width": 1600,
+      "height": 800,
+      "file": "images/dospara-notice.jpg",
+      "sha256": "7300fcaea5437713d595087ae66854024f77d0d0a452a0be7563471b3e5f388b"
+    }
+  ],
+  "lead_image": "dospara-notice",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null
+}
