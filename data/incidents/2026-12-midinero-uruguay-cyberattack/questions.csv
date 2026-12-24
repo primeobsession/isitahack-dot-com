@@ -1,0 +1,5 @@
+question_id,kind,question_text,state,answer_text,label,claim_ids,rumor_type,what_would_settle_it,opened_at,answered_at
+q001,question,Was Midinero in Uruguay hacked?,answered,"Yes, by its own account: Midinero says a cyberattack affected some of its services. Its app and website have been down since Dec 20.",Confirmed,c001;c002,,,2026-12-23T19:45:00-05:00,2026-12-23T19:45:00-05:00
+q002,question,Is money in Midinero accounts safe?,answered,"Balances were not affected, according to Midinero and the president of the Central Bank. No outside review has been published.",Reported,c004,,A finding from the Central Bank or an outside investigation.,2026-12-23T19:45:00-05:00,2026-12-23T19:45:00-05:00
+q003,question,Did the attack reach Uruguay's banks?,answered,"No other institutions were affected, according to the Central Bank president.",Reported,c005;c006,,A written finding from the Central Bank.,2026-12-23T19:45:00-05:00,2026-12-23T19:45:00-05:00
+q004,question,"Who attacked Midinero, and how did they get in?",open,,Not established,c007;c008,,"A statement from the company, police or the Central Bank.",2026-12-23T19:45:00-05:00,
