@@ -1,0 +1,106 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-hanseatic-bank-online-banking-outage",
+  "title": "Hanseatic Bank online banking and app outage, Germany, Dec 2026",
+  "also_called": [
+    "the Hanseatic Bank app outage"
+  ],
+  "subject": {
+    "name": "Hanseatic Bank",
+    "kind": "finance",
+    "about": "Hanseatic Bank is a bank in Hamburg that offers credit cards, loans and savings accounts. It says it has more than 1 million customers; Société Générale owns 75% of it and the Otto Group 25%.",
+    "about_url": "https://www.hanseaticbank.de/ueber-uns"
+  },
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "incident_date": "2026-12-22",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Hanseatic Bank, Société Générale, the Otto Group, teltarif.de, Handelsblatt or anyone else named.",
+  "size": "Large",
+  "size_basis": "The bank says it has more than 1 million customers, and its online banking and app are both unavailable over the Christmas holidays.",
+  "who_is_affected": "Customers who use Hanseatic Bank's online banking or app. The bank says its credit cards still work for payments and cash withdrawals. Its information page lists how to reach it for urgent matters. Be wary of messages or calls asking for your password or codes.",
+  "known": [
+    {
+      "text": "Hanseatic Bank's online banking and app are unavailable.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "New online applications are also unavailable.",
+      "claim_id": "c005"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether an attack, or the fear of one, is behind the shutdown.",
+      "question_id": "q002"
+    },
+    {
+      "text": "The exact day the services will be back."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Over 1 million",
+      "label": "Customers, by the bank's count",
+      "claim_id": "c008"
+    }
+  ],
+  "service": {
+    "state": "down",
+    "claim_id": "c001"
+  },
+  "images": [
+    {
+      "id": "hanseatic-notice",
+      "title": "Hanseatic Bank's notice, Dec 24, 2026",
+      "alt": "The top of a Hanseatic Bank page in German headed Current notices, saying the bank is carrying out technical updates and that online banking and the app are temporarily unavailable",
+      "caption": "Screenshot of Hanseatic Bank's notice, Dec 24, 2026",
+      "credit": "Hanseatic Bank, screenshot by isitahack.com",
+      "source_id": "s001",
+      "rights": "screenshot",
+      "width": 1600,
+      "height": 800,
+      "file": "images/hanseatic-notice.jpg",
+      "sha256": "7b63559c3d8c0519ec5fc33420283a28bdafab7b6743181a0ba29ffaf70aaa4b"
+    }
+  ],
+  "lead_image": "hanseatic-notice",
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "event",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Why is it down?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What still works?",
+      "group": "users",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What else is going on?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null
+}
