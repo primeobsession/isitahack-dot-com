@@ -1,0 +1,98 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-endesa-supplier-customer-data-breach",
+  "title": "Endesa customer data breach at a supplier, Spain, Dec 2026",
+  "also_called": [
+    "the Endesa data breach",
+    "the Energía XXI data breach"
+  ],
+  "subject": {
+    "name": "Endesa",
+    "kind": "energy",
+    "about": "Endesa is one of Spain's largest electricity companies and also sells gas. Italy's Enel group owns most of it, and it says it serves more than 12.7 million customers.",
+    "about_url": "https://www.endesa.com/es/sobre-endesa/quienes-somos"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-09",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Endesa, Energía XXI, Enel, Xataka, Teknófilo, Mundiario, El Periódico de Ceuta or anyone else named.",
+  "size": "Large",
+  "size_basis": "Customers of one of Spain's main electricity companies had identity numbers and contact details taken. The company has not published how many.",
+  "who_is_affected": "Some customers of Endesa Energía and Energía XXI. Endesa has been writing to those affected since Dec 23. Be wary of calls, texts or emails that know your name or ID number, especially ones about a bill, a refund or a change of contract, and do not give out passwords or verification codes.",
+  "known": [
+    {
+      "text": "Endesa has told customers that an attack on a supplier let someone access and take their personal data.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The data includes names, ID numbers, phone numbers and email addresses.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many customers are affected."
+    },
+    {
+      "text": "Which supplier was attacked."
+    },
+    {
+      "text": "Who was behind the attack."
+    },
+    {
+      "text": "When the data was taken."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 9",
+      "label": "When Endesa learned of it",
+      "claim_id": "c003"
+    },
+    {
+      "value": "Dec 23",
+      "label": "Reported start of customer notices",
+      "claim_id": "c004"
+    }
+  ],
+  "no_photo": "Wikimedia Commons and Openverse refused searches on Dec 24, 2026 as too many requests, and Endesa has no public notice about the breach to show.",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "event",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has Endesa done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What else is going on?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ]
+}

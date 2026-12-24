@@ -1561,3 +1561,6 @@
 ## Notes
 - Every field is defined in format/incident.schema.json and format/tables.schema.json.
 - Preserved source material for each incident is under data/incidents/<slug>/raw/ with a sha256 MANIFEST.txt.
+- [Endesa supplier customer data breach, Spain, Dec 2026](https://isitahack.com/incidents/2026-12-endesa-supplier-customer-data-breach.md): the report as Markdown (still monitored). Built from its data folder.
+- [Endesa supplier customer data breach, Spain, Dec 2026 (HTML)](https://isitahack.com/incidents/2026-12-endesa-supplier-customer-data-breach.html): the same report as a web page.
+- [data/incidents/2026-12-endesa-supplier-customer-data-breach/](https://isitahack.com/data/incidents/2026-12-endesa-supplier-customer-data-breach/): the folder the Endesa supplier customer data breach, Spain, Dec 2026 report is built from.
