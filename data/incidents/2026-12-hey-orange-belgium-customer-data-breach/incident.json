@@ -12,9 +12,8 @@
     "about": "hey! is a mobile brand of Orange Belgium, launched in 2021, that is sold only online: its offers can only be bought on its website and its customer zone is self-service.",
     "about_url": "https://orange.prezly.com/orange-belgium-launches-hey-a-new-100-digital-brand-aimed-at-ultra-connected-customers"
   },
-  "no_photo": "Wikimedia Commons refused every search on Dec 14, 2026 (HTTP 429, twice). hey!'s website, including its security FAQ on the incident, refused our reader (403), and Orange Belgium's newsroom has no release on it, so no screenshot.",
   "incident_type": "breach",
-  "answer_group": "hack-reported",
+  "answer_group": "hack-stated",
   "status": "monitoring",
   "incident_date": "2026-12-10",
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by hey!, Orange Belgium, Orange Cyberdefense, HLN, Belga, L'Avenir, La DH, or anyone else named.",
@@ -24,10 +23,15 @@
   "size": "Regional",
   "size_basis": "29,946 customers of one mobile brand across Belgium, who ordered from hey! between 2021 and January 2023. No service went down.",
   "who_is_affected": "People who ordered from hey! between 2021 and January 2023; those affected were told individually. hey! asks them to be wary of calls, emails and texts asking for personal or bank details, especially any that mention hey!.",
-  "known": [],
+  "known": [
+    {
+      "text": "hey! says intruders got into one of its platforms and copied the personal data of a limited number of customers.",
+      "claim_id": "c001"
+    }
+  ],
   "not_known": [
     {
-      "text": "Orange Belgium's own statement: it is known only through the Belga news agency, and hey!'s security page could not be read.",
+      "text": "Whether anyone besides Orange Belgium's reported statement supports the figure of 29,946 customers: hey!'s own page gives no number.",
       "question_id": "q001"
     },
     {
@@ -44,13 +48,13 @@
       "value": "29,946",
       "label": "Customers whose data was copied",
       "detail": "Orders from 2021 to January 2023",
-      "claim_id": "c001"
+      "claim_id": "c008"
     },
     {
       "value": "Dec 10, 2026",
       "label": "Breach announced",
       "detail": "By Orange Belgium",
-      "claim_id": "c001"
+      "claim_id": "c008"
     }
   ],
   "sections": [
@@ -93,5 +97,21 @@
       "type": "timeline",
       "title": "Timeline of the hey! data breach"
     }
-  ]
+  ],
+  "images": [
+    {
+      "id": "hey-notice",
+      "title": "hey!'s notice about the data incident",
+      "alt": "A hey! web page headed, in French, that protecting customers' data is its priority, followed by text about a fraudulent intrusion",
+      "caption": "Screenshot of hey!'s notice, read Dec 24, 2026",
+      "credit": "hey!, screenshot by isitahack.com",
+      "source_id": "s004",
+      "sha256": "6188154a7c1ed620dec08d737f70f0d94ce7c9abfbbb19c91d8d57631142852f",
+      "width": 1600,
+      "height": 800,
+      "file": "images/hey-notice.jpg",
+      "rights": "screenshot"
+    }
+  ],
+  "lead_image": "hey-notice"
 }
