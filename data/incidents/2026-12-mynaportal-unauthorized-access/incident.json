@@ -21,13 +21,13 @@
   },
   "status": "monitoring",
   "incident_date": "2026-12-19",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Digital Agency, the Government of Japan, Mitaka City, Suginami City, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Digital Agency, the Japan Pension Service, the Government of Japan, Mitaka City, Suginami City, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Nation-level",
   "size_basis": "Mynaportal is the national government's online window for services used across Japan, and many of its online applications have been stopped since Dec 19, 2026. How many people's data, if any, was affected is not known.",
-  "who_is_affected": "People in Japan who use Mynaportal to apply online for moving, passports, pensions or company set-up: use a counter if in a hurry. Naha, Koriyama, Tarui and Suginami ward report trouble seeing some earlier applications. Asahi reports no effect on using the My Number Card for health insurance.",
+  "who_is_affected": "People in Japan who apply online through Mynaportal for moving, passports, pensions or company set-up, including employers filing pension forms: use a counter if in a hurry. Some towns report trouble seeing earlier applications. Asahi reports health insurance card use is unaffected.",
   "known": [
     {
       "text": "Japan's Digital Agency says it detected unauthorized access on Dec 19, 2026 to two systems reached through Mynaportal: local-government e-applications and the company-formation one-stop service.",
