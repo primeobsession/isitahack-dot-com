@@ -1,0 +1,116 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-nhg-health-singapore-patient-data-breach",
+  "title": "NHG Health customer system breach, Singapore, 2026",
+  "also_called": [
+    "the NHG Health data breach",
+    "the NHG Health and Synapxe breach"
+  ],
+  "subject": {
+    "name": "NHG Health",
+    "kind": "health",
+    "about": "NHG Health is one of Singapore's public healthcare providers, covering the central and north of the country. Its system includes Tan Tock Seng Hospital, Khoo Teck Puat Hospital and NHG Polyclinics.",
+    "about_url": "https://www.moe.gov.sg/sgis/sponsoring-organisations/industries/healthcare-administrators/nhg-health"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-24",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by NHG Health, Synapxe, Singapore's Ministry of Health, AsiaOne, The Straits Times, Yahoo, Reuters, The Star, Bernama, Free Malaysia Today or anyone else named.",
+  "size": "Large",
+  "size_basis": "NHG Health and Synapxe say the information of about 1.1 million people was accessed, in one of Singapore's public healthcare systems.",
+  "who_is_affected": "About 1.1 million people whose details were in NHG Health's customer management system. NHG Health and Synapxe ask the public to watch for identity fraud and phishing, and to check any unexpected call or message through official contact details.",
+  "known": [
+    {
+      "text": "NHG Health's customer management system was accessed without authorisation, and the information of about 1.1 million people was accessed.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The accessed information includes names, contact details, national ID numbers, ages and codes for chronic diseases.",
+      "claim_id": "c003"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who got in."
+    },
+    {
+      "text": "Exactly how the access happened; NHG Health and Synapxe say this is still being investigated.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Whether any information was copied out or misused."
+    }
+  ],
+  "figures": [
+    {
+      "value": "1.1 million",
+      "label": "People whose information was accessed",
+      "claim_id": "c001"
+    },
+    {
+      "value": "3",
+      "label": "Times accessed, Aug and Sep 2026",
+      "claim_id": "c002"
+    },
+    {
+      "value": "Dec 22",
+      "label": "Detected",
+      "claim_id": "c002"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "event",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What information was accessed?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How did it happen?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has been done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "images": [
+    {
+      "id": "ttsh-courtyard",
+      "title": "A courtyard at Tan Tock Seng Hospital, Singapore",
+      "file": "images/ttsh-courtyard.jpg",
+      "alt": "A planted courtyard in the rain beside a multi-storey hospital building",
+      "caption": "A courtyard at Tan Tock Seng Hospital, one of NHG Health's hospitals; the breach was of a cloud computer system, not of this building",
+      "credit": "Qingwu Zhou, CC BY-SA 3.0, via Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:TTSH_-_panoramio.jpg",
+      "rights": "licensed",
+      "width": 1920,
+      "height": 1434,
+      "sha256": "2bb3a5df648c4d907458b537e48c27a2ae479874a7f9a065379f8ebdc93f6939"
+    }
+  ],
+  "lead_image": "ttsh-courtyard"
+}
