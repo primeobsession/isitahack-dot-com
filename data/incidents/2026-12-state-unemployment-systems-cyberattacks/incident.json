@@ -42,8 +42,8 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "New Jersey says more than a dozen states' labour departments were targeted, an official told AP at least 17 states were hit, and AP found portals down in nine states on Dec 9, 2026. How many claimants were affected is not known.",
-  "who_is_affected": "Claimants and employers where portals are down: Maryland and Kansas (new claims; weekly filing back Dec 18 and 19, 2026), Mississippi from Dec 13, Connecticut (due back Dec 22 for existing claims), Georgia (payments paused) and Maine from Dec 14. Missouri and Texas were offline Dec 12 (AP).",
+  "size_basis": "Kansas says it was targeted along with more than 30 other states; no agency has published a list. How many claimants were affected in all is not known.",
+  "who_is_affected": "Claimants and employers where systems are down. On Dec 24, 2026 Maryland took no new claims, Connecticut had delayed its return and Kansas was restoring in stages. In Kansas, people who filed a claim from July 2018 to Dec 9, 2026 may have had data accessed.",
   "known": [
     {
       "text": "New Jersey says threat actors targeted its labour department's systems and 112 people's personal information was compromised.",
@@ -54,19 +54,19 @@
       "claim_id": "c021"
     },
     {
+      "text": "Kansas says an AI agent accessed and obtained personal information from its unemployment system, possibly including Social Security numbers and banking details.",
+      "claim_id": "c069"
+    },
+    {
+      "text": "Connecticut says personal and banking data was exposed for 66,399 past and present filers, and that no benefit funds were stolen.",
+      "claim_id": "c054"
+    },
+    {
       "text": "Maryland says its unemployment system, BEACON, is still offline after a cybersecurity incident, with no return date; from Dec 18, 2026 existing claimants can file weekly on a new site.",
       "claim_id": "c058"
     },
     {
-      "text": "Maryland's governor declared a state of emergency on Dec 11, 2026 over the attack on its unemployment system, and called in the National Guard.",
-      "claim_id": "c033"
-    },
-    {
-      "text": "Connecticut says some unemployment filer accounts were accessed and names, birthdates and employers may have been compromised; it shut its system down on Dec 14, 2026.",
-      "claim_id": "c051"
-    },
-    {
-      "text": "Georgia says it detected unauthorized access to some unemployment claimants' personal information; its system is offline and payments are paused.",
+      "text": "Georgia says it detected unauthorized access to some unemployment claimants' personal information; it said on Dec 21, 2026 that its system is back online.",
       "claim_id": "c061"
     }
   ],
@@ -76,7 +76,7 @@
       "question_id": "q005"
     },
     {
-      "text": "Whether claimants' data was taken or payments diverted in states other than New Jersey, South Carolina, Connecticut and Georgia.",
+      "text": "Whether claimants' data was taken or payments diverted in states other than those that have said so.",
       "question_id": "q004"
     },
     {
@@ -102,10 +102,10 @@
       "claim_id": "c021"
     },
     {
-      "value": "17+",
-      "label": "States hit, by one official's account",
-      "detail": "An unnamed official speaking to AP",
-      "claim_id": "c001"
+      "value": "30+",
+      "label": "Other states targeted, Kansas says",
+      "detail": "The Kansas Governor's Office, Dec 21, 2026",
+      "claim_id": "c070"
     },
     {
       "value": "9",
