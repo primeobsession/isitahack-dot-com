@@ -27,7 +27,7 @@
   "verdict_approved_at": null,
   "size": "Regional",
   "size_basis": "One hosting provider, but the attacker could reach every customer's data and took their passwords and keys. alwaysdata has not said how many customers it has, and whether any customer's own users were affected is not known.",
-  "who_is_affected": "Every alwaysdata customer. Renew all passwords, SSH keys and keys for outside services stored on alwaysdata, turn on two-factor sign-in, and check files and databases for changes made on Dec 15 and 16, 2026.",
+  "who_is_affected": "Every alwaysdata customer. Renew all passwords, including mailbox passwords, SSH keys and keys for outside services stored on alwaysdata, turn on two-factor sign-in, and check files and databases for changes made on Dec 15 and 16, 2026.",
   "known": [
     {
       "text": "alwaysdata says an attacker was inside its infrastructure from 6:55 a.m. on Dec 15, 2026 until about 1:30 p.m. on Dec 16, Paris time.",
@@ -42,8 +42,8 @@
       "claim_id": "c003"
     },
     {
-      "text": "alwaysdata says all suspended services were restored on Dec 17.",
-      "claim_id": "c006"
+      "text": "alwaysdata says the attacker logged in to mailboxes that had an open webmail session.",
+      "claim_id": "c020"
     },
     {
       "text": "alwaysdata tells every customer to renew all secrets stored on its servers.",
