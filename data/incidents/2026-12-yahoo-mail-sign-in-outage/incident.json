@@ -14,10 +14,10 @@
     "about_url": "https://help.yahoo.com/kb/new-mail-for-desktop/overview-yahoo-mail-sln28078.html"
   },
   "incident_type": "outage",
-  "answer_group": "unclear",
+  "answer_group": "no-sign-of-hack",
   "service": {
-    "state": "down",
-    "claim_id": "c001"
+    "state": "partly-back",
+    "claim_id": "c008"
   },
   "incident_date": "2026-12-24",
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by Yahoo, AOL, Downdetector, teltarif.de, The News International, USA Today or anyone else named.",
@@ -26,23 +26,23 @@
   "who_is_affected": "People who cannot sign in to their Yahoo accounts. Yahoo's notice names users in the EU; outlets reported complaints from the UK, the US and elsewhere too. Yahoo's notice does not ask anyone to change a password. Treat unexpected messages offering to restore your account with care.",
   "known": [
     {
-      "text": "Yahoo says some EU users are having trouble signing into their accounts and that it is working to fix it.",
+      "text": "Yahoo's help page says some EU users are having trouble signing into their accounts and that it is working to fix it.",
       "claim_id": "c001"
     }
   ],
   "not_known": [
     {
-      "text": "What caused the problem.",
+      "text": "Whether anyone outside Yahoo confirms the power outage.",
       "question_id": "q002"
     },
     {
-      "text": "Whether it was a cyberattack. Yahoo's notice says nothing either way."
+      "text": "Whether AOL's reported problems had the same cause."
     },
     {
       "text": "How many people are affected, and whether users outside the EU are part of the same fault."
     },
     {
-      "text": "When it will be fixed."
+      "text": "When every user will have access again."
     }
   ],
   "figures": [
