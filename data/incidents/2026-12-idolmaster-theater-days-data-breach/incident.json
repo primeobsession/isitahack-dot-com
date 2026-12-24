@@ -1,0 +1,102 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-idolmaster-theater-days-data-breach",
+  "title": "Idolmaster Million Live! Theater Days data breach, Japan, Dec 2026",
+  "also_called": [
+    "the Million Live breach",
+    "the Mirishita leak"
+  ],
+  "subject": {
+    "name": "Theater Days",
+    "kind": "online-service",
+    "about": "THE IDOLM@STER Million Live! Theater Days is a free-to-play smartphone game from Bandai Namco Entertainment, in which players produce a troupe of idol singers and play rhythm games.",
+    "about_url": "https://millionlive-theaterdays.idolmaster-official.jp/"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-17",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Bandai Namco Entertainment, ITmedia or anyone else named.",
+  "size": "Large",
+  "size_basis": "Bandai Namco says the leak covers up to about 500,000 accounts of a smartphone game.",
+  "who_is_affected": "Players of the game. The company says names, addresses, phone numbers, email addresses, login passwords and card numbers were not in the leaked data, and that it is preparing to notify the people affected. It asks customers to ignore contact they do not expect and not to open suspicious links.",
+  "known": [
+    {
+      "text": "Bandai Namco says someone got into the game's development environment and customer information leaked.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The company says up to about 500,000 accounts are affected.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How the intruder got in."
+    },
+    {
+      "text": "Who did it.",
+      "question_id": "q003"
+    }
+  ],
+  "figures": [
+    {
+      "value": "About 500,000",
+      "label": "Accounts affected at most, company says",
+      "claim_id": "c002"
+    },
+    {
+      "value": "Dec 17",
+      "label": "When the access was found",
+      "claim_id": "c001"
+    }
+  ],
+  "images": [
+    {
+      "id": "bandai-namco-notice",
+      "title": "Bandai Namco's notice, Dec 23, 2026",
+      "alt": "A Japanese notice on a red background, headed with the name of the game Theater Days and an information leak from unauthorised access, dated Dec 23, 2026",
+      "caption": "Screenshot of Bandai Namco's notice, Dec 23, 2026",
+      "credit": "Bandai Namco Entertainment, screenshot by isitahack.com",
+      "source_id": "s001",
+      "rights": "screenshot",
+      "width": 1600,
+      "height": 800,
+      "file": "images/bandai-namco-notice.jpg",
+      "sha256": "11861930a8dca1b1241aa3b34ccfb0dcba236036da3120e89174861a6528e167"
+    }
+  ],
+  "lead_image": "bandai-namco-notice",
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "event",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data leaked?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has the company done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null
+}

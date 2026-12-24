@@ -1,0 +1,4 @@
+question_id,kind,question_text,state,answer_text,label,claim_ids,rumor_type,what_would_settle_it,opened_at,answered_at
+q001,question,Was the Idolmaster Theater Days game hacked?,answered,"Yes, by its own account: Bandai Namco says someone got into the game's development environment and customer information leaked, from up to about 500,000 accounts. It has not said how they got in or who did it.",Confirmed,c001;c002,,,2026-12-24T05:33:22-05:00,2026-12-24T05:33:22-05:00
+q002,question,Were passwords or card numbers leaked from Theater Days?,answered,"No, according to Bandai Namco, which also says names, addresses, phone numbers and email addresses were not included. Nobody outside the company has checked this.",Reported,c004,,,2026-12-24T05:33:22-05:00,2026-12-24T05:33:22-05:00
+q003,question,Who got into the Theater Days development environment?,open,,Not established,c001,,A statement from the company or police naming who did it.,2026-12-24T05:33:22-05:00,
