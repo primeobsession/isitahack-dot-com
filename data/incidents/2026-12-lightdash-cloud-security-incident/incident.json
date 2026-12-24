@@ -38,7 +38,7 @@
   "verdict_approved_at": null,
   "size": "Regional",
   "size_basis": "Lightdash is a business tool used by many organisations, and it says export files from 47 customer organisations were downloaded. How many people's data those files held is not known.",
-  "who_is_affected": "Businesses that use Lightdash Cloud, offline in the US and EU from Dec 7 until early Dec 8, 2026. Lightdash says it has contacted the affected customers, among them 47 organisations whose files were downloaded. All users must log in again; self-hosted users should upgrade to 3.550.7 or later.",
+  "who_is_affected": "Businesses that use Lightdash Cloud, offline in the US and EU from Dec 7 until early Dec 8, 2026. Lightdash says it has contacted the affected customers, among them 47 organisations whose files were downloaded. All users must log in again; self-hosted users should upgrade to 3.551.0 or later.",
   "known": [
     {
       "text": "Lightdash says it found unauthorised access to parts of Lightdash Cloud at 10 p.m. UTC on Dec 6, 2026.",
@@ -87,11 +87,11 @@
     {
       "value": "3",
       "label": "Ways the attacker got in",
-      "detail": "Two flaws, and a third not yet described",
+      "detail": "Three flaws, all named in its Dec 15 report",
       "claim_id": "c004"
     },
     {
-      "value": "3.550.7",
+      "value": "3.551.0",
       "label": "Version self-hosted users should run",
       "detail": "Or later, Lightdash recommends",
       "claim_id": "c023"

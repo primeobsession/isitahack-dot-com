@@ -4,7 +4,7 @@ s002,https://status.lightdash.com/,Lightdash status page: current state of Light
 s003,https://www.lightdash.com/,Lightdash home page,1,lightdash,,2026-12-16T14:23:07-05:00,,ok,2026-12-16T14:23:07-05:00
 s004,https://www.lightdash.com/lightdash-security,Lightdash security page,1,lightdash,,2026-12-16T14:23:07-05:00,,ok,2026-12-16T14:23:07-05:00
 s005,https://www.lightdash.com/customer-stories,Lightdash customer stories,1,lightdash,,2026-12-16T14:23:07-05:00,,ok,2026-12-16T14:23:07-05:00
-s006,https://www.lightdash.com/blog/incident-report-december-6,"Lightdash: Incident report: December 6 attack (last updated Dec 8, 17:00 UTC)",1,lightdash,2026-12-08,2026-12-16T14:23:07-05:00,,ok,2026-12-16T14:23:07-05:00
+s006,https://www.lightdash.com/blog/incident-report-december-6,"Lightdash: Incident report: December 6 attack (last updated Dec 8, 17:00 UTC)",1,lightdash,2026-12-08,2026-12-24T13:16:30-05:00,,ok,2026-12-24T13:16:30-05:00
 s007,https://github.com/lightdash/lightdash/security/advisories/GHSA-xrw9-27fh-f28w,Lightdash advisory: BigQuery connections could expose the server's Google credentials,1,lightdash,2026-12-08,2026-12-16T14:23:18-05:00,,ok,2026-12-16T14:23:18-05:00
 s008,https://github.com/lightdash/lightdash/security/advisories/GHSA-r366-33mp-92px,Lightdash advisory: DuckDB queries could read server files and credentials,1,lightdash,2026-12-08,2026-12-16T14:23:18-05:00,,ok,2026-12-16T14:23:18-05:00
 s009,https://github.com/lightdash/lightdash/security/advisories/GHSA-mv92-wghg-v962,Lightdash advisory: Image/PDF exports could expose user sessions and the host network,1,lightdash,2026-12-11,2026-12-16T14:23:37-05:00,,ok,2026-12-16T14:23:37-05:00
