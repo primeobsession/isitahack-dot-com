@@ -13,8 +13,8 @@
     "about_url": "https://www.bawaggroup.com/en/about-us"
   },
   "lead_image": "easybank-home",
-  "incident_type": "outage",
-  "answer_group": "unclear",
+  "incident_type": "attack",
+  "answer_group": "hack-stated",
   "service": {
     "state": "back",
     "claim_id": "c003"
@@ -30,6 +30,10 @@
   "who_is_affected": "Customers of easybank, BAWAG and PayLife in Austria, who could not use the banking apps or online banking for several hours on Dec 21, 2026. Cards and shop payments kept working, BAWAG says. TechnikNews advises ignoring the message and not entering data or following links in it.",
   "known": [
     {
+      "text": "easybank told customers that outsiders got unauthorised access and sent the messages.",
+      "claim_id": "c005"
+    },
+    {
       "text": "easybank app users received push messages reading \"ARX10868 Test\" and \"ARX10868 Angreifer-kontrollierter Inhalt\" (attacker-controlled content) from around midday on Dec 21, 2026.",
       "claim_id": "c001"
     },
@@ -44,11 +48,11 @@
   ],
   "not_known": [
     {
-      "text": "What sent the messages, and whether anyone got into the bank's systems.",
-      "question_id": "q001"
+      "text": "How the outsiders got access, and who they are.",
+      "question_id": "q006"
     },
     {
-      "text": "Whether customer data on the bank's side was affected. BAWAG has spoken only about customers' devices.",
+      "text": "Whether customer data was reached. The bank's word that accounts were not affected has not been checked by anyone else.",
       "question_id": "q003"
     },
     {
@@ -121,8 +125,8 @@
       "id": "easybank-home",
       "title": "easybank's home page, Dec 21, 2026",
       "file": "images/easybank-home.jpg",
-      "alt": "The top of easybank's home page with its green logo, a menu and a promotion for a metal bank card. easybank has published no notice about the incident.",
-      "caption": "Screenshot of easybank's home page, Dec 21, 2026. The bank has published no notice about the incident.",
+      "alt": "The top of easybank's home page with its green logo, a menu and a promotion for a metal bank card. It shows no notice about the incident.",
+      "caption": "Screenshot of easybank's home page, Dec 21, 2026, which showed no notice about the incident.",
       "credit": "easybank, screenshot by isitahack.com",
       "rights": "screenshot",
       "source_id": "s001",
