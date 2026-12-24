@@ -1,0 +1,7 @@
+claim_id,group,claim_text,summary,detail,label,source_ids,why_it_supports,notes,last_checked
+c001,event,"A system failure hit the registers at Seiyu stores from the night of Dec 23 to the morning of Dec 24, 2026",Two Sendai broadcasters reported it.,,Confirmed,s001;s002,Two broadcasters' own reports.,,2026-12-24T09:37:11-05:00
+c002,event,"Credit card and barcode payments could not be used at affected stores, TBC reported",TBC attributes the account to the company that runs Seiyu.,,Reported,s002,One broadcaster's report.,,2026-12-24T09:37:11-05:00
+c003,event,"Some stores closed for a time, khb reported",khb said the failure hit all stores; TBC said some stores across the country.,,Reported,s001;s002,khb reported the closures; TBC gave a narrower account of how many stores had the failure.,,2026-12-24T09:37:11-05:00
+c005,cause,The company that runs Seiyu says the failure was not caused by unauthorised access,Nobody outside the company has checked this.,,Reported,s002,"A reassurance from the company, as TBC reported it.",,2026-12-24T09:37:11-05:00
+c006,cause,The company said the cause was still being investigated,As of the afternoon of Dec 24.,,Reported,s002,TBC's report of what the company said.,,2026-12-24T09:37:11-05:00
+c004,back,"All Seiyu stores were working again by the morning of Dec 24, 2026",Both broadcasters reported that service was restored.,,Confirmed,s001;s002,Two broadcasters' own reports.,,2026-12-24T09:37:11-05:00
