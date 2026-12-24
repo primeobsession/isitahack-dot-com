@@ -1,4 +1,6 @@
 event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
 t001,2026-12-01,,Early December 2026,approximate,Rolex confirms that personal data was breached after unauthorised access to some of its systems,c001,"Rolex gives only 'early December'; Dec 1 is a placeholder, the day is not known."
 t002,2026-12-18,,"Friday, Dec 18, 2026",stated,Rolex emails affected customers about the breach and warns them about phishing,c002,Date from Coronet's report that the email was sent on Friday.
-t003,2026-12-19T10:46:29+00:00,,,stated,"Swiss outlets report the breach; a Rolex spokeswoman confirms it to Blick and to Le Temps",c001,Time of Nau.ch's report.
+t003,2026-12-19T10:46:29+00:00,,,stated,Swiss outlets report the breach; a Rolex spokeswoman confirms it to Blick and to Le Temps,c001,Time of Nau.ch's report.
+t004,2026-12-16,,"Wednesday, Dec 16, 2026",stated,Hong Kong's privacy commissioner receives a data breach notification about the incident,c014,
+t005,2026-12-23T17:13:00+08:00,,,stated,"Hong Kong's privacy commissioner is reported saying about 157,050 people may be affected",c014,Time of HK01's report.

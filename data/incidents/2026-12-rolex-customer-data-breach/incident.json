@@ -19,7 +19,7 @@
       "title": "Rolex headquarters building, Geneva",
       "file": "images/rolex-headquarters-geneva.jpg",
       "alt": "A green glass office building with the Rolex name on its roof rises above a band of trees, with mountains and a blue sky behind it.",
-      "caption": "Rolex's headquarters in Geneva, seen from Lancy in October 2020. Rolex has not said where the systems that were reached are located.",
+      "caption": "Rolex's headquarters in Geneva, seen from Lancy in October 2020.",
       "credit": "Guilhem Vellut, CC BY 2.0, via Wikimedia Commons",
       "rights": "licensed",
       "source_url": "https://commons.wikimedia.org/wiki/File:Rolex_headquarters_@_Promenade_Nicolas_Bouvier_@_Lancy_(50516280087).jpg",
@@ -32,13 +32,13 @@
   "answer_group": "hack-stated",
   "status": "monitoring",
   "incident_date": "2026-12-01",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Rolex, the Swiss Federal Data Protection and Information Commissioner, the Federal Office for Cyber Security, Le Temps, Blick, Nau.ch, t-online, Coronet, the Tages-Anzeiger, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Rolex, the Swiss Federal Data Protection and Information Commissioner, the Federal Office for Cyber Security, Le Temps, Blick, Nau.ch, t-online, Coronet, Hong Kong's Privacy Commissioner for Personal Data, Microsoft, HK01, am730, Digital Daily, China Daily, the Tages-Anzeiger, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "Rolex is one of the best-known watch brands in the world, and it says customers' personal data was taken. It has not said how many customers are affected or in which countries, so the real reach is not known.",
-  "who_is_affected": "Rolex customers who received its warning email. Rolex says their names and email addresses, and in some cases phone numbers and postal addresses, may have been taken. It advises them to be wary of unexpected emails, calls and texts that mention Rolex or the breach.",
+  "size_basis": "Rolex is one of the best-known watch brands in the world, and it says customers' personal data was taken. Hong Kong's privacy commissioner says about 157,050 people may be affected, and notices have been reported in several countries. No total has been given.",
+  "who_is_affected": "Rolex customers who received its warning. Names and contact details may have been taken, and Hong Kong's privacy commissioner says ID or passport numbers and photos may be too. Be wary of unexpected emails, calls and texts that mention Rolex or the breach.",
   "known": [
     {
       "text": "Rolex says an outsider gained unauthorised access to some of its systems, and that a personal data breach was confirmed in early December 2026.",
@@ -55,11 +55,19 @@
     {
       "text": "Rolex says it reported the breach to the Swiss Federal Data Protection and Information Commissioner.",
       "claim_id": "c009"
+    },
+    {
+      "text": "Hong Kong's privacy commissioner says about 157,050 people may be affected, a preliminary figure.",
+      "claim_id": "c014"
+    },
+    {
+      "text": "The commissioner says the data may include identity card and passport numbers, photos and financial information.",
+      "claim_id": "c015"
     }
   ],
   "not_known": [
     {
-      "text": "How many customers are affected, and in which countries.",
+      "text": "How many customers are affected in all, and in how many countries.",
       "question_id": "q004"
     },
     {
@@ -89,10 +97,10 @@
       "claim_id": "c002"
     },
     {
-      "value": "Not given",
-      "label": "Customers affected",
-      "detail": "Rolex has not given a number",
-      "claim_id": "c007"
+      "value": "About 157,050",
+      "label": "People who may be affected",
+      "detail": "Preliminary, per Hong Kong's privacy commissioner; Rolex gives no total",
+      "claim_id": "c014"
     }
   ],
   "sections": [
