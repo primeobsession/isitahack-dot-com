@@ -1,0 +1,112 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-paribu-hot-wallet-theft",
+  "title": "Paribu crypto exchange wallet theft, Turkey, Dec 2026",
+  "also_called": [
+    "the Paribu hack",
+    "the Paribu hot wallet theft"
+  ],
+  "subject": {
+    "name": "Paribu",
+    "kind": "finance",
+    "about": "Paribu is a Turkish online platform for buying and selling crypto assets, including with Turkish lira. It is run by a company of the same name in Istanbul.",
+    "about_url": "https://www.paribu.com/destek/yasal/sirket-bilgileri"
+  },
+  "incident_type": "attack",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-22",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Paribu, Cointelegraph, LOG or anyone else named.",
+  "size": "Large",
+  "size_basis": "Paribu is one of Turkey's largest crypto exchanges, with more than 7 million users according to outlets. About $13.6 million was taken, by the company's count. The company says only a limited part of its own assets is affected.",
+  "who_is_affected": "Paribu users. The company says it will cover the loss, so no customer should be out of pocket. Deposits and withdrawals were open again on the evening of Dec 23. Be wary of messages offering refunds or asking for your password or codes.",
+  "known": [
+    {
+      "text": "Paribu says a security incident on the evening of Dec 22 affected its hot wallets.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Its chief executive put the amount taken at about $13.6 million.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "Deposits and withdrawals were paused, and the status page showed them open again on the evening of Dec 23.",
+      "claim_id": "c006"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who took the money, and how.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Whether any of the money will be recovered."
+    }
+  ],
+  "figures": [
+    {
+      "value": "$13.6 million",
+      "label": "Taken, by the company's count",
+      "detail": "As stated by the chief executive",
+      "claim_id": "c003"
+    }
+  ],
+  "service": {
+    "state": "back",
+    "claim_id": "c006"
+  },
+  "images": [
+    {
+      "id": "paribu-notice",
+      "title": "Paribu's notice of Dec 23, 2026",
+      "alt": "The top of a Paribu support page in Turkish headed as a public notice about a security incident, dated Dec 23, 2026",
+      "caption": "Screenshot of Paribu's notice, Dec 23, 2026",
+      "credit": "Paribu, screenshot by isitahack.com",
+      "source_id": "s001",
+      "rights": "screenshot",
+      "width": 1600,
+      "height": 800,
+      "file": "images/paribu-notice.jpg",
+      "sha256": "2ce3aa11acdc9eff13b390fdde7cf88d5e6f933f10bc30936cf5ef5ae2a8f1a1"
+    }
+  ],
+  "lead_image": "paribu-notice",
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "event",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What about the money?",
+      "group": "money",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is the service back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is not known?",
+      "group": "open",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null
+}

@@ -1,0 +1,6 @@
+question_id,kind,question_text,state,answer_text,label,claim_ids,rumor_type,what_would_settle_it,opened_at,answered_at
+q001,question,Was the Turkish crypto exchange Paribu hacked?,answered,"Yes, by its own account: an attack on Dec 22 hit its online wallets, and its chief executive says about $13.6 million was taken. Paribu says it will cover the loss. Who did it and how is not known.",Confirmed,c001;c003,,,2026-12-23T23:27:55-05:00,2026-12-23T23:27:55-05:00
+q002,question,Did Paribu customers lose money?,answered,Paribu says no customer will bear the loss because it will cover all of it. It told Cointelegraph that some of the money taken was customers'.,Reported,c002;c004,,,2026-12-23T23:27:55-05:00,2026-12-23T23:27:55-05:00
+q003,question,How much was taken from Paribu?,answered,"About $13.6 million, according to the chief executive. Nobody outside the company has confirmed the figure.",Confirmed,c003,,,2026-12-23T23:27:55-05:00,2026-12-23T23:27:55-05:00
+q004,question,Can Paribu users deposit and withdraw again?,answered,Yes: Paribu's status page showed both open on the evening of Dec 23.,Confirmed,c006,,,2026-12-23T23:27:55-05:00,2026-12-23T23:27:55-05:00
+q005,question,"Who attacked Paribu, and how?",open,,Not established,c008,,"Paribu's promised report on the incident, or a statement from the authorities.",2026-12-23T23:27:55-05:00,
