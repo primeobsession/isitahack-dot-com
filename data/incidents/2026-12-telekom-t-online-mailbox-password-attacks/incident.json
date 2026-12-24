@@ -1,0 +1,100 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-telekom-t-online-mailbox-password-attacks",
+  "title": "Telekom t-online email attacks and blocks, Germany, Dec 2026",
+  "also_called": [
+    "the t-online mailbox block"
+  ],
+  "subject": {
+    "name": "Telekom",
+    "kind": "telecom",
+    "about": "Deutsche Telekom is one of the world's large telecommunications companies, selling mobile, fixed-line and broadband services. Its email addresses end in @t-online.de.",
+    "about_url": "https://www.telekom.com/konzernprofil"
+  },
+  "incident_type": "attack",
+  "answer_group": "unclear",
+  "incident_date": "2026-12-23",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Deutsche Telekom, t-online, WinFuture or anyone else named.",
+  "size": "Large",
+  "size_basis": "Telekom is a national provider and @t-online.de mail is used by its customers and by free users. It has not said how many mailboxes are targeted or blocked.",
+  "who_is_affected": "People whose @t-online.de mailbox Telekom has found under attack. Mail programs such as Outlook, Thunderbird or Apple Mail cannot fetch their messages until the password for email programs is changed; web and app access may also be limited.",
+  "known": [
+    {
+      "text": "Telekom says it is seeing more attacks on email mailboxes, with criminals trying to log in using stolen or easily guessed passwords.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It is blocking mail retrieval for targeted @t-online.de mailboxes.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether anyone got into any mailbox.",
+      "question_id": "q001"
+    },
+    {
+      "text": "How many mailboxes are targeted or blocked."
+    },
+    {
+      "text": "Where the passwords being tried came from.",
+      "question_id": "q003"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 23",
+      "label": "Telekom announces the blocks",
+      "claim_id": "c002"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "event",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How do I get my email back?",
+      "group": "fix",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was there a data leak at Telekom?",
+      "group": "leak",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "images": [
+    {
+      "id": "telekom-campus-bonn",
+      "title": "A Deutsche Telekom building in Bonn",
+      "alt": "A pale office building with rows of windows and an antenna mast under a blue sky",
+      "caption": "A building on Deutsche Telekom's campus on Landgrabenweg in Bonn, photographed in May 2016, long before these attacks",
+      "credit": "Sir James, CC BY 4.0, via Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2016-05-01_Bonn-Beuel-Ramersdorf_Landgrabenweg_151_TelekomCampus_(9).JPG",
+      "rights": "licensed",
+      "file": "images/telekom-campus-bonn.jpg",
+      "width": 1920,
+      "height": 1344,
+      "sha256": "bba77f5bda1c3e33ef11a368b4d69384e129065dcc44ecafa508106cf6c0b2f3"
+    }
+  ],
+  "lead_image": "telekom-campus-bonn"
+}
