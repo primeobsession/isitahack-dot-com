@@ -17,7 +17,7 @@
   "answer_group": "unclear",
   "service": {
     "state": "down",
-    "claim_id": "c003"
+    "claim_id": "c013"
   },
   "status": "monitoring",
   "incident_date": "2026-12-14",
@@ -26,8 +26,8 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Local",
-  "size_basis": "One college district, with over 28,000 students a year, whose websites, phones and computer services are offline. Whether any data was reached is not known.",
-  "who_is_affected": "Students, staff and faculty of Spokane Community College and Spokane Falls Community College, who have been unable to use the colleges' websites and network services since Dec 14, 2026. Canvas and ctcLink can be reached through links on the colleges' temporary home page.",
+  "size_basis": "One college district, with over 28,000 students a year, which took its computer services, websites and phones offline and has delayed winter quarter classes. Whether any data was reached is not known.",
+  "who_is_affected": "Students, staff and faculty of Spokane Community College and Spokane Falls Community College. Computer services were taken offline on Dec 14, 2026, and winter quarter classes now start on Jan 11, 2027. Students can register at the campuses.",
   "known": [
     {
       "text": "Spokane Colleges says it had a serious network security incident on Dec 14, 2026.",
@@ -38,8 +38,8 @@
       "claim_id": "c002"
     },
     {
-      "text": "It has set up an Emergency Operations Center at Spokane Community College.",
-      "claim_id": "c005"
+      "text": "Winter quarter classes have been delayed to Jan 11, 2027 because of the incident.",
+      "claim_id": "c012"
     }
   ],
   "not_known": [
@@ -52,7 +52,7 @@
       "question_id": "q003"
     },
     {
-      "text": "When the websites and phones will be back. On Dec 15, 2026 the colleges said it would take several more days; a spokeswoman expects everything to work by the time winter quarter classes begin.",
+      "text": "When the websites and computer services will be fully back. The colleges have given no date.",
       "question_id": "q002"
     }
   ],
@@ -64,10 +64,10 @@
       "claim_id": "c002"
     },
     {
-      "value": "Several days",
-      "label": "Expected outage",
-      "detail": "The colleges' estimate on Dec 14",
-      "claim_id": "c002"
+      "value": "Jan 11, 2027",
+      "label": "Winter quarter classes start",
+      "detail": "Delayed because of the incident",
+      "claim_id": "c012"
     }
   ],
   "images": [
