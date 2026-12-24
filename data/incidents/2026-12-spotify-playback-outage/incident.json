@@ -1,0 +1,116 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-spotify-playback-outage",
+  "title": "Spotify playback outage, Dec 24 2026",
+  "also_called": [
+    "Spotify down on Christmas Eve",
+    "Spotify songs stopping after seconds",
+    "Spotify not playing"
+  ],
+  "subject": {
+    "name": "Spotify",
+    "kind": "online-service",
+    "about": "Spotify is an audio streaming service. People use it to listen to music, podcasts and audiobooks, and it says it has 788 million users in 184 markets.",
+    "about_url": "https://newsroom.spotify.com/company-info/"
+  },
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "service": {
+    "state": "down",
+    "claim_id": "c001"
+  },
+  "incident_date": "2026-12-24",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Spotify, Sonos, Downdetector, teltarif.de, appgefahren.de, Digit or anyone else named.",
+  "size": "Large",
+  "size_basis": "Spotify is used by hundreds of millions of people, and complaints came from several countries on Christmas Eve. Spotify has not said how many people were affected.",
+  "who_is_affected": "Spotify listeners whose songs stop or will not play, reported from several countries. One German technology site found that music already downloaded to a phone still played. Spotify has not asked users to change passwords or take any other step.",
+  "known": [
+    {
+      "text": "On Dec 24, Spotify said it was aware of playback problems with its app on several platforms and was looking into them.",
+      "claim_id": "c001"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What caused the problem.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Whether it was a cyberattack. No source we read says it was, and Spotify has not ruled it out."
+    },
+    {
+      "text": "How many people were affected."
+    },
+    {
+      "text": "Whether it is fixed. Spotify's notice still said it was looking into the problem at our check on the morning of Dec 24 (US Eastern time)."
+    }
+  ],
+  "figures": [
+    {
+      "value": "7:05 AM ET",
+      "label": "Spotify acknowledged the problem",
+      "claim_id": "c001"
+    },
+    {
+      "value": "3,412",
+      "label": "US reports on Downdetector",
+      "detail": "As read by Digit; reports, not a count of people",
+      "claim_id": "c003"
+    }
+  ],
+  "images": [
+    {
+      "id": "spotify-app-on-phone",
+      "title": "Spotify on a phone",
+      "file": "images/spotify-app-on-phone.jpg",
+      "alt": "A hand holding a smartphone against a plain grey wall, the screen showing the Spotify app playing a song.",
+      "caption": "The Spotify app playing music on a smartphone (resized). Not taken during this outage.",
+      "credit": "Unsplash, CC0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Spotify_on_smartphone_(Unsplash).jpg",
+      "sha256": "34853332d0b5866d52dead428f76ca35df8c8c07b249bc3fd2722a728f653251",
+      "width": 1920,
+      "height": 1280
+    }
+  ],
+  "lead_image": "spotify-app-on-phone",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what-happened",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was it a cyberattack?",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What caused it?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who is affected?",
+      "group": "impact",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ]
+}
