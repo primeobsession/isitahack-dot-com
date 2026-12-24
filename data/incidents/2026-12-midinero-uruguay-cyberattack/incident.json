@@ -1,0 +1,117 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-midinero-uruguay-cyberattack",
+  "title": "Midinero cyberattack and app outage, Uruguay, Dec 2026",
+  "also_called": [
+    "the Mi Dinero hack"
+  ],
+  "subject": {
+    "name": "Midinero",
+    "kind": "other",
+    "about": "Midinero is an electronic money service in Uruguay, linked to the Redpagos payment network: a digital account with a prepaid card, used to receive pay and pensions and to make payments and transfers. It is not a bank.",
+    "about_url": "https://www.elobservador.com.uy/nacional/se-cayo-midinero-que-paso-la-app-la-web-y-las-transferencias-n6068012"
+  },
+  "incident_type": "attack",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-20",
+  "service": {
+    "state": "down",
+    "claim_id": "c002"
+  },
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Midinero, Redpagos, the Central Bank of Uruguay, El Observador, Montevideo Portal, El Telégrafo, la diaria or anyone else named.",
+  "size": "Large",
+  "size_basis": "A payment account used to receive pay and pensions has had its app, website and transfers out of service. The number of customers affected has not been published.",
+  "who_is_affected": "Midinero customers, who cannot use the app or website or send and receive transfers. The company says card purchases and cash withdrawals still work.",
+  "known": [
+    {
+      "text": "Midinero says it suffered a cyberattack that affected some of its services.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Its app and website have been out of service since Dec 20, 2026.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "The Central Bank of Uruguay says the company cut its platform off from the rest of the system as a precaution.",
+      "claim_id": "c005"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who carried out the attack.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Whether customer information was copied."
+    },
+    {
+      "text": "When the app, website and transfers will be back."
+    },
+    {
+      "text": "How many customers are affected."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 20",
+      "label": "App and website out of service since",
+      "detail": "2026",
+      "claim_id": "c002"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "event",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What works and what does not?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is customers' money safe?",
+      "group": "money",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How did the attackers get in?",
+      "group": "how",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "images": [
+    {
+      "id": "central-bank",
+      "title": "The Central Bank of Uruguay",
+      "alt": "A tall office block with rows of dark windows on a street in Montevideo under a clear sky",
+      "caption": "The Central Bank of Uruguay in Montevideo, which is following the Midinero incident; the building was not itself affected",
+      "credit": "JacobinoWunsh, CC BY-SA 4.0, via Wikimedia Commons (cropped)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Casa_Matriz_del_Banco_Central.jpg",
+      "rights": "licensed",
+      "width": 1600,
+      "height": 1200,
+      "file": "images/central-bank-uruguay.jpg",
+      "sha256": "be73bf3ed941e1a3a602f8fe70322bf672d1c8746c7a619216a84086f878ecb8"
+    }
+  ],
+  "lead_image": "central-bank"
+}
