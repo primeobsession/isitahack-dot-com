@@ -4,7 +4,9 @@
   "title": "Steam outages, Nov 17 and Nov 20-21, 2026",
   "subject": {
     "name": "Steam",
-    "kind": "online-service"
+    "kind": "online-service",
+    "about": "Steam is Valve's online store and service for buying, playing and discussing PC games.",
+    "about_url": "https://store.steampowered.com/about/"
   },
   "incident_type": "outage",
   "answer_group": "unclear",
