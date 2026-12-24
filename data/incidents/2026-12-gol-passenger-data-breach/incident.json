@@ -23,7 +23,7 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "Passengers holding tickets for future flights with one of Brazil's largest airlines. GOL has not said how many people that is.",
-  "who_is_affected": "GOL passengers who held tickets for future flights when the access was found on Dec 10, 2026. GOL says it never asks by WhatsApp or text for boarding fees or ticket payments and never sends passengers to outside links; to change a booking, use GOL's app or customer service.",
+  "who_is_affected": "GOL passengers who held tickets for future flights when the access was found on Dec 10, 2026. Scams may quote bookings. GOL says it never asks by WhatsApp or text for boarding fees or ticket payments and never sends passengers to outside links; to change a booking, use GOL's app or customer service.",
   "known": [
     {
       "text": "GOL says it found unauthorised access to one of its digital environments on Dec 10, 2026.",
@@ -32,6 +32,10 @@
     {
       "text": "It says names, CPF numbers, phone numbers, booking codes, travel dates and routes of passengers with future tickets were reached.",
       "claim_id": "c002"
+    },
+    {
+      "text": "Its notice to customers also lists passport numbers, dates of birth and email addresses, outlets report.",
+      "claim_id": "c010"
     },
     {
       "text": "It has notified Brazil's National Data Protection Authority, and independent specialists are investigating.",
@@ -46,10 +50,6 @@
     {
       "text": "Which system was accessed, how, and by whom.",
       "question_id": "q005"
-    },
-    {
-      "text": "Whether fake boarding-fee messages sent to passengers use data from the breach.",
-      "question_id": "q006"
     }
   ],
   "figures": [
