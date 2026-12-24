@@ -24,7 +24,7 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "Personal data on about 600,000 people held by Belgium's federal tax administration, by the department's own count; for about 27,000 of them it includes an address and a bank account number.",
-  "who_is_affected": "About 600,000 people whose details the Belgian tax administration holds. FPS Finance says it will contact each of them through their eBox from Dec 21, 2026. Everyone is asked to be wary of unexpected messages, calls and payment requests that use their name.",
+  "who_is_affected": "About 600,000 people whose details the Belgian tax administration holds. FPS Finance said it would contact each of them through their eBox from Dec 21, 2026. Everyone is asked to be wary of unexpected messages, calls and payment requests that use their name.",
   "known": [
     {
       "text": "FPS Finance says a cyberattack in the days before Dec 18, 2026 let hackers take personal data.",
@@ -43,7 +43,7 @@
       "claim_id": "c008"
     },
     {
-      "text": "It plans to contact affected people individually through their eBox from Dec 21, 2026.",
+      "text": "It said it planned to contact affected people individually through their eBox from Dec 21, 2026.",
       "claim_id": "c009"
     }
   ],
@@ -76,7 +76,7 @@
     },
     {
       "value": "Dec 21",
-      "label": "eBox notices begin",
+      "label": "eBox notices planned from",
       "detail": "2026, by the department's plan",
       "claim_id": "c009"
     }
