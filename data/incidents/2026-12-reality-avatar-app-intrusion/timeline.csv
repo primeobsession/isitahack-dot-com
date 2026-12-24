@@ -2,3 +2,5 @@ event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,note
 t001,2026-12-21,,,stated,"Unauthorised access to servers REALITY uses, from about 2 p.m. Japan time, and a second intrusion late that night",c001,
 t002,2026-12-22,,,stated,REALITY announces the intrusion and leak and starts emergency maintenance,c004,
 t003,2026-12-22,,,stated,A post in REALITY's name gives Dec 24 at 3:30pm Japan time as the scheduled end of maintenance,c007,
+t004,2026-12-24,,,stated,A post in REALITY's name moves the scheduled end of maintenance to 7pm Japan time,c007,
+t005,2026-12-24,,,stated,REALITY says it has ended maintenance and resumed the service,c012,
