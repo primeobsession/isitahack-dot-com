@@ -28,7 +28,7 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "Three state justice agencies in New South Wales say they were breached in one week: about 550,000 offender records in one system, Legal Aid documents including bank details, and police online services for the whole state taken offline. How many people are affected is not yet known.",
-  "who_is_affected": "Legal Aid NSW clients whose documents were accessed, who it is contacting directly; offenders whose records were in Just Connect; and people in New South Wales using NSW Police online services, offline from Dec 16. Triple zero and police stations were not affected.",
+  "who_is_affected": "Legal Aid NSW clients whose documents were accessed; offenders whose records were in Just Connect; and users of NSW Police online services, offline from Dec 16 and now being restored in stages, police say. Triple zero and police stations were not affected.",
   "known": [
     {
       "text": "Legal Aid NSW says a cyber security incident resulted in a data breach, and the documents accessed include some personal information such as bank details.",
@@ -61,13 +61,13 @@
       "question_id": "q002"
     },
     {
-      "text": "How many people's information was taken from Legal Aid NSW, and exactly what; Legal Aid says that will take a few weeks."
+      "text": "How many people's information was taken from Legal Aid NSW, and exactly what; Legal Aid said on Dec 22 that the analysis should be done within three weeks."
     },
     {
       "text": "Which third-party provider NSW Police uses for the breached service."
     },
     {
-      "text": "When the NSW Police online portals will be back."
+      "text": "When the NSW Police online portals will be fully back."
     }
   ],
   "figures": [
