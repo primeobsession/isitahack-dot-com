@@ -26,7 +26,7 @@
   },
   "size": "Nation-level potential",
   "size_basis": "Potential only. FinCEN holds national financial-crime reports, so a breach of its main databases would be a national matter, but FinCEN said on Nov 25 that it had no evidence of that. Known impact: some FinCEN systems offline and filing deadlines extended.",
-  "who_is_affected": "Banks and others that file Bank Secrecy Act reports with FinCEN, people and companies filing beneficial ownership reports or FinCEN ID updates, and users of its BSA E-Filing website. Some services may not work, though direct transfer filing is available again; certain filers have until Dec 30.",
+  "who_is_affected": "Banks filing Bank Secrecy Act reports, people and companies filing ownership reports or FinCEN ID updates, and BSA E-Filing users. Some services may not work. Deadlines are Dec 30 for direct transfer filers and Jan 15, 2027 for ownership reports and ID updates.",
   "known": [
     {
       "text": "FinCEN says a cybersecurity incident gave someone unauthorized access to a limited part of its systems.",
@@ -37,8 +37,8 @@
       "claim_id": "c002"
     },
     {
-      "text": "FinCEN has given certain filers until Dec 30 for reports and updates due between Nov 18 and Dec 29.",
-      "claim_id": "c003"
+      "text": "FinCEN has extended filing deadlines: to Jan 15, 2027 for company-ownership reports and FinCEN ID updates, and to Dec 30 for institutions that file Bank Secrecy Act reports by direct transfer.",
+      "claim_id": "c012"
     }
   ],
   "not_known": [
@@ -67,10 +67,10 @@
       "claim_id": "c001"
     },
     {
-      "value": "Dec 30",
-      "label": "New filing deadline",
-      "detail": "For certain reports due Nov 18 to Dec 29, per FinCEN's Nov 24 order",
-      "claim_id": "c003"
+      "value": "Jan 15, 2027",
+      "label": "New deadline for ownership reports",
+      "detail": "Per FinCEN's Dec 23 order; direct transfer filers keep Dec 30",
+      "claim_id": "c012"
     }
   ],
   "lead_image": "us-treasury-building",
