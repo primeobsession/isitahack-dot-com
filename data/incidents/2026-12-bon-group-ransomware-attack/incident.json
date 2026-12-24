@@ -39,7 +39,7 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "Bon IF runs more than 2,000 restaurant franchise stores across South Korea, and its own online ordering service was down. It says customers' and staff's personal data may have leaked but has not said how many people; how many stores lost kiosks is not known.",
-  "who_is_affected": "People ordering from Bonjuk, Bon Dosirak and Bon IF's other brands, in stores or through Bon Order, which Bon IF's site says were not working smoothly on Dec 17, 2026. Bon Group says stores are trading normally. Customers and staff whose personal data may have leaked.",
+  "who_is_affected": "People ordering from Bonjuk, Bon Dosirak and Bon IF's other brands through Bon Order, which the company says is suspended (notice of Dec 21, 2026). Bon Group says stores are trading normally. Customers and staff whose personal data may have leaked.",
   "known": [
     {
       "text": "Bon Group says it found a ransomware attack from outside at about 11 PM on Dec 12, 2026 (Korean time).",
@@ -50,8 +50,8 @@
       "claim_id": "c002"
     },
     {
-      "text": "Bon IF's website says store and Bon Order orders and some payments are not working smoothly because of a server failure; it still said so on Dec 17, 2026.",
-      "claim_id": "c003"
+      "text": "A Bon IF notice dated Dec 21, 2026 says the Bon Order service is temporarily suspended.",
+      "claim_id": "c014"
     },
     {
       "text": "Bon IF says names, birth dates, IDs, phone numbers, emails and addresses, and staff's encrypted resident numbers, may have leaked.",
@@ -87,7 +87,7 @@
   ],
   "service": {
     "state": "down",
-    "claim_id": "c003"
+    "claim_id": "c014"
   },
   "sections": [
     {

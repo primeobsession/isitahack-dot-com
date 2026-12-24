@@ -2,3 +2,4 @@ event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,note
 t001,2026-12-12T23:00:00+09:00,,About 11 PM in Korea,stated,Bon Group confirms a ransomware attack from outside and cuts off the related servers,c001,"Time as Bon Group gave it to Korean outlets. On Dec 16, 2026 Bon IF gave the time as about 11:01 PM; its server monitoring company alerted it 24 minutes later, outlets report."
 t002,2026-12-14,,,stated,Bon Group tells outlets about the attack; Bon IF's website says Bon Order orders are not going through because of a server failure,c003,
 t003,2026-12-15T09:00:00+09:00,,"9 AM in Korea, Dec 15",stated,"The Bon Order app still shows a notice that orders are unavailable because of a server failure, IT Daily reports",c010,
+t004,2026-12-21,,,stated,Bon IF posts a notice that the Bon Order service is temporarily suspended,c014,
