@@ -1,0 +1,122 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-tohoku-electrical-safety-association-breach",
+  "title": "Tohoku electricity safety inspector intrusion, Japan, Dec 2026",
+  "also_called": [
+    "the Tohoku Electric customer data leak",
+    "the Tohoku Denki Hoan Kyokai breach"
+  ],
+  "subject": {
+    "name": "Tohoku Denki Hoan",
+    "kind": "other",
+    "about": "The Tohoku Electrical Safety Inspection Association is a Japanese foundation that inspects and maintains electrical equipment for businesses and homes in the six Tohoku prefectures and Niigata.",
+    "about_url": "https://www.t-hoan.or.jp/about/outline.php"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-20",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Tohoku Electrical Safety Inspection Association, Tohoku Electric Power Network or anyone else named.",
+  "size": "Large",
+  "size_basis": "Up to 6 million household records, from the six Tohoku prefectures and Niigata, and about 50,000 business customer records may have been exposed. No leak has been confirmed.",
+  "who_is_affected": "Households in Aomori, Iwate, Akita, Miyagi, Yamagata, Fukushima and Niigata whose details Tohoku Electric Power Network passed on for electrical leak checks, and business customers of the association. Beware of calls posing as Tohoku Electric Power Network.",
+  "known": [
+    {
+      "text": "The association says someone appears to have got into its servers, and that there are traces of access to folders on one, detected on Dec 20.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Up to 6 million household records may have been exposed: customer numbers, names and addresses.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "About 50,000 business customer records may also be involved, some with bank account numbers.",
+      "claim_id": "c003"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether any information was actually taken. None has been confirmed to have leaked.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Who got in, and how.",
+      "question_id": "q003"
+    },
+    {
+      "text": "When the stopped customer services will return."
+    }
+  ],
+  "figures": [
+    {
+      "value": "6 million",
+      "label": "Household records possibly exposed",
+      "detail": "The most that may be involved; still being checked",
+      "claim_id": "c002"
+    }
+  ],
+  "service": {
+    "state": "down",
+    "claim_id": "c005"
+  },
+  "images": [
+    {
+      "id": "hoan-notice",
+      "title": "The association's notice of Dec 23, 2026",
+      "alt": "The top of the Tohoku Electrical Safety Inspection Association web page in Japanese, showing a notice about a possible information leak from unauthorised access, dated Dec 23, 2026",
+      "caption": "Screenshot of the Tohoku Electrical Safety Inspection Association's notice, Dec 23, 2026",
+      "credit": "Tohoku Electrical Safety Inspection Association, screenshot by isitahack.com",
+      "source_id": "s001",
+      "rights": "screenshot",
+      "width": 1600,
+      "height": 800,
+      "file": "images/hoan-notice.jpg",
+      "sha256": "27e8834656d007d0facdf48553ee8137b3b4136817bf49a1d8e9698b90db105e"
+    }
+  ],
+  "lead_image": "hoan-notice",
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "event",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it still down?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was involved?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has been done about it?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is not known?",
+      "group": "open",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null
+}
