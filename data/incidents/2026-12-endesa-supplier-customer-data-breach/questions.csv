@@ -1,0 +1,4 @@
+question_id,kind,question_text,state,answer_text,label,claim_ids,rumor_type,what_would_settle_it,opened_at,answered_at
+q001,question,"Was Endesa hacked, and was customer data stolen?",answered,"Yes, by its own account: an attack on a supplier let someone take customers' names, ID numbers, phone numbers and email addresses. It says bank details were not affected. It has not said how many customers or which supplier.",Confirmed,c001;c002,,,2026-12-24T03:28:26-05:00,2026-12-24T03:28:26-05:00
+q002,question,How many Endesa customers are affected?,open,,Not established,c001,,A figure from Endesa or from the data protection agency.,2026-12-24T03:28:26-05:00,
+q003,question,Were Endesa customers' bank details taken?,answered,"No, according to Endesa: it says bank details were not affected.",Reported,c005,,,2026-12-24T03:28:26-05:00,2026-12-24T03:28:26-05:00
