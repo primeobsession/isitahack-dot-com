@@ -1,0 +1,104 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-bank-of-india-online-transfer-suspension",
+  "title": "Bank of India online transfer suspension, Dec 2026",
+  "also_called": [
+    "the BOI cyber incident"
+  ],
+  "subject": {
+    "name": "Bank of India",
+    "kind": "finance",
+    "about": "Bank of India is one of India's nationalised (government-owned) banks, with its head office in Mumbai.",
+    "about_url": "https://www.rbi.org.in/commonman/English/Scripts/BanksInIndia.aspx"
+  },
+  "incident_type": "attack",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-24",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Bank of India, The Tribune, ANI, Zee Business, The Pioneer or anyone else named.",
+  "size": "Large",
+  "size_basis": "Bank of India is a large state-owned bank, and it paused transfers on its retail and corporate online banking. It says the credentials of a few customers are suspected to be affected.",
+  "who_is_affected": "Bank of India customers who send money or add payees through its retail internet banking, retail mobile banking or corporate internet banking. The bank said those functions were suspended on Dec 24, 2026.",
+  "known": [
+    {
+      "text": "Bank of India says it detected an attempted cyber security incident in which a few customers' credentials are suspected to have been compromised.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It suspended fund transfers and the adding of payees on its online banking.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether any money was taken.",
+      "question_id": "q002"
+    },
+    {
+      "text": "How many customers' credentials are involved."
+    },
+    {
+      "text": "When transfers will be available again.",
+      "question_id": "q003"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 24",
+      "label": "Online fund transfers suspended",
+      "claim_id": "c002"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "event",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Are transfers working again?",
+      "group": "back",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What else is going on?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "service": {
+    "state": "down",
+    "claim_id": "c002"
+  },
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "images": [
+    {
+      "id": "boi-nairobi",
+      "title": "A Bank of India branch in Nairobi, Kenya",
+      "file": "images/boi-nairobi.jpg",
+      "alt": "A city building with a Bank of India branch sign at street level",
+      "caption": "A Bank of India branch in Nairobi, Kenya, photographed in August 2025; it is not part of this suspension, which concerns online transfers",
+      "credit": "Bahnfrend, CC BY-SA 4.0, via Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bank_of_India_(Kenya),_Nairobi_Branch,_2025_(01).jpg",
+      "rights": "licensed",
+      "width": 1920,
+      "height": 1273,
+      "sha256": "b97a1481e4b5f61f9080d9f32fb268d9820d8d2f093af8f64a470aef16f499fc"
+    }
+  ],
+  "lead_image": "boi-nairobi"
+}
