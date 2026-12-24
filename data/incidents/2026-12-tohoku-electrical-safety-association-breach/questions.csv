@@ -1,5 +1,5 @@
 question_id,kind,question_text,state,answer_text,label,claim_ids,rumor_type,what_would_settle_it,opened_at,answered_at
-q001,question,"Was Tohoku Denki Hoan hacked, exposing Tohoku Electric data?",answered,"Yes, by its own account: it found traces that folders on a server were accessed. Up to 6 million household records may be exposed; no leak is confirmed.",Confirmed,c001;c002,,,2026-12-23T21:34:18-05:00,2026-12-23T21:34:18-05:00
+q001,question,Was the Tohoku Denki Hoan electrical safety inspector hacked?,answered,"Yes, by its own account: it found traces that folders on a server were accessed. Up to 6 million household records may be exposed; no leak is confirmed.",Confirmed,c001;c002,,,2026-12-23T21:34:18-05:00,2026-12-23T21:34:18-05:00
 q002,question,Was any of the data actually taken?,open,,Not established,c004;c008,,The association's follow-up report on its investigation.,2026-12-23T21:34:18-05:00,
 q003,question,"Who got into the association's servers, and how?",open,,Not established,c008,,A later report from the association or police.,2026-12-23T21:34:18-05:00,
 q004,question,Are bank account numbers involved?,answered,"Some business customers' account numbers may be. The household data listed is customer numbers, names and addresses.",Confirmed,c002;c003,,,2026-12-23T21:34:18-05:00,2026-12-23T21:34:18-05:00
