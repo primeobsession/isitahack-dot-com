@@ -1,0 +1,109 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-iris-plaza-online-shop-data-breach",
+  "title": "Iris Ohyama online shop data breach, Japan, Oct to Dec 2026",
+  "also_called": [
+    "the Iris Plaza breach",
+    "the Iris Ohyama data leak"
+  ],
+  "subject": {
+    "name": "Iris Ohyama",
+    "kind": "online-service",
+    "about": "Iris Ohyama is a Japanese maker of consumer goods based in Sendai, with products for furniture, housewares, gardens, offices and pets.",
+    "about_url": "https://en.wikipedia.org/wiki/Iris_Ohyama"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-10-28",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Iris Ohyama, Iris Plaza, Unidy, NHK, the Yomiuri Shimbun or anyone else named.",
+  "size": "Large",
+  "size_basis": "Iris Group says records on up to about 8.75 million people may have leaked.",
+  "who_is_affected": "Members of the Iris Plaza online shop, people who bought there as guests, and some who used a Unidy store inquiry form. Iris asks anyone using the same password elsewhere to change it, and has warned of messages and websites posing as the company.",
+  "known": [
+    {
+      "text": "Iris Group says someone got into the system of its Iris Plaza online shop without permission.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The company says records on up to about 8.75 million people may have leaked.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "It says current members' login passwords may be among them.",
+      "claim_id": "c004"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many people's records were actually taken."
+    },
+    {
+      "text": "Who did it.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Whether the online shop has reopened."
+    }
+  ],
+  "figures": [
+    {
+      "value": "8.75 million",
+      "label": "People possibly exposed, company says",
+      "claim_id": "c002"
+    },
+    {
+      "value": "Oct 28",
+      "label": "When the problem was found",
+      "claim_id": "c001"
+    }
+  ],
+  "images": [
+    {
+      "id": "iris-aoba-building",
+      "title": "Iris Aoba Building, Sendai",
+      "alt": "A glass office building on a city street with a red Iris sign on its roof",
+      "caption": "The Iris Aoba Building in Sendai, photographed in July 2023, before this incident",
+      "credit": "Wikimedia Commons user 七厩拓, CC BY-SA 4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Iris_Aoba_Building_2023-07-26.jpg",
+      "rights": "licensed",
+      "width": 1280,
+      "height": 853,
+      "file": "images/iris-aoba-building.jpg",
+      "sha256": "34083417fe9ad1ad5731d19612fa3ea7ff3d4aa888c6b3a412243c12137dc09f"
+    }
+  ],
+  "lead_image": "iris-aoba-building",
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "event",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What information may have leaked?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has the company done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null
+}
