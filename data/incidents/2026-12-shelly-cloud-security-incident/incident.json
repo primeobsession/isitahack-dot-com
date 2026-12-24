@@ -16,8 +16,8 @@
   "incident_type": "breach",
   "answer_group": "hack-stated",
   "service": {
-    "state": "down",
-    "claim_id": "c004"
+    "state": "back",
+    "claim_id": "c015"
   },
   "status": "monitoring",
   "incident_date": "2026-12-17",
@@ -26,44 +26,43 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "Shelly says it had registered about 10 million devices by the end of 2023, sold in more than 100 countries, and asks every Shelly Cloud user to change their password. How many accounts were in the backups that were reached is not known.",
+  "size_basis": "Shelly says it had registered about 10 million devices by the end of 2023, sold in more than 100 countries, and every Shelly Cloud user has had to set a new password. It estimates that fewer than 1% of cloud accounts may be affected.",
   "who_is_affected": "People with a Shelly Cloud account or the Shelly Smart Control app. Shelly asks them to change their password in the app, to change it anywhere else they reuse it, to relink Alexa, Google Home or SmartThings afterwards, and to watch for phishing emails in Shelly's name.",
   "known": [
     {
-      "text": "Shelly says an unauthorised third party got into part of the systems that run Shelly Cloud, found on Dec 17, 2026.",
-      "claim_id": "c001"
+      "text": "Shelly says an intruder got into parts of its systems with a stolen technical access key, found on Dec 17, 2026.",
+      "claim_id": "c012"
     },
     {
-      "text": "It says backup copies of the account database were reached; they hold email addresses and device IP addresses.",
-      "claim_id": "c002"
+      "text": "It says about 180 MB was downloaded from backups of the cloud customer database, which hold email addresses, password hashes, IP addresses and device lists.",
+      "claim_id": "c013"
     },
     {
-      "text": "It warns that stored passwords could be worked out and asks users to change theirs in the app.",
+      "text": "All Shelly Cloud users have had to set a new password.",
       "claim_id": "c003"
-    },
-    {
-      "text": "It has paused firmware updates while it rebuilds its update system.",
-      "claim_id": "c004"
     },
     {
       "text": "Changing the password disconnects Alexa, Google Home and SmartThings links until they are set up again.",
       "claim_id": "c007"
+    },
+    {
+      "text": "Firmware updates, paused for a time, are being delivered again.",
+      "claim_id": "c015"
     }
   ],
   "not_known": [
     {
-      "text": "How many Shelly Cloud accounts are affected.",
+      "text": "How many accounts are affected; Shelly has given only an estimate.",
       "question_id": "q004"
     },
     {
-      "text": "How the intruder got in, and who it was.",
-      "question_id": "q005"
+      "text": "How the access key was stolen, and who took it."
     },
     {
       "text": "Whether the intruder could send commands to devices through the cloud; Shelly has not said."
     },
     {
-      "text": "When firmware updates will resume."
+      "text": "Whether other internal systems, which Shelly says it is still investigating, held personal data that was reached."
     }
   ],
   "figures": [
