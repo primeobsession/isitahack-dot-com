@@ -36,13 +36,13 @@
   },
   "status": "monitoring",
   "incident_date": "2026-12-10",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Suntory Holdings, Asahi Group Holdings, Jiji Press, Nikkei, NHK, the Asahi Shimbun, FNN, Just Drinks, Yahoo Finance, Wikipedia, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Suntory Holdings, Asahi Group Holdings, Jiji Press, Nikkei, NHK, the Asahi Shimbun, Yomiuri Shimbun, Tokyo Shimbun, Kyodo News, FNN, Just Drinks, Yahoo Finance, Wikipedia, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "A cyberattack on Suntory's shipping systems stopped all of its domestic shipments of drinks and foods in Japan for one day, Dec 11, 2026; shipments resumed on Dec 12. Whether any personal information was taken is not yet known.",
-  "who_is_affected": "Shops, bars, restaurants and wholesalers in Japan that get Suntory drinks and foods: nothing was shipped on Dec 11, 2026, and shipping resumed on Dec 12. Shoppers need do nothing. Suntory has not said whether any personal information was taken.",
+  "size_basis": "The attack stopped all of Suntory's domestic shipments of drinks and foods in Japan on Dec 11, 2026. On Dec 23 Suntory said data of about 3,000 logistics workers leaked and that of about 134,000 employees and relatives may have.",
+  "who_is_affected": "Workers at logistics firms that carry Suntory's products, and Suntory group employees and their families, some with salary account details. Suntory has begun contacting them. Shops and bars saw shipments stop on Dec 11 and resume on Dec 12.",
   "known": [
     {
       "text": "Suntory says a cyberattack caused the failure of its shipping-related systems in Japan, found on Dec 10, 2026.",
@@ -59,15 +59,23 @@
     {
       "text": "Suntory's shipments resumed on Dec 12, 2026, using a substitute system, NHK and Nikkei report.",
       "claim_id": "c010"
+    },
+    {
+      "text": "Suntory says data of about 3,000 workers at logistics firms it uses leaked.",
+      "claim_id": "c011"
+    },
+    {
+      "text": "Suntory says data of about 134,000 group employees and family members may also have leaked, including salary account details for 8 people.",
+      "claim_id": "c012"
     }
   ],
   "not_known": [
     {
-      "text": "Whether any personal information was taken. Suntory says it is still investigating.",
+      "text": "Whether the employee and family data was in fact taken.",
       "question_id": "q003"
     },
     {
-      "text": "Who was behind the attack, how they got in, and whether it was ransomware.",
+      "text": "Who was behind the attack and whether it was ransomware.",
       "question_id": "q004"
     },
     {
@@ -77,16 +85,22 @@
   ],
   "figures": [
     {
+      "value": "About 3,000",
+      "label": "Logistics workers whose data leaked",
+      "detail": "Names and phone numbers, Suntory says",
+      "claim_id": "c011"
+    },
+    {
+      "value": "About 134,000",
+      "label": "Staff and family data possibly leaked",
+      "detail": "Including salary account details for 8 people",
+      "claim_id": "c012"
+    },
+    {
       "value": "1 day",
       "label": "Domestic shipments halted",
       "detail": "Dec 11, 2026; alcoholic drinks, soft drinks and foods",
       "claim_id": "c002"
-    },
-    {
-      "value": "Dec 12",
-      "label": "Shipments resumed, Suntory says",
-      "detail": "From all its plants in Japan, using a substitute system",
-      "claim_id": "c004"
     }
   ],
   "sections": [
