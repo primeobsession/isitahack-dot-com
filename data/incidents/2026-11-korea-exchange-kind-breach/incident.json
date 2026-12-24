@@ -30,22 +30,22 @@
   ],
   "incident_type": "breach",
   "answer_group": "hack-stated",
-  "status": "resolved",
+  "status": "monitoring",
   "incident_date": "2026-11-27",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Korea Exchange, the Korea Internet & Security Agency, the Financial Services Commission, the Financial Supervisory Service, the Financial Security Institute, the Korea Financial Investment Association, FnGuide, Yonhap, Korea JoongAng Daily, Edaily, ZDNet Korea, BoanNews, Newspim, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Korea Exchange, the Korea Internet & Security Agency, the Financial Services Commission, the Financial Supervisory Service, the Financial Security Institute, the Korea Financial Investment Association, FnGuide, Yonhap, Korea JoongAng Daily, Edaily, ZDNet Korea, BoanNews, Newspim, EzyEconomy, YTN, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Local",
-  "size_basis": "Korea Exchange runs South Korea's stock markets, but what it says leaked is the names and work phone numbers of 138 people. Nothing reported says trading, investors' accounts or company disclosures were affected.",
-  "who_is_affected": "138 people whose details were in KRX's disclosure system, who KRX says it is telling one by one. They should be wary of calls, texts and emails that use their name or workplace. Investors are not reported to be affected.",
+  "size_basis": "Korea Exchange runs South Korea's stock markets, but what it says leaked is contact details of 244 people who deal with the exchange for listed companies. Nothing reported says trading, investors' accounts or company disclosures were affected.",
+  "who_is_affected": "244 people: 138 listed companies' disclosure officers and 106 people who apply to the exchange for securities codes. They should be wary of calls, texts and emails that use their name or workplace. Investors are not reported to be affected.",
   "known": [
     {
       "text": "Korea Exchange says malicious code was planted in its KIND disclosure system and that some personal information leaked.",
       "claim_id": "c001"
     },
     {
-      "text": "KRX says the names and company phone numbers of 138 people leaked; it found this around Nov 27, 2026.",
+      "text": "KRX says the details of 244 people leaked: 138 disclosure officers and 106 securities-code applicants. It found this around Nov 27, 2026.",
       "claim_id": "c002"
     }
   ],
@@ -61,9 +61,9 @@
   ],
   "figures": [
     {
-      "value": "138",
+      "value": "244",
       "label": "People whose details leaked",
-      "detail": "Names and company phone numbers, according to KRX",
+      "detail": "138 disclosure officers and 106 securities-code applicants, according to KRX",
       "claim_id": "c002"
     },
     {
