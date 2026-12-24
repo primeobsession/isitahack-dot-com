@@ -49,7 +49,6 @@
     "state": "down",
     "claim_id": "c001"
   },
-  "no_photo": "Looked on Flickr (reuse licences): pictures of Menara Maybank are under 1200 pixels wide. Maybank's site did not load for a screenshot. Wikimedia Commons refused requests on Dec 24, so look there again.",
   "sections": [
     {
       "type": "claims",
@@ -88,5 +87,21 @@
   "status": "monitoring",
   "main_question_id": "q001",
   "verdict": null,
-  "verdict_approved_at": null
+  "verdict_approved_at": null,
+  "images": [
+    {
+      "id": "menara-maybank",
+      "title": "Menara Maybank in Kuala Lumpur",
+      "file": "images/menara-maybank-kuala-lumpur.jpg",
+      "alt": "A tall white and dark-glass office tower with a slanted top, seen above a tree against a partly cloudy sky.",
+      "caption": "Menara Maybank, Maybank's tower in Kuala Lumpur, in an earlier photograph. It shows the bank's building, not the website outage.",
+      "credit": "Andy Mitchell, CC BY-SA 2.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Menara_Maybank,_Kuala_Lumpur_(4448459962).jpg",
+      "sha256": "5ba071b299daaafa3f5da21c36800dc2d039e32fc038025e320de43c1d65b74a",
+      "width": 1920,
+      "height": 1280
+    }
+  ],
+  "lead_image": "menara-maybank"
 }
