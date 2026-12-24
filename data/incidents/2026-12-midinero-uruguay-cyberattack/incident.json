@@ -15,21 +15,21 @@
   "answer_group": "hack-stated",
   "incident_date": "2026-12-20",
   "service": {
-    "state": "down",
-    "claim_id": "c002"
+    "state": "partly-back",
+    "claim_id": "c014"
   },
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by Midinero, Redpagos, the Central Bank of Uruguay, El Observador, Montevideo Portal, El Telégrafo, la diaria, Caras y Caretas, the BPS or anyone else named.",
   "size": "Large",
-  "size_basis": "A payment account used to receive pay and pensions has had its app, website and transfers out of service. The number of customers affected has not been published.",
-  "who_is_affected": "Midinero customers, who cannot use the app or website or send and receive transfers. The company says card purchases and cash withdrawals still work. The social security bank, BPS, says its pensions and benefits are still paid as normal.",
+  "size_basis": "A payment account used to receive pay and pensions has had its app out of service and incoming payments delayed. The number of customers affected has not been published.",
+  "who_is_affected": "Midinero customers, who cannot use the app. The company says card purchases and cash withdrawals work and standard transfers can be received within 24 business hours, with pay and other credits possibly slower. The social security bank, BPS, says its benefits are paid as normal.",
   "known": [
     {
       "text": "Midinero says it suffered a cyberattack that affected some of its services.",
       "claim_id": "c001"
     },
     {
-      "text": "Its app and website have been out of service since Dec 20, 2026.",
-      "claim_id": "c002"
+      "text": "Its app has been out of service since Dec 20, 2026; the company says standard transfers can now be received, with a delay.",
+      "claim_id": "c014"
     },
     {
       "text": "The Central Bank of Uruguay says the company cut its platform off from the rest of the system as a precaution.",
@@ -45,7 +45,7 @@
       "text": "Whether customer information was copied."
     },
     {
-      "text": "When the app, website and transfers will be back."
+      "text": "When the app and website will be fully back, and when users can send transfers again."
     },
     {
       "text": "How many customers are affected."
