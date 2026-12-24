@@ -1,0 +1,6 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-12-04,,,stated,Janpara posts a first notice about unauthorised access,c011,
+t002,2026-12-11,,,stated,Someone gets into Janpara's server through a contractor's development environment,c001,
+t003,2026-12-15,,,stated,All member passwords are cancelled,c009,
+t004,2026-12-16,,,stated,Janpara reports to Japan's privacy regulator,c008,
+t005,2026-12-23,,,stated,"Janpara announces that 780,673 records leaked",c003,

@@ -1,0 +1,4 @@
+question_id,kind,question_text,state,answer_text,label,claim_ids,rumor_type,what_would_settle_it,opened_at,answered_at
+q001,question,"Was Janpara hacked, and was customer data taken?",answered,"Yes, by its own account: someone got into its server through a web contractor on Dec 11, 2026, and 780,673 records of customers and staff leaked. Some include bank account or identity document details. It has not said who did it.",Confirmed,c001;c003;c006,,,2026-12-24T03:28:26-05:00,2026-12-24T03:28:26-05:00
+q002,question,Who was behind the Janpara intrusion?,open,,Not established,c001,,A statement from the company or police naming who got in.,2026-12-24T03:28:26-05:00,
+q003,question,Is this the same as the earlier Janpara incidents?,answered,"No, according to the company as reported: it is separate from the problem on its order status page that it disclosed on Dec 17.",Reported,c011,,,2026-12-24T03:28:26-05:00,2026-12-24T03:28:26-05:00
