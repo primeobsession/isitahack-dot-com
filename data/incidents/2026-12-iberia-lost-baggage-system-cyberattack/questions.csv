@@ -1,0 +1,5 @@
+question_id,kind,question_text,state,answer_text,label,claim_ids,rumor_type,what_would_settle_it,opened_at,answered_at
+q001,question,Was Iberia hacked and passenger data taken?,answered,"Yes, according to news reports: Iberia told customers that someone got into its lost-baggage system and that some of their data was compromised. No notice published by Iberia itself could be read.",Reported,c001;c003,,,2026-12-25T17:29:58-05:00,2026-12-25T17:29:58-05:00
+q002,question,How many Iberia customers are affected?,answered,No figure has been given. Company sources told the EFE news agency that the number is very limited.,Reported,c002,,,2026-12-25T17:29:58-05:00,2026-12-25T17:29:58-05:00
+q003,question,Were Iberia passwords or bank cards taken?,answered,"No, according to Iberia's notice to customers, on the information it had at the time. Nobody outside has checked.",Reported,c004,,,2026-12-25T17:29:58-05:00,2026-12-25T17:29:58-05:00
+q004,question,"Who got into Iberia's system, and how?",open,,,,,"A statement from Iberia, Spain's data protection authority or investigators on how the system was entered and by whom.",2026-12-25T17:29:58-05:00,
