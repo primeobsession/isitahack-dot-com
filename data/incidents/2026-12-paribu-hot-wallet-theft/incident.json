@@ -18,7 +18,7 @@
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by Paribu, Cointelegraph, LOG or anyone else named.",
   "size": "Large",
   "size_basis": "Paribu is one of Turkey's largest crypto exchanges, with more than 7 million users according to outlets. About $13.6 million was taken, by the company's count. The company says only a limited part of its own assets is affected.",
-  "who_is_affected": "Paribu users. The company says it will cover the loss, so no customer should be out of pocket. Deposits and withdrawals were open again on the evening of Dec 23. Be wary of messages offering refunds or asking for your password or codes.",
+  "who_is_affected": "Paribu users. The company says it will cover the loss, so no customer should be out of pocket. Paribu said on Dec 24 that deposits and withdrawals are all open again. Be wary of messages offering refunds or asking for your password or codes.",
   "known": [
     {
       "text": "Paribu says a security incident on the evening of Dec 22 affected its hot wallets.",
@@ -31,6 +31,10 @@
     {
       "text": "Deposits and withdrawals were paused, and the status page showed them open again on the evening of Dec 23.",
       "claim_id": "c006"
+    },
+    {
+      "text": "Paribu says it asked on Dec 24 for 80% of the money left in the wallets holding it to be returned within 48 hours.",
+      "claim_id": "c009"
     }
   ],
   "not_known": [
@@ -39,7 +43,8 @@
       "question_id": "q005"
     },
     {
-      "text": "Whether any of the money will be recovered."
+      "text": "Whether any of the money will be recovered.",
+      "question_id": "q006"
     }
   ],
   "figures": [
