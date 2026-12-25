@@ -1,7 +1,7 @@
 {
   "format_version": 1,
   "slug": "2026-12-orlando-health-cyber-event-outage",
-  "title": "Orlando Health cyber event and systems outage, Dec 2026",
+  "title": "Orlando Health cyberattack and systems outage, Dec 2026",
   "also_called": [
     "the Orlando Health cyberattack",
     "the Orlando Health outage",
@@ -15,10 +15,10 @@
   },
   "lead_image": "baptist-health-notice",
   "incident_type": "outage",
-  "answer_group": "unclear",
+  "answer_group": "hack-stated",
   "service": {
-    "state": "down",
-    "claim_id": "c002"
+    "state": "partly-back",
+    "claim_id": "c033"
   },
   "status": "monitoring",
   "incident_date": "2026-12-21",
@@ -28,14 +28,14 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "Orlando Health is the second-largest health system in Florida, with nearly 29,000 employees and hospitals in Florida, Alabama and Puerto Rico. It has not said which hospitals or how many patients are affected.",
-  "who_is_affected": "Patients, families and staff of Orlando Health in Florida and its Baptist Health hospitals in Alabama. Phones and several systems have been down since Dec 21, 2026, and WFTV reports some patients were turned away on Dec 23. For a scan, take a paper copy of the order; check before travelling.",
+  "who_is_affected": "Patients, families and staff of Orlando Health in Florida and its Baptist Health hospitals in Alabama. MyChart was partly working again on Dec 24, 2026, without scheduling, bill payment or refill requests. For a scan, take a paper copy of the order; check before travelling.",
   "known": [
     {
-      "text": "Orlando Health says a 'cyber event' on Dec 21, 2026 caused an outage of several electronic systems and phone lines.",
-      "claim_id": "c001"
+      "text": "Orlando Health says it took some systems offline following a cyberattack, and that it is defending some against Artex, an AI-enabled hacking tool.",
+      "claim_id": "c031"
     },
     {
-      "text": "It says it is working to restore the affected systems, and has given no time for their return.",
+      "text": "It said on Dec 24, 2026 that it is making progress restoring systems; some systems and phone lines remain affected.",
       "claim_id": "c002"
     },
     {
@@ -45,7 +45,7 @@
   ],
   "not_known": [
     {
-      "text": "What the cyber event was, and whether anyone got into Orlando Health's systems.",
+      "text": "Whether anyone got into Orlando Health's systems, and how the attack worked.",
       "question_id": "q001"
     },
     {
