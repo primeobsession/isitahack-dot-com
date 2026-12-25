@@ -1,0 +1,135 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-triphoo-travel-booking-system-breach",
+  "title": "TRIPHOO travel booking system breach, Japan, Dec 2026",
+  "also_called": [
+    "the USAEL data breach",
+    "the travel agency booking system hack"
+  ],
+  "subject": {
+    "name": "TRIPHOO",
+    "kind": "online-service",
+    "about": "TRIPHOO is a booking, sales and customer management system that the Japanese company USAEL provides to travel agencies, so they can sell travel on their own websites.",
+    "about_url": "https://www.usael.co.jp/"
+  },
+  "lead_image": "usael-notice",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-06",
+  "service": {
+    "state": "partly-back",
+    "claim_id": "c006"
+  },
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by USAEL, ANA, Nippon Travel Agency, Art Tourist, TRAVEL WEST, ANN, KSB, Traicy, TechnoEdge, or anyone else named.",
+  "size": "Large",
+  "size_basis": "A booking system behind travel agencies, including an ANA group company. USAEL says about 1.7 million booking records and 650,000 registration records may have leaked. These are records, not a count of people.",
+  "who_is_affected": "Travellers who booked or registered through agencies that use TRIPHOO. Ask the agency you booked with whether your data is included, be wary of messages about your trip, and change passwords you reused.",
+  "known": [
+    {
+      "text": "USAEL says a third party got into its TRIPHOO server through a program flaw; it detected this on Dec 6, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "USAEL says about 1.7 million booking records and 650,000 registration records, passport numbers among them, may have leaked.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "ANA X says data on about 24,800 applicants for its overseas tours leaked, passport numbers included.",
+      "claim_id": "c010"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How much of TRIPHOO's data actually left its systems."
+    },
+    {
+      "text": "Who got in."
+    },
+    {
+      "text": "Which of the other travel companies using TRIPHOO are affected."
+    },
+    {
+      "text": "When ANA's overseas tour site will reopen."
+    }
+  ],
+  "figures": [
+    {
+      "value": "1.7 million",
+      "label": "Booking records",
+      "detail": "May have leaked, USAEL says",
+      "claim_id": "c002"
+    },
+    {
+      "value": "650,000",
+      "label": "Registration records",
+      "detail": "May have leaked, USAEL says",
+      "claim_id": "c002"
+    },
+    {
+      "value": "24,800",
+      "label": "ANA tour applicants",
+      "detail": "Leaked, ANA X says",
+      "claim_id": "c010"
+    }
+  ],
+  "images": [
+    {
+      "id": "usael-notice",
+      "title": "USAEL's notice about the access",
+      "file": "images/usael-notice.jpg",
+      "alt": "The top of a Japanese company web page with the USAEL logo, a heading reading 'Notice', the title of an apology for unauthorised access and the date Dec 25, 2026.",
+      "caption": "Screenshot of USAEL's notice, Dec 25, 2026.",
+      "credit": "USAEL, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "b97d849903bca49e34ffbd2f122159e79aba813e4caf99a8f14268b5e59c002e",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was TRIPHOO hacked?",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data may have leaked?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who uses TRIPHOO, and were they affected?",
+      "group": "users",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What about ANA's overseas tours?",
+      "group": "ana",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Can people book?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the TRIPHOO breach"
+    }
+  ],
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null
+}
