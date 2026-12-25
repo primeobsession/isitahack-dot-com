@@ -1,0 +1,116 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-rajasthan-government-websites-cyberattack",
+  "title": "Rajasthan government websites taken offline, Dec 2026",
+  "also_called": [
+    "the Rajasthan website shutdown",
+    "the Rajasthan ransomware scare"
+  ],
+  "subject": {
+    "name": "Rajasthan government",
+    "kind": "government",
+    "about": "The Government of Rajasthan is the governing authority of the Indian state of Rajasthan and its 41 districts. Jaipur, the state capital, houses its legislative assembly and secretariat.",
+    "about_url": "https://en.wikipedia.org/wiki/Government_of_Rajasthan"
+  },
+  "incident_type": "attack",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-24",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Government of Rajasthan, Microsoft, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "More than 100 websites of one Indian state's departments, districts and public bodies were offline, and online property registration stopped.",
+  "who_is_affected": "People in Rajasthan who use state government websites, above all anyone registering property online, and government staff who work through its electronic files.",
+  "service": {
+    "state": "down",
+    "claim_id": "c005"
+  },
+  "known": [
+    {
+      "text": "Rajasthan's IT department says there was an attempt to target state government websites, and that it took systems offline as a precaution.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "More than 100 government websites were offline on Dec 24, 2026.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "Online property registration and electronic filing were disrupted; the e-Mitra service and police website kept working.",
+      "claim_id": "c004"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether any system was actually infected.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Who was behind it.",
+      "question_id": "q004"
+    },
+    {
+      "text": "When all the websites will be back."
+    }
+  ],
+  "figures": [
+    {
+      "value": "100+",
+      "label": "Government websites offline",
+      "detail": "On Dec 24, 2026",
+      "claim_id": "c003"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was it a cyberattack? What the state has said",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Which services are affected, and are they back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was data taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who was behind it, and did it get in?",
+      "group": "how",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Rajasthan website shutdown"
+    }
+  ],
+  "images": [
+    {
+      "id": "vidhan-sabha-jaipur",
+      "title": "Rajasthan Legislative Assembly building, Jaipur",
+      "alt": "A large domed sandstone-coloured government building in Jaipur outlined in strings of lights at night, with a road and cars in front.",
+      "caption": "The Rajasthan Legislative Assembly building in Jaipur, lit up at night, photographed in January 2013. It is not known to be involved in the incident.",
+      "credit": "Rajeshjoshi12, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rajasthan_Vidhan_Sabha.jpg",
+      "file": "images/vidhan-sabha-jaipur.jpg",
+      "width": 1920,
+      "height": 1440,
+      "sha256": "2c9bd2588e65610158e68e69f7208d17110a0118c94dc93e5255e97183241515"
+    }
+  ],
+  "lead_image": "vidhan-sabha-jaipur"
+}
