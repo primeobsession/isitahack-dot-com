@@ -1,0 +1,110 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-rui-hsing-bank-online-banking-suspension",
+  "title": "Rui Hsing Bank online banking suspension, Taiwan, Dec 2026",
+  "also_called": [
+    "Taipei Star Bank",
+    "瑞興銀行"
+  ],
+  "subject": {
+    "name": "Rui Hsing Bank",
+    "kind": "finance",
+    "about": "Rui Hsing Bank, which also calls itself Taipei Star Bank, is a commercial bank in Taipei, Taiwan, that began as a local credit cooperative. People use it for everyday banking, at branches, online and on their phones.",
+    "about_url": "https://www.taipeistarbank.com.tw/About"
+  },
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "service": {
+    "state": "down",
+    "claim_id": "c004"
+  },
+  "incident_date": "2026-12-24",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Rui Hsing Bank, Taiwan's Financial Supervisory Commission, Central News Agency, TVBS or anyone else named.",
+  "size": "Local",
+  "size_basis": "One bank and its own customers. No number of customers affected has been published.",
+  "who_is_affected": "Rui Hsing Bank customers who bank online or on their phones, and people opening a digital account. The bank's notice says to use a branch counter or a cash machine. It says it has found no customer losses so far.",
+  "known": [
+    {
+      "text": "The bank's own notice of Dec 24 says online and mobile banking are unavailable and tells customers to use branch counters or cash machines.",
+      "claim_id": "c004"
+    },
+    {
+      "text": "The bank announced that hackers are suspected of opening digital accounts on its account-opening platform. It has not said the suspicion is confirmed.",
+      "claim_id": "c001"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether hackers did in fact get into the bank's systems."
+    },
+    {
+      "text": "How many accounts were opened improperly."
+    },
+    {
+      "text": "Why the online banking software behaved abnormally."
+    },
+    {
+      "text": "Whether any customer data was taken."
+    },
+    {
+      "text": "When online and mobile banking will return."
+    }
+  ],
+  "figures": [
+    {
+      "value": "3 a.m.",
+      "label": "Suspect account openings",
+      "detail": "Taiwan time, Dec 24, by the bank's account",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "event",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is online banking back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Did anyone lose money or data?",
+      "group": "impact",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "images": [
+    {
+      "id": "rui-hsing-bank-kunming-branch",
+      "title": "Rui Hsing Bank's Kunming branch in Taipei",
+      "alt": "The front of a multi-storey building with a large blue sign reading Taipei Star Bank in Chinese and English",
+      "caption": "Rui Hsing Bank's Kunming branch in Taipei, photographed in November 2024.",
+      "credit": "Solomon203, CC BY-SA 4.0, via Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kunming_Branch,_Taipei_Star_Bank_20241102.jpg",
+      "file": "images/rui-hsing-bank-kunming-branch.jpg",
+      "width": 1280,
+      "height": 960,
+      "sha256": "f962ac1e5795d2b3577d7f2eb3b8662cd5afdf95369e6d334bc8f86b4e48ac18",
+      "rights": "licensed"
+    }
+  ],
+  "lead_image": "rui-hsing-bank-kunming-branch"
+}
