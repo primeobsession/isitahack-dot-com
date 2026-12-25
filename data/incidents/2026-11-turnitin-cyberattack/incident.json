@@ -22,8 +22,8 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "Turnitin's plagiarism and AI-writing checks are used by schools and universities worldwide; it says more than 16,000 institutions and 71 million students. Turnitin has not said how many people are affected, so size rests on its reach, not a count.",
-  "who_is_affected": "Students, teachers and staff at schools using Turnitin's integrity products. Turnitin says names and email addresses for a subset of users may be involved and it has no indication that papers were accessed. Kroll is due to notify each affected institution by Dec 14.",
+  "size_basis": "Turnitin's plagiarism and AI-writing checks are used by schools and universities worldwide; it says more than 16,000 institutions and 71 million students. Some schools have published counts, but no total has been given, so size rests on its reach.",
+  "who_is_affected": "Students, teachers and staff at schools using Turnitin's integrity products. Several universities say names and email addresses were exposed; some say only staff were affected. A person's own school can say whether they are.",
   "known": [
     {
       "text": "Turnitin says there was unauthorised access to systems behind its integrity products between Oct 1 and Nov 23, 2026, through exploitation of vulnerabilities.",
@@ -38,13 +38,13 @@
       "claim_id": "c002"
     },
     {
-      "text": "Turnitin says its investigation continues with Kroll and it will have nothing more to share until Dec 14.",
-      "claim_id": "c003"
+      "text": "VU Amsterdam says names and university email addresses of 1,033 students and staff were compromised.",
+      "claim_id": "c022"
     }
   ],
   "not_known": [
     {
-      "text": "What was taken, and from whom. Turnitin says names and emails; a Dutch college adds technical keys, paper titles and plagiarism scores. Turnitin says it has no indication papers were accessed.",
+      "text": "How many people and institutions are affected in total. Turnitin has not published a figure.",
       "question_id": "q002"
     },
     {
