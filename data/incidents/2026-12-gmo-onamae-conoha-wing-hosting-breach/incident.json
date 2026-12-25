@@ -16,8 +16,8 @@
   "incident_type": "breach",
   "answer_group": "hack-stated",
   "service": {
-    "state": "back",
-    "claim_id": "c016"
+    "state": "partly-back",
+    "claim_id": "c021"
   },
   "status": "monitoring",
   "incident_date": "2026-12-12",
@@ -26,16 +26,16 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "Every website on GMO Internet's shared hosting services Onamae.com Rental Server and ConoHa WING, used by businesses across Japan, was offline from Dec 13, 2026 until a staged restart began on Dec 17. GMO has not said how many customers or sites that is.",
-  "who_is_affected": "Owners and visitors of websites on Onamae.com Rental Server or ConoHa WING. Sites were down from Dec 13, 2026; all servers were back by Dec 20. Sites were restored from backups taken before 6 AM on Dec 12, Japan time, so later changes may be missing. GMO warns of scam emails and calls.",
+  "size_basis": "The Dec 13 stoppage took websites on GMO Internet's shared hosting services Onamae.com Rental Server and ConoHa WING, used by businesses across Japan, offline until a staged restart from Dec 17. GMO has not said how many customers or sites were affected by it or by the Dec 21 and 22 access.",
+  "who_is_affected": "Owners and visitors of sites on Onamae.com Rental Server or ConoHa WING. After the Dec 21 and 22 access, some SD plan and Onamae Mail users must reset passwords. GMO warns of scam emails and calls.",
   "known": [
     {
       "text": "GMO Internet says a third party got into some web servers of Onamae.com Rental Server; it detected this at about 7:50 PM Japan time on Dec 12, 2026.",
       "claim_id": "c001"
     },
     {
-      "text": "It stopped every web server of Onamae.com Rental Server and ConoHa WING from about 1:20 PM on Dec 13, Japan time, and websites were still not back at 2 AM on Dec 17.",
-      "claim_id": "c014"
+      "text": "GMO says it stopped all web servers on Dec 13, 2026 and that all had resumed by Dec 20.",
+      "claim_id": "c016"
     },
     {
       "text": "GMO says a third party got into some customers' servers, so data stored on them may have been viewed; it found no trace of access to mail servers.",
@@ -46,12 +46,12 @@
       "claim_id": "c013"
     },
     {
-      "text": "GMO says every server of both services had resumed by about 3:30 PM on Dec 20, 2026, Japan time, after websites came back in stages from Dec 17.",
-      "claim_id": "c016"
-    },
-    {
       "text": "GMO says it found traces of the unauthorised access, rebuilt the servers and restored customers' data from backups taken before 6 AM on Dec 12, 2026, Japan time.",
       "claim_id": "c017"
+    },
+    {
+      "text": "GMO says there was further unauthorised access on Dec 21 and 22, 2026, and that some customers' server login details may have been obtained.",
+      "claim_id": "c019"
     }
   ],
   "not_known": [
