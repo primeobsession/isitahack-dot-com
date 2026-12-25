@@ -16,7 +16,7 @@
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by Second Retailing, 2nd STREET, GEO, or anyone else named.",
   "size": "Large",
   "size_basis": "The operator counts 54,059 cases of card and personal details sent outside, from a national reuse chain. Apps and online shops across the group, including GEO's, are stopped.",
-  "who_is_affected": "Online-store customers who entered card details from June 22 to Dec 21, 2026. The company will email them and asks them to reissue the card at its cost, check statements and watch for fake messages. The group's apps and online shops are stopped; shops are open.",
+  "who_is_affected": "Online-store customers who entered card details from June 22 to Dec 21, 2026; reissue the card and check statements. Separately, 253 who logged in on Dec 18 or 19 had passwords leaked. The group's apps and online shops are stopped; shops are open.",
   "known": [
     {
       "text": "Second Retailing says a third party got into the 2nd STREET website and online shoppers' details were sent outside.",
@@ -25,6 +25,10 @@
     {
       "text": "It counts 54,059 cases, including full card numbers, expiry dates and security codes, as of Dec 25.",
       "claim_id": "c002"
+    },
+    {
+      "text": "It says an earlier intrusion, from Dec 18, leaked the login IDs, passwords and address details of 253 customers.",
+      "claim_id": "c012"
     },
     {
       "text": "The group's related apps and web services are stopped, with no restart date.",
