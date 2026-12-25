@@ -12,7 +12,22 @@
     "about": "The Korea Customs Service is South Korea's central government agency for customs. It collects customs duties, controls imported and exported goods and works against smuggling.",
     "about_url": "https://en.wikipedia.org/wiki/Korea_Customs_Service"
   },
-  "no_photo": "Looked on Wikimedia Commons on Dec 25, 2026; it refused our requests, so no photograph's licence could be confirmed. The Korea Customs Service's site also refused us, so no screenshot of its notice.",
+  "lead_image": "incheon-airport-arrivals",
+  "images": [
+    {
+      "id": "incheon-airport-arrivals",
+      "title": "Arrivals area at Incheon International Airport",
+      "file": "images/incheon-airport-arrivals.jpg",
+      "alt": "A large, bright airport arrivals hall with tall columns, seen from an upper level, with travellers and luggage below.",
+      "caption": "The arrivals area of Terminal 1 at Incheon International Airport, South Korea. The airport is not part of the incident; the hack was of the customs declaration website.",
+      "credit": "\u30ce\u30dc\u30db\u30b7\u30e7\u30b3\u30ed\u30c8\u30bd, CC BY 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Incheon_International_Airport_Terminal_1_Arrival_3.jpg",
+      "sha256": "ff8394228d31585999e34cf05c56ce5a920676244f1b1bfb98386ebbda795835",
+      "width": 1280,
+      "height": 960
+    }
+  ],
   "incident_type": "breach",
   "answer_group": "hack-stated",
   "incident_date": "2026-12-22",
