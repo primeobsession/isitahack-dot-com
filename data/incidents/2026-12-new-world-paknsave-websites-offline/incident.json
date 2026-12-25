@@ -1,0 +1,117 @@
+{
+  "title": "New World and PAK'nSAVE websites offline, New Zealand, Dec 2026",
+  "also_called": [
+    "the Foodstuffs cyber attack"
+  ],
+  "subject": {
+    "name": "Foodstuffs",
+    "kind": "other",
+    "about": "Foodstuffs is a New Zealand grocery co-operative of locally owned stores, including the New World and PAK'nSAVE supermarkets. It calls itself the country's largest grocery retailer.",
+    "about_url": "https://www.foodstuffs.co.nz/"
+  },
+  "incident_type": "attack",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c003"
+  },
+  "incident_date": "2026-12-24",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Foodstuffs, New World, PAK'nSAVE, or anyone else named.",
+  "size": "Large",
+  "size_basis": "Two national supermarket chains took their websites offline. How many shoppers or online orders are affected has not been published.",
+  "who_is_affected": "Shoppers in New Zealand who use the New World or PAK'nSAVE websites. Whether the apps and online orders are affected is not settled.",
+  "known": [
+    {
+      "text": "Foodstuffs says it detected activity trying to break into its systems on Dec 24, 2026 and disabled its websites.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "On Dec 25 in New Zealand, both chains' websites showed only a maintenance notice.",
+      "claim_id": "c003"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who was behind the attempt and how it was made.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Whether it is linked to other incidents reported that week.",
+      "question_id": "q005"
+    },
+    {
+      "text": "When the websites will return, and what happens to online orders."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 24",
+      "label": "Activity detected",
+      "detail": "2026, afternoon and evening New Zealand time, according to Foodstuffs",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was it a cyberattack?",
+      "group": "attack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Which services are down?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was customer data taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who was behind it?",
+      "group": "who",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it linked to other incidents?",
+      "group": "link",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "What happened and when?"
+    }
+  ],
+  "lead_image": "paknsave-south-dunedin",
+  "images": [
+    {
+      "id": "paknsave-south-dunedin",
+      "title": "PAK'nSAVE supermarket, South Dunedin",
+      "alt": "A supermarket with large yellow PAK'nSAVE signs behind a car park with parked cars and a row of trolley bays under a blue sky.",
+      "caption": "A PAK'nSAVE supermarket in South Dunedin, photographed in December 2025. The incident concerns the chain's websites, not this store.",
+      "credit": "Andykatib, CC0, via Wikimedia Commons",
+      "rights": "public-domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pak%27nSave_supermarket_Dunedin,_10_Dec_2025.jpg",
+      "width": 1280,
+      "height": 722,
+      "file": "images/paknsave-south-dunedin.jpg",
+      "sha256": "98535881ff8981131e67c07d8f4e2160bc20bb0da29dbf3a23ba95d1a913ef3e"
+    }
+  ],
+  "format_version": 1,
+  "slug": "2026-12-new-world-paknsave-websites-offline",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null
+}
