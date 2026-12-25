@@ -1,0 +1,113 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-japan-post-bank-remittance-data-leak",
+  "title": "Japan Post Bank remittance data leak, Dec 2026",
+  "also_called": [
+    "the Yucho international remittance leak",
+    "ゆうちょの国際送金の不正アクセス"
+  ],
+  "subject": {
+    "name": "Japan Post Bank",
+    "kind": "finance",
+    "about": "Japan Post Bank is the bank of the Japan Post Group. It serves individual customers mostly through a nationwide network of post offices.",
+    "about_url": "https://www.jp-bank.japanpost.jp/en/ir/investor/en_ir_inv_index.html"
+  },
+  "lead_image": "jpb-notice",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c002"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-20",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Japan Post Bank, Japan Post Group, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "A major bank that serves customers across Japan. Kyodo News reports that information of up to about 45,000 senders may have leaked.",
+  "who_is_affected": "People who used Japan Post Bank's international remittance service, and the people they sent money to. The website for the service is stopped.",
+  "known": [
+    {
+      "text": "Japan Post Bank says a third party got into its international remittance service and customer information leaked.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The international remittance website has been unavailable since Dec 24, 2026.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many people's information leaked in the end.",
+      "question_id": "q002"
+    },
+    {
+      "text": "How the service was entered, and by whom.",
+      "question_id": "q005"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Japan Post Bank hacked?",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What information leaked?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was any money taken?",
+      "group": "money",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is the service back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What happens for customers?",
+      "group": "advice",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is still unknown?",
+      "group": "open",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Japan Post Bank leak"
+    }
+  ],
+  "images": [
+    {
+      "id": "jpb-notice",
+      "title": "Japan Post Bank's notice about the leak",
+      "alt": "A Japanese-language notice dated Dec 25, 2026 on the Japan Post Bank website about unauthorised access to its international remittance service and a leak of customer information.",
+      "caption": "Screenshot of Japan Post Bank's notice, Dec 25, 2026",
+      "credit": "Japan Post Bank, screenshot by isitahack.com",
+      "source_id": "s001",
+      "rights": "screenshot",
+      "file": "images/jpb-notice.jpg",
+      "width": 1600,
+      "height": 800,
+      "sha256": "29d19dcbf34084bcfc5ee971d94cd71ed84df2bd6f01c584064e01216b3fec1f"
+    }
+  ]
+}
