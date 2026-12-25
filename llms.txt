@@ -638,6 +638,9 @@
 
 ## Data (typed incident format: UTF-8, RFC 4180 CSV with a header row; see Format below)
 - [data/incidents/2026-11-microsoft-365-outage/](https://isitahack.com/data/incidents/2026-11-microsoft-365-outage/): the folder the Microsoft 365 report is built from: incident.json, claims.csv, sources.csv, timeline.csv, questions.csv, update_log.csv and notes/.
+- [Coinbase corporate funds theft, Dec 2026](https://isitahack.com/incidents/2026-12-coinbase-deposit-bug-theft.md): the report as Markdown (still monitored). Built from its data folder.
+- [Coinbase corporate funds theft, Dec 2026 (HTML)](https://isitahack.com/incidents/2026-12-coinbase-deposit-bug-theft.html): the same report as a web page.
+- [data/incidents/2026-12-coinbase-deposit-bug-theft/](https://isitahack.com/data/incidents/2026-12-coinbase-deposit-bug-theft/): the folder the Coinbase corporate funds theft, Dec 2026 report is built from.
 - [data/incidents/2026-11-faa-ground-stop/](https://isitahack.com/data/incidents/2026-11-faa-ground-stop/): the folder the FAA report is built from.
 - [incident.json](https://isitahack.com/data/incidents/2026-11-faa-ground-stop/incident.json): the head: status, size, who is affected, known and not known, key figures, charts, tables and section order.
 - [claims.csv](https://isitahack.com/data/incidents/2026-11-faa-ground-stop/claims.csv): every labelled claim, with its summary, label, sources and a note on why the source supports it.
