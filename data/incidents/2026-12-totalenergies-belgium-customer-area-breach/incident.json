@@ -12,7 +12,7 @@
     "about": "TotalEnergies Power & Gas Belgium is the Belgian arm of the energy company TotalEnergies. It supplies electricity and gas to households, businesses and public bodies in Belgium.",
     "about_url": "https://totalenergies.be/fr/particuliers/totalenergies/qui-sommes-nous"
   },
-  "lead_image": "totalenergies-help",
+  "lead_image": "totalenergies-notice",
   "incident_type": "breach",
   "answer_group": "hack-stated",
   "service": {
@@ -27,14 +27,14 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "A major household energy supplier, with more than 450,000 customers in Belgium according to its website. How many of them are affected is not known.",
-  "who_is_affected": "Customers of TotalEnergies Power & Gas Belgium. They cannot log in to the customer area or app for now. The company asks them to be careful with messages sent in its name, even ones with correct details, and not to give out passwords.",
+  "who_is_affected": "Customers of TotalEnergies Power & Gas Belgium, who cannot log in to the customer area or app for now. The company says to pay bills as usual and to be careful with messages sent in its name.",
   "known": [
     {
       "text": "TotalEnergies told customers it found unauthorised access to its Belgian customer area.",
       "claim_id": "c001"
     },
     {
-      "text": "It says email addresses, names and customer references may have been taken.",
+      "text": "It says customer data is involved, possibly email addresses, names and customer references.",
       "claim_id": "c002"
     },
     {
@@ -101,17 +101,17 @@
   ],
   "images": [
     {
-      "id": "totalenergies-help",
-      "title": "TotalEnergies help page for the customer area",
-      "alt": "The top of a TotalEnergies Belgium web page in Dutch, headed 'A problem in My Customer Area', below the company logo and menu.",
-      "caption": "Screenshot of TotalEnergies' help page for its customer area, Dec 25, 2026. It is general help, not a notice about the incident.",
+      "id": "totalenergies-notice",
+      "title": "TotalEnergies' notice to customers",
+      "alt": "The top of a French-language TotalEnergies Belgium page saying that unauthorised access to the customer area was discovered on Dec 23, 2026 and the area and app were closed.",
+      "caption": "Screenshot of TotalEnergies' notice, Dec 25, 2026",
       "credit": "TotalEnergies, screenshot by isitahack.com",
       "rights": "screenshot",
-      "source_id": "s005",
-      "file": "images/totalenergies-help.jpg",
+      "source_id": "s006",
+      "file": "images/totalenergies-notice.jpg",
       "width": 1600,
       "height": 800,
-      "sha256": "8f1acb303fe04ae312a18dbf35b29df972d627db878774ae77ea58119df956e7"
+      "sha256": "ef4694847c15ae23cf5cf15b48fd4ead7a6762c4866733c0c4033c659f574308"
     }
   ]
 }
