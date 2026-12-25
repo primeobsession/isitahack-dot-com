@@ -1,0 +1,128 @@
+{
+  "title": "2nd STREET online store card data breach, Japan, Dec 2026",
+  "also_called": [
+    "the GEO and 2nd STREET hack",
+    "the Second Retailing data leak"
+  ],
+  "subject": {
+    "name": "2nd STREET",
+    "kind": "online-service",
+    "about": "2nd STREET is a chain of second-hand goods shops in Japan that also sells online. It belongs to the Second Retailing group, which also runs the GEO rental and resale shops.",
+    "about_url": "https://ja.wikipedia.org/wiki/%E3%82%BB%E3%82%AB%E3%83%B3%E3%83%89%E3%82%B9%E3%83%88%E3%83%AA%E3%83%BC%E3%83%88"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-21",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Second Retailing, 2nd STREET, GEO, or anyone else named.",
+  "size": "Large",
+  "size_basis": "The operator counts 54,059 cases of card and personal details sent outside, from a national reuse chain. Apps and online shops across the group, including GEO's, are stopped.",
+  "who_is_affected": "Online-store customers who entered card details from June 22 to Dec 21, 2026. The company will email them and asks them to reissue the card at its cost, check statements and watch for fake messages. The group's apps and online shops are stopped; shops are open.",
+  "known": [
+    {
+      "text": "Second Retailing says a third party got into the 2nd STREET website and online shoppers' details were sent outside.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It counts 54,059 cases, including full card numbers, expiry dates and security codes, as of Dec 25.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "The group's related apps and web services are stopped, with no restart date.",
+      "claim_id": "c006"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who was behind it.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Whether it is connected to the unauthorised access the group reported in October.",
+      "question_id": "q006"
+    },
+    {
+      "text": "Whether any of the cards have been misused."
+    }
+  ],
+  "service": {
+    "state": "down",
+    "claim_id": "c006"
+  },
+  "figures": [
+    {
+      "value": "54,059",
+      "label": "Cases of card details leaked",
+      "detail": "As of Dec 25, 2026, by the company's count",
+      "claim_id": "c002"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was 2nd STREET hacked?",
+      "group": "breach",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What information was taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Are the apps and online shops back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is the company doing?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is this the October incident again?",
+      "group": "history",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who was behind it?",
+      "group": "who",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "What happened and when?"
+    }
+  ],
+  "lead_image": "second-retailing-notice",
+  "images": [
+    {
+      "id": "second-retailing-notice",
+      "title": "Second Retailing's notice",
+      "alt": "The first page of a company notice in Japanese, dated December 25, 2026, apologising for a leak of personal information through unauthorised access.",
+      "caption": "Screenshot of Second Retailing's notice, Dec 25, 2026 (names and telephone number covered)",
+      "credit": "Second Retailing, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "width": 1600,
+      "height": 1000,
+      "file": "images/second-retailing-notice.jpg",
+      "sha256": "ab06bb7edec86b01fd135e71128cb6ba127b9ab2557bdc53c8158c868676cff1"
+    }
+  ],
+  "format_version": 1,
+  "slug": "2026-12-2nd-street-card-data-breach",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null
+}
