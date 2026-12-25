@@ -17,8 +17,8 @@
   "incident_date": "2026-12-24",
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by the JKA, KEIRIN.JP, netkeirin, Chariloto, any velodrome or anyone else named.",
   "size": "Large",
-  "size_basis": "Every keirin race scheduled for Dec 24, at eight tracks across Japan, was called off and the official KEIRIN.JP site was taken out of service. About 600,000 people are registered on the official site, Asahi reports; how many had data taken has not been said.",
-  "who_is_affected": "People who follow or bet on keirin, and members of CTC, the official betting service, whose personal and bank details may have leaked. CTC said on Dec 25 that some Mizuho Bank and Japan Post Bank users' money was not yet settled. Chariloto will refund cancelled tickets.",
+  "size_basis": "Every keirin race scheduled for Dec 24, at eight tracks across Japan, was called off and the official KEIRIN.JP site was taken out of service; it was still stopped on Dec 25. About 600,000 people are registered on the official site, Asahi reports; how many had data taken has not been said.",
+  "who_is_affected": "Keirin followers and bettors, including members of CTC, the official betting service, whose personal and bank details may have leaked. No tickets are sold through KEIRIN.JP for now. On Dec 25, CTC said some Mizuho and Japan Post Bank users' money was not yet settled.",
   "known": [
     {
       "text": "The JKA says servers in keirin's core system were accessed from outside without permission.",
@@ -35,6 +35,10 @@
     {
       "text": "The JKA says customers' personal information, including addresses and bank account numbers, may have leaked.",
       "claim_id": "c004"
+    },
+    {
+      "text": "On Dec 25 the official betting service said racing would restart with two midnight meetings that night and go ahead as planned from Dec 26, with KEIRIN.JP still stopped.",
+      "claim_id": "c018"
     }
   ],
   "not_known": [
@@ -47,7 +51,7 @@
       "question_id": "q003"
     },
     {
-      "text": "Whether the Dec 25 midnight meetings at Seibuen and Beppu go ahead, and when racing and KEIRIN.JP will be back.",
+      "text": "When KEIRIN.JP and official online ticket sales will be back.",
       "question_id": "q004"
     }
   ],
@@ -60,8 +64,8 @@
     }
   ],
   "service": {
-    "state": "down",
-    "claim_id": "c003"
+    "state": "partly-back",
+    "claim_id": "c018"
   },
   "sections": [
     {
