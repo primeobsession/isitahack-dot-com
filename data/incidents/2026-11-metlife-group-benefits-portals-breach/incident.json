@@ -44,6 +44,10 @@
     {
       "text": "MetLife says it brought in forensic experts and notified law enforcement.",
       "claim_id": "c005"
+    },
+    {
+      "text": "Proposed class actions have been filed against MetLife over the breach; no court has ruled on them.",
+      "claim_id": "c008"
     }
   ],
   "not_known": [
@@ -101,6 +105,7 @@
     { "type": "claims", "title": "Whose data was exposed?", "group": "impact", "open": true },
     { "type": "claims", "title": "Were the portals down, and are they back?", "group": "service", "open": true },
     { "type": "claims", "title": "What has MetLife done?", "group": "response", "open": true },
+    { "type": "claims", "title": "Is MetLife being sued?", "group": "legal", "open": true },
     { "type": "timeline", "title": "Timeline of the MetLife breach" }
   ]
 }
