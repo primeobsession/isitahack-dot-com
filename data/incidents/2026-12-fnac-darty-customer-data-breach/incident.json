@@ -23,7 +23,7 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "Fnac Darty is one of France's largest retailers and says customers' contact details may have been taken. It has not said how many people are affected. Nothing was reported as shut down.",
-  "who_is_affected": "Darty customers who received Fnac Darty's email of Dec 21, 2026; whether Fnac customers are also affected is not known. The company warns of fake emails, texts and letters in the name of Fnac or Darty.",
+  "who_is_affected": "Customers of Darty and of Fnac: emails read by news outlets went to Darty customers, and the company told 01net that customers of both brands are concerned, another site reports. The company warns of fake emails, texts and letters in the name of Fnac or Darty.",
   "known": [
     {
       "text": "Fnac Darty told customers on Dec 21, 2026 that an attacker exploited an application flaw to extract data from a group server.",
@@ -46,10 +46,6 @@
     {
       "text": "How many customers are affected.",
       "question_id": "q004"
-    },
-    {
-      "text": "Whether Fnac customers are affected as well as Darty customers.",
-      "question_id": "q002"
     },
     {
       "text": "Whether bank details or passwords were taken. Fnac Darty says not, which is its own word.",
