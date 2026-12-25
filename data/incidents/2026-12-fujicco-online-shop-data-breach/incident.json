@@ -27,7 +27,7 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "A national food maker that counts about 2.4 million leaked records. How many people that is has not been established.",
-  "who_is_affected": "People who have ordered from Fujicco's mail-order business, online or by phone, and people they sent gifts to. Fujicco asks them to watch for suspicious contact and card charges, and to change their password anywhere else they used it.",
+  "who_is_affected": "Mail-order customers, online or by phone, and people they sent gifts to. Fujicco asks them to watch for odd contact and card charges and change reused passwords. A second notice covers company website campaign entrants, commenters and some staff.",
   "known": [
     {
       "text": "Fujicco says an outsider got into the server of its mail-order site and customer information leaked.",
@@ -50,6 +50,9 @@
     {
       "text": "How the attacker got in, and who it was.",
       "question_id": "q005"
+    },
+    {
+      "text": "Whether the company website intrusion on Dec 14 and the mail-order breach are linked."
     }
   ],
   "sections": [
@@ -74,6 +77,12 @@
       "type": "claims",
       "title": "Is the mail-order site back?",
       "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What about Fujicco's company website?",
+      "group": "other",
       "open": true
     },
     {
