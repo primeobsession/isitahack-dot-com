@@ -1,0 +1,116 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-serrala-payment-data-breach",
+  "title": "Serrala payment data breach at Dutch insurers, Dec 2026",
+  "also_called": [
+    "the Zilveren Kruis data leak",
+    "the Menzis data leak",
+    "datalek Serrala"
+  ],
+  "subject": {
+    "name": "Serrala",
+    "kind": "finance",
+    "about": "Serrala is a software company with headquarters in Hamburg that sells tools for automating company finances, including payments. It says it has more than 2,800 customers.",
+    "about_url": "https://www.serrala.com/about-us"
+  },
+  "lead_image": "menzis-notice",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-23",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Serrala, Achmea, Zilveren Kruis, Centraal Beheer, FBTO, De Friesland, Menzis, DELA, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Several large Dutch insurers, with about 350,000 insured people by the count of NOS. Whether Serrala customers outside these insurers are affected is not known.",
+  "who_is_affected": "Customers of Zilveren Kruis, Centraal Beheer, FBTO, De Friesland, Menzis and DELA who received payment confirmations through Serrala. The insurers warn of phishing and say they are contacting those affected.",
+  "known": [
+    {
+      "text": "Achmea says unauthorised people got into Serrala's system during the night of Dec 23, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Achmea says payment confirmations of about 198,000 customers may have been viewed.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "Menzis says data of about 115,000 customer contacts may have been viewed.",
+      "claim_id": "c004"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who got in, and how.",
+      "question_id": "q005"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Serrala hacked?",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How many customers are affected?",
+      "group": "scale",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was viewed?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has been done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What should customers do?",
+      "group": "advice",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who uses Serrala, and were they affected?",
+      "group": "users",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is still unknown?",
+      "group": "open",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Serrala breach"
+    }
+  ],
+  "images": [
+    {
+      "id": "menzis-notice",
+      "title": "Menzis's notice about the Serrala data leak",
+      "alt": "The top of a Dutch-language page on the Menzis website, dated Dec 24, 2026, headed as a data leak at a supplier of Menzis.",
+      "caption": "Screenshot of Menzis's notice, Dec 24, 2026 (its photograph left out)",
+      "credit": "Menzis, screenshot by isitahack.com",
+      "source_id": "s001",
+      "rights": "screenshot",
+      "file": "images/menzis-notice.jpg",
+      "width": 1600,
+      "height": 800,
+      "sha256": "eed6b2c3004c7c81b7511666b7572680d8cb0a9f7935ba529b9ee902f2d7fc34"
+    }
+  ]
+}
