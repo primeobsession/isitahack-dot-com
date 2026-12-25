@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-25T01:48:14-05:00",
+  "updated": "2026-12-25T06:47:03-05:00",
   "lead": [
     "2026-12-mynaportal-unauthorized-access",
     "2026-12-usps-cyber-incident-data-theft-claim",
+    "2026-12-orlando-health-cyber-event-outage",
     "2026-12-new-world-paknsave-websites-offline",
     "2026-12-bank-of-india-online-transfer-suspension",
     "2026-12-benesse-digital-services-unauthorized-access",
     "2026-12-france-amendes-payment-site-data-claim",
-    "2026-12-nexi-payment-card-data-theft",
     "2026-12-nhg-health-singapore-patient-data-breach"
   ],
   "keep": [
@@ -29,6 +29,10 @@
     {
       "slug": "2026-12-bank-of-india-online-transfer-suspension",
       "text": "The bank says it was targeted; internet banking, app payments and QR payments are also reported suspended."
+    },
+    {
+      "slug": "2026-12-orlando-health-cyber-event-outage",
+      "text": "The hospital system says it was a cyberattack; some of its systems and phone lines remained affected on Dec 25."
     }
   ]
 }
