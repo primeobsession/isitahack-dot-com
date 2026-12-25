@@ -1,0 +1,100 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-a2a-cyberattack-website-app-outage",
+  "title": "A2A cyberattack attempt and website and app outage, Italy, Dec 2026",
+  "also_called": [
+    "the A2A hacker attack",
+    "the MyA2A app outage"
+  ],
+  "subject": {
+    "name": "A2A",
+    "kind": "energy",
+    "about": "A2A is an Italian utility company. It distributes electricity, gas, drinking water and district heating, and serves households and businesses.",
+    "about_url": "https://www.gruppoa2a.it/en/about-us"
+  },
+  "incident_type": "attack",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-24",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by A2A, Bresciaoggi, Cyber Security 360, QuiBrescia, Il Fatto Quotidiano, Nexi or anyone else named.",
+  "size": "Large",
+  "size_basis": "A2A is a large Italian utility, and its website, customer area and app were all out. No number of affected customers has been given.",
+  "who_is_affected": "A2A customers who use the a2a.it website, the customer area or the MyA2A app, for example to see bills or use online services. No report says electricity or gas supply was interrupted.",
+  "service": {
+    "state": "down",
+    "claim_id": "c002"
+  },
+  "known": [
+    {
+      "text": "A2A says an attempted cyberattack left its website, customer area and MyA2A app unavailable from the evening of Dec 24, 2026.",
+      "claim_id": "c001"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether anyone got into A2A's systems or took customer data.",
+      "question_id": "q002"
+    },
+    {
+      "text": "When the website and app will be back."
+    },
+    {
+      "text": "What kind of attack it was and who was behind it."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 24",
+      "label": "Website and app go out in the evening",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "event",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it still down, and is supply affected?",
+      "group": "impact",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was data taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "images": [
+    {
+      "id": "a2a-page",
+      "title": "A2A's website on Dec 25",
+      "alt": "A blue page on a2a.it headed Manutenzione programmata (scheduled maintenance), with a line saying work is under way and an apology for the inconvenience",
+      "caption": "Screenshot of A2A's website, Dec 25, 2026",
+      "credit": "A2A, screenshot by isitahack.com",
+      "source_id": "s005",
+      "rights": "screenshot",
+      "file": "images/a2a-page.jpg",
+      "width": 1600,
+      "height": 900,
+      "sha256": "5fbb61f7cf2d41dc742ae60e0c657cda10b3b2a64c4932615a4cd83026892d61"
+    }
+  ],
+  "lead_image": "a2a-page"
+}
