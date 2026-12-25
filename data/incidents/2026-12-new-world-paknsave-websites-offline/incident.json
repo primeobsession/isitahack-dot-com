@@ -19,15 +19,19 @@
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by Foodstuffs, New World, PAK'nSAVE, or anyone else named.",
   "size": "Large",
   "size_basis": "Two national supermarket chains took their websites offline. How many shoppers or online orders are affected has not been published.",
-  "who_is_affected": "Shoppers in New Zealand who use the New World or PAK'nSAVE websites. Whether the apps and online orders are affected is not settled.",
+  "who_is_affected": "Shoppers in New Zealand who use the New World or PAK'nSAVE websites or order groceries online. Some orders placed before 4pm on Dec 24 cannot be filled, and some account details and vouchers cannot be seen in the app. Shops are open as usual.",
   "known": [
     {
       "text": "Foodstuffs says it detected activity trying to break into its systems on Dec 24, 2026 and disabled its websites.",
       "claim_id": "c001"
     },
     {
-      "text": "On Dec 25 in New Zealand, both chains' websites showed only a maintenance notice.",
+      "text": "On the morning of Dec 26, both chains' websites were still offline.",
       "claim_id": "c003"
+    },
+    {
+      "text": "Foodstuffs says online orders cannot be placed or changed, and some placed before 4pm on Dec 24 cannot be filled. Its shops are open.",
+      "claim_id": "c008"
     }
   ],
   "not_known": [
@@ -40,7 +44,7 @@
       "question_id": "q005"
     },
     {
-      "text": "When the websites will return, and what happens to online orders."
+      "text": "When the websites and online ordering will return."
     }
   ],
   "figures": [
