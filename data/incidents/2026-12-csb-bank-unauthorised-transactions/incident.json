@@ -1,0 +1,105 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-csb-bank-unauthorised-transactions",
+  "title": "CSB Bank unauthorised transactions, India, Dec 2026",
+  "also_called": [
+    "the CSB Bank cyber incident",
+    "the Catholic Syrian Bank cyberattack"
+  ],
+  "subject": {
+    "name": "CSB Bank",
+    "kind": "finance",
+    "about": "CSB Bank is a private sector bank in India, founded in November 1920. It describes itself as the oldest private sector bank in the state of Kerala.",
+    "about_url": "https://www.csb.bank.in/about-us"
+  },
+  "lead_image": "csb-filing",
+  "incident_type": "attack",
+  "answer_group": "unclear",
+  "service": {
+    "state": "back",
+    "claim_id": "c002"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-24",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by CSB Bank, the National Stock Exchange of India, BSE, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "A bank in India whose customers rely on it daily. It says only certain accounts had unauthorised transactions and has given no number or amount.",
+  "who_is_affected": "Holders of the accounts where the unauthorised transactions happened. The bank has not said how many there are. Some digital banking services were suspended for a time.",
+  "known": [
+    {
+      "text": "CSB Bank told stock exchanges on Dec 24, 2026 that it found unauthorised transactions in certain customer accounts.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says it suspended certain digital banking services for a time and has since restored them.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether someone broke into the bank's systems. The bank says it suspects a cyber incident.",
+      "question_id": "q001"
+    },
+    {
+      "text": "How many accounts were affected and how much money was involved.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Whether customers have been paid back.",
+      "question_id": "q003"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was CSB Bank hacked? What it says",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Are digital banking services back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What about customers' money?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is still unknown?",
+      "group": "open",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the CSB Bank incident"
+    }
+  ],
+  "images": [
+    {
+      "id": "csb-filing",
+      "title": "CSB Bank's filing about the incident",
+      "alt": "The top of a letter on CSB Bank letterhead dated December 24, 2026, addressed to two Indian stock exchanges and headed Cyber Incident.",
+      "caption": "CSB Bank's filing to stock exchanges, Dec 24, 2026",
+      "credit": "CSB Bank, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "file": "images/csb-filing.jpg",
+      "width": 1600,
+      "height": 930,
+      "sha256": "f270b5b88873c7b9b9cf31733398b479d4fe2913cc2f5a8a4fd0559abe3ecda4"
+    }
+  ]
+}
