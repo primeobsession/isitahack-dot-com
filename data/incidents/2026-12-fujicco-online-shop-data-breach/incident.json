@@ -1,0 +1,117 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-fujicco-online-shop-data-breach",
+  "title": "Fujicco online shop data breach, Dec 2026",
+  "also_called": [
+    "the Fujicco data leak",
+    "the Fujicco mail-order breach"
+  ],
+  "subject": {
+    "name": "Fujicco",
+    "kind": "other",
+    "about": "Fujicco is a Japanese food maker known for products such as its Fujikko-ni simmered kelp, Omame-san cooked beans and Caspian Sea yogurt.",
+    "about_url": "https://www.fujicco.co.jp/"
+  },
+  "lead_image": "fujicco-notice",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c008"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-20",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Fujicco, Japan's Personal Information Protection Commission, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "A national food maker that counts about 2.4 million leaked records. How many people that is has not been established.",
+  "who_is_affected": "People who have ordered from Fujicco's mail-order business, online or by phone, and people they sent gifts to. Fujicco asks them to watch for suspicious contact and card charges, and to change their password anywhere else they used it.",
+  "known": [
+    {
+      "text": "Fujicco says an outsider got into the server of its mail-order site and customer information leaked.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It judges that 2,434,597 records leaked, which is not a count of people.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "It closed the site on Dec 22, 2026.",
+      "claim_id": "c008"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many people are affected.",
+      "question_id": "q002"
+    },
+    {
+      "text": "How the attacker got in, and who it was.",
+      "question_id": "q005"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Fujicco hacked? What it says",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What information was leaked or seen?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is the mail-order site back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has Fujicco done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What should customers do?",
+      "group": "advice",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is still unknown?",
+      "group": "open",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Fujicco breach"
+    }
+  ],
+  "images": [
+    {
+      "id": "fujicco-notice",
+      "title": "Fujicco's notice about the breach",
+      "alt": "The top of a Japanese-language notice dated Dec 25, 2026 from Fujicco, headed as a notice and apology about a leak of personal information through unauthorised access to its mail-order site.",
+      "caption": "Screenshot of Fujicco's notice, Dec 25, 2026",
+      "credit": "Fujicco, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "file": "images/fujicco-notice.jpg",
+      "width": 1600,
+      "height": 800,
+      "sha256": "9732469e25fff0c511ea014d53ab0cc8b8b3c182c17f0048ec30351546acb226"
+    }
+  ]
+}
