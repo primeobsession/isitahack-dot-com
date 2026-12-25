@@ -1,0 +1,121 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-suez-water-customer-site-cyberattack",
+  "title": "SUEZ water customer website cyberattack, France, Dec 2026",
+  "also_called": [
+    "the Tout sur mon eau outage",
+    "the toutsurmoneau cyberattack"
+  ],
+  "subject": {
+    "name": "SUEZ",
+    "kind": "other",
+    "about": "SUEZ is a French group whose business is managing water and waste. Its French water arm runs water services for towns and their residents.",
+    "about_url": "https://fr.wikipedia.org/wiki/Suez_(entreprise,_2015)"
+  },
+  "lead_image": "suez-notice",
+  "images": [
+    {
+      "id": "suez-notice",
+      "title": "SUEZ maintenance notice",
+      "file": "images/suez-notice.jpg",
+      "alt": "A plain white web page headed \"Site en maintenance\", with four lines in French saying access was suspended after a cyberattack.",
+      "caption": "Screenshot of SUEZ's notice, Dec 25, 2026",
+      "credit": "SUEZ, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "width": 1600,
+      "height": 800,
+      "sha256": "d91832ac289991f54b683881749165d316a50ed0f00f27c6773742fbe92a0ee5"
+    }
+  ],
+  "incident_type": "attack",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-24",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by SUEZ, Mediaterranee, Stephane Larue News, FrenchBreaches, Wikipedia, or anyone else named.",
+  "size": "Large",
+  "size_basis": "The customer website of a national water company, used by people across France to manage their water service. How many people or local websites are affected has not been said by SUEZ.",
+  "who_is_affected": "Water customers in France who use Tout sur mon eau or a local SUEZ water website: online bills and account steps are unavailable. SUEZ says its customer service centres remain available. Treat unexpected messages asking you to pay a water bill with care.",
+  "known": [
+    {
+      "text": "SUEZ says it suspended its customer website after a cyberattack.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The website was still unavailable on Dec 25, 2026.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether customer data was accessed or taken.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Whether anything beyond the websites was affected.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Who carried out the attack, and how."
+    },
+    {
+      "text": "When the website will return."
+    }
+  ],
+  "service": {
+    "state": "down",
+    "claim_id": "c002"
+  },
+  "figures": [
+    {
+      "value": "Dec 24",
+      "label": "Website stopped working",
+      "detail": "2026",
+      "claim_id": "c002"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was it a cyberattack?",
+      "group": "attack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Which websites are affected?",
+      "group": "status",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was data or the water supply affected?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has SUEZ said customers can do?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Has this happened before?",
+      "group": "earlier",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the SUEZ website outage"
+    }
+  ],
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null
+}
