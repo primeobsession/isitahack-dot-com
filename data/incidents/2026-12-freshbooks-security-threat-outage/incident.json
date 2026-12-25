@@ -15,7 +15,10 @@
   "lead_image": "freshbooks-status",
   "incident_type": "outage",
   "answer_group": "unclear",
-  "service": { "state": "back", "claim_id": "c003" },
+  "service": {
+    "state": "back",
+    "claim_id": "c003"
+  },
   "status": "monitoring",
   "incident_date": "2026-12-17",
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by FreshBooks, BleepingComputer, or anyone else named.",
@@ -24,20 +27,50 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "FreshBooks says more than 500,000 small businesses in over 160 countries have used it. Its whole service, including payments and payroll, was offline or degraded from Dec 17 to Dec 20, 2026. How many current customers are affected, and whether any data was reached, is not known.",
-  "who_is_affected": "Small businesses and freelancers who use FreshBooks. From Dec 17 to Dec 20, 2026 they could not sign in, invoice, take payments or run payroll; on the evening of Dec 20 FreshBooks said it was fully back. FreshBooks has not asked customers to change passwords or take other steps.",
+  "who_is_affected": "Small businesses and freelancers who use FreshBooks. From Dec 17 to Dec 20, 2026 they could not sign in, invoice, take payments or run payroll; on the evening of Dec 20 FreshBooks said it was fully back. Reports say FreshBooks recommends users change their passwords as a precaution.",
   "known": [
-    { "text": "FreshBooks was unavailable from the morning of Dec 17, 2026; it first called this emergency maintenance.", "claim_id": "c004" },
-    { "text": "FreshBooks says it identified a security threat attempting to target its system on Dec 17 and isolated its systems as a precaution.", "claim_id": "c001" },
-    { "text": "On the evening of Dec 20, 2026, FreshBooks said it was back online and its core services, including payments and payroll, were fully operational.", "claim_id": "c003" }
+    {
+      "text": "FreshBooks was unavailable from the morning of Dec 17, 2026; it first called this emergency maintenance.",
+      "claim_id": "c004"
+    },
+    {
+      "text": "FreshBooks says it identified a security threat attempting to target its system on Dec 17 and isolated its systems as a precaution.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "On the evening of Dec 20, 2026, FreshBooks said it was back online and its core services, including payments and payroll, were fully operational.",
+      "claim_id": "c003"
+    }
   ],
   "not_known": [
-    { "text": "What the security threat was, and whether anyone got into FreshBooks' systems.", "question_id": "q001" },
-    { "text": "Whether any customer, invoice or payment data was reached.", "question_id": "q003" }
+    {
+      "text": "What the security threat was, and whether anyone got into FreshBooks' systems.",
+      "question_id": "q001"
+    },
+    {
+      "text": "Whether any customer, invoice or payment data was reached.",
+      "question_id": "q003"
+    }
   ],
   "figures": [
-    { "value": "Dec 20", "label": "Back online", "detail": "5:53 PM Eastern, FreshBooks status page", "claim_id": "c003" },
-    { "value": "Dec 17", "label": "Service went offline", "detail": "9:21 AM Eastern, FreshBooks status page", "claim_id": "c004" },
-    { "value": "500,000+", "label": "Small businesses that have used it", "detail": "Its own figure; not the number affected", "claim_id": "c006" }
+    {
+      "value": "Dec 20",
+      "label": "Back online",
+      "detail": "5:53 PM Eastern, FreshBooks status page",
+      "claim_id": "c003"
+    },
+    {
+      "value": "Dec 17",
+      "label": "Service went offline",
+      "detail": "9:21 AM Eastern, FreshBooks status page",
+      "claim_id": "c004"
+    },
+    {
+      "value": "500,000+",
+      "label": "Small businesses that have used it",
+      "detail": "Its own figure; not the number affected",
+      "claim_id": "c006"
+    }
   ],
   "images": [
     {
@@ -55,12 +88,44 @@
     }
   ],
   "sections": [
-    { "type": "claims", "title": "Was FreshBooks hacked? What FreshBooks says", "group": "hack", "open": true },
-    { "type": "questions", "title": "Questions people are asking", "open": true },
-    { "type": "claims", "title": "Is it back?", "group": "service", "open": true },
-    { "type": "claims", "title": "Was any data taken?", "group": "data", "open": true },
-    { "type": "claims", "title": "How the outage unfolded", "group": "timeline", "open": true },
-    { "type": "claims", "title": "How big is FreshBooks?", "group": "about", "open": true },
-    { "type": "timeline", "title": "Timeline of the FreshBooks outage" }
+    {
+      "type": "claims",
+      "title": "Was FreshBooks hacked? What FreshBooks says",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was any data taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How the outage unfolded",
+      "group": "timeline",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How big is FreshBooks?",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the FreshBooks outage"
+    }
   ]
 }
