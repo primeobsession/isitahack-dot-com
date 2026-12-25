@@ -1,0 +1,117 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-korea-customs-declaration-site-hack",
+  "title": "Korea Customs traveller declaration site hack, South Korea, Dec 2026",
+  "also_called": [
+    "the Korea Customs Service data leak",
+    "the traveller declaration website hack"
+  ],
+  "subject": {
+    "name": "Korea Customs Service",
+    "kind": "government",
+    "about": "The Korea Customs Service is South Korea's central government agency for customs. It collects customs duties, controls imported and exported goods and works against smuggling.",
+    "about_url": "https://en.wikipedia.org/wiki/Korea_Customs_Service"
+  },
+  "lead_image": "incheon-airport-arrivals",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-22",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Korea Customs Service, Newspim, Seoul Economic Daily, Etoday, Financial News, AFP, Free Malaysia Today, Wikipedia, or anyone else named.",
+  "size": "Large",
+  "size_basis": "A national government website for travellers. The customs service estimates data on about 860,000 people was exposed, and is still investigating the exact number.",
+  "who_is_affected": "People who filed customs declarations for travel into South Korea through the web system. The customs service says it is notifying those whose data may have been exposed. Be wary of unexpected messages that use your travel details.",
+  "known": [
+    {
+      "text": "Korea Customs Service says its travellers' declaration website was hacked; it found the access on Dec 22, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It estimates data on about 860,000 people has been exposed so far.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Names, birth dates, parts of passport numbers and some declaration records may be among it, it says.",
+      "claim_id": "c003"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How the attacker got in, and who it was.",
+      "question_id": "q005"
+    },
+    {
+      "text": "The exact number of people affected, which the agency is still investigating."
+    },
+    {
+      "text": "Whether anyone has used or published the data."
+    }
+  ],
+  "figures": [
+    {
+      "value": "860,000",
+      "label": "People, estimated",
+      "detail": "The customs service's own estimate so far",
+      "claim_id": "c002"
+    },
+    {
+      "value": "Dec 22",
+      "label": "Access found",
+      "detail": "2026",
+      "claim_id": "c001"
+    }
+  ],
+  "images": [
+    {
+      "id": "incheon-airport-arrivals",
+      "title": "Arrivals area at Incheon International Airport",
+      "file": "images/incheon-airport-arrivals.jpg",
+      "alt": "A large, bright airport arrivals hall with tall columns, seen from an upper level, with travellers and luggage below.",
+      "caption": "The arrivals area of Terminal 1 at Incheon International Airport, South Korea. The airport is not part of the incident; the hack was of the customs declaration website.",
+      "credit": "ノボホショコロトソ, CC BY 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Incheon_International_Airport_Terminal_1_Arrival_3.jpg",
+      "sha256": "ff8394228d31585999e34cf05c56ce5a920676244f1b1bfb98386ebbda795835",
+      "width": 1280,
+      "height": 960
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was the customs website hacked?",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What information was exposed?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was AI used, and who did it?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has the agency done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Korea Customs hack"
+    }
+  ],
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null
+}
