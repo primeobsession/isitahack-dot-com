@@ -1,0 +1,117 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-malta-bov-aps-online-banking-outage",
+  "title": "Bank of Valletta and APS online banking disruption, Malta, Dec 2026",
+  "also_called": [
+    "the BOV internet banking outage",
+    "the Malta banks cyber threats"
+  ],
+  "subject": {
+    "name": "Bank of Valletta",
+    "kind": "finance",
+    "about": "Bank of Valletta, known as BOV, is one of the largest and oldest banks in Malta, with its head office in Santa Venera. APS Bank is another bank in Malta.",
+    "about_url": "https://en.wikipedia.org/wiki/Bank_of_Valletta"
+  },
+  "lead_image": "bov-attard",
+  "images": [
+    {
+      "id": "bov-attard",
+      "title": "Bank of Valletta branch in Attard",
+      "file": "images/bov-attard.jpg",
+      "alt": "A one-storey stone bank building on a street corner with a BOV Bank of Valletta sign over its columned entrance.",
+      "caption": "A Bank of Valletta branch in Attard, Malta, photographed in 2017. The branch is not itself part of the incident, which concerns online banking.",
+      "credit": "Continentaleurope, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:BOV_building_in_Attard.jpg",
+      "width": 1280,
+      "height": 853,
+      "sha256": "269499a0dc953e7a4ab274156e4996f5592709714ca691fa7d35e2b5ec621030"
+    }
+  ],
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "incident_date": "2026-12-23",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Bank of Valletta, APS Bank, the Malta Bankers' Association, TVM News, Newsbook, Lovin Malta, The Shift, Malta Business Weekly, Wikipedia, or anyone else named.",
+  "size": "Large",
+  "size_basis": "Online banking at two banks in Malta, one of them among the country's largest, interrupted in the days before Christmas. The number of customers affected has not been published.",
+  "who_is_affected": "Bank of Valletta and APS Bank customers who use internet or mobile banking. Use the banks' own channels for updates, never share banking details, and be wary of anyone offering to restore access.",
+  "known": [
+    {
+      "text": "Bank of Valletta's online banking went down on Dec 23, 2026, and APS Bank suspended its own as a precaution.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Bank of Valletta says rising cyber threats and its protective measures interrupted its services again on Dec 24.",
+      "claim_id": "c003"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether any attack got into either bank.",
+      "question_id": "q001"
+    },
+    {
+      "text": "Who is behind the threats."
+    },
+    {
+      "text": "When Bank of Valletta's online services will be fully back."
+    }
+  ],
+  "service": {
+    "state": "partly-back",
+    "claim_id": "c008"
+  },
+  "figures": [
+    {
+      "value": "2",
+      "label": "Banks that suspended online banking",
+      "detail": "Bank of Valletta and APS Bank",
+      "claim_id": "c002"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What stopped working?",
+      "group": "outage",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was it a cyberattack?",
+      "group": "threats",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is money or data at risk?",
+      "group": "safety",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it back?",
+      "group": "status",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What have banks advised?",
+      "group": "advice",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Malta online banking disruption"
+    }
+  ],
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null
+}
