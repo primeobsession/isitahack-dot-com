@@ -1,0 +1,8 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-12-02,,,stated,"The earliest suspicious activity found on the TRIPHOO server, USAEL says",c001,
+t002,2026-12-06T23:00:00+09:00,,,stated,USAEL detects unauthorised access to the server,c001,
+t003,2026-12-07T22:00:00+09:00,,,stated,TRIPHOO stops taking web bookings while servers are checked,c006,
+t004,2026-12-11T22:00:00+09:00,,,stated,"The booking function reopens, USAEL says",c006,
+t005,2026-12-18,,,stated,TRAVEL WEST tells customers their data may have leaked,c009,
+t006,2026-12-24,,,stated,"ANA X announces that data on about 24,800 tour applicants leaked",c010,
+t007,2026-12-25,,,stated,"USAEL says about 1.7 million booking records and 650,000 registration records may have leaked",c002,
