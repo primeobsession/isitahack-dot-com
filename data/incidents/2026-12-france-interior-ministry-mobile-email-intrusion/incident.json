@@ -1,0 +1,106 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-france-interior-ministry-mobile-email-intrusion",
+  "title": "French Interior Ministry staff mobile email intrusion, Dec 2026",
+  "also_called": [
+    "the Hesperis intrusion"
+  ],
+  "subject": {
+    "name": "Interior Ministry",
+    "kind": "government",
+    "about": "France's Interior Ministry is the government ministry in charge of internal security, the administration of the country's territory and civil liberties. It is often called Beauvau, after its headquarters on Place Beauvau in Paris.",
+    "about_url": "https://fr.wikipedia.org/wiki/Minist%C3%A8re_de_l%27Int%C3%A9rieur_(France)"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c002"
+  },
+  "incident_date": "2026-12-24",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the French Interior Ministry, ANSSI, CNIL, the Paris public prosecutor's office, franceinfo, Sud Radio, AFP or anyone else named.",
+  "size": "Nation-level",
+  "size_basis": "It is a matter for the national government: a system used by the Interior Ministry was reached and cut off, and a national security service is investigating. The known impact is small so far: the ministry puts it at fewer than 20 of 15,000 accounts.",
+  "who_is_affected": "Mostly ministry administrative staff who used the system for email on work phones. The ministry says police and gendarme operational tools are not affected. Nothing published says members of the public need to do anything.",
+  "known": [
+    {
+      "text": "The Interior Ministry says France's cybersecurity agency alerted it to malicious connections to the system that manages staff work phones, giving access to email boxes.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The ministry suspended that system as a precaution.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who was behind it."
+    },
+    {
+      "text": "What was read or copied from the mailboxes."
+    },
+    {
+      "text": "When the connections began."
+    },
+    {
+      "text": "When the system will be switched back on."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Fewer than 20",
+      "label": "Accounts affected, of 15,000",
+      "detail": "The ministry's figure on Dec 24",
+      "claim_id": "c003"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "event",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How far did it go?",
+      "group": "reach",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who is investigating?",
+      "group": "inquiry",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "images": [
+    {
+      "id": "french-interior-ministry-beauvau",
+      "title": "The gate of the French Interior Ministry on Place Beauvau",
+      "alt": "A tall black and gold iron gate between stone columns, with a French flag above and a police officer standing in front",
+      "caption": "The Interior Ministry's gate on Place Beauvau in Paris, photographed in August 2010.",
+      "credit": "Gzen92, CC BY-SA 4.0, via Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Minist%C3%A8re_de_l%27Int%C3%A9rieur_(Paris).jpg",
+      "file": "images/french-interior-ministry-beauvau.jpg",
+      "width": 1280,
+      "height": 960,
+      "sha256": "35e0a49c6d5a65386d54ce535fa2d09fd79cd76a86dcf7b84c90b5a3476b1d62",
+      "rights": "licensed"
+    }
+  ],
+  "lead_image": "french-interior-ministry-beauvau"
+}
