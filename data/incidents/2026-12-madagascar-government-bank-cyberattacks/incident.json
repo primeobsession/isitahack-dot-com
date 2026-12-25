@@ -18,7 +18,7 @@
   "answer_group": "hack-stated",
   "service": {
     "state": "down",
-    "claim_id": "c005"
+    "claim_id": "c020"
   },
   "status": "monitoring",
   "incident_date": "2026-12-10",
@@ -43,7 +43,7 @@
       "claim_id": "c004"
     },
     {
-      "text": "The electoral commission suspended its website, halting online voter registration, and the national police suspended theirs.",
+      "text": "The electoral commission and national police suspended their websites; on Dec 23 the commission's president spoke of relaunching online registration",
       "claim_id": "c005"
     },
     {
@@ -61,7 +61,7 @@
       "question_id": "q003"
     },
     {
-      "text": "Whether the tax platforms, online voter registration and the BNI app are back; no announcement was found by Dec 22, 2026.",
+      "text": "Whether the tax platforms, online voter registration and the BNI app are back; no announcement was found by Dec 25, 2026.",
       "question_id": "q004"
     },
     {
