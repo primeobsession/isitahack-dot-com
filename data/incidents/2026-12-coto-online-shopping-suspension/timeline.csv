@@ -1,3 +1,5 @@
 event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
 t001,2026-12-20,,,stated,Coto announces it has suspended online shopping,c001,
 t002,2026-12-22,,,stated,Online shopping is still reported suspended,c004,
+t003,2026-12-23,,,stated,iProUP reports that Coto has restarted online sales,c013,
+t004,2026-12-24T18:00:00-03:00,2026-12-25T18:00:00-03:00,,stated,Coto's scheduled holiday pause of online shopping,c012,

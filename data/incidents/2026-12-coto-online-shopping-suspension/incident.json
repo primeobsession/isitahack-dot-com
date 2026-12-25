@@ -16,13 +16,13 @@
   "answer_group": "unclear",
   "service": {
     "state": "down",
-    "claim_id": "c004"
+    "claim_id": "c012"
   },
   "incident_date": "2026-12-20",
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by Coto, La Anónima or anyone else named.",
   "size": "Large",
   "size_basis": "A major Argentine supermarket chain stopped all online sales in the days before Christmas. How many customers or orders are affected is not known.",
-  "who_is_affected": "People who shop with Coto online: new online orders are suspended. Coto says orders already placed will be delivered as planned, and physical stores are reported to be open as usual.",
+  "who_is_affected": "People who shop with Coto online: online sales were suspended from Dec 20, and one outlet reports they restarted on Dec 23. Coto's website shows a scheduled holiday pause from 6 pm Dec 24 to 6 pm Dec 25. Physical stores are reported to be open.",
   "known": [
     {
       "text": "Coto suspended online shopping, citing unusual activity that could affect IT security.",
@@ -39,7 +39,7 @@
       "question_id": "q003"
     },
     {
-      "text": "When online shopping will return."
+      "text": "Whether online shopping was fully working again before the holiday pause, as Coto has announced no restart."
     }
   ],
   "figures": [
