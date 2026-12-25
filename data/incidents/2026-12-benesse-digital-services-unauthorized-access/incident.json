@@ -16,7 +16,7 @@
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by Benesse, or anyone else named.",
   "size": "Large",
   "size_basis": "Benesse says it stopped all of its digital services for both individuals and schools. It has not said how many people use them or whether any data was taken.",
-  "who_is_affected": "People and schools that use Benesse's digital services, including Shinkenzemi online. Benesse had not given a restart date in its Dec 24 notice.",
+  "who_is_affected": "People and schools that use Benesse's digital services, including Shinkenzemi online. Listed school services are stopped until about Jan 5, 2027; no restart date was found for services for individuals.",
   "service": {
     "state": "down",
     "claim_id": "c002"
@@ -29,6 +29,10 @@
     {
       "text": "It stopped all its digital services for individuals and schools while it checks them.",
       "claim_id": "c002"
+    },
+    {
+      "text": "A notice to schools says the school services it lists will be stopped until about Jan 5, 2027, some perhaps longer.",
+      "claim_id": "c005"
     }
   ],
   "not_known": [
@@ -41,7 +45,7 @@
       "question_id": "q004"
     },
     {
-      "text": "When the services will restart.",
+      "text": "When Shinkenzemi and the other services for individuals will restart.",
       "question_id": "q003"
     }
   ],
