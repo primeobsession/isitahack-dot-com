@@ -1,0 +1,113 @@
+{
+  "title": "HelloFresh customer data breach, Dec 2026",
+  "also_called": [
+    "the HelloFresh cyberattack"
+  ],
+  "subject": {
+    "name": "HelloFresh",
+    "kind": "online-service",
+    "about": "HelloFresh Group is a food company that delivers meal kits, ready-to-eat meals and other food to customers' doors under several brands. It describes its HelloFresh meal kit as the most popular in the world.",
+    "about_url": "https://hellofreshgroup.com/en/"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-21",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by HelloFresh, or anyone else named.",
+  "size": "Large",
+  "size_basis": "The company says customer information across its brands was reached; it sells to households in several countries. No count of affected customers has been published.",
+  "who_is_affected": "Customers of HelloFresh Group brands. The company says it is notifying those affected directly.",
+  "known": [
+    {
+      "text": "HelloFresh says unauthorised actors got access to some customer information across its brands.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says it is investigating with cybersecurity experts and notifying affected customers.",
+      "claim_id": "c006"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many customers are affected.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Who was behind it, and how they got in.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Which brands and countries are affected."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 24",
+      "label": "Announced",
+      "detail": "2026, by HelloFresh Group",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was HelloFresh hacked?",
+      "group": "breach",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was exposed?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How many people are affected?",
+      "group": "reach",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who was behind it?",
+      "group": "who",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is HelloFresh doing?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "What happened and when?"
+    }
+  ],
+  "lead_image": "hellofresh-notice",
+  "images": [
+    {
+      "id": "hellofresh-notice",
+      "title": "HelloFresh Group's notice",
+      "alt": "A company notice headed HelloFresh Group, titled Update on a recent security incident, dated Berlin, 24 December 2026.",
+      "caption": "Screenshot of HelloFresh Group's notice, Dec 24, 2026",
+      "credit": "HelloFresh Group, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "width": 1600,
+      "height": 1040,
+      "file": "images/hellofresh-notice.jpg",
+      "sha256": "891fffddb038351aba6bc8c4632508d5ae85883e288f526980a4d00cd4f1804f"
+    }
+  ],
+  "format_version": 1,
+  "slug": "2026-12-hellofresh-customer-data-breach",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null
+}
