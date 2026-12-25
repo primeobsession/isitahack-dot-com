@@ -1,0 +1,110 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-mr-party-belgium-cyberattack",
+  "title": "Belgium's MR party cyberattack and data leak, Dec 2026",
+  "also_called": [
+    "the Reformist Movement data leak",
+    "the MR cyberattack",
+    "piratage du MR"
+  ],
+  "subject": {
+    "name": "MR",
+    "kind": "government",
+    "about": "The Reformist Movement (MR) is a liberal, French-speaking political party in Belgium.",
+    "about_url": "https://en.wikipedia.org/wiki/Reformist_Movement"
+  },
+  "incident_type": "attack",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-25",
+  "service": {
+    "state": "back",
+    "claim_id": "c008"
+  },
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Reformist Movement, Odoo, RTBF, La Libre, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "A national political party. By the counts of RTBF and La Libre, data on about 100,000 current and former members, officials and others was published.",
+  "who_is_affected": "Current, former and excluded members of the MR, its elected officials, shop customers and supporters, including people who attended some party events. The party asks people not to click links in the attackers' email or reply to it, and to be wary of unusual calls, texts and emails.",
+  "known": [
+    {
+      "text": "The MR told its members it was the victim of a cyberattack on its website and email.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Personal data of members and former members was published online, RTBF and La Libre report.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who is behind the attack and how they got in.",
+      "question_id": "q004"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was the MR hacked?",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was published?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How many people are affected?",
+      "group": "scale",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has the party done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What should members do?",
+      "group": "advice",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is still unknown?",
+      "group": "open",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the MR cyberattack"
+    }
+  ],
+  "images": [
+    {
+      "id": "mr-home-page",
+      "title": "The MR party's home page",
+      "alt": "The top of the home page of Belgium's Reformist Movement: the MR logo and menu above a French slogan on a dark background.",
+      "caption": "Screenshot of the MR's home page, Dec 25, 2026 (its photographs left out). The page is not a notice about the attack.",
+      "credit": "Mouvement Réformateur, screenshot by isitahack.com",
+      "source_id": "s003",
+      "rights": "screenshot",
+      "file": "images/mr-home-page.jpg",
+      "width": 1600,
+      "height": 800,
+      "sha256": "4d1ac5a68a1111bbd4ea99da8c3bdf6df03172e9448acd718e46e5fe0a020635"
+    }
+  ],
+  "lead_image": "mr-home-page"
+}

@@ -1,0 +1,5 @@
+question_id,kind,question_text,state,answer_text,label,claim_ids,rumor_type,what_would_settle_it,opened_at,answered_at
+q001,question,Was Belgium's MR party hacked and members' data published?,answered,"Yes, by its own account: the party told members it was the victim of a cyberattack on its website and email. RTBF and La Libre report that members' personal data was published online.",Confirmed,c001;c002,,,2026-12-25T17:29:58-05:00,2026-12-25T17:29:58-05:00
+q002,question,How many people's data was published in the MR leak?,answered,"About 100,000, by the counts RTBF and La Libre made of the published files. The party has given no figure.",Reported,c005;c006,,,2026-12-25T17:29:58-05:00,2026-12-25T17:29:58-05:00
+q003,question,Were bank account numbers in the MR leak?,answered,"Yes, for some people, according to both RTBF and La Libre.",Confirmed,c003,,,2026-12-25T17:29:58-05:00,2026-12-25T17:29:58-05:00
+q004,question,"Who attacked the MR, and how did they get in?",open,,,,,"A statement from prosecutors or police, or a technical account from the party, saying who did it and how.",2026-12-25T17:29:58-05:00,
