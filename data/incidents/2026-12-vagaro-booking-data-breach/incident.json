@@ -1,0 +1,124 @@
+{
+  "title": "Vagaro salon booking data breach, Oct 2026",
+  "also_called": [
+    "the Vagaro password breach",
+    "the Vagaro data security incident"
+  ],
+  "subject": {
+    "name": "Vagaro",
+    "kind": "online-service",
+    "about": "Vagaro is a US software company whose booking and business tools are used by salons, spas and fitness studios. People also use its website and app to find, book and pay for appointments.",
+    "about_url": "https://www.vagaro.com/pro/about-us"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-10-23",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Vagaro, UNIQO Salon, Lash + Company, or anyone else named.",
+  "size": "Large",
+  "size_basis": "Vagaro says more than 100,000 businesses use its software, and it reported 71,910 affected residents in Washington State alone. Its notice and that filing give no total.",
+  "who_is_affected": "People with Vagaro accounts who get its notice. Vagaro says to change your Vagaro password by opening the app or typing vagaro.com yourself, not through a link in an email or text, and to change it anywhere else you used the same or a similar one.",
+  "known": [
+    {
+      "text": "Vagaro says an unauthorised party got into its systems and reached account information on Oct 23, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says the party also obtained a file with the key that can decrypt stored passwords, so it is treating them as readable.",
+      "claim_id": "c004"
+    },
+    {
+      "text": "It reported 71,910 affected Washington State residents.",
+      "claim_id": "c007"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many people are affected in total.",
+      "question_id": "q006"
+    },
+    {
+      "text": "Who was behind it.",
+      "question_id": "q007"
+    },
+    {
+      "text": "Whether any password has been decrypted or used. Vagaro says it has found no evidence of that."
+    }
+  ],
+  "figures": [
+    {
+      "value": "71,910",
+      "label": "Washington residents affected",
+      "detail": "As reported by Vagaro to the state on Dec 21, 2026",
+      "claim_id": "c007"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Vagaro hacked?",
+      "group": "breach",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What information was taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How many people are affected?",
+      "group": "reach",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who uses Vagaro, and were they affected?",
+      "group": "users",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is Vagaro doing?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who was behind it?",
+      "group": "who",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "What happened and when?"
+    }
+  ],
+  "lead_image": "hair-salon",
+  "images": [
+    {
+      "id": "hair-salon",
+      "title": "A hair salon",
+      "alt": "An empty hair salon with a row of brown leather chairs, mirrors and shelves on a wooden floor.",
+      "caption": "A hair salon in Arlington, Massachusetts, the kind of business that uses booking software (not involved in this incident)",
+      "credit": "Daderot, CC0, via Wikimedia Commons",
+      "rights": "public-domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hair_salon_-_Arlington,_MA.jpg",
+      "width": 1280,
+      "height": 720,
+      "file": "images/hair-salon.jpg",
+      "sha256": "8892e72d7b7ce2d285fe4f3951d932a07a1616c73d6c06f21f94fbae040be087"
+    }
+  ],
+  "format_version": 1,
+  "slug": "2026-12-vagaro-booking-data-breach",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null
+}
