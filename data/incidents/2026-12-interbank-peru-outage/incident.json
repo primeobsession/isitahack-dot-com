@@ -57,6 +57,10 @@
       "claim_id": "c005"
     },
     {
+      "text": "Peru's banking superintendent says the attack aimed at the bank's own operating keys, not customers' passwords.",
+      "claim_id": "c025"
+    },
+    {
       "text": "Interbank says it has reconnected its services.",
       "claim_id": "c022"
     },
@@ -67,7 +71,7 @@
   ],
   "not_known": [
     {
-      "text": "Whether the attackers got into any system, and who they were.",
+      "text": "Whether the attackers got into Interbank's systems, and who they were. One outlet reports that internal keys were exposed.",
       "question_id": "q006"
     },
     {
