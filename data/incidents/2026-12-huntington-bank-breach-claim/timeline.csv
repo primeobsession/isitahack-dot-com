@@ -2,3 +2,4 @@ event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,note
 t001,2026-12-10T18:05:00-05:00,,,stated,"News 5 Cleveland reports a hacking group's email to Huntington executives claiming a breach, and Huntington's statement that it is investigating",c001,Publication time of the News 5 article. When the email was sent has not been reported.
 t002,2026-12-11,,,stated,American Banker reports Huntington's shares down about 3.5% after the report; a spokesperson calls it a claim by a cybercriminal,c007,
 t003,2026-12-11,,At the close,stated,"Huntington's shares close down 6.6% at a new 52-week low, Unusual Whales reports",c009,
+t004,2026-12-18T18:01:00-05:00,,,stated,News 5 Cleveland reports an unnamed source's account that attackers got in and took personal details,c013,

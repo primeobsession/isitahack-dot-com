@@ -29,7 +29,7 @@
     }
   ],
   "incident_type": "breach",
-  "answer_group": "unclear",
+  "answer_group": "hack-reported",
   "status": "monitoring",
   "incident_date": "2026-12-10",
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by Huntington Bancshares, The Huntington National Bank, News 5 Cleveland, American Banker, Yahoo Finance, Unusual Whales, or anyone else named.",
@@ -37,8 +37,8 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "Huntington is a major US regional bank with about $288 billion in assets. What is actually known is a hacking group's claim and the bank's investigation; no impact on customers has been shown.",
-  "who_is_affected": "Nobody is known to be affected. Huntington said on Dec 13, 2026 it has seen no impacts to customer accounts. Customers can keep an eye on their accounts and be wary of calls, texts or emails that mention this claim and ask for details or money.",
+  "size_basis": "Huntington is a major US regional bank with about $288 billion in assets. What is known is a hacking group's claim, one news report of a break-in resting on an unnamed source, and the bank's investigation; how many people are affected has not been shown.",
+  "who_is_affected": "Not confirmed. One news report, from an unnamed source, says customers', businesses' and employees' details were taken. Huntington said on Dec 13, 2026 it had seen no impacts to customer accounts. Watch your accounts and be wary of calls, texts or emails about this.",
   "known": [
     {
       "text": "Huntington says it is aware of a report of a cyber incident and is investigating with outside experts.",
