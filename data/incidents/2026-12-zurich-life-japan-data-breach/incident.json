@@ -1,0 +1,121 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-zurich-life-japan-data-breach",
+  "title": "Zurich Life Japan customer data breach, Dec 2026",
+  "also_called": [
+    "the Zurich Life data leak",
+    "チューリッヒ生命の情報漏えい"
+  ],
+  "subject": {
+    "name": "Zurich Life Japan",
+    "kind": "finance",
+    "about": "Zurich Life Japan is the Japanese life insurance business of Switzerland's Zurich Insurance Group. It has sold insurance in Japan since 1996 and counts more than 1.79 million policies in force.",
+    "about_url": "https://www.zurichlife.co.jp/aboutus"
+  },
+  "lead_image": "zurich-notice",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c007"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-21",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Zurich Life Japan, Zurich Insurance Group, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "A life insurer that sells across Japan and counts up to 1.5 million leaked records. How many people that is has not been established.",
+  "who_is_affected": "Current and former policyholders, insured people and beneficiaries, people who once applied or asked for information, and insurance agents. Zurich Life warns of calls and emails posing as the company.",
+  "known": [
+    {
+      "text": "Zurich Life Japan says an outsider got into its systems and customer information leaked.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It counts up to 1.5 million leaked records, which is not a number of people.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "Its customer and agent websites, stopped on Dec 22, 2026, were still stopped on Dec 25.",
+      "claim_id": "c007"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many people are affected, and who they are.",
+      "question_id": "q002"
+    },
+    {
+      "text": "How the attacker got in, and who it was.",
+      "question_id": "q005"
+    },
+    {
+      "text": "When the websites will reopen.",
+      "question_id": "q004"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Zurich Life hacked? What it says",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What information was leaked?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Are the websites back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has Zurich Life done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What should customers do?",
+      "group": "advice",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is still unknown?",
+      "group": "open",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Zurich Life breach"
+    }
+  ],
+  "images": [
+    {
+      "id": "zurich-notice",
+      "title": "Zurich Life Japan's notice about the breach",
+      "alt": "The top of a Japanese-language notice dated Dec 25, 2026 on the Zurich Life Japan website, headed as a first report and apology about customer information leaked through unauthorised access to its systems.",
+      "caption": "Screenshot of Zurich Life Japan's notice, Dec 25, 2026",
+      "credit": "Zurich Life Japan, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "file": "images/zurich-notice.jpg",
+      "width": 1600,
+      "height": 800,
+      "sha256": "edb43b4d617cde6e2aec9d9c027ebd976919bb9f11fb1b491e213cd905b7a0bc"
+    }
+  ]
+}
