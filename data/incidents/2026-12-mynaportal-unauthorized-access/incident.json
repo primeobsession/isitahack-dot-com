@@ -26,8 +26,8 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Nation-level",
-  "size_basis": "Mynaportal is the national government's online window for services used across Japan, and many of its online applications have been stopped since Dec 19, 2026. How many people's data, if any, was affected is not known.",
-  "who_is_affected": "People in Japan who apply online through Mynaportal for moving, passports, pensions or company set-up, including employers filing pension forms: use a counter if in a hurry. Some towns report trouble seeing earlier applications. Asahi reports health insurance card use is unaffected.",
+  "size_basis": "Mynaportal is the national government's online window for services used across Japan, and many of its online applications have been stopped since Dec 19, 2026. The Digital Agency says data of about 300,000 people may have leaked.",
+  "who_is_affected": "About 300,000 people whose application data may have leaked; the agency will notify them and warns of fake messages. Anyone needing a stopped online application should use a counter or post. Health insurance card use still works, it says.",
   "known": [
     {
       "text": "Japan's Digital Agency says it detected unauthorized access on Dec 19, 2026 to two systems reached through Mynaportal: local-government e-applications and the company-formation one-stop service.",
@@ -38,17 +38,17 @@
       "claim_id": "c005"
     },
     {
-      "text": "Moving, passport, pension, public-money account and other online applications are unavailable, with no date for their return.",
-      "claim_id": "c002"
+      "text": "It says personal data of about 300,000 people may have leaked, including My Number identifiers of about 9,000.",
+      "claim_id": "c017"
     },
     {
-      "text": "The minister announced the unauthorized access on Dec 22; city notices the day before had described the stoppage as emergency maintenance.",
-      "claim_id": "c006"
+      "text": "Moving, passport, pension and other online applications are still stopped. The agency aims to restore them early in January 2027.",
+      "claim_id": "c023"
     }
   ],
   "not_known": [
     {
-      "text": "Whether anyone's personal data was viewed or taken, and how many people are affected.",
+      "text": "Whether the data was actually taken, whose it is, and the final number of people.",
       "question_id": "q003"
     },
     {
@@ -56,7 +56,7 @@
       "question_id": "q004"
     },
     {
-      "text": "When the stopped services will be back."
+      "text": "The day in January 2027 when the stopped services will return."
     }
   ],
   "figures": [
@@ -67,16 +67,22 @@
       "claim_id": "c001"
     },
     {
-      "value": "2",
-      "label": "Systems hit",
-      "detail": "Local-government e-applications and the company-formation one-stop service",
-      "claim_id": "c001"
+      "value": "About 300,000",
+      "label": "People whose data may have leaked",
+      "detail": "Digital Agency, Dec 25, 2026; may change",
+      "claim_id": "c017"
     },
     {
-      "value": "16",
-      "label": "Mynaportal functions unavailable",
-      "detail": "Mynaportal notice, Dec 22, 2026",
-      "claim_id": "c002"
+      "value": "About 9,000",
+      "label": "My Number identifiers",
+      "detail": "Among the data that may have leaked",
+      "claim_id": "c018"
+    },
+    {
+      "value": "About 11,000",
+      "label": "Bank account numbers",
+      "detail": "Written on application forms; may have leaked",
+      "claim_id": "c018"
     }
   ],
   "sections": [
