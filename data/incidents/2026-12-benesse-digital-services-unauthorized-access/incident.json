@@ -1,0 +1,113 @@
+{
+  "title": "Benesse digital services suspension, Japan, Dec 2026",
+  "also_called": [
+    "the Shinkenzemi service stoppage",
+    "ベネッセの不正アクセス"
+  ],
+  "subject": {
+    "name": "Benesse",
+    "kind": "online-service",
+    "about": "Benesse Corporation is a Japanese education and publishing company based in Okayama. It runs Shinkenzemi, correspondence courses for school pupils, and Kodomo Challenge for young children.",
+    "about_url": "https://ja.wikipedia.org/wiki/%E3%83%99%E3%83%8D%E3%83%83%E3%82%BB%E3%82%B3%E3%83%BC%E3%83%9D%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-24",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Benesse, or anyone else named.",
+  "size": "Large",
+  "size_basis": "Benesse says it stopped all of its digital services for both individuals and schools. It has not said how many people use them or whether any data was taken.",
+  "who_is_affected": "People and schools that use Benesse's digital services, including Shinkenzemi online. Benesse had not given a restart date in its Dec 24 notice.",
+  "service": {
+    "state": "down",
+    "claim_id": "c002"
+  },
+  "known": [
+    {
+      "text": "Benesse says it detected unauthorised access to some of its member sites on Dec 24.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It stopped all its digital services for individuals and schools while it checks them.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether any personal data was taken.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Who was behind it, and how they got in.",
+      "question_id": "q004"
+    },
+    {
+      "text": "When the services will restart.",
+      "question_id": "q003"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 24",
+      "label": "Detected",
+      "detail": "2026, by Benesse's account",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Benesse hacked?",
+      "group": "breach",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Are Benesse's services back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was data taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who was behind it?",
+      "group": "who",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "What happened and when?"
+    }
+  ],
+  "lead_image": "benesse-notice",
+  "images": [
+    {
+      "id": "benesse-notice",
+      "title": "Benesse's notice",
+      "alt": "A Japanese notice on the Shinkenzemi parent support site, headed as important, about stopping the company's digital services, dated Dec 24, 2026.",
+      "caption": "Screenshot of Benesse's notice, Dec 24, 2026",
+      "credit": "Benesse, screenshot by isitahack.com",
+      "source_id": "s001",
+      "rights": "screenshot",
+      "width": 1600,
+      "height": 800,
+      "file": "images/benesse-notice.jpg",
+      "sha256": "c34f4804a509223d5fd2096218916a1be25efb05e8db37265c0f37e82729c256"
+    }
+  ],
+  "format_version": 1,
+  "slug": "2026-12-benesse-digital-services-unauthorized-access",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null
+}
