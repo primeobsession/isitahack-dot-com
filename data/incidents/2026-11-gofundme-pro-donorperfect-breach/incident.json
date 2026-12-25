@@ -27,8 +27,8 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "DonorPerfect says it serves about 11,000 nonprofit customers, and GoFundMe Pro is used by many more, ahead of Giving Tuesday on Dec 1, 2026. Neither company has said how many people's information is involved, so size rests on the platforms' reach, not a count.",
-  "who_is_affected": "People whose information sits in GoFundMe Pro, mainly donors and supporters of nonprofits that use it, and the nonprofits' staff. DonorPerfect's customers lost access to the platform for days; whether their donors' data was taken is not established.",
+  "size_basis": "DonorPerfect says it serves about 11,000 nonprofit customers, and GoFundMe Pro is used by many more, ahead of Giving Tuesday on Dec 1, 2026. Neither company has published a total number of people, so size rests on the platforms' reach, not a count.",
+  "who_is_affected": "People whose information sits in GoFundMe Pro, mainly donors and supporters of nonprofits that use it, and the nonprofits' staff. Some nonprofits that use DonorPerfect have told donors that payment details given on online forms may be involved.",
   "known": [
     {
       "text": "GoFundMe says an unauthorized third party accessed data from GoFundMe Pro on Oct 10 to 18 and Nov 8 to 9.",
@@ -47,16 +47,20 @@
       "claim_id": "c006"
     },
     {
-      "text": "DonorPerfect has restored most of its application since Nov 14. On Nov 30 its mobile app, Raisin and nine other partner connections were still down; Crowdfunding forms were down on Nov 25.",
+      "text": "DonorPerfect has restored most of its application since Nov 14. On Dec 22 it was still restoring its mobile app and several partner connections.",
       "claim_id": "c008"
+    },
+    {
+      "text": "GoFundMe told Washington that records of 7,045 residents of that state included names and dates of birth.",
+      "claim_id": "c017"
     }
   ],
   "not_known": [
     {
-      "text": "How many people's information was taken, at either company."
+      "text": "How many people in total had information taken, at either company."
     },
     {
-      "text": "Whether DonorPerfect customer or donor data was taken."
+      "text": "Which DonorPerfect customers' donor data was actually taken, and how much."
     },
     {
       "text": "How the attackers got into GoFundMe Pro."
