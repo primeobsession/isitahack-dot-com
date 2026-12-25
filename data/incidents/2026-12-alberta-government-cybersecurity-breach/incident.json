@@ -23,7 +23,7 @@
   "verdict_approved_at": null,
   "size": "Regional",
   "size_basis": "A provincial government, whose IT systems hold information on Alberta's residents. The government estimated on Dec 19, 2026 that approximately 350,000 people could be affected, and says personal information, possibly including health care and social insurance numbers, was released online.",
-  "who_is_affected": "About 350,000 people, by the government's Dec 19, 2026 estimate. The data may include health care and social insurance numbers. Those confirmed will be contacted directly and offered credit protection; the government will never call, text or email asking for a SIN, bank details or passwords.",
+  "who_is_affected": "About 350,000 people could have had personal data exposed, including health care and social insurance numbers; a report says notices start in early January 2027. Student aid, land titles and vital statistics services were offline on Dec 23. The government never asks for a SIN by call, text or email.",
   "known": [
     {
       "text": "Alberta's government said on Dec 17, 2026 that an unauthorized party got into its systems and has released some data online.",
@@ -42,13 +42,17 @@
       "claim_id": "c011"
     },
     {
-      "text": "Alberta's technology minister said on Dec 16, 2026 that the government is responding to a cybersecurity incident involving its IT systems and that some Albertans' personal information was accessed.",
-      "claim_id": "c001"
+      "text": "It said on Dec 23, 2026 that it had taken a number of systems and websites offline, including student aid and land titles.",
+      "claim_id": "c016"
+    },
+    {
+      "text": "It says a provincial wildfire system was involved in the attack.",
+      "claim_id": "c019"
     }
   ],
   "not_known": [
     {
-      "text": "The exact number of people affected, and which ministries' systems were involved.",
+      "text": "The exact number of people affected.",
       "question_id": "q002"
     },
     {
@@ -60,7 +64,7 @@
       "question_id": "q003"
     },
     {
-      "text": "Which systems the government took offline on Dec 14, 2026, and whether they are back.",
+      "text": "When all the systems taken offline will be back.",
       "question_id": "q005"
     }
   ],
@@ -139,5 +143,9 @@
       "type": "timeline",
       "title": "Timeline of the Alberta government breach"
     }
-  ]
+  ],
+  "service": {
+    "state": "partly-back",
+    "claim_id": "c016"
+  }
 }
