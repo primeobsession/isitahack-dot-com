@@ -22,14 +22,14 @@
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by the City of Kraków, CSIRT NASK, or anyone else named.",
   "size": "Local",
   "size_basis": "One city's systems and app. The city has not said how many people use the services that are off.",
-  "who_is_affected": "mKraków app users: Kraków Card, KKR3+ family card, periodic transit tickets, timetables. The city's Dec 25 notice says bought tickets cannot be shown in the app; a spokesperson says to tell the inspector, who must record it.",
+  "who_is_affected": "mKraków app users: street parking payment, Kraków Card, KKR3+ family card, periodic transit tickets, timetables. The city says periodic tickets bought in the app are still valid: from Dec 28 show the purchase confirmation at an inspection (not required through Dec 27).",
   "known": [
     {
       "text": "Kraków's city hall says it detected a cybersecurity incident on Dec 24.",
       "claim_id": "c001"
     },
     {
-      "text": "Several mKraków services, including periodic transit tickets, were not working.",
+      "text": "Several mKraków services, including periodic transit tickets and parking payment, were not working.",
       "claim_id": "c003"
     }
   ],
