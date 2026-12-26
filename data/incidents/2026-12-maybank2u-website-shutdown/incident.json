@@ -18,10 +18,10 @@
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by Maybank, Bank Negara Malaysia, The Star, SoyaCincau, Bernama or anyone else named.",
   "size": "Large",
   "size_basis": "Maybank is described as Malaysia's largest lender by assets, and its personal banking website was taken offline over Christmas. The mobile app still works, by the bank's account.",
-  "who_is_affected": "Personal banking customers who use the Maybank2u website. The bank says the MAE app, self-service machines and branches are still available. Be wary of messages or calls asking for your password or codes.",
+  "who_is_affected": "Personal banking customers who use the Maybank2u website. The bank says the MAE app, self-service machines and branches are still available. Daily limits for FPX payments and overseas transfers were lowered from Dec 26. Be wary of messages or calls asking for your password or codes.",
   "known": [
     {
-      "text": "Maybank took the Maybank2u personal banking website offline and gave 8 a.m. on Dec 26, Malaysia time, as the time it would stay off until.",
+      "text": "On Dec 24 Maybank said the Maybank2u personal banking website would be unavailable until 8 a.m. on Dec 26, Malaysia time.",
       "claim_id": "c001"
     },
     {
@@ -31,7 +31,7 @@
   ],
   "not_known": [
     {
-      "text": "Whether the website came back at 8 a.m. on Dec 26, Malaysia time, as announced."
+      "text": "When the website will come back. On Dec 26 Maybank said it would stay off until further notice, SoyaCincau reports."
     },
     {
       "text": "Whether Maybank itself has been attacked.",
@@ -43,14 +43,14 @@
   ],
   "figures": [
     {
-      "value": "8 a.m., Dec 26",
-      "label": "Announced return time",
-      "claim_id": "c001"
+      "value": "None given",
+      "label": "Return time, as of Dec 26",
+      "claim_id": "c016"
     }
   ],
   "service": {
     "state": "down",
-    "claim_id": "c001"
+    "claim_id": "c016"
   },
   "sections": [
     {
