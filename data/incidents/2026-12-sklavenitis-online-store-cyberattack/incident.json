@@ -83,6 +83,10 @@
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
+  "service": {
+    "state": "down",
+    "claim_id": "c004"
+  },
   "lead_image": "sklavenitis-store",
   "images": [
     {
