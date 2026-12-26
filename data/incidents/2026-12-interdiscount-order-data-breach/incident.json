@@ -1,0 +1,84 @@
+{
+  "title": "Interdiscount customer order data breach, Dec 2026",
+  "also_called": [
+    "the Interdiscount cyberattack"
+  ],
+  "subject": {
+    "name": "Interdiscount",
+    "kind": "other",
+    "about": "Interdiscount is a Swiss electronics retail chain that belongs to the Coop cooperative. It sells through its own shops and online.",
+    "about_url": "https://de.wikipedia.org/wiki/Interdiscount"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-21",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Interdiscount, Coop, or anyone else named.",
+  "size": "Large",
+  "size_basis": "A national electronics retail chain in Switzerland. No count of affected customers has been given.",
+  "who_is_affected": "Interdiscount customers whose orders are involved; no number has been given. Interdiscount says passwords need not be changed. Be wary of emails, texts or calls about parcels or orders that ask for money or personal details.",
+  "known": [
+    {
+      "text": "Interdiscount says unauthorised outsiders gained access to data connected with customer orders.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The data includes names, delivery addresses, phone numbers, email addresses and items ordered.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who was behind the access.",
+      "question_id": "q002"
+    },
+    {
+      "text": "How many customers are affected.",
+      "question_id": "q003"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened at Interdiscount?",
+      "group": "incident",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data is involved?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "What happened and when?"
+    }
+  ],
+  "lead_image": "interdiscount-store-basel",
+  "images": [
+    {
+      "id": "interdiscount-store-basel",
+      "title": "An Interdiscount XXL shop in Basel",
+      "alt": "The ground floor of a stone corner building with red Interdiscount XXL signs and awnings, and bicycles parked in front.",
+      "caption": "An Interdiscount XXL shop on Marktplatz in Basel, August 2012. The shop is not part of the incident.",
+      "credit": "Mattes, CC BY 2.0 DE, via Wikimedia Commons; cropped",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Basel_2012-08_Mattes_1_(98).JPG",
+      "width": 1376,
+      "height": 1032,
+      "file": "images/interdiscount-store-basel.jpg",
+      "sha256": "4ff6a762ffeb5085561ec291416e3b5ba3174389d07176538c6d5fd77c1bd15e"
+    }
+  ],
+  "format_version": 1,
+  "slug": "2026-12-interdiscount-order-data-breach",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null
+}
