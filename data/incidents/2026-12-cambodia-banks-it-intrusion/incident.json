@@ -1,0 +1,97 @@
+{
+  "title": "Cambodian banks intrusion and transfer limits, Dec 2026",
+  "also_called": [
+    "the Cambodia bank hack",
+    "the KHQR transfer limit"
+  ],
+  "subject": {
+    "name": "Cambodian banks",
+    "kind": "finance",
+    "about": "Cambodia's banks and payment firms are supervised by the National Bank of Cambodia, the central bank. KHQR is the national QR code standard used to pay and send money between them.",
+    "about_url": "https://en.wikipedia.org/wiki/National_Bank_of_Cambodia"
+  },
+  "incident_type": "attack",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-23",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the National Bank of Cambodia, Agence Kampuchea Presse, or anyone else named.",
+  "size": "Nation-level",
+  "size_basis": "The central bank put a temporary limit on transfers between all banks and financial institutions in the country. The number of banks broken into and the money taken have not been made public.",
+  "who_is_affected": "Anyone in Cambodia sending money or paying by KHQR across different institutions: the limit is about $500 per transaction from Dec 25 for about two weeks, and some institutions may suspend such transfers. Larger amounts can be sent at a counter. Contact your bank about any transfer you did not make.",
+  "known": [
+    {
+      "text": "The central bank governor says fraudsters got into the IT systems of several banks and took control of customers' accounts.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Transfers between institutions are limited to about $500 per transaction from Dec 25.",
+      "claim_id": "c003"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Which banks were broken into.",
+      "question_id": "q003"
+    },
+    {
+      "text": "How much money was taken, and from how many customers.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Who was behind it and how they got in.",
+      "question_id": "q005"
+    }
+  ],
+  "figures": [
+    {
+      "value": "$500",
+      "label": "Limit per transfer between institutions",
+      "detail": "2 million riel, for about two weeks",
+      "claim_id": "c003"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Were the banks hacked?",
+      "group": "attack",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What are the new transfer limits?",
+      "group": "limits",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "What happened and when?"
+    }
+  ],
+  "lead_image": "phnom-penh-skyline",
+  "images": [
+    {
+      "id": "phnom-penh-skyline",
+      "title": "The Phnom Penh skyline",
+      "alt": "Riverside houses and small boats on a wide river, with tall modern buildings behind them.",
+      "caption": "The Phnom Penh skyline along the Bassac River, May 2023. No building in the picture is known to be involved.",
+      "credit": "Deepak-nsk, CC0, via Wikimedia Commons",
+      "rights": "public-domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:View_of_Phnom_Penh_skyline_along_the_Bassac_River.jpg",
+      "width": 1280,
+      "height": 706,
+      "file": "images/phnom-penh-skyline.jpg",
+      "sha256": "6c64dc8bc718e290b9475e8f20430efedc9f685fff6437bae191ece41613af2e"
+    }
+  ],
+  "format_version": 1,
+  "slug": "2026-12-cambodia-banks-it-intrusion",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null
+}
