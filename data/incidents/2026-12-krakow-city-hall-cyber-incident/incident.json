@@ -1,0 +1,95 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-krakow-city-hall-cyber-incident",
+  "title": "Kraków city hall cyber incident and mKraków outage, Dec 2026",
+  "also_called": [
+    "the mKraków outage",
+    "cyberatak na Urząd Miasta Krakowa"
+  ],
+  "subject": {
+    "name": "Kraków City Hall",
+    "kind": "government",
+    "about": "Kraków City Hall runs the city government of Kraków, in Poland. Its mKraków phone app is built for contact between the city hall and residents.",
+    "about_url": "https://krakow.pl/nasze_miasto/12360,artykul,aplikacje-mobilne.html"
+  },
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "incident_date": "2026-12-24",
+  "service": {
+    "state": "down",
+    "claim_id": "c003"
+  },
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the City of Kraków, CSIRT NASK, or anyone else named.",
+  "size": "Local",
+  "size_basis": "One city's systems and app. The city has not said how many people use the services that are off.",
+  "who_is_affected": "People who use the mKraków app for the Kraków Card, the KKR3+ family card, periodic transit tickets or timetables. As of the city's notice updated Dec 25, 2026, tickets already bought cannot be shown for inspection in the app.",
+  "known": [
+    {
+      "text": "Kraków's city hall says it detected a cybersecurity incident on Dec 24.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Several mKraków services, including periodic transit tickets, were not working.",
+      "claim_id": "c003"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether anyone broke into the city's systems, and if so who and how.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Whether personal data leaked.",
+      "question_id": "q003"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was it a cyberattack?",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is not working?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has the city done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Kraków incident"
+    }
+  ],
+  "images": [
+    {
+      "id": "krakow-tram-tracks",
+      "title": "Tram tracks in Kraków",
+      "alt": "Tram tracks and overhead wires beside a road in Kraków under a blue sky.",
+      "caption": "Tram tracks on Wielicka Street, Kraków, in 2026. A view of the city, not taken during the incident.",
+      "credit": "Igor123121, CC BY 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Wielicka_street,_tram_tracks,_2026,_Krak%C3%B3w,_Poland.jpg",
+      "file": "images/krakow-tram-tracks.jpg",
+      "width": 1280,
+      "height": 758,
+      "sha256": "79722c2c94e37363a1bdf7b7c938f0fb0c1348da6511ec3743b991e088e38539"
+    }
+  ],
+  "lead_image": "krakow-tram-tracks",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "main_question_id": "q001",
+  "status": "monitoring"
+}
