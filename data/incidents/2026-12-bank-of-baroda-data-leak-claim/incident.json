@@ -1,0 +1,95 @@
+{
+  "title": "Bank of Baroda data leak claims, India, July and Dec 2026",
+  "also_called": [
+    "the Bank of Baroda data breach",
+    "the Bank of Baroda 5TB leak"
+  ],
+  "subject": {
+    "name": "Bank of Baroda",
+    "kind": "finance",
+    "about": "Bank of Baroda is a public sector bank in India, majority-owned by the Indian government. It is the country's second-largest public sector bank, after State Bank of India.",
+    "about_url": "https://en.wikipedia.org/wiki/Bank_of_Baroda"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-24",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Bank of Baroda, the Government of India, or anyone else named.",
+  "size": "Large",
+  "size_basis": "One of India's largest banks. It has not said how many customers' data was reached, and the much larger figures come from unverified claims.",
+  "who_is_affected": "Bank of Baroda customers may be affected; the bank has not said whose data was reached or how many people. Be wary of calls or messages that quote your account details, and never share a one-time code, PIN or password.",
+  "known": [
+    {
+      "text": "Bank of Baroda said in July 2026 that an employee's email account was compromised, giving unauthorised access to certain data.",
+      "claim_id": "c001"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether the files posted in December are genuine, and whether they come from the July incident or a new one.",
+      "question_id": "q002"
+    },
+    {
+      "text": "How many customers' data was reached.",
+      "question_id": "q003"
+    }
+  ],
+  "figures": [
+    {
+      "value": "5TB",
+      "label": "Claimed in December, not verified",
+      "detail": "Claimed by a forum user on Dec 24, 2026; the bank denies a new incident",
+      "claim_id": "c002"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Bank of Baroda hacked?",
+      "group": "attack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is the December 5TB claim?",
+      "group": "claim",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has the bank said?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "What happened and when?"
+    }
+  ],
+  "lead_image": "baroda-bengaluru-branch",
+  "images": [
+    {
+      "id": "baroda-bengaluru-branch",
+      "title": "Bank of Baroda building on MG Road, Bengaluru",
+      "alt": "A white office tower with a Bank of Baroda sign above its entrance, beside a palm tree.",
+      "caption": "A Bank of Baroda building on MG Road, Bengaluru. The photograph does not show the incident.",
+      "credit": "Raghavan2010, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bank_of_Baroda_International_Banking_Branch_at_MG_Road,_Bengaluru_formerly_Vijaya_Bank_Head_Office_01.jpg",
+      "width": 1920,
+      "height": 1440,
+      "file": "images/baroda-bengaluru-branch.jpg",
+      "sha256": "f98c05e0174f0cde9786f6e57de0fd2e1e33a23410551f9d8b2507fe65672211"
+    }
+  ],
+  "format_version": 1,
+  "slug": "2026-12-bank-of-baroda-data-leak-claim",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null
+}
