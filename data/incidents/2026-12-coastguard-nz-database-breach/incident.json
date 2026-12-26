@@ -1,0 +1,100 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-coastguard-nz-database-breach",
+  "title": "Coastguard New Zealand database breach, Dec 2026",
+  "also_called": [
+    "the Coastguard NZ cyber attack"
+  ],
+  "subject": {
+    "name": "Coastguard NZ",
+    "kind": "other",
+    "about": "Coastguard New Zealand is a charity that does marine search and rescue around New Zealand, largely with volunteers. It also offers memberships, boating courses and marine radio services.",
+    "about_url": "https://en.wikipedia.org/wiki/Royal_New_Zealand_Coastguard"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-25",
+  "service": {
+    "state": "down",
+    "claim_id": "c004"
+  },
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Coastguard New Zealand, the Office of the Privacy Commissioner, 1News, the Otago Daily Times, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Local",
+  "size_basis": "One national charity: its websites and a database reached through its email platform. It has not said how many people are in that database.",
+  "who_is_affected": "Members, donors, course students and others whose details Coastguard holds. Its websites are offline. Be wary of emails or texts about payments that claim to be from Coastguard. It says rescues on the water are not affected.",
+  "known": [
+    {
+      "text": "Coastguard says an unauthorised party got into its database through a platform it uses to send emails.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Coastguard took its websites offline as a precaution.",
+      "claim_id": "c004"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What information was taken.",
+      "question_id": "q002"
+    },
+    {
+      "text": "How many people are affected.",
+      "question_id": "q003"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was it a hack?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What was taken?",
+      "group": "impact",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Are Coastguard's services working?",
+      "group": "status",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has Coastguard done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "What happened and when?"
+    }
+  ],
+  "lead_image": "coastguard-boat",
+  "images": [
+    {
+      "id": "coastguard-boat",
+      "title": "A Coastguard boat in Wellington Harbour",
+      "alt": "A small orange and white boat marked Coastguard on calm water, with hills behind.",
+      "caption": "A Coastguard boat in Wellington Harbour, June 2012. Library photo, not from this incident.",
+      "credit": "Nick-D, CC BY-SA 3.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Coastguard_boat_in_Wellington_Harbour.JPG",
+      "width": 1280,
+      "height": 960,
+      "file": "images/coastguard-boat.jpg",
+      "sha256": "7618d4f0cc18b4ad4809d5e8b9a356f20a445a7b10846a51fb420f21618c6b66"
+    }
+  ]
+}
