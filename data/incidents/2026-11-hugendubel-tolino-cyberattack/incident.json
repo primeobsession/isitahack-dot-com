@@ -12,7 +12,7 @@
   "answer_group": "hack-stated",
   "service": {
     "state": "partly-back",
-    "claim_id": "c030"
+    "claim_id": "c031"
   },
   "lead_image": "hugendubel-marienplatz",
   "also_called": [
@@ -27,7 +27,7 @@
   "verdict_approved_at": null,
   "size": "Regional",
   "size_basis": "A major German bookseller with more than 100 stores: its web shop, service center and tolino e-book cloud were offline for about a week from Nov 19, 2026, and its web shop, app and downloads again from Dec 19. Number of affected customers not published.",
-  "who_is_affected": "Hugendubel and ebook.de customers and tolino e-reader owners who buy through them. The shop website was showing again on Dec 24, 2026; help pages still said the tolino cloud was unreachable. E-books already on a device work and bookshops are open.",
+  "who_is_affected": "Hugendubel and ebook.de customers and tolino e-reader owners who buy through them. On Dec 24, 2026 Hugendubel said the tolino cloud and downloads work again; reading positions and notes may sync as they stood on Dec 19. It advises care with unexpected messages or calls. Bookshops are open.",
   "known": [
     {
       "text": "A Hugendubel spokesperson told dpa it was a hacker attack in the night of Nov 18 to 19.",
@@ -46,8 +46,8 @@
       "claim_id": "c023"
     },
     {
-      "text": "The online shop's website was showing again on Dec 24, 2026, while help pages still said the tolino cloud was unreachable. Bookshops are open.",
-      "claim_id": "c030"
+      "text": "Hugendubel said on Dec 24, 2026 that the tolino cloud and downloads are available again; its online shop was showing the same day.",
+      "claim_id": "c031"
     }
   ],
   "not_known": [
@@ -72,7 +72,7 @@
       "question_id": "q006"
     },
     {
-      "text": "Whether ordering, the app, e-book downloads and the tolino cloud all work again after the Dec 19 attack."
+      "text": "Whether the app and all of the company's other systems work again after the Dec 19 attack."
     }
   ],
   "figures": [
