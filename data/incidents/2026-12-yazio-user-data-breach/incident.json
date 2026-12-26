@@ -38,7 +38,7 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "Yazio is a widely used calorie-counting app; the company says it has millions of users. A regulator put the number affected at about 26.5 million; Yazio is quoted as saying that counts everyone it warned as a precaution.",
-  "who_is_affected": "People who use the Yazio app. About 26.5 million were warned, according to Thuringia's regulator, including 4,266 Texans on the state's register. Yazio says passwords need not be changed and users should be wary of messages claiming to come from it.",
+  "who_is_affected": "People who use the Yazio app. Thuringia's regulator told Business Insider about 26.5 million are affected; Yazio is quoted as saying that counts everyone it warned as a precaution. Texas lists 4,266 residents. Yazio says passwords need not be changed and users should be wary of messages claiming to come from it.",
   "known": [
     {
       "text": "Yazio says an unauthorised person used compromised technical credentials to reach some user data in one of its internal systems in mid-November 2026.",
@@ -55,7 +55,7 @@
   ],
   "not_known": [
     {
-      "text": "How many users' data was actually taken. About 26.5 million were warned; Yazio is quoted as saying that is not a count of confirmed misuse.",
+      "text": "How many users' data was actually taken. A regulator put the number affected at about 26.5 million; Yazio is quoted as saying that is not a count of confirmed misuse.",
       "question_id": "q004"
     },
     {
@@ -82,8 +82,8 @@
     },
     {
       "value": "26.5M",
-      "label": "Users warned, per regulator",
-      "detail": "Told Business Insider on Dec 9, 2026",
+      "label": "Users affected, per regulator",
+      "detail": "Told Business Insider on Dec 9, 2026; Yazio says about 23%",
       "claim_id": "c007"
     }
   ],
