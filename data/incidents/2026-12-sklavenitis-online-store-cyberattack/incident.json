@@ -1,0 +1,102 @@
+{
+  "title": "Sklavenitis online store cyberattack, Dec 24, 2026",
+  "also_called": [
+    "the sklavenitis.gr cyberattack"
+  ],
+  "subject": {
+    "name": "Sklavenitis",
+    "kind": "other",
+    "about": "Sklavenitis is a Greek supermarket chain that operates mainly in Greece and Cyprus. It is the largest retail group in Greece.",
+    "about_url": "https://en.wikipedia.org/wiki/Sklavenitis"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-24",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Sklavenitis, Epsilon, or anyone else named.",
+  "size": "Large",
+  "size_basis": "Greece's largest supermarket chain. The incident concerns customers of its online store; no number has been given.",
+  "who_is_affected": "Some customers of the online store sklavenitis.gr. The company warns them to be careful with calls, emails, SMS, WhatsApp or Viber messages that claim to come from it, and not to give passwords or one-time codes.",
+  "known": [
+    {
+      "text": "Sklavenitis says its online store was hit by a cyberattack on Dec 24.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says customers' names, phone numbers and email addresses were accessed without authorisation.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many customers are affected.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Who carried out the attack.",
+      "question_id": "q003"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "incident",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data is involved?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has the company done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was there an earlier incident?",
+      "group": "earlier",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is not known?",
+      "group": "open",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "What happened and when?"
+    }
+  ],
+  "format_version": 1,
+  "slug": "2026-12-sklavenitis-online-store-cyberattack",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "lead_image": "sklavenitis-store",
+  "images": [
+    {
+      "id": "sklavenitis-store",
+      "title": "A Sklavenitis supermarket in Efkarpia, near Thessaloniki",
+      "alt": "The Sklavenitis name on the front of a supermarket, seen across its car park under a blue sky.",
+      "caption": "A Sklavenitis supermarket in Efkarpia, near Thessaloniki, photographed in 2025. The incident concerns the online store, not this shop.",
+      "credit": "GreatBernard, public domain, via Wikimedia Commons",
+      "rights": "public-domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sklavenitismallefk.jpg",
+      "width": 1280,
+      "height": 964,
+      "file": "images/sklavenitis-store.jpg",
+      "sha256": "760bec2fbb4ec66158b2e38e9b87fe723112da93d3b07f36744da33b89962ff6"
+    }
+  ]
+}
