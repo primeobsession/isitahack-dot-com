@@ -1,0 +1,121 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-blackboard-lms-security-incident",
+  "title": "Blackboard learning system taken offline over a security incident, Dec 2026",
+  "also_called": [
+    "the Blackboard outage",
+    "the Toledo outage"
+  ],
+  "subject": {
+    "name": "Blackboard",
+    "kind": "online-service",
+    "about": "Blackboard is a company whose online learning system universities, schools, governments and businesses use to share course materials and run courses.",
+    "about_url": "https://www.blackboard.com/company"
+  },
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "status": "monitoring",
+  "incident_date": "2026-12-26",
+  "service": {
+    "state": "down",
+    "claim_id": "c005"
+  },
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Blackboard, Nexus Capital Management, Oaktree Capital Management, KU Leuven, Boston University, the Chinese University of Hong Kong, the universities of Bristol, Liège, Antwerp or Hasselt, VRT, RTBF, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "A learning system used by universities in many countries is offline. Blackboard says more than 980 institutions use it; how many are affected has not been said.",
+  "who_is_affected": "Students and teachers at institutions that use Blackboard LMS. Check your school's own notices about exams and deadlines. Be wary of messages asking you to change a password or confirm details through a link.",
+  "known": [
+    {
+      "text": "Blackboard says it took Blackboard LMS offline on Dec 26, 2026 while it investigates a security incident.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "No time had been given for the service to return.",
+      "claim_id": "c005"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether anyone got into Blackboard's systems, and what happened.",
+      "question_id": "q001"
+    },
+    {
+      "text": "Whether any data was accessed or taken.",
+      "question_id": "q002"
+    }
+  ],
+  "figures": [
+    {
+      "value": "980+",
+      "label": "Institutions that use Blackboard LMS",
+      "detail": "Blackboard's own figure, not a count of those affected",
+      "claim_id": "c007"
+    }
+  ],
+  "lead_image": "ku-leuven-library",
+  "images": [
+    {
+      "id": "ku-leuven-library",
+      "title": "KU Leuven's University Library",
+      "alt": "A large brick and stone library with a tall clock tower, under a blue sky.",
+      "caption": "KU Leuven's University Library, 2023. KU Leuven is one of the universities that says Blackboard is down for it.",
+      "credit": "Michielverbeek, CC BY 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Leuven,_Universiteitsbibliotheek_oeg74154_IMG_9662_2023-10-01_16.46.jpg",
+      "width": 1280,
+      "height": 898,
+      "file": "images/ku-leuven-library.jpg",
+      "sha256": "58f940d6a175b041fdc9da27a555bdbedd92ef986cbe50fa2f9136d645b96fe4"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was it a hack?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is Blackboard back?",
+      "group": "status",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is affected?",
+      "group": "impact",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who uses Blackboard, and were they affected?",
+      "group": "users",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What have universities said to students?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How widely is Blackboard used?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "What happened and when?"
+    }
+  ]
+}
