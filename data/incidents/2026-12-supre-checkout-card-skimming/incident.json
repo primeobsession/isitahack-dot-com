@@ -1,0 +1,109 @@
+{
+  "title": "Supré online checkout card skimming, Australia, Nov-Dec 2026",
+  "also_called": [
+    "the Supré data breach",
+    "the Supré website hack"
+  ],
+  "subject": {
+    "name": "Supré",
+    "kind": "other",
+    "about": "Supré is an Australian women's fashion retailer with shops and an online store. It is owned by the Cotton On Group.",
+    "about_url": "https://en.wikipedia.org/wiki/Supr%C3%A9"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-24",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Supré, Cotton On Group, Dvuln, or anyone else named.",
+  "size": "Large",
+  "size_basis": "Supré counts 32,462 potentially affected customers of a national clothing chain's online store, with full card details at risk.",
+  "who_is_affected": "People who paid by card on Supré's website from Nov 10 to Dec 24, 2026. Supré says it has notified those it believes were affected. Check card statements and ask your bank about a new card.",
+  "known": [
+    {
+      "text": "Supré says hackers may have captured card and personal details of online shoppers through an outside website analytics service.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It counts 32,462 potentially affected customers with orders from Nov 10, 2026.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many shoppers actually had their card details taken.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Who was behind it.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Whether any of the cards have been misused.",
+      "question_id": "q005"
+    }
+  ],
+  "figures": [
+    {
+      "value": "32,462",
+      "label": "Customers potentially affected",
+      "detail": "Supré's figure, as reported by SBS News on Dec 25, 2026",
+      "claim_id": "c002"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Supré's website hacked?",
+      "group": "attack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What details were at risk?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is the website safe now?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who was behind it?",
+      "group": "who",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "What happened and when?"
+    }
+  ],
+  "lead_image": "supre-home-page",
+  "images": [
+    {
+      "id": "supre-home-page",
+      "title": "Supré's online store",
+      "alt": "The top of Supré's home page, showing the logo, the menu of clothing categories and prices.",
+      "caption": "Screenshot of Supré's online store home page, Dec 25, 2026 (photographs hidden). It is not a notice about the incident.",
+      "credit": "Supré, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s003",
+      "width": 1600,
+      "height": 800,
+      "file": "images/supre-home-page.jpg",
+      "sha256": "52c697be890afb624359d18955d08e1234d11a9c3162fb2e3957650cedefa730"
+    }
+  ],
+  "format_version": 1,
+  "slug": "2026-12-supre-checkout-card-skimming",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null
+}
