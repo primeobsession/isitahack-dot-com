@@ -1,0 +1,84 @@
+{
+  "title": "Telstra mobile data outage, NSW and ACT, Dec 2026",
+  "also_called": [
+    "the Telstra Boxing Day outage"
+  ],
+  "subject": {
+    "name": "Telstra",
+    "kind": "telecom",
+    "about": "Telstra is an Australian telecommunications company that builds and runs mobile and fixed networks. It is the country's largest by market share.",
+    "about_url": "https://en.wikipedia.org/wiki/Telstra"
+  },
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "incident_date": "2026-12-26",
+  "service": {
+    "state": "partly-back",
+    "claim_id": "c003"
+  },
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Telstra, Downdetector, or anyone else named.",
+  "size": "Large",
+  "size_basis": "Mobile data on Australia's largest telecommunications company failed for some customers across New South Wales and the ACT. No count of affected customers has been given.",
+  "who_is_affected": "Some Telstra mobile customers in New South Wales and the ACT on Dec 26. Calls and emergency calls were reported unaffected. Telstra says anyone still having trouble should turn their phone off and on and try again.",
+  "known": [
+    {
+      "text": "Telstra said some customers using 4G/5G mobile data in New South Wales and the ACT were affected.",
+      "claim_id": "c001"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What caused the fault.",
+      "question_id": "q002"
+    },
+    {
+      "text": "How many customers were affected.",
+      "question_id": "q004"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened to Telstra's network?",
+      "group": "outage",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What caused it?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "What happened and when?"
+    }
+  ],
+  "lead_image": "telstra-store-canberra",
+  "images": [
+    {
+      "id": "telstra-store-canberra",
+      "title": "A Telstra store in Canberra",
+      "alt": "The front of a Telstra shop inside a shopping centre, with the orange and white T signs and phones on display.",
+      "caption": "A Telstra store in the Canberra Centre, March 2026. The store is not part of the incident.",
+      "credit": "Nick-D, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Telstra_store_in_the_Canberra_Centre_March_2026.jpg",
+      "width": 1280,
+      "height": 960,
+      "file": "images/telstra-store-canberra.jpg",
+      "sha256": "f67eb1ddb039e01dc8b5fb484f5792cd08f2a3627e6b558985f31f8296566a73"
+    }
+  ],
+  "format_version": 1,
+  "slug": "2026-12-telstra-mobile-data-outage",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null
+}
