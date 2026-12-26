@@ -1,14 +1,13 @@
 {
-  "updated": "2026-12-25T15:45:12-05:00",
+  "updated": "2026-12-26T06:48:45-05:00",
   "lead": [
+    "2026-12-cambodia-banks-it-intrusion",
     "2026-12-mynaportal-unauthorized-access",
+    "2026-12-pointclickcare-ehr-outage",
+    "2026-12-telstra-mobile-data-outage",
     "2026-12-coinbase-deposit-bug-theft",
     "2026-12-orlando-health-cyber-event-outage",
-    "2026-12-new-world-paknsave-websites-offline",
-    "2026-12-bank-of-india-online-transfer-suspension",
-    "2026-12-benesse-digital-services-unauthorized-access",
-    "2026-12-france-amendes-payment-site-data-claim",
-    "2026-12-nhg-health-singapore-patient-data-breach"
+    "2026-12-bank-of-india-online-transfer-suspension"
   ],
   "keep": [
     {
@@ -26,6 +25,14 @@
   ],
   "hold": [],
   "lines": [
+    {
+      "slug": "2026-12-cambodia-banks-it-intrusion",
+      "text": "Transfers between banks are capped at about $500 each for two weeks from Dec 25, after the governor said fraudsters got into several banks."
+    },
+    {
+      "slug": "2026-12-pointclickcare-ehr-outage",
+      "text": "Nursing home and senior care records were taken offline on Dec 25; the company says it saw suspicious activity."
+    },
     {
       "slug": "2026-12-bank-of-india-online-transfer-suspension",
       "text": "The bank says it was targeted; internet banking, app payments and QR payments are also reported suspended."
