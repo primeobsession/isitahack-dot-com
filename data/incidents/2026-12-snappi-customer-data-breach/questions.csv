@@ -1,0 +1,5 @@
+question_id,kind,question_text,state,answer_text,label,claim_ids,rumor_type,what_would_settle_it,opened_at,answered_at
+q001,question,"Was Snappi, the Greek digital bank, hacked?",answered,"Yes, by its own account: it was the target of a cyber security breach on Dec 24, 2026, and data of 20,737 customers may be affected. Who did it and whether the data was copied out is not known.",Confirmed,c001;c002,,,2026-12-26T03:35:18-05:00,2026-12-26T03:35:18-05:00
+q002,question,Is money in Snappi accounts safe?,answered,Snappi says it has found nothing to suggest customer money was affected and that its services work normally. No one independent of it has said so.,Reported,c005,,,2026-12-26T03:35:18-05:00,2026-12-26T03:35:18-05:00
+q003,question,Was Snappi customer data stolen?,open,Not known. The bank says data may have been affected.,Not established,c007,,A finding from Snappi or the data protection authority on whether data was taken.,2026-12-26T03:35:18-05:00,
+q004,question,Who was behind the Snappi cyberattack?,open,Not known. The bank has not said.,Not established,c008,,A finding from Snappi or the police.,2026-12-26T03:35:18-05:00,
