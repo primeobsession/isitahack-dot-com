@@ -14,7 +14,7 @@
     "Kurly data leak",
     "Market Kurly personal information leak"
   ],
-  "status": "resolved",
+  "status": "monitoring",
   "incident_date": "2026-11-17",
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by Kurly, any news outlet, regulator, company, or anyone else named.",
   "main_question_id": "q001",
@@ -22,7 +22,7 @@
   "verdict_approved_at": null,
   "size": "Regional",
   "size_basis": "About 10,900 people, by Kurly's own counts: 10,699 curators, 199 current and former employees and 4 customers. Some curators' bank and ID numbers were included.",
-  "who_is_affected": "Kurly's 'curators' (people who promote Kurly products on social media for a fee), 199 current and former employees, and 4 ordinary customers. Kurly says it is notifying them. Be wary of calls, texts or emails asking for bank or ID details.",
+  "who_is_affected": "Kurly's 'curators' (people who promote Kurly products on social media for a fee), 199 current and former employees, and 4 ordinary customers. Kurly said in November that it would notify them. Be wary of calls, texts or emails asking for bank or ID details.",
   "known": [
     {
       "text": "Kurly says an outside attacker stole login credentials and used them to get into its internal work systems on Nov 17.",
@@ -107,6 +107,22 @@
       "type": "note",
       "title": "What we checked and did not find",
       "file": "notes/checked-not-found.md"
+    }
+  ],
+  "lead_image": "kurly-notice",
+  "images": [
+    {
+      "id": "kurly-notice",
+      "title": "Kurly's apology notice about the personal data leak",
+      "file": "images/kurly-notice.jpg",
+      "alt": "A page on Kurly's website headed, in Korean, 'Notices', showing an apology for a personal data leak dated Nov 20, 2026.",
+      "caption": "Screenshot of Kurly's notice, Nov 20, 2026.",
+      "credit": "Kurly, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s017",
+      "sha256": "98ea74f3f4234f62a29457547ca7f2ed51a3782e7afc72be6c57446d7333938a",
+      "width": 1600,
+      "height": 800
     }
   ]
 }
