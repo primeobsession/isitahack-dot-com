@@ -36,6 +36,10 @@
   ],
   "not_known": [
     {
+      "text": "Whether any customer information was accessed or taken.",
+      "question_id": "q002"
+    },
+    {
       "text": "Who was behind the attempt and how it was made.",
       "question_id": "q004"
     },
