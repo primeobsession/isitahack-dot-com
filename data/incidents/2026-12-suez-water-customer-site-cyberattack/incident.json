@@ -31,7 +31,7 @@
   "incident_type": "attack",
   "answer_group": "hack-stated",
   "incident_date": "2026-12-24",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by SUEZ, Mediaterranee, Stephane Larue News, FrenchBreaches, Wikipedia, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by SUEZ, Toulouse Métropole, the Brive agglomeration, France 3, Mediaterranee, Stephane Larue News, FrenchBreaches, Wikipedia, or anyone else named.",
   "size": "Large",
   "size_basis": "The customer website of a national water company, used by people across France to manage their water service. How many people or local websites are affected has not been said by SUEZ.",
   "who_is_affected": "Water customers in France who use Tout sur mon eau or a local SUEZ water website: online bills and account steps are unavailable. SUEZ says its customer service centres remain available. Treat unexpected messages asking you to pay a water bill with care.",
@@ -51,7 +51,7 @@
       "question_id": "q003"
     },
     {
-      "text": "Whether anyone outside SUEZ can confirm that only the website and app were affected.",
+      "text": "Whether a regulator or a technical check finds that only the website and app were affected.",
       "question_id": "q004"
     },
     {
