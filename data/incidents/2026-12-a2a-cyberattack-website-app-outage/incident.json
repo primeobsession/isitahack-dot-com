@@ -18,15 +18,15 @@
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by A2A, Bresciaoggi, Giornale di Brescia, Cyber Security 360, QuiBrescia, Il Fatto Quotidiano, Nexi or anyone else named.",
   "size": "Large",
   "size_basis": "A2A is a large Italian utility, and its website, customer area and app were all out. No number of affected customers has been given.",
-  "who_is_affected": "A2A customers who use the a2a.it website, the customer area, the online customer desks, the MyA2A app or the A2A Emoving app, for example to see bills or use online services. No report says electricity or gas supply was interrupted.",
+  "who_is_affected": "A2A customers who use a2a.it, the customer area or the MyA2A app. A2A's first notice also listed the Emoving app and online customer desks; its Dec 26 wording drops them without saying they are back. No report says electricity or gas supply was interrupted.",
   "service": {
     "state": "down",
-    "claim_id": "c002"
+    "claim_id": "c007"
   },
   "known": [
     {
-      "text": "A2A says an attempted cyberattack left its website, customer area and MyA2A app unavailable on Dec 24, 2026.",
-      "claim_id": "c001"
+      "text": "A2A says it closed its website and MyA2A app, unavailable since Dec 24, 2026, as a precaution after an attempted cyberattack.",
+      "claim_id": "c007"
     }
   ],
   "not_known": [
