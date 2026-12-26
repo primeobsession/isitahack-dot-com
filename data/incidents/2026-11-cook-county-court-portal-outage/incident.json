@@ -32,8 +32,8 @@
   "incident_type": "outage",
   "answer_group": "hack-stated",
   "service": {
-    "state": "back",
-    "claim_id": "c026"
+    "state": "partly-back",
+    "claim_id": "c027"
   },
   "status": "monitoring",
   "incident_date": "2026-11-24",
@@ -43,7 +43,7 @@
   "verdict_approved_at": null,
   "size": "Regional",
   "size_basis": "The clerk's online portal and case search serve courts across Chicago and suburban Cook County. The clerk's office has not said how many people could not use them.",
-  "who_is_affected": "Lawyers, people with court cases and the public who use the clerk's online portal, case search and e-filing in Cook County, Illinois. The clerk says e-filing and the portal are operational again; on Dec 18, 2026 it warned that processing filings may take up to a week.",
+  "who_is_affected": "Lawyers, people with court cases and the public who use the clerk's online portal, case search and e-filing in Cook County, Illinois. The clerk restored e-filing and the portal on Dec 18, 2026; on Dec 26 its website said court systems were intermittently unavailable for maintenance.",
   "known": [
     {
       "text": "The clerk says ransomware was found in the attack on the court's systems, first discovered on Thanksgiving Day, Nov 26, 2026, and that her office is working with the FBI.",
@@ -58,8 +58,8 @@
       "claim_id": "c001"
     },
     {
-      "text": "The clerk's website says its e-filing system and portal are fully operational; e-filing and the portal were restored on Dec 18, 2026.",
-      "claim_id": "c026"
+      "text": "The clerk restored e-filing and the portal on Dec 18, 2026, but on Dec 26 her website said court applications and systems were under maintenance and intermittently unavailable, without saying why.",
+      "claim_id": "c027"
     },
     {
       "text": "The court's Chief Judge says every Cook County courthouse is open in the week of Nov 30, 2026, with delays expected while court users and staff work on paper.",
@@ -92,10 +92,10 @@
       "claim_id": "c003"
     },
     {
-      "value": "Back",
-      "label": "E-filing and portal",
-      "detail": "Restored Dec 18, 2026; the clerk says both are fully operational",
-      "claim_id": "c026"
+      "value": "Intermittent",
+      "label": "Court systems",
+      "detail": "Clerk's notice, read Dec 26; e-filing and portal restored Dec 18",
+      "claim_id": "c027"
     },
     {
       "value": "Nov 30",
