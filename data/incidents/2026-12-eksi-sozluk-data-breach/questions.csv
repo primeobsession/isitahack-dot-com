@@ -1,0 +1,5 @@
+question_id,kind,question_text,state,answer_text,label,claim_ids,rumor_type,what_would_settle_it,opened_at,answered_at
+q001,question,Was Ekşi Sözlük hacked?,answered,"Yes, by its own account: Ekşi Sözlük says attackers got in on Dec 21, 2026 and took some users' email addresses, IP records and other data. How many users is not known.",Confirmed,c001;c004;c008,,,2026-12-26T09:35:45-05:00,2026-12-26T09:35:45-05:00
+q002,question,Were Ekşi Sözlük passwords stolen?,answered,"No, according to Ekşi Sözlük: it says passwords were not affected. Nobody outside the company has checked this.",Reported,c006,,,2026-12-26T09:35:45-05:00,2026-12-26T09:35:45-05:00
+q003,question,Were Ekşi Sözlük private messages taken?,answered,"Some were, by the site's account: messages that users had reported to it. It says attackers did not reach all messages.",Confirmed,c004,,,2026-12-26T09:35:45-05:00,2026-12-26T09:35:45-05:00
+q004,question,How many Ekşi Sözlük users are affected?,open,Not known. No figure has been given.,Not established,c008,,A count from the site or the data protection authority.,2026-12-26T09:35:45-05:00,
