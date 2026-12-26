@@ -1,0 +1,96 @@
+{
+  "title": "Rogers customer data breach, Dec 2026",
+  "also_called": [
+    "the Rogers cyber incident"
+  ],
+  "subject": {
+    "name": "Rogers",
+    "kind": "telecom",
+    "about": "Rogers is a Canadian communications, sports and entertainment company. People use it for mobile phone service, home internet and television.",
+    "about_url": "https://about.rogers.com/"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-20",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Rogers Communications or anyone else named.",
+  "size": "Large",
+  "size_basis": "A major national phone, internet and television company. The incident concerns internet and television customers in three provinces; Rogers has not said how many.",
+  "who_is_affected": "Some Rogers internet and television customers in Ontario, New Brunswick and Newfoundland and Labrador. Rogers says it is notifying those who may be affected and advises against clicking suspicious links or giving sensitive information to anyone who asks without being asked to.",
+  "known": [
+    {
+      "text": "Rogers says an outside party got into an internal system its employees use to serve customers in Ontario, New Brunswick and Newfoundland and Labrador.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says names, addresses, emails, phone numbers and account numbers may have been accessed.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many customers are affected.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Who got in, and how.",
+      "question_id": "q003"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "incident",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data is involved?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has Rogers done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is not known?",
+      "group": "open",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "What happened and when?"
+    }
+  ],
+  "format_version": 1,
+  "slug": "2026-12-rogers-customer-data-breach",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "lead_image": "rogers-store",
+  "images": [
+    {
+      "id": "rogers-store",
+      "title": "A Rogers storefront in Markham, Ontario",
+      "alt": "A red Rogers sign over the windows and door of a brick storefront.",
+      "caption": "A Rogers storefront in Markham, Ontario, photographed in 2020. This location is not involved in the incident.",
+      "credit": "Raysonho @ Open Grid Scheduler, CC0, via Wikimedia Commons",
+      "rights": "public-domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:RogersMarkham.jpg",
+      "width": 1280,
+      "height": 848,
+      "file": "images/rogers-store.jpg",
+      "sha256": "1353df9361ac454c0d8a9301bbd719e7aef188593a435ae69cc3f0db8d61c129"
+    }
+  ]
+}
