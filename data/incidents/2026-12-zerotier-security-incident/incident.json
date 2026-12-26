@@ -1,0 +1,117 @@
+{
+  "title": "ZeroTier data security incident, Dec 2026",
+  "also_called": [
+    "the ZeroTier breach",
+    "the ZeroTier hack"
+  ],
+  "subject": {
+    "name": "ZeroTier",
+    "kind": "network",
+    "about": "ZeroTier is a company whose software links computers and other devices into private, encrypted networks over the internet. Home users and businesses use it, somewhat like a VPN.",
+    "about_url": "https://www.zerotier.com/about/"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-21",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by ZeroTier, Metropolis, Forest Rock, Active Security, the Southwest Missouri Cyber Crimes Task Force, or anyone else named.",
+  "size": "Local",
+  "size_basis": "One supplier's systems. ZeroTier says millions of devices connect through it, but how many customers or networks were reached has not been said.",
+  "who_is_affected": "People with networks on ZeroTier-hosted controllers. ZeroTier asks users to create new networks, move all devices to them, reset multi-factor authentication and check for unfamiliar devices.",
+  "known": [
+    {
+      "text": "ZeroTier says there was unauthorized access to its systems between Dec 18 and Dec 22, 2026, by its preliminary findings.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says the access included its internal network, databases and limited billing data.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "It advises users to create new networks and reset multi-factor authentication.",
+      "claim_id": "c007"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether the keys that control users' networks were taken or used.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Whether self-hosted controllers are affected.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Who was behind it.",
+      "question_id": "q006"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was ZeroTier hacked?",
+      "group": "attack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What could have been reached?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What should users do?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What about self-hosted controllers?",
+      "group": "self",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who uses ZeroTier, and were they affected?",
+      "group": "users",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who was behind it?",
+      "group": "who",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "What happened and when?"
+    }
+  ],
+  "lead_image": "zerotier-status-notice",
+  "images": [
+    {
+      "id": "zerotier-status-notice",
+      "title": "ZeroTier's notice about the incident",
+      "alt": "The top of ZeroTier's status page showing the notice titled Important information regarding December 21, 2026 data security incident.",
+      "caption": "Screenshot of ZeroTier's notice on its status page, posted Dec 25, 2026 UTC.",
+      "credit": "ZeroTier, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "width": 1600,
+      "height": 800,
+      "file": "images/zerotier-status-notice.jpg",
+      "sha256": "24e6c9b7ebad32ef09da6abe9db5911e8dcf6e3949595e276044d063e16e9ba2"
+    }
+  ],
+  "format_version": 1,
+  "slug": "2026-12-zerotier-security-incident",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null
+}
