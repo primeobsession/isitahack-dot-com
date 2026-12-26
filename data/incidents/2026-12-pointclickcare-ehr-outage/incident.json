@@ -1,0 +1,89 @@
+{
+  "title": "PointClickCare senior care records outage, Dec 2026",
+  "also_called": [
+    "the PointClickCare outage",
+    "the QuickMAR outage"
+  ],
+  "subject": {
+    "name": "PointClickCare",
+    "kind": "health",
+    "about": "PointClickCare makes cloud software for nursing homes, senior living and other long-term care providers in North America, including for residents' health records.",
+    "about_url": "https://pointclickcare.com/company/about-us/"
+  },
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "incident_date": "2026-12-25",
+  "service": {
+    "state": "down",
+    "claim_id": "c002"
+  },
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by PointClickCare, or anyone else named.",
+  "size": "Large",
+  "size_basis": "A records system that many nursing homes and senior care providers rely on every day was taken offline. The company has not said how many customers are affected.",
+  "who_is_affected": "Care facilities in the United States and Canada that use PointClickCare's Senior Care records, including its QuickMAR medication records. The company asks facilities to use their downtime procedures. Families with a relative in care can ask the facility how medications and records are being handled.",
+  "known": [
+    {
+      "text": "PointClickCare says it detected suspicious activity on its Senior Care records platform and took it offline.",
+      "claim_id": "c001"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What the suspicious activity was, and whether anyone got in.",
+      "question_id": "q001"
+    },
+    {
+      "text": "Whether any patient information was accessed or taken.",
+      "question_id": "q003"
+    },
+    {
+      "text": "When the service will be back.",
+      "question_id": "q002"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened to PointClickCare?",
+      "group": "outage",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was it an attack, and was data taken?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "What happened and when?"
+    }
+  ],
+  "lead_image": "pointclickcare-status-page",
+  "images": [
+    {
+      "id": "pointclickcare-status-page",
+      "title": "PointClickCare's status page",
+      "alt": "A status page with the PointClickCare name, an active incident banner and a service alert dated December 25, 2026.",
+      "caption": "Screenshot of PointClickCare's notice, Dec 25, 2026.",
+      "credit": "PointClickCare, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "width": 1600,
+      "height": 800,
+      "file": "images/pointclickcare-status-page.jpg",
+      "sha256": "aa17ee4a0231e6d294112fad89057432da25ec9f5884d1058182994cd60e285d"
+    }
+  ],
+  "format_version": 1,
+  "slug": "2026-12-pointclickcare-ehr-outage",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null
+}
