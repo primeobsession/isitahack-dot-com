@@ -1,0 +1,99 @@
+{
+  "title": "Electrolux Australia website card skimming, Sept-Dec 2026",
+  "also_called": [
+    "the Electrolux data breach",
+    "the Westinghouse website hack"
+  ],
+  "subject": {
+    "name": "Electrolux",
+    "kind": "devices",
+    "about": "Electrolux Group is an appliance company founded in Sweden. It sells household appliances under brands including Electrolux, AEG and Frigidaire in around 120 markets.",
+    "about_url": "https://www.electroluxgroup.com/en/"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-25",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Electrolux Group, Dvuln, or anyone else named.",
+  "size": "Large",
+  "size_basis": "Five online shops of a major appliance maker in Australia, for almost four months. The number of shoppers affected is not known.",
+  "who_is_affected": "People who entered card details on the Australian Electrolux, Westinghouse, AEG, Beefeater BBQ or Unilux websites from Sept 1 to Dec 25, 2026. Check your card statements and contact your card issuer about anything suspicious.",
+  "service": {
+    "state": "back",
+    "claim_id": "c004"
+  },
+  "known": [
+    {
+      "text": "Electrolux says malicious code affected five of its Australian websites from Sept 1 to Dec 25, 2026.",
+      "claim_id": "c001"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether shoppers' card details were taken, and how many people are affected.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Who placed the code.",
+      "question_id": "q004"
+    }
+  ],
+  "figures": [
+    {
+      "value": "5",
+      "label": "Websites affected",
+      "detail": "Electrolux, Westinghouse, AEG, Beefeater BBQ and Unilux in Australia",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was the Electrolux website hacked?",
+      "group": "attack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Were card details stolen?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is the website safe now?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "What happened and when?"
+    }
+  ],
+  "lead_image": "electrolux-headquarters",
+  "images": [
+    {
+      "id": "electrolux-headquarters",
+      "title": "Electrolux headquarters in Stockholm",
+      "alt": "A brick office building with Electrolux signs and flags, seen from a street crossing.",
+      "caption": "Electrolux's headquarters in Stockholm, February 2020. It is not the site of the incident.",
+      "credit": "I99pema, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Electrolux,_Headquarters_in_Stockholm_02.jpg",
+      "width": 1920,
+      "height": 1440,
+      "file": "images/electrolux-headquarters.jpg",
+      "sha256": "5efbdc7080868068e2d1ce092c9665467914fe9a2bb20513da3ec3288209d6f3"
+    }
+  ],
+  "format_version": 1,
+  "slug": "2026-12-electrolux-australia-card-skimming",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null
+}
