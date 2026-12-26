@@ -1,0 +1,5 @@
+question_id,kind,question_text,state,answer_text,label,claim_ids,rumor_type,what_would_settle_it,opened_at,answered_at
+q001,question,"Was the Busan Metro app hacked, and was personal data taken?",answered,"Yes, by its own account: Busan Transportation Corporation says there was unauthorised outside access on Dec 23, 2026, and app users' data may have leaked. Whether any was taken is not known.",Confirmed,c001;c002;c003,,,2026-12-26T07:38:06-05:00,2026-12-26T07:38:06-05:00
+q002,question,Was Busan Metro app users' personal data stolen?,open,Not known. The corporation says it may have leaked and that it is still checking.,Not established,c003,,A finding from the corporation or a regulator on whether data left its systems.,2026-12-26T07:38:06-05:00,
+q003,question,How many Busan Metro app users are affected?,open,Not known. No figure has been given.,Not established,c003,,A count from the corporation or a regulator.,2026-12-26T07:38:06-05:00,
+q004,question,Who hacked the Busan Metro app?,open,Not known. Nobody has been named.,Not established,c003,,"A finding from the city, police or a regulator.",2026-12-26T07:38:06-05:00,
