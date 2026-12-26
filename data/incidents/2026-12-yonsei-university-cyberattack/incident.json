@@ -1,0 +1,107 @@
+{
+  "title": "Yonsei University cyberattack, South Korea, Dec 2026",
+  "also_called": [
+    "the Yonsei hack",
+    "the Yonsei ransomware attack"
+  ],
+  "subject": {
+    "name": "Yonsei University",
+    "kind": "other",
+    "about": "Yonsei University is a private research university in Seoul, South Korea, and one of the country's best-known.",
+    "about_url": "https://en.wikipedia.org/wiki/Yonsei_University"
+  },
+  "incident_type": "attack",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-24",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Yonsei University, South Korea's Education Ministry or police, or anyone else named.",
+  "size": "Local",
+  "size_basis": "One university and the people who use its systems. How many members' information is involved has not been said.",
+  "who_is_affected": "Yonsei students, staff and others who use its online systems. The university has warned of messages posing as the school: do not follow unexpected links or enter personal or payment details.",
+  "known": [
+    {
+      "text": "Yonsei says an outside hacking group attacked some of its information systems.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The university limited its information systems to the campus network until recovery is complete.",
+      "claim_id": "c006"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether personal information was taken, and whose.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Who carried out the attack.",
+      "question_id": "q005"
+    }
+  ],
+  "service": {
+    "state": "down",
+    "claim_id": "c007"
+  },
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Yonsei University hacked?",
+      "group": "attack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was personal information taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is the website back?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Had this happened before?",
+      "group": "history",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who was behind it?",
+      "group": "who",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "What happened and when?"
+    }
+  ],
+  "lead_image": "yonsei-underwood-hall",
+  "images": [
+    {
+      "id": "yonsei-underwood-hall",
+      "title": "Underwood Hall, Yonsei University",
+      "alt": "A stone university building with a tower, seen from the front.",
+      "caption": "Underwood Hall on Yonsei University's Seoul campus. File photograph, not taken during the incident.",
+      "credit": "Tungdangthanh, CC BY-SA 4.0, via Wikimedia Commons (cropped)",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Underwood_Hall_Front.jpg",
+      "width": 1920,
+      "height": 960,
+      "file": "images/yonsei-underwood-hall.jpg",
+      "sha256": "d56bbb99b20946de6a3afec574d690b99e12dc2ee4c955d7ff72f8077ba62837"
+    }
+  ],
+  "format_version": 1,
+  "slug": "2026-12-yonsei-university-cyberattack",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null
+}
