@@ -1,0 +1,5 @@
+question_id,kind,question_text,state,answer_text,label,claim_ids,rumor_type,what_would_settle_it,opened_at,answered_at
+q001,question,Was the Spelpaus outage a cyberattack?,answered,"Yes, according to the Swedish Gambling Authority, which is responsible for the register: repeated overload attacks caused problems with Spelpaus.se over the Christmas weekend. It has not said who was behind them.",Confirmed,c001;c004,,,2026-12-26T17:40:00-05:00,2026-12-26T17:40:00-05:00
+q002,question,Did anyone get into Spelpaus or take data from it?,open,,Not established,c008,,"The authority, the company running the register or the police saying whether anything besides the flood of traffic took place.",2026-12-26T17:40:00-05:00,
+q003,question,Who attacked Spelpaus?,open,,Not established,c009,,"The police or a government body naming who was behind the attacks, or credible outlets reporting a claim of responsibility.",2026-12-26T17:40:00-05:00,
+q004,question,Is Spelpaus working again?,answered,"Not reliably, as of the authority's notice dated Dec 26: it says it can be difficult to register or log in to gamble.",Confirmed,c003,,,2026-12-26T17:40:00-05:00,2026-12-26T17:40:00-05:00
