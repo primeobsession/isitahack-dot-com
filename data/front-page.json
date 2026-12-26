@@ -1,8 +1,9 @@
 {
-  "updated": "2026-12-26T06:48:45-05:00",
+  "updated": "2026-12-26T13:47:21-05:00",
   "lead": [
     "2026-12-cambodia-banks-it-intrusion",
     "2026-12-mynaportal-unauthorized-access",
+    "2026-12-blackboard-lms-security-incident",
     "2026-12-pointclickcare-ehr-outage",
     "2026-12-telstra-mobile-data-outage",
     "2026-12-coinbase-deposit-bug-theft",
@@ -40,6 +41,10 @@
     {
       "slug": "2026-12-orlando-health-cyber-event-outage",
       "text": "The hospital system says it was a cyberattack; some of its systems and phone lines remained affected on Dec 25."
+    },
+    {
+      "slug": "2026-12-blackboard-lms-security-incident",
+      "text": "The learning system used by universities in many countries went offline on Dec 26, some of them shortly before exams; the company cites a security incident."
     }
   ]
 }
