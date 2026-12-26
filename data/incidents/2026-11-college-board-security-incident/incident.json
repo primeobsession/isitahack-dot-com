@@ -60,13 +60,13 @@
     {
       "text": "CSS Profile and IDOC were still unavailable on Dec 20, 2026; student and professional accounts were fully restored on Dec 15, College Board says.",
       "claim_id": "c005"
-  },
-  {
-   "text": "College Board says it expects to reopen CSS Profile to students on a new platform by Jan 15, 2027, with applications sent by Nov 22 reaching colleges by Jan 4.",
-   "claim_id": "c041"
-  }
- ],
- "not_known": [
+    },
+    {
+      "text": "College Board says it expects to reopen CSS Profile to students on a new platform by Jan 15, 2027, with applications sent by Nov 22 reaching colleges by Jan 4.",
+      "claim_id": "c041"
+    }
+  ],
+  "not_known": [
     {
       "text": "How many users had their account details exposed.",
       "question_id": "q004"
@@ -137,6 +137,12 @@
       "type": "claims",
       "title": "Why does CSS Profile matter now?",
       "group": "impact",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Has anyone sued College Board?",
+      "group": "legal",
       "open": true
     },
     {
