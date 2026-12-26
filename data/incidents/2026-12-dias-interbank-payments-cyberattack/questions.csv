@@ -1,0 +1,6 @@
+question_id,kind,question_text,state,answer_text,label,claim_ids,rumor_type,what_would_settle_it,opened_at,answered_at
+q001,question,"Was DIAS, the Greek interbank payment system, hacked?",answered,"Yes, by its own account: DIAS says a cyberattack detected on Dec 21 led to a leak of personal data.",Confirmed,c001,,,2026-12-25T19:29:42-05:00,2026-12-25T19:29:42-05:00
+q002,question,What data was taken in the DIAS leak?,answered,"Names, mobile numbers, tax numbers and IBANs, according to DIAS.",Confirmed,c003,,,2026-12-25T19:29:42-05:00,2026-12-25T19:29:42-05:00
+q003,question,Was any money taken from bank accounts?,answered,"No, according to DIAS: no money was lost and no account or balance changed. Nobody outside the company has checked.",Reported,c005,,,2026-12-25T19:29:42-05:00,2026-12-25T19:29:42-05:00
+q004,question,"Which organisations use DIAS, and were they affected?",answered,"DIAS says all banks operating in Greece take part in its payment system. No bank has been named as affected, and DIAS has not said whose customers' data leaked.",Reported,c007,,,2026-12-25T19:29:42-05:00,2026-12-25T19:29:42-05:00
+q005,question,"Who attacked DIAS, and how?",open,,,,,"A technical account from DIAS, or a statement from police, prosecutors or the data protection authority.",2026-12-25T19:29:42-05:00,
