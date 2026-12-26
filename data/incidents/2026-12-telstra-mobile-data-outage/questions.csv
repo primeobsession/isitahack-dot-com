@@ -1,0 +1,5 @@
+question_id,kind,question_text,state,answer_text,label,claim_ids,rumor_type,what_would_settle_it,opened_at,answered_at
+q001,question,Was the Telstra mobile data outage a cyberattack?,answered,"Nobody has shown this either way. Telstra's mobile data failed for some customers in New South Wales and the ACT on Dec 26, 2026, and no cause had been given by that evening.",Not established,c005;c001,,"A cause from Telstra or a regulator, including whether anyone interfered with the network.",2026-12-26T05:58:18-05:00,2026-12-26T05:58:18-05:00
+q002,question,What caused the Telstra outage on Boxing Day?,open,Not known. No cause had been given by the evening of Dec 26.,Not established,c005,,A statement from Telstra or a regulator on the cause.,2026-12-26T05:58:18-05:00,
+q003,question,Is Telstra mobile data back?,answered,"Telstra says services began to be restored at 5:58pm AEDT on Dec 26, and that some customers may still see effects.",Reported,c003,,,2026-12-26T05:58:18-05:00,2026-12-26T05:58:18-05:00
+q004,question,How many Telstra customers were affected?,open,Not known. No figure has been given.,Not established,c005,,A count from Telstra.,2026-12-26T05:58:18-05:00,
