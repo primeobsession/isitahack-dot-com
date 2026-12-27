@@ -25,7 +25,7 @@
   "size_basis": "One university. It has shut off the systems that need a university sign-in, including email. It has not said how many people that reaches or whether any information was taken.",
   "service": {
     "state": "down",
-    "claim_id": "c002"
+    "claim_id": "c004"
   },
   "who_is_affected": "Students and staff who sign in with a University of Arizona NetID. The university asks them to report suspicious email activity, or Duo two-factor prompts they did not start, to its security team.",
   "known": [
@@ -36,6 +36,10 @@
     {
       "text": "It says it has removed access to systems that need a NetID and password, including Microsoft 365 email and Teams.",
       "claim_id": "c002"
+    },
+    {
+      "text": "On Dec 27 the university said those systems, including UAWifi, email and Zoom, were still unavailable.",
+      "claim_id": "c004"
     }
   ],
   "not_known": [
