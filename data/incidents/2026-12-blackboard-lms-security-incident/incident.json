@@ -13,7 +13,7 @@
     "about_url": "https://www.blackboard.com/company"
   },
   "incident_type": "outage",
-  "answer_group": "unclear",
+  "answer_group": "hack-stated",
   "status": "monitoring",
   "incident_date": "2026-12-26",
   "service": {
@@ -29,17 +29,17 @@
   "who_is_affected": "Students and teachers at institutions that use Blackboard LMS. Check your school's own notices about exams and deadlines. Be wary of messages asking you to change a password or confirm details through a link.",
   "known": [
     {
-      "text": "Blackboard says it took Blackboard LMS offline on Dec 26, 2026 while it investigates a security incident.",
-      "claim_id": "c001"
+      "text": "Blackboard says there was unauthorised access, and that a limited number of customers were directly affected.",
+      "claim_id": "c037"
     },
     {
-      "text": "Blackboard said at 4:24 p.m. Eastern on Dec 26 that it expected the system to stay offline for at least 24 more hours.",
+      "text": "Blackboard said on Dec 27, 2026 that it expects to restore most customers over 24 to 36 hours once restoring begins that day.",
       "claim_id": "c005"
     }
   ],
   "not_known": [
     {
-      "text": "Whether anyone got into Blackboard's systems, and what happened.",
+      "text": "Who got in, how, and what they did.",
       "question_id": "q001"
     },
     {
