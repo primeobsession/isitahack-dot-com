@@ -1,0 +1,89 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-bank-of-cyprus-web-banking-suspension",
+  "title": "Bank of Cyprus Web Banking suspension, Dec 2026",
+  "also_called": [
+    "the Bank of Cyprus cyberattack",
+    "the Bank of Cyprus Web Banking outage"
+  ],
+  "subject": {
+    "name": "Bank of Cyprus",
+    "kind": "finance",
+    "about": "Bank of Cyprus is a bank in Cyprus, founded in 1899, that provides banking and other financial services. It is the largest bank in the country.",
+    "about_url": "https://en.wikipedia.org/wiki/Bank_of_Cyprus"
+  },
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "status": "monitoring",
+  "incident_date": "2026-12-27",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Bank of Cyprus, Cyprus Mail, Politis or OT.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "The largest bank in Cyprus has taken Web Banking and several apps offline. It has not said how many customers this touches.",
+  "who_is_affected": "Customers who use Web Banking, the Joey app, or the myGenikes and myEurolife insurance services. The bank says its mobile banking app and cards still work. Be wary of unexpected messages or calls claiming to be from the bank.",
+  "service": {
+    "state": "down",
+    "claim_id": "c002"
+  },
+  "known": [
+    {
+      "text": "Bank of Cyprus says its systems flagged suspicious activity on Dec 27, 2026 that may be linked to a cyberattack.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The bank suspended Web Banking, the Joey app and some insurance services as a precaution.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether it was a cyberattack.",
+      "question_id": "q001"
+    },
+    {
+      "text": "When the suspended services will be back.",
+      "question_id": "q003"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What works and what does not?",
+      "group": "impact",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "lead_image": "headquarters",
+  "images": [
+    {
+      "title": "Bank of Cyprus headquarters",
+      "alt": "The glass-fronted entrance of a large office building with a white doorway and paved forecourt.",
+      "caption": "Bank of Cyprus headquarters in Nicosia (file photo)",
+      "credit": "Christostheo, CC BY-SA 4.0, via Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:BOC_headquartes.jpg",
+      "rights": "licensed",
+      "id": "headquarters",
+      "file": "images/headquarters.jpg",
+      "sha256": "90b16b424166f41e03f7f84495617a732295b8923504d0e57aeb007b9d3d930b",
+      "width": 1280,
+      "height": 853
+    }
+  ]
+}
