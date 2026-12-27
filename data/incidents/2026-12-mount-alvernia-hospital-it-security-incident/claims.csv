@@ -1,0 +1,5 @@
+claim_id,group,claim_text,summary,detail,label,source_ids,why_it_supports,notes,last_checked
+c001,what,Mount Alvernia Hospital says it is managing an IT security incident,"On Dec 26, 2026 the hospital said it was managing an IT security incident, investigating it and taking measures to address it.",,Confirmed,s001;s002,"The hospital's own statement, which Mothership also reports.",,2026-12-27T17:51:16-05:00
+c002,what,"What kind of incident it is, and whether anyone got into the hospital's systems","The statement does not say what happened, or whether there was an attack or unauthorised access.",,Not established,s001,The statement gives no detail and promises further updates.,,2026-12-27T17:51:16-05:00
+c003,what,Whether patient or staff data was accessed,The hospital's statement says nothing about data.,,Not established,s001,The statement does not mention data.,,2026-12-27T17:51:16-05:00
+c004,what,Whether patient care or hospital services are disrupted,The hospital's statement says nothing about its services.,,Not established,s001,The statement does not mention services.,,2026-12-27T17:51:16-05:00

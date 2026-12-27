@@ -1,0 +1,78 @@
+{
+  "title": "Mount Alvernia Hospital IT security incident, Dec 2026",
+  "also_called": [
+    "the Mt Alvernia cybersecurity incident"
+  ],
+  "subject": {
+    "name": "Mount Alvernia",
+    "kind": "health",
+    "about": "Mount Alvernia Hospital is a private, not-for-profit acute care hospital in Singapore with 353 beds. It was founded in 1961 by a Catholic order of sisters.",
+    "about_url": "https://mtalvernia.sg/about/"
+  },
+  "incident_type": "attack",
+  "answer_group": "unclear",
+  "incident_date": "2026-12-26",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Mount Alvernia Hospital.",
+  "size": "Local",
+  "size_basis": "One private hospital in Singapore. It has not said which systems or how many people are affected.",
+  "who_is_affected": "Not yet known. The hospital has not said whether patients, staff or its services are affected.",
+  "known": [
+    {
+      "text": "The hospital says it is managing an IT security incident and investigating.",
+      "claim_id": "c001"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether anyone got into the hospital's systems.",
+      "question_id": "q001"
+    },
+    {
+      "text": "Whether patient or staff data was accessed.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Whether patient care or any service is disrupted.",
+      "question_id": "q003"
+    }
+  ],
+  "format_version": 1,
+  "slug": "2026-12-mount-alvernia-hospital-it-security-incident",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "lead_image": "building",
+  "images": [
+    {
+      "id": "building",
+      "title": "Mount Alvernia Hospital",
+      "alt": "A white four-storey hospital building with green windows, yellow stripes and a sign over its entrance reading Medical Centre A.",
+      "caption": "Medical Centre A at Mount Alvernia Hospital, Singapore, in January 2015.",
+      "credit": "Joyce See, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Med_Centre_A_-_1.jpg",
+      "file": "images/building.jpg",
+      "sha256": "bacb9449d58fa05155d57aca2f3c02eeb14d751a86ba553639f478dfb8a63b6a",
+      "width": 1280,
+      "height": 853
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ]
+}
