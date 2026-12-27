@@ -15,22 +15,26 @@
   "incident_type": "outage",
   "answer_group": "unclear",
   "service": {
-    "state": "down",
-    "claim_id": "c001"
+    "state": "partly-back",
+    "claim_id": "c009"
   },
   "status": "monitoring",
   "incident_date": "2026-12-22",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Banestes, the government of Espírito Santo, A Gazeta, ES HOJE, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Banestes, the government of Espírito Santo, A Gazeta, ES HOJE, Tribuna Online, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Regional",
   "size_basis": "A state-controlled bank in Espírito Santo, Brazil, whose customers include state and municipal employees paid through it. The number of customers affected is not known.",
-  "who_is_affected": "Banestes customers who need to send money by Pix, Brazil's instant payment system. Some customers report that withdrawals, bill payments and app access have failed too. The bank says cards work, and says customers can check statements and pay bills in the app and at its self-service terminals.",
+  "who_is_affected": "Banestes customers who send money by Pix, which returned on Dec 27, 2026 with reduced limits. Some report that withdrawals, bill payments and app access have failed too. The bank says cards, statements, bill payments and self-service terminals work.",
   "known": [
     {
       "text": "Banestes said on Dec 26, 2026 that Pix transfers were still unavailable.",
       "claim_id": "c001"
+    },
+    {
+      "text": "Pix became available again on Dec 27, 2026, with reduced limits.",
+      "claim_id": "c009"
     }
   ],
   "not_known": [
@@ -39,7 +43,7 @@
       "question_id": "q004"
     },
     {
-      "text": "When Pix will be back. The bank's Dec 26 statement gave no time."
+      "text": "What the temporary Pix limits are, and when normal service will return."
     }
   ],
   "sections": [
