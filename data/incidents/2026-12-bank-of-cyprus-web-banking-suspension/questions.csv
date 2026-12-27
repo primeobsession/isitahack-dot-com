@@ -1,0 +1,4 @@
+question_id,kind,question_text,state,answer_text,label,claim_ids,rumor_type,what_would_settle_it,opened_at,answered_at
+q001,question,Was Bank of Cyprus hit by a cyberattack?,answered,"Not yet known: the bank says its systems flagged suspicious activity on Dec 27, 2026 that may be linked to a cyberattack, and that it contained it. It has not confirmed an attack.",Not established,c001;c003,,"A further statement from the bank, or findings from the police or a regulator.",2026-12-27T13:28:03-05:00,2026-12-27T13:28:03-05:00
+q002,question,Was customer data or money taken from Bank of Cyprus?,answered,The bank says it has found no sign of either so far. It is still investigating.,Reported,c004,,,2026-12-27T13:28:03-05:00,2026-12-27T13:28:03-05:00
+q003,question,When will Bank of Cyprus Web Banking be back?,open,,Not established,c006,,The bank's announcement that the services are restored.,2026-12-27T13:28:03-05:00,
