@@ -1,0 +1,87 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-ok-supermarket-website-intrusion",
+  "title": "OK supermarket website intrusion, Japan, Dec 2026",
+  "also_called": [
+    "the OK Corporation website shutdown"
+  ],
+  "subject": {
+    "name": "OK supermarket",
+    "kind": "other",
+    "about": "OK is a Japanese discount supermarket chain run by OK Corporation, founded in 1958 and based in Yokohama. People shop at its stores for food and household goods.",
+    "about_url": "https://hrmos.co/pages/ok-career-saiyou"
+  },
+  "lead_image": "ok-notice",
+  "incident_type": "attack",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-25",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by OK Corporation, Nikkei or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Local",
+  "size_basis": "One retail chain's official website. The company says its stores are not affected, and it has not said whether any personal information was.",
+  "who_is_affected": "People who use OK's website, which is closed. OK says stores are trading as normal and that the site does not hold personal information of its OK Club members, net supermarket members or card app members. Its flyers are available on the Shufoo!, Tokubai and Kurashiru services.",
+  "service": {
+    "state": "down",
+    "claim_id": "c002"
+  },
+  "known": [
+    {
+      "text": "OK says it confirmed unauthorised access to its official website on Dec 25, 2026.",
+      "claim_id": "c001"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who got in, and how.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Whether any personal information was affected.",
+      "question_id": "q002"
+    },
+    {
+      "text": "When the website will return."
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Are stores and members affected?",
+      "group": "effect",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "images": [
+    {
+      "title": "Screenshot of OK's notice",
+      "alt": "The top of a notice from OK Corporation dated Dec 25, 2026, with a Japanese heading apologising for unauthorised access to its official website and its temporary closure.",
+      "caption": "Screenshot of OK's notice, Dec 25, 2026",
+      "credit": "OK Corporation, screenshot by isitahack.com",
+      "source_id": "s001",
+      "id": "ok-notice",
+      "file": "images/ok-notice.jpg",
+      "sha256": "cb5a91ac07a589fd358e3997a665adbe89f3aca21b34ddf3b4ff7cd40daee328",
+      "width": 1600,
+      "height": 800,
+      "rights": "screenshot"
+    }
+  ]
+}
