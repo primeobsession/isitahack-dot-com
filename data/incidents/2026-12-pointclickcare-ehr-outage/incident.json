@@ -15,12 +15,12 @@
   "incident_date": "2026-12-25",
   "service": {
     "state": "partly-back",
-    "claim_id": "c010"
+    "claim_id": "c011"
   },
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by PointClickCare, or anyone else named.",
   "size": "Large",
   "size_basis": "A records system that many nursing homes and senior care providers rely on every day was taken offline. The company has not said how many customers are affected.",
-  "who_is_affected": "Care facilities in the United States and Canada that use PointClickCare's Senior Care records, including its QuickMAR medication records. The company said late on Dec 26 that access was back for many customers, with other parts still coming online. Families can ask about medications.",
+  "who_is_affected": "Care facilities in the United States and Canada that use PointClickCare's Senior Care records, including its QuickMAR medication records. The company said late on Dec 26 the platform was back online; its status page still showed a partial disruption. Families can ask about medications.",
   "known": [
     {
       "text": "PointClickCare says it detected suspicious activity on its Senior Care records platform and took it offline.",
@@ -41,7 +41,7 @@
       "question_id": "q003"
     },
     {
-      "text": "When the service will be fully back.",
+      "text": "Whether every connected service is working normally again.",
       "question_id": "q002"
     }
   ],
