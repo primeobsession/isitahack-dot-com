@@ -1,0 +1,94 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-naver-cloud-kubernetes-data-breach",
+  "title": "Naver Cloud breach, South Korea, Dec 2026",
+  "also_called": [
+    "the Naver Cloud hack",
+    "the Naver Cloud Kubernetes breach"
+  ],
+  "subject": {
+    "name": "Naver Cloud",
+    "kind": "online-service",
+    "about": "Naver Cloud is the cloud computing company of South Korea's Naver group. Businesses and public bodies use its Naver Cloud Platform to run their computer systems and services.",
+    "about_url": "https://www.navercloudcorp.com/"
+  },
+  "lead_image": "naver-cloud-notice",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-22",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Naver Cloud, Naver, the Korea Internet and Security Agency, South Korea's Personal Information Protection Commission, LG Electronics, SK Telecom, the Bank of Korea, the National Election Commission, Seoul National University Hospital, IBK or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "Administrator accounts of about 200 customer organisations on the public-sector cloud, by Naver Cloud's account. It says people who use those bodies' services were not affected; nobody outside has checked that.",
+  "who_is_affected": "Administrators at organisations that use the managed Kubernetes service on Naver Cloud's public-sector cloud, whose email addresses and phone numbers were among the data. All Naver Cloud customers who use temporary security keys (STS) need to get new ones, the company's Dec 25 notice says.",
+  "known": [
+    {
+      "text": "Naver Cloud says an outside attacker got at its managed Kubernetes service for public-sector customers, and some customer administrators' email addresses and phone numbers leaked.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "On Dec 25 it restricted some account functions and switched off existing temporary keys for all cloud customers.",
+      "claim_id": "c005"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who attacked, and how they got in.",
+      "question_id": "q004"
+    },
+    {
+      "text": "How much data leaked."
+    },
+    {
+      "text": "Which organisations were affected.",
+      "question_id": "q003"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has Naver Cloud done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who uses Naver Cloud, and were they affected?",
+      "group": "users",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "images": [
+    {
+      "title": "Screenshot of Naver Cloud's notice",
+      "alt": "A Naver Cloud Platform notice page in Korean dated Dec 25, 2026, announcing limits on some account functions and the reissue of temporary keys.",
+      "caption": "Screenshot of Naver Cloud's notice of emergency security measures, Dec 25, 2026",
+      "credit": "Naver Cloud, screenshot by isitahack.com",
+      "source_id": "s001",
+      "id": "naver-cloud-notice",
+      "file": "images/naver-cloud-notice.jpg",
+      "sha256": "6c8937f8093cba78dd55ce3ce3fcc6892d9b95179359a4ab5bd8335d9a4dfc27",
+      "width": 1600,
+      "height": 800,
+      "rights": "screenshot"
+    }
+  ]
+}
