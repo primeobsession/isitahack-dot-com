@@ -1,0 +1,97 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-world-fit-b-monster-beyond-data-breach",
+  "title": "World Fit (b-monster, BEYOND) data breach, Dec 2026",
+  "also_called": [
+    "the b-monster data leak"
+  ],
+  "subject": {
+    "name": "World Fit",
+    "kind": "other",
+    "about": "World Fit is a fitness company based in Tokyo. It runs BEYOND personal training gyms, b-monster dark-room boxing studios and Pilates KASANE studios, among other brands.",
+    "about_url": "https://prtimes.jp/main/html/rd/p/000000174.000081179.html"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-18",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by World Fit.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "Websites of several fitness brands in Japan. The company counts about 372,000 records, which is not a number of people.",
+  "who_is_affected": "People who sent inquiries or applications through the sites of BEYOND, b-monster, Pilates KASANE, NYX Pilates CLUB or World Fit itself, or whose emails were on the server. The company says it will contact them. Be wary of unexpected messages and calls using the company's or its brands' names.",
+  "known": [
+    {
+      "text": "World Fit says a third party got into a server for some of its websites.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says personal information on the server may have been viewed or obtained.",
+      "claim_id": "c003"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many people are affected.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Who did it and how.",
+      "question_id": "q004"
+    }
+  ],
+  "figures": [
+    {
+      "value": "~372,000",
+      "label": "Inquiries and applications",
+      "detail": "Records, not people",
+      "claim_id": "c004"
+    },
+    {
+      "value": "~92,000",
+      "label": "Emails on the server",
+      "claim_id": "c004"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was involved?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "lead_image": "notice",
+  "images": [
+    {
+      "title": "World Fit's notice",
+      "alt": "The top of a Japanese news page dated 2026.12.25, headed with an apology and notice about a possible leak of personal information through unauthorised access.",
+      "caption": "Screenshot of World Fit's notice, Dec 25, 2026",
+      "credit": "World Fit, screenshot by isitahack.com",
+      "source_id": "s001",
+      "rights": "screenshot",
+      "id": "notice",
+      "file": "images/notice.jpg",
+      "sha256": "d721622907d4a8107404d721da443750e48cb6003eee50d16bb5aa4c6927ea19",
+      "width": 1600,
+      "height": 800
+    }
+  ]
+}
