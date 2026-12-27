@@ -1,0 +1,69 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-saraswat-bank-cyber-incident",
+  "title": "Saraswat Bank cyber incident, India, Dec 2026",
+  "also_called": [
+    "the Saraswat Bank online banking outage"
+  ],
+  "subject": {
+    "name": "Saraswat Bank",
+    "kind": "finance",
+    "about": "Saraswat Co-operative Bank is an urban co-operative bank based in Mumbai that has operated since 1918. As of March 2025 it had more than 300 branches, in Maharashtra, Gujarat, Delhi and other states.",
+    "about_url": "https://en.wikipedia.org/wiki/Saraswat_Bank"
+  },
+  "no_photo": "Wikimedia Commons' two photos of Saraswat Bank branches are 960 pixels wide, under the 1200 minimum; other results show other banks. The bank's website was offline on Dec 27, 2026, so there was no notice to screenshot.",
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "status": "monitoring",
+  "incident_date": "2026-12-27",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Saraswat Bank, the Reserve Bank of India, The Hans India, Free Press Journal or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "One co-operative bank with more than 300 branches across several states. Its online and mobile banking are on hold; it has not said how many customers that affects.",
+  "service": {
+    "state": "down",
+    "claim_id": "c001"
+  },
+  "who_is_affected": "Saraswat Bank customers who use its mobile or internet banking, both retail and corporate. The bank says customer accounts have not been affected, and that it will restore the services once it has secured them.",
+  "known": [
+    {
+      "text": "Saraswat Bank says it has put mobile banking, internet banking and its website on hold because of a cyber incident.",
+      "claim_id": "c001"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether someone got into the bank's systems.",
+      "question_id": "q001"
+    },
+    {
+      "text": "What kind of cyber incident it was, and when it was found."
+    },
+    {
+      "text": "Whether any data was taken."
+    },
+    {
+      "text": "When the services will return.",
+      "question_id": "q003"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ]
+}
