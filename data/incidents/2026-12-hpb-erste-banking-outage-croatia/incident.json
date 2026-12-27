@@ -1,0 +1,91 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-hpb-erste-banking-outage-croatia",
+  "title": "HPB and Erste online banking outage, Croatia, Dec 2026",
+  "also_called": [
+    "the Croatian bank outage"
+  ],
+  "subject": {
+    "name": "HPB and Erste Croatia",
+    "kind": "finance",
+    "about": "Hrvatska poštanska banka (HPB) is the largest Croatian-owned bank; the Croatian state became its majority owner in 2001. Erste Bank is another bank in Croatia. People use them for accounts, cards and online banking.",
+    "about_url": "https://en.wikipedia.org/wiki/Hrvatska_po%C5%A1tanska_banka"
+  },
+  "lead_image": "erste-notice",
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "status": "monitoring",
+  "incident_date": "2026-12-26",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by HPB, Erste Bank, the Croatian National Bank, ICTbusiness, tportal, Točka na i, Zagorje.com or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "Digital banking at two banks in one country. Neither has said how many customers are affected.",
+  "who_is_affected": "HPB internet and mobile banking users, including those logging in to the e-Građani portal with HPB, and Erste business customers. HPB says cards in shops and ATMs work. Never give a PIN, password or token code to anyone offering to restore access.",
+  "service": {
+    "state": "down",
+    "claim_id": "c004"
+  },
+  "known": [
+    {
+      "text": "HPB told customers on Dec 26 that internet and mobile banking were temporarily unavailable.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Erste says NetBanking and mBanking for business customers were unavailable on Dec 27.",
+      "claim_id": "c004"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What caused either outage.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Whether the two outages are connected."
+    },
+    {
+      "text": "Whether any other bank is affected.",
+      "question_id": "q003"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was it an attack?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "images": [
+    {
+      "title": "Screenshot of Erste Bank Croatia's notice",
+      "alt": "The top of Erste Bank Croatia's website with a Croatian notice that NetBanking and mBanking for business customers are temporarily unavailable.",
+      "caption": "Screenshot of Erste Bank Croatia's notice, Dec 27, 2026",
+      "credit": "Erste&Steiermärkische Bank, screenshot by isitahack.com",
+      "source_id": "s001",
+      "rights": "screenshot",
+      "id": "erste-notice",
+      "file": "images/erste-notice.jpg",
+      "sha256": "3feea2234ffdee496d3a1248d1f33f9a05a7ab02b7003dcb0ebcba44a7ebdd16",
+      "width": 1600,
+      "height": 800
+    }
+  ]
+}
