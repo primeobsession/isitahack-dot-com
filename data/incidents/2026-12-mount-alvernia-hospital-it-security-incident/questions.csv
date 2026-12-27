@@ -1,0 +1,4 @@
+question_id,kind,question_text,state,answer_text,label,claim_ids,rumor_type,what_would_settle_it,opened_at,answered_at
+q001,question,Was Mount Alvernia Hospital hacked?,answered,"Not yet known: the hospital says it is managing an IT security incident and investigating, but has not said whether anyone got into its systems.",Not established,c001;c002,,"A further update from the hospital, or a statement from Singapore's cyber security or data protection authorities.",2026-12-27T17:51:16-05:00,2026-12-27T17:51:16-05:00
+q002,question,Was patient data taken from Mount Alvernia Hospital?,open,,Not established,c003,,"The hospital's findings, or a notice to the people affected.",2026-12-27T17:51:16-05:00,
+q003,question,Is Mount Alvernia Hospital still treating patients as usual?,open,,Not established,c004,,A statement from the hospital about its services.,2026-12-27T17:51:16-05:00,
