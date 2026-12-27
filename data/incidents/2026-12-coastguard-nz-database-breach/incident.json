@@ -14,7 +14,7 @@
   "incident_type": "breach",
   "answer_group": "hack-stated",
   "status": "monitoring",
-  "incident_date": "2026-12-25",
+  "incident_date": "2026-12-24",
   "service": {
     "state": "down",
     "claim_id": "c004"
@@ -25,7 +25,7 @@
   "verdict_approved_at": null,
   "size": "Local",
   "size_basis": "One national charity: its websites and a database reached through its email platform. It has not said how many people are in that database.",
-  "who_is_affected": "Members, donors, course students and others whose details Coastguard holds. Newstalk ZB reports that Coastguard has contacted everyone in its database. Its websites are offline. Be wary of emails or texts about payments that claim to be from Coastguard. It says rescues on the water are not affected.",
+  "who_is_affected": "Members, donors, course students and others whose details Coastguard holds, which may include dates of birth and bank account details. Its websites are offline. If you have shared bank details or sent money to a scammer, call your bank. Coastguard says water rescues are not affected.",
   "known": [
     {
       "text": "Coastguard says an unauthorised party got into its database through a platform it uses to send emails.",
