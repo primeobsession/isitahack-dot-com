@@ -1,0 +1,78 @@
+{
+  "title": "Japan transport ministry email system intrusion, Dec 2026",
+  "also_called": [
+    "the MLIT email breach"
+  ],
+  "subject": {
+    "name": "MLIT",
+    "kind": "government",
+    "about": "The Ministry of Land, Infrastructure, Transport and Tourism (MLIT) is a ministry of Japan's national government. It is responsible for land development, infrastructure, transport policy, the weather service and safety at sea.",
+    "about_url": "https://www.mlit.go.jp/about/index.html"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-16",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Japan's Ministry of Land, Infrastructure, Transport and Tourism.",
+  "size": "Large",
+  "size_basis": "An intrusion into the email system of a ministry of Japan's national government. The ministry has not said how many emails or people are involved.",
+  "who_is_affected": "People whose personal information was in staff emails at the ministry. The ministry says it will notify those affected once the details are known.",
+  "known": [
+    {
+      "text": "The ministry says there was unauthorised access to its email system.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says staff emails may have been seen by an outsider and personal information may have leaked.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who got in, and how.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Whose personal information was in the emails, and how many people.",
+      "question_id": "q003"
+    }
+  ],
+  "format_version": 1,
+  "slug": "2026-12-japan-mlit-email-system-intrusion",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "lead_image": "building",
+  "images": [
+    {
+      "id": "building",
+      "title": "The ministry's headquarters, Tokyo",
+      "alt": "A wide twelve-storey office building with long rows of windows and antennas on its roof, seen across a road junction under a blue sky.",
+      "caption": "Central Government Building No. 3 in Kasumigaseki, Tokyo, the transport ministry's headquarters, in June 2013.",
+      "credit": "掬茶, CC BY-SA 3.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Central-Government-Building-3-02.jpg",
+      "file": "images/building.jpg",
+      "sha256": "d48675a6c5558b4150d421c528ab23ce1c770fbfc9c29a890965dadbf8faf631",
+      "width": 1280,
+      "height": 960
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ]
+}
