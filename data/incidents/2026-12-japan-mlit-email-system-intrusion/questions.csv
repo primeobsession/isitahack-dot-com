@@ -1,0 +1,4 @@
+question_id,kind,question_text,state,answer_text,label,claim_ids,rumor_type,what_would_settle_it,opened_at,answered_at
+q001,question,Was Japan's transport ministry email system hacked?,answered,"Yes, by its own account: there was unauthorised access to its email system, and some staff emails, with personal information in them, may have been seen by an outsider. Who did it and how have not been said.",Confirmed,c001;c002;c004,,,2026-12-27T17:50:43-05:00,2026-12-27T17:50:43-05:00
+q002,question,Who got into the ministry's email system?,open,,Not established,c004,,Findings from the ministry's investigation or from police.,2026-12-27T17:50:43-05:00,
+q003,question,Whose information may have leaked?,open,,Not established,c002,,"The ministry's promised notices to those affected, or a further announcement.",2026-12-27T17:50:43-05:00,
