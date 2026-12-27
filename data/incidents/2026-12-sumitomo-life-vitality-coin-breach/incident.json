@@ -1,0 +1,103 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-sumitomo-life-vitality-coin-breach",
+  "title": "Sumitomo Life Vitality Coin site breach, Japan, Dec 2026",
+  "also_called": [
+    "the Vitality Coin breach"
+  ],
+  "subject": {
+    "name": "Sumitomo Life",
+    "kind": "finance",
+    "about": "Sumitomo Life is a Japanese life insurer. Its Vitality insurance rewards members for healthy habits such as daily exercise and health checks.",
+    "about_url": "https://vitality.sumitomolife.co.jp/"
+  },
+  "lead_image": "sumitomo-life-hq",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c006"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-20",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Sumitomo Life, Vitality, Yomiuri Shimbun, Infoseek, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "About 29,000 customers of a large national life insurer, about 9,000 of whom had reward coins exchanged without permission.",
+  "who_is_affected": "Current and former members of Sumitomo Life's Vitality health programme (the standard, family, light and smart plans). The company says it is contacting those affected one by one and asks customers to watch for emails, texts and calls pretending to be from it.",
+  "known": [
+    {
+      "text": "Sumitomo Life says a third party got unauthorised access, found on Dec 20, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says information on about 29,000 customers leaked.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "About 9,000 of them had coins exchanged without permission.",
+      "claim_id": "c003"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who was responsible.",
+      "question_id": "q004"
+    },
+    {
+      "text": "When the Vitality Coin site will reopen."
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What information leaked?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Were coins taken?",
+      "group": "money",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is the site back?",
+      "group": "down",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "images": [
+    {
+      "id": "sumitomo-life-hq",
+      "title": "Sumitomo Life's OBP Plaza Building",
+      "file": "images/sumitomo-life-hq.jpg",
+      "alt": "A tall beige office tower with bands of windows, with trees at street level and a blue sky.",
+      "caption": "Sumitomo Life's OBP Plaza Building in Osaka, photographed in 2022 (cropped). The building is not part of the incident.",
+      "credit": "Tokumeigakarinoaoshima, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:SUMITOMO_LIFE_OBP_PLAZA_BUILDING.jpg",
+      "sha256": "92b4060107ab916445f48d3b55ea05f2053ea53a5162dd778680e7814de3c224",
+      "width": 1280,
+      "height": 848
+    }
+  ]
+}
