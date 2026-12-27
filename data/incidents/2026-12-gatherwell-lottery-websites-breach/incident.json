@@ -21,13 +21,13 @@
   },
   "status": "monitoring",
   "incident_date": "2026-12-09",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Gatherwell, Jumbo Interactive, Gloucester City Council, North Yorkshire Council, South Holland District Council, East Lindsey District Council, Boston Borough Council, Havant Borough Council, London & Zurich, Microsoft, the UK National Cyber Security Centre, the Australian Securities Exchange, Hits Radio, the BBC, the Local Democracy Reporting Service, Yahoo News, The Record, Reuters, The Daily Guardian, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Gatherwell, Jumbo Interactive, Gloucester City Council, Bolsover District Council, Worcester City Council, Worcester News, North Yorkshire Council, South Holland District Council, East Lindsey District Council, Boston Borough Council, Havant Borough Council, London & Zurich, Microsoft, the UK National Cyber Security Centre, the Australian Securities Exchange, Hits Radio, the BBC, the Local Democracy Reporting Service, Yahoo News, The Record, Reuters, The Daily Guardian, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Regional",
-  "size_basis": "A UK company that runs online lotteries for councils and charities had a number of its lottery websites accessed; one council lottery says 3,086 players' details were affected. How many other lotteries and players were affected is not known, so the reach through its customers is not established.",
-  "who_is_affected": "Players of Gatherwell's council and charity lotteries. Gloucester City Council says 3,086 Gloucester Lottery players' details were affected; it is contacting them. Gatherwell says it has told every affected lottery client but has not named them. The websites have been up since Dec 10, 2026.",
+  "size_basis": "A UK company that runs online lotteries for councils and charities had a number of its lottery websites accessed. Three councils have told of players affected; one says 3,086. The total number of lotteries and players is not known.",
+  "who_is_affected": "Players of Gatherwell's council and charity lotteries. Councils in Gloucester, Bolsover and Worcester have told of players affected; Gloucester counts 3,086. Gatherwell has not named its affected clients. The websites have been up since Dec 10, 2026.",
   "known": [
     {
       "text": "Gatherwell found unauthorised access to the administration functions of a number of its lottery websites on Dec 9, 2026, its owner Jumbo Interactive says.",
@@ -44,16 +44,19 @@
     {
       "text": "Gatherwell has notified UK regulators and is working with its lottery clients to support affected players, Jumbo says.",
       "claim_id": "c007"
+    },
+    {
+      "text": "Bolsover District Council says some lottery players' and administrators' details were downloaded without authorisation.",
+      "claim_id": "c018"
     }
   ],
   "not_known": [
     {
-      "text": "How many lotteries and players were affected beyond the Gloucester Lottery.",
+      "text": "How many lotteries and players were affected in all.",
       "question_id": "q003"
     },
     {
-      "text": "What the intruders did with access to the websites' administration functions.",
-      "question_id": "q006"
+      "text": "What else was done with the access to the administration functions, beyond the player details councils describe."
     },
     {
       "text": "Whether anyone outside the company has confirmed that no passwords or bank or card details were accessed.",
