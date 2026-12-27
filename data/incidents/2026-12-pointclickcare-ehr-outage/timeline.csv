@@ -2,3 +2,4 @@ event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,note
 t001,2026-12-25T05:00:00-05:00,,,stated,The service disruption begins,c004,
 t002,2026-12-25T14:04:00-05:00,,,stated,PointClickCare says it detected suspicious activity and took the platform offline,c001,
 t003,2026-12-26T14:04:00-05:00,,,stated,PointClickCare says its investigation confirmed a security incident and that it is bringing the platform back in phases,c007,
+t004,2026-12-26T21:48:00-05:00,,,stated,"PointClickCare says the Senior Care platform is partly available, with access restored for many customers",c010,
