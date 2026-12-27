@@ -1,0 +1,5 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-12-22,,,stated,"An outside attacker accesses the public-sector Kubernetes service, by the company's account",c002,
+t002,2026-12-23,,,stated,Naver Cloud reports the incident to the authorities,c002,
+t003,2026-12-24,,,stated,Affected customers are told,c002,
+t004,2026-12-25,,,stated,Naver Cloud restricts account functions and switches off temporary keys for all customers,c005,
