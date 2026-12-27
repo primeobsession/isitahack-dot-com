@@ -1,0 +1,4 @@
+question_id,kind,question_text,state,answer_text,label,claim_ids,rumor_type,what_would_settle_it,opened_at,answered_at
+q001,question,Was Hamagakuen hacked?,answered,"Yes, by its own account: an outside party got into its My Page member site on Dec 24, 2026, and took phone numbers and family details for up to about 270,000 people.",Confirmed,c001;c002,,,2026-12-27T03:31:07-05:00,2026-12-27T03:31:07-05:00
+q002,question,Were Hamagakuen card numbers or passwords leaked?,answered,"No, according to the school: so far it has found no credit card or bank account details or passwords in the leaked data. Nobody outside has checked this.",Reported,c005,,,2026-12-27T03:31:07-05:00,2026-12-27T03:31:07-05:00
+q003,question,Who broke into the Hamagakuen member site?,open,Nobody has been named.,Not established,c001,,"A finding from the school, police or a regulator.",2026-12-27T03:31:07-05:00,
