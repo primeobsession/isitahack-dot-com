@@ -22,8 +22,8 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "K-ETA is a national government service that travellers from 112 countries use to visit South Korea. The Ministry of Justice estimates about 12,000 people's application data was exposed so far; whether its visa and foreign-resident websites lost data too is still being checked.",
-  "who_is_affected": "Foreign nationals who applied for K-ETA: about 12,000 of them so far, by the Ministry of Justice's estimate. The ministry says it will tell each affected person individually. Whether users of the Korea Visa Portal or HiKorea were affected is still being checked.",
+  "size_basis": "K-ETA is a national government service that travellers from 112 countries use to visit South Korea. The Ministry of Justice estimates about 12,000 K-ETA applicants' data was exposed. HiKorea, its service for foreign residents, says data was viewed there too but gives no number.",
+  "who_is_affected": "Foreign nationals who applied for K-ETA (about 12,000 so far, by the Ministry of Justice's estimate) and an unstated number of people whose details are held in HiKorea. The ministry said it would tell each affected person. Whether Korea Visa Portal users were affected is not known.",
   "known": [
     {
       "text": "South Korea's Ministry of Justice says an attack exploiting a security vulnerability in the K-ETA website exposed personal data, which it confirmed at about 3:50 PM Korea time on Dec 13, 2026.",
@@ -40,6 +40,10 @@
     {
       "text": "The ministry says it has taken emergency security measures and will notify each affected person. It plans to report the breach to the privacy regulator and ask the police to investigate.",
       "claim_id": "c005"
+    },
+    {
+      "text": "HiKorea says passport numbers, nationality, birth dates and residence status details stored in its system were viewed through unauthorised access on Dec 14 and 19, 2026.",
+      "claim_id": "c009"
     }
   ],
   "not_known": [
@@ -48,7 +52,7 @@
       "question_id": "q002"
     },
     {
-      "text": "Whether personal data was taken from the Korea Visa Portal or HiKorea.",
+      "text": "Whether personal data was taken from the Korea Visa Portal, and how many people the HiKorea breach reaches.",
       "question_id": "q003"
     },
     {
