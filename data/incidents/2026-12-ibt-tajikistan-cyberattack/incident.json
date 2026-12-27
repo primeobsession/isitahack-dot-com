@@ -15,8 +15,8 @@
   "incident_type": "outage",
   "answer_group": "hack-stated",
   "service": {
-    "state": "down",
-    "claim_id": "c003"
+    "state": "partly-back",
+    "claim_id": "c007"
   },
   "status": "monitoring",
   "incident_date": "2026-12-25",
@@ -26,14 +26,14 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "A commercial bank with branches across Tajikistan, whose cards are also used abroad, including by Russians. Its app, transfers and online card payments were restricted. The number of customers affected is not known.",
-  "who_is_affected": "IBT customers, especially those abroad who rely on the app. The bank says cards still work in shop terminals and cash machines. It asks customers to check their card transactions, because text alerts may not have arrived, and to block a card if a charge is unfamiliar.",
+  "who_is_affected": "IBT customers, especially those abroad who rely on the app. The bank said on Dec 27, 2026 that the app was accessible again with limited functions. On Dec 26 it asked customers to check card transactions, as text alerts may not have arrived.",
   "known": [
     {
       "text": "The bank said on Dec 26, 2026 that it had been under a mass cyberattack for several days.",
       "claim_id": "c001"
     },
     {
-      "text": "It restricted its app, money transfers, online card payments, text alerts, website and support chat.",
+      "text": "On Dec 26, 2026 it restricted its app, money transfers, online card payments, text alerts, website and support chat.",
       "claim_id": "c003"
     }
   ],
@@ -47,7 +47,7 @@
       "question_id": "q005"
     },
     {
-      "text": "When the services will be back. The bank gave no date."
+      "text": "When transfers, online card payments and the other services will be back. The bank gave no date."
     }
   ],
   "sections": [
