@@ -20,12 +20,12 @@
   },
   "status": "monitoring",
   "incident_date": "2026-12-22",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Sparda-Bank Baden-Württemberg, HITRADIO OHR, Baden Online, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Sparda-Bank Baden-Württemberg, HITRADIO OHR, Baden Online, Stuttgarter Zeitung, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Regional",
-  "size_basis": "One cooperative bank serving Baden-Württemberg, and only its Blue Debit card. The bank's notices read for this report do not say how many cards were affected.",
+  "size_basis": "One cooperative bank serving Baden-Württemberg, and only its Blue Debit card. A bank spokesperson put the number of affected cards in the low four digits.",
   "who_is_affected": "Holders of a Sparda-Bank Baden-Württemberg Blue Debit card. The bank says the card works in shops again but that paying online with it is still restricted. On Dec 22 it pointed customers to its White Debit (Girokarte), Orange Credit and Black Credit cards, which it said were not affected.",
   "known": [
     {
@@ -43,7 +43,7 @@
       "question_id": "q004"
     },
     {
-      "text": "How many cards were affected, and which company the service provider is."
+      "text": "The exact number of cards affected, and which company the service provider is."
     },
     {
       "text": "When online payments with the card will work fully again."
