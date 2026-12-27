@@ -25,11 +25,15 @@
     {
       "text": "PointClickCare says it detected suspicious activity on its Senior Care records platform and took it offline.",
       "claim_id": "c001"
+    },
+    {
+      "text": "PointClickCare says its investigation has confirmed that this is a security incident.",
+      "claim_id": "c007"
     }
   ],
   "not_known": [
     {
-      "text": "What the suspicious activity was, and whether anyone got in.",
+      "text": "What kind of security incident it was, and whether anyone got in.",
       "question_id": "q001"
     },
     {
@@ -37,7 +41,7 @@
       "question_id": "q003"
     },
     {
-      "text": "When the service will be back.",
+      "text": "When the service will be fully back.",
       "question_id": "q002"
     }
   ],
