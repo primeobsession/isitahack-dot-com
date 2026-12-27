@@ -1,0 +1,97 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-ibt-tajikistan-cyberattack",
+  "title": "International Bank of Tajikistan cyberattack, Dec 2026",
+  "also_called": [
+    "the IBT cyberattack"
+  ],
+  "subject": {
+    "name": "IBT",
+    "kind": "finance",
+    "about": "The International Bank of Tajikistan (IBT) is a commercial bank based in Dushanbe. It offers cards, loans, deposits and money transfers.",
+    "about_url": "https://asiaplustj.info/en/news/tajikistan/economic/20250131/international-bank-of-tajikistan-expands-its-network"
+  },
+  "lead_image": "dushanbe",
+  "incident_type": "outage",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "partly-back",
+    "claim_id": "c007"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-25",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the International Bank of Tajikistan, RBC, Izvestia, Fergana, Asia-Plus, Visa, Apple, Google, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "A commercial bank with branches across Tajikistan, whose cards are also used abroad, including by Russians. Its app, transfers and online card payments were restricted. The number of customers affected is not known.",
+  "who_is_affected": "IBT customers, especially those abroad who rely on the app. The bank said on Dec 27, 2026 that the app was accessible again with limited functions. On Dec 26 it asked customers to check card transactions, as text alerts may not have arrived.",
+  "known": [
+    {
+      "text": "The bank said on Dec 26, 2026 that it had been under a mass cyberattack for several days.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "On Dec 26, 2026 it restricted its app, money transfers, online card payments, text alerts, website and support chat.",
+      "claim_id": "c003"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What kind of attack it was, and whether anyone got into the bank's systems.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Who was behind it.",
+      "question_id": "q005"
+    },
+    {
+      "text": "When transfers, online card payments and the other services will be back. The bank gave no date."
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is not working?",
+      "group": "down",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Are money and data safe?",
+      "group": "safe",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "images": [
+    {
+      "title": "A building and park walkway in Dushanbe",
+      "alt": "A paved walkway leads to a statue, beside a large columned building, with a tall building in the distance under a clear sky.",
+      "caption": "A view in Dushanbe, where IBT is based, photographed in 2021 (cropped). The place shown is not part of the incident.",
+      "credit": "Шухрат Саъдиев, CC BY-SA 4.0, via Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Buildings_in_the_city_of_Dushanbe_03.jpg",
+      "width": 1280,
+      "height": 720,
+      "id": "dushanbe",
+      "file": "images/dushanbe.jpg",
+      "rights": "licensed",
+      "sha256": "b949f6d0e32895c42bad633418cbd9de8a573702230f6a516207d4df736afc77"
+    }
+  ]
+}

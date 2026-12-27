@@ -1,0 +1,134 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-opper-press-subscription-data-breach",
+  "title": "Opper press subscription data breach, France, Dec 2026",
+  "also_called": [
+    "the Mahalo cyberattack",
+    "the French press subscriber leak"
+  ],
+  "subject": {
+    "name": "Opper",
+    "kind": "online-service",
+    "about": "Opper, formerly TBS group, is a French software company serving publishers and other media. Its tools are used to manage subscriptions, billing and audiences.",
+    "about_url": "https://www.opper.io/"
+  },
+  "lead_image": "paris-press-kiosk",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "back",
+    "claim_id": "c006"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-17",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Opper, Charlie Hebdo, L'Humanité, L'Express, Le Point, Alternatives Économiques, Pour la Science, Ciel & Espace, Stratégies, Philosophie magazine, Option Finance, CNIL, Clubic, Cyberattaque.org, DPO Partage, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Opper says 10% of its 400 clients had data exposed, and they include well-known French newspapers and magazines. No number of subscribers has been given.",
+  "who_is_affected": "Subscribers of some publications whose subscriptions run on Opper's Mahalo system. Publishers concerned say what was exposed in their own messages. Be wary of messages about renewing or paying for a subscription, and change a reused password.",
+  "known": [
+    {
+      "text": "Opper says its subscription system Mahalo was attacked and data in it was viewed without authorisation.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Opper says the data includes information about subscribers, subscriptions and billing, and differs by publisher.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "Opper says the exposure concerns 10% of its 400 clients.",
+      "claim_id": "c004"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many subscribers are affected.",
+      "question_id": "q006"
+    },
+    {
+      "text": "Who carried out the attack.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Whether the data was copied in every case."
+    }
+  ],
+  "figures": [
+    {
+      "value": "10%",
+      "label": "of Opper's 400 clients had data exposed",
+      "detail": "Opper's statement of Dec 22, 2026",
+      "claim_id": "c004"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was it a cyberattack?",
+      "group": "attack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was seen or taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Which publishers use Opper, and were they affected?",
+      "group": "users",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How many are affected?",
+      "group": "scale",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is the service working?",
+      "group": "back",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has Opper done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who was behind it?",
+      "group": "who",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "images": [
+    {
+      "id": "paris-press-kiosk",
+      "title": "A press kiosk in Paris",
+      "file": "images/paris-press-kiosk.jpg",
+      "alt": "A green Paris newspaper kiosk with a domed roof and a sign reading Presse, under trees.",
+      "caption": "A press kiosk on the Champs-Élysées, Paris, in 2013; the kiosk is not part of this incident",
+      "credit": "Martin Robson, CC BY-SA 2.0, via Wikimedia Commons; cropped",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Paris_20130807_-_Newsstand,_Champs-%C3%89lys%C3%A9es_(2).jpg",
+      "sha256": "e71674be4af424e717f3bb027a6f7e7990a531310725260068e717838bf9379d",
+      "width": 1290,
+      "height": 720
+    }
+  ]
+}

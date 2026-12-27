@@ -1,0 +1,5 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-12-22,,,stated,Customers report Pix failures; the bank later says service is normal,c007,
+t002,2026-12-24,,,stated,Pix fails again; the bank cites maintenance on its systems,c007,
+t003,2026-12-25,,,stated,The bank says it expects Pix to be normal by Christmas,c004,
+t004,2026-12-26,,,stated,The bank says Pix is still unavailable because of technical failures,c001,

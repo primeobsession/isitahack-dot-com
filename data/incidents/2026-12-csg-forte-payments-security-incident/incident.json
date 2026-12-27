@@ -27,7 +27,7 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "CSG Forte says it serves 175,000 merchants and handles 260 million transactions a year, and local governments in at least five states say payments are down. How many of its customers are affected is not known.",
-  "who_is_affected": "People paying an organisation that uses CSG Forte, such as county or town taxes, bills, permits and fees, by card or bank transfer. Some payments are working again and some are not, as of Dec 23, 2026. Check with the organisation you are paying before a deadline and whether an earlier try failed.",
+  "who_is_affected": "People paying an organisation that uses CSG Forte, such as county or town taxes, bills, permits and fees, by card or bank transfer. Many payments are working again, but some were not as of Dec 24, 2026. Check with the organisation you are paying before a deadline and whether an earlier try failed.",
   "known": [
     {
       "text": "CSG, CSG Forte's parent company, says it believes it was hit by a sophisticated, AI-assisted cyberattack and took its systems offline because of it.",
@@ -38,7 +38,7 @@
       "claim_id": "c001"
     },
     {
-      "text": "CSG says its services have been coming back online in stages since Dec 20, 2026, with timing varying by customer and platform.",
+      "text": "CSG and CSG Forte said on Dec 24, 2026 that many services were restored, with others still being worked on.",
       "claim_id": "c003"
     },
     {
@@ -60,7 +60,7 @@
       "question_id": "q003"
     },
     {
-      "text": "Which other organisations, including cable and satellite companies, are affected.",
+      "text": "Whether the disruption DISH and Xfinity report is this incident; neither names its vendor.",
       "question_id": "q005"
     },
     {

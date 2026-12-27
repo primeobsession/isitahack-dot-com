@@ -1,0 +1,107 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-iberia-lost-baggage-system-cyberattack",
+  "title": "Iberia lost-baggage system data breach, Dec 2026",
+  "also_called": [
+    "the Iberia cyberattack",
+    "the Iberia data breach",
+    "ciberataque a Iberia"
+  ],
+  "subject": {
+    "name": "Iberia",
+    "kind": "aviation",
+    "about": "Iberia is Spain's flag carrier airline, founded in 1927 and based in Madrid. It is part of International Airlines Group.",
+    "about_url": "https://en.wikipedia.org/wiki/Iberia_(airline)"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-reported",
+  "status": "monitoring",
+  "incident_date": "2026-12-19",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Iberia, International Airlines Group, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Iberia is Spain's flag carrier. No number of affected customers has been published; company sources told the EFE news agency it is very limited.",
+  "who_is_affected": "Iberia customers whose details were in the system for lost baggage. Iberia is reported to be emailing them and warning them to watch for phishing messages and to check who sent any message claiming to be from Iberia.",
+  "known": [],
+  "not_known": [
+    {
+      "text": "How many customers are affected.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Who got in and how, and whether a supplier's system was involved.",
+      "question_id": "q004"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Iberia hacked?",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was involved?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How many customers are affected?",
+      "group": "scale",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has Iberia done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What should customers do?",
+      "group": "advice",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is this the same as last year's Iberia breach?",
+      "group": "background",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is still unknown?",
+      "group": "open",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Iberia breach"
+    }
+  ],
+  "images": [
+    {
+      "id": "madrid-barajas-t4",
+      "title": "Terminal 4 of Madrid-Barajas airport",
+      "file": "images/madrid-barajas-t4.jpg",
+      "alt": "The long departures hall of Madrid-Barajas Terminal 4, with a wavy ceiling of wooden slats held up by blue steel supports, gate signs on the left and a few travellers walking on a polished floor.",
+      "caption": "Terminal 4 of Madrid-Barajas, the airport where Iberia has its main base, photographed in January 2013. It is not part of the incident.",
+      "credit": "Diego Delso, CC BY-SA 3.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Terminal_4_del_aeropuerto_de_Madrid-Barajas,_Espa%C3%B1a,_2013-01-09,_DD_11.jpg",
+      "sha256": "1c1a13fbf2b8e7691e6c4b3f115ac3d5a9d954e2da48df5cc8b88170fdae21af",
+      "width": 1920,
+      "height": 1192
+    }
+  ],
+  "lead_image": "madrid-barajas-t4"
+}

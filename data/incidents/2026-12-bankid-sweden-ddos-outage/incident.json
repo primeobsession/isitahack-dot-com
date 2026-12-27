@@ -17,17 +17,17 @@
   "answer_group": "hack-stated",
   "service": {
     "state": "back",
-    "claim_id": "c009"
+    "claim_id": "c013"
   },
   "status": "monitoring",
   "incident_date": "2026-12-21",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by BankID, Finansiell ID-Teknik, SVT, TT, TV4, Privata Affärer, EFN, Mobil.se, Downdetector, Swish, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by BankID, Finansiell ID-Teknik, SVT, TT, TV4, Privata Affärer, EFN, Mobil.se, Downdetector, Göteborgs-Posten, Swish, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Nation-level",
-  "size_basis": "BankID is the electronic ID most people in Sweden use to log in to banks, Swish and government services, with 8.7 million users. It was out for about half an hour on Dec 21, 2026; nobody has said how many people were affected.",
-  "who_is_affected": "People in Sweden who tried to log in, sign or pay with BankID or Swish on the afternoon of Dec 21, 2026. BankID was working again the same afternoon. It says no data leaked, which is its own word.",
+  "size_basis": "BankID is the electronic ID most people in Sweden use to log in to banks, Swish and government services, with 8.7 million users. It was out for about half an hour on Dec 21, 2026 and disturbed again for about a quarter of an hour on Dec 24; nobody has said how many people were affected.",
+  "who_is_affected": "People in Sweden who tried to log in, sign or pay with BankID or Swish on the afternoon of Dec 21, 2026, and people, especially abroad, who tried on the morning of Dec 24. BankID was working again after both. It says no data leaked, which is its own word.",
   "known": [
     {
       "text": "BankID's status page reported a disturbance from 2:19 PM to 2:55 PM Swedish time on Dec 21, 2026.",
@@ -36,6 +36,10 @@
     {
       "text": "BankID says it was a DDoS attack, which overloads a service with traffic.",
       "claim_id": "c001"
+    },
+    {
+      "text": "BankID says another DDoS attack disturbed it on the morning of Dec 24.",
+      "claim_id": "c012"
     },
     {
       "text": "A second disturbance from 6:07 to 6:15 PM that evening has no stated cause.",
@@ -48,7 +52,7 @@
   ],
   "not_known": [
     {
-      "text": "Who carried out the attack.",
+      "text": "Who carried out the attacks.",
       "question_id": "q003"
     },
     {

@@ -1,0 +1,109 @@
+{
+  "title": "Tokyo Gas group ransomware data exposure, Japan, Dec 2026",
+  "also_called": [
+    "the Tokyo Gas data leak",
+    "the MIT System Research ransomware"
+  ],
+  "subject": {
+    "name": "Tokyo Gas group",
+    "kind": "energy",
+    "about": "Tokyo Gas is a gas and energy company based in Tokyo. Its group company Tokyo Gas Facility Service looks after buildings and runs call centre and other business support work, including for other organisations.",
+    "about_url": "https://www.tgfs.co.jp/"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-12",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Tokyo Gas, Tokyo Gas Facility Service, Tokyo Gas Network, MIT System Research, Miletos, or anyone else named.",
+  "size": "Large",
+  "size_basis": "The Tokyo Gas subsidiary counts about 655,000 items of personal information that may have left a supplier's cloud service. That is a count of records at risk, not a confirmed number of people.",
+  "who_is_affected": "Customers of the organisations that send work to Tokyo Gas Facility Service (name, address, phone, customer number), and some of their staff. Tokyo Gas household gas and electricity contract data is not included, the company says. Be wary of unexpected calls.",
+  "known": [
+    {
+      "text": "Tokyo Gas Facility Service says ransomware hit servers of a cloud service it uses, run by MIT System Research.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The supplier, MIT System Research, says servers for its cloud service were broken into with ransomware.",
+      "claim_id": "c005"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether the information was actually taken out.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Who was behind the attack.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Which other organisations that use the MIT System Research cloud service were affected.",
+      "question_id": "q005"
+    }
+  ],
+  "figures": [
+    {
+      "value": "About 655,000",
+      "label": "Records that may have leaked",
+      "detail": "Count given by the Tokyo Gas subsidiary on Dec 25, 2026",
+      "claim_id": "c002"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was it a hack?",
+      "group": "attack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What information may have leaked?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who uses the supplier, and were they affected?",
+      "group": "users",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is this the leak reported on Dec 23?",
+      "group": "other",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "What happened and when?"
+    }
+  ],
+  "lead_image": "nerima-gas-holders",
+  "images": [
+    {
+      "id": "nerima-gas-holders",
+      "title": "Tokyo Gas holders in Nerima",
+      "alt": "Four large pale green spherical gas tanks behind a road, shops and a car park under a cloudy sky.",
+      "caption": "Tokyo Gas's gas holders in Nerima, Tokyo, photographed in September 2026. They are not part of this incident.",
+      "credit": "Mzaki, CC0, via Wikimedia Commons (cropped)",
+      "rights": "public-domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Nerima_Gas_Holder_Station.jpg",
+      "width": 1920,
+      "height": 1080,
+      "file": "images/nerima-gas-holders.jpg",
+      "sha256": "a784ab1dd975cf6a071dbb1626d58991fd16fdc76fb7f775bbe9d5bee14e2e54"
+    }
+  ],
+  "format_version": 1,
+  "slug": "2026-12-tokyo-gas-group-ransomware-data-exposure",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null
+}

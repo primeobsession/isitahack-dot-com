@@ -17,7 +17,7 @@
   "answer_group": "hack-stated",
   "status": "monitoring",
   "incident_date": "2026-12-16",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by SBI Neo Banking System, SBI Holdings, SoftBank, HCL, Nanto Bank, Ehime Bank, Miyazaki Bank, Yamaguchi Bank, Momiji Bank, Kitakyushu Bank, SBI Shinsei Bank, Tsukuba Bank, Shimane Bank, ITmedia, TechnoEdge, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by SBI Neo Banking System, SBI Holdings, SoftBank, HCL, Nanto Bank, Ehime Bank, Miyazaki Bank, Yamaguchi Bank, Momiji Bank, Kitakyushu Bank, SBI Shinsei Bank, Tsukuba Bank, Shimane Bank, Tomato Bank, ITmedia, TechnoEdge, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
@@ -27,7 +27,7 @@
   },
   "size": "Large",
   "size_basis": "Customers of the banking apps SBI Neo Banking System runs for 13 Japanese financial institutions, all of which are stopped. The company has not said how many customers' data was taken in all; Nanto Bank counts 19 of its customers and Miyazaki Bank expects about 1,600.",
-  "who_is_affected": "Users of the banking apps of banks served by SBI Neo Banking System, including Nanto, Ehime, Miyazaki, Yamaguchi, Momiji, Kitakyushu, Tsukuba, Kirayaka and Sendai. Towa and Chikuho stopped theirs over an unnamed contractor. Use branches, ATMs or internet banking.",
+  "who_is_affected": "Users of the banking apps of banks served by SBI Neo Banking System, including Nanto, Ehime, Miyazaki, Yamaguchi, Momiji, Kitakyushu, Tsukuba, Kirayaka, Sendai and Tomato. Towa and Chikuho stopped theirs over an unnamed contractor. Use branches, ATMs or internet banking.",
   "known": [
     {
       "text": "SBI Neo Banking System says an outsider got into the banking app system it runs for 13 Japanese financial institutions and took data that included customers' personal information.",
@@ -60,7 +60,7 @@
       "question_id": "q003"
     },
     {
-      "text": "When the apps will be back. Kirayaka and Sendai banks expect mid-January 2027 or later; others give no date.",
+      "text": "When the apps will be back. Kirayaka and Sendai banks expect mid-January 2027 or later, and Tomato Bank about a month from Dec 24; others give no date.",
       "question_id": "q004"
     },
     {

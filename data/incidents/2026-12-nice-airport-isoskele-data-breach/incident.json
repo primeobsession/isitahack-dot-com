@@ -1,0 +1,104 @@
+{
+  "title": "Nice Airport customer data breach through Isoskèle, Dec 2026",
+  "also_called": [
+    "the Isoskèle breach"
+  ],
+  "subject": {
+    "name": "Nice Airport",
+    "kind": "aviation",
+    "about": "Nice Côte d'Azur is an airport in southern France, run by the Aéroports de la Côte d'Azur group, which calls it the country's second-largest airport platform.",
+    "about_url": "https://corporate.nice.aeroport.fr/"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-24",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Aéroports de la Côte d'Azur, Isoskèle, La Poste, the Seine-Saint-Denis department, or anyone else named.",
+  "size": "Local",
+  "size_basis": "Customers of one airport operator's online services. No count has been given, and the wider reach of the attack on the supplier is not known.",
+  "who_is_affected": "Some customers who signed up to the airport's online services. The operator says it will never ask for passwords, bank details or security codes by email, text or phone, and asks people to be wary of unexpected messages.",
+  "known": [
+    {
+      "text": "The operator says some customers' personal data was accessed without authorisation through its provider Isoskèle.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says the data may include names, dates of birth, addresses, phone numbers and customer reference numbers.",
+      "claim_id": "c003"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many customers are affected.",
+      "question_id": "q002"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "incident",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data is involved?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has the airport done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who uses Isoskèle, and were they affected?",
+      "group": "users",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What have the attackers claimed?",
+      "group": "claimed",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is not known?",
+      "group": "open",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "What happened and when?"
+    }
+  ],
+  "lead_image": "nice-notice",
+  "images": [
+    {
+      "id": "nice-notice",
+      "title": "Nice airport's notice about the data breach",
+      "alt": "The Nice Côte d'Azur airport website showing the heading Notice of data breach involving a third-party service provider.",
+      "caption": "Screenshot of Aéroports de la Côte d'Azur's notice, Dec 24, 2026.",
+      "credit": "Aéroports de la Côte d'Azur, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "width": 1600,
+      "height": 800,
+      "file": "images/nice-notice.jpg",
+      "sha256": "caf4a7b9c42f9295c645df930ff178e8d43c4f9da96becbfd00b78bab1695e7f"
+    }
+  ],
+  "format_version": 1,
+  "slug": "2026-12-nice-airport-isoskele-data-breach",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null
+}

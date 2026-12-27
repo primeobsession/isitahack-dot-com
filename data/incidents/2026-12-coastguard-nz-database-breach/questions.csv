@@ -1,0 +1,5 @@
+question_id,kind,question_text,state,answer_text,label,claim_ids,rumor_type,what_would_settle_it,opened_at,answered_at
+q001,question,Was Coastguard New Zealand hacked?,answered,"Yes, by its own account: on Dec 25, 2026 an unauthorised party got into its database through a platform it uses to send emails. What else was taken and how many people are affected are not known.",Confirmed,c001;c002;c003,,,2026-12-26T13:29:56-05:00,2026-12-26T13:29:56-05:00
+q002,question,What information was taken from Coastguard New Zealand?,open,,,c002;c003,,"Coastguard saying what was in the database that was reached, or notifying the people concerned.",2026-12-26T13:29:56-05:00,
+q003,question,How many people are affected by the Coastguard breach?,open,,,c003,,A count from Coastguard or the Privacy Commissioner.,2026-12-26T13:29:56-05:00,
+q004,question,Are Coastguard's rescues affected?,answered,"No, Coastguard says: its response on the water, its app and its VHF radio are working. In an emergency on the water, call 111 or use VHF channel 16.",Reported,c006,,,2026-12-26T13:29:56-05:00,2026-12-26T13:29:56-05:00

@@ -17,3 +17,7 @@ Update, Dec 16, 2026:
 - A statement from Allstate on its cause: found. Its Dec 15 SEC Form 8-K and customer letter say suspicious activity from Nov 18 was AI-driven cyberattacks.
 - An SEC Form 8-K about a cybersecurity incident: found, filed Dec 15.
 - Still not found: how the attackers got in, who they were, any claim of responsibility or ransom demand, whether customer data was accessed, and a statement that the agents systems are fully back.
+
+Update, Dec 26, 2026:
+
+- A regulator statement is now on the page: the Delaware Department of Insurance, dated Dec 17, 2026.

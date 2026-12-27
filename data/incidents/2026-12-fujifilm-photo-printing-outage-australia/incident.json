@@ -30,7 +30,7 @@
     }
   ],
   "incident_type": "outage",
-  "answer_group": "unclear",
+  "answer_group": "hack-stated",
   "service": {
     "state": "down",
     "claim_id": "c001"
@@ -42,9 +42,13 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Regional",
-  "size_basis": "Online photo printing for three national retail chains across Australia, Officeworks, Big W and Harvey Norman, stopped on Dec 11, 2026 and was still down on Dec 13. Nobody has said how many customers were affected or that any data was taken.",
-  "who_is_affected": "People in Australia who order photo prints or photo gifts through Officeworks, Big W or Harvey Norman. Their online photo services were unavailable from Dec 11, 2026 and still on Dec 15; the retailers have not said when they will return.",
+  "size_basis": "Online photo printing for three national retail chains across Australia, Officeworks, Big W and Harvey Norman, stopped on Dec 11, 2026 and was still down on Dec 25. Nobody has said how many customers are affected.",
+  "who_is_affected": "People in Australia who order photo prints or gifts through Officeworks, Big W or Harvey Norman: the photo services were unavailable from Dec 11 and still on Dec 25, 2026. Officeworks says some email addresses and phone numbers may have been accessed, and to watch for scam messages.",
   "known": [
+    {
+      "text": "Officeworks says Fujifilm has notified it of unauthorised access to Fujifilm's systems.",
+      "claim_id": "c010"
+    },
     {
       "text": "On Dec 13, 2026 the Big W Photos, Harvey Norman Photos and Officeworks Photos websites still said the service was temporarily unavailable while a technical issue was investigated.",
       "claim_id": "c001"
@@ -56,11 +60,11 @@
   ],
   "not_known": [
     {
-      "text": "What caused the outage, and whether anyone got into Fujifilm's systems.",
+      "text": "How the access happened and who did it.",
       "question_id": "q001"
     },
     {
-      "text": "Whether customers' photos, contact details or payment details were reached.",
+      "text": "Whose details were accessed, and how many people.",
       "question_id": "q003"
     },
     {
@@ -92,7 +96,7 @@
   "sections": [
     {
       "type": "claims",
-      "title": "Was it a cyberattack? What Fujifilm has said",
+      "title": "Was it a cyberattack? What Officeworks and Fujifilm have said",
       "group": "cause",
       "open": true
     },

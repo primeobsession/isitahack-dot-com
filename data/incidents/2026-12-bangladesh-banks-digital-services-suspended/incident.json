@@ -45,12 +45,8 @@
   "who_is_affected": "Online customers of Sonali, Krishi Bank, BDBL and other banks, and wallet users moving money to or from banks. BRAC, City, Eastern, Dhaka, UCB, Bank Asia, Southeast and others were reported back by Dec 23, 2026, some with lower limits; Sonali partly. Check for transfers you did not make.",
   "known": [
     {
-      "text": "Bangladesh Bank is inspecting 12 banks, a finance company and Nagad first; it says being on that list does not necessarily mean being hit.",
+      "text": "Bangladesh Bank listed 12 banks, a finance company and Nagad over the cyberattacks; it says being on that list does not necessarily mean being hit.",
       "claim_id": "c072"
-    },
-    {
-      "text": "The ICT minister said on Dec 22, 2026 that Tk 48 lakh had been stolen from three banks through cyberattacks.",
-      "claim_id": "c055"
     },
     {
       "text": "Several Bangladeshi banks, among them Sonali, City, UCB, Rupali and Prime, suspended or restricted digital banking in December 2026 as a precaution against cyberattacks.",
@@ -75,7 +71,7 @@
       "question_id": "q001"
     },
     {
-      "text": "How money was taken from Krishi Bank and BDBL customers' accounts, and how much was lost in all. Published figures differ widely.",
+      "text": "How money was taken from customers' accounts, and the final total. Published figures differ.",
       "question_id": "q004"
     },
     {
@@ -101,10 +97,10 @@
       "claim_id": "c029"
     },
     {
-      "value": "Tk 48 lakh",
-      "label": "Stolen from three banks",
-      "detail": "ICT minister, Dec 22, 2026; The Daily Star reports more at Krishi alone",
-      "claim_id": "c055"
+      "value": "Tk 32.9 crore+",
+      "label": "Reported taken, preliminary",
+      "detail": "Central bank preliminary count for four institutions, as reported Dec 25",
+      "claim_id": "c082"
     },
     {
       "value": "14",

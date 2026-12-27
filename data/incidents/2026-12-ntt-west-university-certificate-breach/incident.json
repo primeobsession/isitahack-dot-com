@@ -22,8 +22,8 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "NTT West says certificates of about 120,000 people at nine universities leaked, and the service it stopped is used by 191 schools across Japan. NTT West has not named the nine; five have said their own data leaked.",
-  "who_is_affected": "Past users of NTT West's certificate service at nine universities, including Tokyo, Kansai, Nagoya, Nagasaki and Aichi Gakuin universities by their own account. Students at all 191 schools using it cannot order certificates that way while it is stopped. NTT West says it will contact those affected.",
+  "size_basis": "NTT West says certificates of about 120,000 people at nine universities, which it has named, leaked, and the service it stopped is used by 191 schools across Japan.",
+  "who_is_affected": "Past users of the certificate service at nine universities, among them Tokyo, Kansai, Nagoya, Doshisha and Rikkyo. NTT West says it is emailing those affected. Students at all schools using the service cannot order certificates that way while it is stopped.",
   "service": {
     "state": "down",
     "claim_id": "c004"
@@ -38,6 +38,10 @@
       "claim_id": "c002"
     },
     {
+      "text": "On Dec 23 NTT West named the nine universities: Aichi Gakuin, Osaka University of Economics, Kanazawa Institute of Technology, Kansai, Tokyo, Doshisha, Nagasaki, Nagoya and Rikkyo.",
+      "claim_id": "c010"
+    },
+    {
       "text": "It found suspicious access and stopped the service on Dec 10, 2026, and confirmed the leak from Dec 14.",
       "claim_id": "c003"
     },
@@ -48,17 +52,9 @@
     {
       "text": "Kansai University says NTT West told it that certificate PDFs of its students and graduates leaked.",
       "claim_id": "c014"
-    },
-    {
-      "text": "Nagoya University says investigation confirmed that some of its certificates leaked.",
-      "claim_id": "c015"
     }
   ],
   "not_known": [
-    {
-      "text": "Which nine universities were affected; NTT West says it will name them once ready. Tokyo, Kansai, Nagoya, Nagasaki and Aichi Gakuin universities have said their data leaked.",
-      "question_id": "q003"
-    },
     {
       "text": "When the service will restart.",
       "question_id": "q004"

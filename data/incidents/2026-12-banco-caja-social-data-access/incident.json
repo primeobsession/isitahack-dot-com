@@ -1,0 +1,99 @@
+{
+  "title": "Banco Caja Social and Colmena Seguros data access, Dec 2026",
+  "also_called": [
+    "the Grupo Social cyber incident",
+    "the Colmena Seguros data breach"
+  ],
+  "subject": {
+    "name": "Banco Caja Social",
+    "kind": "finance",
+    "about": "Banco Caja Social is a Colombian bank owned by Fundación Grupo Social, a foundation whose companies also include the insurer Colmena Seguros.",
+    "about_url": "https://www.bancocajasocial.com/informacion-corporativa/acerca-de-nosotros/"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-22",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Fundación Grupo Social, Banco Caja Social, Colmena Seguros, or anyone else named.",
+  "size": "Large",
+  "size_basis": "An established Colombian bank and an insurer, both of which serve the public. How many customers are affected has not been said.",
+  "who_is_affected": "Customers of Banco Caja Social and Colmena Seguros. The bank and the insurer say they are getting information to their customers. Be wary of unexpected calls or messages that ask for passwords or codes.",
+  "known": [
+    {
+      "text": "An unauthorised party accessed databases of the group, including some that held customer data of Banco Caja Social and Colmena Seguros.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What customer data was accessed, and whether any was copied out.",
+      "question_id": "q003"
+    },
+    {
+      "text": "How many customers are affected.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Who got in, and how.",
+      "question_id": "q004"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 22",
+      "label": "When the incident was detected",
+      "detail": "Announced on Dec 24, 2026",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Banco Caja Social hacked?",
+      "group": "attack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was accessed?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Are accounts and services affected?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "What happened and when?"
+    }
+  ],
+  "lead_image": "banco-caja-social-branch",
+  "images": [
+    {
+      "id": "banco-caja-social-branch",
+      "title": "A Banco Caja Social branch in Bogotá",
+      "alt": "The blue Banco Caja Social sign above the glass front of a bank branch on a street.",
+      "caption": "A Banco Caja Social branch in Bogotá, April 2017. The picture is not of the incident.",
+      "credit": "EEIM, CC BY-SA 3.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Banco_Caja_Social_CL_100_Bogot%C3%A1.jpg",
+      "width": 1280,
+      "height": 960,
+      "file": "images/banco-caja-social-branch.jpg",
+      "sha256": "de84c6871dfa00a9f99ff7c1afa1f9f58d993e5e8225d4337e9446e6c22d07f0"
+    }
+  ],
+  "format_version": 1,
+  "slug": "2026-12-banco-caja-social-data-access",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null
+}

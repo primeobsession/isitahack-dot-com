@@ -1,0 +1,114 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-spelpaus-gambling-register-ddos",
+  "title": "Spelpaus gambling block register attack, Sweden, Dec 2026",
+  "also_called": [
+    "the Spelpaus attack",
+    "the Spelpaus outage"
+  ],
+  "subject": {
+    "name": "Spelpaus",
+    "kind": "government",
+    "about": "Spelpaus.se is Sweden's national register where people can block themselves from licensed gambling. The Swedish Gambling Authority is responsible for it, and gambling companies must check it before letting someone play.",
+    "about_url": "https://spelinspektionen.se/lagar-regler/spelansvar-och-konsumentskydd/spelpaus.se"
+  },
+  "lead_image": "spelinspektionen-notice",
+  "incident_type": "attack",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "partly-back",
+    "claim_id": "c003"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-23",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Spelinspektionen, Spelpaus, Tripnet, Svenska Spel, ATG, Bingolotto, TV4, TT, Corren, Finanstid, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Licensed gambling companies in Sweden must check Spelpaus.se before letting anyone play, so a fault there can stop logins across them. Nobody has said how many people were kept out.",
+  "who_is_affected": "People in Sweden who tried to register or log in with a licensed gambling company while the register was not answering, including people who have never blocked themselves. Companies may not let anyone play without the check.",
+  "known": [
+    {
+      "text": "The Swedish Gambling Authority says repeated overload attacks caused problems with Spelpaus.se over the Christmas weekend.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Logins failed at Svenska Spel, ATG and Bingolotto on the evening of Dec 23, 2026.",
+      "claim_id": "c004"
+    },
+    {
+      "text": "On Dec 26 the authority said it could still be difficult to register or log in to gamble.",
+      "claim_id": "c003"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who carried out the attacks.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Whether anyone got into the register or took data from it.",
+      "question_id": "q002"
+    },
+    {
+      "text": "How many people were kept out."
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was it a cyberattack?",
+      "group": "attack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What could people not do?",
+      "group": "impact",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it working again?",
+      "group": "back",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was any data taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who was behind it?",
+      "group": "who",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "images": [
+    {
+      "id": "spelinspektionen-notice",
+      "title": "The Swedish Gambling Authority's notice on Spelpaus.se",
+      "file": "images/spelinspektionen-notice.jpg",
+      "alt": "The Swedish Gambling Authority's web page with a notice dated 2026-12-26, headed Spelpaus.se, saying in Swedish that repeated overload attacks caused technical problems over the Christmas weekend.",
+      "caption": "Screenshot of the Swedish Gambling Authority's notice, Dec 26, 2026",
+      "credit": "Spelinspektionen, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "698a9c08c44b024c5479369ea92133fdc283d7f96aa4308b0a70e0c5a4ddc834",
+      "width": 1600,
+      "height": 800
+    }
+  ]
+}

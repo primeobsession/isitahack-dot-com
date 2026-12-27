@@ -1,0 +1,88 @@
+{
+  "title": "Busan Metro app data breach, Dec 2026",
+  "also_called": [
+    "the Busan subway app hack"
+  ],
+  "subject": {
+    "name": "Busan Metro",
+    "kind": "other",
+    "about": "The Busan Metro is the urban rail system of Busan, a large port city in South Korea. The city's public Busan Transportation Corporation operates it along with other companies.",
+    "about_url": "https://en.wikipedia.org/wiki/Busan_Metro"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-23",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Busan Transportation Corporation, Busan City, or anyone else named.",
+  "size": "Local",
+  "size_basis": "One city's metro operator and the users of its mobile app. No count of affected users has been given.",
+  "who_is_affected": "Users of the Busan Metro mobile app; no number has been given. The operator warns against answering unfamiliar calls, texts or emails, or clicking their links.",
+  "known": [
+    {
+      "text": "Busan Transportation Corporation says there was unauthorised outside access on Dec 23, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says app users' names, birth dates, user IDs, contact details and passwords are among data that may have leaked.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether any personal data was actually taken.",
+      "question_id": "q002"
+    },
+    {
+      "text": "How many app users are affected.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Who was behind the access.",
+      "question_id": "q004"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened to the Busan Metro app?",
+      "group": "incident",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data may be involved?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "What happened and when?"
+    }
+  ],
+  "lead_image": "busan-subway-gates",
+  "images": [
+    {
+      "id": "busan-subway-gates",
+      "title": "Ticket gates in a Busan subway station",
+      "alt": "Steel turnstiles with green arrows in a subway station, with stairs and a yellow and green exit sign behind them.",
+      "caption": "Ticket gates in a Busan subway station, September 2024. The station is not part of the incident.",
+      "credit": "Sgroey, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Busan_subway_gates.jpg",
+      "width": 1280,
+      "height": 966,
+      "file": "images/busan-subway-gates.jpg",
+      "sha256": "7576473f03d85f24006363fbfbf21ad90310e2231147dd57f66abd384c48426c"
+    }
+  ],
+  "format_version": 1,
+  "slug": "2026-12-busan-metro-app-data-breach",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null
+}

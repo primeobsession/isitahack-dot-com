@@ -1,0 +1,5 @@
+question_id,kind,question_text,state,answer_text,label,claim_ids,rumor_type,what_would_settle_it,opened_at,answered_at
+q001,question,Was Electrolux's Australian website hacked?,answered,"Yes, by its own account: malicious code affected five of its Australian shop websites from Sept 1 to Dec 25, 2026. Whether shoppers' card details were taken, and how many people are affected, is not known.",Confirmed,c001;c003,,,2026-12-26T01:55:00-05:00,2026-12-26T01:55:00-05:00
+q002,question,Is it safe to pay on the Electrolux website now?,answered,Electrolux says the five sites are fixed and operating normally. No one independent of the company has said so.,Reported,c004,,,2026-12-26T01:55:00-05:00,2026-12-26T01:55:00-05:00
+q003,question,Were card details stolen from Electrolux shoppers?,open,Not known. The company has not said.,Not established,c003,,"A finding from Electrolux, a bank or a regulator on whether card details were taken.",2026-12-26T01:55:00-05:00,
+q004,question,Who was behind the Electrolux card skimming?,open,Not known. No source read names anyone.,Not established,c002,,"A named finding by researchers, police or the company.",2026-12-26T01:55:00-05:00,

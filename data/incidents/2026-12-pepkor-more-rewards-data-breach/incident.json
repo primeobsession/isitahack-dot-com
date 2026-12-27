@@ -1,0 +1,118 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-pepkor-more-rewards-data-breach",
+  "title": "Pepkor +more rewards programme data breach, Dec 2026",
+  "also_called": [
+    "the PEP and Ackermans rewards breach",
+    "the +more breach"
+  ],
+  "subject": {
+    "name": "Pepkor +more",
+    "kind": "other",
+    "about": "Pepkor is a South African retail group that sells clothing, household goods and other everyday essentials. +more is its free rewards programme, with a digital card that shoppers use at more than 20 retail brands.",
+    "about_url": "https://pepkor.co.za/group/"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-17",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Pepkor, +more, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "A national retail group's rewards programme. A Pepkor representative is quoted as putting the email addresses and rewards numbers that may have been compromised at about 1.57 million customers.",
+  "who_is_affected": "Members of the +more rewards programme. Pepkor warns of scam emails, SMS messages and calls that may look as if they come from +more or another company in the group. It says never to give out PINs, passwords or bank details, and to change any password reused from +more.",
+  "service": {
+    "state": "partly-back",
+    "claim_id": "c005"
+  },
+  "known": [
+    {
+      "text": "Pepkor told customers that an attacker got into its +more rewards system on Dec 17, 2026, and took limited personal information before being locked out.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Pepkor says the information may include names, identity numbers, cellphone numbers, email addresses and +more card numbers.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "It suspended some +more registration services while it rebuilds the platform.",
+      "claim_id": "c005"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How the attacker got in, and who it was.",
+      "question_id": "q004"
+    },
+    {
+      "text": "When the suspended registration services will return."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 17",
+      "label": "Date of the break-in",
+      "detail": "2026, as Pepkor told customers; it wrote to them on Dec 23",
+      "claim_id": "c001"
+    },
+    {
+      "value": "1.57 million",
+      "label": "Emails and rewards numbers",
+      "detail": "May have been compromised, as a Pepkor representative is quoted",
+      "claim_id": "c003"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Pepkor hacked? What it told customers",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What information was taken, and how many people?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is +more still working?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who was behind it?",
+      "group": "how",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Pepkor +more data breach"
+    }
+  ],
+  "images": [
+    {
+      "id": "plusmore-home",
+      "title": "The +more rewards home page",
+      "alt": "The top of the +more website: the +more logo and a headline offering instant savings with +more rewards at more than 20 retail brands, above buttons for the app stores.",
+      "caption": "Screenshot of the home page of +more, Pepkor's rewards programme, Dec 25, 2026. It is not a notice about the breach.",
+      "credit": "Pepkor, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s003",
+      "file": "images/plusmore-home.jpg",
+      "width": 1600,
+      "height": 800,
+      "sha256": "70ab73ae45a7f9a60555ca5f2c2940f47c5cf961b0b5183c3a2b937c8af6a8f4"
+    }
+  ],
+  "lead_image": "plusmore-home"
+}

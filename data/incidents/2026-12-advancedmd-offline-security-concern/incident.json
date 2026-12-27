@@ -27,7 +27,7 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "AdvancedMD says 65,000 practitioners at 13,000 US practices use its software, and its platform, including health records and e-prescribing, was offline from Dec 17, 2026 until restoration began on Dec 22. It says it does not currently believe patient data was involved; nobody else has said so.",
-  "who_is_affected": "Staff and patients of practices that use AdvancedMD. Records, prescribing, telehealth, the patient portal, scheduling and billing were offline from Dec 17 and much of this was back by Dec 23; reporting was not. Users need a new password. Beware calls or emails claiming to be AdvancedMD.",
+  "who_is_affected": "Staff and patients of practices that use AdvancedMD. Its systems went offline on Dec 17, 2026 and restoration began Dec 22, but on Dec 24 the patient portal was unavailable again and reporting was not back. Users need a new password. Beware calls or emails claiming to be AdvancedMD.",
   "known": [
     {
       "text": "AdvancedMD says it found unauthorized activity within its systems and took its platform offline as a precaution.",
@@ -42,7 +42,7 @@
       "claim_id": "c005"
     },
     {
-      "text": "AdvancedMD began restoring services on Dec 22 and had brought back many of them by Dec 23; reporting was still unavailable.",
+      "text": "AdvancedMD began restoring services on Dec 22, 2026. Its patient portal was unavailable again on Dec 24, and reporting was not back.",
       "claim_id": "c004"
     },
     {
@@ -50,7 +50,7 @@
       "claim_id": "c007"
     },
     {
-      "text": "AdvancedMD is offering prescribers at practices that use its e-prescribing free temporary access to DrFirst's iPrescribe app.",
+      "text": "AdvancedMD offered affected prescribers free temporary access to DrFirst's iPrescribe app; by Dec 24 new registrations were closed.",
       "claim_id": "c010"
     }
   ],

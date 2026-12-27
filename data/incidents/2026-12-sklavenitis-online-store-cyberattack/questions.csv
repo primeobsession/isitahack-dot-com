@@ -1,0 +1,5 @@
+question_id,kind,question_text,state,answer_text,label,claim_ids,rumor_type,what_would_settle_it,opened_at,answered_at
+q001,question,Was Sklavenitis customer data accessed in a hack?,answered,"Yes, by the company's own account: a cyberattack on its online store on Dec 24 led to access to some customers' names, phone numbers and email addresses. How many people are affected is not known.",Confirmed,c001;c002;c007,,,2026-12-26T15:42:31-05:00,2026-12-26T15:42:31-05:00
+q002,question,How many Sklavenitis customers are affected?,open,Not known. No number has been given.,Not established,c007,,A count from the company or the Greek data protection authority.,2026-12-26T15:42:31-05:00,
+q003,question,Who attacked the Sklavenitis online store?,open,Nobody has been named.,Not established,c008,,A statement from the company or the police.,2026-12-26T15:42:31-05:00,
+q004,question,Were Sklavenitis bank card details or passwords taken?,answered,"No, according to Sklavenitis: it says card and payment data and account passwords were not accessed. Nobody outside the company has confirmed this.",Reported,c003,,,2026-12-26T15:42:31-05:00,2026-12-26T15:42:31-05:00

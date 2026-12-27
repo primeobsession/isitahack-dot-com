@@ -1,0 +1,6 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-08-01,,,stated,E-Store first reports unauthorised access to Shopserve and a data leak,c006,
+t002,2026-10-16,,,stated,E-Store publishes its final report on that breach,c006,
+t003,2026-12-24T16:00:00+09:00,,,stated,E-Store stops Shopserve,c002,
+t004,2026-12-25,,,stated,E-Store says unauthorised access from outside has been confirmed,c001,
+t005,2026-12-27T09:30:00+09:00,,,stated,E-Store still gives no restart date and offers shops their unshipped order data,c004,

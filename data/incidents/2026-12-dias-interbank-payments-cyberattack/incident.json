@@ -1,0 +1,93 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-dias-interbank-payments-cyberattack",
+  "title": "DIAS interbank payments cyberattack and data leak in Greece, Dec 2026",
+  "also_called": [
+    "the DIAS data leak",
+    "κυβερνοεπίθεση στη ΔΙΑΣ"
+  ],
+  "subject": {
+    "name": "DIAS",
+    "kind": "finance",
+    "about": "DIAS Interbanking Systems is Greece's national clearing house for payments between banks. It says all credit institutions operating in Greece take part in its payment system.",
+    "about_url": "https://www.dias.com.gr/el/i-etaireia/"
+  },
+  "incident_type": "attack",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-21",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by DIAS, the Bank of Greece, Ta Nea, Proto Thema, LiFO, or anyone else named.",
+  "size": "Large",
+  "size_basis": "The operator of Greece's interbank payments. DIAS calls the leak small and has not said how many people's data was taken.",
+  "who_is_affected": "People whose name, mobile number, tax number and IBAN were in the leaked data. DIAS has not said how many they are or whether they have been told. It says payments and account balances were not affected.",
+  "known": [
+    {
+      "text": "DIAS says it detected a cyberattack on Dec 21 and that it led to a leak of personal data.",
+      "claim_id": "c001"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many people's data leaked, and from which banks.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Who carried out the attack and how.",
+      "question_id": "q005"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was DIAS hacked?",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data leaked?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Were payments or money affected?",
+      "group": "money",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Which organisations use DIAS?",
+      "group": "users",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the DIAS attack"
+    }
+  ],
+  "images": [
+    {
+      "id": "dias-home-page",
+      "title": "The DIAS home page",
+      "alt": "The top of the DIAS website: the company name and a short description in Greek beside a photograph of a glass office building.",
+      "caption": "Screenshot of the DIAS home page, Dec 25, 2026. The page is not a notice about the attack.",
+      "credit": "DIAS, screenshot by isitahack.com",
+      "source_id": "s004",
+      "rights": "screenshot",
+      "file": "images/dias-home-page.jpg",
+      "width": 1600,
+      "height": 800,
+      "sha256": "bbc118cc254a129e0a5ea298c904f871c3efe477554b66562b3a1d905956ef11"
+    }
+  ],
+  "lead_image": "dias-home-page",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "main_question_id": "q001",
+  "status": "monitoring"
+}

@@ -1,0 +1,117 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-totalenergies-belgium-customer-area-breach",
+  "title": "TotalEnergies Belgium customer area breach, Dec 2026",
+  "also_called": [
+    "the TotalEnergies data breach",
+    "the TotalEnergies customer area shutdown"
+  ],
+  "subject": {
+    "name": "TotalEnergies Belgium",
+    "kind": "energy",
+    "about": "TotalEnergies Power & Gas Belgium is the Belgian arm of the energy company TotalEnergies. It supplies electricity and gas to households, businesses and public bodies in Belgium.",
+    "about_url": "https://totalenergies.be/fr/particuliers/totalenergies/qui-sommes-nous"
+  },
+  "lead_image": "totalenergies-notice",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c003"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-23",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by TotalEnergies, VRT, BRUZZ, La Libre, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "A major household energy supplier, with more than 450,000 customers in Belgium according to its website. How many of them are affected is not known.",
+  "who_is_affected": "Customers of TotalEnergies Power & Gas Belgium, who cannot log in to the customer area or app for now. The company says to pay bills as usual and to be careful with messages sent in its name.",
+  "known": [
+    {
+      "text": "TotalEnergies told customers it found unauthorised access to its Belgian customer area.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says customer data is involved, possibly email addresses, names and customer references.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "It closed the customer area and app.",
+      "claim_id": "c003"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many customers are affected.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Who got in, and how.",
+      "question_id": "q004"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was TotalEnergies hacked? What it told customers",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What information may have been taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is the customer area back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What should customers do?",
+      "group": "advice",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How big is TotalEnergies in Belgium?",
+      "group": "size",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is still unknown?",
+      "group": "open",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the TotalEnergies Belgium incident"
+    }
+  ],
+  "images": [
+    {
+      "id": "totalenergies-notice",
+      "title": "TotalEnergies' notice to customers",
+      "alt": "The top of a French-language TotalEnergies Belgium page saying that unauthorised access to the customer area was discovered on Dec 23, 2026 and the area and app were closed.",
+      "caption": "Screenshot of TotalEnergies' notice, Dec 25, 2026",
+      "credit": "TotalEnergies, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s006",
+      "file": "images/totalenergies-notice.jpg",
+      "width": 1600,
+      "height": 800,
+      "sha256": "ef4694847c15ae23cf5cf15b48fd4ead7a6762c4866733c0c4033c659f574308"
+    }
+  ]
+}

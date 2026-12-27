@@ -16,8 +16,8 @@
   "incident_date": "2026-12-10",
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by Nexi, Tom's Hardware, Intesa Sanpaolo, Banco BPM, Banca Aletti, BPER, Banca Monte dei Paschi di Siena, Crédit Agricole Italia, Banca Mediolanum or anyone else named.",
   "size": "Large",
-  "size_basis": "Nexi describes itself as Italy's leading digital payments company. It has not said how many cards or people are affected, so the reach is not known.",
-  "who_is_affected": "People whose card data was in the payment transaction data taken from Nexi. Nexi advises checking card statements, not approving payments you do not recognise, not giving data to unexpected emails, texts or calls, and contacting the card issuer about unknown transactions.",
+  "size_basis": "Nexi describes itself as Italy's leading digital payments company. It says about 42,000 transactions were involved, and has not said how many cards or people that is.",
+  "who_is_affected": "People whose card data was in the transaction data taken; Nexi says it has informed all its affected customers. It advises checking card statements, not approving payments you do not recognise, not giving data to unexpected emails or calls, and telling your card issuer about unknown transactions.",
   "known": [
     {
       "text": "Nexi says it detected unauthorised access to one of its systems on Dec 10, 2026.",
@@ -30,6 +30,10 @@
     {
       "text": "In a limited number of cases the card security code (CVV) was included, and in fewer still contact details.",
       "claim_id": "c003"
+    },
+    {
+      "text": "Nexi says card data from about 42,000 transactions was affected.",
+      "claim_id": "c013"
     }
   ],
   "not_known": [
@@ -55,6 +59,11 @@
       "value": "Dec 21",
       "label": "Nexi publishes its notice",
       "claim_id": "c001"
+    },
+    {
+      "value": "About 42,000",
+      "label": "Transactions Nexi says were affected",
+      "claim_id": "c013"
     }
   ],
   "sections": [

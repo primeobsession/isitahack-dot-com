@@ -4,7 +4,9 @@
   "title": "Ticketmaster outage, Nov 20, 2026",
   "subject": {
     "name": "Ticketmaster",
-    "kind": "online-service"
+    "kind": "online-service",
+    "about": "Ticketmaster is a ticketing company, part of Live Nation, that sells and manages tickets for concerts, sports and other events.",
+    "about_url": "https://www.livenation.com/ticketmaster/"
   },
   "incident_type": "outage",
   "answer_group": "unclear",

@@ -42,8 +42,8 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Regional",
-  "size_basis": "One company's services, used across Japan, all stopped on Dec 13, 2026, and only Wantedly Hire reported back as of Dec 24; data on about 5,500 users and 3,540 business contacts taken so far, by Wantedly's count. The count may grow as its investigation goes on.",
-  "who_is_affected": "Everyone who uses the Wantedly website: logins and sign-ups were still paused on Dec 24, 2026. Wantedly Hire restarted on Dec 21 with some features missing. About 5,500 users, mostly of Wantedly People, and 3,540 business contacts whose data was taken are being emailed. Watch for fake messages.",
+  "size_basis": "One company's services, used across Japan, all stopped on Dec 13, 2026, and only Wantedly Hire reported back as of Dec 26; names of about 6,350 Wantedly users and 1,260 Wantedly People users and details of 3,540 business contacts taken, by Wantedly's count so far.",
+  "who_is_affected": "Everyone who uses the Wantedly website: logins and sign-ups were still paused on Dec 26, 2026. Wantedly Hire is back with some features missing. People whose data was taken are being emailed, though Wantedly cannot reach some of them. Watch for fake messages.",
   "known": [
     {
       "text": "Wantedly says an attacker used a flaw in one of its services to break into its servers on Dec 13, 2026, stole system credentials and used them to reach its cloud environment and data.",
@@ -54,11 +54,11 @@
       "claim_id": "c002"
     },
     {
-      "text": "Wantedly says the data taken so far includes about 5,470 Wantedly People users' names and email addresses, and details of 3,540 business contacts of Wantedly Hire.",
+      "text": "Wantedly says the data taken includes about 6,350 names of Wantedly users and 1,260 of Wantedly People users, and details of 3,540 business contacts of Wantedly Hire.",
       "claim_id": "c003"
     },
     {
-      "text": "Wantedly Hire restarted on Dec 21, 2026, Wantedly says, but logins to the Wantedly website were still paused on Dec 24.",
+      "text": "Wantedly Hire restarted on Dec 21, 2026, Wantedly says, but logins to the Wantedly website were still paused on Dec 26.",
       "claim_id": "c012"
     }
   ],
@@ -72,15 +72,15 @@
       "question_id": "q001"
     },
     {
-      "text": "When the Wantedly website, app, Wantedly People, the Engagement Suite and Mendy will be back; Wantedly says it will give a new timing for the website by Dec 25.",
+      "text": "When Wantedly People and Mendy will be back, and whether the dates given for the website (Dec 27 to 28), app (early January) and Engagement Suite (February 2027 or later) will hold.",
       "question_id": "q003"
     }
   ],
   "figures": [
     {
-      "value": "5,469",
-      "label": "Names and emails taken",
-      "detail": "Wantedly People users, by Wantedly's count so far",
+      "value": "6,348",
+      "label": "Wantedly users' names taken",
+      "detail": "By Wantedly's count so far; 1,263 more for Wantedly People",
       "claim_id": "c003"
     },
     {
@@ -98,7 +98,7 @@
     {
       "value": "Dec 21",
       "label": "Wantedly Hire restarted",
-      "detail": "Website logins still paused on Dec 24",
+      "detail": "Website logins still paused on Dec 26",
       "claim_id": "c012"
     }
   ],

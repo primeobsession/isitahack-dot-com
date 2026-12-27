@@ -1,0 +1,106 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-coinbase-deposit-bug-theft",
+  "title": "Coinbase corporate funds theft, Dec 2026",
+  "also_called": [
+    "the Coinbase hack",
+    "the Coinbase deposit bug exploit"
+  ],
+  "subject": {
+    "name": "Coinbase",
+    "kind": "finance",
+    "about": "Coinbase is a US company that runs a cryptocurrency exchange, which people use to buy, sell and hold digital currencies.",
+    "about_url": "https://en.wikipedia.org/wiki/Coinbase"
+  },
+  "incident_type": "attack",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-25",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Coinbase, The Hacker News, crypto.news, BeInCrypto, Lookonchain, AU10TIX or anyone else named.",
+  "size": "Large",
+  "size_basis": "Coinbase is a large exchange used in many countries. It says the money taken was its own and was a small amount; it has given no figure.",
+  "who_is_affected": "Coinbase itself lost money. The company says customer funds were not affected and that nobody got into its systems or accounts, so it has not asked customers to do anything.",
+  "known": [
+    {
+      "text": "Coinbase says a bug in how it processed deposits was exploited on Dec 25, 2026 to take some of its own corporate cash.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says it has patched the bug and is trying to recover the money.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How much was taken. Coinbase has given no figure.",
+      "question_id": "q003"
+    },
+    {
+      "text": "How the bug worked and how long it existed.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Who exploited it."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 25",
+      "label": "Coinbase says it found the bug",
+      "claim_id": "c001"
+    },
+    {
+      "value": "$80M-$86M",
+      "label": "Trackers' count of outflows, unconfirmed",
+      "claim_id": "c005"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "event",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Are customers affected?",
+      "group": "assurance",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How much was taken?",
+      "group": "size",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "images": [
+    {
+      "id": "coinbase-status",
+      "title": "Coinbase's status page",
+      "alt": "The blue header of Coinbase's status page with the words coinbase STATUS",
+      "caption": "Screenshot of Coinbase's status page, Dec 25, 2026",
+      "credit": "Coinbase, screenshot by isitahack.com",
+      "source_id": "s005",
+      "rights": "screenshot",
+      "file": "images/coinbase-status.jpg",
+      "width": 1425,
+      "height": 713,
+      "sha256": "9116848786b8d6b1526e62dd60f75395a601d287c0a719cadcc41939ce325e35"
+    }
+  ],
+  "lead_image": "coinbase-status"
+}

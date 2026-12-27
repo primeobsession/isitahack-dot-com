@@ -1,5 +1,5 @@
 event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
-t004,2026-12-02,,Late on December 2,approximate,Principal says it identified suspicious activity on its systems and took all systems offline,c006,"Principal's own dating, given in its reworded notice of Dec 6."
+t004,2026-12-02,,Late on December 2,approximate,Principal says it identified suspicious activity and took certain back-end systems offline,c017,"Principal's own dating, given in its reworded notice of Dec 6."
 t001,2026-12-04,,Friday morning,approximate,"Principal posts a notice on its website saying a system disruption is affecting Principal.com, online customer portals and call centres",c003,Business Record gives the morning; Principal's notice is undated.
 t002,2026-12-04T12:16:00-06:00,,,stated,KCCI reports the disruption; it says Principal has not answered its questions,c004,The time is when KCCI's report was last updated.
 t003,2026-12-04T23:26:00-05:00,,,stated,Principal's home page still shows the notice of the system disruption,c002,Read by us at this time.
@@ -11,3 +11,4 @@ t009,2026-12-09,,,approximate,"Some Principal customers file a class action laws
 t010,2026-12-11,,,stated,"Principal files an 8-K with the SEC about the suspicious activity, and its update page says automated pension and annuity payments are going out again",c019,Filing dated Dec 11; the update page's own 'last updated' date is the same day.
 t011,2026-12-14,,,stated,Principal says customers can log in and view their accounts again; some services are still limited,c018,Date of Principal's update page.
 t012,2026-12-14T07:00:22-05:00,,,stated,"Ovintiv tells the SEC that Principal took its systems offline in response to a cybersecurity incident, and that its plan members cannot reach their accounts until Principal restores access",c022,Time the SEC accepted the filing.
+t013,2026-12-03,,,stated,Principal takes its customer-facing systems offline,c017,

@@ -32,7 +32,7 @@
   "answer_group": "unclear",
   "service": {
     "state": "partly-back",
-    "claim_id": "c013"
+    "claim_id": "c016"
   },
   "status": "monitoring",
   "incident_date": "2026-12-12",
@@ -42,7 +42,7 @@
   "verdict_approved_at": null,
   "size": "Regional",
   "size_basis": "The US-hosted HotSchedules service, used by employers to schedule their staff, was down from Dec 12, 2026 until Fourth began restoring it on Dec 14. Fourth has not said how many employers or workers use it or were affected.",
-  "who_is_affected": "Staff and managers at US employers that use HotSchedules. It was down from Dec 12, 2026; Fourth began restoring it on Dec 14, and some users were still getting login errors on Dec 15. Anyone who logs in directly, not through single sign-on, must reset their password.",
+  "who_is_affected": "Staff and managers at US employers that use HotSchedules. It was down from Dec 12, 2026; Fourth began restoring it on Dec 14, and on Dec 24 it said a small number of users were still having trouble logging in. Anyone who logs in directly, not through single sign-on, must reset their password.",
   "known": [
     {
       "text": "Fourth's status page said from 08:24 UTC on Dec 12, 2026 that the HotSchedules service was interrupted, and kept it open until Dec 14.",
@@ -57,8 +57,8 @@
       "claim_id": "c012"
     },
     {
-      "text": "At 01:07 UTC on Dec 15, 2026 (8:07 PM ET on Dec 14) Fourth said some users were experiencing login errors in HotSchedules and that it had taken further action to address them.",
-      "claim_id": "c013"
+      "text": "On Dec 24, 2026 Fourth said a small number of users were still having trouble logging in to HotSchedules; the incident is still not marked resolved.",
+      "claim_id": "c016"
     },
     {
       "text": "Fourth took some of its services offline on Dec 9, 2026 to patch a Microsoft vulnerability, and warned on Dec 11 of intermittent outages while it applied emergency patches.",

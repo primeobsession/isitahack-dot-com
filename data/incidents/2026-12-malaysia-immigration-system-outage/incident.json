@@ -1,0 +1,95 @@
+{
+  "title": "Malaysia immigration system outage, Dec 26, 2026",
+  "also_called": [
+    "the Malaysia immigration system crash",
+    "the MyIMMs disruption"
+  ],
+  "subject": {
+    "name": "Malaysian Immigration",
+    "kind": "government",
+    "about": "The Immigration Department of Malaysia is a federal government department under the Home Ministry. It issues passports and visas and controls who passes through the country's entry and exit points.",
+    "about_url": "https://en.wikipedia.org/wiki/Immigration_Department_of_Malaysia"
+  },
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "service": {
+    "state": "back",
+    "claim_id": "c002"
+  },
+  "incident_date": "2026-12-26",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Immigration Department of Malaysia, the Home Ministry, or anyone else named.",
+  "size": "Nation-level",
+  "size_basis": "A national government system used at airports and land and sea crossings. An official said almost all of the country's 114 checkpoints were affected, for about two hours.",
+  "who_is_affected": "People who were crossing into or out of Malaysia, or applying for or renewing passports, on the morning of Dec 26. The department says the system is working again.",
+  "known": [
+    {
+      "text": "The Immigration Department says its system was disrupted on the morning of Dec 26, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says the system was working normally again later that day.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What caused the disruption.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Whether an attack played any part.",
+      "question_id": "q001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened at the checkpoints?",
+      "group": "outage",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What caused it?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Has this happened before?",
+      "group": "background",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "What happened and when?"
+    }
+  ],
+  "lead_image": "sultan-iskandar-checkpoint",
+  "images": [
+    {
+      "title": "Sultan Iskandar immigration checkpoint, Johor Bahru",
+      "alt": "An aerial view of a large checkpoint building with green panels, lorry lanes and a causeway, with city towers behind.",
+      "caption": "The Sultan Iskandar immigration checkpoint in Johor Bahru, a crossing to Singapore, in November 2020.",
+      "credit": "Slleong, CC0, via Wikimedia Commons",
+      "rights": "public-domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bangunan_Sultan_Iskandar_2.jpg",
+      "width": 1280,
+      "height": 960,
+      "id": "sultan-iskandar-checkpoint",
+      "file": "images/sultan-iskandar-checkpoint.jpg",
+      "sha256": "f1264b02a370b29c02ec418bd201799b4e6276e6d06666080c1af7c29ff6566f"
+    }
+  ],
+  "format_version": 1,
+  "slug": "2026-12-malaysia-immigration-system-outage",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null
+}

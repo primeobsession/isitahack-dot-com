@@ -1,0 +1,90 @@
+{
+  "title": "Ekşi Sözlük data breach, Dec 2026",
+  "also_called": [
+    "the Eksi Sozluk hack"
+  ],
+  "subject": {
+    "name": "Ekşi Sözlük",
+    "kind": "online-service",
+    "about": "Ekşi Sözlük is a long-running Turkish website where registered users write dictionary-style entries on any topic and discuss them. It is run by a company in Turkey.",
+    "about_url": "https://en.wikipedia.org/wiki/Ek%C5%9Fi_S%C3%B6zl%C3%BCk"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-21",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Ekşi Sözlük, its operator, or anyone else named.",
+  "size": "Large",
+  "size_basis": "A long-established, widely used Turkish website. No count of affected users has been given.",
+  "who_is_affected": "Some registered users of Ekşi Sözlük. The site says it will tell them; anyone who receives a message asking for a password or money should treat it with care.",
+  "known": [
+    {
+      "text": "Ekşi Sözlük says attackers got into its systems on Dec 21, 2026 and took some users' data.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says email addresses, usernames, birth dates, IP records and some private messages are among the data.",
+      "claim_id": "c004"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many users are affected.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Who carried out the attack.",
+      "question_id": "q001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened to Ekşi Sözlük?",
+      "group": "incident",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is the site doing?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "What happened and when?"
+    }
+  ],
+  "lead_image": "data-centre-racks",
+  "images": [
+    {
+      "title": "Server racks in a data centre",
+      "alt": "Two rows of tall black server cabinets facing each other along a lit aisle.",
+      "caption": "Server racks at a US research computing centre (NERSC). They are not Ekşi Sözlük's and are not part of the incident.",
+      "credit": "Derrick Coetzee, CC0, via Wikimedia Commons",
+      "rights": "public-domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Front_of_server_racks_at_NERSC.jpg",
+      "width": 1280,
+      "height": 850,
+      "id": "data-centre-racks",
+      "file": "images/data-centre-racks.jpg",
+      "sha256": "ce1e52301f36c35bb94e75a46a91e643eee57a370e7a9ef4e1e4c9fbe6f369ad"
+    }
+  ],
+  "format_version": 1,
+  "slug": "2026-12-eksi-sozluk-data-breach",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null
+}

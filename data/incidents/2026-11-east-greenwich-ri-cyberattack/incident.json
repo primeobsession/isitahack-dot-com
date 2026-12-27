@@ -16,8 +16,8 @@
   "incident_type": "attack",
   "answer_group": "hack-stated",
   "service": {
-    "state": "partly-back",
-    "claim_id": "c011"
+    "state": "back",
+    "claim_id": "c014"
   },
   "status": "monitoring",
   "incident_date": "2026-11-25",
@@ -38,8 +38,8 @@
       "claim_id": "c003"
     },
     {
-      "text": "In a notice updated Dec 15, 2026, the town said its network has been restored and town email has worked again since Dec 14; tax and sewer payments made at its office from Nov 23 to Dec 14 face delays.",
-      "claim_id": "c011"
+      "text": "In a notice dated Dec 25, 2026, the town says all its systems have been restored and are fully operational, and that its investigation continues.",
+      "claim_id": "c014"
     },
     {
       "text": "The town is working with cybersecurity specialists and state and federal officials, and told the Rhode Island State Police.",
@@ -54,10 +54,6 @@
     {
       "text": "Who was behind the attack; no group has been named publicly.",
       "question_id": "q006"
-    },
-    {
-      "text": "When all town services will be back.",
-      "question_id": "q005"
     }
   ],
   "figures": [
@@ -68,10 +64,10 @@
       "claim_id": "c001"
     },
     {
-      "value": "Weeks",
-      "label": "Possible time to full restoration",
-      "detail": "the town manager's estimate on Dec 1, 2026",
-      "claim_id": "c005"
+      "value": "Back",
+      "label": "Town systems",
+      "detail": "Restored, the town says in a notice dated Dec 25, 2026",
+      "claim_id": "c014"
     }
   ],
   "images": [

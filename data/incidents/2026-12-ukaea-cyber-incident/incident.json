@@ -41,7 +41,7 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Local",
-  "size_basis": "One national research body: UKAEA closed some of its own Microsoft services, which its staff use, and some of its work was reported suspended. No public service or power supply depends on these systems, and UKAEA has not said whether any data was taken.",
+  "size_basis": "One national research body: UKAEA closed some Microsoft services on Dec 10, 2026 and on Dec 15 said it had stopped user access to its IT systems; some work was reported suspended. No public service or power supply depends on these systems, and UKAEA has not said whether any data was taken.",
   "who_is_affected": "UKAEA's own staff, whose access to its IT systems has been stopped while recovery goes on; some use a protected system and in-person work is encouraged. The public does not use these systems. UKAEA says its sites are safe and has not said whether anyone's data was involved.",
   "known": [
     {
@@ -57,7 +57,7 @@
       "claim_id": "c012"
     },
     {
-      "text": "UKAEA says it has stopped all staff access to its IT systems while it speeds up recovery, giving some staff a protected system.",
+      "text": "On Dec 15, 2026 UKAEA said it had stopped user access to its IT systems while it speeds up recovery, giving some staff a protected system.",
       "claim_id": "c014"
     }
   ],
@@ -75,7 +75,7 @@
       "question_id": "q004"
     },
     {
-      "text": "When all of UKAEA's Microsoft services will be back.",
+      "text": "When UKAEA's IT systems will be back to normal.",
       "question_id": "q005"
     }
   ],

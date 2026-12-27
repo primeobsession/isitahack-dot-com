@@ -1,0 +1,89 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-banestes-pix-outage",
+  "title": "Banestes Pix payment outage, Brazil, Dec 2026",
+  "also_called": [
+    "the Banestes outage"
+  ],
+  "subject": {
+    "name": "Banestes",
+    "kind": "finance",
+    "about": "Banestes is the Bank of the State of Espírito Santo, in Brazil. It is a publicly traded bank controlled by the state government.",
+    "about_url": "https://www.es.gov.br/banestes-2"
+  },
+  "lead_image": "banestes-branch",
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "service": {
+    "state": "down",
+    "claim_id": "c001"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-22",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Banestes, the government of Espírito Santo, A Gazeta, ES HOJE, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "A state-controlled bank in Espírito Santo, Brazil, whose customers include state and municipal employees paid through it. The number of customers affected is not known.",
+  "who_is_affected": "Banestes customers who need to send money by Pix, Brazil's instant payment system. Some customers report that withdrawals, bill payments and app access have failed too. The bank says cards work, and says customers can check statements and pay bills in the app and at its self-service terminals.",
+  "known": [
+    {
+      "text": "Banestes said on Dec 26, 2026 that Pix transfers were still unavailable.",
+      "claim_id": "c001"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether an attack had any part in it. The bank's statements speak of maintenance and technical failures and do not mention one.",
+      "question_id": "q004"
+    },
+    {
+      "text": "When Pix will be back. The bank's Dec 26 statement gave no time."
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What is not working?",
+      "group": "down",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has Banestes said about the cause?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What are customers reporting?",
+      "group": "reports",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "images": [
+    {
+      "id": "banestes-branch",
+      "title": "A Banestes branch in Mantenópolis",
+      "file": "images/banestes-branch.jpg",
+      "alt": "A white single-storey bank branch on a street corner with blue Banestes signs, under a partly cloudy sky.",
+      "caption": "A Banestes branch in Mantenópolis, Espírito Santo, photographed in 2023. It illustrates the bank, not the outage.",
+      "credit": "Gerip Corin, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Banestes-agencia-Mantenopolis.jpg",
+      "sha256": "6d7fb9ceeb2a4c14864829cb86a18850ac66dae54017539fbefa3a5e594eb81e",
+      "width": 1280,
+      "height": 858
+    }
+  ]
+}

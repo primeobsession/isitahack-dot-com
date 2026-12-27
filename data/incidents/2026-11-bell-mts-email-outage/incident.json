@@ -25,7 +25,7 @@
     }
   ],
   "incident_type": "outage",
-  "answer_group": "hack-reported",
+  "answer_group": "hack-stated",
   "service": {
     "state": "back",
     "claim_id": "c003"
@@ -44,6 +44,10 @@
   "size_basis": "Bell MTS email customers across Manitoba were locked out for more than two days, per CBC and the Free Press. Bell has not said how many customers or accounts were affected, so size rests on reach, not a count.",
   "who_is_affected": "Bell MTS email customers in Manitoba, many locked out from about Nov 17 to Nov 20 and some for longer. Bell says it will contact customers whose data may have been affected.",
   "known": [
+    {
+      "text": "Bell MTS says a cyberattack caused the email lockouts.",
+      "claim_id": "c001"
+    },
     {
       "text": "Bell MTS email customers in Manitoba were locked out for days, and Bell said on Nov 20 that service was restored.",
       "claim_id": "c003"
@@ -67,9 +71,6 @@
   ],
   "not_known": [
     {
-      "text": "Whether Bell MTS will confirm the cyberattack in a notice of its own. So far its statement is known through one newspaper."
-    },
-    {
       "text": "How many customers or accounts were affected, and what data was reachable.",
       "question_id": "q002"
     },
@@ -92,7 +93,7 @@
     {
       "value": "Nov 22",
       "label": "Bell names a cyberattack",
-      "detail": "To the Free Press",
+      "detail": "To CBC and the Free Press",
       "claim_id": "c001"
     },
     {

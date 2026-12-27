@@ -1,0 +1,99 @@
+{
+  "title": "Snappi customer data breach, Dec 2026",
+  "also_called": [
+    "the Snappi cyberattack",
+    "the Snappi bank data leak"
+  ],
+  "subject": {
+    "name": "Snappi",
+    "kind": "finance",
+    "about": "Snappi is a Greek digital bank, set up by the group that owns Piraeus Bank and the banking software company Natech. It was licensed by the European Central Bank in 2024.",
+    "about_url": "https://thepaypers.com/online-mobile-banking/snappi-secures-universal-banking-license-from-ecb--1268878"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-24",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Snappi, Piraeus, Natech, or anyone else named.",
+  "size": "Local",
+  "size_basis": "One digital bank. It says data that may have been affected concerns 20,737 customers.",
+  "who_is_affected": "Snappi customers. The bank says it has told those affected. It advises watching for suspicious messages and calls, and says it never asks for passwords, PINs or one-time codes. It also says data of some people who sent money to its customers may be included.",
+  "known": [
+    {
+      "text": "Snappi says it was the target of a cyber security breach on Dec 24, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Snappi says the data that may have been affected includes personal details of 20,737 customers.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether the data was copied out, and whether it has been published or misused.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Who was behind it, and how they got in.",
+      "question_id": "q004"
+    }
+  ],
+  "figures": [
+    {
+      "value": "20,737",
+      "label": "Customers whose data may be affected",
+      "detail": "Snappi's own figure",
+      "claim_id": "c002"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was Snappi hacked?",
+      "group": "attack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data may be affected?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is my money safe?",
+      "group": "money",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "What happened and when?"
+    }
+  ],
+  "lead_image": "piraeus-bank-building-athens",
+  "images": [
+    {
+      "id": "piraeus-bank-building-athens",
+      "title": "A Piraeus Bank building in Athens",
+      "alt": "A cream-coloured corner building with a Piraeus Bank sign near the top, seen from the street.",
+      "caption": "A building with Piraeus Bank offices in Athens, August 2014. Piraeus's group is a co-founder of Snappi. The building is not involved in the incident.",
+      "credit": "athenswalk, CC0, via Wikimedia Commons",
+      "rights": "public-domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Metochiko_Tamio_Stratou_building.jpg",
+      "width": 1280,
+      "height": 960,
+      "file": "images/piraeus-bank-building-athens.jpg",
+      "sha256": "59017ffa00e069eda5e5b0c106a7c81b76b13e4f59d3ee00bd29d45ea0f9cbb9"
+    }
+  ],
+  "format_version": 1,
+  "slug": "2026-12-snappi-customer-data-breach",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null
+}

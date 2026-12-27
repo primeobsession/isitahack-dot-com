@@ -1,0 +1,100 @@
+{
+  "title": "Zambia government websites defacement, Dec 2026",
+  "also_called": [
+    "the Zambian government website hacks"
+  ],
+  "subject": {
+    "name": "the Zambian government",
+    "kind": "government",
+    "about": "The Government of Zambia governs Zambia, a country in southern Africa. Its ministries and offices run websites where people read official notices and information.",
+    "about_url": "https://en.wikipedia.org/wiki/Zambia"
+  },
+  "incident_type": "attack",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-24",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Government of Zambia, the Zambia Cyber Security Agency, or anyone else named.",
+  "size": "Nation-level",
+  "size_basis": "Websites of several national government offices and ministries. Nothing reported shows other government services were affected.",
+  "who_is_affected": "People who use the affected government websites. The Cyber Security Agency advises caution on those sites and says to disregard unauthorised content posted there.",
+  "known": [
+    {
+      "text": "Zambia's Cyber Security Agency says government websites were accessed without authorisation.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Affected sites showed a message protesting against moves to remove presidential term limits.",
+      "claim_id": "c003"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether any data was accessed or taken.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Who was behind it.",
+      "question_id": "q003"
+    }
+  ],
+  "service": {
+    "state": "partly-back",
+    "claim_id": "c004"
+  },
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened to the websites?",
+      "group": "incident",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Are the websites back?",
+      "group": "status",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How did they get in?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is not known?",
+      "group": "open",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "What happened and when?"
+    }
+  ],
+  "format_version": 1,
+  "slug": "2026-12-zambia-government-websites-hack",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "lead_image": "zcsa-home",
+  "images": [
+    {
+      "id": "zcsa-home",
+      "title": "The Zambia Cyber Security Agency's home page",
+      "alt": "The agency's home page, headed Securing Zambia's Digital Ecosystem.",
+      "caption": "Screenshot of the Zambia Cyber Security Agency's home page, Dec 26, 2026. The page shown is not a notice about this incident.",
+      "credit": "Zambia Cyber Security Agency, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s004",
+      "width": 1590,
+      "height": 795,
+      "file": "images/zcsa-home.jpg",
+      "sha256": "95c72c8279945f3a180b5f1dfc4b82943ffd95fbe9e9f4aa9642d2ad7fe90a3e"
+    }
+  ]
+}

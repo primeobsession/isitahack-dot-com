@@ -19,7 +19,7 @@
     "the Rackspace Spot outage",
     "the Rackspace Spot Kubernetes breach"
   ],
-  "status": "resolved",
+  "status": "monitoring",
   "incident_date": "2026-11-17",
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by Rackspace, Platform9, BleepingComputer, The Register, any government agency, news outlet, company, or anyone else named.",
   "main_question_id": "q001",
@@ -38,7 +38,7 @@
       "claim_id": "c013"
     },
     {
-      "text": "Rackspace says it will wind down Spot on Dec 8, 2026 at 5pm CT; running workloads will be terminated and data will not be accessible after that date.",
+      "text": "Rackspace said it would wind down Spot on Dec 8, 2026 at 5pm CT, ending running workloads and access to data after that.",
       "claim_id": "c014"
     },
     {

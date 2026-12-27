@@ -1,0 +1,5 @@
+question_id,kind,question_text,state,answer_text,label,claim_ids,rumor_type,what_would_settle_it,opened_at,answered_at
+q001,question,Was Sumitomo Life's Vitality Coin site hacked?,answered,"Yes, by the company's own account: a third party got unauthorised access, customer information leaked and some customers' reward coins were exchanged without permission.",Confirmed,c001;c002;c003,,,2026-12-26T19:39:15-05:00,2026-12-26T19:39:15-05:00
+q002,question,Did customers lose their Vitality coins?,answered,"The company says no: coins of about 9,000 customers were wrongly exchanged, and it has restored all of them.",Reported,c003;c004,,,2026-12-26T19:39:15-05:00,2026-12-26T19:39:15-05:00
+q003,question,Is the Vitality Coin site back?,answered,No. Sumitomo Life's Dec 25 notice says the site is stopped and gives no date for reopening.,Confirmed,c006,,,2026-12-26T19:39:15-05:00,2026-12-26T19:39:15-05:00
+q004,question,Who got into the system?,open,,Not established,c001,,"Sumitomo Life, the police or credible reporting naming who was responsible.",2026-12-26T19:39:15-05:00,

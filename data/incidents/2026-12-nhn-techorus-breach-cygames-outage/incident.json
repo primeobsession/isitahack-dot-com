@@ -27,8 +27,8 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "Five of Cygames's best-known games in Japan went offline on Dec 7, 2026; two were back by Dec 23. LivePocket alone treats 10,399,360 email addresses as leaked. No total across all affected organisations has been given.",
-  "who_is_affected": "Cygames players in Japan: Granblue Fantasy and Uma Musume are back, three games were still offline on Dec 23, 2026. People emailed by users of NHN Techorus's MMDS service, such as LivePocket and Disk Union, should watch for phishing.",
+  "size_basis": "Five of Cygames's best-known games in Japan went offline on Dec 7, 2026; three were reported back by Dec 24. LivePocket alone treats 10,399,360 email addresses as leaked. No total across all affected organisations has been given.",
+  "who_is_affected": "Cygames players in Japan: three of five games are back, and two were still offline on Dec 25, 2026. People emailed by users of NHN Techorus's MMDS service, such as LivePocket, Nissui and Disk Union, should watch for phishing.",
   "known": [
     {
       "text": "NHN Techorus says a third party got unauthorised access to a management server in its data centre on Dec 6, 2026.",
@@ -61,7 +61,7 @@
       "question_id": "q002"
     },
     {
-      "text": "When Starlight Stage and Rage of Bahamut will be back."
+      "text": "Whether Starlight Stage returns on Dec 28 as planned, and when Rage of Bahamut will be back."
     },
     {
       "text": "Who was behind the access and which flaw in the email service's admin console was used; NHN Techorus says login details were first stolen from a customer's own system."
@@ -75,10 +75,10 @@
   ],
   "figures": [
     {
-      "value": "2 of 5",
+      "value": "3 of 5",
       "label": "Cygames games back online",
-      "detail": "Granblue Fantasy and Uma Musume, by Dec 23 Japan time",
-      "claim_id": "c042"
+      "detail": "Granblue Fantasy, Uma Musume and, as reported, Princess Connect!, by Dec 24",
+      "claim_id": "c043"
     },
     {
       "value": "Dec 6, 6:05 PM",

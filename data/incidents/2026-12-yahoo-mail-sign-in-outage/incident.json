@@ -17,16 +17,16 @@
   "answer_group": "no-sign-of-hack",
   "service": {
     "state": "partly-back",
-    "claim_id": "c008"
+    "claim_id": "c010"
   },
   "incident_date": "2026-12-24",
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by Yahoo, AOL, Downdetector, teltarif.de, The News International, USA Today or anyone else named.",
   "size": "Large",
-  "size_basis": "Yahoo Mail is a widely used email service, and outlets reported thousands of complaints from several countries. Yahoo's notice mentions only some users in the European Union and gives no number.",
-  "who_is_affected": "People who cannot sign in to their Yahoo accounts. Yahoo's notice names users in the EU; outlets reported complaints from the UK, the US and elsewhere too. Yahoo's notice does not ask anyone to change a password. Treat unexpected messages offering to restore your account with care.",
+  "size_basis": "Yahoo Mail is a widely used email service, and outlets reported thousands of complaints from several countries. Yahoo's notice mentioned only some users in the European Union and gave no number.",
+  "who_is_affected": "People unable to sign in to Yahoo on Dec 24, 2026. Yahoo's notice, since removed, named users in the EU; outlets reported complaints from the UK, the US and elsewhere too. The notice did not ask anyone to change a password. Treat unexpected messages offering to restore your account with care.",
   "known": [
     {
-      "text": "Yahoo's help page says some EU users are having trouble signing into their accounts and that it is working to fix it.",
+      "text": "Yahoo's help page said on Dec 24 and early Dec 25 that some EU users were having trouble signing into their accounts; the notice has since been removed.",
       "claim_id": "c001"
     }
   ],

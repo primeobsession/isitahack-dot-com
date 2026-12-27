@@ -1,0 +1,5 @@
+question_id,kind,question_text,state,answer_text,label,claim_ids,rumor_type,what_would_settle_it,opened_at,answered_at
+q001,question,Was Rogers customer data accessed in a hack?,answered,"Yes, by the company's own account: a third party got into an internal system its staff use, and may have accessed names, contact details and account numbers. Rogers has not said how many customers are affected.",Confirmed,c001;c002;c006,,,2026-12-26T15:35:16-05:00,2026-12-26T15:35:16-05:00
+q002,question,How many Rogers customers are affected?,open,Not known. Rogers says it is notifying those who may be affected but has not given a number.,Not established,c006,,A count from Rogers or a privacy regulator.,2026-12-26T15:35:16-05:00,
+q003,question,Who was behind the Rogers breach?,open,Nobody has been named.,Not established,c007,,A statement from Rogers or the police.,2026-12-26T15:35:16-05:00,
+q004,question,Were Rogers passwords or card numbers taken?,answered,"No, according to Rogers: it says credit card numbers, dates of birth and passwords were not involved. Nobody outside the company has confirmed this.",Reported,c003,,,2026-12-26T15:35:16-05:00,2026-12-26T15:35:16-05:00

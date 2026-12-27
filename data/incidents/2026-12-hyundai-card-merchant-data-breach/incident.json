@@ -17,8 +17,8 @@
   "incident_date": "2026-12-06",
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by Hyundai Card, Hyundai Motor Group, South Korea's Financial Supervisory Service, the Personal Information Protection Commission or anyone else named.",
   "size": "Large",
-  "size_basis": "A major South Korean card company says data on merchant owners leaked, about 800,000 items by the figure it gave.",
-  "who_is_affected": "Owners of businesses that are Hyundai Card merchants. Names, phone numbers, home addresses, email addresses and encrypted account numbers were among the data.",
+  "size_basis": "A major South Korean card company says data on merchant owners leaked, about 800,000 items by the figure it gave on Dec 8. News1 later reported about 840,000.",
+  "who_is_affected": "Owners of businesses that are Hyundai Card merchants. Names, phone numbers, home addresses, email addresses and account numbers, encrypted according to Hyundai Card, were among the data.",
   "known": [
     {
       "text": "Hyundai Card says merchant owners' personal data leaked after unusual access to a page on its website.",
@@ -42,6 +42,10 @@
     },
     {
       "text": "What the regulator's inspection and the police investigation will find."
+    },
+    {
+      "text": "Whether the leaked account numbers can be read.",
+      "question_id": "q004"
     }
   ],
   "figures": [
