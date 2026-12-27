@@ -30,15 +30,15 @@
   ],
   "incident_type": "breach",
   "answer_group": "hack-stated",
-  "status": "resolved",
+  "status": "monitoring",
   "incident_date": "2026-12-09",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Bunnings, Wesfarmers, Woolworths, the Office of the Privacy Commissioner, 1News, RNZ, the Otago Daily Times, iTnews, Yahoo Finance, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Bunnings, Wesfarmers, Woolworths, the Office of the Privacy Commissioner, 1News, RNZ, the Otago Daily Times, iTnews, Yahoo Finance, ABC News, Stuff, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "Bunnings is one of the largest retailers in Australia and New Zealand. It says about 70,000 customer and supplier records were accessed, and on Dec 14, 2026 found further access to its online order platforms, with no count yet. The 70,000 is a count of records, not people.",
-  "who_is_affected": "About 70,000 Bunnings customers and suppliers in Australia and New Zealand, and an unknown number of customers who ordered online through its websites, apps or Marketplace, Bunnings says. It will contact those affected; everyone should watch for scam emails, texts and calls. Shopping runs normally.",
+  "size_basis": "Bunnings is one of the largest retailers in Australia and New Zealand. It says about 70,000 customer and supplier records were accessed, and on Dec 14, 2026 reported further access to its online order platforms, with no count. The 70,000 is a count of records, not people.",
+  "who_is_affected": "About 70,000 Bunnings customers and suppliers in Australia and New Zealand, plus an unknown number of online-order customers. Emailing shoppers on Dec 26 and 27, 2026, Bunnings said it could not confirm whether others may be affected. Watch for scam emails, texts and calls.",
   "known": [
     {
       "text": "Bunnings says it found on Dec 9, 2026 that a cyber-criminal had accessed personal information it held.",
@@ -59,6 +59,10 @@
     {
       "text": "That access reached names, addresses, email addresses, phone numbers and order information, Bunnings says.",
       "claim_id": "c013"
+    },
+    {
+      "text": "In emails on Dec 26 and 27, 2026, Bunnings said it could not confirm whether customers beyond those it had identified may have been affected.",
+      "claim_id": "c016"
     }
   ],
   "not_known": [
@@ -95,8 +99,8 @@
     {
       "value": "Not yet given",
       "label": "Customers hit by the further access",
-      "detail": "Bunnings said on Dec 14, 2026 that it is working to confirm the number",
-      "claim_id": "c013"
+      "detail": "Bunnings said on Dec 26 and 27, 2026 it cannot rule out others",
+      "claim_id": "c016"
     }
   ],
   "sections": [
