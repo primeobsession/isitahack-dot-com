@@ -1,0 +1,5 @@
+question_id,kind,question_text,state,answer_text,label,claim_ids,rumor_type,what_would_settle_it,opened_at,answered_at
+q001,question,Was the OK supermarket website hacked?,answered,"Yes, by its own account: OK says unauthorised access to its official website was confirmed on Dec 25, 2026, and it closed the site. It has not said how anyone got in.",Confirmed,c001;c002,,,2026-12-27T07:33:51-05:00,2026-12-27T07:33:51-05:00
+q002,question,Was personal information taken from OK?,open,,Not established,c005,,A follow-up notice from OK saying what its investigation found.,2026-12-27T07:33:51-05:00,
+q003,question,"Who got into the OK website, and how?",open,,Not established,c005,,A follow-up notice from OK or a police statement.,2026-12-27T07:33:51-05:00,
+q004,question,Are OK stores still open?,answered,"Yes, according to OK: it says store operations are not disrupted.",Reported,c004,,,2026-12-27T07:33:51-05:00,2026-12-27T07:33:51-05:00
