@@ -14,8 +14,8 @@
   "incident_type": "outage",
   "answer_group": "unclear",
   "service": {
-    "state": "down",
-    "claim_id": "c001"
+    "state": "back",
+    "claim_id": "c006"
   },
   "status": "monitoring",
   "incident_date": "2026-12-25",
@@ -25,10 +25,14 @@
   "verdict_approved_at": null,
   "size": "Local",
   "size_basis": "One Hong Kong digital bank and its personal customers. The number of customers affected is not known.",
-  "who_is_affected": "Personal customers of livi bank who use FPS, Hong Kong's Faster Payment System, in the livi app. The bank says other banking services are not affected.",
+  "who_is_affected": "Personal customers of livi bank who use FPS, Hong Kong's Faster Payment System, in the livi app. The function was suspended and, the bank says, has resumed.",
   "known": [
     {
-      "text": "livi bank has suspended Faster Payment System transfers for personal customers in its app.",
+      "text": "livi bank says instant transfers in its app have resumed, in a release dated Dec 28, 2026, Hong Kong time.",
+      "claim_id": "c006"
+    },
+    {
+      "text": "livi bank suspended Faster Payment System transfers for personal customers in its app.",
       "claim_id": "c001"
     },
     {
@@ -44,9 +48,6 @@
     {
       "text": "Whether anyone got into the bank's systems or customers' accounts.",
       "question_id": "q001"
-    },
-    {
-      "text": "When instant transfers will be back."
     }
   ],
   "sections": [
@@ -78,7 +79,7 @@
       "title": "livi bank's notice about the suspension",
       "file": "images/livi-notice.jpg",
       "alt": "The livi bank website with a notice of the temporary suspension of the Faster Payment System function on the livi app.",
-      "caption": "Screenshot of livi bank's notice, read December 27, 2026 (Hong Kong time)",
+      "caption": "Screenshot of livi bank's suspension notice, read December 27, 2026 (Hong Kong time), since replaced by a notice that transfers have resumed",
       "credit": "livi bank, screenshot by isitahack.com",
       "rights": "screenshot",
       "source_id": "s001",
