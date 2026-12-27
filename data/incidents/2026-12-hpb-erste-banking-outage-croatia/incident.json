@@ -21,8 +21,8 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Regional",
-  "size_basis": "Digital banking at two banks in one country. Neither has said how many customers are affected.",
-  "who_is_affected": "HPB internet and mobile banking users, including e-Građani logins with HPB, and Erste business customers. Erste says private banking works. HPB says cards and cash machines work; readers told Index of trouble at some. Never give a PIN or code to anyone offering to restore access.",
+  "size_basis": "Digital banking at HPB and Erste in one country, and a notice of the same kind from Podravska banka. None has said how many customers are affected.",
+  "who_is_affected": "HPB internet and mobile banking users, including e-Građani logins with HPB, and Erste business customers. Erste says private banking works. Podravska banka posted its own notice on Dec 24. Never give a PIN or code to anyone offering to restore access.",
   "service": {
     "state": "down",
     "claim_id": "c004"
@@ -39,14 +39,14 @@
   ],
   "not_known": [
     {
-      "text": "What caused either outage.",
+      "text": "What caused either of the HPB and Erste outages.",
       "question_id": "q002"
     },
     {
-      "text": "Whether the two outages are connected."
+      "text": "Whether those outages, and Podravska banka's, are connected."
     },
     {
-      "text": "Whether any other bank is affected.",
+      "text": "Which other banks, if any, are affected.",
       "question_id": "q003"
     }
   ],
