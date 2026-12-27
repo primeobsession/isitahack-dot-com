@@ -1,0 +1,5 @@
+question_id,kind,question_text,state,answer_text,label,claim_ids,rumor_type,what_would_settle_it,opened_at,answered_at
+q001,question,"Was World Fit, which runs b-monster and BEYOND gyms, hacked?",answered,"Yes, by its own account: it says a third party got into a server for some of its websites, and that personal information on it may have been viewed or taken. It has not said who did it or how.",Confirmed,c001;c003;c009,,,2026-12-27T15:29:49-05:00,2026-12-27T15:29:49-05:00
+q002,question,Were card or payment details exposed in the World Fit breach?,answered,Not as far as the company has found: it says the forms it has checked did not ask for card or payment details. Nobody else has confirmed this.,Reported,c006,,,2026-12-27T15:29:49-05:00,2026-12-27T15:29:49-05:00
+q003,question,How many people does the World Fit breach affect?,open,,Not established,c004,,A count of people from the company or the regulator; the figures so far count records.,2026-12-27T15:29:49-05:00,
+q004,question,"Who got into World Fit's server, and how?",open,,Not established,c009,,A further report from the company on its investigation.,2026-12-27T15:29:49-05:00,
