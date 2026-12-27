@@ -1,0 +1,84 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-camden-council-online-accounts-breach",
+  "title": "Camden Council online accounts data breach, Dec 2026",
+  "also_called": [
+    "the Camden data breach"
+  ],
+  "subject": {
+    "name": "Camden Council",
+    "kind": "government",
+    "about": "Camden Council is the local authority for the London Borough of Camden, in central and north London. It runs local public services for people who live there.",
+    "about_url": "https://en.wikipedia.org/wiki/Camden_London_Borough_Council"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-25",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Camden Council.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Local",
+  "size_basis": "One London borough's council. It has not said how many accounts or people are affected.",
+  "who_is_affected": "People with a Camden online account, and people who sent information through some of its online forms. The council is contacting those it believes are most affected. Be wary of unexpected emails, calls and texts; the council says it will never ask for banking passwords, PINs or security codes.",
+  "known": [
+    {
+      "text": "The council says data was obtained in a security incident affecting its online accounts.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says that in a limited number of cases more sensitive data, including financial information, may have been accessed.",
+      "claim_id": "c003"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many people are affected.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Who did it and how.",
+      "question_id": "q004"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was involved?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "lead_image": "town-hall",
+  "images": [
+    {
+      "title": "Camden Town Hall",
+      "alt": "A long stone civic building with columns on a busy road, with cars in front.",
+      "caption": "Camden Town Hall on Euston Road, London (file photo)",
+      "credit": "Elliott Brown, CC BY-SA 2.0, via Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Camden_Town_Hall_-_Euston_Road,_London.jpg",
+      "rights": "licensed",
+      "id": "town-hall",
+      "file": "images/town-hall.jpg",
+      "sha256": "b69cc8df9c89e1408f1a4aff568c2dcebf47307799c8c172b82ff5264e1d9c37",
+      "width": 1280,
+      "height": 960
+    }
+  ]
+}

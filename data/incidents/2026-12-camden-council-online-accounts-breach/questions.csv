@@ -1,0 +1,5 @@
+question_id,kind,question_text,state,answer_text,label,claim_ids,rumor_type,what_would_settle_it,opened_at,answered_at
+q001,question,Was Camden Council hacked?,answered,"Yes, by its own account: the council says data was obtained in a security incident affecting its online accounts. It has not said who did it or how.",Confirmed,c001;c006,,,2026-12-27T13:28:03-05:00,2026-12-27T13:28:03-05:00
+q002,question,Was financial information taken from Camden Council?,answered,"Possibly, for a limited number of people: the council's Dec 27 update says financial information sent through some online forms may have been accessed. On Dec 25 it had said it did not believe any could have been.",Confirmed,c003,,,2026-12-27T13:28:03-05:00,2026-12-27T13:28:03-05:00
+q003,question,How many people does the Camden data breach affect?,open,,Not established,c005,,A count from the council or the data protection regulator.,2026-12-27T13:28:03-05:00,
+q004,question,"Who got into Camden online accounts, and how?",open,,Not established,c006,,"A further report from the council, or findings from the police or a regulator.",2026-12-27T13:28:03-05:00,
