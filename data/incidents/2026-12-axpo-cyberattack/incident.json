@@ -16,14 +16,14 @@
   "incident_type": "attack",
   "answer_group": "hack-stated",
   "status": "monitoring",
-  "incident_date": "2026-12-16",
+  "incident_date": "2026-12-11",
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by Axpo, AWP, cash.ch, Keystone-SDA, Keystone-ATS, blue News, La Télé, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "Axpo is Switzerland's largest power producer. It says data on customers in Poland and on employees was stolen, with no count given, and that its grids and power plants were not affected.",
-  "who_is_affected": "Customers in Poland and Axpo Group employees, whose data Axpo says was stolen; it says it is telling those affected and has not given a number. It says grids, power plants and electricity and gas supply are unaffected.",
+  "who_is_affected": "Axpo Polska customers, their representatives, sales representatives and some former staff, and Axpo Group employees. No number is given. Be wary of unexpected payment requests in Axpo's name. Axpo says power and gas supply are unaffected.",
   "known": [
     {
       "text": "Axpo said on Dec 16, 2026 that, like other companies worldwide, it had become the target of a cyberattack and was taking all necessary measures to fix the problem.",
@@ -32,11 +32,15 @@
     {
       "text": "Axpo said on Dec 22, 2026 that customer data in Poland and data of Group employees was stolen.",
       "claim_id": "c008"
+    },
+    {
+      "text": "Axpo's Polish company says the attack took place between Dec 11 and 13, 2026, and that data was copied from an outside service provider's system.",
+      "claim_id": "c013"
     }
   ],
   "not_known": [
     {
-      "text": "What kind of attack it was, how the attacker got in and when it was found."
+      "text": "What kind of attack it was, when Axpo found it and which outside service provider was involved."
     },
     {
       "text": "How many people's data was taken."
@@ -48,10 +52,10 @@
   ],
   "figures": [
     {
-      "value": "Dec 16",
-      "label": "Attack disclosed",
-      "detail": "In a media release, 2026",
-      "claim_id": "c001"
+      "value": "Dec 11–13",
+      "label": "Attack took place",
+      "detail": "2026, Axpo's Polish company says; disclosed Dec 16",
+      "claim_id": "c012"
     },
     {
       "value": "Dec 22",
