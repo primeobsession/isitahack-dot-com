@@ -1,0 +1,96 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-sparda-bank-bw-blue-debit-cyberattack",
+  "title": "Sparda-Bank Baden-Württemberg Blue Debit outage, Germany, Dec 2026",
+  "also_called": [
+    "the Sparda-Bank BW card outage"
+  ],
+  "subject": {
+    "name": "Sparda-Bank BW",
+    "kind": "finance",
+    "about": "Sparda-Bank Baden-Württemberg is a cooperative bank in southwest Germany, with branches across the state and banking online. By its own account it has just under half a million members.",
+    "about_url": "https://www.sparda-bw.de/unternehmen/das-sind-wir/sparda-bank-bw/ueber-uns"
+  },
+  "lead_image": "sparda-building",
+  "incident_type": "outage",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "partly-back",
+    "claim_id": "c004"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-22",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Sparda-Bank Baden-Württemberg, HITRADIO OHR, Baden Online, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "One cooperative bank serving Baden-Württemberg, and only its Blue Debit card. The bank's notices read for this report do not say how many cards were affected.",
+  "who_is_affected": "Holders of a Sparda-Bank Baden-Württemberg Blue Debit card. The bank says the card works in shops again but that paying online with it is still restricted. On Dec 22 it pointed customers to its White Debit (Girokarte), Orange Credit and Black Credit cards, which it said were not affected.",
+  "known": [
+    {
+      "text": "Sparda-Bank BW said on Dec 22, 2026 that its service provider had suspended the Blue Debit card after a cyberattack.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The bank's website said on Dec 27 that shop payments work again and online use is still restricted.",
+      "claim_id": "c004"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether anyone got into the bank's or the service provider's systems, and who carried out the attack.",
+      "question_id": "q004"
+    },
+    {
+      "text": "How many cards were affected, and which company the service provider is."
+    },
+    {
+      "text": "When online payments with the card will work fully again."
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Can the card be used again?",
+      "group": "down",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was customer data taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "images": [
+    {
+      "id": "sparda-building",
+      "title": "Sparda-Bank building in Stuttgart",
+      "file": "images/sparda-bank-stuttgart.jpg",
+      "alt": "A curved grey office building with Sparda-Bank signs behind a road and a concrete wall, under a blue sky.",
+      "caption": "A Sparda-Bank building in Stuttgart, photographed in September 2011. The photograph is not from the incident.",
+      "credit": "4028mdk09, CC BY-SA 3.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "sha256": "25d41ed6f841de5fdb1ce9e529d4f021cc0f8e8c65c7e77717915f073535b9d7",
+      "width": 1280,
+      "height": 866,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sparda_Bank_Stuttgart_September_2011.JPG"
+    }
+  ]
+}
