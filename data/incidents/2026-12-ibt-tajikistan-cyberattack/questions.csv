@@ -1,0 +1,6 @@
+question_id,kind,question_text,state,answer_text,label,claim_ids,rumor_type,what_would_settle_it,opened_at,answered_at
+q001,question,Was the International Bank of Tajikistan hacked?,answered,"It was attacked, by its own account: the bank says it has been under a mass cyberattack for several days. It has not said what kind of attack, or whether anyone got into its systems.",Confirmed,c001,,,2026-12-26T21:47:03-05:00,2026-12-26T21:47:03-05:00
+q002,question,Is money in IBT accounts safe?,answered,The bank says money and personal data are safe. Nobody outside the bank has confirmed it.,Reported,c005,,,2026-12-26T21:47:03-05:00,2026-12-26T21:47:03-05:00
+q003,question,Can IBT cards still be used?,answered,"In part. The bank says shop terminals and cash machines work, but online card payments and transfers were restricted on Dec 26.",Reported,c003;c004,,,2026-12-26T21:47:03-05:00,2026-12-26T21:47:03-05:00
+q004,question,"What kind of attack was it, and did anyone get in?",open,,Not established,c001,,"A fuller account from the bank, the National Bank of Tajikistan or investigators.",2026-12-26T21:47:03-05:00,
+q005,question,Who attacked the bank?,open,,Not established,c001,,An official body or credible reporting naming who was responsible.,2026-12-26T21:47:03-05:00,
