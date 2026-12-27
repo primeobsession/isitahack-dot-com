@@ -1,0 +1,97 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-fujita-health-university-data-breach",
+  "title": "Fujita Health University data breach, Japan, Dec 2026",
+  "also_called": [
+    "the Fujita Medical University breach"
+  ],
+  "subject": {
+    "name": "Fujita Health Univ.",
+    "kind": "health",
+    "about": "Fujita Health University is a medical university in Japan, run by the Fujita Gakuen school corporation. It has its own teaching hospitals, including Fujita Health University Hospital.",
+    "about_url": "https://www.fujita-hu.ac.jp/about/university.html"
+  },
+  "lead_image": "fujita-notice",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-13",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Fujita Health University, Fujita Gakuen, Japan's Personal Information Protection Commission, its education and health ministries, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "One university and its hospitals. It says data of about 43,000 patients and staff leaked, and that data of about 20,000 students and family members may have.",
+  "who_is_affected": "Patients, research participants, current and former staff, students, applicants and their families. The university asks people to change any password reused from its systems, watch for fake emails and calls, and check bank statements.",
+  "known": [
+    {
+      "text": "The university says someone got into its information systems on Dec 13, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says personal data of about 43,000 people leaked, about 13,000 of them patients.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "It says data of about 20,000 students and family members may also have leaked.",
+      "claim_id": "c003"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How the intruder got in, and whether this is linked to the breach the university announced on Dec 17.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Who was responsible.",
+      "question_id": "q004"
+    },
+    {
+      "text": "The final number of people affected. The university says it may rise."
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What information leaked?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What was announced on Dec 17?",
+      "group": "earlier",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "images": [
+    {
+      "id": "fujita-notice",
+      "title": "Screenshot of Fujita Health University's notice",
+      "file": "images/fujita-notice.jpg",
+      "alt": "The top of a Fujita Health University web page dated December 24, 2026, with a Japanese heading apologising for and reporting a personal information leak caused by unauthorised access.",
+      "caption": "Screenshot of Fujita Health University's notice, Dec 24, 2026",
+      "credit": "Fujita Health University, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "sha256": "3bb2b65dc2fc0d86fa3a97b66c0c48432b59cdf8fe76cfdd2d484d23e9662c71",
+      "width": 1600,
+      "height": 800,
+      "source_id": "s001"
+    }
+  ]
+}
