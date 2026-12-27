@@ -1,0 +1,85 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-agirc-arrco-website-outage",
+  "title": "Agirc-Arrco pension website outage, Dec 2026",
+  "also_called": [
+    "the Agirc-Arrco site down",
+    "the French pension website outage"
+  ],
+  "subject": {
+    "name": "Agirc-Arrco",
+    "kind": "finance",
+    "about": "Agirc-Arrco is the French supplementary pension scheme for private-sector employees. It pays a pension to about 14 million retirees on top of the basic state pension.",
+    "about_url": "https://fr.wikipedia.org/wiki/Agirc-Arrco"
+  },
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "status": "monitoring",
+  "incident_date": "2026-12-20",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Agirc-Arrco, Info Retraite, Putsch, CESdeFrance, iPhonote or FrenchBreaches.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "The scheme pays about 14 million retirees. How many of them tried to use the website while it was unreachable is not known.",
+  "who_is_affected": "People who need their online Agirc-Arrco account. The fund is reported to say that January pensions are not affected and will be paid from Jan 4, 2027. Outlets give the phone line as 09 70 660 660, on weekdays. Do not follow links in messages offering to unlock your account.",
+  "service": {
+    "state": "down",
+    "claim_id": "c001"
+  },
+  "known": [
+    {
+      "text": "Outlets that tried the Agirc-Arrco website on Dec 27, 2026 could not use it.",
+      "claim_id": "c001"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether there was any attack or intrusion.",
+      "question_id": "q001"
+    },
+    {
+      "text": "When the website will be back.",
+      "question_id": "q003"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has the fund said?",
+      "group": "said",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "lead_image": "laptop-keyboard",
+  "images": [
+    {
+      "title": "A hand on a laptop keyboard",
+      "alt": "A hand pressing a key on a laptop keyboard beside a blank screen.",
+      "caption": "A laptop keyboard. The computer pictured is not involved in this incident.",
+      "credit": "Shixart1985, CC BY 2.0, via Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_hand_rests_on_a_laptop_keyboard,_pressing_a_key.jpg",
+      "rights": "licensed",
+      "id": "laptop-keyboard",
+      "file": "images/laptop-keyboard.jpg",
+      "sha256": "4397e90a65eca03c2d1257ce9469b09f00119920d75ddb129027965ddf5028e7",
+      "width": 1920,
+      "height": 1282
+    }
+  ]
+}
