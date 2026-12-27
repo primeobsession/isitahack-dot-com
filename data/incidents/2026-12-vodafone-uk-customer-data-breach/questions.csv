@@ -1,0 +1,5 @@
+question_id,kind,question_text,state,answer_text,label,claim_ids,rumor_type,what_would_settle_it,opened_at,answered_at
+q001,question,Was Vodafone UK hacked?,answered,"Yes, by its own account: Vodafone says an unauthorised third party accessed limited information about some customers, identified on Dec 22, 2026. It has not said how, by whom or how many.",Confirmed,c001;c002,,,2026-12-27T09:34:41-05:00,2026-12-27T09:34:41-05:00
+q002,rumor,Is Vodafone's data breach email a scam?,answered,"No, the breach notice is real: Vodafone says it notified affected customers directly. Scammers can copy such notices, so use the My Vodafone app or the number on your bill rather than a link in a message.",Confirmed,c001;c005,other,,2026-12-27T09:34:41-05:00,2026-12-27T09:34:41-05:00
+q003,question,Were bank details taken in the Vodafone breach?,open,,Not established,c007,,"Vodafone saying which details were accessed, or a regulator notice.",2026-12-27T09:34:41-05:00,
+q004,question,"Who got into Vodafone, and how?",open,,Not established,c009,,"A further statement from Vodafone, or findings from the police or a regulator.",2026-12-27T09:34:41-05:00,

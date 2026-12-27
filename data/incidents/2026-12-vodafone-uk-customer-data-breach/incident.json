@@ -1,0 +1,88 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-vodafone-uk-customer-data-breach",
+  "title": "Vodafone UK customer data breach, Dec 2026",
+  "also_called": [
+    "the Vodafone cyber attack",
+    "the Vodafone data breach email"
+  ],
+  "subject": {
+    "name": "Vodafone UK",
+    "kind": "telecom",
+    "about": "Vodafone UK is a British mobile and broadband provider. It has been owned since May 2025 by VodafoneThree, part of Vodafone Group.",
+    "about_url": "https://en.wikipedia.org/wiki/Vodafone_UK"
+  },
+  "lead_image": "vodafone-shop",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-22",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Vodafone, VodafoneThree, the Press Association, The Irish News or ISPreview.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "Some customers of one UK mobile and broadband provider. Vodafone has not given a number; the Press Association reports an understanding that it is under 25,000.",
+  "who_is_affected": "Customers Vodafone has emailed. Be wary of calls, texts and emails asking for a PIN, password or bank details, and check your account through the My Vodafone app or the number on your bill. Vodafone says communication services were not affected.",
+  "known": [
+    {
+      "text": "Vodafone says someone without permission accessed limited information about some customers.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Vodafone says it identified the access on Dec 22, 2026 and took the affected systems offline.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many customers are affected. Vodafone has not given a number."
+    },
+    {
+      "text": "Exactly which details were accessed.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Who got in, and how.",
+      "question_id": "q004"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What does it mean for customers?",
+      "group": "effect",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "images": [
+    {
+      "title": "A Vodafone shop in St Austell, Cornwall",
+      "alt": "The front of a high-street shop with a red Vodafone sign above its window.",
+      "caption": "A Vodafone shop in St Austell, Cornwall, in February 2024. The shop is not involved in this incident.",
+      "credit": "Mutney, CC0, via Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Vodafone_shop,_Fore_Street,_St_Austell,_Cornwall_-_February_2024.jpg",
+      "rights": "public-domain",
+      "id": "vodafone-shop",
+      "file": "images/vodafone-shop.jpg",
+      "sha256": "35b85b4ab72835dfd3be503cc679c840b045ef726fafe906de8ba4d764a02330",
+      "width": 1920,
+      "height": 1311
+    }
+  ]
+}
