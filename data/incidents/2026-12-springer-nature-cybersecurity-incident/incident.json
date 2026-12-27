@@ -1,0 +1,102 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-springer-nature-cybersecurity-incident",
+  "title": "Springer Nature cybersecurity incident and site outage, Dec 2026",
+  "also_called": [
+    "the nature.com outage",
+    "the SpringerLink outage"
+  ],
+  "subject": {
+    "name": "Springer Nature",
+    "kind": "online-service",
+    "about": "Springer Nature is a German-British academic publisher. It publishes the journal Nature and runs SpringerLink, where researchers, students and libraries read journals and books.",
+    "about_url": "https://en.wikipedia.org/wiki/Springer_Nature"
+  },
+  "lead_image": "springer-nature-hq",
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "service": {
+    "state": "down",
+    "claim_id": "c003"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-24",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Springer Nature, Nature, SpringerLink, BMC, Research Square, The Next Web, CASRAI, Wikipedia, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "A major international publisher whose journal sites and submission system researchers around the world use. Nobody has said how many people are affected.",
+  "who_is_affected": "Researchers, students, authors and libraries who read or submit papers through Nature, SpringerLink, BMC and related sites. A copy of a paper may be available from a university repository or PubMed Central.",
+  "known": [
+    {
+      "text": "Springer Nature says it is investigating a cybersecurity incident.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says it suspended some systems itself for security reasons.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Nature, SpringerLink, BMC and the submission site were unavailable on Dec 26, 2026.",
+      "claim_id": "c003"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What happened, and whether anyone got in.",
+      "question_id": "q001"
+    },
+    {
+      "text": "Whether data was taken.",
+      "question_id": "q003"
+    },
+    {
+      "text": "When the sites will be back."
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was it a cyberattack?",
+      "group": "attack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is unavailable?",
+      "group": "down",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was any data taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "images": [
+    {
+      "id": "springer-nature-hq",
+      "title": "Springer Nature's Berlin headquarters",
+      "file": "images/springer-nature-hq.jpg",
+      "alt": "The courtyard side of a large office building of white render and red brick under a blue sky with clouds.",
+      "caption": "Springer Nature's headquarters in Berlin, photographed in 2020 (cropped)",
+      "credit": "Lear 21, CC0, via Wikimedia Commons",
+      "rights": "public-domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:SpringerNatureHQ.jpeg",
+      "sha256": "369bb716a01cf6712c2aa2f91e91fa0f30d8d0ac5ef8ebd8031d7461d4304a31",
+      "width": 1280,
+      "height": 780
+    }
+  ]
+}
