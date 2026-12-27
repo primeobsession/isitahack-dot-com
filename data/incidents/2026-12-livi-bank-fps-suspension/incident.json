@@ -1,0 +1,91 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-livi-bank-fps-suspension",
+  "title": "livi bank instant transfer suspension, Hong Kong, Dec 2026",
+  "also_called": [
+    "the livi bank FPS suspension"
+  ],
+  "subject": {
+    "name": "livi bank",
+    "kind": "finance",
+    "about": "livi bank is a digital bank in Hong Kong. Customers use its phone app to save, pay merchants by QR code and send instant transfers.",
+    "about_url": "https://www.livibank.com/our-story/"
+  },
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "service": {
+    "state": "down",
+    "claim_id": "c001"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-25",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by livi bank, HK01, Dimsum Daily, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Local",
+  "size_basis": "One Hong Kong digital bank and its personal customers. The number of customers affected is not known.",
+  "who_is_affected": "Personal customers of livi bank who use FPS, Hong Kong's Faster Payment System, in the livi app. The bank says other banking services are not affected.",
+  "known": [
+    {
+      "text": "livi bank has suspended Faster Payment System transfers for personal customers in its app.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "livi bank says it identified limited unusual activity on its app on Dec 25, 2026.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What the unusual activity was.",
+      "question_id": "q001"
+    },
+    {
+      "text": "Whether anyone got into the bank's systems or customers' accounts.",
+      "question_id": "q001"
+    },
+    {
+      "text": "When instant transfers will be back."
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What is not working?",
+      "group": "down",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has livi bank said about why?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "images": [
+    {
+      "id": "livi-notice",
+      "title": "livi bank's notice about the suspension",
+      "file": "images/livi-notice.jpg",
+      "alt": "The livi bank website with a notice of the temporary suspension of the Faster Payment System function on the livi app.",
+      "caption": "Screenshot of livi bank's notice, read December 27, 2026 (Hong Kong time)",
+      "credit": "livi bank, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "39afcc3844e0fab34581c43fd397177cc40b62c155b4b280e997ac35683f0a71",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "lead_image": "livi-notice"
+}
