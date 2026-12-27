@@ -1,0 +1,87 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-university-of-arizona-cybersecurity-incident",
+  "title": "University of Arizona cybersecurity incident, Dec 2026",
+  "also_called": [
+    "the U of A email outage",
+    "the Arizona NetID shutdown"
+  ],
+  "subject": {
+    "name": "University of Arizona",
+    "kind": "network",
+    "about": "The University of Arizona is a public research university established in 1885. It is the land-grant university of the state of Arizona.",
+    "about_url": "https://www.arizona.edu/about"
+  },
+  "lead_image": "old-main",
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "status": "monitoring",
+  "incident_date": "2026-12-24",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the University of Arizona, the Arizona Board of Regents, Microsoft, AZFamily or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Local",
+  "size_basis": "One university. It has shut off the systems that need a university sign-in, including email. It has not said how many people that reaches or whether any information was taken.",
+  "service": {
+    "state": "down",
+    "claim_id": "c002"
+  },
+  "who_is_affected": "Students and staff who sign in with a University of Arizona NetID. The university asks them to report suspicious email activity, or Duo two-factor prompts they did not start, to its security team.",
+  "known": [
+    {
+      "text": "The university says it is addressing a cybersecurity incident that happened on Thursday, Dec 24, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says it has removed access to systems that need a NetID and password, including Microsoft 365 email and Teams.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether someone got into the university's systems.",
+      "question_id": "q001"
+    },
+    {
+      "text": "Whether any personal or research information was taken.",
+      "question_id": "q002"
+    },
+    {
+      "text": "When access will return.",
+      "question_id": "q003"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "images": [
+    {
+      "id": "old-main",
+      "title": "Old Main, University of Arizona",
+      "file": "images/old-main.jpg",
+      "alt": "A red brick building with a central tower, wide porches and a staircase, with palm trees and flower beds in front under a blue sky.",
+      "caption": "Old Main on the University of Arizona campus in Tucson, photographed in May 2019",
+      "credit": "Michael Barera, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "sha256": "fc042486bf8c8e73741d92ecbc7f61ea073b54942f1c5d303650054c576224ef",
+      "width": 1920,
+      "height": 1280,
+      "source_url": "https://commons.wikimedia.org/wiki/File:University_of_Arizona_May_2019_09_(Old_Main).jpg"
+    }
+  ]
+}
