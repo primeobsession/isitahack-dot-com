@@ -1,0 +1,86 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-toss-employee-data-leak",
+  "title": "Toss staff data leak, South Korea, Dec 2026",
+  "also_called": [
+    "the Toss employee information leak"
+  ],
+  "subject": {
+    "name": "Toss",
+    "kind": "finance",
+    "about": "Toss is a South Korean financial app run by Viva Republica. People use it to send money and for banking, investing and other services; the company says it passed 30 million sign-ups in 2025.",
+    "about_url": "https://toss.im/company"
+  },
+  "lead_image": "toss-notice",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-24",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Toss, Viva Republica, Nightfall, South Korea's Personal Information Protection Commission, the Korea Internet and Security Agency or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Local",
+  "size_basis": "Staff of one company group and of firms that work with it, 4,507 people according to news reports. Toss says it has found no sign its app or financial systems were breached.",
+  "who_is_affected": "Staff of Toss affiliates and partner companies. Toss asks them not to open or answer messages or calls of unclear origin, and not to give out passwords or verification codes, because the leaked details could be used for phishing.",
+  "known": [
+    {
+      "text": "Toss says an attacker reached its internal work tools on Dec 24, 2026, using an access key stolen from a security vendor.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "It says names, company email addresses and profile photos of affiliate and partner staff were among the data that leaked.",
+      "claim_id": "c004"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who got in.",
+      "question_id": "q004"
+    },
+    {
+      "text": "The number of people affected, from Toss itself."
+    },
+    {
+      "text": "Whether the leaked details have been misused."
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What information leaked?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "images": [
+    {
+      "id": "toss-notice",
+      "title": "Screenshot of Toss's notice",
+      "file": "images/toss-notice.jpg",
+      "alt": "The top of a Toss web page dated Dec 27, 2026, with a Korean heading announcing a leak of personal information of employees and partner employees.",
+      "caption": "Screenshot of Toss's notice, Dec 27, 2026",
+      "credit": "Toss, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "sha256": "aaf4ac108bbd1b845e3969c4b4c2335d2f637fcafa7b33d25cbf8a1c8e64c4e0",
+      "width": 1600,
+      "height": 800,
+      "source_id": "s001"
+    }
+  ]
+}
