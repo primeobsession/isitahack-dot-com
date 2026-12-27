@@ -1,0 +1,97 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-hamagakuen-mypage-data-breach",
+  "title": "Hamagakuen member site data breach, Japan, Dec 2026",
+  "also_called": [
+    "the Hama Gakuen My Page leak"
+  ],
+  "subject": {
+    "name": "Hamagakuen",
+    "kind": "other",
+    "about": "Hamagakuen is a Japanese cram school that prepares children for junior high school entrance exams. It has taught since 1959, with classrooms mainly in the Kinki region and a web school.",
+    "about_url": "https://www.hamagakuen.co.jp/company/"
+  },
+  "lead_image": "hama-notice",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-24",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Hamagakuen, Japan's Personal Information Protection Commission or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "One cram school with classrooms in several parts of Japan. It says phone numbers and family relationship details for up to about 270,000 people leaked.",
+  "service": {
+    "state": "down",
+    "claim_id": "c007"
+  },
+  "who_is_affected": "People who have given Hamagakuen their details, including former pupils' families and people who never used its My Page site. It says it will never ask by phone, email or text for passwords, card numbers or payments; if unsure, hang up and call your classroom.",
+  "known": [
+    {
+      "text": "Hamagakuen says an outside party got into its My Page member site on Dec 24, 2026, and took information.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says phone numbers and family relationship details for up to about 270,000 people leaked.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "It says about 66,000 of those also had names and login IDs exposed.",
+      "claim_id": "c003"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who got in.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Exactly which people are affected. The school says it is still identifying them."
+    },
+    {
+      "text": "Whether the leaked information has been misused."
+    },
+    {
+      "text": "When the My Page site will reopen."
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What information leaked?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "images": [
+    {
+      "id": "hama-notice",
+      "title": "Screenshot of Hamagakuen's notice",
+      "file": "images/hama-notice.jpg",
+      "alt": "The top of a Hamagakuen web page dated December 27, 2026, with a Japanese heading apologising for and reporting a personal information leak caused by unauthorised access.",
+      "caption": "Screenshot of Hamagakuen's notice, Dec 27, 2026",
+      "credit": "Hamagakuen, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "sha256": "0e284c7916bd9eb096295a7d783c8a0852ea0a7b804ab2d8e4804425acc96f02",
+      "width": 1600,
+      "height": 800,
+      "source_id": "s001"
+    }
+  ]
+}
