@@ -43,8 +43,8 @@
       "claim_id": "c003"
     },
     {
-      "text": "Police detained six people for questioning, with no formal arrests as of Dec 21, 2026, and had frozen about Rs 15 crore.",
-      "claim_id": "c012"
+      "text": "Police arrested a couple in connection with the theft on Dec 27, 2026.",
+      "claim_id": "c015"
     }
   ],
   "not_known": [
@@ -53,7 +53,7 @@
       "question_id": "q003"
     },
     {
-      "text": "How much of the stolen money, beyond the roughly Rs 15 crore frozen, can be recovered.",
+      "text": "How much of the stolen money can be recovered; about Rs 20 crore was reported frozen on Dec 27, 2026.",
       "question_id": "q004"
     },
     {
@@ -75,10 +75,10 @@
       "claim_id": "c002"
     },
     {
-      "value": "~Rs 15 crore",
+      "value": "~Rs 20 crore",
       "label": "Frozen so far",
-      "detail": "Police, Dec 22, 2026",
-      "claim_id": "c013"
+      "detail": "Madhyamam, Dec 27, 2026",
+      "claim_id": "c016"
     }
   ],
   "images": [
@@ -97,15 +97,62 @@
     }
   ],
   "sections": [
-    { "type": "claims", "title": "Was Bank of Maharashtra hit by a cyberattack?", "group": "hack", "open": true },
-    { "type": "questions", "title": "Questions people are asking", "open": true },
-    { "type": "claims", "title": "Whose money was taken?", "group": "money", "open": true },
-    { "type": "claims", "title": "How was it done?", "group": "how", "open": true },
-    { "type": "claims", "title": "Are ordinary customers affected?", "group": "who", "open": true },
-    { "type": "claims", "title": "What does the bank say about its services?", "group": "impact", "open": true },
-    { "type": "claims", "title": "What are the police doing?", "group": "response", "open": true },
-    { "type": "claims", "title": "What is still not known?", "group": "open", "open": true },
-    { "type": "claims", "title": "About Bank of Maharashtra", "group": "about", "open": true },
-    { "type": "timeline", "title": "Timeline of the Bank of Maharashtra cyberattack" }
+    {
+      "type": "claims",
+      "title": "Was Bank of Maharashtra hit by a cyberattack?",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Whose money was taken?",
+      "group": "money",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How was it done?",
+      "group": "how",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Are ordinary customers affected?",
+      "group": "who",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What does the bank say about its services?",
+      "group": "impact",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What are the police doing?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is still not known?",
+      "group": "open",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "About Bank of Maharashtra",
+      "group": "about",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Bank of Maharashtra cyberattack"
+    }
   ]
 }
