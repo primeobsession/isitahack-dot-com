@@ -17,7 +17,7 @@
   "answer_group": "hack-stated",
   "status": "monitoring",
   "incident_date": "2026-12-10",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Meitetsu Kanko Service, Nagoya Railroad, Aichi Prefecture, Tokai TV, Yahoo! News Japan, TechnoEdge, ScanNetSecurity, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Meitetsu Kanko Service, Nagoya Railroad, Aichi Prefecture, Mie Prefecture, Dokkyo University, Tokai TV, Yahoo! News Japan, TechnoEdge, ScanNetSecurity, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
@@ -27,7 +27,7 @@
   },
   "size": "Large",
   "size_basis": "Meitetsu Kanko Service says the data it is investigating comes to up to about 4 million records registered on its travel booking site since 2008, passport numbers included. It has not said how many people that is or how much data actually left its systems.",
-  "who_is_affected": "People who registered to book online with Meitetsu World Travel, joined programmes it ran for Aichi, Gifu, Niigata, Tohnoh Railway and others, or applied for Nagoya Railroad tours at stations. Online booking restarted on Dec 25, 2026; members must reset passwords first.",
+  "who_is_affected": "People who registered to book online with Meitetsu World Travel, joined programmes it ran for Aichi, Gifu, Niigata, Dokkyo University and others, or applied for Nagoya Railroad tours at stations. Mie says data on three subsidy applicants leaked. Members must reset passwords to book online.",
   "known": [
     {
       "text": "Meitetsu Kanko Service (Meitetsu World Travel) says its travel booking website was accessed without authorisation on Dec 10, 2026.",
