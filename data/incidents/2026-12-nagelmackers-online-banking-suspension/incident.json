@@ -1,0 +1,92 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-nagelmackers-online-banking-suspension",
+  "title": "Nagelmackers online banking suspension, Dec 2026",
+  "also_called": [
+    "the Banque Nagelmackers outage"
+  ],
+  "subject": {
+    "name": "Nagelmackers",
+    "kind": "finance",
+    "about": "Nagelmackers is a private bank in Belgium, headquartered in Brussels. It traces its history to 1747.",
+    "about_url": "https://en.wikipedia.org/wiki/Banque_Nagelmackers"
+  },
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "service": {
+    "state": "down",
+    "claim_id": "c001"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-27",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Nagelmackers, Bank Van Breda or Delen Private Bank.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Local",
+  "size_basis": "One Belgian private bank and its customers. The bank has not said how many are affected.",
+  "who_is_affected": "Nagelmackers customers who use its website or online services. The bank says online payments may also be disrupted. It warns customers not to act on unusual requests to make transactions by phone, WhatsApp, text message or other channels, and to ask their usual contact at the bank if in doubt.",
+  "known": [
+    {
+      "text": "Nagelmackers has temporarily suspended access to its website.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The bank says online payment services may also be disrupted.",
+      "claim_id": "c003"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether there was any attack on the bank.",
+      "question_id": "q001"
+    },
+    {
+      "text": "Whether money or customer data was taken.",
+      "question_id": "q003"
+    },
+    {
+      "text": "When the website will be back.",
+      "question_id": "q004"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What about other Belgian banks?",
+      "group": "others",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "lead_image": "notice",
+  "images": [
+    {
+      "title": "Nagelmackers's notice",
+      "alt": "A notice in Dutch and French headed by the words that customers' safety is the bank's priority, with the Nagelmackers logo.",
+      "caption": "Screenshot of Nagelmackers's notice, Dec 27, 2026",
+      "credit": "Nagelmackers, screenshot by isitahack.com",
+      "source_id": "s001",
+      "rights": "screenshot",
+      "id": "notice",
+      "file": "images/notice.jpg",
+      "sha256": "df9f7b823132988de826a646b0fa0ff9f4ba1444e6a5971dbf5129c29c40460b",
+      "width": 1600,
+      "height": 800
+    }
+  ]
+}
