@@ -1,0 +1,6 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-11-28,,,approximate,"First unauthorised access to the monitoring system, by the company's estimate",c003,
+t002,2026-12-01,,,stated,A plugin is added to the system to try to get cloud login details,c005,
+t003,2026-12-17,,,stated,Suspicious operations to take log data are seen from this day to Dec 21,c004,
+t004,2026-12-24,,,stated,The company confirms the access and stops the system,c002,
+t005,2026-12-27,,,stated,Credit Saison and UC Card publish notices,c001,

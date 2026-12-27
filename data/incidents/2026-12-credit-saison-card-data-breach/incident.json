@@ -1,0 +1,84 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-credit-saison-card-data-breach",
+  "title": "Saison Card and UC Card data leak warning, Dec 2026",
+  "also_called": [
+    "the Credit Saison data breach",
+    "the Saison Card unauthorised access"
+  ],
+  "subject": {
+    "name": "Credit Saison",
+    "kind": "finance",
+    "about": "Credit Saison is a Japanese financial company that issues the Saison Card credit card.",
+    "about_url": "https://en.wikipedia.org/wiki/Credit_Saison"
+  },
+  "lead_image": "notice",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-11-28",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Credit Saison, UC Card, CNET Japan or Business+IT.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "Customers of one Japanese card company and of UC cards it helps run. The company has listed counts of items that may have leaked, not a total number of people.",
+  "who_is_affected": "Saison Card holders and holders of UC cards issued by the UC Card group. Some users have to log in again. Be wary of emails, texts and calls claiming to be from the company, and use the official app or website rather than links in messages.",
+  "known": [
+    {
+      "text": "Credit Saison says a third party got into an internal system it uses to monitor its other systems, and took log data.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Credit Saison says it found the intrusion on Dec 24, 2026 and stopped the system.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many people are affected. The company's counts overlap and are not a total."
+    },
+    {
+      "text": "Who got in.",
+      "question_id": "q004"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What information may have leaked?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "images": [
+    {
+      "title": "Credit Saison's notice about the unauthorised access",
+      "alt": "The top of a Japanese web page with the Saison Card logo and the heading of a notice about unauthorised access, dated December 27, 2026.",
+      "caption": "Screenshot of Credit Saison's notice, Dec 27, 2026",
+      "credit": "Credit Saison, screenshot by isitahack.com",
+      "source_id": "s001",
+      "rights": "screenshot",
+      "id": "notice",
+      "file": "images/notice.jpg",
+      "sha256": "1c6a6c1b06bae98d863414eca441bc9871fa624e7a167bd151f10d5308fa0c87",
+      "width": 1600,
+      "height": 800
+    }
+  ]
+}
