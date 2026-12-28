@@ -1,0 +1,7 @@
+question_id,kind,question_text,state,answer_text,label,claim_ids,rumor_type,what_would_settle_it,opened_at,answered_at
+q001,question,Was MyHome.ie hacked?,answered,"Yes, by its own account: MyHome.ie says users' details, including names and email addresses, were accessed without authorisation and then used to send fake emails in its name. The website was taken down as a precaution.",Confirmed,c001;c002;c005,,,2026-12-28T09:28:24-05:00,2026-12-28T09:28:24-05:00
+q002,question,Is the email from MyHome genuine?,answered,"Treat it with care: MyHome.ie says fraudulent emails posing as MyHome have been sent, and asks people not to click suspicious links, open attachments or share personal or banking details.",Confirmed,c002;c003,,,2026-12-28T09:28:24-05:00,2026-12-28T09:28:24-05:00
+q003,question,How many people are affected?,open,,Not established,c007;c001,,A figure from MyHome.ie or the Data Protection Commission.,2026-12-28T09:28:24-05:00,
+q004,question,When will MyHome.ie be back?,open,,Not established,c003;c005,,"The website working again, or a date from the company.",2026-12-28T09:28:24-05:00,
+q005,question,"How did the attacker get in, and who was it?",open,,Not established,c004;c001,,"Findings from MyHome.ie's review, the regulator or police.",2026-12-28T09:28:24-05:00,
+q006,question,Were bank or card details taken from MyHome.ie?,open,,Not established,c008,,A statement from the company or the regulator on exactly which details were accessed.,2026-12-28T09:28:24-05:00,

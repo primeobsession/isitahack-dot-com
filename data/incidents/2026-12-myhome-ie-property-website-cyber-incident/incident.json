@@ -1,0 +1,93 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-myhome-ie-property-website-cyber-incident",
+  "title": "MyHome.ie cyber incident and website shutdown, Ireland, Dec 2026",
+  "also_called": [
+    "MyHome phishing emails",
+    "MyHome.ie data breach"
+  ],
+  "subject": {
+    "name": "MyHome.ie",
+    "kind": "online-service",
+    "about": "MyHome.ie is an Irish online property platform, owned by The Irish Times group, through which people make enquiries about properties.",
+    "about_url": "https://rte.ie/news/business/2026/1228/1604154-myhome-website"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c003"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-26",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by MyHome.ie, The Irish Times, the Data Protection Commission or RTÉ.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "A national property website whose whole site was taken offline. MyHome.ie has not said how many people's details were accessed.",
+  "who_is_affected": "People who made property enquiries through MyHome.ie may have had their names and email addresses accessed, and some were sent fake emails posing as MyHome. MyHome.ie says not to click links, open attachments or share personal or banking details in response.",
+  "known": [
+    {
+      "text": "MyHome.ie says details that users gave when enquiring about properties were accessed without authorisation.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "MyHome.ie's website showed a phishing warning and said it was temporarily unavailable on Dec 28, 2026.",
+      "claim_id": "c003"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many people's details were accessed.",
+      "question_id": "q003"
+    },
+    {
+      "text": "When the website will return.",
+      "question_id": "q004"
+    },
+    {
+      "text": "How the details were accessed, and by whom.",
+      "question_id": "q005"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What information or systems were reached?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "lead_image": "myhome-notice",
+  "images": [
+    {
+      "id": "myhome-notice",
+      "file": "images/myhome-notice.jpg",
+      "title": "MyHome.ie's notice",
+      "alt": "A blue page headed Phishing Email Warning, saying the MyHome.ie website is temporarily unavailable.",
+      "caption": "Screenshot of MyHome.ie's notice, Dec 28, 2026",
+      "credit": "MyHome.ie, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "39957c878e7a787802df00d44aaffbbf13d73d043426a4ce999a5040e3068f13",
+      "width": 1600,
+      "height": 800
+    }
+  ]
+}
