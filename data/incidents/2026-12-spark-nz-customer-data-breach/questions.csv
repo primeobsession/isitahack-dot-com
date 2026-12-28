@@ -1,0 +1,5 @@
+question_id,kind,question_text,state,answer_text,label,claim_ids,rumor_type,what_would_settle_it,opened_at,answered_at
+q001,question,Was Spark hacked and customer information taken?,answered,"Yes, by its own account: Spark says information from around 85,000 customers was accessed without authorisation. It has not said how this happened or who did it.",Confirmed,c001,,,2026-12-28T01:42:05-05:00,2026-12-28T01:42:05-05:00
+q002,question,Were Spark passwords or bank details exposed?,answered,"No, according to Spark: it says card and banking details, passwords and identity documents were not involved. Nobody outside the company has confirmed that.",Reported,c003,,,2026-12-28T01:42:05-05:00,2026-12-28T01:42:05-05:00
+q003,question,Are the Spark and Skinny websites working again?,answered,Yes: Spark says both were restored on the evening of Dec 26.,Confirmed,c006,,,2026-12-28T01:42:05-05:00,2026-12-28T01:42:05-05:00
+q004,question,"Who was behind the Spark breach, and how did they get in?",open,,Not established,c001,,"An account from Spark of how the access happened, or findings from the police or a regulator.",2026-12-28T01:42:05-05:00,
