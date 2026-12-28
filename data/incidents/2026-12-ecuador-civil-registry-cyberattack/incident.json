@@ -1,0 +1,109 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-ecuador-civil-registry-cyberattack",
+  "title": "Ecuador Civil Registry cyberattack and ID service outage, Dec 2026",
+  "also_called": [
+    "the Registro Civil hack",
+    "ataque al Registro Civil"
+  ],
+  "subject": {
+    "name": "Registro Civil",
+    "kind": "government",
+    "about": "Ecuador's Civil Registry (Registro Civil) is the government office that issues the country's national identity cards and passports.",
+    "about_url": "https://www.registrocivil.gob.ec/emision-de-documentos-de-identidad/"
+  },
+  "incident_type": "attack",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c002"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-26",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Ecuador's Civil Registry, the Banco Central del Ecuador, Primicias, El Comercio, Extra, Metro Ecuador or Notimundo.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Nation-level",
+  "size_basis": "The office that issues every Ecuadorian's identity card and passport suspended those services across the country and at consulates abroad.",
+  "who_is_affected": "Anyone who needs an ID card, passport or other registry service from Ecuador, at home or at a consulate. Expired ID cards stay valid until Jan 31, 2027. Some electronic signature procedures and checks that rely on the registry are also disrupted.",
+  "known": [
+    {
+      "text": "The Civil Registry says a cyberattack hit its systems in the early hours of Dec 26.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It suspended ID card, passport and other registry services, while birth and death registrations continue.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Expired identity cards remain valid until Jan 31, 2027.",
+      "claim_id": "c003"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether citizens' data was taken.",
+      "question_id": "q002"
+    },
+    {
+      "text": "When services will return.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Who carried out the attack, and how.",
+      "question_id": "q004"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was personal data taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What else is disrupted?",
+      "group": "effects",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "lead_image": "registro-civil-quito",
+  "images": [
+    {
+      "id": "registro-civil-quito",
+      "title": "The Civil Registry headquarters building in Quito",
+      "alt": "A tall white and glass office building with a sign reading Edificio La Previsora.",
+      "caption": "The building at Av. Amazonas in Quito that houses the Civil Registry's headquarters, photographed in January 2017. Cropped at the bottom.",
+      "credit": "Agencia de Noticias ANDES, CC BY-SA 2.0, via Wikimedia Commons (cropped)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:REGISTRO_CIVIL_(32724494586).jpg",
+      "file": "images/registro-civil-quito.jpg",
+      "rights": "licensed",
+      "width": 1280,
+      "height": 805,
+      "sha256": "31c3101210d126aea294d45a63807ea51fe3d7d2d4d5676e908518e2b4792517"
+    }
+  ]
+}
