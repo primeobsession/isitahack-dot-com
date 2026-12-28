@@ -17,16 +17,16 @@
   "status": "monitoring",
   "incident_date": "2026-12-27",
   "service": {
-    "state": "down",
-    "claim_id": "c003"
+    "state": "partly-back",
+    "claim_id": "c013"
   },
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Indonesia's Ministry of Home Affairs, Dukcapil, the Seruyan or Bogor civil registry offices, the Badung, Makassar or Lampung offices, Borneonews, Bali Tribune, Berandasulsel, Kupas Tuntas, Radar Bogor, Prokalteng or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Indonesia's Ministry of Home Affairs, Dukcapil, the Seruyan or Bogor civil registry offices, the Badung, Makassar or Lampung offices, Borneonews, Bali Tribune, Berandasulsel, Kupas Tuntas, Radar Bogor, Prokalteng, Pontianak Post, Jawa Pos or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Nation-level",
-  "size_basis": "The civil registry is a national government service. Local officials are quoted saying the central system is down across Indonesia.",
-  "who_is_affected": "People who need identity cards, family cards, or birth, death or marriage certificates. Local officials said on Dec 28 that the central system was down nationwide; some offices were still taking paperwork to process later.",
+  "size_basis": "The civil registry is a national government service. Local officials are quoted saying the central system was down across Indonesia on Dec 28, 2026.",
+  "who_is_affected": "People who need identity cards, family cards, or birth, death or marriage certificates. The director general is quoted saying that on the evening of Dec 28, 2026, 124 of 514 district and city offices were still not providing services; some offices were taking paperwork to process later.",
   "lead_image": "notice",
   "images": [
     {
@@ -51,8 +51,7 @@
   ],
   "not_known": [
     {
-      "text": "Whether the ministry will confirm ransomware and a nationwide stop.",
-      "question_id": "q001"
+      "text": "How the attackers got in."
     },
     {
       "text": "Whether any population data was taken.",
@@ -63,7 +62,7 @@
       "question_id": "q004"
     },
     {
-      "text": "When all offices will be back."
+      "text": "When the remaining district and city offices will be back."
     }
   ],
   "sections": [
