@@ -1,0 +1,109 @@
+{
+  "title": "Ansible Galaxy security incident and outage, Dec 2026",
+  "also_called": [
+    "the Ansible Galaxy breach",
+    "the galaxy.ansible.com outage"
+  ],
+  "subject": {
+    "name": "Ansible Galaxy",
+    "kind": "online-service",
+    "about": "Ansible Galaxy is a free website where people find, download and share ready-made code for Ansible, a tool used to set up and manage servers and other computer systems.",
+    "about_url": "https://docs.ansible.com/projects/ansible/latest/galaxy/user_guide.html"
+  },
+  "incident_type": "attack",
+  "answer_group": "hack-reported",
+  "service": {
+    "state": "down",
+    "claim_id": "c002"
+  },
+  "incident_date": "2026-12-26",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Ansible community, Red Hat, IBM, Lava, TNW, Hacker News, Microsoft, NVIDIA, Oracle, Palo Alto Networks or Datadog.",
+  "size": "Regional",
+  "size_basis": "A shared library of code used by many organisations. How far the incident reaches is not known: nobody has said whether any code was changed.",
+  "who_is_affected": "People and organisations that download Ansible code from Galaxy cannot do so from the site while it is offline. Lava, the security firm that reported an intrusion, advises checking anything downloaded since Dec 7, 2026, including through a mirror or cache.",
+  "known": [
+    {
+      "text": "The Ansible community team says it is aware of a security incident related to Ansible Galaxy.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The team says the site has been taken offline and will stay offline during the investigation.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether any code on Galaxy was changed.",
+      "question_id": "q002"
+    },
+    {
+      "text": "When the site will be back.",
+      "question_id": "q003"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 26",
+      "label": "when the outage notice was first posted",
+      "detail": "Ansible forum, 2026",
+      "claim_id": "c002"
+    },
+    {
+      "value": "Dec 7",
+      "label": "when Lava says the attack took place",
+      "detail": "Lava's account, not confirmed by the team",
+      "claim_id": "c005"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was any code tampered with?",
+      "group": "code",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who uses Ansible Galaxy, and were they affected?",
+      "group": "users",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "lead_image": "notice",
+  "images": [
+    {
+      "id": "notice",
+      "title": "The Ansible team's notice",
+      "alt": "A notice on the Ansible Forum saying galaxy.ansible.com is down and that there has been a security incident.",
+      "caption": "Screenshot of the Ansible team's notice on its forum, Dec 28, 2026",
+      "credit": "Ansible Community Forum, screenshot by isitahack.com",
+      "file": "images/notice.jpg",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "width": 1600,
+      "height": 800,
+      "sha256": "990a377421f1d9d26f195d6c94afcacc2f5cafd621fa297b51442a1a67d3206f"
+    }
+  ],
+  "verdict": null,
+  "verdict_approved_at": null,
+  "status": "monitoring",
+  "format_version": 1,
+  "slug": "2026-12-ansible-galaxy-security-incident",
+  "main_question_id": "q001"
+}
