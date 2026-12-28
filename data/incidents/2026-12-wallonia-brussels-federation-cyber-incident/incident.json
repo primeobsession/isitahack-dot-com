@@ -1,0 +1,98 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-wallonia-brussels-federation-cyber-incident",
+  "title": "Wallonia-Brussels Federation cybersecurity incident, Belgium, Dec 2026",
+  "also_called": [
+    "the FWB cyber incident",
+    "Fédération Wallonie-Bruxelles incident"
+  ],
+  "subject": {
+    "name": "Wallonia-Brussels",
+    "kind": "government",
+    "about": "The Wallonia-Brussels Federation is one of Belgium's three communities. It runs matters such as education, culture and sport for some 4.6 million French speakers in Brussels and Wallonia.",
+    "about_url": "https://www.wbi.be/fr/federation-wallonie-bruxelles"
+  },
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "incident_date": "2026-12-27",
+  "service": {
+    "state": "down",
+    "claim_id": "c002"
+  },
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Wallonia-Brussels Federation, ETNIC, RTBF, Belga or RTL.",
+  "size": "Regional",
+  "size_basis": "A government serving French speakers in Brussels and Wallonia. It says several IT infrastructures are disrupted; which services, and how many people, has not been published.",
+  "who_is_affected": "People who use the Federation's online services, which have not been listed. The government says pay for civil servants and teachers is not threatened.",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "known": [
+    {
+      "text": "The Federation's government says it is facing a major cybersecurity incident, detected on Dec 27.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says some services are unavailable or hard to reach.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether anyone got into its systems, and what caused the incident."
+    },
+    {
+      "text": "Whether any data was taken.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Which services are affected and when they will be back.",
+      "question_id": "q004"
+    }
+  ],
+  "lead_image": "surlet",
+  "images": [
+    {
+      "id": "surlet",
+      "title": "Place Surlet de Chokier, Brussels",
+      "alt": "A modern stone and glass government building behind a statue holding a flag, on a sunny square in Brussels.",
+      "caption": "Place Surlet de Chokier in Brussels, a seat of the Federation's government, in 2017. The building is not known to be affected.",
+      "credit": "Edison McCullen, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Place_Surlet_de_Chokier.jpg",
+      "file": "images/surlet-de-chokier.jpg",
+      "sha256": "816ba2bb7f2b80f73528ad436c66a0f9bc86aa1545839d5a6eb195baa639db07",
+      "width": 1920,
+      "height": 1282
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Are the services back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was it a cyberattack?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ]
+}
