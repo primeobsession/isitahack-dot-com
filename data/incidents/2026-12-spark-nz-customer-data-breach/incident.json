@@ -1,0 +1,103 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-spark-nz-customer-data-breach",
+  "title": "Spark New Zealand customer data breach, Dec 2026",
+  "also_called": [
+    "the Spark data breach",
+    "the Spark and Skinny breach"
+  ],
+  "subject": {
+    "name": "Spark",
+    "kind": "telecom",
+    "about": "Spark is a New Zealand telecommunications company that provides mobile, broadband, phone and digital services to households, businesses and government.",
+    "about_url": "https://en.wikipedia.org/wiki/Spark_New_Zealand"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "back",
+    "claim_id": "c006"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-26",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Spark, Skinny, 1News or Chris Lynch Media.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "A national New Zealand telecommunications company. Spark says information from around 85,000 customers was accessed.",
+  "who_is_affected": "Around 85,000 customers, by Spark's count. Spark says it is contacting them directly. Its statement, as reported, does not say how many are Skinny customers.",
+  "known": [
+    {
+      "text": "Spark says information from around 85,000 customers was accessed without authorisation.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It included names, email addresses, phone numbers and Spark account numbers, and for around 2,000 people a physical address.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "The Spark and Skinny websites were taken offline on Dec 26 and restored the same evening.",
+      "claim_id": "c006"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How the access happened and who was behind it.",
+      "question_id": "q004"
+    }
+  ],
+  "figures": [
+    {
+      "value": "~85,000",
+      "label": "customers whose information was accessed",
+      "detail": "Spark's statement",
+      "claim_id": "c001"
+    },
+    {
+      "value": "~2,000",
+      "label": "whose addresses were also accessed",
+      "detail": "Spark's statement",
+      "claim_id": "c002"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What information was involved?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "lead_image": "spark",
+  "images": [
+    {
+      "title": "A Spark store",
+      "alt": "The front of a Spark store on a city street, with orange Spark signs and a window display.",
+      "caption": "A Spark store in Dunedin, New Zealand, photographed on May 19, 2026. The photograph is not of the incident.",
+      "credit": "Andykatib, CC0, via Wikimedia Commons",
+      "rights": "public-domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Spark_telecoms_store_Dunedin,_19_May_2026.jpg",
+      "id": "spark",
+      "file": "images/spark.jpg",
+      "sha256": "4ad4ccdb7e9714ba31b6a056e62306380a48e2f12e4abf9de6c6a279b60dc5fa",
+      "width": 1920,
+      "height": 1083
+    }
+  ]
+}
