@@ -1,0 +1,92 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-jt-banka-cyberattack",
+  "title": "J&T Banka cyberattack, Czech Republic and Slovakia, Dec 2026",
+  "also_called": [
+    "the J&T Banka attack"
+  ],
+  "subject": {
+    "name": "J&T Banka",
+    "kind": "finance",
+    "about": "J&T Banka is a bank based in Prague, part of the J&T Finance Group. It offers private, investment, corporate and retail banking, and also operates in Slovakia and other countries.",
+    "about_url": "https://cs.wikipedia.org/wiki/J%26T_Banka"
+  },
+  "incident_type": "attack",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-25",
+  "service": {
+    "state": "down",
+    "claim_id": "c003"
+  },
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by J&T Banka, J&T Finance Group, Penta Bank, Roklen, Newstream, Lupa.cz, ČT24, ČTK or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "A bank serving about 120,000 clients in the Czech Republic and Slovakia, all of them hit by the limits on online banking, according to reports of what the bank said.",
+  "who_is_affected": "J&T Banka clients in the Czech Republic and Slovakia cannot use online or mobile banking as usual, and outgoing payments are held up. Cards still work. The bank asks clients to be wary of unusual calls, emails and texts and not to share login or authorisation details.",
+  "lead_image": "notice",
+  "images": [
+    {
+      "id": "notice",
+      "file": "images/notice.jpg",
+      "rights": "screenshot",
+      "title": "J&T Banka's press release",
+      "alt": "The top of J&T Banka's press release dated Dec 27, 2026, in Czech, headed by the bank's name and saying it limited some services because of cyberattacks.",
+      "caption": "Screenshot of J&T Banka's press release, Dec 27, 2026.",
+      "credit": "J&T Banka, screenshot by isitahack.com",
+      "source_id": "s001",
+      "sha256": "5eb1cd7a3665bb3ebd06f4ac4e31e819cf0d693ea7715352ed85be1bd44715df",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "known": [
+    {
+      "text": "J&T Banka says it has faced cyberattacks.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The bank says some clients' personal data was accessed without authorisation.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Online and mobile banking and transaction processing have been limited.",
+      "claim_id": "c003"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whose data was accessed, and which data."
+    },
+    {
+      "text": "Who attacked the bank and how.",
+      "question_id": "q005"
+    },
+    {
+      "text": "When services will be restored."
+    },
+    {
+      "text": "Whether it is connected to problems at other Czech financial firms.",
+      "question_id": "q006"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ]
+}
