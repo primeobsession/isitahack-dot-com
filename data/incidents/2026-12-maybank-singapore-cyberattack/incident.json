@@ -1,0 +1,134 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-maybank-singapore-cyberattack",
+  "title": "Maybank Singapore web banking cyberattack, Dec 2026",
+  "also_called": [
+    "the Maybank2u SG breach",
+    "the Maybank Singapore hack"
+  ],
+  "subject": {
+    "name": "Maybank Singapore",
+    "kind": "finance",
+    "about": "Maybank (Malayan Banking Berhad) is a Malaysian bank whose main home markets are Malaysia, Singapore and Indonesia. Maybank2u SG is its web banking service in Singapore.",
+    "about_url": "https://en.wikipedia.org/wiki/Maybank"
+  },
+  "incident_type": "attack",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c003"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-24",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Maybank, the Monetary Authority of Singapore, the Cyber Security Agency of Singapore, the Singapore Police Force, The Edge Malaysia, Sinar Daily, Bernama, The Straits Times or Yahoo.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "A major bank: about 1,160 customers affected, money taken from 138 accounts, and web banking suspended for all of its Singapore users.",
+  "who_is_affected": "Maybank Singapore customers. The bank says it has contacted those whose accounts were affected. All customers are without web banking for now and face lower transfer limits.",
+  "known": [
+    {
+      "text": "Maybank Singapore says a cybersecurity incident led to unauthorised activity on some customers' accounts.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says S$227,000 was transferred without authorisation from 138 customers.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Maybank2u SG web banking has been suspended since Dec 25.",
+      "claim_id": "c003"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How the attackers moved the money, and who they are.",
+      "question_id": "q004"
+    },
+    {
+      "text": "When web banking will return."
+    }
+  ],
+  "figures": [
+    {
+      "value": "S$227,000",
+      "label": "moved without authorisation",
+      "detail": "The bank's figure",
+      "claim_id": "c002"
+    },
+    {
+      "value": "138",
+      "label": "customers who had money moved",
+      "claim_id": "c002"
+    },
+    {
+      "value": "~1,160",
+      "label": "customers affected",
+      "claim_id": "c002"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is web banking back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Will customers get their money back?",
+      "group": "money",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What caused it?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What have officials said?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What else is going on?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "lead_image": "menara-maybank",
+  "images": [
+    {
+      "id": "menara-maybank",
+      "title": "Menara Maybank in Kuala Lumpur",
+      "file": "images/menara-maybank-kuala-lumpur.jpg",
+      "alt": "A tall white and dark-glass office tower with a slanted top, seen above a tree against a partly cloudy sky.",
+      "caption": "Menara Maybank, the tower of Maybank in Kuala Lumpur, Malaysia, in an earlier photograph. It is the parent bank's building, not Maybank Singapore's, and is not a picture of the incident.",
+      "credit": "Andy Mitchell, CC BY-SA 2.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Menara_Maybank,_Kuala_Lumpur_(4448459962).jpg",
+      "sha256": "5ba071b299daaafa3f5da21c36800dc2d039e32fc038025e320de43c1d65b74a",
+      "width": 1920,
+      "height": 1280
+    }
+  ]
+}
