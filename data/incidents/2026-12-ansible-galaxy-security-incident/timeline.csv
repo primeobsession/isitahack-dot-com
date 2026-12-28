@@ -1,0 +1,6 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-12-07,,,stated,Lava says the attack took place (not confirmed by the team),c005,
+t002,2026-12-26T11:25:00-05:00,,,stated,The Ansible team posts that Galaxy is down,c002,
+t003,2026-12-26,,,stated,Lava says it found the compromise and reported it to Red Hat,c004,
+t004,2026-12-28T09:20:00-05:00,,,stated,"The team's notice, as updated, says there has been a security incident",c001,
+t005,2026-12-28,,,stated,Lava publishes its account,c004,
