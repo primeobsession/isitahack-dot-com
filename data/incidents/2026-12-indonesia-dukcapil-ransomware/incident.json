@@ -1,0 +1,85 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-indonesia-dukcapil-ransomware",
+  "title": "Indonesia civil registry (Dukcapil) ransomware incident, Dec 2026",
+  "also_called": [
+    "the SIAK disruption",
+    "the Dukcapil ransomware attack"
+  ],
+  "subject": {
+    "name": "Dukcapil",
+    "kind": "government",
+    "about": "Dukcapil is the directorate general of population and civil registration in Indonesia's Ministry of Home Affairs. District offices under it issue documents such as identity cards, family cards and birth certificates.",
+    "about_url": "https://dukcapil.kemendagri.go.id/"
+  },
+  "incident_type": "attack",
+  "answer_group": "hack-reported",
+  "status": "monitoring",
+  "incident_date": "2026-12-27",
+  "service": {
+    "state": "down",
+    "claim_id": "c003"
+  },
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Indonesia's Ministry of Home Affairs, Dukcapil, the Seruyan or Bogor civil registry offices, Borneonews, Radar Bogor, Prokalteng or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Nation-level",
+  "size_basis": "The civil registry is a national government service. The reports name 13 district offices with signs of ransomware; how many offices stopped services in all is not established here.",
+  "who_is_affected": "People who need identity cards, family cards, or birth, death or marriage certificates in affected districts. The Seruyan office asked residents to put off applications; Bogor city was accepting paperwork to process later.",
+  "lead_image": "notice",
+  "images": [
+    {
+      "id": "notice",
+      "file": "images/notice.jpg",
+      "rights": "screenshot",
+      "title": "The Dukcapil website",
+      "alt": "The top of the home page of Indonesia's Directorate General of Population and Civil Registration, with its name, menu and a slogan about accurate identity and quality service.",
+      "caption": "Screenshot of the Dukcapil home page, Dec 28, 2026. The part shown is not a notice about the incident.",
+      "credit": "Directorate General of Population and Civil Registration, screenshot by isitahack.com",
+      "source_id": "s004",
+      "sha256": "8d616eafd6e179cb3cfb0ee75eab9e5498ef12a7a80b1b52ecf9aa5fd9706c60",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "known": [
+    {
+      "text": "Civil registry services were stopped or limited in some districts on Dec 27 and 28, 2026.",
+      "claim_id": "c003"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many district offices are affected, and how many are working again."
+    },
+    {
+      "text": "Whether any population data was taken.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Who is responsible.",
+      "question_id": "q004"
+    },
+    {
+      "text": "When all offices will be back."
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ]
+}
