@@ -16,16 +16,16 @@
   "answer_group": "unclear",
   "status": "monitoring",
   "incident_date": "2026-12-27",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Bank of Cyprus, Cyprus Mail, Politis or OT.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Bank of Cyprus, Cyprus Mail, Politis, Sigmalive or OT.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "The largest bank in Cyprus has taken Web Banking and several apps offline. It has not said how many customers this touches.",
-  "who_is_affected": "Customers who use Web Banking, the Joey app, or the myGenikes and myEurolife insurance services. The bank says its mobile banking app and cards still work. Be wary of unexpected messages or calls claiming to be from the bank.",
+  "size_basis": "The largest bank in Cyprus took Web Banking and several apps offline on Dec 27, 2026 and said on Dec 28 they were restored. It has not said how many customers this touched.",
+  "who_is_affected": "Customers who use Web Banking, the Joey app, or the myGenikes and myEurolife insurance services, which were suspended on Dec 27, 2026. The bank said on Dec 28 that all were working again. Be wary of unexpected messages or calls claiming to be from the bank.",
   "service": {
-    "state": "down",
-    "claim_id": "c002"
+    "state": "back",
+    "claim_id": "c007"
   },
   "known": [
     {
@@ -35,16 +35,16 @@
     {
       "text": "The bank suspended Web Banking, the Joey app and some insurance services as a precaution.",
       "claim_id": "c002"
+    },
+    {
+      "text": "Bank of Cyprus said on Dec 28, 2026 that all affected services were working again.",
+      "claim_id": "c007"
     }
   ],
   "not_known": [
     {
-      "text": "Whether it was a cyberattack.",
+      "text": "Whether anyone got into the bank’s systems.",
       "question_id": "q001"
-    },
-    {
-      "text": "When the suspended services will be back.",
-      "question_id": "q003"
     }
   ],
   "sections": [
