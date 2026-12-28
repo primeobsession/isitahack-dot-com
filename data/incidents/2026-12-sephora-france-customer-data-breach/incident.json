@@ -1,0 +1,81 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-sephora-france-customer-data-breach",
+  "title": "Sephora France customer data incident at a provider, Dec 2026",
+  "also_called": [
+    "Sephora data leak",
+    "fuite de données Sephora"
+  ],
+  "subject": {
+    "name": "Sephora",
+    "kind": "other",
+    "about": "Sephora is a French retailer of beauty and personal care products, owned by the luxury group LVMH.",
+    "about_url": "https://en.wikipedia.org/wiki/Sephora"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-27",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Sephora, LVMH, Fuites Infos, KultureGeek or iPhonote.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "A large retailer has told some of its customers in France that their contact details were touched. The number of people has not been given.",
+  "who_is_affected": "Some Sephora customers in France, who were told by email. Anyone who received it should be wary of emails, texts or calls in Sephora's name; the company says it does not ask for passwords or bank details that way.",
+  "known": [
+    {
+      "text": "Sephora told some customers in France of a cyber incident at an outside technical provider that touched their contact details.",
+      "claim_id": "c001"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Which provider it was.",
+      "question_id": "q004"
+    },
+    {
+      "text": "How many customers are affected, and when the incident happened.",
+      "question_id": "q005"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What information was involved?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "lead_image": "sephora-store",
+  "images": [
+    {
+      "id": "sephora-store",
+      "file": "images/sephora-store.jpg",
+      "title": "A Sephora store in Plaisir, France",
+      "alt": "The black and white entrance of a Sephora shop inside a shopping centre.",
+      "caption": "A Sephora store in Plaisir, near Paris, photographed in 2014. It is not known to be involved in this incident.",
+      "credit": "Mickael Denet, CC BY-SA 3.0, via Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Magasin_Sephora_-_Plaisir.jpg",
+      "rights": "licensed",
+      "sha256": "5c8af6738ea955bab930ad0678ac89e6062772df31926b2882458da815da9f8a",
+      "width": 1280,
+      "height": 960
+    }
+  ]
+}
