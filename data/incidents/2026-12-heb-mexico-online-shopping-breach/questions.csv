@@ -1,0 +1,6 @@
+question_id,kind,question_text,state,answer_text,label,claim_ids,rumor_type,what_would_settle_it,opened_at,answered_at
+q001,question,Was H-E-B México hacked?,answered,"Yes, by its own account: the company says it found unauthorised access to some online orders on Dec 24, 2026, and paused its shopping apps and sites. It has not said how it happened or who did it.",Confirmed,c001;c002,,,2026-12-28T15:35:00-05:00,2026-12-28T15:35:00-05:00
+q002,question,Were H-E-B customers' cards or passwords taken?,answered,"No, according to H-E-B México, which says payment and access data were not affected. Nobody outside the company has been found saying the same.",Reported,c004,,,2026-12-28T15:35:00-05:00,2026-12-28T15:35:00-05:00
+q003,question,Is H-E-B México online shopping back?,answered,"Not when last reported: the apps and sites were paused, and no date for their return had been given as of Dec 28, 2026.",Confirmed,c002,,,2026-12-28T15:35:00-05:00,2026-12-28T15:35:00-05:00
+q004,question,"Who got into H-E-B México's system, and how?",open,,Not established,c001,,A statement from the company or an authority naming a cause or a culprit.,2026-12-28T15:35:00-05:00,
+q005,question,How many H-E-B customers are affected?,open,,Not established,c003,,A number from the company or a regulator.,2026-12-28T15:35:00-05:00,

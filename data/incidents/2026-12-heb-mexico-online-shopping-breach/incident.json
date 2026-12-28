@@ -1,0 +1,97 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-heb-mexico-online-shopping-breach",
+  "title": "H-E-B México online shopping intrusion, Dec 2026",
+  "also_called": [
+    "H-E-B México cyberattack",
+    "Mi Tienda del Ahorro breach"
+  ],
+  "subject": {
+    "name": "H-E-B México",
+    "kind": "other",
+    "about": "H-E-B is a privately held supermarket company based in San Antonio, Texas, with stores in Texas and Mexico. Its store formats include H-E-B supermarkets and Mi Tienda.",
+    "about_url": "https://en.wikipedia.org/wiki/H-E-B"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c002"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-24",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by H-E-B, El Universal, El CEO, El Heraldo de Saltillo, Agencia Reforma, Uber Eats or Rappi.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "A supermarket chain's online shopping in Mexico was paused and some customers' order details were involved. The company has given no number of customers.",
+  "who_is_affected": "Some customers who ordered online from H-E-B or Mi Tienda del Ahorro in Mexico. The company says it emails those affected, and warns people to be wary of messages or calls asking for details or payment.",
+  "known": [
+    {
+      "text": "H-E-B México says it identified unauthorised access to some online orders on Dec 24, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Its online shopping apps and sites were paused.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "It says names, email addresses, phone numbers, delivery addresses and order histories of some customers were involved.",
+      "claim_id": "c003"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How the access happened and who was behind it.",
+      "question_id": "q004"
+    },
+    {
+      "text": "How many customers are involved.",
+      "question_id": "q005"
+    },
+    {
+      "text": "When online shopping will return.",
+      "question_id": "q003"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What information was involved?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "lead_image": "heb-store",
+  "images": [
+    {
+      "id": "heb-store",
+      "file": "images/heb-store.jpg",
+      "title": "An H-E-B store in Piedras Negras, Mexico",
+      "alt": "A red H-E-B storefront and sign beside a road and overpass at dusk.",
+      "caption": "An H-E-B store in Piedras Negras, Mexico, photographed in 2009.",
+      "credit": "Mquirarte, CC BY-SA 3.0, via Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:HEB_in_Piedras_Negras,_M%C3%A9xico_(180).jpg",
+      "rights": "licensed",
+      "sha256": "c8d8fc153f57cff4121354c3d851fccaab1aa87cee702244829b5dedb56b850e",
+      "width": 1280,
+      "height": 960
+    }
+  ]
+}
