@@ -29,16 +29,16 @@
     }
   ],
   "incident_type": "attack",
-  "answer_group": "unclear",
-  "status": "resolved",
+  "answer_group": "hack-reported",
+  "status": "monitoring",
   "incident_date": "2026-11-16",
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by Coles Group, Liquorland, Flybuys, Woolworths, Microsoft, the Australian Cyber Security Centre, ABC News, BleepingComputer, Information Age, SBS News, AAP, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "Coles is one of Australia's two biggest supermarket groups, with more than 1,800 shops nationally. Coles says its stores and online shopping kept working and it has found no evidence that data was taken; no other effect on customers has been shown beyond some Liquorland click-and-collect problems.",
-  "who_is_affected": "Coles customers, staff and suppliers, though nobody has been shown to be harmed. Coles says shopping continues and it has found no evidence data was taken. Some Liquorland click-and-collect customers had problems. Coles advises care with unexpected messages. Its website had a queue on Dec 9.",
+  "size_basis": "Coles is one of Australia's two biggest supermarket groups, with more than 1,800 shops nationally. Coles says shopping continued and it has found no evidence that data was taken. ABC News reports that refunds, some Liquorland orders and distribution centres were disrupted.",
+  "who_is_affected": "Coles customers, staff and suppliers. Coles says shopping continued and it has found no evidence data was taken. ABC News reports that refunds, hundreds of Liquorland orders and deliveries from distribution centres were disrupted. Coles advises care with unexpected messages.",
   "known": [
     {
       "text": "Coles said on Nov 16, 2026, that it is investigating a cyber security incident.",
@@ -55,7 +55,7 @@
   ],
   "not_known": [
     {
-      "text": "Whether anyone got into Coles' systems, and how.",
+      "text": "Whether Coles will confirm that someone got into its systems, and how.",
       "question_id": "q001"
     },
     {
@@ -77,7 +77,7 @@
     {
       "value": "Nov 16, 2026",
       "label": "Coles' only statement so far",
-      "detail": "Still the latest on its page on Dec 11, 2026",
+      "detail": "Still the latest on its page on Dec 28, 2026",
       "claim_id": "c001"
     }
   ],
