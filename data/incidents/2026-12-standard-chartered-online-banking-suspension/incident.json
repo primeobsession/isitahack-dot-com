@@ -32,7 +32,7 @@
   "answer_group": "hack-stated",
   "service": {
     "state": "down",
-    "claim_id": "c039"
+    "claim_id": "c037"
   },
   "status": "monitoring",
   "incident_date": "2026-12-05",
@@ -65,8 +65,8 @@
       "claim_id": "c024"
     },
     {
-      "text": "On Dec 28, 2026 the bank reported a new disruption in a few markets, and its Malaysian page said online and mobile banking were unavailable.",
-      "claim_id": "c039"
+      "text": "On Dec 28, 2026 the bank reported a new disruption affecting some services in a few markets, and said it was working to restore them.",
+      "claim_id": "c037"
     }
   ],
   "not_known": [
