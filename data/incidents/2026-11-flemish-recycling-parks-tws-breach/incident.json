@@ -33,13 +33,13 @@
   ],
   "status": "monitoring",
   "incident_date": "2026-11-25",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Total Waste Solutions, the Centre for Cybersecurity Belgium, Digitaal Vlaanderen, Intradura, the City of Halle, the Municipality of Dilbeek, the Municipality of Kuurne, the Association of Flemish Cities and Municipalities (VVSG), Secutec, SOCRadar, VRT, Persinfo, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Total Waste Solutions, Inovim, IMOG, Verko, Koksijde, the Centre for Cybersecurity Belgium, Digitaal Vlaanderen, Intradura, the City of Halle, the Municipality of Dilbeek, the Municipality of Kuurne, the Association of Flemish Cities and Municipalities (VVSG), Secutec, SOCRadar, VRT, Persinfo, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "The Centre for Cybersecurity Belgium lists 142 municipalities in all five Flemish provinces whose residents' data was stolen. The security firms that found the theft say more than 1 million people; no official count has been given.",
-  "who_is_affected": "People who have used a recycling park in one of the listed Flemish municipalities, older records included. Officials ask them to watch for scam messages that use their real details and never to give ID numbers or bank codes by email or text. The parks stayed open.",
+  "who_is_affected": "People who used a recycling park in a listed Flemish municipality, older records included, and, the waste body IMOG says, residents of its 11 municipalities whose household-collection data was on the server. Officials say to watch for scam messages using your real details.",
   "known": [
     {
       "text": "A server of Total Waste Solutions, a company that stores visitor data for recycling parks in Flanders, was hacked.",
