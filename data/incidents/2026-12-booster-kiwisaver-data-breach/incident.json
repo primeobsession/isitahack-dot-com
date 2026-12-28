@@ -1,0 +1,97 @@
+{
+  "title": "Booster KiwiSaver provider data breach, Dec 2026",
+  "also_called": [
+    "the Booster data breach",
+    "the Booster KiwiSaver breach"
+  ],
+  "subject": {
+    "name": "Booster",
+    "kind": "finance",
+    "about": "Booster is a New Zealand-owned financial services company based in Wellington that looks after people's retirement savings, including KiwiSaver, and other investments.",
+    "about_url": "https://www.booster.co.nz/about-us"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "back",
+    "claim_id": "c005"
+  },
+  "incident_date": "2026-12-27",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Booster, 1News, Inland Revenue, IDCARE or the Office of the Privacy Commissioner.",
+  "size": "Local",
+  "size_basis": "One New Zealand provider and its customers. Booster says it has more than 200,000 New Zealanders as customers, but it has not said how many are affected.",
+  "who_is_affected": "Some customers, whom Booster says it has contacted directly. If you are not sure, Booster says to call it on the number on its website. It says to watch for scam messages that use real details, and to contact Inland Revenue if you think your IRD number has been misused.",
+  "known": [
+    {
+      "text": "Booster says someone got into its systems and into some customers' personal information, which it identified on Dec 27, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Booster says the information may include IRD numbers, prescribed investor rates and historical KiwiSaver or super scheme balances.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many customers are affected.",
+      "question_id": "q003"
+    },
+    {
+      "text": "How the access happened and who was behind it.",
+      "question_id": "q004"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 27",
+      "label": "when Booster says it found the incident",
+      "detail": "Booster's notice, 2026",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What information was involved?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "lead_image": "notice",
+  "images": [
+    {
+      "id": "notice",
+      "title": "Booster's notice",
+      "alt": "The top of Booster's web page headed Our data security incident, dated December 28, 2026.",
+      "caption": "Screenshot of Booster's notice, Dec 28, 2026. The decorative photograph behind the heading has been removed.",
+      "credit": "Booster, screenshot by isitahack.com",
+      "file": "images/notice.jpg",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "width": 1600,
+      "height": 800,
+      "sha256": "ca3d67533cd0f33fb45991fb971ec968e2d69a9fbef0c3d28a1767f5b3ad3165"
+    }
+  ],
+  "verdict": null,
+  "verdict_approved_at": null,
+  "status": "monitoring",
+  "format_version": 1,
+  "slug": "2026-12-booster-kiwisaver-data-breach",
+  "main_question_id": "q001"
+}
