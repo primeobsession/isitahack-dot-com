@@ -1,0 +1,5 @@
+question_id,kind,question_text,state,answer_text,label,claim_ids,rumor_type,what_would_settle_it,opened_at,answered_at
+q001,question,Was the CU store staff app in Korea hacked?,answered,"Yes, by its own account: BGF Retail, which runs the CU convenience stores, says an outsider got into the server of its CU School app and took or viewed the details of 48,469 store owners, workers and training managers.",Confirmed,c001;c002,,,2026-12-28T05:54:38-05:00,2026-12-28T05:54:38-05:00
+q002,question,What information about CU store staff was exposed?,answered,"Names, mobile numbers, member numbers and store names and addresses, and for some workers their length of service and pay. 1,690 records were not masked.",Confirmed,c006;c007,,,2026-12-28T05:54:38-05:00,2026-12-28T05:54:38-05:00
+q003,question,"Who got in, and how?",open,,Not established,c010,,Findings from the authorities' or the company's investigation.,2026-12-28T05:54:38-05:00,
+q004,question,Is it connected to the earlier BGF Retail leak this month?,open,,Not established,c009;c010,,A statement from BGF Retail or the authorities on whether the two are linked.,2026-12-28T05:54:38-05:00,
