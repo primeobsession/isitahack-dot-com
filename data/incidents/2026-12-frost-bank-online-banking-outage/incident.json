@@ -1,0 +1,79 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-frost-bank-online-banking-outage",
+  "title": "Frost Bank app and online banking outage, Dec 2026",
+  "also_called": [
+    "Frost Bank outage",
+    "Frost app down"
+  ],
+  "subject": {
+    "name": "Frost Bank",
+    "kind": "finance",
+    "about": "Frost Bank is a Texas bank, founded in San Antonio in 1868, that offers banking, investment and insurance products to people and businesses.",
+    "about_url": "https://www.frostbank.com/why-frost"
+  },
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "service": {
+    "state": "down",
+    "claim_id": "c001"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-27",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Frost Bank, MySA, Yahoo or JBizNews.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "A Texas bank's app and online banking, which customers use daily, were disrupted. How many customers were affected is not known.",
+  "who_is_affected": "Frost Bank customers who use the app, Frost Online Banking or Frost Connect. The bank's notice of Dec 28, 2026 gives no time for the services to return.",
+  "known": [
+    {
+      "text": "Frost Bank says its app, online banking and Frost Connect were disrupted on Dec 28, 2026.",
+      "claim_id": "c001"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What caused the disruption.",
+      "question_id": "q001"
+    },
+    {
+      "text": "Whether customers' accounts or data were affected.",
+      "question_id": "q003"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "lead_image": "frost-notice",
+  "images": [
+    {
+      "id": "frost-notice",
+      "file": "images/frost-notice.jpg",
+      "title": "Frost Bank's notice",
+      "alt": "The top of the Frost Bank home page, with a notice about a service disruption affecting the app and online banking.",
+      "caption": "Screenshot of Frost Bank's notice, Dec 28, 2026",
+      "credit": "Frost Bank, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "5dd22f1d76bb8495e7db4c0e30e597d36baf72ec08b2881f97523b0e81970e46",
+      "width": 1600,
+      "height": 800
+    }
+  ]
+}
