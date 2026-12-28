@@ -18,14 +18,14 @@
   "incident_date": "2026-12-26",
   "service": {
     "state": "partly-back",
-    "claim_id": "c044"
+    "claim_id": "c054"
   },
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by Blackboard, Nexus Capital Management, Oaktree Capital Management, KU Leuven, Boston University, the universities of Edinburgh, Queensland and York, the Chinese University of Hong Kong, the universities of Bristol, Liège, Antwerp or Hasselt, Syracuse University, Columbia Southern University, VRT, RTBF, La Libre, Bruzz, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "A learning system used by universities in many countries was taken offline and was still coming back on Dec 28, 2026. Blackboard says more than 980 institutions use it; how many were affected has not been said.",
+  "size_basis": "A learning system used by universities in many countries was taken offline; Blackboard said on Dec 28, 2026 that it was restored apart from a small number of customers. Blackboard says more than 980 institutions use it; how many were affected has not been said.",
   "who_is_affected": "Students and teachers at institutions that use Blackboard LMS. Check your school's own notices about exams and deadlines. Blackboard says some institutions must change their sign-in settings before access returns, and warns people to watch for phishing messages.",
   "known": [
     {
@@ -37,8 +37,8 @@
       "claim_id": "c040"
     },
     {
-      "text": "Leeds and Bristol said on Dec 28, 2026 that their Blackboard was back, while York was still checking before reopening it.",
-      "claim_id": "c051"
+      "text": "Blackboard said on Dec 28, 2026 that its system was restored except for a small number of customers hit by the security incident; some universities were still checking it before reopening.",
+      "claim_id": "c054"
     }
   ],
   "not_known": [
