@@ -1,0 +1,99 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-lausanne-city-cyberattack",
+  "title": "City of Lausanne cyberattack, Switzerland, Dec 2026",
+  "also_called": [
+    "Cyberattaque Ville de Lausanne",
+    "lausanne.ch outage"
+  ],
+  "subject": {
+    "name": "City of Lausanne",
+    "kind": "government",
+    "about": "Lausanne is a city on Lake Geneva and the capital of the Swiss canton of Vaud. Its city administration runs local public services.",
+    "about_url": "https://en.wikipedia.org/wiki/Lausanne"
+  },
+  "incident_type": "attack",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c002"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-27",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the City of Lausanne, Keystone-SDA, SWI swissinfo.ch or 20 minutes.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Local",
+  "size_basis": "One city's administration. Its website and its bike lockers were affected; effects on other city services were still being assessed.",
+  "who_is_affected": "People who use the city's website or its Vélobox bike lockers. The city had not said on Dec 28, 2026 what other services were affected.",
+  "known": [
+    {
+      "text": "The city says its IT service detected a cyberattack on Dec 27, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The city's website was out of service on Dec 28, 2026.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who carried out the attack.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Whether any data was taken.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Whether the attack itself took the website down.",
+      "question_id": "q005"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What caused the outage?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who says they did it, and was data taken?",
+      "group": "claims",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "lead_image": "town-hall",
+  "images": [
+    {
+      "id": "town-hall",
+      "file": "images/town-hall.jpg",
+      "title": "Lausanne town hall",
+      "alt": "A painted sundial and windows on the stone front of Lausanne's town hall.",
+      "caption": "A sundial on Lausanne's town hall, photographed before the incident",
+      "credit": "MHM55, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lausanne-H%C3%B4tel_de_ville-Place_de_la_Louve-2.jpg",
+      "sha256": "e8a7f11f8acd87a15638cdf2afc1cb842e4772b4c0caf0b23adca870c5389947",
+      "width": 1920,
+      "height": 1280
+    }
+  ]
+}
