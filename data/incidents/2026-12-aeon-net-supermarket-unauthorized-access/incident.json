@@ -1,0 +1,89 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-aeon-net-supermarket-unauthorized-access",
+  "title": "AEON net supermarket unauthorised access, Japan, Dec 2026",
+  "also_called": [
+    "イオンネットスーパー",
+    "Ouchi de AEON net supermarket"
+  ],
+  "subject": {
+    "name": "AEON net supermarket",
+    "kind": "online-service",
+    "about": "AEON net supermarket is the online grocery service of AEON Retail, part of Japan's AEON group, one of the country's largest retail companies.",
+    "about_url": "https://en.wikipedia.org/wiki/Aeon_(company)"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c002"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-26",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by AEON, AEON Retail or TechnoEdge.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "The online grocery service of one of Japan's largest retailers. The company has not said how many customers are affected.",
+  "who_is_affected": "People who order groceries through AEON net supermarket, which is temporarily stopped. Whether any customer information was accessed has not been said. The company says the site does not hold card details.",
+  "known": [
+    {
+      "text": "AEON Retail says a third party gained unauthorised access to its online supermarket site.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The site is temporarily stopped while the company checks it and restores it.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether customer information was accessed.",
+      "question_id": "q003"
+    },
+    {
+      "text": "When the site will reopen.",
+      "question_id": "q004"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What information was involved?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "lead_image": "aeon",
+  "images": [
+    {
+      "title": "An AEON store",
+      "alt": "A large grey AEON Style store with a pink AEON sign and rows of parked bicycles outside.",
+      "caption": "An AEON Style store in Ibaraki, Osaka. The store itself is not part of the incident, which concerns the online supermarket.",
+      "credit": "Bittercup, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%C3%86ON_STYLE_SHIN-IBARAKI.jpg",
+      "id": "aeon",
+      "file": "images/aeon.jpg",
+      "sha256": "41152092df0519f2794c66142ebfc04d93fd89517bf8cf94b446720789fae94e",
+      "width": 1280,
+      "height": 960
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+question_id,kind,question_text,state,answer_text,label,claim_ids,rumor_type,what_would_settle_it,opened_at,answered_at
+q001,question,Was the AEON online supermarket in Japan hacked?,answered,"Yes, by its own account: AEON Retail says a third party gained unauthorised access to the site, which it has stopped. It is still investigating how far the access went.",Confirmed,c001,,,2026-12-28T01:42:05-05:00,2026-12-28T01:42:05-05:00
+q002,question,Were credit card details exposed?,answered,"No, according to AEON Retail: it says the site does not store card information. Nobody outside the company has confirmed that.",Reported,c004,,,2026-12-28T01:42:05-05:00,2026-12-28T01:42:05-05:00
+q003,question,Was customer information taken?,open,,Not established,c007;c003,,The results of AEON Retail's investigation.,2026-12-28T01:42:05-05:00,
+q004,question,When will AEON net supermarket be back?,open,,Not established,c002;c006,,"A reopening notice from AEON Retail, or the site taking orders again.",2026-12-28T01:42:05-05:00,
