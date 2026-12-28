@@ -1,0 +1,91 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-cu-school-app-data-breach",
+  "title": "CU School store staff app data breach, South Korea, Dec 2026",
+  "also_called": [
+    "CU School data leak",
+    "BGF Retail data leak"
+  ],
+  "subject": {
+    "name": "CU",
+    "kind": "other",
+    "about": "CU is a South Korean convenience store chain owned and run by BGF Retail. CU School is an app its store owners use to record workers' attendance and work out their pay.",
+    "about_url": "https://en.wikipedia.org/wiki/CU_(store)"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-21",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by BGF Retail, CU, BusinessKorea or Segye Ilbo.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "48,469 people connected with one of South Korea's largest convenience store chains.",
+  "who_is_affected": "CU store owners, store workers and training managers whose details are in CU School. Be wary of calls or messages claiming to come from a store owner or CU head office. The reports read do not say that shoppers are affected.",
+  "known": [
+    {
+      "text": "BGF Retail says an outsider got into the CU School server and took or viewed the details of 48,469 people.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "1,690 of the records were exposed without masking.",
+      "claim_id": "c007"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who got in, and how.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Whether it is connected to the earlier leak this month.",
+      "question_id": "q004"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What information was involved?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What else should readers know?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "lead_image": "store",
+  "images": [
+    {
+      "title": "A CU convenience store in Seoul",
+      "alt": "The front of a CU convenience store with a green and purple sign, lit from inside.",
+      "caption": "A CU store on Namdaemun-ro in Seoul, photographed in 2018. This store is not known to be involved in the incident.",
+      "credit": "LERK, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:CU_Namdaemun-ro-5ga_branch_20181122_072838.jpg",
+      "id": "store",
+      "file": "images/cu.jpg",
+      "sha256": "69494842836ebab1f0249bd28fe365048932fad90af83009f40f8e67f45ecd4d",
+      "width": 1920,
+      "height": 1080
+    }
+  ]
+}
