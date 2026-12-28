@@ -1,0 +1,89 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-hdfc-bank-merchant-services-outage",
+  "title": "HDFC Bank merchant app and payment soundbox disruption, India, Dec 2026",
+  "also_called": [
+    "HDFC soundbox outage",
+    "HDFC Bank merchant app down"
+  ],
+  "subject": {
+    "name": "HDFC Bank",
+    "kind": "finance",
+    "about": "HDFC Bank is one of India's leading private sector banks. Shops that take payments through it can use a soundbox, a small speaker that announces each payment as it arrives.",
+    "about_url": "https://www.hdfcbank.com/personal/about-us"
+  },
+  "incident_type": "outage",
+  "answer_group": "no-sign-of-hack",
+  "service": {
+    "state": "down",
+    "claim_id": "c005"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-28",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by HDFC Bank, Business Today, Elets or India.com.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "A service that shops across India rely on daily, at one of the country's largest private banks. The bank has not said how many merchants are affected.",
+  "who_is_affected": "Merchants who use HDFC Bank's payment soundboxes or merchant app. While the alerts are off, check that money has arrived in your account before relying on a customer's screen. The bank says NetBanking, Mobile Banking and fixed QR code payments are working.",
+  "known": [
+    {
+      "text": "HDFC Bank says merchant soundbox alerts and merchant app access were disrupted on Dec 28, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The bank said it was working with its provider to restore them.",
+      "claim_id": "c005"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What failed at the software provider.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Whether it is connected to cyber incidents at other Indian banks.",
+      "question_id": "q004"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What else was happening at Indian banks?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "lead_image": "branch",
+  "images": [
+    {
+      "title": "An HDFC Bank building in Mysore",
+      "alt": "A curved white and glass building with blue HDFC Bank signs, behind a large tree.",
+      "caption": "An HDFC Bank building in Mysore, photographed before this disruption. It is shown to identify the bank and is not part of the incident.",
+      "credit": "Christopher J. Fynn, CC BY-SA 4.0, via Wikimedia Commons (cropped)",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:HDFC_Bank,_Mysore.jpg",
+      "id": "branch",
+      "file": "images/mysore.jpg",
+      "sha256": "613bbe2cdfa7531d5c5019d859a2f76c63a1e055b44b62a619323d04ba9c9d9b",
+      "width": 1920,
+      "height": 960
+    }
+  ]
+}
