@@ -1,0 +1,92 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-la-poste-mobile-infflux-data-breach",
+  "title": "La Poste Mobile customer data exposed at its supplier Infflux, Dec 2026",
+  "also_called": [
+    "the La Poste Mobile data leak",
+    "fuite de données La Poste Mobile",
+    "the Infflux breach"
+  ],
+  "subject": {
+    "name": "La Poste Mobile",
+    "kind": "telecom",
+    "about": "La Poste Mobile is a French mobile phone operator, owned by Bouygues Telecom since 2024.",
+    "about_url": "https://fr.wikipedia.org/wiki/La_Poste_Mobile"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-26",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by La Poste Mobile, Bouygues Telecom, Infflux, Linvosges, Carrefour, Chronopost, Fnac, Darty, L'Oréal, Hachette, Gallimard, KultureGeek, Cyberattaque.org or Fuites Infos.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "A national phone operator has told customers their contact and order details were exposed. The number of people affected has not been given.",
+  "who_is_affected": "La Poste Mobile customers who received the company's message. Be wary of texts, calls or emails about a delivery or an order, even if they quote real details. The company says bank details and passwords were not involved.",
+  "known": [
+    {
+      "text": "La Poste Mobile told customers that a security incident at its supplier Infflux exposed some of their personal data.",
+      "claim_id": "c001"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many customers are affected, and when the incident happened.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Who got into Infflux, and how.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Which other Infflux clients are affected.",
+      "question_id": "q003"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What information was involved?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who uses Infflux, and were they affected?",
+      "group": "users",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "lead_image": "bouygues-shop",
+  "images": [
+    {
+      "id": "bouygues-shop",
+      "title": "A Bouygues Telecom shop in Saint-Germain-en-Laye",
+      "alt": "A grey shopfront on a street corner with the Bouygues Telecom sign.",
+      "caption": "A shop of Bouygues Telecom, which owns La Poste Mobile, in Saint-Germain-en-Laye, photographed in 2024. It is not involved in this incident.",
+      "credit": "Sn-wp78, CC BY-SA 4.0, via Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bouygues_Telecom_Saint-Germain-en-Laye.jpg",
+      "file": "images/bouygues-shop.jpg",
+      "rights": "licensed",
+      "width": 1280,
+      "height": 960,
+      "sha256": "d111df87398d168dcf32e3c1024bde6914399934498aca831c9a741251a03116"
+    }
+  ]
+}
