@@ -11,8 +11,8 @@
     "about": "iCIMS makes recruiting software: employers use it to run careers sites, take job applications and onboard new staff. The company says more than 4,400 companies in 200 countries use it.",
     "about_url": "https://www.icims.com/"
   },
-  "incident_type": "outage",
-  "answer_group": "unclear",
+  "incident_type": "attack",
+  "answer_group": "hack-stated",
   "status": "monitoring",
   "incident_date": "2026-12-17",
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by iCIMS, the FBI, DysruptionHub, UCLA, Capital Blue Cross, Sazerac, Ellucian, FullBloom, Northwood Tech, Enterprise, CommonSpirit Health, PetSmart, Wendy's, The Cheesecake Factory, Xanterra, American Vision Partners, Norton Healthcare, Carle Health or anyone else named.",
@@ -44,32 +44,28 @@
   ],
   "known": [
     {
+      "text": "iCIMS says there was unauthorised access to its network.",
+      "claim_id": "c025"
+    },
+    {
       "text": "All iCIMS products have been offline since Dec 17, 2026.",
       "claim_id": "c002"
     },
     {
-      "text": "iCIMS says it is investigating a potential security incident involving a third-party authentication service.",
-      "claim_id": "c001"
-    },
-    {
-      "text": "It says customer access will return no earlier than Dec 29.",
+      "text": "It says customer access will not return on Dec 29, and has given no new date.",
       "claim_id": "c003"
     }
   ],
   "not_known": [
     {
-      "text": "Whether anyone got into iCIMS systems.",
-      "question_id": "q001"
+      "text": "Who got in, and how."
     },
     {
       "text": "Whether customer or job applicant data was accessed.",
       "question_id": "q002"
     },
     {
-      "text": "Which third-party authentication service is involved."
-    },
-    {
-      "text": "When every customer will be back.",
+      "text": "When customer access will return.",
       "question_id": "q003"
     }
   ],
@@ -81,9 +77,9 @@
       "claim_id": "c002"
     },
     {
-      "value": "Dec 29",
-      "label": "Earliest return",
-      "detail": "The company's estimate",
+      "value": "No date",
+      "label": "Return of access",
+      "detail": "Not on Dec 29, the company says",
       "claim_id": "c003"
     }
   ],
