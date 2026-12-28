@@ -29,10 +29,10 @@
     }
   ],
   "incident_type": "outage",
-  "answer_group": "unclear",
+  "answer_group": "hack-stated",
   "service": {
-    "state": "partly-back",
-    "claim_id": "c033"
+    "state": "down",
+    "claim_id": "c039"
   },
   "status": "monitoring",
   "incident_date": "2026-12-05",
@@ -42,8 +42,12 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "Standard Chartered suspended internet and mobile banking in a number of markets across Asia, Africa and the Middle East; on Dec 6, 2026 it named twelve where mobile banking was back, including Hong Kong, Singapore, India, Kenya and Nigeria. Customer numbers are not given.",
-  "who_is_affected": "Standard Chartered's personal and business customers who bank online or through the SC Mobile app in the markets where it has suspended those services. The bank says they can still call its contact centres, use its automated banking services or visit a branch.",
+  "who_is_affected": "Customers who bank online or through SC Mobile; a new disruption hit some markets on Dec 28, 2026. The bank says it has notified 310 people in Singapore whose information was accessed. Watch for unusual activity and unexpected messages.",
   "known": [
+    {
+      "text": "Standard Chartered says limited personal information of 310 people in Singapore was accessed without permission, in some cases including bank account numbers.",
+      "claim_id": "c035"
+    },
     {
       "text": "Standard Chartered says it has temporarily suspended internet and mobile banking in a number of markets as a precaution while it adds security controls.",
       "claim_id": "c001"
@@ -57,34 +61,26 @@
       "claim_id": "c010"
     },
     {
-      "text": "It says customers can call its contact centres, use automated banking or visit a branch in the meantime.",
-      "claim_id": "c003"
-    },
-    {
-      "text": "Its Malaysian home page, read on Dec 26, 2026, says more digital banking services have been restored; new accounts, Global Link and online fixed deposits were still listed as unavailable there.",
-      "claim_id": "c033"
-    },
-    {
       "text": "Its Hong Kong home page says mobile and online banking there have resumed normal operations, after it finished adding security measures; the page first said so early on Dec 8, 2026, Hong Kong time.",
       "claim_id": "c024"
+    },
+    {
+      "text": "On Dec 28, 2026 the bank reported a new disruption in a few markets, and its Malaysian page said online and mobile banking were unavailable.",
+      "claim_id": "c039"
     }
   ],
   "not_known": [
     {
-      "text": "Whether anyone got into Standard Chartered's systems. Bloomberg's unnamed sources say there were attempted cyberattacks and that it is unclear whether they succeeded.",
+      "text": "How the information was accessed, and by whom.",
       "question_id": "q001"
     },
     {
-      "text": "Whether online banking is back in every market. On Dec 7, 2026 the bank said Hong Kong, India and Singapore were still being tested; it has since said Singapore and Hong Kong are back.",
-      "question_id": "q002"
-    },
-    {
-      "text": "When every function will be back in Malaysia, and how things stand in India and any other market the bank has not reported on.",
-      "question_id": "q003"
-    },
-    {
-      "text": "Whether any customer data or money was affected. Hong Kong's banking regulator said on Dec 10, 2026 that neither was the reason for the suspension; the bank is still investigating.",
+      "text": "Whether information was accessed in markets other than Singapore.",
       "question_id": "q005"
+    },
+    {
+      "text": "What caused the Dec 28 disruption, and when services will be back.",
+      "question_id": "q003"
     }
   ],
   "figures": [
