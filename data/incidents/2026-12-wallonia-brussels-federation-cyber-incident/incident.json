@@ -27,16 +27,7 @@
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
-  "known": [
-    {
-      "text": "The Federation's government says it is facing a major cybersecurity incident, detected on Dec 27.",
-      "claim_id": "c001"
-    },
-    {
-      "text": "It says some services are unavailable or hard to reach.",
-      "claim_id": "c002"
-    }
-  ],
+  "known": [],
   "not_known": [
     {
       "text": "Whether anyone got into its systems, and what caused the incident."
