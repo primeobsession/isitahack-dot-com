@@ -15,8 +15,8 @@
   "incident_type": "outage",
   "answer_group": "unclear",
   "service": {
-    "state": "down",
-    "claim_id": "c001"
+    "state": "partly-back",
+    "claim_id": "c004"
   },
   "status": "monitoring",
   "incident_date": "2026-12-27",
@@ -26,11 +26,15 @@
   "verdict_approved_at": null,
   "size": "Regional",
   "size_basis": "A Texas bank's app and online banking, which customers use daily, were disrupted. How many customers were affected is not known.",
-  "who_is_affected": "Frost Bank customers who use the app, Frost Online Banking or Frost Connect. The bank's notice of Dec 28, 2026 gives no time for the services to return.",
+  "who_is_affected": "Frost Bank customers who use the app, Frost Online Banking or Frost Connect. The bank's notice of Dec 28, 2026 says the app and online banking are restored and Frost Connect is still unavailable, with no time for its return.",
   "known": [
     {
       "text": "Frost Bank says its app, online banking and Frost Connect were disrupted on Dec 28, 2026.",
       "claim_id": "c001"
+    },
+    {
+      "text": "Frost Bank says access to the app and online banking has been restored, and Frost Connect remains unavailable.",
+      "claim_id": "c004"
     }
   ],
   "not_known": [
