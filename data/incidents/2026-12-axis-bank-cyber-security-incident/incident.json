@@ -1,0 +1,81 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-axis-bank-cyber-security-incident",
+  "title": "Axis Bank cyber security incident, India, Dec 2026",
+  "also_called": [
+    "the Axis Bank cyberattack"
+  ],
+  "subject": {
+    "name": "Axis Bank",
+    "kind": "finance",
+    "about": "Axis Bank is a private sector bank in India. It describes itself as the country's third largest private sector bank, with more than 4,000 branches.",
+    "about_url": "https://www.axisbank.com/about-us"
+  },
+  "incident_type": "attack",
+  "answer_group": "unclear",
+  "status": "monitoring",
+  "incident_date": "2026-12-27",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Axis Bank, the National Stock Exchange of India, BSE, The Tribune, ANI, The Daily Jagran or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "One of India's largest private banks. The bank says banking services are not affected. It has not said whether any customers or data are.",
+  "who_is_affected": "No customer effect has been announced. The bank says digital banking and payments are running as normal. It has not said whether any customer data was involved.",
+  "lead_image": "branch",
+  "images": [
+    {
+      "id": "branch",
+      "title": "An Axis Bank branch",
+      "file": "images/branch.jpg",
+      "alt": "The front of an Axis Bank branch behind palms and a low wall, with a red sign reading Axis Bank.",
+      "caption": "An Axis Bank branch in Mysore, photographed in 2015. This branch is not known to be involved in the incident.",
+      "credit": "Christopher J. Fynn, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Axis_Bank,_Temple_Road,_Mysore.jpg",
+      "sha256": "4ca884191d64c5d90e64b43f7b531f485957140ace2efcfa1461b440013c57af",
+      "width": 1280,
+      "height": 854
+    }
+  ],
+  "known": [
+    {
+      "text": "Axis Bank told stock exchanges on Dec 27, 2026 that it had detected a cyber security incident.",
+      "claim_id": "c001"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether anyone got into the bank's systems.",
+      "question_id": "q001"
+    },
+    {
+      "text": "What kind of incident it was, and when it was found."
+    },
+    {
+      "text": "Whether any customer data or money was taken.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Whether it is connected to incidents reported by other Indian lenders.",
+      "question_id": "q004"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ]
+}
