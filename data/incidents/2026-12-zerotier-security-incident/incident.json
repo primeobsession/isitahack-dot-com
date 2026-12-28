@@ -29,16 +29,16 @@
     {
       "text": "It advises users to create new networks and reset multi-factor authentication.",
       "claim_id": "c007"
+    },
+    {
+      "text": "It says its first analysis points to a previously unknown flaw in its Legacy Central software, now patched.",
+      "claim_id": "c014"
     }
   ],
   "not_known": [
     {
       "text": "Whether the keys that control users' networks were taken or used.",
       "question_id": "q002"
-    },
-    {
-      "text": "Whether self-hosted controllers are affected.",
-      "question_id": "q004"
     },
     {
       "text": "Who was behind it.",
