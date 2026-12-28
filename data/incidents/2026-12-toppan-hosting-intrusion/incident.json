@@ -1,0 +1,96 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-toppan-hosting-intrusion",
+  "title": "TOPPAN website hosting intrusion and Japanese bank website shutdowns, Dec 2026",
+  "also_called": [
+    "the TOPICA unauthorised access",
+    "Kirayaka and Sendai Bank website outage"
+  ],
+  "subject": {
+    "name": "TOPPAN",
+    "kind": "online-service",
+    "about": "TOPPAN is a Japanese group, founded in 1900, that grew out of printing and now works in information services, packaging and other living and industrial goods, and electronics. TOPICA is its service for hosting other organisations' websites.",
+    "about_url": "https://www.holdings.toppan.com/en/about-us/company-profile.html"
+  },
+  "incident_type": "attack",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-16",
+  "service": {
+    "state": "down",
+    "claim_id": "c005"
+  },
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by TOPPAN, Jimoto Holdings, Kirayaka Bank, Sendai Bank or SBI Neo Banking System.",
+  "size": "Regional",
+  "size_basis": "Several organisations: TOPPAN's hosting service and at least the websites of two regional banks. How many other sites are affected has not been published.",
+  "who_is_affected": "Customers of Kirayaka Bank and Sendai Bank who use their websites, and users of other sites on the hosting service, which have not been listed.",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "known": [
+    {
+      "text": "TOPPAN says a third party got into its website hosting service and that it found traces of access to a related database.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Kirayaka Bank and Sendai Bank say their websites were switched to temporary pages because of it.",
+      "claim_id": "c006"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How the intruder got in.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Whether any information was taken.",
+      "question_id": "q003"
+    }
+  ],
+  "lead_image": "notice",
+  "images": [
+    {
+      "id": "notice",
+      "title": "Sendai Bank's temporary website",
+      "alt": "A plain page headed with the Sendai Bank logo and a Japanese title meaning special page, with a red notice link about the website and banking app, and buttons for internet banking and loans.",
+      "caption": "Screenshot of Sendai Bank's temporary website, Dec 27, 2026.",
+      "credit": "Sendai Bank, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s006",
+      "source_url": "https://www.sendaibank.co.jp/",
+      "file": "images/notice.jpg",
+      "sha256": "0f4f3a6089af763609ae32b566c02bf5a3ee90865ba7570903bde9f72aeacf9d",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Are the websites back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who uses TOPICA, and were they affected?",
+      "group": "users",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ]
+}
