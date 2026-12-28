@@ -26,24 +26,28 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "A learning system used by universities in many countries is offline. Blackboard says more than 980 institutions use it; how many are affected has not been said.",
-  "who_is_affected": "Students and teachers at institutions that use Blackboard LMS. Check your school's own notices about exams and deadlines. Be wary of messages asking you to change a password or confirm details through a link.",
+  "who_is_affected": "Students and teachers at institutions that use Blackboard LMS. Check your school's own notices about exams and deadlines. Blackboard says some institutions must change their sign-in settings before access returns, and warns people to watch for phishing messages.",
   "known": [
     {
-      "text": "Blackboard says there was unauthorised access, and that a limited number of customers were directly affected.",
-      "claim_id": "c037"
+      "text": "Blackboard says someone got into a limited number of customers' systems through a single sign-on configuration issue.",
+      "claim_id": "c039"
     },
     {
-      "text": "Blackboard said on Dec 27, 2026 that it expects to restore most customers over 24 to 36 hours once restoring begins that day.",
+      "text": "Blackboard says data at a limited number of institutions was reached without authorisation.",
+      "claim_id": "c040"
+    },
+    {
+      "text": "Blackboard said on Dec 27, 2026 that it had begun restoring service and expected it to take 24 to 36 hours.",
       "claim_id": "c005"
     }
   ],
   "not_known": [
     {
-      "text": "Who got in, how, and what they did.",
+      "text": "Who got in, and what they did.",
       "question_id": "q001"
     },
     {
-      "text": "Whether any data was accessed or taken.",
+      "text": "What data was accessed, and whether any was taken.",
       "question_id": "q002"
     }
   ],
