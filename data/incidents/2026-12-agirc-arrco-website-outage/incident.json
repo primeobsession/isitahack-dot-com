@@ -24,8 +24,8 @@
   "size_basis": "The scheme pays about 14 million retirees. How many of them tried to use the website while it was unreachable is not known.",
   "who_is_affected": "People who need their online Agirc-Arrco account. The fund announced further interruptions from the evening of Dec 28 to Jan 3 and is reported to say January pensions will be paid from Jan 4. Its phone line is 09 70 660 660, weekdays. Ignore links offering to unlock your account.",
   "service": {
-    "state": "down",
-    "claim_id": "c001"
+    "state": "partly-back",
+    "claim_id": "c009"
   },
   "known": [
     {
@@ -43,7 +43,7 @@
       "question_id": "q001"
     },
     {
-      "text": "Whether the website will return on Dec 28, as the fund announced.",
+      "text": "When the personal area will work again.",
       "question_id": "q003"
     }
   ],
