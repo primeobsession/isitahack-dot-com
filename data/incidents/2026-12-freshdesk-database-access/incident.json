@@ -1,0 +1,93 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-freshdesk-database-access",
+  "title": "Freshdesk database access incident, Dec 2026",
+  "also_called": [
+    "the Freshworks breach"
+  ],
+  "subject": {
+    "name": "Freshdesk",
+    "kind": "online-service",
+    "about": "Freshdesk is customer service software from the company Freshworks. Organisations use it to receive and answer support requests from their customers as tickets.",
+    "about_url": "https://www.freshworks.com/freshdesk/"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-20",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Freshworks, Decathlon, Regal Cineworld Group, the government of the Bahamas or Bangor Savings Bank.",
+  "size": "Regional",
+  "size_basis": "Customer information held in a helpdesk service used by many organisations. How many of them are affected has not been published.",
+  "who_is_affected": "Organisations that use Freshdesk, and possibly people who wrote to their support desks. If you run a Freshdesk account, Freshworks advises resetting API keys and passwords. Others should be wary of messages that quote a past support request.",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "known": [
+    {
+      "text": "Freshworks says an intruder got into Freshdesk's production databases.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says support ticket contents and sign-in information may have been accessed and copied.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many customers are affected."
+    },
+    {
+      "text": "How the intruder got in.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Whether the information has been misused."
+    }
+  ],
+  "lead_image": "notice",
+  "images": [
+    {
+      "id": "notice",
+      "title": "Freshworks' notice about Freshdesk",
+      "alt": "A support page headed Freshdesk Security Notification FAQ, modified Dec 23, 2026, with the first questions and answers about unauthorised access to databases.",
+      "caption": "Screenshot of Freshworks' notice, Dec 23, 2026.",
+      "credit": "Freshworks, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "source_url": "https://support.freshdesk.com/support/solutions/articles/50000014592-freshdesk-security-notification-faq",
+      "file": "images/notice.jpg",
+      "sha256": "88713405266e4d8ba948c294745e0ca35b8b1b82f6c66c38a89a8a66ada98f7a",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What should Freshdesk customers do?",
+      "group": "advice",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who uses Freshdesk, and were they affected?",
+      "group": "users",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ]
+}
