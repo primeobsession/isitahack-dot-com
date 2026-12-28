@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-28T03:47:20-05:00",
+  "updated": "2026-12-28T07:49:07-05:00",
   "lead": [
     "2026-12-cambodia-banks-it-intrusion",
     "2026-12-mynaportal-unauthorized-access",
     "2026-12-blackboard-lms-security-incident",
     "2026-12-springer-nature-cybersecurity-incident",
-    "2026-12-bank-of-cyprus-web-banking-suspension",
     "2026-12-pointclickcare-ehr-outage",
     "2026-12-orlando-health-cyber-event-outage",
+    "2026-12-jt-banka-cyberattack",
     "2026-12-maybank-singapore-cyberattack"
   ],
   "keep": [
@@ -53,6 +53,10 @@
     {
       "slug": "2026-12-springer-nature-cybersecurity-incident",
       "text": "Nature and SpringerLink journals were still unavailable early on Dec 28, Berlin time; the publisher expects access back in phases from that week."
+    },
+    {
+      "slug": "2026-12-jt-banka-cyberattack",
+      "text": "The Czech bank has limited online and mobile banking after cyberattacks and says some clients’ personal data was accessed."
     }
   ]
 }
