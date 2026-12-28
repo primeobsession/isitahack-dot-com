@@ -1,0 +1,6 @@
+question_id,kind,question_text,state,answer_text,label,claim_ids,rumor_type,what_would_settle_it,opened_at,answered_at
+q001,question,Was Sephora customer data exposed in a hack?,answered,"Yes, by its own account: Sephora told some customers in France that a cyber incident at an outside technical provider touched their contact details. It has not named the provider or said how many people are affected.",Confirmed,c001,,,2026-12-28T15:35:00-05:00,2026-12-28T15:35:00-05:00
+q002,question,Were Sephora's own website or app hacked?,answered,"No, according to Sephora, which says the incident was at a provider. Nobody outside the company has been found saying the same.",Reported,c004,,,2026-12-28T15:35:00-05:00,2026-12-28T15:35:00-05:00
+q003,question,Were Sephora bank details or passwords exposed?,answered,"No, according to Sephora's message to customers. Nobody outside the company has been found saying the same.",Reported,c003,,,2026-12-28T15:35:00-05:00,2026-12-28T15:35:00-05:00
+q004,question,Which Sephora provider had the cyber incident?,open,,Not established,c001,,A statement from Sephora or the provider naming it.,2026-12-28T15:35:00-05:00,
+q005,question,How many Sephora customers are affected?,open,,Not established,c001,,A number from Sephora or a data protection authority.,2026-12-28T15:35:00-05:00,
