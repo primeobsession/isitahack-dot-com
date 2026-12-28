@@ -1,0 +1,5 @@
+question_id,kind,question_text,state,answer_text,label,claim_ids,rumor_type,what_would_settle_it,opened_at,answered_at
+q001,question,Was the Japanese review site ITreview hacked?,answered,"Yes, by its own account: a third party got into ITreview's management system in December 2026, and up to 379,510 personal records may have been viewed or taken. The service was still offline when checked.",Confirmed,c001;c002;c007,,,2026-12-27T19:49:33-05:00,2026-12-27T19:49:33-05:00
+q002,question,What information may have leaked from ITreview?,answered,"Names, email addresses, phone numbers and employer details for members, by the company's account, with shorter lists for vendors and staff. No misuse has been confirmed.",Confirmed,c003,,,2026-12-27T19:49:33-05:00,2026-12-27T19:49:33-05:00
+q003,question,Who got into ITreview's system?,open,,Not established,c008,,Findings from the company's investigation or from police.,2026-12-27T19:49:33-05:00,
+q004,question,When will ITreview be back?,open,,Not established,c007,,An announcement from ITcrowd that the service has resumed.,2026-12-27T19:49:33-05:00,

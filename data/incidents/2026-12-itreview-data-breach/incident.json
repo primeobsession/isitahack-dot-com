@@ -1,0 +1,89 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-itreview-data-breach",
+  "title": "ITreview review site data breach, Japan, Dec 2026",
+  "also_called": [
+    "the ITcrowd unauthorised access"
+  ],
+  "subject": {
+    "name": "ITreview",
+    "kind": "online-service",
+    "about": "ITreview is a Japanese website where people review business software and cloud services. It is run by ITcrowd, a joint venture of SB C&S, a SoftBank group company, and ITmedia.",
+    "about_url": "https://itcrowd.co.jp/company/"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-11",
+  "service": {
+    "state": "down",
+    "claim_id": "c007"
+  },
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by ITcrowd, SB C&S, SoftBank or ITmedia.",
+  "size": "Regional",
+  "size_basis": "The company gives a figure of up to 379,510 personal records, which may count some people more than once, mostly about people at organisations in Japan who use or work with the site.",
+  "who_is_affected": "ITreview members, software vendors, business partners and the company's own staff.",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "known": [
+    {
+      "text": "ITcrowd says a third party got into the system that manages ITreview.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says up to 379,510 personal records may have been viewed or taken.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who was behind the access.",
+      "question_id": "q003"
+    },
+    {
+      "text": "When the site will be back.",
+      "question_id": "q004"
+    }
+  ],
+  "lead_image": "notice",
+  "images": [
+    {
+      "id": "notice",
+      "title": "ITcrowd's notice about ITreview",
+      "alt": "A company web page in pale blue with the ITcrowd logo, showing a Japanese notice dated Dec 25, 2026 about unauthorised access to ITreview.",
+      "caption": "Screenshot of ITcrowd's notice, Dec 25, 2026.",
+      "credit": "ITcrowd, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "source_url": "https://itcrowd.co.jp/news/2242/",
+      "file": "images/notice.jpg",
+      "sha256": "be512da39eb6bee081644fa4d4fa8305565a61f4fe30a1d07b982eb9ed7c2af1",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is ITreview back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ]
+}
