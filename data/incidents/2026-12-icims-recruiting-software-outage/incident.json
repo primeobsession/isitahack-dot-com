@@ -1,0 +1,113 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-icims-recruiting-software-outage",
+  "title": "iCIMS recruiting software outage, Dec 2026",
+  "also_called": [
+    "the iCIMS system outage"
+  ],
+  "subject": {
+    "name": "iCIMS",
+    "kind": "online-service",
+    "about": "iCIMS makes recruiting software: employers use it to run careers sites, take job applications and onboard new staff. The company says more than 4,400 companies in 200 countries use it.",
+    "about_url": "https://www.icims.com/"
+  },
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "status": "monitoring",
+  "incident_date": "2026-12-17",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by iCIMS, the FBI, DysruptionHub, UCLA, Capital Blue Cross, Sazerac, Ellucian, FullBloom, Northwood Tech, Enterprise, CommonSpirit Health, PetSmart, Wendy's, The Cheesecake Factory or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Every iCIMS product has been offline since Dec 17, and the company says more than 4,400 companies use its software. How many of them are affected, and whether any data was accessed, is not known.",
+  "who_is_affected": "Employers that use iCIMS, and people applying for jobs with them: many careers sites cannot take applications. If you were applying, check the employer's own careers page for deadlines and other ways to apply. iCIMS says it has not confirmed that any candidate data was affected.",
+  "service": {
+    "state": "down",
+    "claim_id": "c002"
+  },
+  "lead_image": "notice",
+  "images": [
+    {
+      "id": "notice",
+      "title": "iCIMS status page notice",
+      "file": "images/notice.jpg",
+      "alt": "The iCIMS status page, headed Major Incident, showing the company's update of December 27 on restoring customer access.",
+      "caption": "Screenshot of iCIMS's notice, December 27, 2026",
+      "credit": "iCIMS, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "fc7752ef5a4c5b21c9ae9452b626d446ffa47f12b2902b2e435de364c33008bd",
+      "width": 1600,
+      "height": 900
+    }
+  ],
+  "known": [
+    {
+      "text": "All iCIMS products have been offline since Dec 17, 2026.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "iCIMS says it is investigating a potential security incident involving a third-party authentication service.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says customer access will return no earlier than Dec 29.",
+      "claim_id": "c003"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether anyone got into iCIMS systems.",
+      "question_id": "q001"
+    },
+    {
+      "text": "Whether customer or job applicant data was accessed.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Which third-party authentication service is involved."
+    },
+    {
+      "text": "When every customer will be back.",
+      "question_id": "q003"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 17",
+      "label": "Products taken offline",
+      "detail": "About 11am Eastern",
+      "claim_id": "c002"
+    },
+    {
+      "value": "Dec 29",
+      "label": "Earliest return",
+      "detail": "The company's estimate",
+      "claim_id": "c003"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who uses iCIMS, and were they affected?",
+      "group": "users",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ]
+}
