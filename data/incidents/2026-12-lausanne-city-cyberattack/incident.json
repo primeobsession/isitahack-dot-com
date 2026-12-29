@@ -20,20 +20,20 @@
   },
   "status": "monitoring",
   "incident_date": "2026-12-27",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the City of Lausanne, Keystone-SDA, SWI swissinfo.ch or 20 minutes.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the City of Lausanne, Keystone-SDA, SWI swissinfo.ch or 20 minutes, Watson or La Télé.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Local",
   "size_basis": "One city's administration. Its website and its bike lockers were affected; effects on other city services were still being assessed.",
-  "who_is_affected": "People who use the city's website or its Vélobox bike lockers. The city had not said on Dec 28, 2026 what other services were affected.",
+  "who_is_affected": "People who use the city's website or its Vélobox bike lockers. La Télé reports that personal data was lost, without saying whose, so be wary of unexpected messages that use your details.",
   "known": [
     {
       "text": "The city says its IT service detected a cyberattack on Dec 27, 2026.",
       "claim_id": "c001"
     },
     {
-      "text": "The city's website was out of service on Dec 28, 2026.",
+      "text": "The city's website was still out of service on Dec 29, 2026.",
       "claim_id": "c002"
     }
   ],
@@ -43,7 +43,7 @@
       "question_id": "q003"
     },
     {
-      "text": "Whether any data was taken.",
+      "text": "What personal data was lost, and whose.",
       "question_id": "q004"
     },
     {
