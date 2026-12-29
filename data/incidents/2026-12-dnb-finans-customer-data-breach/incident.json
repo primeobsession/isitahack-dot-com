@@ -1,0 +1,105 @@
+{
+  "title": "DNB Finans customer data break-in, Norway, Dec 2026",
+  "also_called": [
+    "the DNB data breach"
+  ],
+  "subject": {
+    "name": "DNB Finans",
+    "kind": "finance",
+    "about": "DNB Finans is part of DNB, Norway's largest bank. It supplies financing products and services, such as vehicle loans and leasing.",
+    "about_url": "https://www.dnb.no/en/about-us"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-25",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by DNB Finans, DNB, E24, Bygg.no, the Norwegian Data Protection Authority or anyone else named.",
+  "size": "Local",
+  "size_basis": "One company's vehicle loan and leasing customers: just under 10,000 may be affected, by its own account.",
+  "who_is_affected": "Vehicle loan and leasing customers of DNB Finans in the Nordic countries. The company says those affected are told directly and need not do anything.",
+  "known": [
+    {
+      "text": "DNB Finans says outsiders may have accessed information on just under 10,000 customers.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "The information may include national identity numbers.",
+      "claim_id": "c005"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who was responsible.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Whether information was copied.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Which external service the portal was linked to."
+    },
+    {
+      "text": "When the access began."
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What information was exposed?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has DNB Finans done?",
+      "group": "response"
+    },
+    {
+      "type": "claims",
+      "title": "Who did it?",
+      "group": "who"
+    },
+    {
+      "type": "claims",
+      "title": "What is DNB Finans to DNB?",
+      "group": "about"
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "format_version": 1,
+  "slug": "2026-12-dnb-finans-customer-data-breach",
+  "status": "monitoring",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "main_question_id": "q001",
+  "lead_image": "page",
+  "images": [
+    {
+      "id": "page",
+      "file": "images/page.jpg",
+      "rights": "screenshot",
+      "source_id": "s003",
+      "sha256": "cb18d5f828734cf0a81ba5e4dad02fa912b82e6b5409c17975ca97644dbaabd6",
+      "width": 1600,
+      "height": 800,
+      "title": "DNB's page about itself",
+      "alt": "A web page with the DNB logo and the heading About us.",
+      "caption": "Screenshot of DNB's About us page, Dec 29, 2026, with its photographs left out",
+      "credit": "DNB, screenshot by isitahack.com"
+    }
+  ]
+}
