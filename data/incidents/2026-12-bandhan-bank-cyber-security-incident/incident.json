@@ -1,0 +1,81 @@
+{
+  "title": "Bandhan Bank cyber security incident, India, Dec 2026",
+  "also_called": [
+    "the Bandhan Bank cyberattack"
+  ],
+  "subject": {
+    "name": "Bandhan Bank",
+    "kind": "finance",
+    "about": "Bandhan Bank is a bank in India that began in 2015, growing out of a non-profit organisation. It has banking outlets in 35 states and union territories.",
+    "about_url": "https://bandhan.bank.in/about-us"
+  },
+  "incident_type": "attack",
+  "answer_group": "unclear",
+  "incident_date": "2026-12-28",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Bandhan Bank, BSE, the National Stock Exchange of India, Business Today, Upstox, CNBC TV18, TradingView or anyone else named.",
+  "size": "Large",
+  "size_basis": "A bank with outlets across India. It says services are not affected. It has not said whether any customers or data are.",
+  "who_is_affected": "No customer effect has been announced. The bank says digital banking and payments are running as normal. It has not said whether any customer data was involved.",
+  "known": [
+    {
+      "text": "Bandhan Bank told stock exchanges that it detected a cyber security incident on Dec 28, 2026.",
+      "claim_id": "c001"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether anyone got into the bank's systems.",
+      "question_id": "q001"
+    },
+    {
+      "text": "What kind of incident it was."
+    },
+    {
+      "text": "Whether any customer data or money was taken.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Whether it is connected to incidents reported by other Indian lenders.",
+      "question_id": "q004"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "format_version": 1,
+  "slug": "2026-12-bandhan-bank-cyber-security-incident",
+  "status": "monitoring",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "main_question_id": "q001",
+  "lead_image": "branch",
+  "images": [
+    {
+      "id": "branch",
+      "file": "images/branch.jpg",
+      "rights": "licensed",
+      "sha256": "6b5a8d4873c81a2556ed9b11d41ce2d63086fd42330e02eb3c6af1d1d30e0c8a",
+      "width": 1270,
+      "height": 760,
+      "title": "A Bandhan Bank branch in New Delhi",
+      "alt": "The entrance of a bank branch under a large blue Bandhan Bank sign.",
+      "caption": "A Bandhan Bank branch in Preet Vihar, New Delhi, photographed in 2019, not known to be involved. Cropped and lightly edited.",
+      "credit": "Edumentoreducational, CC BY-SA 4.0, via Wikimedia Commons (cropped, edited)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Preet_Vihar_HO_outside_view.jpg"
+    }
+  ]
+}
