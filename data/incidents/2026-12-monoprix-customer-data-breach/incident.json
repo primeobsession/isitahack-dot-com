@@ -1,0 +1,88 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-monoprix-customer-data-breach",
+  "title": "Monoprix customer data breach, France, Dec 2026",
+  "also_called": [
+    "the Monoprix cyberattack"
+  ],
+  "subject": {
+    "name": "Monoprix",
+    "kind": "other",
+    "about": "Monoprix is a French chain of town-centre shops selling food, clothing, beauty and home goods. It has more than 700 shops and belongs to the group formerly known as Casino.",
+    "about_url": "https://en.wikipedia.org/wiki/Monoprix"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-29",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Monoprix, Plesio, Casino, AFP, La DH, cyberattaque.org or anyone else named.",
+  "size": "Large",
+  "size_basis": "Monoprix is a national retail chain and the data is from its customers and loyalty programme. The number of people affected has not been given.",
+  "who_is_affected": "Monoprix customers, particularly loyalty account holders. Be wary of emails, texts and calls about orders, deliveries, refunds or loyalty offers, and use Monoprix's own site or app, not links in messages.",
+  "known": [
+    {
+      "text": "Monoprix has told customers that someone got into its systems without authorisation in a cyberattack.",
+      "claim_id": "c001"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many customers are affected."
+    },
+    {
+      "text": "When the intrusion happened and how long it lasted."
+    },
+    {
+      "text": "Who was behind it.",
+      "question_id": "q003"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was exposed?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has Monoprix done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "images": [
+    {
+      "title": "Monoprix store in Caen",
+      "alt": "The curved front of a Monoprix department store on a street corner under a blue sky",
+      "caption": "A Monoprix store in Caen, March 2025. A file photo; it does not show the incident.",
+      "credit": "Andy Li, CC0, via Wikimedia Commons",
+      "rights": "public-domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Monoprix,_Caen_2025-03-29.jpg",
+      "id": "store",
+      "width": 1920,
+      "height": 1446,
+      "file": "images/store.jpg",
+      "sha256": "7da27f00646b1386221b9b7f3e53cb98aec57b709bb4c3f4d4f8d2576aae1e5a"
+    }
+  ],
+  "lead_image": "store",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null
+}
