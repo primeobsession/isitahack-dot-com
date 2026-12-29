@@ -1,0 +1,5 @@
+question_id,kind,question_text,state,answer_text,label,claim_ids,rumor_type,what_would_settle_it,opened_at,answered_at
+q001,question,Was Shopee Taiwan user data accessed in a security breach?,answered,"Yes, by its own account: Shopee Taiwan says it found abnormal access to old payout records and some 2025 chat messages. It has not said who was behind it or how many users are affected.",Confirmed,c001;c002;c004,,,2026-12-28T19:33:09-05:00,2026-12-28T19:33:09-05:00
+q002,question,Were Shopee card numbers or passwords exposed?,answered,"No, according to Shopee. It says it found no card numbers, verification codes or passwords in either set of data.",Reported,c003;c005,,,2026-12-28T19:33:09-05:00,2026-12-28T19:33:09-05:00
+q003,question,How many Shopee users are affected?,open,,Not established,c007,,A figure from Shopee or the Ministry of Digital Affairs.,2026-12-28T19:33:09-05:00,
+q004,question,Who accessed the Shopee data?,open,,Not established,c001,,"A finding from Shopee, police or the ministry on who had access and how.",2026-12-28T19:33:09-05:00,
