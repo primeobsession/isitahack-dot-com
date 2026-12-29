@@ -15,7 +15,7 @@
   "incident_type": "breach",
   "answer_group": "hack-stated",
   "incident_date": "2026-12-23",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the French tax administration (DGFiP), the French Ministry of Economy, ANSSI, franceinfo or Next.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the French tax administration (DGFiP), the French Ministry of Economy, ANSSI, the CNIL, franceinfo, Next, Selectra or Clubic.",
   "size": "Nation-level",
   "size_basis": "A national government service holding information on land, buildings and their owners across France. How many people are affected has not been said.",
   "who_is_affected": "Possibly property owners in France and people with a cadastre.gouv.fr account. The tax administration says it will inform users as the law requires, and it has given no number. The service was closed on Dec 24.",
@@ -23,6 +23,10 @@
     {
       "text": "The French tax administration says someone got into the online land registry service and took data on the night of Dec 23 to 24.",
       "claim_id": "c001"
+    },
+    {
+      "text": "The tax administration says cadastre.gouv.fr user accounts and records on parcels, premises and owners may have been viewed or extracted.",
+      "claim_id": "c004"
     }
   ],
   "not_known": [
