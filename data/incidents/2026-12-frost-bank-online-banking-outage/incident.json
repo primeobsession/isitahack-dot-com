@@ -26,7 +26,7 @@
   "verdict_approved_at": null,
   "size": "Regional",
   "size_basis": "A Texas bank's app and online banking, which customers use daily, were disrupted. How many customers were affected is not known.",
-  "who_is_affected": "Frost Bank customers who use the app, Frost Online Banking or Frost Connect. The bank's notice of Dec 28, 2026 said the app and online banking were restored and Frost Connect was still unavailable, with no time for its return. By Dec 29 the notice was no longer on its home page.",
+  "who_is_affected": "Frost Bank customers who use Frost Connect, which its Dec 29, 2026 notice said was still unavailable. The bank lists ways to get payroll paid on Dec 29 to 31: contact a Frost banker or Treasury Management. The app and online banking were restored on Dec 28.",
   "known": [
     {
       "text": "Frost Bank says its app, online banking and Frost Connect were disrupted on Dec 28, 2026.",
@@ -35,11 +35,15 @@
     {
       "text": "Frost Bank said on Dec 28, 2026 that access to the app and online banking had been restored and that Frost Connect remained unavailable.",
       "claim_id": "c004"
+    },
+    {
+      "text": "On Dec 29, 2026 Frost Bank said Frost Connect was still unavailable.",
+      "claim_id": "c004"
     }
   ],
   "not_known": [
     {
-      "text": "What caused the disruption.",
+      "text": "What caused the app disruption, and which vendor issue the bank means.",
       "question_id": "q001"
     },
     {
