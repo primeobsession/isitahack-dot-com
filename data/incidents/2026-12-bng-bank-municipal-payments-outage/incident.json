@@ -17,7 +17,7 @@
     "state": "down",
     "claim_id": "c001"
   },
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by BNG Bank, the municipalities of Oss and Raalte, VNG, Ayvens Bank, NIBC, NOS, ANP or RD.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by BNG Bank, the municipalities named on this page, the National Cyber Security Centre, VNG, Ayvens Bank, NIBC, NOS, ANP or RD.",
   "size": "Large",
   "size_basis": "BNG handles payments for many Dutch municipalities and other public bodies, and some municipalities could not pay benefits. How many are affected has not been said.",
   "who_is_affected": "People waiting for a benefit or living allowance from a municipality that pays through BNG. Those reported include Oss, Almelo, Helmond, Leeuwarden and Zwolle. Check your municipality's website for help, tell anyone you owe that the bank disruption is why, and watch for phishing.",
@@ -50,8 +50,8 @@
     },
     {
       "value": "Dec 29",
-      "label": "No recovery expected",
-      "detail": "As of the bank's Dec 28 evening update",
+      "label": "Still not back",
+      "detail": "BNG's noon update gives no time for recovery",
       "claim_id": "c002"
     }
   ],
