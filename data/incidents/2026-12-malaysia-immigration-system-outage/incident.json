@@ -11,7 +11,7 @@
     "about_url": "https://en.wikipedia.org/wiki/Immigration_Department_of_Malaysia"
   },
   "incident_type": "outage",
-  "answer_group": "unclear",
+  "answer_group": "no-sign-of-hack",
   "service": {
     "state": "back",
     "claim_id": "c002"
@@ -33,11 +33,11 @@
   ],
   "not_known": [
     {
-      "text": "What caused the disruption.",
+      "text": "What went wrong in the database.",
       "question_id": "q003"
     },
     {
-      "text": "Whether an attack played any part.",
+      "text": "Whether anyone outside the Immigration Department has checked that it was not an attack.",
       "question_id": "q001"
     }
   ],
