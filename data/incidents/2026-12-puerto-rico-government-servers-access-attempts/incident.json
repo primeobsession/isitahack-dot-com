@@ -30,15 +30,15 @@
   ],
   "incident_type": "attack",
   "answer_group": "unclear",
-  "status": "resolved",
+  "status": "monitoring",
   "incident_date": "2026-12-10",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by PRITS, the Government of Puerto Rico, CISA, Microsoft, El Nuevo Día, Foro Noticioso, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by PRITS, the Government of Puerto Rico, CISA, Microsoft, El Nuevo Día, Foro Noticioso, CRIM, Telemundo Puerto Rico, Metro Puerto Rico, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Regional",
   "size_basis": "Attempts against servers at several Puerto Rico government agencies, some of which were disconnected. PRITS has not said how many agencies or which services were affected, and says it has found no sign that residents' data was copied.",
-  "who_is_affected": "People who use Puerto Rico government agencies' online services may find some unavailable while servers stay disconnected; PRITS has not said which. It has not asked residents to do anything.",
+  "who_is_affected": "Users of Puerto Rico government online services. PRITS said on Dec 10 that some servers would stay disconnected until checked, without saying which; no later update was found by Dec 29. CRIM says its services kept running. Residents have not been asked to do anything.",
   "known": [
     {
       "text": "PRITS says agency security controls detected attempts at unauthorised access to government servers and isolated those servers at once.",
@@ -53,13 +53,17 @@
       "claim_id": "c005"
     },
     {
-      "text": "PRITS says servers stay disconnected until it has checked each agency's fixes.",
+      "text": "On Dec 10, PRITS said servers would stay disconnected until it had checked each agency's fixes.",
       "claim_id": "c006"
+    },
+    {
+      "text": "CRIM, the municipal revenue collection center, says an attempt on one of its servers was caught, with no confirmed intrusion.",
+      "claim_id": "c009"
     }
   ],
   "not_known": [
     {
-      "text": "Which agencies were targeted, and how many.",
+      "text": "Which other agencies were targeted, and how many in all.",
       "question_id": "q002"
     },
     {
