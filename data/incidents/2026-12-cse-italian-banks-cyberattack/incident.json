@@ -1,0 +1,104 @@
+{
+  "title": "CSE banking services attack and Italian home banking blackout, Dec 2026",
+  "also_called": [
+    "the Banca Generali app outage",
+    "Banca Generali down"
+  ],
+  "subject": {
+    "name": "CSE",
+    "kind": "finance",
+    "about": "CSE (Consorzio Servizi Bancari) is a consortium company based near Bologna that supplies technology and outsourced services to Italian banks, including the home banking and mobile apps their customers use.",
+    "about_url": "https://www.nexigroup.com/content/dam/corp/downloads/media/press-release/2021/2021-11-30-cs-CBI-CSE-Nexi.pdf"
+  },
+  "incident_type": "attack",
+  "answer_group": "hack-reported",
+  "incident_date": "2026-12-24",
+  "service": {
+    "state": "partly-back",
+    "claim_id": "c005"
+  },
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by CSE, Banca Generali, Cassa di Ravenna, Banca di Piacenza, Quotidiano Nazionale, La Tribuna di Treviso or Nexi.",
+  "size": "Large",
+  "size_basis": "CSE's chief executive is quoted as saying the consortium connects 223 banks and 5 million online users. How many of them were blocked has not been said.",
+  "who_is_affected": "Customers of banks that use CSE for home banking and apps, Banca Generali among them. If you could not log in, check your bank's own app or website, check your recent transactions, and do not share codes or passwords with anyone who contacts you about this.",
+  "known": [],
+  "not_known": [
+    {
+      "text": "How many banks and customers lost access.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Whether all services are working again.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Who was behind the attack.",
+      "question_id": "q005"
+    }
+  ],
+  "figures": [
+    {
+      "value": "223",
+      "label": "Banks connected to CSE",
+      "detail": "As the chief executive is quoted; not all were necessarily blocked",
+      "claim_id": "c002"
+    },
+    {
+      "value": "Dec 24",
+      "label": "Apps and home banking blocked from",
+      "detail": "Per CSE's chief executive",
+      "claim_id": "c003"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was it an attack?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who uses CSE, and were they affected?",
+      "group": "users",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "lead_image": "banca-generali-milan",
+  "images": [
+    {
+      "id": "banca-generali-milan",
+      "title": "Banca Generali's offices in Milan",
+      "alt": "A tall office block with a Banca Generali sign on its roof, behind a row of trees.",
+      "caption": "Banca Generali's offices in Milan, photographed in 2008. Banca Generali is one of the banks named as using CSE.",
+      "credit": "Banca Generali SpA, CC BY-SA 4.0, via Wikimedia Commons (cropped)",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sede_BG_Milano.jpg",
+      "width": 1920,
+      "height": 1200,
+      "file": "images/banca-generali-milan.jpg",
+      "sha256": "8a49cc6d9178ccfa0b837dabb4a798a8b3f84bcb210c34f312fafd4af28f75a8"
+    }
+  ],
+  "format_version": 1,
+  "slug": "2026-12-cse-italian-banks-cyberattack",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null
+}
