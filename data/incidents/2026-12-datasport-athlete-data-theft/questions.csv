@@ -1,0 +1,5 @@
+question_id,kind,question_text,state,answer_text,label,claim_ids,rumor_type,what_would_settle_it,opened_at,answered_at
+q001,question,Was Datasport hacked?,answered,"Yes, by its own account: Datasport says attackers copied data from its systems on Dec 28, involving event registrations and its athlete database.",Confirmed,c001;c002,,,2026-12-29T03:37:34-05:00,2026-12-29T03:37:34-05:00
+q002,question,Were card details or passwords taken from Datasport?,answered,"No, according to Datasport. It says card data and logins were not affected, but that some bank account numbers were copied.",Reported,c003,,,2026-12-29T03:37:34-05:00,2026-12-29T03:37:34-05:00
+q003,question,Who attacked Datasport?,open,,Not established,c001,,A finding from the criminal complaint or a statement naming who did it.,2026-12-29T03:37:34-05:00,
+q004,question,When will Datasport registration reopen?,open,,Not established,c004,,Datasport saying online registration is open again.,2026-12-29T03:37:34-05:00,

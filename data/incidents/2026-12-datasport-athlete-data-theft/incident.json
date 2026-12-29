@@ -1,0 +1,109 @@
+{
+  "title": "Datasport athlete data theft, Dec 2026",
+  "also_called": [
+    "the Datasport hack",
+    "Datasport Cyberangriff"
+  ],
+  "subject": {
+    "name": "Datasport",
+    "kind": "online-service",
+    "about": "Datasport is a Swiss company that runs registration, timing and athlete services for endurance sports events. Runners and other athletes use it to enter races and see results.",
+    "about_url": "https://datasport.com/en/about-us"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-28",
+  "service": {
+    "state": "down",
+    "claim_id": "c004"
+  },
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Datasport, Swissinfo or Keystone-SDA.",
+  "size": "Large",
+  "size_basis": "Datasport says the attack copied about 100,000 race registrations and reached an athlete database of over a million people.",
+  "who_is_affected": "People who have registered for events through Datasport or have a myDS athlete profile. Be wary of emails, texts and calls that use your details; Datasport says it never asks for passwords or payment data that way. Those who gave an IBAN should watch their account.",
+  "known": [
+    {
+      "text": "Datasport says attackers copied data on Dec 28.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says about 100,000 event registrations and an athlete database of over a million people are involved.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who was behind it.",
+      "question_id": "q003"
+    },
+    {
+      "text": "When online registration will reopen.",
+      "question_id": "q004"
+    }
+  ],
+  "figures": [
+    {
+      "value": "1 million+",
+      "label": "People in the athlete database",
+      "detail": "Per Datasport",
+      "claim_id": "c002"
+    },
+    {
+      "value": "about 100,000",
+      "label": "Event registrations copied",
+      "detail": "Per Datasport",
+      "claim_id": "c002"
+    }
+  ],
+  "format_version": 1,
+  "slug": "2026-12-datasport-athlete-data-theft",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What information was involved?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is being done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "lead_image": "engadin-race",
+  "images": [
+    {
+      "title": "Cross-country skiers in a Swiss endurance race",
+      "alt": "Long lines of cross-country skiers crossing a frozen, snow-covered lake below forested mountains.",
+      "caption": "Skiers in the Engadin Skimarathon near Sils, 2017, an example of the endurance events athletes register for. This race and picture are not part of the incident.",
+      "credit": "Engadin Skimarathon, CC BY-SA 4.0, via Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Engadin_Skimarathon_2017_(Sils).jpg",
+      "rights": "licensed",
+      "id": "engadin-race",
+      "file": "images/engadin-race.jpg",
+      "width": 1280,
+      "height": 843,
+      "sha256": "adda6134363f75113062e75084d251d2972cdb576eae339700a5ea2be33aa433"
+    }
+  ]
+}
