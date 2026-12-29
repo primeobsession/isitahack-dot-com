@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-28T07:49:07-05:00",
+  "updated": "2026-12-29T06:46:46-05:00",
   "lead": [
     "2026-12-cambodia-banks-it-intrusion",
     "2026-12-mynaportal-unauthorized-access",
     "2026-12-blackboard-lms-security-incident",
     "2026-12-springer-nature-cybersecurity-incident",
     "2026-12-pointclickcare-ehr-outage",
-    "2026-12-orlando-health-cyber-event-outage",
+    "2026-12-bng-bank-municipal-payments-outage",
     "2026-12-jt-banka-cyberattack",
     "2026-12-maybank-singapore-cyberattack"
   ],
@@ -14,18 +14,6 @@
     {
       "slug": "2026-12-bunnings-customer-data-breach",
       "until": "2026-12-29"
-    },
-    {
-      "slug": "2026-12-sigma-i-entry-customer-data-breach",
-      "until": "2026-12-28"
-    },
-    {
-      "slug": "2026-12-yotpo-shopper-data-breach",
-      "until": "2026-12-28"
-    },
-    {
-      "slug": "2026-12-guitar-center-payment-card-breach",
-      "until": "2026-12-28"
     }
   ],
   "hold": [],
@@ -43,10 +31,6 @@
       "text": "The bank says S$227,000 was moved without authorisation from 138 customers; web banking has been suspended since Dec 25."
     },
     {
-      "slug": "2026-12-orlando-health-cyber-event-outage",
-      "text": "The hospital system says it was a cyberattack; some of its systems and phone lines remained affected on Dec 25."
-    },
-    {
       "slug": "2026-12-blackboard-lms-security-incident",
       "text": "Universities in many countries lost this learning system on Dec 26, some near exams; the company now says there was unauthorised access."
     },
@@ -57,6 +41,10 @@
     {
       "slug": "2026-12-jt-banka-cyberattack",
       "text": "The Czech bank has limited online and mobile banking after cyberattacks and says some clients’ personal data was accessed."
+    },
+    {
+      "slug": "2026-12-bng-bank-municipal-payments-outage",
+      "text": "Some Dutch municipalities cannot pay benefits or living allowances while the bank's payment system is out; on Dec 29 it gave no time for its return."
     }
   ]
 }
