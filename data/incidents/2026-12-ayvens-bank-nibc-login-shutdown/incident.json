@@ -15,12 +15,12 @@
   "incident_date": "2026-12-28",
   "service": {
     "state": "partly-back",
-    "claim_id": "c015"
+    "claim_id": "c019"
   },
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by Ayvens Bank, Ayvens, NIBC, ABN AMRO, ING, Rabobank, BNG Bank, NOS, NL Times, ANP or RD.",
   "size": "Large",
   "size_basis": "Two banks that people across the country save with switched off online access. Ayvens Bank says it has more than 280,000 customers; how many NIBC savers are affected has not been said.",
-  "who_is_affected": "Ayvens Bank savers in the Netherlands and Germany, who cannot log in; the bank says scheduled transfers will still run. NIBC says existing savers can log in again, but new accounts cannot be opened yet. Give no passwords or codes to anyone who contacts you.",
+  "who_is_affected": "Ayvens Bank savers can log in on its website again, not yet its app; it expects transfers from Dec 30 and says scheduled ones still run. Existing NIBC savers can log in; new accounts cannot be opened yet. Give no passwords or codes to anyone who contacts you.",
   "known": [
     {
       "text": "Ayvens Bank says it switched off customer logins as a precaution after detecting increased cyber activity.",
@@ -33,6 +33,10 @@
     {
       "text": "NIBC says existing customers can log in again; new savings accounts cannot yet be opened.",
       "claim_id": "c015"
+    },
+    {
+      "text": "Ayvens Bank says website logins are working again, but not logins through its app.",
+      "claim_id": "c019"
     }
   ],
   "not_known": [
@@ -41,7 +45,7 @@
       "question_id": "q001"
     },
     {
-      "text": "When Ayvens Bank customers will be able to log in again.",
+      "text": "When Ayvens Bank transfers and app logins will be working again.",
       "question_id": "q003"
     },
     {
