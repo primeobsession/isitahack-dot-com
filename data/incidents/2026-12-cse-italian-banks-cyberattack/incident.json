@@ -11,29 +11,33 @@
     "about_url": "https://www.nexigroup.com/content/dam/corp/downloads/media/press-release/2021/2021-11-30-cs-CBI-CSE-Nexi.pdf"
   },
   "incident_type": "attack",
-  "answer_group": "hack-reported",
+  "answer_group": "hack-stated",
   "incident_date": "2026-12-24",
   "service": {
-    "state": "partly-back",
-    "claim_id": "c005"
+    "state": "back",
+    "claim_id": "c012"
   },
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by CSE, Banca Generali, Cassa di Ravenna, Banca di Piacenza, Quotidiano Nazionale, La Tribuna di Treviso or Nexi.",
   "size": "Large",
   "size_basis": "CSE's chief executive is quoted as saying the consortium connects 223 banks and 5 million online users. How many of them were blocked has not been said.",
-  "who_is_affected": "Customers of banks that use CSE for home banking and apps, Banca Generali and Banca Popolare Pugliese among them. If you could not log in, check your bank's own app or website, check your recent transactions, and do not share codes or passwords with anyone who contacts you about this.",
-  "known": [],
+  "who_is_affected": "Customers of banks that use CSE for home banking and apps, Banca Generali and Banca Popolare Pugliese among them. CSE says services have been working since Dec 28, 2026. Check your recent transactions, and do not share codes or passwords with anyone who contacts you about this.",
+  "known": [
+    {
+      "text": "CSE, the technology provider to the banks, says it was hit by a hacker attack.",
+      "claim_id": "c001"
+    }
+  ],
   "not_known": [
     {
       "text": "How many banks and customers lost access.",
       "question_id": "q003"
     },
     {
-      "text": "Whether all services are working again.",
-      "question_id": "q004"
-    },
-    {
       "text": "Who was behind the attack.",
       "question_id": "q005"
+    },
+    {
+      "text": "How the attackers operated, beyond what CSE has said."
     }
   ],
   "figures": [
@@ -46,7 +50,7 @@
     {
       "value": "Dec 24",
       "label": "Apps and home banking blocked from",
-      "detail": "Per CSE's chief executive",
+      "detail": "Per CSE's chief executive; CSE's note says it found the activity on Dec 25",
       "claim_id": "c003"
     }
   ],
