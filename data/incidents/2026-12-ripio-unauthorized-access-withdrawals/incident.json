@@ -1,0 +1,106 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-ripio-unauthorized-access-withdrawals",
+  "title": "Ripio crypto wallet withdrawal suspension, Argentina, Dec 2026",
+  "also_called": [
+    "the Ripio hack",
+    "the Ripio withdrawal freeze"
+  ],
+  "subject": {
+    "name": "Ripio",
+    "kind": "finance",
+    "about": "Ripio is a cryptocurrency company founded in Argentina in 2013. It offers an app for buying, selling and using cryptocurrency, and technology that banks and fintech firms use to offer the same.",
+    "about_url": "https://www.ripio.com/es/institucional"
+  },
+  "lead_image": "ripio-status",
+  "incident_type": "attack",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "partly-back",
+    "claim_id": "c004"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-27",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Ripio, Infobae, El Cronista, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Ripio says it has reached more than 25 million users and works in seven countries. Withdrawals were held from Dec 28. The company has not said how many people were affected.",
+  "who_is_affected": "Ripio customers who could not take money or cryptocurrency out. On the afternoon of Dec 29, bank withdrawals and QR payments in Argentina were back, while the status page still showed crypto transfers and Ripio's other Latin American markets under maintenance.",
+  "known": [
+    {
+      "text": "Ripio's chief executive says the company found unauthorised access to a developer's computer on Sunday, Dec 27, and suspended services to protect funds.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Ripio's status page showed bank withdrawals and QR payments in Argentina enabled again on the afternoon of Dec 29.",
+      "claim_id": "c004"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who got into the developer's computer, how, and what they could reach.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Whether it is so that no funds or personal data were lost: that rests on Ripio's word alone.",
+      "question_id": "q002"
+    },
+    {
+      "text": "When crypto withdrawals and services outside Argentina will return."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 28",
+      "label": "Withdrawals disrupted from",
+      "detail": "Status page notice posted just after midnight, Argentine time",
+      "claim_id": "c003"
+    }
+  ],
+  "images": [
+    {
+      "id": "ripio-status",
+      "title": "Ripio's status page",
+      "file": "images/ripio-status.jpg",
+      "alt": "The top of Ripio's status page, showing a platform maintenance notice saying some withdrawals and QR payments are enabled again.",
+      "caption": "Screenshot of Ripio's notice, Dec 29, 2026.",
+      "credit": "Ripio, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "width": 1600,
+      "height": 800,
+      "sha256": "9eb0f21103034d975e1f1adac414cf984cc1ee23d67f7453083b105a11b915a9"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened at Ripio?",
+      "group": "incident",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Are Ripio withdrawals back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was any money or data lost?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Ripio incident"
+    }
+  ]
+}
