@@ -1,0 +1,116 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-singapore-pools-customer-data-breach",
+  "title": "Singapore Pools customer identity data breach, Dec 2026",
+  "also_called": [
+    "the Singapore Pools data breach",
+    "the Singapore Pools hack"
+  ],
+  "subject": {
+    "name": "Singapore Pools",
+    "kind": "other",
+    "about": "Singapore Pools has run legal lotteries and betting in Singapore since 1968. It is a wholly owned subsidiary of the Tote Board, a public body that reports to the Ministry of Finance.",
+    "about_url": "https://www.singaporepools.com.sg/en/ci/Pages/default.aspx"
+  },
+  "lead_image": "sp-statement",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c005"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-26",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Singapore Pools, the Tote Board, Singpass, Anadolu Agency, Bloomberg, AsiaOne, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Singapore Pools says about 494,000 people are affected. It is Singapore's licensed lottery and sports betting operator, and the data includes identification numbers and home addresses.",
+  "who_is_affected": "People who proved their identity to Singapore Pools at a branch or by online video. Those who used Singpass are not affected. The company said it would email affected people on Dec 30, and that it will not call or text about this or ask for personal details.",
+  "known": [
+    {
+      "text": "Singapore Pools says someone got into the system it uses to check customers' identities, which it identified on Dec 26.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The company says the data accessed covers about 494,000 people, including names, identification numbers, home addresses and dates of birth.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "The identity check system is suspended. Accounts can still be registered with Singpass.",
+      "claim_id": "c005"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who got in, and how.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Whether the data was copied out or has been misused. The statement says it was accessed."
+    },
+    {
+      "text": "Whether betting accounts, passwords and balances are untouched beyond the company's word that it has found no evidence otherwise.",
+      "question_id": "q002"
+    }
+  ],
+  "figures": [
+    {
+      "value": "About 494,000",
+      "label": "People affected",
+      "detail": "Singapore Pools' figure, Dec 29",
+      "claim_id": "c002"
+    },
+    {
+      "value": "About 500",
+      "label": "Supporting documents accessed",
+      "detail": "Documents customers sent with their applications",
+      "claim_id": "c002"
+    }
+  ],
+  "images": [
+    {
+      "id": "sp-statement",
+      "title": "Singapore Pools' statement on the incident",
+      "file": "images/sp-statement.jpg",
+      "alt": "The top of a Singapore Pools web page headed Statement Regarding Cybersecurity Incident, dated Dec 29, 2026.",
+      "caption": "Screenshot of Singapore Pools' notice, Dec 29, 2026.",
+      "credit": "Singapore Pools, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "width": 1600,
+      "height": 800,
+      "sha256": "7b3ca1301d669006f02dbc99e7eafc9bccadc796078933aeba25fba590db58bb"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened at Singapore Pools?",
+      "group": "incident",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What customer data was accessed?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Are betting accounts and services affected?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the Singapore Pools breach"
+    }
+  ]
+}
