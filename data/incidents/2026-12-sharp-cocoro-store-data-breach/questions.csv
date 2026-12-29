@@ -1,0 +1,5 @@
+question_id,kind,question_text,state,answer_text,label,claim_ids,rumor_type,what_would_settle_it,opened_at,answered_at
+q001,question,Was Sharp's COCORO STORE hacked?,answered,"Yes, by its own account: Sharp says an outsider got into forms on its online shop and information on 198,466 people got out. How is still being investigated.",Confirmed,c001;c002,,,2026-12-29T09:40:00-05:00,2026-12-29T09:40:00-05:00
+q002,question,Were card numbers or passwords leaked from COCORO STORE?,answered,"No, according to Sharp, on what it has confirmed so far. Nobody outside the company has checked that.",Reported,c005,,,2026-12-29T09:40:00-05:00,2026-12-29T09:40:00-05:00
+q003,question,Is COCORO STORE back online?,answered,No. Sharp stopped it on Dec 27 and had not given a restart date in its Dec 29 notice.,Confirmed,c004,,,2026-12-29T09:40:00-05:00,2026-12-29T09:40:00-05:00
+q004,question,"Who got into COCORO STORE, and how?",open,Sharp has not said.,Not established,c006,,The results of Sharp's investigation.,2026-12-29T09:40:00-05:00,

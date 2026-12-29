@@ -1,0 +1,100 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-sharp-cocoro-store-data-breach",
+  "status": "monitoring",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "main_question_id": "q001",
+  "title": "Sharp COCORO STORE customer data leak, Japan, Dec 2026",
+  "also_called": [
+    "the Cocoro Store leak"
+  ],
+  "subject": {
+    "name": "Sharp",
+    "kind": "devices",
+    "about": "Sharp is an electronics maker based in Osaka, Japan. COCORO STORE is its official online shop.",
+    "about_url": "https://corporate.jp.sharp/info/outline/"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-27",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Sharp or any other organisation named.",
+  "size": "Large",
+  "size_basis": "Sharp says information on 198,466 people got out of its online shop's forms.",
+  "who_is_affected": "COCORO STORE members, including former ones, and people who bought as guests or answered campaign or survey forms. Sharp warns of fake emails, texts and calls in its name: do not open their links or enter passwords.",
+  "known": [
+    {
+      "text": "Sharp says an outsider got into COCORO STORE forms and customer information got out.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The shop was stopped on Dec 27 and no restart date has been given.",
+      "claim_id": "c004"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How the intruder got in, and who it was.",
+      "question_id": "q004"
+    },
+    {
+      "text": "When the shop will reopen."
+    }
+  ],
+  "service": {
+    "state": "down",
+    "claim_id": "c004"
+  },
+  "figures": [
+    {
+      "label": "People whose information got out",
+      "value": "198,466",
+      "claim_id": "c002"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What information got out?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is COCORO STORE back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "lead_image": "notice",
+  "images": [
+    {
+      "id": "notice",
+      "file": "images/notice.jpg",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "5f7699b7b6be9bd5268c72ef6245a0214f79c6f673cf442b5dfd65a8e88ac982",
+      "width": 1600,
+      "height": 800,
+      "title": "Sharp's notice about COCORO STORE",
+      "alt": "Sharp's Japanese notice dated December 29, 2026, about unauthorised access to COCORO STORE forms and leaked customer information.",
+      "caption": "Screenshot of Sharp's notice, Dec 29, 2026",
+      "credit": "Sharp, screenshot by isitahack.com"
+    }
+  ]
+}
