@@ -21,12 +21,12 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Regional",
-  "size_basis": "One cram school with classrooms in several parts of Japan. It says phone numbers and family relationship details for up to about 270,000 people leaked.",
+  "size_basis": "One cram school with classrooms in several parts of Japan, and its group companies. It says phone numbers and family relationship details for up to about 270,000 people leaked.",
   "service": {
     "state": "partly-back",
     "claim_id": "c007"
   },
-  "who_is_affected": "People who have given Hamagakuen their details, including former pupils' families and people who never used its My Page site. It says it will never ask by phone, email or text for passwords, card numbers or payments; if unsure, hang up and call your classroom.",
+  "who_is_affected": "People who have given details to Hamagakuen or its group companies, including former pupils' families and people who never used My Page. It says it will never ask by phone, email or text for passwords, card numbers or payments; do not act on such a request, even in its name.",
   "known": [
     {
       "text": "Hamagakuen says an outside party got into its My Page member site on Dec 24, 2026, and took information.",
@@ -37,8 +37,8 @@
       "claim_id": "c002"
     },
     {
-      "text": "It says about 66,000 of those also had names and login IDs exposed.",
-      "claim_id": "c003"
+      "text": "It says names, login IDs, email addresses, grades, payment history and course schedules may also have leaked, differing from person to person.",
+      "claim_id": "c004"
     }
   ],
   "not_known": [
@@ -47,13 +47,10 @@
       "question_id": "q003"
     },
     {
-      "text": "Exactly which people are affected. The school says it is still identifying them."
+      "text": "Exactly which people are affected. The school says it aims to start contacting people individually from mid-January 2027."
     },
     {
       "text": "Whether the leaked information has been misused."
-    },
-    {
-      "text": "When My Page will be open overnight again."
     }
   ],
   "sections": [
