@@ -22,15 +22,19 @@
   "verdict_approved_at": null,
   "size": "Local",
   "size_basis": "One retail chain's official website. The company says its stores are not affected, and it has not said whether any personal information was.",
-  "who_is_affected": "People who use OK's website, which is closed. OK says stores are trading as normal and that the site does not hold personal information of its OK Club members, net supermarket members or card app members. Its flyers are available on the Shufoo!, Tokubai and Kurashiru services.",
+  "who_is_affected": "People who use OK's website, which was closed from Dec 25 until it reopened on Dec 29, 2026. OK says store operations were not disrupted and that the site does not hold personal information of its OK Club members, net supermarket members or card app members.",
   "service": {
-    "state": "down",
-    "claim_id": "c002"
+    "state": "back",
+    "claim_id": "c006"
   },
   "known": [
     {
       "text": "OK says it confirmed unauthorised access to its official website on Dec 25, 2026.",
       "claim_id": "c001"
+    },
+    {
+      "text": "OK says it reopened its official website on Dec 29, 2026.",
+      "claim_id": "c006"
     }
   ],
   "not_known": [
@@ -43,7 +47,7 @@
       "question_id": "q002"
     },
     {
-      "text": "When the website will return."
+      "text": "When OK will report what its investigation found. It has given no date."
     }
   ],
   "sections": [
