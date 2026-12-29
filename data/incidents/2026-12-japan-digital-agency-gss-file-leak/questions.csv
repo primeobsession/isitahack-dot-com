@@ -1,0 +1,5 @@
+question_id,kind,question_text,state,answer_text,label,claim_ids,rumor_type,what_would_settle_it,opened_at,answered_at
+q001,question,Was Japan's Digital Agency hacked?,answered,"Yes, by its own account: the agency says someone who was not meant to have access got to files in its government file-sharing service, and personal information may have leaked. It has not said who or how.",Confirmed,c001,,,2026-12-28T21:31:02-05:00,2026-12-28T21:31:02-05:00
+q002,question,How much personal information may have leaked from Japan's government?,answered,"About 61,000 records, counted with duplicates, according to the agency.",Confirmed,c002,,,2026-12-28T21:31:02-05:00,2026-12-28T21:31:02-05:00
+q003,question,"Who accessed the Digital Agency's files, and how?",open,,Not established,c001,,The agency or police saying who it was and what weakness or account was used.,2026-12-28T21:31:02-05:00,
+q004,question,Has the leaked information been misused?,answered,Not as far as the agency knows: it says it has confirmed no misuse so far.,Reported,c004,,,2026-12-28T21:31:02-05:00,2026-12-28T21:31:02-05:00
