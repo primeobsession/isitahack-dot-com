@@ -16,8 +16,8 @@
   "incident_type": "attack",
   "answer_group": "hack-stated",
   "service": {
-    "state": "partly-back",
-    "claim_id": "c004"
+    "state": "back",
+    "claim_id": "c005"
   },
   "status": "monitoring",
   "incident_date": "2026-12-27",
@@ -27,15 +27,15 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "Ripio says it has reached more than 25 million users and works in seven countries. Withdrawals were held from Dec 28. The company has not said how many people were affected.",
-  "who_is_affected": "Ripio customers who could not take money or cryptocurrency out. On the afternoon of Dec 29, bank withdrawals and QR payments in Argentina were back, while the status page still showed crypto transfers and Ripio's other Latin American markets under maintenance.",
+  "who_is_affected": "Ripio customers who could not take money or cryptocurrency out from Dec 28. On the evening of Dec 29 the company's status page showed withdrawals and crypto transfers operating again. A Lightning network withdrawal problem posted on Dec 14 was still listed.",
   "known": [
     {
       "text": "Ripio's chief executive says the company found unauthorised access to a developer's computer on Sunday, Dec 27, and suspended services to protect funds.",
       "claim_id": "c001"
     },
     {
-      "text": "Ripio's status page showed bank withdrawals and QR payments in Argentina enabled again on the afternoon of Dec 29.",
-      "claim_id": "c004"
+      "text": "Ripio's status page showed withdrawals and crypto transfers operating again on the evening of Dec 29.",
+      "claim_id": "c005"
     }
   ],
   "not_known": [
@@ -46,9 +46,6 @@
     {
       "text": "Whether it is so that no funds or personal data were lost: that rests on Ripio's word alone.",
       "question_id": "q002"
-    },
-    {
-      "text": "When crypto withdrawals and services outside Argentina will return."
     }
   ],
   "figures": [
