@@ -20,7 +20,7 @@
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by Datasport, Swissinfo or Keystone-SDA.",
   "size": "Large",
   "size_basis": "Datasport says the attack copied about 100,000 race registrations and reached an athlete database of over a million people.",
-  "who_is_affected": "People who have registered for events through Datasport or have a myDS athlete profile. Be wary of emails, texts and calls that use your details; Datasport says it never asks for passwords or payment data that way. Those who gave an IBAN should watch their account.",
+  "who_is_affected": "People who have registered for events through Datasport or have a myDS athlete profile. Be wary of emails, texts and calls that use your details; Datasport says it never asks for passwords or payment data that way. It says it will tell anyone whose IBAN was copied.",
   "known": [
     {
       "text": "Datasport says attackers copied data on Dec 28.",
@@ -95,7 +95,7 @@
     {
       "title": "Cross-country skiers in a Swiss endurance race",
       "alt": "Long lines of cross-country skiers crossing a frozen, snow-covered lake below forested mountains.",
-      "caption": "Skiers in the Engadin Skimarathon near Sils, 2017, an example of the endurance events athletes register for. This race and picture are not part of the incident.",
+      "caption": "Skiers in the Engadin Skimarathon near Sils, 2017, an example of an endurance event. The picture is from long before the incident.",
       "credit": "Engadin Skimarathon, CC BY-SA 4.0, via Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Engadin_Skimarathon_2017_(Sils).jpg",
       "rights": "licensed",
