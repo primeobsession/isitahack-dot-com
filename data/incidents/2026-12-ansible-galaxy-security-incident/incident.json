@@ -20,7 +20,7 @@
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Ansible community, Red Hat, IBM, Lava, StepSecurity, TNW, Hacker News, Microsoft, NVIDIA, Oracle, Palo Alto Networks or Datadog.",
   "size": "Regional",
   "size_basis": "A shared library of code used by many organisations. How far the incident reaches is not known: one security firm found no altered collection in what it could recover, and the team has published no finding.",
-  "who_is_affected": "People and organisations cannot download Ansible code from Galaxy while it is offline. Lava advises checking anything downloaded since Dec 7, 2026, including through a mirror or cache. StepSecurity advises revoking GitHub access if you signed in to Galaxy with it.",
+  "who_is_affected": "Users cannot download code from Galaxy while it is offline. Lava advises checking downloads since Dec 7, 2026, and says self-hosted Galaxy NG and Private Automation Hub registries are likely affected. Anyone who signed in with GitHub is advised to revoke that access.",
   "known": [
     {
       "text": "The Ansible community team says it is aware of a security incident related to Ansible Galaxy.",
