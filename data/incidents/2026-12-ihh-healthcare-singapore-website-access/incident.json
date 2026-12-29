@@ -1,7 +1,7 @@
 {
   "title": "IHH Healthcare Singapore hospital website access, Dec 2026",
   "also_called": [
-    "the Mount Elizabeth website breach"
+    "the IHH website breach"
   ],
   "subject": {
     "name": "IHH Healthcare",
@@ -10,7 +10,7 @@
     "about_url": "https://en.wikipedia.org/wiki/IHH_Healthcare"
   },
   "incident_type": "breach",
-  "answer_group": "hack-reported",
+  "answer_group": "hack-stated",
   "incident_date": "2026-12-29",
   "service": {
     "state": "down",
@@ -19,7 +19,7 @@
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by IHH Healthcare, its hospitals, The Straits Times, Stomp, Malay Mail, NHG Health or Mount Alvernia Hospital.",
   "size": "Large",
   "size_basis": "Singapore's largest private healthcare provider, with four hospitals there. No count of affected people has been given.",
-  "who_is_affected": "People who sent information through the hospitals' website contact or feedback forms, and anyone trying to book or enquire online. The group says clinical services continue. It says it will never ask for passwords, one-time passwords or bank login details.",
+  "who_is_affected": "People who sent information through some of the group's website contact or feedback forms, and anyone trying to book or enquire online. IHH has not said which websites' forms. It says clinical services continue and that it will never ask for passwords, one-time passwords or bank login details.",
   "known": [
     {
       "text": "IHH says online booking, enquiry and feedback forms are temporarily unavailable, a restriction that took effect on Dec 25.",
@@ -27,6 +27,10 @@
     }
   ],
   "not_known": [
+    {
+      "text": "Which of the group's websites were accessed.",
+      "question_id": "q001"
+    },
     {
       "text": "How many people's information was accessed, and when.",
       "question_id": "q003"
