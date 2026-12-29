@@ -1,30 +1,21 @@
 {
-  "updated": "2026-12-29T06:46:46-05:00",
+  "updated": "2026-12-29T11:48:48-05:00",
   "lead": [
     "2026-12-cambodia-banks-it-intrusion",
     "2026-12-mynaportal-unauthorized-access",
+    "2026-12-google-gemini-code-theft",
     "2026-12-blackboard-lms-security-incident",
     "2026-12-springer-nature-cybersecurity-incident",
-    "2026-12-pointclickcare-ehr-outage",
     "2026-12-bng-bank-municipal-payments-outage",
     "2026-12-jt-banka-cyberattack",
     "2026-12-maybank-singapore-cyberattack"
   ],
-  "keep": [
-    {
-      "slug": "2026-12-bunnings-customer-data-breach",
-      "until": "2026-12-29"
-    }
-  ],
+  "keep": [],
   "hold": [],
   "lines": [
     {
       "slug": "2026-12-cambodia-banks-it-intrusion",
       "text": "Transfers between banks are capped at about $500 each for two weeks from Dec 25; the central bank governor says fraudsters got into several banks."
-    },
-    {
-      "slug": "2026-12-pointclickcare-ehr-outage",
-      "text": "Senior care records went offline on Dec 25 in what the company calls a security incident; late on Dec 26 it said the records platform was back online."
     },
     {
       "slug": "2026-12-maybank-singapore-cyberattack",
@@ -45,6 +36,10 @@
     {
       "slug": "2026-12-bng-bank-municipal-payments-outage",
       "text": "Some Dutch municipalities cannot pay benefits or living allowances while the bank's payment system is out; on Dec 29 it gave no time for its return."
+    },
+    {
+      "slug": "2026-12-google-gemini-code-theft",
+      "text": "Google says an attacker copied code from two Gemini 4 models on Dec 24 and 25, and that it sees no sign customer or user data was accessed."
     }
   ]
 }
