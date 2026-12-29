@@ -25,7 +25,7 @@
   "verdict_approved_at": null,
   "size": "Local",
   "size_basis": "One Belgian private bank and its customers. The bank has not said how many are affected.",
-  "who_is_affected": "Nagelmackers customers who use its website or online services. The bank says online payments may also be disrupted. It warns customers not to act on unusual requests to make transactions by phone, WhatsApp, text message or other channels, and to ask their usual contact at the bank if in doubt.",
+  "who_is_affected": "Nagelmackers customers who use its website or online services. ITdaily reports cards still work; for urgent business, call or visit a branch. The bank warns against acting on unusual requests to make transactions by phone, message or other channels.",
   "known": [
     {
       "text": "Nagelmackers has temporarily suspended access to its website.",
@@ -42,12 +42,12 @@
       "question_id": "q001"
     },
     {
-      "text": "Whether money or customer data was taken.",
-      "question_id": "q003"
-    },
-    {
       "text": "When the website will be back.",
       "question_id": "q004"
+    },
+    {
+      "text": "Whether anyone got in through the flaws or took any data.",
+      "question_id": "q001"
     }
   ],
   "sections": [
