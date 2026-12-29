@@ -20,7 +20,7 @@
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by BNG Bank, the municipalities of Oss and Raalte, VNG, Ayvens Bank, NIBC, NOS, ANP or RD.",
   "size": "Large",
   "size_basis": "BNG handles payments for many Dutch municipalities and other public bodies, and some municipalities could not pay benefits. How many are affected has not been said.",
-  "who_is_affected": "People waiting for a benefit or living allowance from a municipality that pays through BNG, such as Oss and Raalte. Check your municipality's website for help, and tell anyone you owe that a payment is late because of the bank disruption.",
+  "who_is_affected": "People waiting for a benefit or living allowance from a municipality that pays through BNG. Those reported include Oss, Almelo, Helmond, Leeuwarden and Zwolle. Check your municipality's website for help, tell anyone you owe that the bank disruption is why, and watch for phishing.",
   "known": [
     {
       "text": "BNG says that because of a security incident it has taken some systems out of use, and customers cannot enter or authorise payments in Mijn BNG.",
@@ -37,7 +37,7 @@
       "question_id": "q003"
     },
     {
-      "text": "How many municipalities cannot pay.",
+      "text": "How many municipalities cannot pay in total.",
       "question_id": "q004"
     }
   ],
