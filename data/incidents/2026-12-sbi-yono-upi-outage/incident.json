@@ -1,0 +1,91 @@
+{
+  "title": "State Bank of India YONO and UPI outage, Dec 2026",
+  "also_called": [
+    "the SBI YONO outage",
+    "the SBI UPI outage"
+  ],
+  "subject": {
+    "name": "SBI",
+    "kind": "finance",
+    "about": "State Bank of India (SBI) is a public sector bank headquartered in Mumbai. It calls itself the country's largest bank, serving over 500 million customers. YONO is its banking app.",
+    "about_url": "https://sbi.bank.in/web/about-us"
+  },
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "incident_date": "2026-12-28",
+  "service": {
+    "state": "back",
+    "claim_id": "c003"
+  },
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by State Bank of India, the Government of India, Upstox, NewsAge, CNBC TV18, TradingView or anyone else named.",
+  "size": "Large",
+  "size_basis": "India's largest bank, and its app and payments were disrupted for some hours. The number of customers affected has not been published.",
+  "who_is_affected": "SBI customers who tried to use YONO, UPI or other digital banking on the evening and night of Dec 28. SBI pointed them to UPI Lite and ATMs, and says services have since resumed.",
+  "known": [
+    {
+      "text": "SBI said its banking services were intermittently disrupted on the night of Dec 28, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "SBI pushed back its estimate for restoring services more than once.",
+      "claim_id": "c004"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What the technical issue was."
+    },
+    {
+      "text": "Whether it had anything to do with a cyberattack.",
+      "question_id": "q001"
+    },
+    {
+      "text": "How many customers were affected, and whether any payments went wrong."
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What caused it?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "format_version": 1,
+  "slug": "2026-12-sbi-yono-upi-outage",
+  "status": "monitoring",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "main_question_id": "q001",
+  "lead_image": "gate",
+  "images": [
+    {
+      "id": "gate",
+      "file": "images/gate.jpg",
+      "rights": "licensed",
+      "sha256": "5f1fccf3bae5138d18aedb7fca057c98830182fb5f87a54dfee99bdf0d0cae96",
+      "width": 1250,
+      "height": 710,
+      "title": "The gate of an SBI office in Hyderabad",
+      "alt": "A closed blue and gold gate under a canopy with the SBI name, beside a sign reading State Bank of India.",
+      "caption": "SBI's local head office in Hyderabad, photographed in 2022, not involved in this incident. Cropped.",
+      "credit": "adbh266, CC BY-SA 4.0, via Wikimedia Commons (cropped)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:State_Bank_of_India_local_head_branch,_Hyderabad.jpg"
+    }
+  ]
+}
