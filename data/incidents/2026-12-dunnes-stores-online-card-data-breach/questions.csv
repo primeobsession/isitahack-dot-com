@@ -1,0 +1,4 @@
+question_id,kind,question_text,state,answer_text,label,claim_ids,rumor_type,what_would_settle_it,opened_at,answered_at
+q001,question,Was Dunnes Stores hacked? Were card details stolen?,answered,"Yes, by its own account: Dunnes told customers that details entered at its online fashion checkout on Dec 21 and 22 are likely to have been copied by an unauthorised party. How many people are affected is not known.",Confirmed,c001;c002,,,2026-12-29T13:41:00-05:00,2026-12-29T13:41:00-05:00
+q002,question,Was the Dunnes grocery website affected?,answered,"No, according to Dunnes.",Reported,c003,,,2026-12-29T13:41:00-05:00,2026-12-29T13:41:00-05:00
+q003,question,Which supplier was involved?,open,Dunnes has not named it in what has been reported.,Not established,c005,,"Dunnes or the supplier naming it, or a regulator's finding.",2026-12-29T13:41:00-05:00,
