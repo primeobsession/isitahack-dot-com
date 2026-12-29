@@ -15,7 +15,7 @@
   "answer_group": "hack-stated",
   "status": "monitoring",
   "incident_date": "2026-12-17",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by iCIMS, the FBI, DysruptionHub, UCLA, Capital Blue Cross, Sazerac, Ellucian, FullBloom, Northwood Tech, Enterprise, CommonSpirit Health, PetSmart, Wendy's, The Cheesecake Factory, Xanterra, American Vision Partners, Norton Healthcare, Carle Health or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by iCIMS, the FBI, DysruptionHub, UCLA, Atlassian, Capital Blue Cross, Sazerac, Ellucian, FullBloom, Northwood Tech, Enterprise, CommonSpirit Health, PetSmart, Wendy's, The Cheesecake Factory, Xanterra, American Vision Partners, Norton Healthcare, Carle Health or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
@@ -52,8 +52,8 @@
       "claim_id": "c002"
     },
     {
-      "text": "It says customer access will not return on Dec 29, and it does not expect to give notice of a return before the end of Jan 1, 2027.",
-      "claim_id": "c003"
+      "text": "It estimates that customers will start to get access back in the week of Jan 4, 2027, in waves.",
+      "claim_id": "c030"
     }
   ],
   "not_known": [
@@ -65,7 +65,7 @@
       "question_id": "q002"
     },
     {
-      "text": "When customer access will return.",
+      "text": "Exactly when each customer will get access back. The company's dates are estimates.",
       "question_id": "q003"
     }
   ],
@@ -77,10 +77,10 @@
       "claim_id": "c002"
     },
     {
-      "value": "No date",
-      "label": "Return of access",
-      "detail": "No notice expected before Jan 1, the company says",
-      "claim_id": "c003"
+      "value": "Week of Jan 4",
+      "label": "First access expected back",
+      "detail": "The company's estimate on Dec 29",
+      "claim_id": "c030"
     }
   ],
   "sections": [
