@@ -1,0 +1,103 @@
+{
+  "title": "BNG Bank security incident and payment outage, Dec 2026",
+  "also_called": [
+    "the Mijn BNG outage",
+    "de BNG-storing"
+  ],
+  "subject": {
+    "name": "BNG Bank",
+    "kind": "finance",
+    "about": "BNG Bank is a Dutch bank that lends to and handles payments for public bodies, including municipalities, schools, housing corporations and care institutions.",
+    "about_url": "https://www.bngbank.nl/over-bng"
+  },
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "incident_date": "2026-12-28",
+  "service": {
+    "state": "down",
+    "claim_id": "c001"
+  },
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by BNG Bank, the municipalities of Oss and Raalte, VNG, Ayvens Bank, NIBC, NOS, ANP or RD.",
+  "size": "Large",
+  "size_basis": "BNG handles payments for many Dutch municipalities and other public bodies, and some municipalities could not pay benefits. How many are affected has not been said.",
+  "who_is_affected": "People waiting for a benefit or living allowance from a municipality that pays through BNG, such as Oss and Raalte. Check your municipality's website for help, and tell anyone you owe that a payment is late because of the bank disruption.",
+  "known": [
+    {
+      "text": "BNG says that because of a security incident it has taken some systems out of use, and customers cannot enter or authorise payments in Mijn BNG.",
+      "claim_id": "c001"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether anyone got into BNG's systems.",
+      "question_id": "q001"
+    },
+    {
+      "text": "When payments will work again.",
+      "question_id": "q003"
+    },
+    {
+      "text": "How many municipalities cannot pay.",
+      "question_id": "q004"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 28",
+      "label": "Mijn BNG unavailable from",
+      "detail": "Morning, per the bank",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Dec 29",
+      "label": "No recovery expected",
+      "detail": "As of the bank's Dec 28 evening update",
+      "claim_id": "c002"
+    }
+  ],
+  "format_version": 1,
+  "slug": "2026-12-bng-bank-municipal-payments-outage",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was it an attack?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "lead_image": "bng-notice",
+  "images": [
+    {
+      "title": "BNG Bank's notice about the disruption",
+      "alt": "BNG Bank's web page with a notice headed Verstoring bereikbaarheid Mijn BNG Bank, dated 28 December 2026.",
+      "caption": "Screenshot of BNG Bank's notice, Dec 28, 2026",
+      "credit": "BNG Bank, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "id": "bng-notice",
+      "file": "images/bng-notice.jpg",
+      "width": 1600,
+      "height": 800,
+      "sha256": "02ee89c056557a8280679b84384371a6fe927b35021bc69c60216e5deaa6f77d"
+    }
+  ]
+}
