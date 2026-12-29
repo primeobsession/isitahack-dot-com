@@ -1,0 +1,93 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-japan-digital-agency-gss-file-leak",
+  "title": "Japan Digital Agency government file-sharing data leak, Dec 2026",
+  "also_called": [
+    "the GSS file-sharing leak",
+    "the Government Solution Service breach"
+  ],
+  "subject": {
+    "name": "Japan's Digital Agency",
+    "kind": "government",
+    "about": "Japan's Digital Agency is the government body in charge of public-sector digital systems. It runs the Government Solution Service, the shared computers, network and tools used by ministries and agencies.",
+    "about_url": "https://www.digital.go.jp/en/policies/gov_solution_service/"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-11-12",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Japan's Digital Agency or Jiji Press.",
+  "size": "Large",
+  "size_basis": "A file-sharing service used by national government bodies; about 61,000 records of personal information may have leaked.",
+  "who_is_affected": "Staff of government bodies that use the service, officials involved in their work, and businesses and individuals who worked with them. The agency says it is identifying people and contacting them one by one.",
+  "known": [
+    {
+      "text": "Japan's Digital Agency says someone other than an authorized sharer accessed files in its government file-sharing service between July 30 and Nov 12.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It suspended the file-sharing service on Nov 12.",
+      "claim_id": "c003"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who accessed the files and how.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Whether any of the information has been misused. The agency says it has confirmed none so far.",
+      "question_id": "q004"
+    }
+  ],
+  "figures": [
+    {
+      "value": "about 61,000",
+      "label": "Records that may have leaked",
+      "detail": "The agency's count, Dec 28",
+      "claim_id": "c002"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What information may have leaked?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "lead_image": "kioicho",
+  "images": [
+    {
+      "id": "kioicho",
+      "title": "Tokyo Garden Terrace Kioicho",
+      "alt": "A glass office tower above a plaza with trees, a colourful sculpture and taxis passing on the street.",
+      "caption": "Tokyo Garden Terrace Kioicho, the building where Japan's Digital Agency has its offices, photographed in 2016.",
+      "credit": "江戸村のとくぞう (Edomura no Tokuzo), CC BY-SA 4.0, via Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tokyo_Garden_Terrace3.jpg",
+      "width": 1920,
+      "height": 1275,
+      "file": "images/kioicho.jpg",
+      "rights": "licensed",
+      "sha256": "acc23eb24bd0eed3641a695e64696ced850d8005197cf0127d01c11f0accd433"
+    }
+  ]
+}
