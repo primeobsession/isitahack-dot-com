@@ -1,0 +1,101 @@
+{
+  "title": "IHH Healthcare Singapore hospital website access, Dec 2026",
+  "also_called": [
+    "the Mount Elizabeth website breach"
+  ],
+  "subject": {
+    "name": "IHH Healthcare",
+    "kind": "health",
+    "about": "IHH Healthcare is a private hospital group with hospitals in 10 countries. In Singapore it runs Gleneagles, Mount Elizabeth, Mount Elizabeth Novena and Parkway East hospitals.",
+    "about_url": "https://en.wikipedia.org/wiki/IHH_Healthcare"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-reported",
+  "incident_date": "2026-12-29",
+  "service": {
+    "state": "down",
+    "claim_id": "c001"
+  },
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by IHH Healthcare, its hospitals, The Straits Times, Stomp, Malay Mail, NHG Health or Mount Alvernia Hospital.",
+  "size": "Large",
+  "size_basis": "Singapore's largest private healthcare provider, with four hospitals there. No count of affected people has been given.",
+  "who_is_affected": "People who sent information through the hospitals' website contact or feedback forms, and anyone trying to book or enquire online. The group says clinical services continue. It says it will never ask for passwords, one-time passwords or bank login details.",
+  "known": [
+    {
+      "text": "IHH says online booking, enquiry and feedback forms are temporarily unavailable, a restriction that took effect on Dec 25.",
+      "claim_id": "c001"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many people's information was accessed, and when.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Who did it, and how.",
+      "question_id": "q004"
+    },
+    {
+      "text": "When the online services will be back.",
+      "question_id": "q002"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 25",
+      "label": "Online restrictions began",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Are the hospital services down?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What information was involved?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "format_version": 1,
+  "slug": "2026-12-ihh-healthcare-singapore-website-access",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "lead_image": "mount-elizabeth",
+  "images": [
+    {
+      "title": "Mount Elizabeth Medical Centre",
+      "alt": "The entrance of a cream-coloured building lettered Mount Elizabeth Medical Centre, seen from the road.",
+      "caption": "Mount Elizabeth Medical Centre in Singapore, photographed in 2006. The picture shows the place, not the incident. A passer-by has been blurred.",
+      "credit": "Terence Ong, CC BY 2.5, via Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mount_Elizabeth_Medical_Centre.JPG",
+      "rights": "licensed",
+      "id": "mount-elizabeth",
+      "file": "images/mount-elizabeth.jpg",
+      "width": 1280,
+      "height": 960,
+      "sha256": "219645fa9d7b6deaab9d59bad36143f269fd10273b8c7c3da3cb65f46c0fa14b"
+    }
+  ]
+}
