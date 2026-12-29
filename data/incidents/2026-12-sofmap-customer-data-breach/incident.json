@@ -1,0 +1,118 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-sofmap-customer-data-breach",
+  "title": "Sofmap customer data breach via PKSHA FAQ, Japan, Dec 2026",
+  "also_called": [
+    "the Sofmap data leak",
+    "the PKSHA FAQ breach"
+  ],
+  "subject": {
+    "name": "Sofmap",
+    "kind": "other",
+    "about": "Sofmap is a Japanese retailer that sells new and used computers, software and digital appliances, buys used goods and offers support.",
+    "about_url": "https://www.sofmap.co.jp/about/overview"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-11-06",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Sofmap, Bic Camera, PKSHA Technology, Nikkei or any organisation named.",
+  "size": "Large",
+  "size_basis": "Sofmap counts 110,798 records. Whether other organisations using the same system were affected is not known, so no wider reach is counted.",
+  "who_is_affected": "People who sent Sofmap an inquiry through its FAQ system from 2017 to early November 2026. Be wary of emails, texts and calls claiming to be from Sofmap. If you typed a card number into an inquiry form, check your card statements.",
+  "known": [
+    {
+      "text": "Sofmap says a third party logged in to the admin screen of its supplier's FAQ system and took customer information.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The company counts 110,798 records.",
+      "claim_id": "c003"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who was behind either intrusion.",
+      "question_id": "q003"
+    },
+    {
+      "text": "How the intruder was able to log in in November."
+    },
+    {
+      "text": "Whether other organisations that use PKSHA FAQ were affected.",
+      "question_id": "q002"
+    }
+  ],
+  "figures": [
+    {
+      "value": "110,798",
+      "label": "Records, by Sofmap's count",
+      "claim_id": "c003"
+    },
+    {
+      "value": "14",
+      "label": "Apparent credit card numbers among them",
+      "claim_id": "c004"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has been done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is PKSHA FAQ?",
+      "group": "supplier",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who uses PKSHA FAQ, and were they affected?",
+      "group": "users",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "images": [
+    {
+      "title": "Sofmap store in Umeda",
+      "alt": "A Sofmap shop front with promotional signs in an underground shopping street",
+      "caption": "A Sofmap store in Umeda, Osaka, July 2011. A file photo; it does not show the incident.",
+      "credit": "DVMG, CC BY 3.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sofmap_Umeda_-_panoramio.jpg",
+      "id": "store",
+      "width": 1600,
+      "height": 1200,
+      "file": "images/store.jpg",
+      "sha256": "3e532a341c8406107ba0e03ee1f9cf5e409d7dca655853d7a82c03e2a435db79"
+    }
+  ],
+  "lead_image": "store",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null
+}
