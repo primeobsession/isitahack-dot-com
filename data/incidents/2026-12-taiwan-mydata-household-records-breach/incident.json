@@ -1,0 +1,105 @@
+{
+  "title": "Taiwan MyData household records breach, Dec 2026",
+  "also_called": [
+    "the MyData data leak",
+    "MyData 戶籍資料外洩"
+  ],
+  "subject": {
+    "name": "MyData",
+    "kind": "government",
+    "about": "MyData is a platform run by Taiwan's Ministry of Digital Affairs. People use it to download their own records held by government agencies and pass them to other services.",
+    "about_url": "https://moda.gov.tw/digital-affairs/plural-innovation/operations/266"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-16",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Taiwan's Ministry of Digital Affairs, its Ministry of the Interior, UDN or NOWnews.",
+  "size": "Large",
+  "size_basis": "The ministry counts 458,986 households whose registration records may have been downloaded or read, about 4.6% of households in Taiwan.",
+  "who_is_affected": "People in households whose registration records were reached. The ministry says a lookup service opens on Dec 30 at 10:00, and that it will not send texts, emails or app messages about this, so treat any such message as suspect.",
+  "known": [
+    {
+      "text": "The Ministry of Digital Affairs says attackers got around MyData's identity check and obtained household registration and ID card data.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says records of 458,986 households may have been downloaded or read.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who was behind it.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Exactly how many of the records were taken.",
+      "question_id": "q003"
+    }
+  ],
+  "figures": [
+    {
+      "value": "458,986",
+      "label": "Households possibly affected",
+      "detail": "About 4.6% of households, per the ministry",
+      "claim_id": "c002"
+    },
+    {
+      "value": "Dec 16",
+      "label": "Unusual traffic detected",
+      "detail": "",
+      "claim_id": "c003"
+    }
+  ],
+  "format_version": 1,
+  "slug": "2026-12-taiwan-mydata-household-records-breach",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What information was involved?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is being done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "lead_image": "moda-release",
+  "images": [
+    {
+      "title": "The Ministry of Digital Affairs press release",
+      "alt": "The Ministry of Digital Affairs website showing a press release in Chinese about the MyData incident.",
+      "caption": "Screenshot of Taiwan's Ministry of Digital Affairs press release, Dec 29, 2026",
+      "credit": "Ministry of Digital Affairs, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "id": "moda-release",
+      "file": "images/moda-release.jpg",
+      "width": 1600,
+      "height": 800,
+      "sha256": "bfc38d542a8b931588344b22dfe1eb6524c280232ab6da9559422476f0df585c"
+    }
+  ]
+}
