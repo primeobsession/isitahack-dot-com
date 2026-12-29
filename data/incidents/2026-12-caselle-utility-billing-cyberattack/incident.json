@@ -1,0 +1,113 @@
+{
+  "title": "Caselle utility billing cyber incident, US towns, Dec 2026",
+  "also_called": [
+    "the Caselle outage",
+    "the utility bill payment outage"
+  ],
+  "subject": {
+    "name": "Caselle",
+    "kind": "online-service",
+    "about": "Caselle is a company in Lindon, Utah, that makes accounting and utility billing software for local governments. Towns use it to bill residents for services such as water.",
+    "about_url": "https://www.caselle.com/about"
+  },
+  "incident_type": "outage",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-25",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Caselle, the cities of Clive and Norwalk, the Town of Wellington or any other organisation named.",
+  "size": "Regional",
+  "size_basis": "Local governments in Iowa and Colorado say they are affected, and Wellington calls the disruption widespread. How many of Caselle's customers are affected has not been said.",
+  "who_is_affected": "Utility customers of towns that bill through Caselle. In Clive, Norwalk and Wellington, online payment was unavailable at our last check on Dec 29, 2026; check your town's notice for how to pay. The Iowa cities advise watching for suspicious messages about utility payments.",
+  "known": [
+    {
+      "text": "Clive and Norwalk, Iowa, say Caselle told them an outsider accessed some utility account information.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Online utility payments were unavailable in Clive, Norwalk and Wellington.",
+      "claim_id": "c006"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who was responsible, and how they got in.",
+      "question_id": "q006"
+    },
+    {
+      "text": "How many towns and residents are affected."
+    },
+    {
+      "text": "When online payments will return."
+    }
+  ],
+  "service": {
+    "state": "down",
+    "claim_id": "c006"
+  },
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What information was accessed?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Can residents pay their bills?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who did it?",
+      "group": "who"
+    },
+    {
+      "type": "claims",
+      "title": "Which organisations use Caselle, and were they affected?",
+      "group": "users",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How widely is Caselle used?",
+      "group": "reach"
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "format_version": 1,
+  "slug": "2026-12-caselle-utility-billing-cyberattack",
+  "status": "monitoring",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "main_question_id": "q001",
+  "lead_image": "notice",
+  "images": [
+    {
+      "id": "notice",
+      "file": "images/notice.jpg",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "c38d43ad5d222517d3c9ba2ded4ebe3929fb9478de573eac70a05ccb5f6d659a",
+      "width": 1210,
+      "height": 720,
+      "title": "The City of Clive's notice about the Caselle incident",
+      "alt": "A city web page headed Utility Billing Software Disrupted by Cybersecurity Incident.",
+      "caption": "Screenshot of the City of Clive's notice, Dec 29, 2026",
+      "credit": "City of Clive, screenshot by isitahack.com"
+    }
+  ]
+}
