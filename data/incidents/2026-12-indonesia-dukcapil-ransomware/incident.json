@@ -13,7 +13,7 @@
     "about_url": "https://dukcapil.kemendagri.go.id/"
   },
   "incident_type": "attack",
-  "answer_group": "hack-reported",
+  "answer_group": "hack-stated",
   "status": "monitoring",
   "incident_date": "2026-12-27",
   "service": {
@@ -47,6 +47,10 @@
     {
       "text": "Civil registry services were stopped or limited in some districts on Dec 27 and 28, 2026.",
       "claim_id": "c003"
+    },
+    {
+      "text": "The civil registry's director general says ransomware hit old servers at some district offices and some data centre servers.",
+      "claim_id": "c012"
     }
   ],
   "not_known": [
