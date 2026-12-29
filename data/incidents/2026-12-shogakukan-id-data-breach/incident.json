@@ -1,0 +1,106 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-shogakukan-id-data-breach",
+  "status": "monitoring",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "main_question_id": "q001",
+  "title": "Shogakukan ID break-in, Japanese publisher, Dec 2026",
+  "also_called": [
+    "the Shogakukan data leak"
+  ],
+  "subject": {
+    "name": "Shogakukan",
+    "kind": "other",
+    "about": "Shogakukan is a Japanese publisher founded in 1922, known for books, magazines and comics. Shogakukan ID is the shared account people use for its online services.",
+    "about_url": "https://www.shogakukan.co.jp/company/profile"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-25",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Shogakukan, Arara or any other organisation named.",
+  "size": "Large",
+  "size_basis": "Shogakukan estimates that about 2.28 million customers may have been affected. It says this is a rough figure and not a count of people whose data got out.",
+  "who_is_affected": "People with a Shogakukan ID or data in related services. Shogakukan says it will contact those concerned, and warns of fake emails or messages in its name: do not open their links or attachments or enter passwords.",
+  "known": [
+    {
+      "text": "Shogakukan says someone got into its servers using stolen administrator login details.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Shogakukan ID was suspended on Dec 25 and has since resumed.",
+      "claim_id": "c004"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether any personal information left the company, and whose.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Who did it, and how the administrator details were obtained.",
+      "question_id": "q004"
+    }
+  ],
+  "service": {
+    "state": "back",
+    "claim_id": "c004"
+  },
+  "figures": [
+    {
+      "label": "Possibly affected (company estimate)",
+      "value": "about 2.28M",
+      "claim_id": "c003"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What information is involved?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is Shogakukan ID working again?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is this the same as November's notice?",
+      "group": "earlier"
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "lead_image": "notice",
+  "images": [
+    {
+      "id": "notice",
+      "file": "images/notice.jpg",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "616eeff203f4f84cd83315a9d96ccb0719514cef25e09efbe1d031c99b3f6f9e",
+      "width": 1600,
+      "height": 1000,
+      "title": "Shogakukan's notice about the break-in",
+      "alt": "A Japanese company notice dated December 29, 2026, apologising for a possible leak of personal information after unauthorised access.",
+      "caption": "Screenshot of Shogakukan's notice, Dec 29, 2026",
+      "credit": "Shogakukan, screenshot by isitahack.com"
+    }
+  ]
+}
