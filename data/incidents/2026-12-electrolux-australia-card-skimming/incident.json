@@ -15,8 +15,8 @@
   "incident_date": "2026-12-25",
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by Electrolux Group, Dvuln, or anyone else named.",
   "size": "Large",
-  "size_basis": "Five online shops of a major appliance maker in Australia, for almost four months. The number of shoppers affected is not known.",
-  "who_is_affected": "People who entered card details on the Australian Electrolux, Westinghouse, AEG, Beefeater BBQ or Unilux websites from Sept 1 to Dec 25, 2026. Check your card statements and contact your card issuer about anything suspicious.",
+  "size_basis": "Five online shops for spare parts and accessories run by a major appliance maker in Australia, over almost four months. The company first estimated about 18,000 customers might be affected, and now expects far fewer.",
+  "who_is_affected": "People who paid on the Australian Electrolux, Westinghouse, AEG, Beefeater BBQ or Unilux online shops for spare parts and accessories from Sept 1 to Dec 25, 2026. Check your card statements and contact your card issuer about anything suspicious.",
   "service": {
     "state": "back",
     "claim_id": "c004"
@@ -25,11 +25,15 @@
     {
       "text": "Electrolux says malicious code affected five of its Australian websites from Sept 1 to Dec 25, 2026.",
       "claim_id": "c001"
+    },
+    {
+      "text": "Electrolux says card and contact details may have been collected, using access held by one of its suppliers.",
+      "claim_id": "c007"
     }
   ],
   "not_known": [
     {
-      "text": "Whether shoppers' card details were taken, and how many people are affected.",
+      "text": "Whether shoppers' details were actually collected, and how many people are affected.",
       "question_id": "q003"
     },
     {
