@@ -1,0 +1,92 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-ceska-sporitelna-payment-gateway-outage",
+  "status": "monitoring",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "main_question_id": "q001",
+  "title": "Česká spořitelna online bank-payment outage, Dec 2026",
+  "also_called": [
+    "the Spořitelna payment outage"
+  ],
+  "subject": {
+    "name": "Česká spořitelna",
+    "kind": "finance",
+    "about": "Česká spořitelna is a Czech bank, part of the Austrian Erste Group since 2000. It serves individuals, businesses, towns and municipalities.",
+    "about_url": "https://www.csas.cz/cs/o-nas/kdo-jsme"
+  },
+  "incident_type": "outage",
+  "answer_group": "no-sign-of-hack",
+  "incident_date": "2026-12-28",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Česká spořitelna, Erste Group, any other bank or organisation named.",
+  "size": "Large",
+  "size_basis": "The largest Czech bank by number of clients (4.6 million in mid-2026, according to the ČTK news agency). One kind of online payment is affected; how many people tried to use it is not known.",
+  "who_is_affected": "Customers paying online directly from a Česká spořitelna account through a payment gateway. The bank says card payments, PLATBA 24 and its George banking app work, so use one of those.",
+  "known": [
+    {
+      "text": "Account payments through online payment gateways were unavailable to Česká spořitelna customers from Dec 28, 2026, according to the bank's notice.",
+      "claim_id": "c001"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether anyone besides the bank can say there was no attack.",
+      "question_id": "q001"
+    },
+    {
+      "text": "What led Erste Group to take its precaution."
+    },
+    {
+      "text": "When these payments will work again."
+    }
+  ],
+  "service": {
+    "state": "down",
+    "claim_id": "c001"
+  },
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Is it working again?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What caused it?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What else is happening at Czech banks?",
+      "group": "wider",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "lead_image": "headquarters",
+  "images": [
+    {
+      "id": "headquarters",
+      "rights": "public-domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Centr%C3%A1la_%C4%8Cesk%C3%A9_spo%C5%99itelny_na_Bud%C4%9Bjovick%C3%A9.jpg",
+      "title": "Česká spořitelna head office, Prague",
+      "alt": "A tall grey office tower with rows of windows against a blue sky.",
+      "caption": "Česká spořitelna's head office building at Budějovická, Prague. Taken before this outage.",
+      "credit": "Lukáš Kropík 24, CC0, via Wikimedia Commons (cropped)",
+      "file": "images/headquarters.jpg",
+      "sha256": "0a12a49ab31c5c5ada277fcec5b126f728041b19932c3caef5348ddaa338bde5",
+      "width": 1920,
+      "height": 1200
+    }
+  ]
+}
