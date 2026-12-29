@@ -17,7 +17,7 @@
   "answer_group": "unclear",
   "status": "monitoring",
   "incident_date": "2026-12-24",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the University of Arizona, the Arizona Board of Regents, Microsoft, AZFamily or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the University of Arizona, the Arizona Board of Regents, Microsoft, AZFamily, the Arizona Daily Star, the FBI or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
@@ -27,7 +27,7 @@
     "state": "down",
     "claim_id": "c004"
   },
-  "who_is_affected": "Students and staff who sign in with a University of Arizona NetID. On Dec 28 the university said winter classes could start on Dec 29 by a temporary arrangement, and that Campus Health was closed for now. It asks them to report suspicious email or Duo prompts they did not start.",
+  "who_is_affected": "Students and staff who sign in with a University of Arizona NetID. The university says winter classes resumed on Dec 29 by a temporary arrangement, and that Campus Health was closed for now. It asks them to report suspicious email or Duo prompts they did not start.",
   "known": [
     {
       "text": "The university says it is addressing a cybersecurity incident that happened on Thursday, Dec 24, 2026.",
