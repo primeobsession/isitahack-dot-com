@@ -1,0 +1,5 @@
+question_id,kind,question_text,state,answer_text,label,claim_ids,rumor_type,what_would_settle_it,opened_at,answered_at
+q001,question,Was Zásilkovna hacked?,answered,"Yes, by its parent company's account: Packeta says an unauthorised person got into a supplier's system used for parcel locker support and may have obtained some customers' contact details. It has not said who did it.",Confirmed,c001;c002,,,2026-12-29T01:31:12-05:00,2026-12-29T01:31:12-05:00
+q002,question,Were Zásilkovna passwords or payment details exposed?,answered,"No, according to Packeta. It says the affected system held no passwords, payment data, home addresses or pickup codes.",Reported,c005,,,2026-12-29T01:31:12-05:00,2026-12-29T01:31:12-05:00
+q003,question,How many Zásilkovna customers are affected?,open,,Not established,c004,,A count from Packeta or the data protection authority.,2026-12-29T01:31:12-05:00,
+q004,question,"Who got into the supplier's system, and how?",open,,Not established,c002,,"A finding from Packeta, the supplier or the police.",2026-12-29T01:31:12-05:00,
