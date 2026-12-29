@@ -1,0 +1,97 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-google-gemini-code-theft",
+  "status": "monitoring",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "main_question_id": "q001",
+  "title": "Google Gemini testing environment break-in, Dec 2026",
+  "also_called": [
+    "the Gemini 4 code theft"
+  ],
+  "subject": {
+    "name": "Google Gemini",
+    "kind": "online-service",
+    "about": "Gemini is Google's family of AI models. Google DeepMind, Google's AI research unit, builds them.",
+    "about_url": "https://deepmind.google/models/gemini/"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-24",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Google, Alphabet or any other organisation named.",
+  "size": "Large",
+  "size_basis": "Gemini is widely used, and Google says code from two of its widely available models was copied. It says it sees no sign that customer or user data was accessed.",
+  "who_is_affected": "Google says it sees no sign that customer or user data was accessed and that its products are working normally, so it has given users nothing to do.",
+  "known": [
+    {
+      "text": "Google says an attacker got into a cloud testing environment hosting Gemini models on Dec 24 and 25, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Google says code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon was copied.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who the attacker was.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Whether the copied code includes the models' weights.",
+      "question_id": "q003"
+    }
+  ],
+  "figures": [
+    {
+      "label": "Gemini 4 models with code copied",
+      "value": "2",
+      "claim_id": "c002"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What was taken, and what about user data?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who did it?",
+      "group": "who",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "lead_image": "notice",
+  "images": [
+    {
+      "id": "notice",
+      "file": "images/notice.jpg",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "84a31d114b7fa06b22b272c4ebb08fead284be26b55740432c9c2b191a6e0080",
+      "width": 1600,
+      "height": 800,
+      "title": "Google's announcement",
+      "alt": "Google's post dated December 29, 2026, headed Unauthorized exfiltration from a testing environment.",
+      "caption": "Screenshot of Google's notice, Dec 29, 2026",
+      "credit": "Google, screenshot by isitahack.com"
+    }
+  ]
+}
