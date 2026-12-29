@@ -15,12 +15,12 @@
   "incident_date": "2026-12-28",
   "service": {
     "state": "down",
-    "claim_id": "c001"
+    "claim_id": "c002"
   },
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by BNG Bank, the municipalities named on this page, the National Cyber Security Centre, VNG, Ayvens Bank, NIBC, NOS, ANP or RD.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by BNG Bank, the municipalities named on this page, the National Cyber Security Centre, VNG, Ayvens Bank, NIBC, NOS, ANP, RD or Omroep Gelderland.",
   "size": "Large",
   "size_basis": "BNG handles payments for many Dutch municipalities and other public bodies, and some municipalities could not pay benefits. How many are affected has not been said.",
-  "who_is_affected": "People waiting for a benefit or living allowance from a municipality that pays through BNG. Those reported include Utrecht, Oss, Almelo, Helmond, Leeuwarden and Zwolle. Check your municipality's website for help, tell anyone you owe that the bank disruption is why, and watch for phishing.",
+  "who_is_affected": "People waiting for a benefit or living allowance from a municipality that pays through BNG, such as Nijmegen, Apeldoorn or Utrecht. Some housing corporations are reported affected too. Check your municipality's website, and watch for phishing.",
   "known": [
     {
       "text": "BNG says that because of a security incident it has taken some systems out of use, and customers cannot enter or authorise payments in Mijn BNG.",
