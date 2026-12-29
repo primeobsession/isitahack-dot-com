@@ -1,0 +1,101 @@
+{
+  "title": "Ayvens Bank and NIBC savings login shutdown, Dec 2026",
+  "also_called": [
+    "the Ayvens Bank outage",
+    "de storing bij Ayvens Bank"
+  ],
+  "subject": {
+    "name": "Ayvens Bank",
+    "kind": "finance",
+    "about": "Ayvens Bank is an online savings bank in the Netherlands, formerly LeasePlan Bank, and part of the vehicle leasing group Ayvens. NIBC, the other bank in this story, is a Dutch bank that offers savings accounts and mortgages.",
+    "about_url": "https://www.ayvensbank.nl/ayvens-bank"
+  },
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "incident_date": "2026-12-28",
+  "service": {
+    "state": "down",
+    "claim_id": "c001"
+  },
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Ayvens Bank, Ayvens, NIBC, ABN AMRO, ING, Rabobank, BNG Bank, NOS, NL Times, ANP or RD.",
+  "size": "Large",
+  "size_basis": "Two banks that people across the country save with switched off online access. Ayvens Bank says it has more than 280,000 customers; how many NIBC savers are affected has not been said.",
+  "who_is_affected": "Savers with Ayvens Bank or NIBC, who cannot log in. Ayvens customers cannot move money out while logins are off, though the bank says transfers already scheduled will still run. Check your bank's own website, and do not share passwords or codes with anyone who contacts you about this.",
+  "known": [
+    {
+      "text": "Ayvens Bank says it switched off customer logins as a precaution after detecting increased cyber activity.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "NIBC says it temporarily closed its savings platform for the same stated reason, increased cyber activity.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether anyone got into either bank's systems or accounts.",
+      "question_id": "q001"
+    },
+    {
+      "text": "When customers will be able to log in again.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Whether this is connected with the incident at BNG Bank.",
+      "question_id": "q004"
+    }
+  ],
+  "figures": [
+    {
+      "value": "280,000+",
+      "label": "Ayvens Bank customers",
+      "detail": "The bank's own figure; not all may be affected",
+      "claim_id": "c006"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was it an attack?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "lead_image": "ayvens-notice",
+  "images": [
+    {
+      "id": "ayvens-notice",
+      "title": "Ayvens Bank's notice about the login shutdown",
+      "alt": "Ayvens Bank's web page headed Beschikbaarheid van onze diensten, with a notice that logins are switched off because of increased cyber activity.",
+      "caption": "Screenshot of Ayvens Bank's notice, Dec 29, 2026",
+      "credit": "Ayvens Bank, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "width": 1600,
+      "height": 800,
+      "file": "images/ayvens-notice.jpg",
+      "sha256": "0ce85acfbd8a193ddc28761dc84edc7a6a05102fbf81abe7b14abd899080e775"
+    }
+  ],
+  "format_version": 1,
+  "slug": "2026-12-ayvens-bank-nibc-login-shutdown",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null
+}
