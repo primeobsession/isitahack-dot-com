@@ -16,13 +16,13 @@
   "answer_group": "hack-stated",
   "service": {
     "state": "partly-back",
-    "claim_id": "c007"
+    "claim_id": "c015"
   },
   "incident_date": "2026-12-13",
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by Moneris, La Presse, CHCH News, Royal Bank of Canada, Bank of Montreal, Wikipedia or anyone else named.",
   "size": "Large",
   "size_basis": "La Presse reports that 325,000 businesses in Canada deal with Moneris. Moneris says the access affected applications used by a small portion of its merchants; how many businesses or cardholders are affected has not been published.",
-  "who_is_affected": "Businesses that use Moneris online tools, several still down on Dec 24 (sign-ins to one now need a one-time passcode), and consumers whose card or contact data Moneris says was obtained, in very limited amounts. Cardholders can check statements and query anything unfamiliar.",
+  "who_is_affected": "Businesses that use Moneris online tools, two tools still out on Dec 28 (one sign-in now needs a one-time passcode), and consumers whose card or contact data Moneris says was obtained, in very limited amounts. Cardholders can check statements and query anything unfamiliar.",
   "known": [
     {
       "text": "Moneris says it identified unauthorized access to some of its applications.",
@@ -33,8 +33,8 @@
       "claim_id": "c004"
     },
     {
-      "text": "Moneris Portal and the Merchant Resource Centre were back on Dec 23, with limits; some other services were not.",
-      "claim_id": "c007"
+      "text": "Moneris says its API, Portal and Merchant Resource Centre are back, the last two with limits; its Go Portal and Tap-to-Pay app were still out on Dec 28.",
+      "claim_id": "c015"
     }
   ],
   "not_known": [
