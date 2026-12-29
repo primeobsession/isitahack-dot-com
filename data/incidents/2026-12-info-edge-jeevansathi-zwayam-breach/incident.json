@@ -1,0 +1,99 @@
+{
+  "title": "Jeevansathi and Zwayam unauthorised access, Dec 2026",
+  "also_called": [
+    "the Info Edge cyber security incident",
+    "the Jeevansathi data breach"
+  ],
+  "subject": {
+    "name": "Jeevansathi",
+    "kind": "online-service",
+    "about": "Jeevansathi is a matrimonial website in India where people create profiles to find a marriage partner. It is run by Info Edge, the company behind the Naukri job site.",
+    "about_url": "https://en.wikipedia.org/wiki/Jeevansathi.com"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-28",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Info Edge, Jeevansathi, Zwayam, BSE or any company named as a Zwayam client.",
+  "size": "Large",
+  "size_basis": "A matrimonial site used across India, and a hiring platform that other companies use. Info Edge has not said how many people are affected, and no effect on Zwayam's clients has been reported.",
+  "who_is_affected": "Possibly people with Jeevansathi profiles and people whose information is on Zwayam, Info Edge's hiring platform. The company has not said whose information was involved. Be wary of unexpected calls or messages that quote details from a profile or job application.",
+  "known": [
+    {
+      "text": "Info Edge says there was unauthorised access to certain systems and information at Jeevansathi and at Zwayam, its hiring software subsidiary.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Info Edge says it is still assessing what information was involved.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What information was accessed, and how many people it concerns.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Who did it, how and when.",
+      "question_id": "q004"
+    }
+  ],
+  "figures": [
+    {
+      "value": "2",
+      "label": "Platforms affected",
+      "detail": "Jeevansathi and Zwayam",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What information was involved?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Which companies use Zwayam?",
+      "group": "users",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "format_version": 1,
+  "slug": "2026-12-info-edge-jeevansathi-zwayam-breach",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "lead_image": "info-edge-filing",
+  "images": [
+    {
+      "title": "Info Edge's filing about the incident",
+      "alt": "The top of an Info Edge letter dated December 28, 2026, headed Intimation of Cyber Security Incident.",
+      "caption": "Screenshot of Info Edge's notice, Dec 28, 2026",
+      "credit": "Info Edge, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "id": "info-edge-filing",
+      "file": "images/info-edge-filing.jpg",
+      "width": 1615,
+      "height": 995,
+      "sha256": "1418076eb140ddf27d1e8e3e063a1c185c9a9cc4473d3a50393d83036e1f8421"
+    }
+  ]
+}
