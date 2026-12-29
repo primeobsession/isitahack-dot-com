@@ -1,0 +1,86 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-dunnes-stores-online-card-data-breach",
+  "status": "monitoring",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "main_question_id": "q001",
+  "title": "Dunnes Stores online card details breach, Dec 2026",
+  "also_called": [
+    "the Dunnes Stores data breach"
+  ],
+  "subject": {
+    "name": "Dunnes Stores",
+    "kind": "other",
+    "about": "Dunnes Stores is a family-run, privately owned Irish retailer selling food, fashion and homeware in its stores and online.",
+    "about_url": "https://www.dunnesstores.com/about/background"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-21",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Dunnes Stores, the Data Protection Commission, any bank or other organisation named.",
+  "size": "Large",
+  "size_basis": "A major Irish retailer's online fashion and home shop, over about a day and a half. How many customers are affected is not known.",
+  "who_is_affected": "People who paid by card on the Dunnes Fashion and Home website from 4.15am on Dec 21 to 2pm on Dec 22, 2026. Dunnes advises contacting your bank or card provider, watching your account and being wary of messages claiming to be from Dunnes.",
+  "known": [
+    {
+      "text": "Dunnes told customers that card and contact details entered at its Fashion and Home checkout on Dec 21 and 22 are likely to have been copied by someone unauthorised.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The Data Protection Commission says it is assessing a breach notification from Dunnes Stores.",
+      "claim_id": "c004"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many customers are affected."
+    },
+    {
+      "text": "Which supplier was involved.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Who did it, and how."
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened to customers' details?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What caused it?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "lead_image": "headoffice",
+  "images": [
+    {
+      "id": "headoffice",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dunnes_Stores_corporate_headquarters_May_2024.jpg",
+      "title": "Dunnes Stores head office, Dublin",
+      "alt": "A curved glass and stone office building next to red brick shopfronts under a blue sky.",
+      "caption": "Dunnes Stores' headquarters on South Great George's Street, Dublin, May 2024.",
+      "credit": "Laurel Lodged, CC BY-SA 4.0, via Wikimedia Commons (cropped)",
+      "file": "images/headoffice.jpg",
+      "sha256": "0e1e7dda4367bb423aacc9c184562141afb6457ff45516244562c8822a0b78e4",
+      "width": 1920,
+      "height": 1000
+    }
+  ]
+}
