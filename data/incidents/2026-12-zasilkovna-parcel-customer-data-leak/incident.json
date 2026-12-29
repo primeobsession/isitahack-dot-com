@@ -1,0 +1,104 @@
+{
+  "title": "Zásilkovna parcel customer data accessed, Dec 2026",
+  "also_called": [
+    "the Packeta data leak",
+    "únik údajů Zásilkovny"
+  ],
+  "subject": {
+    "name": "Zásilkovna",
+    "kind": "other",
+    "about": "Zásilkovna is a Czech parcel delivery company run by the Packeta group. People use its Z-BOX lockers and pickup points to collect online orders.",
+    "about_url": "https://www.zasilkovna.cz/o-nas"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-26",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Zásilkovna, Packeta, the Czech News Agency, e15, Frekvence 1 or Lupa.cz.",
+  "size": "Large",
+  "size_basis": "Zásilkovna runs the largest parcel locker network in the Czech Republic. The company puts the incident at about 0.1% of parcels and has given no count of people.",
+  "who_is_affected": "Some customers who asked for technical help collecting a parcel from a Z-BOX locker. Packeta says it has contacted them. Do not click links in unexpected messages about a parcel; check parcels in the company's own app or website.",
+  "known": [
+    {
+      "text": "Packeta says an unauthorised person may have obtained the names, phone numbers, email addresses and parcel numbers of some customers who asked for technical help.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Packeta says it detected the access on Dec 26 and blocked it.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many people are affected.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Who got into the supplier's system, and how.",
+      "question_id": "q004"
+    }
+  ],
+  "figures": [
+    {
+      "value": "0.1%",
+      "label": "Parcels affected, per Packeta",
+      "detail": "No count of people has been given",
+      "claim_id": "c004"
+    },
+    {
+      "value": "Dec 26",
+      "label": "Access detected",
+      "claim_id": "c002"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What information was involved?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is the company doing?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "format_version": 1,
+  "slug": "2026-12-zasilkovna-parcel-customer-data-leak",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "lead_image": "z-box",
+  "images": [
+    {
+      "title": "A Zásilkovna Z-BOX parcel locker",
+      "alt": "A grey parcel locker marked Zásilkovna Z-BOX against the dark wall of a building, with plants in front.",
+      "caption": "A Zásilkovna Z-BOX locker in Prague, 2026. This locker is not part of the incident.",
+      "credit": "Zásilkovna, CC BY-SA 4.0, via Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Z%C3%A1silkovna_Z-BOX_Praha_Ramonova_2026.jpg",
+      "rights": "licensed",
+      "id": "z-box",
+      "file": "images/z-box.jpg",
+      "width": 1280,
+      "height": 960,
+      "sha256": "75825475d436f05d2f0a9e316d3867916efed165e5bb63d1c8c78cff515826f1"
+    }
+  ]
+}
