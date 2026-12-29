@@ -15,7 +15,7 @@
   "lead_image": "haendlerbund-notice",
   "incident_type": "breach",
   "answer_group": "hack-stated",
-  "status": "resolved",
+  "status": "monitoring",
   "incident_date": "2026-12-02",
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by Händlerbund, wortfilter.de, or anyone else named.",
   "main_question_id": "q001",
@@ -23,7 +23,7 @@
   "verdict_approved_at": null,
   "size": "Regional",
   "size_basis": "The data is about online retailers and other businesses that are Händlerbund customers. Händlerbund has not said how many; a news site reports about 350,000 records offered on a forum, including about 84,000 customer entries.",
-  "who_is_affected": "Online retailers and other businesses whose data Händlerbund holds as customers. Händlerbund has emailed everyone affected. It asks them to check invoices, emails and calls in its name with care, since fraudsters could use real contract details, and says its bank details have not changed.",
+  "who_is_affected": "Online retailers and other businesses whose data Händlerbund holds and, it says, former customers, contact people and marketplace buyers. It says it has emailed everyone affected. It asks them to check messages and invoices with care and warns of fake emails in the name of CleverReach.",
   "known": [
     {
       "text": "Händlerbund says it had an IT security incident and that parts of the affected customer data are offered on an internet forum.",
@@ -48,6 +48,10 @@
     },
     {
       "text": "Whether anyone outside Händlerbund has checked its statements that no passwords, bank details or legal-advice files were taken."
+    },
+    {
+      "text": "Whether the fake CleverReach emails use data from this incident.",
+      "question_id": "q005"
     }
   ],
   "figures": [
