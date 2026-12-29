@@ -22,59 +22,59 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "K-ETA is a national government service that travellers from 112 countries use to visit South Korea. The Ministry of Justice estimates about 12,000 K-ETA applicants' data was exposed. HiKorea, its service for foreign residents, says data was viewed there too but gives no number.",
-  "who_is_affected": "Foreign nationals who applied for K-ETA (about 12,000 so far, by the Ministry of Justice's estimate) and an unstated number of people whose details are held in HiKorea. The ministry said it would tell each affected person. Whether Korea Visa Portal users were affected is not known.",
+  "size_basis": "National government services for visitors and foreign residents. The Ministry of Justice provisionally estimates about 398,000 records leaked from K-ETA, the Korea Visa Portal and HiKorea.",
+  "who_is_affected": "Foreign nationals who used K-ETA, the Korea Visa Portal or HiKorea. The ministry says it has told those believed affected and posted a notice for people it cannot contact. Be wary of messages using your passport or visa details.",
   "known": [
     {
       "text": "South Korea's Ministry of Justice says an attack exploiting a security vulnerability in the K-ETA website exposed personal data, which it confirmed at about 3:50 PM Korea time on Dec 13, 2026.",
       "claim_id": "c001"
     },
     {
-      "text": "The ministry estimates that the K-ETA application information of about 12,000 foreign nationals was exposed.",
-      "claim_id": "c002"
+      "text": "The ministry provisionally estimates about 398,000 records leaked: about 12,000 from K-ETA, 352,000 from the Visa Portal and 34,000 from HiKorea.",
+      "claim_id": "c010"
+    },
+    {
+      "text": "The ministry says passport numbers, names, birth dates and contact details are among the data.",
+      "claim_id": "c011"
     },
     {
       "text": "The ministry says the same type of attack was found on Dec 14 on its Korea Visa Portal and HiKorea websites.",
       "claim_id": "c003"
     },
     {
-      "text": "The ministry says it has taken emergency security measures and will notify each affected person. It plans to report the breach to the privacy regulator and ask the police to investigate.",
-      "claim_id": "c005"
-    },
-    {
       "text": "HiKorea says passport numbers, nationality, birth dates and residence status details stored in its system were viewed through unauthorised access on Dec 14 and 19, 2026.",
       "claim_id": "c009"
+    },
+    {
+      "text": "The ministry says it has notified those believed affected and is cooperating with the privacy regulator and police.",
+      "claim_id": "c012"
     }
   ],
   "not_known": [
     {
-      "text": "Which details were exposed, such as passport numbers. The ministry has not said.",
-      "question_id": "q002"
+      "text": "How many individual people the records belong to, and the final figures.",
+      "question_id": "q004"
     },
     {
-      "text": "Whether personal data was taken from the Korea Visa Portal, and how many people the HiKorea breach reaches.",
-      "question_id": "q003"
-    },
-    {
-      "text": "Who carried out the attack, and how long they had access.",
+      "text": "Who carried out the attacks, and how long they had access.",
       "question_id": "q005"
     },
     {
-      "text": "Whether the Korea Visa Portal is back. One outlet reported access was blocked from 4:30 PM Korea time on Dec 14 for checks, and no source has said since."
+      "text": "Whether the Korea Visa Portal's blocked access was restored. No source has said."
     }
   ],
   "figures": [
     {
-      "value": "About 12,000",
-      "label": "Applicants' data exposed",
-      "detail": "The ministry's estimate so far",
-      "claim_id": "c002"
+      "value": "About 398,000",
+      "label": "Records estimated leaked",
+      "detail": "Three sites; provisional, and not a count of people",
+      "claim_id": "c010"
     },
     {
-      "value": "Dec 13, 2026",
-      "label": "Breach confirmed by the ministry",
-      "detail": "About 3:50 PM Korea time",
-      "claim_id": "c001"
+      "value": "About 12,000",
+      "label": "Of them, K-ETA applications",
+      "detail": "The ministry's estimate",
+      "claim_id": "c002"
     }
   ],
   "images": [
