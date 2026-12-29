@@ -1,0 +1,6 @@
+question_id,kind,question_text,state,answer_text,label,claim_ids,rumor_type,what_would_settle_it,opened_at,answered_at
+q001,question,Was the French cadastre website hacked?,answered,"Yes, by its own account: France's tax administration says an intruder got into the online land registry service and stole data. It has not said how many people are affected or who did it.",Confirmed,c001,,,2026-12-28T22:41:12-05:00,2026-12-28T22:41:12-05:00
+q002,question,Were property owners' details taken from the French land registry?,answered,"Yes, in part, according to the tax administration: account information and records on parcels, premises and owners are among the data concerned. The full volume is still being analysed.",Confirmed,c004,,,2026-12-28T22:41:12-05:00,2026-12-28T22:41:12-05:00
+q003,question,How many people are affected by the cadastre data theft?,open,,Not established,c004,,A figure from the tax administration or the data protection authority.,2026-12-28T22:41:12-05:00,
+q004,question,Who was behind the cadastre intrusion?,open,,Not established,c006,,A finding from investigators or prosecutors.,2026-12-28T22:41:12-05:00,
+q005,question,Were tax accounts on impots.gouv.fr affected?,answered,"No, according to the tax administration. Nobody outside it has said the same yet.",Reported,c005,,,2026-12-28T22:41:12-05:00,2026-12-28T22:41:12-05:00

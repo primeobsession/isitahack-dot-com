@@ -1,0 +1,91 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-france-cadastre-data-theft",
+  "title": "French online land registry (cadastre.gouv.fr) data theft, Dec 2026",
+  "also_called": [
+    "the cadastre.gouv.fr cyberattack",
+    "the DGFiP cadastre data theft"
+  ],
+  "subject": {
+    "name": "cadastre.gouv.fr",
+    "kind": "government",
+    "about": "cadastre.gouv.fr is the French tax administration's online service for consulting the cadastral plan, the official map of land parcels. People use it to look up and order plans of a property.",
+    "about_url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F14226?lang=en"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-23",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the French tax administration (DGFiP), the French Ministry of Economy, ANSSI, franceinfo or Next.",
+  "size": "Nation-level",
+  "size_basis": "A national government service holding information on land, buildings and their owners across France. How many people are affected has not been said.",
+  "who_is_affected": "Possibly property owners in France and people with a cadastre.gouv.fr account. The tax administration says it will inform users as the law requires, and it has given no number. The service was closed on Dec 24.",
+  "known": [
+    {
+      "text": "The French tax administration says someone got into the online land registry service and took data on the night of Dec 23 to 24.",
+      "claim_id": "c001"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many people are affected.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Who was behind it and how they got in.",
+      "question_id": "q004"
+    }
+  ],
+  "service": {
+    "state": "down",
+    "claim_id": "c003"
+  },
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is the service back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "lead_image": "bercy",
+  "images": [
+    {
+      "id": "bercy",
+      "title": "French Ministry of Economy and Finance building, Paris",
+      "alt": "A long white government building reaching out into the River Seine under a clear blue sky.",
+      "caption": "The Ministry of Economy and Finance building at Bercy, Paris, photographed in 2022.",
+      "credit": "Arthur Weidmann, CC BY-SA 4.0, via Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Minist%C3%A8re_de_l%27%C3%89conomie_et_des_Finances_Mars_2022.jpg",
+      "width": 1920,
+      "height": 1280,
+      "file": "images/bercy.jpg",
+      "rights": "licensed",
+      "sha256": "9ec80a18eb0da68dcde07793ad94227dec2b7139a54985dbd4d2d8900f066503"
+    }
+  ]
+}
