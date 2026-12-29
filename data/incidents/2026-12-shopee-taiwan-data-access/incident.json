@@ -1,0 +1,87 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-shopee-taiwan-data-access",
+  "title": "Shopee Taiwan user data accessed, Dec 2026",
+  "also_called": [
+    "the Shopee Taiwan data breach",
+    "蝦皮購物資安事件"
+  ],
+  "subject": {
+    "name": "Shopee Taiwan",
+    "kind": "online-service",
+    "about": "Shopee is an online marketplace where people and shops buy and sell, run by a Singapore-based company. It operates mainly in Southeast Asia and also serves Taiwan.",
+    "about_url": "https://en.wikipedia.org/wiki/Shopee"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-28",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Shopee, Taiwan's Ministry of Digital Affairs, the Central News Agency or United Daily News.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "A widely used online marketplace says user data was accessed. It has not said how many users are affected.",
+  "who_is_affected": "Some Shopee Taiwan users. Shopee says it has notified those affected individually. Do not follow instructions from callers or messages about an order or a payment, or give out card numbers, one-time codes or bank details.",
+  "known": [
+    {
+      "text": "Shopee Taiwan says it found abnormal access to two sets of older data and reported it to the Ministry of Digital Affairs.",
+      "claim_id": "c001"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many users are affected.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Who accessed the data, how, and when.",
+      "question_id": "q004"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What information was involved?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is Shopee doing?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "lead_image": "shopee-building",
+  "images": [
+    {
+      "id": "shopee-building",
+      "title": "Shopee's building in Singapore",
+      "alt": "A dark glass office building with the Shopee sign, beside a road with young trees.",
+      "caption": "Shopee's head office in Singapore, photographed in 2025. The building is not involved in this incident.",
+      "credit": "Chainwit., CC BY 4.0, via Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:5_Science_Park_Drive_(Shopee),_Singapore_(2025)_-_img_08.jpg",
+      "width": 1280,
+      "height": 960,
+      "file": "images/shopee-building.jpg",
+      "rights": "licensed",
+      "sha256": "b474536dbcd2560163dd6f6e92629feceb465fd8363f6287cb3205bf35d9d18b"
+    }
+  ]
+}
