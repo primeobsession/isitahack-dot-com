@@ -79,20 +79,20 @@
       "open": true
     }
   ],
-  "lead_image": "listing",
+  "lead_image": "irs-building",
   "images": [
     {
-      "id": "listing",
-      "title": "Wisconsin's data breach listing",
-      "file": "images/wisconsin-listing.jpg",
-      "alt": "Wisconsin's data breaches page showing the ezTaxReturn.com entry: incident date December 10, 2026, and about 2.6 million individuals affected.",
-      "caption": "Screenshot of the Wisconsin consumer protection department's listing, Dec 30, 2026..",
-      "credit": "Wisconsin Department of Agriculture, Trade and Consumer Protection, screenshot by isitahack.com",
-      "rights": "screenshot",
-      "source_id": "s001",
-      "sha256": "9495c1abfccb3e0ea3a4e001b4686b02bb9f576dadbc402d0efcf3fbb86c8bcf",
+      "id": "irs-building",
+      "title": "An Internal Revenue Service office building",
+      "file": "images/irs-building.jpg",
+      "alt": "A curved modern office building of glass and stone behind two striped columns, under a clear sky.",
+      "caption": "An Internal Revenue Service office building in Maryland, photographed before this incident. The IRS is not involved in it.",
+      "credit": "Carol M. Highsmith, Library of Congress, no known restrictions on publication; cropped",
+      "rights": "public-domain",
+      "source_url": "https://www.loc.gov/item/2011633546/",
+      "sha256": "0f80fab8b960ca982fed2512028a1872bcdaa18e7baddc507741d08e51cf0d55",
       "width": 1600,
-      "height": 800
+      "height": 1000
     }
   ]
 }
