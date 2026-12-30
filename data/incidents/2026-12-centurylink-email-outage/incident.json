@@ -1,0 +1,111 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-centurylink-email-outage",
+  "title": "CenturyLink email outage, December 2026",
+  "also_called": [
+    "the CenturyLink webmail outage",
+    "the Mail2World outage"
+  ],
+  "subject": {
+    "name": "CenturyLink",
+    "kind": "telecom",
+    "about": "CenturyLink is the former name of Lumen Technologies, a US telecommunications company based in Denver. The CenturyLink name is still used for internet customers, including their email addresses.",
+    "about_url": "https://en.wikipedia.org/wiki/Lumen_Technologies"
+  },
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "incident_date": "2026-12-24",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by CenturyLink, Lumen Technologies, SRT Communications, Shentel, Mail2World or any organisation named.",
+  "size": "Large",
+  "size_basis": "Email customers of several internet providers lost access for days. No count of affected mailboxes has been published.",
+  "who_is_affected": "People with email addresses from CenturyLink and some other internet providers, such as SRT Communications and Shentel. CenturyLink recommends using webmail while email apps are repaired. If a message you expected has not arrived, ask the sender to send it again.",
+  "service": {
+    "state": "partly-back",
+    "claim_id": "c002"
+  },
+  "known": [
+    {
+      "text": "CenturyLink says its third-party email provider had an outage that began on December 24.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "CenturyLink says webmail is restored and that the connection used by email apps is still being repaired.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What caused the outage, and whether anyone attacked the provider.",
+      "question_id": "q001"
+    },
+    {
+      "text": "Whether all old and missed messages will come back.",
+      "question_id": "q002"
+    },
+    {
+      "text": "How many mailboxes were affected."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 24",
+      "label": "Outage began, by CenturyLink’s account",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it back?",
+      "group": "status",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who runs the email service?",
+      "group": "supplier",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What caused it?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "images": [
+    {
+      "title": "SRT Communications email notice",
+      "alt": "Top of an SRT Communications web page headed Email Service Notification, dated Dec 24 2026",
+      "caption": "Screenshot of SRT Communications' notice, December 29, 2026. SRT is another provider affected.",
+      "credit": "SRT Communications, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s002",
+      "id": "notice",
+      "width": 1600,
+      "height": 800,
+      "file": "images/notice.jpg",
+      "sha256": "bc6a711c1b8074a7b83d28fe41b3e0c4fcdc36aeb1f7a3ace9e2e3c12716337e"
+    }
+  ],
+  "lead_image": "notice",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null
+}
