@@ -13,22 +13,22 @@
   "incident_type": "attack",
   "answer_group": "hack-reported",
   "service": {
-    "state": "down",
-    "claim_id": "c002"
+    "state": "partly-back",
+    "claim_id": "c023"
   },
   "incident_date": "2026-12-26",
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Ansible community, Red Hat, IBM, Lava, StepSecurity, TNW, Hacker News, Microsoft, NVIDIA, Oracle, Palo Alto Networks or Datadog.",
   "size": "Regional",
-  "size_basis": "A shared library of code used by many organisations. How far the incident reaches is not known: one security firm found no altered collection in what it could recover, and the team has published no finding.",
-  "who_is_affected": "Users cannot download code from Galaxy while it is offline. Lava advises checking downloads since Dec 7, 2026, and says self-hosted Galaxy NG and Private Automation Hub registries are likely affected. Anyone who signed in with GitHub is advised to revoke that access.",
+  "size_basis": "A shared library of code used by many organisations. How far the incident reaches is not known: the team says it found no sign of tampering in stored files, with its review not finished, and one security firm found no altered collection in what it could recover.",
+  "who_is_affected": "Since Dec 30, 2026 users can download from Galaxy but not upload. All Galaxy tokens are cancelled. Lava advises checking downloads since Dec 7 and says self-hosted Galaxy NG and Private Automation Hub are likely affected. Anyone who signed in with GitHub is advised to revoke that access.",
   "known": [
     {
       "text": "The Ansible community team says it is aware of a security incident related to Ansible Galaxy.",
       "claim_id": "c001"
     },
     {
-      "text": "The team says the site has been taken offline and will stay offline during the investigation.",
-      "claim_id": "c002"
+      "text": "The team says Galaxy came back on Dec 30, 2026 with downloads working and uploads disabled.",
+      "claim_id": "c023"
     }
   ],
   "not_known": [
@@ -37,7 +37,7 @@
       "question_id": "q002"
     },
     {
-      "text": "When the site will be back.",
+      "text": "When uploads and full service will return.",
       "question_id": "q003"
     }
   ],
