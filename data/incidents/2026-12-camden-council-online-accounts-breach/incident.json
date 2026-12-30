@@ -14,27 +14,27 @@
   "incident_type": "breach",
   "answer_group": "hack-stated",
   "status": "monitoring",
-  "incident_date": "2026-12-25",
+  "incident_date": "2026-12-23",
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by Camden Council.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Local",
-  "size_basis": "One London borough's council. It has not said how many accounts or people are affected.",
-  "who_is_affected": "People with a Camden online account, and people who sent information through some of its online forms. The council is contacting those it believes are most affected. Be wary of unexpected emails, calls and texts; the council says it will never ask for banking passwords, PINs or security codes.",
+  "size_basis": "One London borough's council. It has not said how many accounts or people are affected in total; over 150 are reported to be being contacted about financial information.",
+  "who_is_affected": "People with a Camden online account or who used some of its online forms. The council is emailing and telephoning residents whose bank details were exposed. Be wary of unexpected emails, calls and texts; the council says it will never ask for banking passwords, PINs or security codes.",
   "known": [
     {
       "text": "The council says data was obtained in a security incident affecting its online accounts.",
       "claim_id": "c001"
     },
     {
-      "text": "It says that in a limited number of cases more sensitive data, including financial information, may have been accessed.",
-      "claim_id": "c003"
+      "text": "The council says the bank account details of some residents were exposed.",
+      "claim_id": "c007"
     }
   ],
   "not_known": [
     {
-      "text": "How many people are affected.",
+      "text": "How many people are affected in total.",
       "question_id": "q003"
     },
     {
