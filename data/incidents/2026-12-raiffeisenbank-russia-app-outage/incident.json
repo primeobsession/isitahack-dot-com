@@ -1,0 +1,99 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-raiffeisenbank-russia-app-outage",
+  "title": "Raiffeisenbank Russia app outage, December 30, 2026",
+  "also_called": [
+    "the Raiffeisen Bank app outage in Russia"
+  ],
+  "subject": {
+    "name": "Raiffeisenbank",
+    "kind": "finance",
+    "about": "Raiffeisenbank is a bank in Russia, licensed by the Bank of Russia, that people and companies use for everyday banking. It is linked to Austria's RBI banking group.",
+    "about_url": "https://www.raiffeisen.ru/about/"
+  },
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "incident_date": "2026-12-30",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Raiffeisenbank, the RBI Group, the Bank of Russia or any organisation named.",
+  "size": "Large",
+  "size_basis": "A well-known bank whose app customers use every day, with problem reports from Moscow, St Petersburg and other regions. The bank has not said how many customers are affected.",
+  "who_is_affected": "Raiffeisenbank customers in Russia who use its mobile app or online bank. The bank says some customers may have trouble logging in. If you need to make an urgent payment, check the bank's own channels for another way to do it.",
+  "service": {
+    "state": "down",
+    "claim_id": "c001"
+  },
+  "known": [
+    {
+      "text": "Raiffeisenbank says some customers may have trouble logging into its app and that it is working on a fix.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Customers reported on December 30 that they could not log in to the app or online bank.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What caused the fault, beyond the bank calling it an internal technical one.",
+      "question_id": "q001"
+    },
+    {
+      "text": "When the app and online bank will work normally again.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Whether card payments or cash machines are affected.",
+      "question_id": "q003"
+    }
+  ],
+  "figures": [
+    {
+      "value": "3,500+",
+      "label": "Downdetector reports, per Fontanka",
+      "claim_id": "c003"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What caused it, and was it a hack?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "images": [
+    {
+      "title": "Raiffeisenbank branch in Novosibirsk",
+      "alt": "A grey stone building with a yellow Raiffeisenbank sign above its entrance",
+      "caption": "A Raiffeisenbank branch in Novosibirsk, photographed in 2016. The picture is not from this incident.",
+      "credit": "К.Артём.1, CC BY-SA 4.0, via Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%D0%A0%D0%B0%D0%B9%D1%84%D1%84%D0%B0%D0%B9%D0%B7%D0%B5%D0%BD_%D0%B1%D0%B0%D0%BD%D0%BA,_%D0%9D%D0%BE%D0%B2%D0%BE%D1%81%D0%B8%D0%B1%D0%B8%D1%80%D1%81%D0%BA_2.jpg",
+      "id": "photo",
+      "width": 1280,
+      "height": 853,
+      "file": "images/photo.jpg",
+      "sha256": "433c10050ae242e739af7a5b988228e1bf77a3eb1eaba72b3632993993938178",
+      "rights": "licensed"
+    }
+  ],
+  "lead_image": "photo",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null
+}
