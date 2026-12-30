@@ -27,7 +27,7 @@
     "state": "down",
     "claim_id": "c004"
   },
-  "who_is_affected": "Students and staff who sign in with a University of Arizona NetID. The university says winter classes resumed on Dec 29 by a temporary arrangement, and that Campus Health was closed for now. It asks them to report suspicious email or Duo prompts they did not start.",
+  "who_is_affected": "Students and staff who sign in with a University of Arizona NetID. On Dec 29 the university advised employees to stop using university-owned laptops, desktops and iPads. It says winter classes resumed that day, and asks people to report suspicious email or Duo prompts they did not start.",
   "known": [
     {
       "text": "The university says it is addressing a cybersecurity incident that happened on Thursday, Dec 24, 2026.",
@@ -40,6 +40,10 @@
     {
       "text": "On the evening of Dec 28 the university said UAWiFi and its sign-in systems remained offline.",
       "claim_id": "c004"
+    },
+    {
+      "text": "On Dec 29 it advised employees to stop using university-owned laptops, desktops and iPads.",
+      "claim_id": "c012"
     }
   ],
   "not_known": [
