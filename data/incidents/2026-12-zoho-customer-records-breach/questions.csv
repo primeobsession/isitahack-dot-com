@@ -1,0 +1,5 @@
+question_id,kind,question_text,state,answer_text,label,claim_ids,rumor_type,what_would_settle_it,opened_at,answered_at
+q001,question,Was Zoho hacked?,answered,"Yes, by its own account: attackers tricked two employees, took over their work accounts and used one to copy customer records.",Confirmed,c001;c002,,,2026-12-30T17:44:01-05:00,2026-12-30T17:44:01-05:00
+q002,question,Were Zoho passwords or app data stolen?,answered,"No, according to Zoho, which says application data, passwords and tokens were not exposed. Nobody outside Zoho has checked this.",Reported,c005,,,2026-12-30T17:44:01-05:00,2026-12-30T17:44:01-05:00
+q003,question,How many customers does the Zoho breach affect?,open,,,c002,,A count from Zoho or a regulator.,2026-12-30T17:44:01-05:00,
+q004,question,"Which organisations use Zoho, and were they affected?",answered,"No large organisation was found saying it was affected. Zoho's site quotes users such as the Boys & Girls Clubs of Skagit County, G&G Independent Insurance and Expert Labels, but using Zoho is not the same as being affected.",Reported,c006,,,2026-12-30T17:44:01-05:00,2026-12-30T17:44:01-05:00
