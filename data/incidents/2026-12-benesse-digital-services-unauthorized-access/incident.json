@@ -15,11 +15,11 @@
   "incident_date": "2026-12-24",
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by Benesse, or anyone else named.",
   "size": "Large",
-  "size_basis": "Benesse says it stopped all of its digital services for both individuals and schools. It has not said how many people use them or whether any data was taken.",
-  "who_is_affected": "People and schools using Benesse's digital services, including Shinkenzemi online. Listed school services are stopped until about Jan 5, 2027; no restart date was found for individuals. Some courses have stopgap material. Challenge School classes run, but not on the Challenge Pad.",
+  "size_basis": "Benesse stopped all of its digital services for individuals and schools. It counts 22,863 member numbers accessed, with fuller details of 114 possibly viewed.",
+  "who_is_affected": "Shinkenzemi course members whose details were accessed, whom Benesse says it will contact, and users of the services still off, including the junior and senior high school courses. Some school and younger children's services are back.",
   "service": {
-    "state": "down",
-    "claim_id": "c002"
+    "state": "partly-back",
+    "claim_id": "c013"
   },
   "known": [
     {
@@ -27,25 +27,25 @@
       "claim_id": "c001"
     },
     {
-      "text": "It stopped all its digital services for individuals and schools while it checks them.",
-      "claim_id": "c002"
+      "text": "It says customer information was viewed through a flaw on one member site.",
+      "claim_id": "c003"
     },
     {
-      "text": "A notice to schools says the school services it lists will be stopped until about Jan 5, 2027, some perhaps longer.",
-      "claim_id": "c005"
+      "text": "It counts 22,863 member numbers accessed, with fuller details of 114 possibly seen and 61 passwords changed.",
+      "claim_id": "c010"
+    },
+    {
+      "text": "Some services restarted by Dec 30; others are still off with no date.",
+      "claim_id": "c013"
     }
   ],
   "not_known": [
     {
-      "text": "Whether any personal data was taken.",
-      "question_id": "q002"
-    },
-    {
-      "text": "Who was behind it, and how they got in.",
+      "text": "Who was behind it.",
       "question_id": "q004"
     },
     {
-      "text": "When Shinkenzemi and the other services for individuals will restart.",
+      "text": "When the remaining services will restart.",
       "question_id": "q003"
     }
   ],
@@ -55,6 +55,17 @@
       "label": "Detected",
       "detail": "2026, by Benesse's account",
       "claim_id": "c001"
+    },
+    {
+      "value": "22,863",
+      "label": "Member numbers accessed",
+      "detail": "By Benesse's count",
+      "claim_id": "c010"
+    },
+    {
+      "value": "114",
+      "label": "May have had fuller details seen",
+      "claim_id": "c010"
     }
   ],
   "sections": [
