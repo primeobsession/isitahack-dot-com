@@ -1,0 +1,110 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-colombia-dian-cyberattack",
+  "title": "DIAN cyberattack on certificate of origin services, Colombia, Dec 2026",
+  "also_called": [
+    "the DIAN hack"
+  ],
+  "subject": {
+    "name": "DIAN",
+    "kind": "government",
+    "about": "DIAN is Colombia's national tax and customs agency. People and businesses deal with it for taxes, and importers and exporters for customs paperwork.",
+    "about_url": "https://www.dian.gov.co/dian/entidad/Paginas/Presentacion.aspx"
+  },
+  "incident_type": "attack",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-27",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by DIAN, ColCERT, Colombia's Attorney General's Office, the National Police or any organisation named.",
+  "size": "Large",
+  "size_basis": "A national government agency. The attack has taken out its online system for certificates of origin, which exporters and importers across Colombia use. The number affected has not been published.",
+  "who_is_affected": "Exporters, producers and importers who need certificates or declarations of origin. From December 30 DIAN is handling them by hand: exporters and producers apply at their local DIAN office, and importers present proof of origin. Keep copies of what you file.",
+  "service": {
+    "state": "down",
+    "claim_id": "c002"
+  },
+  "known": [
+    {
+      "text": "DIAN says a cyberattack has affected customs services for certificates of origin.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The online origin system was unavailable on December 30, and DIAN had started a manual procedure.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether any information was taken.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Who carried out the attack.",
+      "question_id": "q005"
+    },
+    {
+      "text": "When the online system will be back.",
+      "question_id": "q004"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 27",
+      "label": "First security alert reported",
+      "claim_id": "c003"
+    },
+    {
+      "value": "Dec 30",
+      "label": "Manual procedure begins",
+      "claim_id": "c002"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What can exporters and importers do?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was data taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "images": [
+    {
+      "title": "DIAN and court buildings in Medellín",
+      "alt": "A tall grey concrete office tower with rows of windows above a covered entrance",
+      "caption": "The buildings housing DIAN and the courts at La Alpujarra in Medellín, photographed in 2018 and cropped. They are not known to be affected by this attack.",
+      "credit": "Felipe Restrepo Acosta, CC BY-SA 4.0, via Wikimedia Commons (cropped)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2018_Edificios_DIAN_y_Palacio_de_Justicia_-_La_Alpujarra_-Medell%C3%ADn.jpg",
+      "id": "photo",
+      "width": 1920,
+      "height": 1280,
+      "file": "images/photo.jpg",
+      "sha256": "0c4cbbc265a761d86991f3ea981bae4de08d2914dd95f8688ec4abb15555938f",
+      "rights": "licensed"
+    }
+  ],
+  "lead_image": "photo",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null
+}
