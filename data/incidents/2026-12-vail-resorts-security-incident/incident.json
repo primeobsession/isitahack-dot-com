@@ -1,0 +1,92 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-vail-resorts-security-incident",
+  "title": "Vail Resorts security incident, Dec 2026",
+  "also_called": [
+    "the Vail Resorts data breach",
+    "the Epic Pass data breach"
+  ],
+  "subject": {
+    "name": "Vail Resorts",
+    "kind": "other",
+    "about": "Vail Resorts is a US company that owns and operates ski resorts, 42 by its own count, and sells the Epic Pass for access to them.",
+    "about_url": "https://www.vailresorts.com/"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-reported",
+  "incident_date": "2026-12-16",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Vail Resorts, Vail Daily, WGME, DataBreach.com or any organisation named.",
+  "size": "Large",
+  "size_basis": "Vail Resorts is a large ski company with many guests and staff. Whether any of their information was taken, and how much, is not known.",
+  "who_is_affected": "Nobody has been shown to be affected yet. Epic Pass holders, guests and current or former staff should be wary of emails, texts or calls about passes, bookings, payroll or taxes. The company told staff it will never call or text to ask for a login.",
+  "known": [],
+  "not_known": [
+    {
+      "text": "Whether guest, Epic Pass or employee information was taken.",
+      "question_id": "q002"
+    },
+    {
+      "text": "How the intruder got in.",
+      "question_id": "q004"
+    },
+    {
+      "text": "When the intrusion happened. The company has not given a date."
+    }
+  ],
+  "figures": [],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was any data taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has been done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is Vail Resorts?",
+      "group": "company",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "images": [
+    {
+      "title": "Vail Resorts home page",
+      "alt": "Top of the Vail Resorts home page with a view of snow-covered ski runs and mountains",
+      "caption": "Screenshot of Vail Resorts' home page, Dec 29, 2026. It does not mention the incident.",
+      "credit": "Vail Resorts, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s003",
+      "id": "home",
+      "width": 1600,
+      "height": 800,
+      "file": "images/home.jpg",
+      "sha256": "eae4877fdf84d2d769de53f004c8a50b7676d4c880f99a3426d7d5e94f74369a"
+    }
+  ],
+  "lead_image": "home",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null
+}
