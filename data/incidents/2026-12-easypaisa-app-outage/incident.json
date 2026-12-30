@@ -16,7 +16,7 @@
     "about_url": "https://en.wikipedia.org/wiki/Easypaisa"
   },
   "incident_type": "outage",
-  "answer_group": "unclear",
+  "answer_group": "no-sign-of-hack",
   "incident_date": "2026-12-28",
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by Easypaisa, any bank, wallet provider or other organisation named.",
   "size": "Large",
@@ -38,7 +38,7 @@
   ],
   "not_known": [
     {
-      "text": "Whether there was a cyberattack.",
+      "text": "Whether anyone besides Easypaisa can confirm there was no cyberattack.",
       "question_id": "q001"
     },
     {
