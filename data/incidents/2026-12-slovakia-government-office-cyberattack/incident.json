@@ -29,7 +29,7 @@
   "who_is_affected": "Users of some Government Office services and its website. The office says essential services for citizens are running as normal.",
   "known": [
     {
-      "text": "The Government Office said on Dec 29 that it had been hit by a cyberattack and had shut down some services as a precaution.",
+      "text": "The Government Office said on Dec 29 that it had been hit by a cyberattack.",
       "claim_id": "c001"
     }
   ],
@@ -42,7 +42,7 @@
       "question_id": "q003"
     },
     {
-      "text": "Which systems were hit and when they will be back."
+      "text": "Which systems were hit, which outages come from the attack rather than the planned holiday measures, and when services will be back."
     }
   ],
   "figures": [
