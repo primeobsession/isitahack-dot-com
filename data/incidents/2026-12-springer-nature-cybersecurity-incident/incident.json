@@ -16,8 +16,8 @@
   "incident_type": "outage",
   "answer_group": "unclear",
   "service": {
-    "state": "down",
-    "claim_id": "c003"
+    "state": "partly-back",
+    "claim_id": "c011"
   },
   "status": "monitoring",
   "incident_date": "2026-12-24",
@@ -27,7 +27,7 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "A major international publisher whose journal sites and submission system researchers around the world use. Nobody has said how many people are affected.",
-  "who_is_affected": "Researchers, students, authors and libraries who read or submit papers through Nature, SpringerLink, BMC and related sites. A copy of a paper may be available from a university repository or PubMed Central.",
+  "who_is_affected": "Authors and others who submit papers through Springer Nature: the submission sites were still unavailable on Dec 30, 2026. The company says readers can again reach its published research on nature.com and Springer Nature Link.",
   "known": [
     {
       "text": "Springer Nature says it is investigating a cybersecurity incident.",
@@ -38,8 +38,8 @@
       "claim_id": "c002"
     },
     {
-      "text": "Nature, SpringerLink, BMC and the submission site were unavailable on Dec 26, 2026.",
-      "claim_id": "c003"
+      "text": "The company says nature.com and Springer Nature Link are back online, with other services returning step by step.",
+      "claim_id": "c011"
     }
   ],
   "not_known": [
@@ -52,7 +52,7 @@
       "question_id": "q003"
     },
     {
-      "text": "When each site will be back."
+      "text": "When paper submission and the other remaining sites will be back."
     }
   ],
   "sections": [
