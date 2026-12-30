@@ -38,7 +38,7 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "Verivox is one of Germany's largest tariff-comparison sites, used across the country. It has not said how many customers are affected and calls the scope limited, so the number may be small.",
-  "who_is_affected": "Some Verivox customers in Germany, whom Verivox says it is telling. Contract data and bank details are among what was taken. Watch your account for debits you did not authorise, and be wary of emails and calls about the breach.",
+  "who_is_affected": "Some Verivox customers in Germany, whom Verivox says it is telling. A notice about a second attack, as reported by Caschys Blog, lists contract data and bank details among what is affected. Watch your account for debits you did not authorise, and be wary of emails and calls about the breach.",
   "known": [
     {
       "text": "Verivox says outsiders took customer data in a cyberattack from the evening of Oct 29 to the early morning of Oct 31, 2026.",
@@ -47,10 +47,6 @@
     {
       "text": "The data includes names, addresses and email addresses, and in some cases bank account numbers (IBANs).",
       "claim_id": "c002"
-    },
-    {
-      "text": "Verivox has since told customers that data, including bank details and contract data, was also copied in an attack that began on Nov 23, 2026.",
-      "claim_id": "c014"
     },
     {
       "text": "Verivox is informing affected customers personally and has told the data protection authority.",
