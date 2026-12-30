@@ -1,0 +1,98 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-eztaxreturn-data-breach",
+  "title": "ezTaxReturn data breach, December 2026",
+  "status": "monitoring",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "main_question_id": "q001",
+  "also_called": [
+    "the ezTaxReturn.com breach"
+  ],
+  "subject": {
+    "name": "ezTaxReturn",
+    "kind": "online-service",
+    "about": "ezTaxReturn.com is a US website for preparing tax returns online. The IRS lists it as a partner in its Free File programme.",
+    "about_url": "https://www.irs.gov/e-file-do-your-taxes-for-free"
+  },
+  "incident_type": "breach",
+  "answer_group": "unclear",
+  "incident_date": "2026-12-10",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by ezTaxReturn, the Internal Revenue Service or the states of Wisconsin and Oregon.",
+  "size": "Large",
+  "size_basis": "State listings put the number of people affected at about 2.6 million, and Social Security numbers are among the data.",
+  "who_is_affected": "ezTaxReturn customers. Wisconsin lists about 2.6 million people in total. If you have used the site, look for a notice from the company, and check your credit reports and tax records for activity you do not recognise.",
+  "known": [
+    {
+      "text": "Wisconsin lists a data breach at ezTaxReturn.com dated Dec 10, 2026, affecting about 2.6 million people.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The data accessed included names, Social Security numbers, W-2 wage information and tax documents, according to Wisconsin's listing.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How the data was accessed, and whether someone broke in.",
+      "question_id": "q001"
+    },
+    {
+      "text": "Who accessed it, and whether any of it has been misused."
+    }
+  ],
+  "figures": [
+    {
+      "value": "2.6 million",
+      "label": "People affected, about",
+      "detail": "Wisconsin's consumer protection department; Oregon lists 2,600,000",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What caused it, and was it a hack?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has the company said?",
+      "group": "company",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline",
+      "open": true
+    }
+  ],
+  "lead_image": "listing",
+  "images": [
+    {
+      "id": "listing",
+      "title": "Wisconsin's data breach listing",
+      "file": "images/wisconsin-listing.jpg",
+      "alt": "Wisconsin's data breaches page showing the ezTaxReturn.com entry: incident date December 10, 2026, and about 2.6 million individuals affected.",
+      "caption": "Screenshot of the Wisconsin consumer protection department's listing, Dec 30, 2026..",
+      "credit": "Wisconsin Department of Agriculture, Trade and Consumer Protection, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "9495c1abfccb3e0ea3a4e001b4686b02bb9f576dadbc402d0efcf3fbb86c8bcf",
+      "width": 1600,
+      "height": 800
+    }
+  ]
+}
