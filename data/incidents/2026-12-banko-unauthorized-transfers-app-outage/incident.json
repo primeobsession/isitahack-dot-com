@@ -36,7 +36,7 @@
   },
   "status": "monitoring",
   "incident_date": "2026-12-10",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by BPI Direct BanKo, the Bank of the Philippine Islands, the Bangko Sentral ng Pilipinas, GMA News, BitPinas, BusinessWorld, Inquirer, Newsbytes.PH, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by BPI Direct BanKo, the Bank of the Philippine Islands, the Bangko Sentral ng Pilipinas, GMA News, BitPinas, BusinessWorld, Inquirer, Newsbytes.PH, The Manila Times, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
@@ -59,7 +59,7 @@
   ],
   "not_known": [
     {
-      "text": "What caused the transfers: whether BanKo's systems were breached, customers' log-ins were stolen, or something else.",
+      "text": "How the transfers were made: whether any system was broken into, customers' log-ins were stolen, or something else.",
       "question_id": "q001"
     },
     {
