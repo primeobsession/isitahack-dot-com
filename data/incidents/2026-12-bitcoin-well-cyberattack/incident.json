@@ -31,8 +31,8 @@
   "incident_type": "breach",
   "answer_group": "hack-stated",
   "service": {
-    "state": "down",
-    "claim_id": "c005"
+    "state": "partly-back",
+    "claim_id": "c014"
   },
   "status": "monitoring",
   "incident_date": "2026-12-03",
@@ -42,7 +42,7 @@
   "verdict_approved_at": null,
   "size": "Regional",
   "size_basis": "One company whose bitcoin ATMs are spread across Canada and whose online portal serves Canada and the US. It has not said how many customers' data was exposed.",
-  "who_is_affected": "Bitcoin Well customers who verified their identity: it says their names, addresses, phone numbers and ID numbers were exposed. Its bitcoin ATMs and online portal are offline; it says balances and unspent cash vouchers can be withdrawn by asking its team.",
+  "who_is_affected": "Bitcoin Well customers who verified their identity: it says their names, addresses, phone numbers and ID numbers were exposed. On Dec 24 it said its bitcoin ATMs and online portal were resuming; check with the company before relying on a particular machine.",
   "known": [
     {
       "text": "Bitcoin Well says it identified a cyberattack on Dec 3, 2026 in which an attacker reached some of its cloud network infrastructure and databases.",
@@ -61,12 +61,12 @@
       "claim_id": "c004"
     },
     {
-      "text": "It has paused its online bitcoin portal and its bitcoin ATM network while it completes a security review.",
+      "text": "It paused its online bitcoin portal and bitcoin ATM network after the attack.",
       "claim_id": "c005"
     },
     {
-      "text": "It said on Dec 7, 2026 that it expected its online portal back at partial capacity that week and its ATMs in the coming weeks, without a guaranteed date.",
-      "claim_id": "c011"
+      "text": "It said on Dec 24, 2026 that the portal and ATMs are resuming operations.",
+      "claim_id": "c014"
     }
   ],
   "not_known": [
@@ -75,7 +75,7 @@
       "question_id": "q004"
     },
     {
-      "text": "When the ATMs and online portal will be fully back. On Dec 7, 2026 the company said it expected the portal back at partial capacity that week and the ATMs in the coming weeks, with no firm date.",
+      "text": "Whether every ATM and portal function is back.",
       "question_id": "q003"
     },
     {
@@ -93,7 +93,7 @@
     {
       "value": "150+",
       "label": "Bitcoin ATMs across Canada",
-      "detail": "Paused since the attack",
+      "detail": "The company's count",
       "claim_id": "c007"
     }
   ],
