@@ -1,0 +1,121 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-talentx-mytalent-crm-breach",
+  "title": "TalentX MyTalent CRM breach, December 2026",
+  "also_called": [
+    "the MyTalent CRM data leak"
+  ],
+  "subject": {
+    "name": "TalentX",
+    "kind": "online-service",
+    "about": "TalentX is a Japanese company founded in 2018. Its MyTalent CRM service lets employers keep information on job applicants, people who turned down offers, former staff and others who register with them.",
+    "about_url": "https://www.nikkei.com/article/DGXZQOUC2915O0Z21C26A2000000/"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "lead_image": "notice",
+  "status": "monitoring",
+  "incident_date": "2026-12-20",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by TalentX, Hitachi, Mitsui Sumitomo Insurance, MS&AD, Chubu Electric Power, Persol Career, Members, Sony, Honda or Nikkei.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Five employers' own notices add up to more than 30,000 records, and a newspaper reports that up to 88,202 Sony applicants may also be affected. The counts are not de-duplicated and no total for the whole service has been found.",
+  "who_is_affected": "Applicants and others registered with employers that used MyTalent CRM, including some former staff. Employers say they are contacting them. Be wary of emails, texts or calls claiming to be from an employer or recruiter, and do not enter passwords or card details through their links.",
+  "known": [
+    {
+      "text": "Companies that used MyTalent CRM say an outside party got into it on December 20 and information on their candidates was leaked.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Mitsui Sumitomo Insurance says up to 21,159 candidate records were leaked.",
+      "claim_id": "c011"
+    },
+    {
+      "text": "Hitachi says information on 4,711 people was leaked.",
+      "claim_id": "c013"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How the intruder got in.",
+      "question_id": "q003"
+    },
+    {
+      "text": "How many people are affected across all of TalentX's customers.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Whether any of the information has been misused."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 20",
+      "label": "Unauthorized access found",
+      "claim_id": "c001"
+    },
+    {
+      "value": "4,711",
+      "label": "People, Hitachi's count",
+      "claim_id": "c013"
+    },
+    {
+      "value": "21,159",
+      "label": "Records at most, Mitsui Sumitomo",
+      "claim_id": "c011"
+    }
+  ],
+  "images": [
+    {
+      "id": "notice",
+      "title": "Hitachi's notice about MyTalent CRM",
+      "file": "images/notice.jpg",
+      "alt": "The top of a Japanese notice on Hitachi's website, dated December 29, 2026, about unauthorized access to the MyTalent CRM recruiting service.",
+      "caption": "Screenshot of Hitachi's notice, December 29, 2026",
+      "credit": "Hitachi, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "width": 1600,
+      "height": 800,
+      "sha256": "ca2e85fbbfc65450c74e49659675b8cdfed406a032c771e6a507724f44ddc639"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What information was leaked?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Which employers have said they were affected?",
+      "group": "users",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How did it happen?",
+      "group": "how",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline",
+      "open": true
+    }
+  ]
+}
