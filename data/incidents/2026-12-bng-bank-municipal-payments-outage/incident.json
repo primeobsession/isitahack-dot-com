@@ -15,7 +15,7 @@
   "incident_date": "2026-12-28",
   "service": {
     "state": "down",
-    "claim_id": "c027"
+    "claim_id": "c036"
   },
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by BNG Bank, the municipalities named on this page, the National Cyber Security Centre, VNG, Ayvens Bank, NIBC, NOS, ANP, RD or Omroep Gelderland.",
   "size": "Large",
@@ -53,10 +53,10 @@
       "claim_id": "c001"
     },
     {
-      "value": "Dec 30",
-      "label": "Still down at noon",
-      "detail": "BNG is testing with individual customers and gives no date for full return",
-      "claim_id": "c027"
+      "value": "Dec 31",
+      "label": "Not back, BNG is reported to say",
+      "detail": "BNG gives no date for return",
+      "claim_id": "c036"
     }
   ],
   "format_version": 1,
