@@ -1,0 +1,92 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-princess-cruises-booking-phishing-emails",
+  "status": "monitoring",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "main_question_id": "q001",
+  "title": "Princess Cruises payment emails with real booking details, December 2026",
+  "also_called": [
+    "the Princess Cruises phishing emails",
+    "the Princess Cruises payment scam"
+  ],
+  "subject": {
+    "name": "Princess Cruises",
+    "kind": "other",
+    "about": "Princess Cruises is an American cruise line owned by Carnival Corporation. Holidaymakers book voyages on its ships.",
+    "about_url": "https://en.wikipedia.org/wiki/Princess_Cruises"
+  },
+  "incident_type": "attack",
+  "answer_group": "unclear",
+  "incident_date": "2026-12-27",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Princess Cruises, Carnival Corporation, BleepingComputer, USA TODAY, Yahoo or CruiseMapper.",
+  "size": "Large",
+  "size_basis": "A major cruise line's customers. Princess says a number of guests were contacted; how many received the emails is not known.",
+  "who_is_affected": "Guests with Princess bookings. Do not use links or numbers in an unexpected payment email. Check the booking on the official site or with a travel agent. If you entered card details, call your card issuer.",
+  "known": [
+    {
+      "text": "Princess says a number of guests were contacted by people falsely claiming to represent it and demanding payment or refunds.",
+      "claim_id": "c001"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How the senders got guests' booking details.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Whether anyone broke into Princess or a company that works for it."
+    },
+    {
+      "text": "How many guests got the emails, and whether anyone paid."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 27",
+      "label": "When the emails began",
+      "detail": "Reported by BleepingComputer",
+      "claim_id": "c002"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How did the senders get booking details?",
+      "group": "how",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline",
+      "open": true
+    }
+  ],
+  "lead_image": "sun-princess",
+  "images": [
+    {
+      "id": "sun-princess",
+      "file": "images/sun-princess.jpg",
+      "rights": "public-domain",
+      "sha256": "647a7b41ecf62120aba6f757879e51c6c0776f11a94742e88e9af37a5ed83039",
+      "width": 1280,
+      "height": 960,
+      "title": "The Sun Princess at Piraeus",
+      "alt": "A large white cruise ship docked in a harbour.",
+      "caption": "Princess Cruises' ship Sun Princess docked at Piraeus, Greece. File photo, not taken during this incident.",
+      "credit": "Adamdl06204917, CC0, via Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sun_Princess_at_Piraeus_Harbour.jpg"
+    }
+  ]
+}
