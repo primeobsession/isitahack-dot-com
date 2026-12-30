@@ -16,7 +16,7 @@
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by Caselle, the cities of Clive and Norwalk, the Town of Wellington, the City of Woodstock, the City of Carlisle, the City of Portland, WSMV or any other organisation named.",
   "size": "Regional",
   "size_basis": "Local governments in Iowa, Colorado, Illinois and Oregon say they are affected, and one in Tennessee is reported to say Caselle notified it. Silverton says the disruption affects all customers Caselle hosts. How many that is has not been said.",
-  "who_is_affected": "Customers of towns that bill through Caselle. Several in Iowa, Colorado, Illinois and Oregon reported online or card payments unavailable on Dec 28 or 29, 2026. Check your town's notice for how to pay, and do not pay an automatic bill twice. Some towns warn of suspicious payment messages.",
+  "who_is_affected": "Customers of towns that bill through Caselle. A Colorado water district says its online payments were back on Dec 29; other towns still showed them off on Dec 30. Check your town's notice for how to pay, and do not pay an automatic bill twice. Some towns warn of suspicious payment messages.",
   "known": [
     {
       "text": "Clive and Norwalk, Iowa, say Caselle told them an outsider accessed some utility account information.",
@@ -36,12 +36,12 @@
       "text": "How many towns and residents are affected."
     },
     {
-      "text": "When online payments will return: on Dec 29 Norwalk said Caselle was aiming for full restoration within a couple of days, with no set time for the city's portal."
+      "text": "When online payments will return everywhere: on Dec 29 Norwalk said Caselle was aiming for full restoration within a couple of days, with no set time for the city's portal."
     }
   ],
   "service": {
-    "state": "down",
-    "claim_id": "c006"
+    "state": "partly-back",
+    "claim_id": "c031"
   },
   "sections": [
     {
