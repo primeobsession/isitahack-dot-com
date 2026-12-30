@@ -1,0 +1,5 @@
+question_id,kind,question_text,state,answer_text,label,claim_ids,rumor_type,what_would_settle_it,opened_at,answered_at
+q001,question,Was the Efteling theme park hacked?,answered,"Yes, by its own account: the park says unauthorised people got into part of its systems and copied names and contact details of ticket buyers, staff and business contacts.",Confirmed,c001;c002;c003,,,2026-12-30T15:38:11-05:00,2026-12-30T15:38:11-05:00
+q002,question,Were passwords or payment details taken from the Efteling?,answered,"No, according to the park. Nobody outside the park has checked this.",Reported,c004,,,2026-12-30T15:38:11-05:00,2026-12-30T15:38:11-05:00
+q003,question,How many people are affected by the Efteling data breach?,open,,,c009,,A count from the park or the Dutch Data Protection Authority.,2026-12-30T15:38:11-05:00,
+q004,question,Is this linked to the earlier hacks affecting Efteling guests?,open,,,c010,,A statement from the park or investigators that connects or separates them.,2026-12-30T15:38:11-05:00,

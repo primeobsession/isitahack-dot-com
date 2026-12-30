@@ -1,0 +1,102 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-efteling-visitor-data-breach",
+  "status": "monitoring",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "main_question_id": "q001",
+  "title": "Efteling visitor data breach, December 2026",
+  "also_called": [
+    "the Efteling hack",
+    "the Efteling datalek"
+  ],
+  "subject": {
+    "name": "Efteling",
+    "kind": "other",
+    "about": "The Efteling is a theme park in Kaatsheuvel in the Netherlands. It says it welcomes more than five million guests a year.",
+    "about_url": "https://www.efteling.com/nl/over-de-efteling/de-organisatie"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-21",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Efteling, Omroep Brabant or Looopings.",
+  "size": "Large",
+  "size_basis": "One of the best-known theme parks in the Netherlands, with data of ticket buyers involved. The park has not said how many people are affected.",
+  "who_is_affected": "Some people who bought Efteling tickets, and some employees and business contacts invited to meetings. The park says it has emailed everyone affected. Be careful with unexpected messages or calls, and do not click links if you doubt the sender.",
+  "known": [
+    {
+      "text": "The park says it discovered on Dec 21 that unauthorised people had got into part of its systems and copied data.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says the copied data includes names, addresses, phone numbers and email addresses.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many people are affected.",
+      "question_id": "q003"
+    },
+    {
+      "text": "How the intruders got in, and who they are."
+    },
+    {
+      "text": "Whether the data will be misused. The park said on Dec 30 it had seen no sign of it so far."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 21",
+      "label": "Break-in discovered",
+      "detail": "Made public on Dec 30",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What else has happened at the Efteling?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline",
+      "open": true
+    }
+  ],
+  "lead_image": "house-of-the-five-senses",
+  "images": [
+    {
+      "id": "house-of-the-five-senses",
+      "file": "images/house-of-the-five-senses.jpg",
+      "rights": "licensed",
+      "sha256": "e66b02994c6222e8ec90c1db24c94a0af8448822e4064ab88890383443f68a56",
+      "title": "The Efteling entrance building",
+      "alt": "A large thatched building with tall pointed roofs, the word Efteling on its front and two flags beside it.",
+      "caption": "The House of the Five Senses, the Efteling's entrance. A file photograph from 2022.",
+      "credit": "Rémih, CC BY-SA 4.0, via Wikimedia Commons",
+      "width": 1920,
+      "height": 1440,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Efteling_The_House_of_the_Five_Senses.jpg"
+    }
+  ]
+}
