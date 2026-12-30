@@ -30,7 +30,7 @@
   ],
   "incident_type": "breach",
   "answer_group": "hack-stated",
-  "status": "resolved",
+  "status": "monitoring",
   "incident_date": "2026-10-29",
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by Verivox, Moltiply, any news outlet, or anyone else named.",
   "main_question_id": "q001",
@@ -38,7 +38,7 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "Verivox is one of Germany's largest tariff-comparison sites, used across the country. It has not said how many customers are affected and calls the scope limited, so the number may be small.",
-  "who_is_affected": "Some Verivox customers in Germany, whom Verivox says it is now telling personally. If your IBAN was among the data, Verivox advises checking your bank account for debits you did not authorise and being wary of calls and messages about the breach. Verivox says account logins were not affected.",
+  "who_is_affected": "Some Verivox customers in Germany, whom Verivox says it is telling. Contract data and bank details are among what was taken. Watch your account for debits you did not authorise, and be wary of emails and calls about the breach.",
   "known": [
     {
       "text": "Verivox says outsiders took customer data in a cyberattack from the evening of Oct 29 to the early morning of Oct 31, 2026.",
@@ -49,11 +49,19 @@
       "claim_id": "c002"
     },
     {
+      "text": "Verivox has since told customers that data, including bank details and contract data, was also copied in an attack that began on Nov 23, 2026.",
+      "claim_id": "c014"
+    },
+    {
       "text": "Verivox is informing affected customers personally and has told the data protection authority.",
       "claim_id": "c009"
     }
   ],
   "not_known": [
+    {
+      "text": "Whether the October and November attacks are connected.",
+      "question_id": "q006"
+    },
     {
       "text": "How many customers are affected, and how much data was taken.",
       "question_id": "q002"
