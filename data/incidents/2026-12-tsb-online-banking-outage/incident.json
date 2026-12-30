@@ -1,0 +1,106 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-tsb-online-banking-outage",
+  "title": "TSB internet and mobile banking outage, December 2026",
+  "also_called": [
+    "the TSB app outage",
+    "TSB down"
+  ],
+  "subject": {
+    "name": "TSB",
+    "kind": "finance",
+    "about": "TSB is a UK retail bank, part of the Santander group. People use it for everyday banking online, in its app, by phone and in branches.",
+    "about_url": "https://www.tsb.co.uk/investors.html"
+  },
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "lead_image": "status",
+  "status": "monitoring",
+  "incident_date": "2026-12-30",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by TSB, Santander, Downdetector, PA Media, The Irish News or Yahoo.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "A UK bank with more than five million customers, whose internet and mobile banking were shown as unavailable. It has not said how many were affected.",
+  "who_is_affected": "TSB customers who use internet banking or the mobile app. The bank's status page lists phone and branch banking as available.",
+  "service": {
+    "state": "down",
+    "claim_id": "c001"
+  },
+  "known": [
+    {
+      "text": "TSB's status page shows internet and mobile banking as unavailable.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The same page shows phone and branch banking as available.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What caused the outage, and whether an attack was involved.",
+      "question_id": "q004"
+    }
+  ],
+  "figures": [
+    {
+      "value": "704",
+      "label": "Problem reports",
+      "detail": "Downdetector, as reported by the Press Association on Dec 30",
+      "claim_id": "c003"
+    }
+  ],
+  "images": [
+    {
+      "id": "status",
+      "title": "TSB's service status page",
+      "file": "images/tsb-status.jpg",
+      "alt": "TSB's service status page showing internet banking and mobile banking as unavailable.",
+      "caption": "Screenshot of TSB's service status page, Dec 30, 2026",
+      "credit": "TSB, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "838d709e4c8c0d1e06daf4e06cdc55b17410e4e708d46b62c9f72bb8b2f73f14",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What are outage reports showing?",
+      "group": "reports",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What caused it, and was it an attack?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who is affected?",
+      "group": "affected",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline",
+      "open": true
+    }
+  ]
+}
