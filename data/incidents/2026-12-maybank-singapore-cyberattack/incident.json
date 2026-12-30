@@ -26,7 +26,7 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "A major bank: about 1,160 customers affected, money taken from 138 accounts, and web banking suspended for all of its Singapore users.",
-  "who_is_affected": "Maybank Singapore customers. All are without web banking for now and face lower transfer limits. Regulators are reported to say those who lost money have been repaid and must reset their sign-in details at a branch.",
+  "who_is_affected": "Maybank Singapore customers. All are without web banking for now and face lower transfer limits. Singapore's regulators say those who lost money have been repaid, and affected customers must reset their sign-in details at a branch.",
   "known": [
     {
       "text": "Maybank Singapore says a cybersecurity incident led to unauthorised activity on some customers' accounts.",
@@ -35,6 +35,10 @@
     {
       "text": "It says S$227,000 was transferred without authorisation from 138 customers.",
       "claim_id": "c002"
+    },
+    {
+      "text": "Singapore's central bank and cyber agency say weaknesses in the bank's internet banking sign-in checks were exploited, including a way past the second check.",
+      "claim_id": "c014"
     },
     {
       "text": "Maybank2u SG web banking has been suspended since Dec 25.",
