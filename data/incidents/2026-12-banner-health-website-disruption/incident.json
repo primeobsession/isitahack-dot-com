@@ -1,0 +1,102 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-banner-health-website-disruption",
+  "title": "Banner Health website disruption, December 2026",
+  "also_called": [
+    "the Banner patient portal outage"
+  ],
+  "subject": {
+    "name": "Banner Health",
+    "kind": "health",
+    "about": "Banner Health is a nonprofit health system based in Phoenix that runs hospitals, clinics and health insurance plans in six US states.",
+    "about_url": "https://www.bannerhealth.com/about"
+  },
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "incident_date": "2026-12-24",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Banner Health, the University of Arizona or any organisation named.",
+  "size": "Regional",
+  "size_basis": "Banner Health works in six states. The disruption is to its website and, according to patients, its patient portal; no count of affected people has been published.",
+  "who_is_affected": "Banner Health patients who use its website or patient portal to see appointments and results, message doctors or pay bills. Banner says patient care has not been disrupted. Contact your clinic by phone if you need something the site will not give you.",
+  "known": [
+    {
+      "text": "Banner Health says its website has been disrupted and that its teams are working to restore access.",
+      "claim_id": "c001"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What caused the disruption.",
+      "question_id": "q001"
+    },
+    {
+      "text": "Whether it has anything to do with the University of Arizona cyberattack.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Whether the patient portal is working again."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 24",
+      "label": "Patients report problems from about then",
+      "claim_id": "c002"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is patient care affected?",
+      "group": "care",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it linked to the University of Arizona cyberattack?",
+      "group": "link",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What caused it?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "images": [
+    {
+      "title": "Banner Health home page",
+      "alt": "Top of the Banner Health home page with its logo, menu and a photo of a family at home",
+      "caption": "Screenshot of Banner Health's home page, December 29, 2026. It carried no notice about the disruption at the top.",
+      "credit": "Banner Health, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s005",
+      "id": "notice",
+      "width": 1220,
+      "height": 618,
+      "file": "images/notice.jpg",
+      "sha256": "41c44aeb6addf57b87dc574e10d25986fdb2863daa10d314a595c36b80f28f55"
+    }
+  ],
+  "lead_image": "notice",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null
+}
