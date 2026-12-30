@@ -20,20 +20,24 @@
   },
   "status": "monitoring",
   "incident_date": "2026-12-27",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the City of Lausanne, Keystone-SDA, SWI swissinfo.ch, 20 minutes, Watson or La Télé.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the City of Lausanne, Keystone-SDA, SWI swissinfo.ch, 20 minutes, Watson, La Télé or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Local",
-  "size_basis": "One city's administration. Its website and its bike lockers were affected; effects on other city services were still being assessed.",
-  "who_is_affected": "People who use the city's website or its Vélobox bike lockers. La Télé reports that personal data was lost, without saying whose, so be wary of unexpected messages that use your details.",
+  "size_basis": "One city's administration. The city says police, fire, ambulance, water and other essential services kept running; its website and bike lockers were affected, and personal data was taken, with no count given.",
+  "who_is_affected": "People who use the city's website or its Vélobox bike lockers, and anyone whose personal data was taken. The city says it will tell those concerned but has not said who they are, so be wary of unexpected messages that use your details.",
   "known": [
     {
       "text": "The city says its IT service detected a cyberattack on Dec 27, 2026.",
       "claim_id": "c001"
     },
     {
-      "text": "The city's website was still out of service on Dec 29, 2026.",
+      "text": "The city says personal data was taken in the attack.",
+      "claim_id": "c010"
+    },
+    {
+      "text": "The city's website was still out of service on Dec 30, 2026.",
       "claim_id": "c002"
     }
   ],
@@ -43,12 +47,13 @@
       "question_id": "q003"
     },
     {
-      "text": "What personal data the reported loss covers, and whose.",
-      "question_id": "q004"
+      "text": "What personal data was taken, and how many people it concerns."
     },
     {
-      "text": "Whether the attack itself took the website down.",
-      "question_id": "q005"
+      "text": "How the attacker got in: the city says it has found the point of attack but has not described it."
+    },
+    {
+      "text": "When the website and other internet access will return."
     }
   ],
   "sections": [
