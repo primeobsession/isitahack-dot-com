@@ -1,0 +1,125 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-oscar-health-member-data-breach",
+  "title": "Oscar Health member data breach, Dec 2026",
+  "also_called": [
+    "the Oscar Management Corporation breach"
+  ],
+  "subject": {
+    "name": "Oscar Health",
+    "kind": "health",
+    "about": "Oscar Health is a US health insurance company. People buy its health plans and use its website and app to manage their care.",
+    "about_url": "https://www.hioscar.com/about"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "lead_image": "stethoscope",
+  "status": "monitoring",
+  "incident_date": "2026-11-22",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Oscar Health, Oscar Management Corporation, the Texas Attorney General, BreachNews or Open Class Actions.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "A US health insurer's members: Texas alone lists 1,584,789 people. A total of 8,103,237 is reported but not given by the company.",
+  "who_is_affected": "Current or former Oscar members whose information was reached. Oscar says it is writing to each of them; the letter says what was involved and how to sign up for free identity monitoring. Oscar asks members to check explanation-of-benefits statements for services they do not recognize.",
+  "known": [
+    {
+      "text": "Oscar says an employee account was used to copy member information on Nov 22 and 23.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Oscar says fake provider accounts and stolen logins were also used to reach member information.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Oscar says Social Security numbers and clinical information were among the data obtained for some members.",
+      "claim_id": "c004"
+    },
+    {
+      "text": "Texas lists 1,584,789 Texans affected.",
+      "claim_id": "c005"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "The total number of people, in Oscar's own words.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Who was behind it.",
+      "question_id": "q004"
+    }
+  ],
+  "figures": [
+    {
+      "value": "1,584,789",
+      "label": "Texans affected",
+      "detail": "Texas Attorney General listing",
+      "claim_id": "c005"
+    },
+    {
+      "value": "3",
+      "label": "Separate incidents",
+      "detail": "As described by Oscar",
+      "claim_id": "c001"
+    }
+  ],
+  "images": [
+    {
+      "id": "stethoscope",
+      "title": "A stethoscope",
+      "file": "images/stethoscope.jpg",
+      "alt": "A stethoscope with a blue tube on a white background.",
+      "caption": "A stethoscope, to illustrate health insurance. It is not from this incident.",
+      "credit": "Stethoscopes (Wikimedia Commons user), CC BY-SA 3.0",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Doctors_stethoscope_1.jpg",
+      "sha256": "d20bbf24b4b071c145835497de78c452b91938973bc7c776a8303cde3bf004d8",
+      "width": 1920,
+      "height": 1467
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What information was taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How many people are affected?",
+      "group": "affected",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is Oscar doing?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who did it?",
+      "group": "who",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline",
+      "open": true
+    }
+  ]
+}
