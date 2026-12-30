@@ -14,7 +14,7 @@
   "incident_type": "attack",
   "answer_group": "hack-stated",
   "incident_date": "2026-12-24",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Bank of India, The Tribune, ANI, the Press Trust of India, Siasat, Zee Business, The Pioneer or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Bank of India, The Tribune, ANI, the Press Trust of India, Siasat, Zee Business, The Pioneer, India TV News, TheTechBag or anyone else named.",
   "size": "Large",
   "size_basis": "Bank of India is a large state-owned bank, and it paused transfers on its retail and corporate online banking. It says the credentials of a few customers are suspected to be affected.",
   "who_is_affected": "Bank of India customers who send money or add payees online. A bank notice of Dec 25, 2026, quoted by TheTechBag, says those are paused and other services are working. On Dec 24 the Press Trust of India had reported internet banking unavailable and QR payments suspended.",
@@ -30,7 +30,7 @@
   ],
   "not_known": [
     {
-      "text": "Whether any money was taken.",
+      "text": "Whether the money reported taken from 67 accounts is part of the Dec 24 incident.",
       "question_id": "q002"
     },
     {
