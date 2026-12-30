@@ -27,7 +27,7 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "The public websites of France's lower house of Parliament. What data, if any, was taken has not been said, and no effect on the Assembly's internal systems has been shown.",
-  "who_is_affected": "People trying to use the National Assembly's website or its legislative elections site. People close to the Speaker are reported referring to stolen data, but nothing public says whose or what kind.",
+  "who_is_affected": "People trying to use the National Assembly's website or its legislative elections site. A deputy is reported saying the data taken concerned visitors, guests of the presidency and internship applicants. The Assembly has not said whose data was taken.",
   "known": [
     {
       "text": "On Dec 30 the home pages of the National Assembly and its legislative elections site were replaced with a page reading “Defaced by 0xRuby”.",
@@ -39,7 +39,7 @@
       "text": "How the pages were changed and by whom."
     },
     {
-      "text": "What data was taken, if any, and whose.",
+      "text": "What the Assembly itself finds was taken, and whose.",
       "question_id": "q002"
     }
   ],
