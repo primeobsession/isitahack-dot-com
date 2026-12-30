@@ -1,7 +1,7 @@
 {
   "format_version": 1,
   "slug": "2026-12-spain-tax-agency-unauthorized-lookups",
-  "title": "Spain's Tax Agency unauthorised name look-ups, Dec 2026",
+  "title": "Spain's Tax Agency unauthorised data access, Dec 2026",
   "also_called": [
     "the Hacienda data breach",
     "the Agencia Tributaria cyberattack"
@@ -22,8 +22,8 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "Spain's national tax administration, and the feature could return the name for any tax ID, including people who never used the form. The agency has not said how many people were looked up.",
-  "who_is_affected": "Anyone in Spain with a tax ID number (NIF), people or companies, whose name may have been looked up between Dec 4 and 9, 2026; the agency has not said who. Be wary of messages that quote your name and tax ID.",
+  "size_basis": "Spain's national tax administration. The first feature could return the name for any tax ID, and later access showed addresses and birth dates. The agency has not said how many people were affected.",
+  "who_is_affected": "People with a Spanish tax ID: names may have been looked up Dec 4 to 9, 2026, and names, tax addresses and birth dates were shown on Dec 26. The agency has not said whose. Check letters and messages that quote these details.",
   "known": [
     {
       "text": "Spain's Tax Agency says mass unauthorised look-ups of names from tax ID numbers were made through its online office between Dec 4 and 9, 2026.",
@@ -40,11 +40,19 @@
     {
       "text": "It says it blocked the accesses and closed the form.",
       "claim_id": "c006"
+    },
+    {
+      "text": "It says new unauthorised access on Dec 26 showed names together with tax address details and dates of birth.",
+      "claim_id": "c011"
+    },
+    {
+      "text": "It says it then blocked access to the affected forms.",
+      "claim_id": "c012"
     }
   ],
   "not_known": [
     {
-      "text": "How many people's names were looked up.",
+      "text": "How many people's data was seen, in either incident.",
       "question_id": "q003"
     },
     {
@@ -60,10 +68,10 @@
       "claim_id": "c001"
     },
     {
-      "value": "Dec 17",
-      "label": "Tax Agency notice",
-      "detail": "Published on its online office",
-      "claim_id": "c001"
+      "value": "Dec 26",
+      "label": "New unauthorised access",
+      "detail": "Names, tax addresses and birth dates, by the Tax Agency's account",
+      "claim_id": "c011"
     }
   ],
   "images": [
