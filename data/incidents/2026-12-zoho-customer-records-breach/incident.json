@@ -1,0 +1,94 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-zoho-customer-records-breach",
+  "status": "monitoring",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "main_question_id": "q001",
+  "title": "Zoho customer records breach, December 2026",
+  "also_called": [
+    "the Zoho data breach",
+    "the Zoho hack"
+  ],
+  "subject": {
+    "name": "Zoho",
+    "kind": "online-service",
+    "about": "Zoho is a software company whose online products businesses use for work such as keeping customer records and accounts. It says it has more than 100 million users.",
+    "about_url": "https://www.zoho.com/aboutus.html"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-30",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Zoho or any organization named on this page.",
+  "size": "Large",
+  "size_basis": "Zoho is a widely used business software provider and says it is notifying affected customers. It has not said how many customers are affected.",
+  "who_is_affected": "Some Zoho business customers; Zoho says it is notifying them directly. Check before paying any invoice, ignore requests to pay a different account, and do not give passwords or one-time codes to callers or emails claiming to be Zoho.",
+  "known": [
+    {
+      "text": "Zoho says two employees fell for a social engineering attack and their work accounts were taken over.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says one account was used to copy information from the system that holds its customer records.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many customers are affected.",
+      "question_id": "q003"
+    },
+    {
+      "text": "When the information was copied."
+    },
+    {
+      "text": "Who did it."
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What information was taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who uses Zoho, and were they affected?",
+      "group": "users",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline",
+      "open": true
+    }
+  ],
+  "lead_image": "zoho-notice",
+  "images": [
+    {
+      "id": "zoho-notice",
+      "file": "images/zoho-notice.jpg",
+      "rights": "screenshot",
+      "sha256": "ad9495a3d630d5175b8b07e3b38f20cdb8eff317bb4347e596d27ca75526b678",
+      "title": "Zoho's notice",
+      "alt": "The Zoho blog page headed Security incident involving some customers' information, published Dec 30, 2026.",
+      "caption": "Screenshot of Zoho's notice, Dec 30, 2026",
+      "credit": "Zoho, screenshot by isitahack.com",
+      "width": 1600,
+      "height": 800,
+      "source_id": "s001"
+    }
+  ]
+}
