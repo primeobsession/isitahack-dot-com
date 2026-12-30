@@ -20,7 +20,7 @@
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by Ayvens Bank, Ayvens, NIBC, ABN AMRO, ING, Rabobank, BNG Bank, NOS, NL Times, ANP or RD.",
   "size": "Large",
   "size_basis": "Two banks that people across the country save with switched off online access. Ayvens Bank says it has more than 280,000 customers; how many NIBC savers are affected has not been said.",
-  "who_is_affected": "Ayvens Bank savers can log in on its website again, not yet its app; it expects transfers from Dec 30 and says scheduled ones still run. NIBC savers could log in again on Dec 29, but the bank announced maintenance from 10 PM that night. Give no passwords or codes to anyone who contacts you.",
+  "who_is_affected": "NIBC savers could not log in on Dec 30, 2026: the bank closed its savings platform again. Ayvens Bank savers can log in on its website, not yet its app; it switched transfers off again at noon Dutch time that day and expects them back later. Give no passwords or codes to anyone who contacts you.",
   "known": [
     {
       "text": "Ayvens Bank says it switched off customer logins as a precaution after detecting increased cyber activity.",
@@ -31,11 +31,11 @@
       "claim_id": "c002"
     },
     {
-      "text": "NIBC said on the night of Dec 29 that savers could not log in for a time because of maintenance.",
-      "claim_id": "c020"
+      "text": "NIBC closed its savings platform again on Dec 30, citing continuing cyber activity.",
+      "claim_id": "c021"
     },
     {
-      "text": "Ayvens Bank says website logins are working again, but not logins through its app.",
+      "text": "Ayvens Bank says website logins work, but it switched transfers off again at noon on Dec 30.",
       "claim_id": "c019"
     }
   ],
@@ -45,7 +45,7 @@
       "question_id": "q001"
     },
     {
-      "text": "When Ayvens Bank transfers and app logins will be working again.",
+      "text": "When NIBC will reopen, and when Ayvens Bank transfers and app logins will work again.",
       "question_id": "q003"
     },
     {
