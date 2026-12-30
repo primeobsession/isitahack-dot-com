@@ -1,0 +1,109 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-uniondigital-bank-app-outage",
+  "title": "UnionDigital Bank app outage, December 2026",
+  "also_called": [
+    "the UD app outage"
+  ],
+  "subject": {
+    "name": "UnionDigital Bank",
+    "kind": "finance",
+    "about": "UnionDigital Bank is a digital bank in the Philippines owned by Union Bank of the Philippines. People keep savings with it and reach them through its phone app.",
+    "about_url": "https://www.rappler.com/business/uniondigital-bank-outage-christmas/"
+  },
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "incident_date": "2026-12-23",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by UnionDigital Bank, UnionBank, the Bangko Sentral ng Pilipinas or any organisation named.",
+  "size": "Large",
+  "size_basis": "A digital bank serving customers across the Philippines, whose app had been unavailable for about a week as of December 29. The number of affected customers has not been published.",
+  "who_is_affected": "UnionDigital Bank customers, who have not been able to use the app to reach their money. The bank says it is arranging transfers to other accounts in phases, with instructions sent to registered email addresses.",
+  "service": {
+    "state": "down",
+    "claim_id": "c002"
+  },
+  "known": [
+    {
+      "text": "The UnionDigital Bank app had been unavailable since December 23, as of December 29.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "The bank says it is working to restore the app and arranging other ways for customers to move their money.",
+      "claim_id": "c001"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What caused the outage.",
+      "question_id": "q001"
+    },
+    {
+      "text": "When the app will be back.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Whether every customer who needs money has been able to get it.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Whether any money or customer data is affected.",
+      "question_id": "q004"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 23",
+      "label": "Customers unable to log in since",
+      "claim_id": "c002"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Can customers get their money?",
+      "group": "money",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What caused it, and was it a hack?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "images": [
+    {
+      "title": "Ortigas Center, Pasig",
+      "alt": "Office towers of the Ortigas Center district behind trees under a cloudy sky",
+      "caption": "Buildings of the Ortigas Center district in Pasig, where UnionDigital Bank's address is, photographed in 2018. It does not show the bank or this incident.",
+      "credit": "Patrickroque01, CC BY-SA 4.0, via Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ortigas_Center_-_buildings_along_Meralco_Ave._(from_DepED)_(Pasig)(2018-04-25).jpg",
+      "id": "photo",
+      "width": 1280,
+      "height": 960,
+      "file": "images/photo.jpg",
+      "sha256": "304ebf2ccd7283f481d0e7221f80b6f837c3d8c49bce2262fa8908533a4375dd",
+      "rights": "licensed"
+    }
+  ],
+  "lead_image": "photo",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null
+}
