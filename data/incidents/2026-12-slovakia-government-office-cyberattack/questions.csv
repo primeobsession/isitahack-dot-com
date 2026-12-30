@@ -1,0 +1,4 @@
+question_id,kind,question_text,state,answer_text,label,claim_ids,rumor_type,what_would_settle_it,opened_at,answered_at
+q001,question,Was the Slovak Government Office hit by a cyberattack?,answered,"Yes, by its own account: the office said on Dec 29 that it was hit by a cyberattack and shut down some services as a precaution. Who did it, and whether data was taken, is not known.",Confirmed,c001;c002,,,2026-12-30T13:32:46-05:00,2026-12-30T13:32:46-05:00
+q002,question,Are public services in Slovakia affected?,answered,"Essential services for citizens are running normally, according to the office. Its own website showed a maintenance notice on Dec 30.",Reported,c003;c004,,,2026-12-30T13:32:46-05:00,2026-12-30T13:32:46-05:00
+q003,question,Was any data taken from the Government Office?,open,,,c001,,"A statement from the office, the National Security Authority or investigators on data access.",2026-12-30T13:32:46-05:00,

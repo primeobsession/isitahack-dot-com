@@ -1,0 +1,96 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-slovakia-government-office-cyberattack",
+  "status": "monitoring",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "main_question_id": "q001",
+  "title": "Slovakia Government Office cyberattack, December 2026",
+  "also_called": [
+    "the Slovak Government Office cyberattack",
+    "the Úrad vlády cyberattack"
+  ],
+  "subject": {
+    "name": "Government Office",
+    "kind": "government",
+    "about": "The Government Office of the Slovak Republic is the central state body that supports the work of the government and the prime minister.",
+    "about_url": "https://sk.wikipedia.org/wiki/%C3%9Arad_vl%C3%A1dy_Slovenskej_republiky"
+  },
+  "incident_type": "attack",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-29",
+  "service": {
+    "state": "down",
+    "claim_id": "c004"
+  },
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Government Office of the Slovak Republic, Reuters, TASR or The Record.",
+  "size": "Large",
+  "size_basis": "A central office of the national government. It says essential services for citizens are not affected; which internal systems were hit has not been said.",
+  "who_is_affected": "Users of some Government Office services and its website. The office says essential services for citizens are running as normal.",
+  "known": [
+    {
+      "text": "The Government Office said on Dec 29 that it had been hit by a cyberattack and had shut down some services as a precaution.",
+      "claim_id": "c001"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who was behind the attack."
+    },
+    {
+      "text": "Whether any data was taken.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Which systems were hit and when they will be back."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 29",
+      "label": "Attack announced",
+      "detail": "Government Office post, reported by Reuters and TASR",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is affected?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline",
+      "open": true
+    }
+  ],
+  "lead_image": "government-office",
+  "images": [
+    {
+      "id": "government-office",
+      "file": "images/government-office.jpg",
+      "rights": "public-domain",
+      "sha256": "fb87e89a3fa5f8cf4e7730a7af95b58b61e623ee698dd53253de39d613088c07",
+      "width": 1280,
+      "height": 852,
+      "title": "The Government Office in Bratislava",
+      "alt": "A white baroque palace with a green roof and a Slovak flag, behind a cobbled forecourt.",
+      "caption": "The Government Office of Slovakia's building in Bratislava. File photo, not taken during this incident.",
+      "credit": "Kiwiev, CC0, via Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Government_Office_(%C3%9Arad_vl%C3%A1dy),_Bratislava.JPG"
+    }
+  ]
+}
