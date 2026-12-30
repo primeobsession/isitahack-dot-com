@@ -33,7 +33,7 @@
   "answer_group": "hack-stated",
   "service": {
     "state": "partly-back",
-    "claim_id": "c012"
+    "claim_id": "c014"
   },
   "status": "monitoring",
   "incident_date": "2026-12-13",
@@ -43,7 +43,7 @@
   "verdict_approved_at": null,
   "size": "Regional",
   "size_basis": "One company's services, used across Japan, all stopped on Dec 13, 2026, and only Wantedly Hire reported back as of Dec 26; names of about 6,350 Wantedly users and 1,260 Wantedly People users and details of 3,540 business contacts taken, by Wantedly's count so far.",
-  "who_is_affected": "Everyone who uses the Wantedly website: logins and sign-ups were still paused on Dec 26, 2026. Wantedly Hire is back with some features missing. People whose data was taken are being emailed, though Wantedly cannot reach some of them. Watch for fake messages.",
+  "who_is_affected": "People whose data was taken: Wantedly says it is emailing them but cannot reach some. Watch for fake messages. The website was reported back on Dec 28, 2026; the mobile app is due in early January 2027.",
   "known": [
     {
       "text": "Wantedly says an attacker used a flaw in one of its services to break into its servers on Dec 13, 2026, stole system credentials and used them to reach its cloud environment and data.",
@@ -58,7 +58,7 @@
       "claim_id": "c003"
     },
     {
-      "text": "Wantedly Hire restarted on Dec 21, 2026, Wantedly says, but logins to the Wantedly website were still paused on Dec 26.",
+      "text": "Wantedly Hire, the company's hiring service, restarted on Dec 21, 2026, Wantedly says.",
       "claim_id": "c012"
     }
   ],
@@ -72,7 +72,7 @@
       "question_id": "q001"
     },
     {
-      "text": "When Wantedly People and Mendy will be back, and whether the dates given for the website (Dec 27 to 28), app (early January) and Engagement Suite (February 2027 or later) will hold.",
+      "text": "When Wantedly People and Mendy will be back, and whether the dates given for the app (early January) and Engagement Suite (February 2027 or later) will hold.",
       "question_id": "q003"
     }
   ],
@@ -96,10 +96,10 @@
       "claim_id": "c006"
     },
     {
-      "value": "Dec 21",
-      "label": "Wantedly Hire restarted",
-      "detail": "Website logins still paused on Dec 26",
-      "claim_id": "c012"
+      "value": "Dec 28",
+      "label": "Website reported back",
+      "detail": "Nikkei; the app is due in early January 2027",
+      "claim_id": "c014"
     }
   ],
   "sections": [
