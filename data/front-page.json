@@ -1,12 +1,10 @@
 {
-  "updated": "2026-12-30T07:48:52-05:00",
+  "updated": "2026-12-30T09:44:22-05:00",
   "lead": [
     "2026-12-cambodia-banks-it-intrusion",
     "2026-12-mynaportal-unauthorized-access",
-    "2026-12-tsb-online-banking-outage",
     "2026-12-google-gemini-code-theft",
     "2026-12-blackboard-lms-security-incident",
-    "2026-12-springer-nature-cybersecurity-incident",
     "2026-12-bng-bank-municipal-payments-outage",
     "2026-12-maybank-singapore-cyberattack"
   ],
@@ -26,20 +24,12 @@
       "text": "Universities in many countries lost this learning system on Dec 26, some near exams; the company now says there was unauthorised access."
     },
     {
-      "slug": "2026-12-springer-nature-cybersecurity-incident",
-      "text": "Nature and SpringerLink journals were still unavailable early on Dec 28, Berlin time; the publisher expects access back in phases from that week."
-    },
-    {
       "slug": "2026-12-bng-bank-municipal-payments-outage",
       "text": "Some Dutch municipalities cannot pay benefits or living allowances while the bank’s payment system is out; at noon on Dec 30 it gave no date for full return."
     },
     {
       "slug": "2026-12-google-gemini-code-theft",
       "text": "Google says an attacker copied code from two Gemini 4 models on Dec 24 and 25, and that it sees no sign customer or user data was accessed."
-    },
-    {
-      "slug": "2026-12-tsb-online-banking-outage",
-      "text": "The bank’s status page showed internet and mobile banking as unavailable on Dec 30, with phone and branch banking still available."
     }
   ]
 }
