@@ -32,17 +32,17 @@
   "answer_group": "hack-stated",
   "service": {
     "state": "down",
-    "claim_id": "c011"
+    "claim_id": "c020"
   },
   "status": "monitoring",
   "incident_date": "2026-12-20",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the State of Wyoming, the Office of Governor Mark Gordon, the Wyoming Secretary of State, the Wyoming State Auditor, CGI, Sheridan Media, Wyoming News Now, Cowboy State Daily, WyoFile, County 10, the Archive of Political Emails, StateScoop, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the State of Wyoming, the Office of Governor Mark Gordon, the Wyoming Secretary of State, the Wyoming State Auditor, CGI, Sheridan Media, Wyoming News Now, Cowboy State Daily, WyoFile, County 10, the Archive of Political Emails, StateScoop, the Wyoming Tribune Eagle, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Regional",
-  "size_basis": "Some of one state government's websites, including the governor's site and several Secretary of State online services, were taken offline on Dec 20, 2026, and more might follow. The state has not said how many sites or people are affected.",
-  "who_is_affected": "People using the governor's website, the Secretary of State's online Business Filing, UCC, Lobbyist and Administrative Rules sites, offline since Dec 20, 2026, and several of the environmental agency's reporting services. The state says many sites remain available.",
+  "size_basis": "Attacks on one state government that took many of its websites down and led to a state of emergency on Dec 28, 2026. The state has not said how many people are affected.",
+  "who_is_affected": "People using the governor's website, the Secretary of State's online services and several of the environmental agency's reporting services. The governor says some personal data was taken and affected people will be told. Be wary of unexpected requests for personal details.",
   "known": [
     {
       "text": "Wyoming says it detected unauthorized activity on a group of state web servers early on Sunday, Dec 20, 2026.",
@@ -53,8 +53,16 @@
       "claim_id": "c003"
     },
     {
+      "text": "The governor said on Dec 28, 2026 that some personal information was taken in the attacks that began in early December.",
+      "claim_id": "c018"
+    },
+    {
       "text": "The governor's office calls it a cyberattack and says government organisations across the country have faced similar attacks in recent weeks.",
       "claim_id": "c002"
+    },
+    {
+      "text": "Wyoming declared a state of emergency over the attacks on Dec 28, 2026.",
+      "claim_id": "c019"
     }
   ],
   "not_known": [
@@ -63,7 +71,7 @@
       "question_id": "q006"
     },
     {
-      "text": "Whether any personal information was taken. The state says there is no indication so far, which is its own word.",
+      "text": "Whose personal information was taken, how many people are affected and what it includes.",
       "question_id": "q003"
     },
     {
