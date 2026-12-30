@@ -24,12 +24,16 @@
   "who_is_affected": "Easypaisa customers, and people sending money to them. Do not give a PIN or one-time code to anyone offering to restore your account, and check whether a transfer went through before sending it again.",
   "known": [
     {
-      "text": "Easypaisa says its app is temporarily unavailable for maintenance to strengthen security.",
+      "text": "Easypaisa says its app is working again for transfers between Easypaisa accounts, mobile top-ups and bundles, with other services to follow.",
+      "claim_id": "c019"
+    },
+    {
+      "text": "Easypaisa said the app was taken down for system maintenance to strengthen security.",
       "claim_id": "c001"
     },
     {
-      "text": "Customers report they cannot log in or send money through it.",
-      "claim_id": "c002"
+      "text": "Pakistan's State Bank says some banks and payment firms may limit digital services as precautions amid cyberattack threats.",
+      "claim_id": "c020"
     }
   ],
   "not_known": [
@@ -42,12 +46,12 @@
       "question_id": "q003"
     },
     {
-      "text": "When the app will be back."
+      "text": "When all services will be back."
     }
   ],
   "service": {
-    "state": "down",
-    "claim_id": "c001"
+    "state": "partly-back",
+    "claim_id": "c019"
   },
   "sections": [
     {
