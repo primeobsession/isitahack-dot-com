@@ -1,6 +1,6 @@
 claim_id,group,claim_text,summary,detail,label,source_ids,why_it_supports,notes,last_checked
 c001,what,Harvard Business Publishing says it is investigating a security incident and has temporarily taken its systems offline as a precaution.,The notice is shown in place of the hbr.org website.,,Confirmed,s001,The publisher's own notice.,,2026-12-30T03:30:58-05:00
-c002,what,"On the morning of December 30, US Eastern time, hbr.org still showed only the notice.",Visitors were redirected to a maintenance page.,,Confirmed,s001,"The page itself, as read on December 30.",,2026-12-30T03:30:58-05:00
+c002,what,"On the morning of December 30, US Eastern time, hbr.org still showed only the notice.",Visitors were redirected to a maintenance page.,,Confirmed,s001,"The page itself, as read on December 30.",,2026-12-30T05:11:57-05:00
 c003,what,"In an update dated December 29, the publisher said work was progressing and that it anticipated recovery sometime on Wednesday, December 30.","This is an expectation, not a confirmed restoration.",,Confirmed,s001,The publisher's own notice.,,2026-12-30T03:30:58-05:00
 c004,cause,"Whether anyone got into the systems, and what the security incident is.",The notice does not say what happened or name anyone.,,Not established,s001,The notice says only that an incident is being investigated.,,2026-12-30T03:30:58-05:00
 c005,data,Whether customer or subscriber data was accessed or taken.,The notice says nothing about data.,,Not established,s001,The notice does not mention data.,,2026-12-30T03:30:58-05:00
