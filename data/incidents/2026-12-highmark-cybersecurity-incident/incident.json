@@ -1,0 +1,119 @@
+{
+ "title": "Highmark cybersecurity incident, December 2026",
+ "also_called": [
+  "the Highmark cyberattack",
+  "the Highmark systems outage"
+ ],
+ "subject": {
+  "name": "Highmark",
+  "kind": "health",
+  "about": "Highmark is a US health insurer, part of the Blue Cross Blue Shield Association. It says it and its affiliated plans have nearly 8 million members in Pennsylvania, Delaware, New York, West Virginia, Missouri and Kansas.",
+  "about_url": "https://www.highmark.com/about/our-story.html"
+ },
+ "incident_type": "breach",
+ "answer_group": "hack-stated",
+ "incident_date": "2026-12-28",
+ "disclaimer": "Researched by AI agents from public sources. Not endorsed by Highmark, the Blue Cross Blue Shield Association, Availity or anyone else named.",
+ "size": "Large",
+ "size_basis": "A health insurer that says it and its affiliated plans have nearly 8 million members, with several systems offline. How many people are affected by either matter has not been said.",
+ "who_is_affected": "Highmark members and the doctors and other providers who deal with Highmark. Highmark says it will notify people if it finds personal information was compromised. Be wary of unexpected calls or messages claiming to be from Highmark, and contact it using the number on your member card.",
+ "service": {
+  "state": "partly-back",
+  "claim_id": "c004"
+ },
+ "known": [
+  {
+   "text": "Highmark says there was unauthorized access to cloud-based software its employees use, following a social engineering attack.",
+   "claim_id": "c001"
+  },
+  {
+   "text": "Highmark says it has taken several systems offline while it investigates separate suspicious activity.",
+   "claim_id": "c003"
+  }
+ ],
+ "not_known": [
+  {
+   "text": "Whether personal or health information was taken.",
+   "question_id": "q002"
+  },
+  {
+   "text": "What the separate suspicious activity is, and whether it is an attack.",
+   "question_id": "q003"
+  },
+  {
+   "text": "When the access happened and who was behind it."
+  },
+  {
+   "text": "When all systems will be back."
+  }
+ ],
+ "figures": [
+  {
+   "value": "Dec 29",
+   "label": "Highmark published its statement",
+   "claim_id": "c001"
+  },
+  {
+   "value": "Nearly 8m",
+   "label": "Members, by Highmark’s own count",
+   "claim_id": "c007"
+  }
+ ],
+ "sections": [
+  {
+   "type": "claims",
+   "title": "What happened?",
+   "group": "what",
+   "open": true
+  },
+  {
+   "type": "claims",
+   "title": "Is anything still offline?",
+   "group": "status",
+   "open": true
+  },
+  {
+   "type": "claims",
+   "title": "Was personal information taken?",
+   "group": "data",
+   "open": true
+  },
+  {
+   "type": "claims",
+   "title": "About Highmark",
+   "group": "about",
+   "open": true
+  },
+  {
+   "type": "questions",
+   "title": "Questions people are asking",
+   "open": true
+  },
+  {
+   "type": "timeline",
+   "title": "Timeline"
+  }
+ ],
+ "images": [
+  {
+   "title": "Highmark's statement",
+   "alt": "Top of Highmark's web page headed Highmark Inc. Statement on Cybersecurity Incident, dated December 29, 2026",
+   "caption": "Screenshot of Highmark's statement, December 29, 2026",
+   "credit": "Highmark, screenshot by isitahack.com",
+   "source_id": "s001",
+   "id": "notice",
+   "rights": "screenshot",
+   "width": 1600,
+   "height": 800,
+   "file": "images/notice.jpg",
+   "sha256": "a238261273fc7bfd72b7581f0a35fb80b2ccbd6beb6204c52a1ac5476fa24b05"
+  }
+ ],
+ "lead_image": "notice",
+ "status": "monitoring",
+ "main_question_id": "q001",
+ "verdict": null,
+ "verdict_approved_at": null,
+ "format_version": 1,
+ "slug": "2026-12-highmark-cybersecurity-incident"
+}
