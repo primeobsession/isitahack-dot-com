@@ -1,5 +1,5 @@
 question_id,kind,question_text,state,answer_text,label,claim_ids,rumor_type,what_would_settle_it,opened_at,answered_at
 q001,question,Was the Rhode Island courts outage a cyberattack?,answered,"Yes, by its own account: the Rhode Island Judiciary says a cyberattack caused the outage that took down its website, email and online filing. It has not said who was behind it or whether any information was taken.",Confirmed,c001;c002,,,2026-12-28T19:32:59-05:00,2026-12-28T19:32:59-05:00
 q002,question,Are the Rhode Island courts still open?,answered,"Yes, for now: they have stayed open and are working around the outage. Calendars are to be suspended on Jan 4 at all courts except the Traffic Tribunal, news outlets report.",Reported,c004;c011,,,2026-12-28T19:32:59-05:00,2026-12-29T20:15:47-05:00
-q003,question,Was any court information taken?,open,,Not established,c007,,A finding from the Judiciary or State Police on what the attackers reached.,2026-12-28T19:32:59-05:00,
+q003,question,Was any court information taken?,open,,Not established,c007;c015,,A finding from the Judiciary or State Police on what the attackers reached.,2026-12-28T19:32:59-05:00,
 q004,question,Who was behind the Rhode Island courts cyberattack?,open,,Not established,c005,,A statement from police or the FBI naming who was responsible.,2026-12-28T19:32:59-05:00,
