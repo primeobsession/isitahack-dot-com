@@ -1,0 +1,96 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-minnesota-revenue-website-breach",
+  "title": "Minnesota Department of Revenue website breach, December 2026",
+  "also_called": [
+    "the Minnesota tax website breach"
+  ],
+  "subject": {
+    "name": "Minnesota Revenue",
+    "kind": "government",
+    "about": "The Minnesota Department of Revenue is the US state agency that manages Minnesota's revenue system and administers its tax laws. People and businesses deal with it about state taxes.",
+    "about_url": "https://www.revenue.state.mn.us/about-us"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-15",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Minnesota Department of Revenue, Minnesota IT Services or any organisation named.",
+  "size": "Regional",
+  "size_basis": "A statewide tax agency. It counts about 20,000 website form submissions with a name and email address, about 1,200 with a tax ID number and about 300 with a Social Security number. The number of people affected has not been published.",
+  "who_is_affected": "People and businesses who sent information through forms on the department's website, such as the Contact Us form or an education session registration. The department says it will contact those affected in the coming weeks.",
+  "known": [
+    {
+      "text": "The department says there was unauthorized access to the administrative area of its public website, identified on December 15.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The department counts about 1,200 form submissions with a tax ID number and about 300 with a Social Security number.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether anyone's form entries were actually viewed or copied.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Who got in, and how.",
+      "question_id": "q004"
+    }
+  ],
+  "figures": [
+    {
+      "value": "About 20,000",
+      "label": "Form entries with a name and email",
+      "claim_id": "c002"
+    },
+    {
+      "value": "About 300",
+      "label": "Entries with a Social Security number",
+      "claim_id": "c002"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What information was involved?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "images": [
+    {
+      "title": "Harold E. Stassen Office Building",
+      "alt": "A stone sign reading Harold E. Stassen Office Building, Department of Revenue, in front of a large office building",
+      "caption": "The state office building in Saint Paul that houses the Minnesota Department of Revenue, photographed in 2016.",
+      "credit": "Tony Webster, CC BY 2.0, via Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Harold_E._Stassen_Office_Building_-_State_of_Minnesota_-_Saint_Paul_(54122725077).jpg",
+      "id": "photo",
+      "width": 1280,
+      "height": 960,
+      "file": "images/photo.jpg",
+      "sha256": "380536eb885317ee5dffa50fef3bd9cdfb8b85aa08365cef13b3cfb15effc5bd",
+      "rights": "licensed"
+    }
+  ],
+  "lead_image": "photo",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null
+}
