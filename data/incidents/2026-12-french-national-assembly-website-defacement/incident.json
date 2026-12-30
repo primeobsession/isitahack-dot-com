@@ -1,0 +1,99 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-french-national-assembly-website-defacement",
+  "title": "French National Assembly website defacement, Dec 2026",
+  "also_called": [
+    "the Assemblée nationale website hack",
+    "the 0xRuby defacement"
+  ],
+  "subject": {
+    "name": "French Parliament",
+    "kind": "government",
+    "about": "The National Assembly is the lower house of France's Parliament. With the Senate it debates and votes on laws, and it oversees the government.",
+    "about_url": "https://fr.wikipedia.org/wiki/Assembl%C3%A9e_nationale_(France)"
+  },
+  "incident_type": "attack",
+  "answer_group": "hack-reported",
+  "service": {
+    "state": "down",
+    "claim_id": "c007"
+  },
+  "lead_image": "palais-bourbon",
+  "status": "monitoring",
+  "incident_date": "2026-12-30",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the French National Assembly, the French government, franceinfo, Radio France, LCP, MacGeneration or FrenchBreaches.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "The public websites of France's lower house of Parliament. No effect on the Assembly's internal systems has been shown.",
+  "who_is_affected": "People trying to use the National Assembly's website or its legislative elections site. No exposure of anyone's data has been shown.",
+  "known": [
+    {
+      "text": "On Dec 30 the home pages of the National Assembly and its legislative elections site were replaced with a page reading “Defaced by 0xRuby”.",
+      "claim_id": "c001"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How the pages were changed and by whom."
+    },
+    {
+      "text": "Whether any data was taken.",
+      "question_id": "q002"
+    }
+  ],
+  "figures": [
+    {
+      "value": "2",
+      "label": "Websites changed",
+      "detail": "National Assembly and legislative elections",
+      "claim_id": "c001"
+    }
+  ],
+  "images": [
+    {
+      "id": "palais-bourbon",
+      "title": "The Palais Bourbon in Paris",
+      "file": "images/palais-bourbon.jpg",
+      "alt": "The columned front of the Palais Bourbon with the words Assemblée nationale and French and European flags.",
+      "caption": "The Palais Bourbon, seat of the National Assembly, in an earlier photograph.",
+      "credit": "Elliott Brown, CC BY 2.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Palais_Bourbon_-_National_Assembly_of_France_(3752524305).jpg",
+      "sha256": "85c0e1b693d3886de117f027f17bfe67f49492bd7b0cfc42a2f164a1e2969328",
+      "width": 1920,
+      "height": 1440
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was data taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who did it?",
+      "group": "who",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline",
+      "open": true
+    }
+  ]
+}
