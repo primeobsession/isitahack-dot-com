@@ -1,0 +1,103 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-chile-claveunica-code-theft",
+  "status": "monitoring",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "main_question_id": "q001",
+  "title": "Chile ClaveÚnica and state platform code theft, December 2026",
+  "also_called": [
+    "the ClaveÚnica hack",
+    "the Gobierno Digital security incident"
+  ],
+  "subject": {
+    "name": "ClaveÚnica",
+    "kind": "government",
+    "about": "ClaveÚnica is the Chilean government's shared login. People use it to reach more than 1,800 online procedures and services from 425 public institutions; it is run by the Digital Government Secretariat of the Finance Ministry.",
+    "about_url": "https://digital.gob.cl/media/noticias/claveunica-refuerza-su-seguridad-frente-a-los-riesgos-de-la-computacion-cuantica/"
+  },
+  "incident_type": "attack",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-29",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Government of Chile, the Digital Government Secretariat, Chile's Foreign Ministry, BioBioChile, T13, Diario Financiero or La Tercera.",
+  "size": "Large",
+  "size_basis": "The login is used across the country for government services. What was taken, by the government's account, is code from a test environment, and it says services kept working.",
+  "who_is_affected": "People who use ClaveÚnica. The government says no personal data was exposed, services work as usual and nobody needs to change a password. No outside party has checked this.",
+  "known": [
+    {
+      "text": "The Digital Government Secretariat said on Dec 29 that someone without authorisation got into an environment used to test applications.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It said code files and running components of ClaveÚnica and three other state platforms were taken from there.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who did it.",
+      "question_id": "q004"
+    },
+    {
+      "text": "How they got in, when it began and how long it lasted.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Whether anyone outside the government has confirmed that no personal data was exposed."
+    }
+  ],
+  "figures": [
+    {
+      "value": "4",
+      "label": "State platforms whose code was taken",
+      "detail": "PISEE, ClaveÚnica, DocDigital and FirmaGob",
+      "claim_id": "c002"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is personal data or anyone's password at risk?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What else has happened?",
+      "group": "context",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline",
+      "open": true
+    }
+  ],
+  "lead_image": "la-moneda",
+  "images": [
+    {
+      "id": "la-moneda",
+      "file": "images/la-moneda.jpg",
+      "rights": "licensed",
+      "sha256": "6805220dd9d20d4b5afa2c4589430a8923cce33a1a43ac0195b759337072cb6e",
+      "title": "La Moneda Palace in Santiago",
+      "alt": "A long white neoclassical palace with a Chilean flag, behind a shallow pool with small fountains.",
+      "caption": "La Moneda, the presidential palace in Santiago. A file photograph from 2019; the building is not itself part of the incident.",
+      "credit": "Dennis Jarvis, CC BY-SA 2.0, via Wikimedia Commons",
+      "width": 1920,
+      "height": 1280,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chile-02538_-_La_Moneda_Presidential_Palace_(49033041206).jpg"
+    }
+  ]
+}
