@@ -1,126 +1,126 @@
 {
- "title": "Duncan Solutions parking payment outage, December 2026",
- "also_called": [
-  "the Philadelphia parking payment outage",
-  "the Milwaukee parking payment outage",
-  "the San Diego parking payment outage"
- ],
- "subject": {
-  "name": "Duncan Solutions",
-  "kind": "other",
-  "about": "Duncan Solutions is a company that runs parking services for governments and businesses, including processing parking tickets and their payments.",
-  "about_url": "https://www.parking-mobility.org/news/duncan-solutions-wins-philadelphia-parking-authority-contract/"
- },
- "incident_type": "outage",
- "answer_group": "unclear",
- "incident_date": "2026-12-23",
- "disclaimer": "Researched by AI agents from public sources. Not endorsed by Duncan Solutions, the Philadelphia Parking Authority, the City of Milwaukee, the City of San Diego, Billy Penn, Urban Milwaukee, the International Parking & Mobility Institute or anyone else named.",
- "size": "Regional",
- "size_basis": "Online parking payments are off in Philadelphia, Milwaukee and San Diego. Whether other Duncan Solutions clients are affected has not been listed.",
- "who_is_affected": "People paying parking tickets online or by phone in Philadelphia, tickets or permits in Milwaukee, and citations or permits in San Diego. All three say late penalties from the outage will not stand; keep your notice. Philadelphia says vehicles will not be booted meanwhile.",
- "service": {
-  "state": "down",
-  "claim_id": "c001"
- },
- "known": [
-  {
-   "text": "Online and phone parking violation payments in Philadelphia have been disabled by Duncan Solutions.",
-   "claim_id": "c001"
+  "title": "Duncan Solutions parking payment outage, December 2026",
+  "also_called": [
+    "the Philadelphia parking payment outage",
+    "the Milwaukee parking payment outage",
+    "the San Diego parking payment outage"
+  ],
+  "subject": {
+    "name": "Duncan Solutions",
+    "kind": "other",
+    "about": "Duncan Solutions is a company that runs parking services for governments and businesses, including processing parking tickets and their payments.",
+    "about_url": "https://www.parking-mobility.org/news/duncan-solutions-wins-philadelphia-parking-authority-contract/"
   },
-  {
-   "text": "Online and phone payments for Milwaukee parking citations and permits are unavailable.",
-   "claim_id": "c002"
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "incident_date": "2026-12-23",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Duncan Solutions, the Philadelphia Parking Authority, the City of Milwaukee, the City of San Diego, Billy Penn, The Philadelphia Inquirer, Urban Milwaukee, the International Parking & Mobility Institute or anyone else named.",
+  "size": "Regional",
+  "size_basis": "Online parking payments are off in Philadelphia, Milwaukee and San Diego. Philadelphia's parking authority is quoted saying Duncan disabled them for all its clients; which other clients that covers has not been listed.",
+  "who_is_affected": "People paying parking tickets online or by phone in Philadelphia, tickets or permits in Milwaukee, and citations or permits in San Diego. All three say late penalties from the outage will not stand; keep your notice. Philadelphia says vehicles will not be booted meanwhile.",
+  "service": {
+    "state": "down",
+    "claim_id": "c001"
   },
-  {
-   "text": "San Diego's parking citation and permit payment portals are offline because of an outage at Duncan Solutions.",
-   "claim_id": "c013"
-  },
-  {
-   "text": "Philadelphia and Milwaukee say late penalties will not be added during the interruption.",
-   "claim_id": "c007"
-  }
- ],
- "not_known": [
-  {
-   "text": "Whether it was an attack, and whether anyone got into any system.",
-   "question_id": "q001"
-  },
-  {
-   "text": "Whether any customer data was accessed.",
-   "question_id": "q002"
-  },
-  {
-   "text": "Which other client or partner the security incident began with."
-  }
- ],
- "figures": [
-  {
-   "value": "Dec 23",
-   "label": "Outage start given by San Diego",
-   "claim_id": "c013"
-  },
-  {
-   "value": "Jan 4",
-   "label": "Expected restore date",
-   "claim_id": "c013",
-   "detail": "Given to Philadelphia and San Diego"
-  }
- ],
- "sections": [
-  {
-   "type": "claims",
-   "title": "What is down?",
-   "group": "status",
-   "open": true
-  },
-  {
-   "type": "claims",
-   "title": "What caused it?",
-   "group": "cause",
-   "open": true
-  },
-  {
-   "type": "claims",
-   "title": "Was any data taken?",
-   "group": "data",
-   "open": true
-  },
-  {
-   "type": "claims",
-   "title": "Who uses Duncan Solutions, and were they affected?",
-   "group": "users",
-   "open": true
-  },
-  {
-   "type": "questions",
-   "title": "Questions people are asking",
-   "open": true
-  },
-  {
-   "type": "timeline",
-   "title": "Timeline"
-  }
- ],
- "images": [
-  {
-   "title": "Milwaukee's parking services notice",
-   "alt": "Milwaukee Parking Services web page with a notice headed Citation Payment and Permit Service Interruption",
-   "caption": "Screenshot of the City of Milwaukee's notice, December 29, 2026",
-   "credit": "City of Milwaukee, screenshot by isitahack.com",
-   "source_id": "s002",
-   "id": "notice",
-   "rights": "screenshot",
-   "width": 1600,
-   "height": 800,
-   "file": "images/notice.jpg",
-   "sha256": "f9acbb768ea97ddcfeda4a03ff46cfcf852064c4e294ee2ea14b7e4f106162ac"
-  }
- ],
- "lead_image": "notice",
- "status": "monitoring",
- "main_question_id": "q001",
- "verdict": null,
- "verdict_approved_at": null,
- "format_version": 1,
- "slug": "2026-12-duncan-solutions-parking-payment-outage"
+  "known": [
+    {
+      "text": "Online and phone parking violation payments in Philadelphia have been disabled by Duncan Solutions.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Online and phone payments for Milwaukee parking citations and permits are unavailable.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "San Diego's parking citation and permit payment portals are offline because of an outage at Duncan Solutions.",
+      "claim_id": "c013"
+    },
+    {
+      "text": "Philadelphia and Milwaukee say late penalties will not be added during the interruption.",
+      "claim_id": "c007"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether it was an attack, and whether anyone got into any system.",
+      "question_id": "q001"
+    },
+    {
+      "text": "Whether any customer data was accessed.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Which other client or partner the security incident began with."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 23",
+      "label": "Outage start given by San Diego",
+      "claim_id": "c013"
+    },
+    {
+      "value": "Jan 4",
+      "label": "Expected restore date",
+      "claim_id": "c013",
+      "detail": "Given to Philadelphia and San Diego"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What is down?",
+      "group": "status",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What caused it?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was any data taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who uses Duncan Solutions, and were they affected?",
+      "group": "users",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "images": [
+    {
+      "title": "Milwaukee's parking services notice",
+      "alt": "Milwaukee Parking Services web page with a notice headed Citation Payment and Permit Service Interruption",
+      "caption": "Screenshot of the City of Milwaukee's notice, December 29, 2026",
+      "credit": "City of Milwaukee, screenshot by isitahack.com",
+      "source_id": "s002",
+      "id": "notice",
+      "rights": "screenshot",
+      "width": 1600,
+      "height": 800,
+      "file": "images/notice.jpg",
+      "sha256": "f9acbb768ea97ddcfeda4a03ff46cfcf852064c4e294ee2ea14b7e4f106162ac"
+    }
+  ],
+  "lead_image": "notice",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "format_version": 1,
+  "slug": "2026-12-duncan-solutions-parking-payment-outage"
 }
