@@ -17,14 +17,14 @@
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by Raiffeisenbank, the RBI Group, the Bank of Russia or any organisation named.",
   "size": "Large",
   "size_basis": "A well-known bank whose app customers use every day, with problem reports from Moscow, St Petersburg and other regions. The bank has not said how many customers are affected.",
-  "who_is_affected": "Raiffeisenbank customers in Russia who use its mobile app or online bank. The bank says some customers may have trouble logging in. If you need to make an urgent payment, check the bank's own channels for another way to do it.",
+  "who_is_affected": "Raiffeisenbank customers in Russia who use its mobile app or online bank. Many could not log in on the morning of December 30; the bank says its online bank was working normally again by 2:21 PM Moscow time. If you still cannot log in, check the bank's own channels.",
   "service": {
-    "state": "down",
-    "claim_id": "c001"
+    "state": "back",
+    "claim_id": "c006"
   },
   "known": [
     {
-      "text": "Raiffeisenbank says some customers may have trouble logging into its app and that it is working on a fix.",
+      "text": "On the morning of December 30, Raiffeisenbank said some customers might have trouble logging into its app and that it was working on a fix.",
       "claim_id": "c001"
     },
     {
@@ -36,10 +36,6 @@
     {
       "text": "What caused the fault, beyond the bank calling it an internal technical one.",
       "question_id": "q001"
-    },
-    {
-      "text": "When the app and online bank will work normally again.",
-      "question_id": "q002"
     },
     {
       "text": "Whether card payments or cash machines are affected.",
