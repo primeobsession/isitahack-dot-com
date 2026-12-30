@@ -1,0 +1,111 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-baylor-scott-white-data-breach",
+  "status": "monitoring",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "main_question_id": "q001",
+  "title": "Baylor Scott & White data breach, December 2026",
+  "also_called": [
+    "the BSWH data breach",
+    "the Baylor Scott and White breach"
+  ],
+  "subject": {
+    "name": "Baylor Scott & White",
+    "kind": "health",
+    "about": "Baylor Scott & White Health is a not-for-profit health system in Texas. It says it serves more than three million customers through 55 hospitals.",
+    "about_url": "https://www.bswhealth.com/about"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-11-07",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Baylor Scott & White Health, the Texas Attorney General or CBS News Texas.",
+  "size": "Large",
+  "size_basis": "The Texas attorney general lists 7,972,996 affected Texans for one of the largest health systems in the state.",
+  "who_is_affected": "People whose details the health system held. It began mailing letters on Dec 29 and offers credit monitoring to those whose Social Security number may have been involved. Check provider and insurer statements for errors. Be careful with unexpected messages or calls that mention your care.",
+  "known": [
+    {
+      "text": "Baylor Scott & White says an unauthorized party got into some of its systems and obtained personal information between Nov 7 and Nov 11.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says the information may have included names, dates of birth, contact details and Social Security numbers.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "The Texas attorney general lists 7,972,996 Texans as affected.",
+      "claim_id": "c003"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who got in, and how.",
+      "question_id": "q003"
+    },
+    {
+      "text": "The total number of people affected across all states."
+    },
+    {
+      "text": "Whether any of the information has been misused."
+    }
+  ],
+  "figures": [
+    {
+      "value": "7,972,996",
+      "label": "Texans affected",
+      "detail": "From the Texas attorney general's list, Dec 30",
+      "claim_id": "c003"
+    },
+    {
+      "value": "Nov 7 to 11",
+      "label": "When information was obtained",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What information was taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is the health system doing?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline",
+      "open": true
+    }
+  ],
+  "lead_image": "bswh-notice",
+  "images": [
+    {
+      "id": "bswh-notice",
+      "file": "images/bswh-notice.jpg",
+      "rights": "screenshot",
+      "sha256": "db028c437ac3d96fcfb6b328f17de876602bba9e517ad5505fb6e233bd7122b1",
+      "title": "The health system's notice",
+      "alt": "The Baylor Scott & White Health web page headed Notice of Data Security Incident, explaining what happened and what information was involved.",
+      "caption": "Screenshot of Baylor Scott & White Health's notice, Dec 30, 2026",
+      "credit": "Baylor Scott & White Health, screenshot by isitahack.com",
+      "width": 1600,
+      "height": 800,
+      "source_id": "s001"
+    }
+  ]
+}
