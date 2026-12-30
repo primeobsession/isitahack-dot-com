@@ -1,0 +1,126 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-japan-medical-specialty-board-data-breach",
+  "title": "Japanese Medical Specialty Board data breach, Dec 2026",
+  "also_called": [
+    "the JMSB data leak",
+    "日本専門医機構 個人情報漏えい"
+  ],
+  "subject": {
+    "name": "JMSB",
+    "kind": "health",
+    "about": "The Japanese Medical Specialty Board is a Japanese association that runs the country's system for training and certifying specialist doctors.",
+    "about_url": "https://jmsb.or.jp/about/"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "lead_image": "notice",
+  "status": "monitoring",
+  "incident_date": "2026-12-22",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Japanese Medical Specialty Board, the Tokyo Metropolitan Police, Japan's health ministry or ITmedia.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "The board says data on 204,664 doctors registered with it leaked. It is the national body for specialist doctor certification.",
+  "who_is_affected": "Doctors registered in the board's system for trainee and certified specialists. The board asks them to change any password they reused elsewhere and to be wary of emails, calls or post in its name. It has no email or home address for 56,457 of the people affected.",
+  "service": {
+    "state": "down",
+    "claim_id": "c008"
+  },
+  "known": [
+    {
+      "text": "The board says a company running its system was hit by a cyberattack and doctors' data leaked.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The board says data on 204,664 registered doctors leaked.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "The board says login passwords that were not encrypted were among the data.",
+      "claim_id": "c005"
+    },
+    {
+      "text": "The board says the affected system is still stopped.",
+      "claim_id": "c008"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who carried out the attack and how they got in.",
+      "question_id": "q003"
+    }
+  ],
+  "figures": [
+    {
+      "value": "204,664",
+      "label": "Doctors whose data leaked",
+      "detail": "Confirmed by the board as of Dec 28",
+      "claim_id": "c002"
+    },
+    {
+      "value": "40",
+      "label": "Medical licence copies",
+      "detail": "As the board states",
+      "claim_id": "c004"
+    }
+  ],
+  "images": [
+    {
+      "id": "notice",
+      "title": "The board's Dec 28 notice",
+      "file": "images/jmsb-notice.jpg",
+      "alt": "The top of a Japanese-language notice on the Japanese Medical Specialty Board's website about a personal data leak, dated Dec 28, 2026.",
+      "caption": "Screenshot of the Japanese Medical Specialty Board's notice, Dec 28, 2026",
+      "credit": "Japanese Medical Specialty Board, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "2c6c01140eb884a72b253ca81dbc7c0c064712fc2848a50659ef2fdf846ee91b",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What information leaked?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who is affected?",
+      "group": "affected",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is being done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who did it?",
+      "group": "who",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline",
+      "open": true
+    }
+  ]
+}
