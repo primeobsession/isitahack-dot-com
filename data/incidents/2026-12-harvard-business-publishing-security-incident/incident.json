@@ -1,0 +1,108 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-harvard-business-publishing-security-incident",
+  "title": "Harvard Business Review site outage and security incident, Dec 2026",
+  "also_called": [
+    "the hbr.org outage",
+    "the Harvard Business Publishing outage"
+  ],
+  "subject": {
+    "name": "HBR",
+    "kind": "online-service",
+    "about": "Harvard Business Review is a management magazine and website published by Harvard Business Publishing, a not-for-profit company affiliated with Harvard Business School. The publisher also sells books, case studies and learning programs.",
+    "about_url": "https://en.wikipedia.org/wiki/Harvard_Business_Publishing"
+  },
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "lead_image": "notice",
+  "status": "monitoring",
+  "incident_date": "2026-12-28",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Harvard Business Publishing, Harvard Business School, Harvard University, Springer Nature or Hacker News.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "A widely read management publisher's website is offline. The publisher has not said how many readers, subscribers or customers are affected.",
+  "who_is_affected": "Readers, subscribers and customers who use hbr.org. The publisher has not said whether any personal data was involved. If you use the same password there and elsewhere, changing it on the other sites is a sensible precaution. Be wary of unexpected emails about your account.",
+  "known": [
+    {
+      "text": "Harvard Business Publishing says it is investigating a security incident and has taken its systems offline as a precaution.",
+      "claim_id": "c001"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether anyone got into the publisher's systems.",
+      "question_id": "q001"
+    },
+    {
+      "text": "Whether any customer data was taken.",
+      "question_id": "q003"
+    },
+    {
+      "text": "When hbr.org will be back."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 30",
+      "label": "Recovery the publisher said it expected",
+      "claim_id": "c003"
+    }
+  ],
+  "images": [
+    {
+      "id": "notice",
+      "title": "Harvard Business Publishing's notice on hbr.org",
+      "file": "images/notice.jpg",
+      "alt": "A notice under the Harvard Business Review logo saying Harvard Business Publishing is investigating a security incident and has taken systems offline.",
+      "caption": "Screenshot of Harvard Business Publishing's notice, December 30, 2026",
+      "credit": "Harvard Business Publishing, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "width": 1600,
+      "height": 800,
+      "sha256": "14d0464e0b6ef697608348f184253b5a30b0d2085debee85303f96aae62226af"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What caused it?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was customer data taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it connected to the Springer Nature incident?",
+      "group": "link",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline",
+      "open": true
+    }
+  ],
+  "service": {
+    "state": "down",
+    "claim_id": "c002"
+  }
+}
