@@ -22,8 +22,8 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "A widely read management publisher's website is offline. The publisher has not said how many readers, subscribers or customers are affected.",
-  "who_is_affected": "Readers, subscribers and customers who use hbr.org. The publisher has not said whether any personal data was involved. Be wary of unexpected emails about your account.",
+  "size_basis": "A widely read management publisher's website was offline for part of the week of December 28. The publisher has not said how many readers, subscribers or customers are affected.",
+  "who_is_affected": "Readers, subscribers and customers who use hbr.org, which was loading again on Dec 31. The publisher has not said whether any personal data was involved. Be wary of unexpected emails about your account.",
   "known": [
     {
       "text": "Harvard Business Publishing says it is investigating a security incident and has taken its systems offline as a precaution.",
@@ -40,14 +40,15 @@
       "question_id": "q003"
     },
     {
-      "text": "When hbr.org will be back. The publisher's Dec 30 date passed and no new one has been seen."
+      "text": "What the incident was, and whether other services of the publisher were affected."
     }
   ],
   "figures": [
     {
-      "value": "Dec 30",
-      "label": "Recovery date given, then missed",
-      "claim_id": "c008"
+      "value": "Dec 31",
+      "label": "Website seen loading again",
+      "detail": "The publisher gave no restoration time",
+      "claim_id": "c009"
     }
   ],
   "images": [
@@ -102,7 +103,7 @@
     }
   ],
   "service": {
-    "state": "down",
-    "claim_id": "c008"
+    "state": "back",
+    "claim_id": "c009"
   }
 }
