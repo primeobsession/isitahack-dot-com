@@ -18,17 +18,17 @@
   "answer_group": "hack-stated",
   "service": {
     "state": "partly-back",
-    "claim_id": "c042"
+    "claim_id": "c055"
   },
   "status": "monitoring",
   "incident_date": "2026-12-06",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by NHN Techorus, Cygames, the Hokkaido Nippon-Ham Fighters, Inven Global, Game*Spark, Automaton, GAME Watch, ITmedia, CNET Japan, Dengeki Online, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by NHN Techorus, Cygames, the Hokkaido Nippon-Ham Fighters, Inven Global, Game*Spark, Automaton, GAME Watch, ITmedia, CNET Japan, Dengeki Online, GameWith, Otaku Soken, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "Five of Cygames's best-known games in Japan went offline on Dec 7, 2026; three were reported back by Dec 24. LivePocket alone treats 10,399,360 email addresses as leaked. No total across all affected organisations has been given.",
-  "who_is_affected": "Cygames players in Japan: three of five games are back, and two were still offline on Dec 25, 2026. People emailed by users of NHN Techorus's MMDS service, such as LivePocket, Nissui and Disk Union, should watch for phishing.",
+  "size_basis": "Five of Cygames's best-known games in Japan went offline on Dec 7, 2026; four were back by Dec 28. LivePocket alone treats 10,399,360 email addresses as leaked. No total across all affected organisations has been given.",
+  "who_is_affected": "Cygames players in Japan: four of five games are back; Rage of Bahamut was not as of Dec 28, 2026. People emailed by users of NHN Techorus's MMDS service, such as LivePocket, Nissui and Disk Union, should watch for phishing.",
   "known": [
     {
       "text": "NHN Techorus says a third party got unauthorised access to a management server in its data centre on Dec 6, 2026.",
@@ -39,8 +39,8 @@
       "claim_id": "c003"
     },
     {
-      "text": "Granblue Fantasy was back on Dec 21, 2026 and Uma Musume on Dec 23.",
-      "claim_id": "c042"
+      "text": "Starlight Stage restarted on Dec 28, 2026, after Granblue Fantasy on Dec 21 and Uma Musume on Dec 23.",
+      "claim_id": "c053"
     },
     {
       "text": "It said the intruder exploited a vulnerability and took administrator rights on a management server.",
@@ -61,7 +61,7 @@
       "question_id": "q002"
     },
     {
-      "text": "Whether Starlight Stage returns on Dec 28 as planned, and when Rage of Bahamut will be back."
+      "text": "When Rage of Bahamut and the MMDS email service will be back."
     },
     {
       "text": "Who was behind the access and which flaw in the email service's admin console was used; NHN Techorus says login details were first stolen from a customer's own system."
@@ -75,10 +75,10 @@
   ],
   "figures": [
     {
-      "value": "3 of 5",
+      "value": "4 of 5",
       "label": "Cygames games back online",
-      "detail": "Granblue Fantasy, Uma Musume and, as reported, Princess Connect!, by Dec 24",
-      "claim_id": "c043"
+      "detail": "Rage of Bahamut was still down on Dec 28, as reported",
+      "claim_id": "c053"
     },
     {
       "value": "Dec 6, 6:05 PM",
