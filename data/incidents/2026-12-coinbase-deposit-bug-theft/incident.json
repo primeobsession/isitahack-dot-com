@@ -15,14 +15,18 @@
   "incident_type": "attack",
   "answer_group": "hack-stated",
   "incident_date": "2026-12-25",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Coinbase, The Hacker News, crypto.news, BeInCrypto, Lookonchain, AU10TIX or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Coinbase, The Hacker News, crypto.news, BeInCrypto, Lookonchain, AU10TIX, Unchained, Decrypt or anyone else named.",
   "size": "Large",
-  "size_basis": "Coinbase is a large exchange used in many countries. It says the money taken was its own and was a small amount; it has given no figure.",
+  "size_basis": "Coinbase is a large exchange used in many countries. It says about $87.5 million of its own money was taken and customer funds were not affected.",
   "who_is_affected": "Coinbase itself lost money. The company says customer funds were not affected and that nobody got into its systems or accounts, so it has not asked customers to do anything.",
   "known": [
     {
-      "text": "Coinbase says a bug in how it processed deposits was exploited on Dec 25, 2026 to take some of its own corporate cash.",
-      "claim_id": "c001"
+      "text": "Coinbase says about $87.5 million of its own money was taken on Dec 25, 2026.",
+      "claim_id": "c011"
+    },
+    {
+      "text": "It says the attacker got it to credit Solana deposits it never received.",
+      "claim_id": "c012"
     },
     {
       "text": "It says it has patched the bug and is trying to recover the money.",
@@ -31,27 +35,22 @@
   ],
   "not_known": [
     {
-      "text": "How much was taken. Coinbase has given no figure.",
-      "question_id": "q003"
+      "text": "Who did it."
     },
     {
-      "text": "How the bug worked and how long it existed.",
-      "question_id": "q005"
-    },
-    {
-      "text": "Who exploited it."
+      "text": "How much of the money will be recovered."
     }
   ],
   "figures": [
     {
-      "value": "Dec 25",
-      "label": "Coinbase says it found the bug",
-      "claim_id": "c001"
+      "value": "$87.5M",
+      "label": "Coinbase's own money, by its account",
+      "claim_id": "c011"
     },
     {
-      "value": "$80M-$87.5M",
-      "label": "Trackers' count of outflows, unconfirmed",
-      "claim_id": "c009"
+      "value": "298",
+      "label": "False deposits attempted, Coinbase says",
+      "claim_id": "c013"
     }
   ],
   "sections": [

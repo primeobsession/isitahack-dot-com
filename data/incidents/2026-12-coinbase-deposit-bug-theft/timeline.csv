@@ -1,3 +1,6 @@
 event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
 t001,2026-12-25,,,stated,Coinbase says it detected a deposit processing bug that had been exploited,c001,
 t002,2026-12-25,,,stated,Coinbase says the bug is patched and it is working to recover the funds,c002,
+t003,2026-12-25T07:45:00Z,,,stated,"The first false deposit is credited, Coinbase says",c013,
+t004,2026-12-25T09:09:00Z,,,stated,Coinbase says its software was fixed,c013,
+t005,2026-12-29,,,stated,Coinbase publishes its account of the theft and puts the loss at about $87.5 million,c011,
