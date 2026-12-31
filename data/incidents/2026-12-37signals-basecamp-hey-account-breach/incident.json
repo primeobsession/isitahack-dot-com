@@ -1,0 +1,113 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-37signals-basecamp-hey-account-breach",
+  "title": "37signals account data breach, Dec 2026",
+  "also_called": [
+    "the Basecamp data breach",
+    "the HEY data breach"
+  ],
+  "subject": {
+    "name": "37signals",
+    "kind": "online-service",
+    "about": "37signals is the software company behind Basecamp, a project management tool that businesses use to organise their work.",
+    "about_url": "https://basecamp.com/about"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-30",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by 37signals, Autotrader, Full Sail University or any organisation named.",
+  "size": "Regional",
+  "size_basis": "37signals puts the number at about 76,000 accounts across Basecamp, HEY, Fizzy and older products. What was read is account and billing details, not what customers keep in the products.",
+  "who_is_affected": "Owners of the affected Basecamp, HEY, Fizzy and older-product accounts, whom 37signals says it is emailing. Watch for convincing fake emails about your account or bill. 37signals says nothing in your account needs changing.",
+  "known": [
+    {
+      "text": "37signals says someone used one of its internal keys on December 30, 2026 to read details of about 76,000 accounts.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "37signals says it had published that key in public code by mistake.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "37signals says the details include account owners' names and email addresses.",
+      "claim_id": "c003"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who used the key.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Whether the key was used before December.",
+      "question_id": "q004"
+    }
+  ],
+  "figures": [
+    {
+      "value": "~76,000",
+      "label": "Accounts read, 37signals says",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Over a year",
+      "label": "How long the key was public",
+      "claim_id": "c002"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was accessed?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has 37signals done, and what should you do?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who uses Basecamp and HEY, and were they affected?",
+      "group": "users",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "images": [
+    {
+      "id": "notice",
+      "title": "37signals' notice about the exposed account details",
+      "alt": "Top of a 37signals web page headed Some of our customers' account details were exposed, dated December 30, 2026",
+      "caption": "Screenshot of 37signals' notice, December 30, 2026.",
+      "credit": "37signals, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "width": 1600,
+      "height": 800,
+      "file": "images/notice.jpg",
+      "sha256": "fcdaed8b359f09233a6cb4782e34ac40196e2712da4edec8aa6ad2f332038b4f"
+    }
+  ],
+  "lead_image": "notice",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null
+}
