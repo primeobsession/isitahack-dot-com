@@ -15,7 +15,7 @@
   "incident_type": "breach",
   "answer_group": "hack-stated",
   "incident_date": "2026-12-23",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the French tax administration (DGFiP), the French Ministry of Economy, ANSSI, the CNIL, franceinfo, Next, Selectra, Clubic, ZATAZ, LCP, French Breaches or the National Assembly.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the French tax administration (DGFiP), the French Ministry of Economy, ANSSI, the CNIL, franceinfo, Next, Selectra, Clubic, ZATAZ, LCP, AFP, French Breaches or the National Assembly.",
   "size": "Nation-level",
   "size_basis": "A national government service holding information on land, buildings and their owners across France. How many people are affected has not been said.",
   "who_is_affected": "Possibly property owners in France and people with a cadastre.gouv.fr account. The tax administration says it will inform users as the law requires, and it has given no number. The service was closed on Dec 24.",
@@ -35,8 +35,7 @@
       "question_id": "q003"
     },
     {
-      "text": "Who was behind it and how they got in.",
-      "question_id": "q004"
+      "text": "Who the person using the name 0xRuby is, and how they got in."
     }
   ],
   "service": {
