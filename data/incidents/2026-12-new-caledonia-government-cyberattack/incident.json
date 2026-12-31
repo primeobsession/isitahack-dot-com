@@ -1,0 +1,103 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-new-caledonia-government-cyberattack",
+  "status": "monitoring",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "main_question_id": "q001",
+  "title": "New Caledonia government cyberattack, Dec 2026",
+  "subject": {
+    "name": "New Caledonia",
+    "kind": "government",
+    "about": "New Caledonia is a French territory in the Pacific. Its government is the territory's executive, with members elected by its Congress.",
+    "about_url": "https://gouv.nc/gouvernement-et-institutions-le-gouvernement/le-fonctionnement-du-gouvernement"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-24",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Government of New Caledonia, Google or any organization named on this page.",
+  "size": "Regional",
+  "size_basis": "The online tools of one territory's government, including personal and health-related files. The number of people affected is not known.",
+  "who_is_affected": "People whose personal or health-related details are in the accessed files. The government says it will contact those at high risk individually.",
+  "known": [
+    {
+      "text": "The government says an attacker got into online tools used by its services between Dec 24 and 27.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says documents, messages and data were viewed or copied.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "It says identity data and health-related files are among what was accessed.",
+      "claim_id": "c003"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many people are affected, and who they are."
+    },
+    {
+      "text": "Who did it, and how.",
+      "question_id": "q004"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was accessed?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who is affected?",
+      "group": "people",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who did it, and how?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has the government done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline",
+      "open": true
+    }
+  ],
+  "lead_image": "nc-notice",
+  "images": [
+    {
+      "id": "nc-notice",
+      "file": "images/nc-notice.jpg",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "e77108237c74489a6ad8daabc0e722acc732575ed269d037ace3e0e0563f6b5a",
+      "title": "The government's cyberattack notice",
+      "alt": "The government of New Caledonia's website, with a notice headed in French: cyberattack, what you need to know and how to protect yourself.",
+      "caption": "Screenshot of the Government of New Caledonia's notice, Dec 30, 2026, with its illustration removed",
+      "credit": "Government of New Caledonia, screenshot by isitahack.com",
+      "width": 1600,
+      "height": 800
+    }
+  ]
+}
