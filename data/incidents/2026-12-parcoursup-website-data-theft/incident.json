@@ -13,7 +13,7 @@
     "about_url": "https://en.wikipedia.org/wiki/Parcoursup"
   },
   "incident_type": "attack",
-  "answer_group": "hack-reported",
+  "answer_group": "hack-stated",
   "service": {
     "state": "down",
     "claim_id": "c007"
@@ -24,6 +24,10 @@
   "size_basis": "A national admissions service’s information website was taken offline and its data published. The application platform is reported not to be affected.",
   "who_is_affected": "Staff and service providers whose details were on the website; the ministry says it is telling them. Students can still reach their files and the course search.",
   "known": [
+    {
+      "text": "The higher education ministry says names and work emails of Parcoursup staff and service providers were taken.",
+      "claim_id": "c001"
+    },
     {
       "text": "The information website was unavailable on December 31, while student files and course search stayed open.",
       "claim_id": "c007"
