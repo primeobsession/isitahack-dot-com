@@ -1,0 +1,97 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-argentina-defence-email-intrusion",
+  "title": "Argentina defence minister email intrusion",
+  "subject": {
+    "name": "Defence Ministry",
+    "kind": "government",
+    "about": "Argentina's Ministry of Defence is the government department that assists the President on national defence and relations with the armed forces. The minister is Carlos Presti, a lieutenant general, in the post since December 2025.",
+    "about_url": "https://www.argentina.gob.ar/defensa"
+  },
+  "also_called": [
+    "the Argentine Army email hack",
+    "hackeo al Ejército"
+  ],
+  "incident_type": "attack",
+  "answer_group": "hack-reported",
+  "status": "monitoring",
+  "incident_date": "2026-12-23",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Argentina's Ministry of Defence, the Argentine Army, France's Interior Ministry, Infobae, Clarín, Noticias Argentinas, Perfil, Impacto Castex, La Noticia Web, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Email accounts of a national defence minister and senior army commanders, with about 20 GB reported copied. No critical system is reported affected.",
+  "who_is_affected": "The defence minister and senior military commanders whose accounts are reported accessed. Claims that personnel records were taken are unverified.",
+  "known": [],
+  "not_known": [
+    {
+      "text": "What the copied data contains."
+    },
+    {
+      "text": "Who was behind it and how they got valid passwords."
+    },
+    {
+      "text": "Whether personnel records were taken.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Whether it is linked to the intrusion at France's Interior Ministry.",
+      "question_id": "q003"
+    }
+  ],
+  "figures": [
+    {
+      "value": "7",
+      "label": "Army accounts reported used",
+      "detail": "Internal report cited by news outlets",
+      "claim_id": "c002"
+    },
+    {
+      "value": "About 20 GB",
+      "label": "Reported copied from the mail server",
+      "detail": "Internal report; not confirmed",
+      "claim_id": "c003"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what-happened",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What have officials said?",
+      "group": "official-response",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions and rumors",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline with evidence",
+      "open": true
+    }
+  ],
+  "lead_image": "libertador-building",
+  "images": [
+    {
+      "id": "libertador-building",
+      "title": "The Edificio Libertador in Buenos Aires",
+      "file": "images/libertador-building.jpg",
+      "alt": "A large pale stone government building with a mansard roof behind palm trees and an Argentine flag.",
+      "caption": "The Edificio Libertador in Buenos Aires, the army headquarters building, in 2023.",
+      "credit": "Fernando, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Edificio_Libertador_2023.jpg",
+      "sha256": "370f09ae0fdc0833974d001b1297560e4a416dca4ab19f8c449734aedc07a4b9",
+      "width": 1920,
+      "height": 1280
+    }
+  ]
+}
