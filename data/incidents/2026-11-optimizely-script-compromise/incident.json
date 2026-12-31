@@ -156,6 +156,12 @@
     },
     {
       "type": "claims",
+      "title": "Has Optimizely been sued?",
+      "group": "legal",
+      "open": true
+    },
+    {
+      "type": "claims",
       "title": "Was there another Optimizely breach?",
       "group": "context",
       "open": true
