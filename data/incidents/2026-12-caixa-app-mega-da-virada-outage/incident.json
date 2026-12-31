@@ -1,0 +1,96 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-caixa-app-mega-da-virada-outage",
+  "title": "Caixa app and website outage",
+  "subject": {
+    "name": "Caixa",
+    "kind": "finance",
+    "about": "Caixa Econômica Federal is a bank owned by Brazil's federal government, with branches across the country.",
+    "about_url": "https://pt.wikipedia.org/wiki/Caixa_Econ%C3%B4mica_Federal"
+  },
+  "also_called": [
+    "app Caixa fora do ar",
+    "Caixa Tem outage"
+  ],
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "status": "monitoring",
+  "incident_date": "2026-12-31",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Caixa Econômica Federal, Downdetector, InfoMoney, Olhar Digital, TechTudo, Times Brasil, Estado de Minas, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "A state bank used across Brazil, on a day of very heavy lottery betting. How many customers were affected has not been said.",
+  "who_is_affected": "People using Caixa's apps and website on Dec 31, both to bet and to bank.",
+  "known": [
+    {
+      "text": "Caixa's website and apps were unstable and at times unavailable on Dec 31.",
+      "claim_id": "c001"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether anything besides heavy traffic played a part.",
+      "question_id": "q001"
+    },
+    {
+      "text": "Why transfers and Pix were reported to fail."
+    },
+    {
+      "text": "When every service returned to normal."
+    }
+  ],
+  "figures": [
+    {
+      "value": "917",
+      "label": "Peak complaints on Downdetector",
+      "detail": "1:13 pm Brasília time, as reported by TechTudo",
+      "claim_id": "c004"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what-happened",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has been said about the cause?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions and rumors",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline with evidence",
+      "open": true
+    }
+  ],
+  "lead_image": "caixa-branch",
+  "images": [
+    {
+      "title": "A Caixa branch in Francisco Beltrão",
+      "alt": "A two-storey white and blue bank branch with a Caixa sign, on a street with trees and a parked white car.",
+      "caption": "A Caixa branch in Francisco Beltrão, Brazil, in 2019. The branch is not involved in this incident.",
+      "credit": "Rafael Ghidini, CC BY-SA 4.0, via Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ag%C3%AAncia_Caixa_Francisco_Beltr%C3%A3o.jpg",
+      "id": "caixa-branch",
+      "file": "images/caixa-branch.jpg",
+      "rights": "licensed",
+      "sha256": "f2a57c0521a66c41e8f9548eff1d1e34e68bfee300175f68b6aeb07ce598d38a",
+      "width": 1920,
+      "height": 1440
+    }
+  ],
+  "service": {
+    "state": "partly-back",
+    "claim_id": "c003"
+  }
+}
