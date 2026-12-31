@@ -42,8 +42,8 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Nation-level",
-  "size_basis": "A department of France's national government says an attacker got into its systems and it has taken services offline. What is known beyond that: its website and the national register of frozen assets, which banks use, have not answered since Dec 10, 2026; no harm to the public has been shown.",
-  "who_is_affected": "People and firms that use the French Treasury's online services. Banks, insurers and others who check customers against France's register of frozen assets have not been able to reach it since Dec 10, 2026, one outlet reports. There is nothing the public has been asked to do.",
+  "size_basis": "A national government department says an attacker got into its systems and it took services offline. One outlet reported its website and frozen-asset register unanswering on Dec 12, 2026; the ministry's data portal now offers a copy. No harm to the public is shown.",
+  "who_is_affected": "People and firms using the Treasury's online services. Banks and insurers screen customers against its frozen-asset register, reported unreachable on Dec 12, 2026; a copy is now on the ministry's data portal. The public has not been asked to do anything.",
   "known": [
     {
       "text": "France's economy ministry says an attacker used a recent critical flaw in Microsoft software to get into the Treasury department's systems on the night of Dec 9-10, 2026.",
@@ -74,12 +74,6 @@
       "label": "Night of the intrusion",
       "detail": "As stated by the ministry",
       "claim_id": "c001"
-    },
-    {
-      "value": "Since Dec 10",
-      "label": "Asset-freeze register not answering",
-      "detail": "As reported by France Épargne",
-      "claim_id": "c003"
     }
   ],
   "sections": [
