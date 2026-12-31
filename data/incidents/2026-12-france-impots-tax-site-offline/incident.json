@@ -1,0 +1,94 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-france-impots-tax-site-offline",
+  "title": "France's tax website impots.gouv.fr offline, Dec 2026",
+  "also_called": [
+    "the French tax website outage"
+  ],
+  "subject": {
+    "name": "impots.gouv.fr",
+    "kind": "government",
+    "about": "impots.gouv.fr is the website of the French tax administration (DGFiP), where people reach their Finances publiques account to deal with their taxes online.",
+    "about_url": "https://www.service-public.gouv.fr/particuliers/vosdroits/R3120"
+  },
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "incident_date": "2026-12-30",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the French government, the DGFiP or any organisation named.",
+  "size": "Nation-level",
+  "size_basis": "It is the national tax website of France, and its notice says every online service for individuals, businesses and partners is unavailable.",
+  "who_is_affected": "Anyone who needs impots.gouv.fr: individuals, businesses and partners cannot reach their accounts, forms or online services. If you have a tax deadline, keep a record that the site was unavailable and contact your tax office.",
+  "service": {
+    "state": "down",
+    "claim_id": "c001"
+  },
+  "known": [
+    {
+      "text": "impots.gouv.fr says its site and all online services are unavailable for maintenance.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The notice gives no cause and no time for the site's return.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Why the site went offline a day before an announced maintenance.",
+      "question_id": "q001"
+    },
+    {
+      "text": "Whether any data was accessed.",
+      "question_id": "q003"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Why is the site offline?",
+      "group": "why",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What else is affected?",
+      "group": "others",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "images": [
+    {
+      "id": "notice",
+      "title": "The maintenance notice on impots.gouv.fr",
+      "alt": "The impots.gouv.fr page saying in French that the site is in maintenance and online services cannot be reached",
+      "caption": "Screenshot of the notice on impots.gouv.fr, December 31, 2026.",
+      "credit": "Direction générale des Finances publiques, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "width": 1600,
+      "height": 800,
+      "file": "images/notice.jpg",
+      "sha256": "42a1ec336559f1c56dfbaf535d51c1164c133593652f78d001d65dc3d5d0a087"
+    }
+  ],
+  "lead_image": "notice"
+}
