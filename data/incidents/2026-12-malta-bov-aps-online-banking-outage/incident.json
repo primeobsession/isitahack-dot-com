@@ -29,33 +29,40 @@
     }
   ],
   "incident_type": "outage",
-  "answer_group": "unclear",
+  "answer_group": "hack-stated",
   "incident_date": "2026-12-23",
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by Bank of Valletta, APS Bank, the Malta Bankers' Association, TVM News, Newsbook, Lovin Malta, The Shift, Malta Business Weekly, Wikipedia, or anyone else named.",
   "size": "Large",
-  "size_basis": "Online banking at two banks in Malta, one of them among the country's largest, interrupted in the days before Christmas. The number of customers affected has not been published.",
-  "who_is_affected": "Bank of Valletta and APS Bank customers who use internet or mobile banking. Use the banks' own channels for updates, never share banking details, and be wary of anyone offering to restore access.",
+  "size_basis": "Online banking at two banks in Malta, one of them among the country's largest, was interrupted in late December 2026. Bank of Valletta says some customer information was affected; no count has been published.",
+  "who_is_affected": "Bank of Valletta and APS Bank customers who use internet or mobile banking. Bank of Valletta says some customer information was affected. Use the banks' own channels for updates, never share passwords or PINs, and be wary of anyone offering to restore access.",
   "known": [
     {
-      "text": "Bank of Valletta's online banking went down on Dec 23, 2026, and APS Bank suspended its own as a precaution.",
+      "text": "Bank of Valletta says the confidentiality of some customer information was affected.",
+      "claim_id": "c010"
+    },
+    {
+      "text": "Bank of Valletta's internet and mobile banking were still unavailable on December 31.",
+      "claim_id": "c012"
+    },
+    {
+      "text": "APS Bank took its app and internet banking offline on December 23 as a precaution.",
       "claim_id": "c002"
     }
   ],
   "not_known": [
     {
-      "text": "Whether any attack got into either bank.",
-      "question_id": "q001"
+      "text": "What customer information was affected, and how many customers it concerns."
     },
     {
-      "text": "Who is behind the threats."
+      "text": "Who is behind it."
     },
     {
-      "text": "When Bank of Valletta's online services will be fully back."
+      "text": "When Bank of Valletta's online services will be back."
     }
   ],
   "service": {
     "state": "partly-back",
-    "claim_id": "c008"
+    "claim_id": "c012"
   },
   "figures": [
     {
