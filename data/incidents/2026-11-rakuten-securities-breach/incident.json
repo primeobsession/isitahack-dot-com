@@ -16,7 +16,7 @@
     "Rakuten Securities unauthorized access",
     "楽天証券 情報漏えい"
   ],
-  "status": "resolved",
+  "status": "monitoring",
   "incident_date": "2026-11-11",
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by Rakuten Securities, Rakuten Group, Japan's Financial Services Agency, any news outlet, government agency, company, or anyone else named.",
   "main_question_id": "q001",
@@ -26,6 +26,10 @@
   "size_basis": "Rakuten Securities' Nov 24 second report says personal details of about 4.41 million people and login IDs of about 11.98 million accounts leaked. Press called it the largest breach at a Japanese securities firm so far.",
   "who_is_affected": "Current and former Rakuten Securities customers, and people who applied for an account but never opened one. The company says it has identified them and will tell them individually; it urges caution about phishing and suggests setting a passkey.",
   "known": [
+    {
+      "text": "Five people whose information leaked sued the company in Tokyo District Court on Dec 23, 2026.",
+      "claim_id": "c022"
+    },
     {
       "text": "Rakuten Securities says a third party gained unauthorized access to some of its systems, detected on Nov 16.",
       "claim_id": "c001"
@@ -45,10 +49,6 @@
     {
       "text": "It says the customer data in the test environment was real and unmasked, and that its own rule for using such data was not followed.",
       "claim_id": "c017"
-    },
-    {
-      "text": "Japan's Financial Services Agency ordered the company to report on Nov 19.",
-      "claim_id": "c008"
     }
   ],
   "not_known": [
