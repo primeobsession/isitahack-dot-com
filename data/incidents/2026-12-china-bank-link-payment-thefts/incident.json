@@ -1,0 +1,94 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-china-bank-link-payment-thefts",
+  "status": "monitoring",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "main_question_id": "q001",
+  "title": "Attacks on China's bank-payment links, Dec 2026",
+  "also_called": [
+    "the China bank-link attacks",
+    "the China AI payment hack"
+  ],
+  "subject": {
+    "name": "China's bank link",
+    "kind": "finance",
+    "about": "China's bank-enterprise direct connection links a company's own software to its bank, so payments can go through without a person approving each one. Third-party payment providers connect businesses to banks this way.",
+    "about_url": "https://whbl.com/2026/12/30/chinese-banks-tighten-payment-controls-after-ai-powered-cyberattacks-sources-say/"
+  },
+  "incident_type": "attack",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-24",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by China's Ministry of Public Security, any bank, payment firm or other organisation named on this page.",
+  "size": "Large",
+  "size_basis": "The police ministry says multiple institutions were broken into, and Caixin reports more than 50 payment firms. No official count of companies or total loss has been given.",
+  "who_is_affected": "Companies in China that send payments from their own software straight to a bank. The police ministry says any firm, large or small, that uses automated direct transfers is potentially at risk.",
+  "known": [
+    {
+      "text": "China's police ministry says hackers got into the bank-payment links of multiple payment institutions and company money was stolen.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Police in Urumqi say a company there reported hundreds of abnormal transfers.",
+      "claim_id": "c006"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How much money was taken.",
+      "question_id": "q004"
+    },
+    {
+      "text": "How many companies lost money."
+    },
+    {
+      "text": "Who carried out the attacks."
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How did the attackers get in?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What are banks and police doing?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline",
+      "open": true
+    }
+  ],
+  "lead_image": "pbc-headquarters",
+  "images": [
+    {
+      "id": "pbc-headquarters",
+      "file": "images/pbc-headquarters.jpg",
+      "rights": "licensed",
+      "sha256": "49c85fb91493e93fdbbee5b14ab0737085237faca2d91fcf403e188579c63276",
+      "title": "People's Bank of China, Beijing",
+      "alt": "The headquarters of the People's Bank of China in Beijing, a curved building with the bank's name in gold characters.",
+      "caption": "The People's Bank of China, the central bank, in Beijing, photographed in 2016. It was not reported to be attacked.",
+      "credit": "Max12Max, CC BY-SA 4.0, via Wikimedia Commons",
+      "width": 1280,
+      "height": 960,
+      "source_url": "https://commons.wikimedia.org/wiki/File:People%27s_Bank_of_China_Headquarter,_Beijing.jpg"
+    }
+  ]
+}
