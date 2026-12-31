@@ -1,0 +1,100 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-tui-airways-booking-data-breach",
+  "title": "TUI airline passenger data breach, Dec 2026",
+  "also_called": [
+    "the TUI data breach",
+    "the TUI fly data leak"
+  ],
+  "subject": {
+    "name": "TUI",
+    "kind": "aviation",
+    "about": "TUI is a travel group headquartered in Germany that sells holidays and runs airlines, hotels, cruise ships and travel agencies.",
+    "about_url": "https://www.tuigroup.com/en/about-us"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-30",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by TUI or any organisation named.",
+  "size": "Large",
+  "size_basis": "A large travel group, with identity and bank details possibly involved. The number of people affected has not been given.",
+  "who_is_affected": "TUI airline passengers whose booking was involved. Check card and bank statements, tell your bank about payments you do not recognise, and be wary of messages about your booking. Contact TUI only through its own app or website.",
+  "known": [
+    {
+      "text": "TUI says there was unauthorised access to its airline passengers' data.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "TUI told customers passport, payment and bank details may be included for some bookings.",
+      "claim_id": "c004"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many passengers are affected, in which countries, and which supplier was involved.",
+      "question_id": "q003"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 6-11",
+      "label": "When the access is reported to have run",
+      "claim_id": "c003"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was involved?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has TUI done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is not known?",
+      "group": "open",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "images": [
+    {
+      "id": "tui-g-tuin",
+      "title": "A TUI Airways Boeing 787-9",
+      "alt": "A light blue and white TUI passenger jet on the ground at an airport",
+      "caption": "A TUI Airways Boeing 787-9 at Manchester Airport, in an older photograph. This aircraft is not connected to the incident.",
+      "credit": "Ian Gratton, CC BY 2.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:G-TUIN_Boeing_787-9_TUI_Airways,_Manchester.jpg",
+      "width": 1920,
+      "height": 1280,
+      "file": "images/tui-g-tuin.jpg",
+      "sha256": "ce80cb6d57d8dba7f533f03019deb358272bf51f3c410e00199600363bd4e1db"
+    }
+  ],
+  "lead_image": "tui-g-tuin"
+}

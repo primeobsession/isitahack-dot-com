@@ -1,0 +1,4 @@
+question_id,kind,question_text,state,answer_text,label,claim_ids,rumor_type,what_would_settle_it,opened_at,answered_at
+q001,question,"Was TUI Airways hacked, and were passport details taken?",answered,"Yes, by TUI's own account someone got at passengers' data without permission, through an outside supplier. TUI told customers that passport details may be among it for some bookings. How many people are affected has not been said.",Confirmed,c001;c002;c004;c007,,,2026-12-31T05:34:09-05:00,2026-12-31T05:34:09-05:00
+q002,question,Were bank or card details taken in the TUI breach?,answered,For some bookings they may have been: TUI told customers the data can include limited payment data and bank details.,Confirmed,c004,,,2026-12-31T05:34:09-05:00,2026-12-31T05:34:09-05:00
+q003,question,Who was behind the TUI data breach?,answered,Nobody has said.,Not established,c007,,"A finding from TUI, police or a regulator.",2026-12-31T05:34:09-05:00,2026-12-31T05:34:09-05:00
