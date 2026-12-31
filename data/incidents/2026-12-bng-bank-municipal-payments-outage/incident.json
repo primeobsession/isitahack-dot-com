@@ -15,12 +15,12 @@
   "incident_date": "2026-12-28",
   "service": {
     "state": "down",
-    "claim_id": "c044"
+    "claim_id": "c048"
   },
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by BNG Bank, the municipalities named on this page, the National Cyber Security Centre, VNG, Ayvens Bank, NIBC, NOS, ANP, RD or Omroep Gelderland.",
   "size": "Large",
   "size_basis": "NOS reports that most Dutch municipalities cannot make payments the usual way; ANP reports BNG is the main bank for about 95% of them. No count of those affected has been given.",
-  "who_is_affected": "People awaiting payments from a municipality that banks with BNG, including refugees and some in debt help. Some municipalities have since paid through another bank. Some direct debits to municipalities are also running late. Check your municipality's website.",
+  "who_is_affected": "People awaiting payments from a municipality that banks with BNG. BNG says urgent cases it knows of now have another way to pay. Some direct debits to municipalities are also running late. Check your municipality's website.",
   "known": [
     {
       "text": "BNG says that because of a security incident it has taken some systems out of use, and customers cannot enter or authorise payments in Mijn BNG.",
@@ -33,7 +33,7 @@
       "question_id": "q001"
     },
     {
-      "text": "When payments will work again.",
+      "text": "When payments will work again: not before January 4, BNG is reported to say.",
       "question_id": "q003"
     },
     {
@@ -49,10 +49,10 @@
       "claim_id": "c001"
     },
     {
-      "value": "Dec 31",
-      "label": "Not back, BNG is reported to say",
-      "detail": "BNG gives no date for return",
-      "claim_id": "c044"
+      "value": "Jan 4",
+      "label": "Earliest end of the disruption",
+      "detail": "As BNG is reported to say; no return date given",
+      "claim_id": "c048"
     }
   ],
   "format_version": 1,
