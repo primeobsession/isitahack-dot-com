@@ -1,6 +1,6 @@
 event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
 t001,2026-12-29T19:21:00-05:00,,,stated,FrenchBreaches reports that the two sites have been changed (1:21 a.m. on Dec 30 in Paris).,c001,
-t002,2026-12-30T00:40:00-05:00,,,stated,"The replaced page is still showing at 6:40 a.m. Paris time, franceinfo reports.",c001,
+t002,2026-12-30T00:40:00-05:00,,,stated,"The replaced page is still showing at 6:40 a.m. Paris time, franceinfo reports.",c001,franceinfo's page was later rewritten and no longer carries this sighting.
 t003,2026-12-30T01:37:00-05:00,,,approximate,Both sites show a maintenance notice (7:37 a.m. Paris time).,c007,
 t004,2026-12-30T10:04:00+01:00,,,stated,"FrenchBreaches reports an offer to sell data said to be from the two websites, not confirmed",c008,
 t005,2026-12-29,,"Before midnight in Paris, Dec 29",stated,"The Assembly's website is defaced, according to what the cybersecurity agency ANSSI is reported to have said",c009,
