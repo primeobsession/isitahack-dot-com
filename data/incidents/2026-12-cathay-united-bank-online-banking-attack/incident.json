@@ -32,7 +32,7 @@
       "claim_id": "c002"
     },
     {
-      "text": "The regulator wants a report from the bank by Dec 30.",
+      "text": "The regulator set Dec 30 as the date for a report from the bank.",
       "claim_id": "c006"
     }
   ],
@@ -61,7 +61,7 @@
     },
     {
       "value": "Dec 30",
-      "label": "Report due to the regulator",
+      "label": "Date set for the report to the regulator",
       "detail": "2026",
       "claim_id": "c006"
     }
