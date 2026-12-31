@@ -1,0 +1,107 @@
+{
+  "title": "Scylla Cloud breach and Crypto.com data, Dec 2026",
+  "also_called": [
+    "the ScyllaDB breach",
+    "the Crypto.com ScyllaDB incident"
+  ],
+  "subject": {
+    "name": "ScyllaDB Cloud",
+    "kind": "online-service",
+    "about": "ScyllaDB makes database software for applications that handle large amounts of data quickly. Scylla Cloud is its hosted version, which the company runs for customers.",
+    "about_url": "https://www.scylladb.com/company/"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-16",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by ScyllaDB, Crypto.com, NebuSec, crypto.news, Crypto Economy, Disney+ Hotstar, Discord, Comcast, Tripadvisor, Expedia or RevenueCat.",
+  "size": "Large",
+  "size_basis": "A supplier's cloud service was broken into and a widely used cryptocurrency exchange says its customers' data may be affected. How many people that reaches is not known.",
+  "who_is_affected": "Crypto.com Exchange customers whose transaction data may have been affected; Crypto.com says it has contacted them. Scylla Cloud customers should follow ScyllaDB's instructions, including changing database passwords.",
+  "known": [
+    {
+      "text": "ScyllaDB says an intruder got into part of Scylla Cloud and read data on some customers' databases.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Crypto.com says ScyllaDB told it of the incident and that Exchange customers' transaction data may have been affected.",
+      "claim_id": "c006"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether Crypto.com customers' data was in fact taken, and how many customers it concerns.",
+      "question_id": "q004"
+    }
+  ],
+  "figures": [
+    {
+      "value": "11",
+      "label": "ScyllaDB customers told of a data breach",
+      "detail": "ScyllaDB's count on December 20; it has not named them",
+      "claim_id": "c002"
+    },
+    {
+      "value": "Dec 16–19",
+      "label": "Attack window",
+      "detail": "As ScyllaDB gave it on December 24",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What does Crypto.com say?",
+      "group": "crypto",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What should customers do?",
+      "group": "advice",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who uses ScyllaDB, and were they affected?",
+      "group": "users",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "lead_image": "scylladb-letter",
+  "images": [
+    {
+      "id": "scylladb-letter",
+      "title": "ScyllaDB's letter on the incident",
+      "alt": "The top of ScyllaDB's page headed A Letter from Dor Laor on the Scylla Cloud Security Incident, dated December 19, 2026.",
+      "caption": "Screenshot of ScyllaDB's notice, December 19, 2026",
+      "credit": "ScyllaDB, screenshot by isitahack.com",
+      "source_id": "s001",
+      "file": "images/scylladb-letter.jpg",
+      "rights": "screenshot",
+      "sha256": "ad9f1efc91e0745c1d481ed97dbae1d99e855e2f2276adcc4e0edb33894b0358",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "format_version": 1,
+  "slug": "2026-12-scylla-cloud-breach-crypto-com",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null
+}
