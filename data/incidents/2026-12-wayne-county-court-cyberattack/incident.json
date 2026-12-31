@@ -1,0 +1,110 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-wayne-county-court-cyberattack",
+  "title": "Wayne County Circuit Court cyberattack, Dec 2026",
+  "also_called": [
+    "the Third Circuit Court cyberattack",
+    "the Wayne County court cyberattack"
+  ],
+  "subject": {
+    "name": "Wayne County court",
+    "kind": "government",
+    "about": "The Third Judicial Circuit Court is the circuit court for Wayne County, Michigan, which includes Detroit. It handles civil, criminal and family cases.",
+    "about_url": "https://en.wikipedia.org/wiki/Third_Judicial_Circuit_of_Michigan"
+  },
+  "incident_type": "attack",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-30",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Third Judicial Circuit Court of Michigan, Wayne County or any news outlet named.",
+  "size": "Local",
+  "size_basis": "It is one court, the circuit court for Wayne County, and the people who deal with it.",
+  "who_is_affected": "People with business before the Wayne County Circuit Court. Its website, phones and court email were down on December 30, 2026. The court is closed for a holiday break and officials say it reopens on January 4.",
+  "service": {
+    "state": "down",
+    "claim_id": "c002"
+  },
+  "known": [
+    {
+      "text": "The court says it was the target of a cyberattack on December 30, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The court said its website, phone system and court-wide email were down.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether any data was accessed or taken.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Who carried out the attack and how.",
+      "question_id": "q004"
+    },
+    {
+      "text": "When the website, phones and email will be back."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 30",
+      "label": "Day of the cyberattack",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Jan 4",
+      "label": "Court due to reopen",
+      "claim_id": "c003"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is the court open?",
+      "group": "court",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is not known?",
+      "group": "open",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "images": [
+    {
+      "id": "caymc",
+      "title": "Coleman A. Young Municipal Center, Detroit",
+      "alt": "A tall office tower and a lower wing beside a snowy avenue in downtown Detroit",
+      "caption": "The Coleman A. Young Municipal Center in Detroit, which houses part of the Third Circuit Court, in January 2026, before this incident.",
+      "credit": "42-BRT, CC BY-SA 4.0, via Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Coleman_A._Young_Municipal_Center_in_snow,_from_across_Jefferson_(2).jpg",
+      "rights": "licensed",
+      "width": 1280,
+      "height": 721,
+      "file": "images/caymc.jpg",
+      "sha256": "e199da38653728a57ae3b740f7c28b1eb39bb11f9593fc74d7f660f50feb7a33"
+    }
+  ],
+  "lead_image": "caymc",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null
+}
