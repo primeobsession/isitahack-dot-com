@@ -1,3 +1,4 @@
 event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
 t001,2026-12-20,,,stated,"Freshworks becomes aware, on Dec 20–21, of unauthorised access to Freshdesk databases",c001,
-t002,2026-12-23,,,stated,"Freshworks' FAQ, last changed this day, says it has no evidence of a public leak",c004,
+t002,2026-12-23,,,stated,Freshworks' FAQ says it has no evidence of a public leak,c004,
+t003,2026-12-23,,Dec 23 and 24,stated,"Freshworks sends notification letters to customers whose data may have been accessed, it says",c013,
