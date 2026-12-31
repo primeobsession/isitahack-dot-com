@@ -13,7 +13,7 @@
     "about_url": "https://fr.wikipedia.org/wiki/Assembl%C3%A9e_nationale_(France)"
   },
   "incident_type": "attack",
-  "answer_group": "hack-reported",
+  "answer_group": "hack-stated",
   "service": {
     "state": "down",
     "claim_id": "c007"
@@ -21,26 +21,32 @@
   "lead_image": "palais-bourbon",
   "status": "monitoring",
   "incident_date": "2026-12-30",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the French National Assembly, the French government, franceinfo, Radio France, LCP, MacGeneration or FrenchBreaches.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the French National Assembly, the French government, franceinfo, Radio France, LCP, AFP, MacGeneration or FrenchBreaches.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "The public websites of France's lower house of Parliament. What data, if any, was taken has not been said, and no effect on the Assembly's internal systems has been shown.",
-  "who_is_affected": "People trying to use the National Assembly's website or its legislative elections site. A deputy is reported saying the data taken concerned visitors, guests of the presidency and internship applicants. The Assembly has not said whose data was taken.",
+  "size_basis": "The public websites of France's lower house of Parliament. The Assembly says some personal data was compromised, without giving a number, and that its internal systems were not affected.",
+  "who_is_affected": "People trying to use the National Assembly's website or its legislative elections site, and, the Assembly says, mostly people who visited it or attended events there, whose personal data was compromised.",
   "known": [
     {
       "text": "On Dec 30 the home pages of the National Assembly and its legislative elections site were replaced with a page reading “Defaced by 0xRuby”.",
       "claim_id": "c001"
+    },
+    {
+      "text": "The National Assembly says some personal data, mostly about visitors and event guests, was compromised.",
+      "claim_id": "c004"
     }
   ],
   "not_known": [
     {
-      "text": "How the pages were changed and by whom."
+      "text": "How many people's data was compromised."
     },
     {
-      "text": "What the Assembly itself finds was taken, and whose.",
-      "question_id": "q002"
+      "text": "Who the person using the name 0xRuby is."
+    },
+    {
+      "text": "When the two websites will be back."
     }
   ],
   "figures": [
