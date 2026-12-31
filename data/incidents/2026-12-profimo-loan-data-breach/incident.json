@@ -1,0 +1,110 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-profimo-loan-data-breach",
+  "status": "monitoring",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "main_question_id": "q001",
+  "title": "Profimo loan customer data breach, Poland, Dec 2026",
+  "also_called": [
+    "the Prometeusz Finanse data leak"
+  ],
+  "subject": {
+    "name": "Profimo",
+    "kind": "finance",
+    "about": "Profimo is a brand under which Prometeusz Finanse, a company based in Kielce, Poland, lends money. People apply to it for loans.",
+    "about_url": "https://profimo.pl/"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-27",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Prometeusz Finanse, Profimo or any organization named on this page.",
+  "size": "Regional",
+  "size_basis": "One lender's customers and loan applicants in Poland. The company has not said how many; a reported figure of about 407,000 has not been checked.",
+  "who_is_affected": "People who have borrowed from Prometeusz Finanse or applied to it for a loan. The company advises them to block their PESEL number, watch their bank account and be wary of calls and messages.",
+  "known": [
+    {
+      "text": "The company says an unauthorised person got access to personal data.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says ID numbers and bank account numbers were among the data.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "It says loan applicants are affected as well as customers.",
+      "claim_id": "c004"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many people are affected.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Who got in, and how."
+    }
+  ],
+  "service": {
+    "state": "down",
+    "claim_id": "c005"
+  },
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How many people are affected?",
+      "group": "count",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who did it, and how?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has the company done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline",
+      "open": true
+    }
+  ],
+  "lead_image": "profimo-notice",
+  "images": [
+    {
+      "id": "profimo-notice",
+      "file": "images/profimo-notice.jpg",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "39778fd6197f6c16a3832c4d1afc82c40d06223dd32d1a7dfc344aa409af3da6",
+      "title": "Profimo's breach notice",
+      "alt": "The top of Profimo's website: the company's name and a heading in Polish, important information about the security of personal data, dated Dec 29 and updated Dec 30, 2026.",
+      "caption": "Screenshot of Profimo's notice, Dec 30, 2026",
+      "credit": "Profimo, screenshot by isitahack.com",
+      "width": 1600,
+      "height": 800
+    }
+  ]
+}
