@@ -18,10 +18,10 @@
   "incident_type": "outage",
   "answer_group": "no-sign-of-hack",
   "incident_date": "2026-12-28",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Česká spořitelna, Erste Group, any other bank or organisation named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Česká spořitelna, Erste Group, Slovenská sporiteľňa, Global Payments, Živé.sk, any other bank or organisation named.",
   "size": "Large",
   "size_basis": "The largest Czech bank by number of clients (4.6 million in mid-2026, according to the ČTK news agency). One kind of online payment is affected; how many people tried to use it is not known.",
-  "who_is_affected": "Customers paying online directly from a Česká spořitelna account through a payment gateway. The bank says card payments, PLATBA 24 and its George banking app work, so use one of those.",
+  "who_is_affected": "Customers paying online directly from a Česká spořitelna account through a payment gateway. The bank says card payments, PLATBA 24 and its George banking app work, so use one of those. In Slovakia, sister bank Slovenská sporiteľňa is reported to have the same kind of payment unavailable.",
   "known": [
     {
       "text": "Account payments through online payment gateways were unavailable to Česká spořitelna customers from Dec 28, 2026, according to the bank's notice.",
