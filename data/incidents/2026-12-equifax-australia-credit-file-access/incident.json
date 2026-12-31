@@ -1,0 +1,99 @@
+{
+  "title": "Equifax Australia credit file access, Dec 2026",
+  "also_called": [
+    "the Equifax Australia breach",
+    "the Equifax credit file breach"
+  ],
+  "subject": {
+    "name": "Equifax Australia",
+    "kind": "finance",
+    "about": "Equifax is a data and analytics company whose information helps lenders, companies, employers and government agencies make decisions. In Australia it offers credit reports and credit scores.",
+    "about_url": "https://www.equifax.com.au/about-us"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-31",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Equifax, Pepper Money or ABC News.",
+  "size": "Large",
+  "size_basis": "A national credit reporting company says credit files were accessed. It has not said how many.",
+  "who_is_affected": "People in Australia whose Equifax credit files were accessed. Equifax says it will write to them by mail, place blocks on their credit reports and remove the unauthorised enquiries. Check your credit report for enquiries you do not recognise.",
+  "known": [
+    {
+      "text": "Equifax says an outsider used a lending customer's login to access a number of individual credit files over three days.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Equifax says affected people will be told by mail and have blocks placed on their credit reports.",
+      "claim_id": "c004"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many credit files were accessed, and on which dates.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Whether the attempted loans some people were told about are linked to this access.",
+      "question_id": "q003"
+    }
+  ],
+  "figures": [
+    {
+      "value": "3 days",
+      "label": "Period of unauthorised access",
+      "detail": "Equifax has not given the dates",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What about the loan attempts?",
+      "group": "loans",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What should people do?",
+      "group": "advice",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "lead_image": "equifax-au-notice",
+  "images": [
+    {
+      "id": "equifax-au-notice",
+      "title": "Equifax Australia's notice",
+      "alt": "The top of Equifax Australia's home page, with a notice saying an unauthorised third party accessed credit files, above the site's header.",
+      "caption": "Screenshot of Equifax Australia's notice, December 31, 2026",
+      "credit": "Equifax Australia, screenshot by isitahack.com",
+      "source_id": "s001",
+      "file": "images/equifax-au-notice.jpg",
+      "rights": "screenshot",
+      "sha256": "9824bd68c386be44f8d382b16385e37d0e0d3379aa4029dcd94e11bcbb488f31",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "format_version": 1,
+  "slug": "2026-12-equifax-australia-credit-file-access",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null
+}
