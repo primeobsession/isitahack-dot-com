@@ -22,11 +22,11 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "Gift card services for Esso and Mobil stations across Canada are offline, and Imperial says an unknown number of activated cards were compromised. It says no payment or contact details appear to have been taken.",
-  "who_is_affected": "Anyone in Canada holding an Esso or Mobil gift card: as of Dec 24, 2026 cards could not be redeemed, activated or checked online, and stations could not refund or reactivate affected cards. Imperial says it will post information for people whose cards were affected.",
+  "size_basis": "Gift card services for Esso and Mobil stations across Canada were offline from Dec 16 until late December, 2026, and Imperial says an unknown number of activated cards were compromised. It says no payment or contact details appear to have been taken.",
+  "who_is_affected": "Anyone in Canada holding an Esso or Mobil gift card. Cards could not be redeemed, activated or checked online from Dec 16, 2026; Imperial said on Dec 29 that gift card services are available again. It says it will post information for people whose cards were affected.",
   "service": {
-    "state": "down",
-    "claim_id": "c002"
+    "state": "back",
+    "claim_id": "c011"
   },
   "known": [
     {
@@ -34,7 +34,7 @@
       "claim_id": "c001"
     },
     {
-      "text": "Gift card redemptions, activations and online balance checks are unavailable while Imperial restores the service.",
+      "text": "Gift card redemptions, activations and online balance checks were taken offline on Dec 16.",
       "claim_id": "c002"
     },
     {
@@ -50,17 +50,14 @@
     {
       "text": "Which company provides the gift cards, and whether other businesses use it.",
       "question_id": "q004"
-    },
-    {
-      "text": "When gift card services will be back; no date had been reported as of Dec 24, 2026."
     }
   ],
   "figures": [
     {
-      "value": "Offline",
-      "label": "Gift card services",
-      "detail": "Redemptions, activations, balance checks",
-      "claim_id": "c002"
+      "value": "Dec 29",
+      "label": "Gift card services reported back",
+      "detail": "Imperial's statement, as reported",
+      "claim_id": "c011"
     },
     {
       "value": "Dec 14",
