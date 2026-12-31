@@ -1,0 +1,104 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-brb-pix-suspension",
+  "status": "monitoring",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "main_question_id": "q001",
+  "title": "BRB Pix suspension, Brazil, Dec 2026",
+  "also_called": [
+    "the Banco de Brasília Pix outage"
+  ],
+  "subject": {
+    "name": "BRB",
+    "kind": "finance",
+    "about": "BRB, or Banco de Brasília, is a Brazilian bank whose majority owner is the government of the Federal District, where the capital is. People and businesses use it for everyday banking, including Pix, Brazil's instant payment system.",
+    "about_url": "https://pt.wikipedia.org/wiki/Banco_de_Bras%C3%ADlia"
+  },
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "incident_date": "2026-12-30",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by BRB or any organization named on this page.",
+  "size": "Large",
+  "size_basis": "BRB is the Federal District's public bank, with about 9 million customers according to Portuguese Wikipedia. How many of them were affected is not known.",
+  "who_is_affected": "BRB customers who send or receive money by Pix, and people paying them. BRB says other payment methods work. Check whether a payment went through before sending it again.",
+  "known": [
+    {
+      "text": "BRB says it found a security occurrence involving Pix on Dec 30.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "BRB says it temporarily suspended its Pix service.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether anyone broke into BRB's systems.",
+      "question_id": "q001"
+    },
+    {
+      "text": "Whether any of the bank's own money was taken.",
+      "question_id": "q004"
+    },
+    {
+      "text": "When Pix will be fully back."
+    }
+  ],
+  "service": {
+    "state": "partly-back",
+    "claim_id": "c003"
+  },
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What caused it?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is Pix back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was money or data taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline",
+      "open": true
+    }
+  ],
+  "lead_image": "brb-headquarters",
+  "images": [
+    {
+      "id": "brb-headquarters",
+      "file": "images/brb-headquarters.jpg",
+      "rights": "licensed",
+      "sha256": "935d2f02bcf4a888679a96c46318acb6f98652e07071809c1e855fb83eb2a269",
+      "title": "BRB headquarters, Brasília",
+      "alt": "The entrance of BRB's headquarters building in Brasília, with the bank's sign above the doors.",
+      "caption": "BRB's headquarters in Brasília, photographed in 2019",
+      "credit": "Paulo H. Carvalho/Agência Brasília, CC BY 2.0, via Wikimedia Commons (cropped)",
+      "width": 1200,
+      "height": 592,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Edif%C3%ADcio_sede_do_BRB_(48991026626).jpg"
+    }
+  ]
+}
