@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-30T14:44:25-05:00",
+  "updated": "2026-12-31T03:51:09-05:00",
   "lead": [
+    "2026-12-france-impots-tax-site-offline",
     "2026-12-cambodia-banks-it-intrusion",
-    "2026-12-mynaportal-unauthorized-access",
     "2026-12-google-gemini-code-theft",
     "2026-12-blackboard-lms-security-incident",
     "2026-12-bng-bank-municipal-payments-outage",
@@ -11,6 +11,10 @@
   "keep": [],
   "hold": [],
   "lines": [
+    {
+      "slug": "2026-12-france-impots-tax-site-offline",
+      "text": "France's national tax website has shown a maintenance notice with no cause since December 30; nobody has shown that it was hacked."
+    },
     {
       "slug": "2026-12-cambodia-banks-it-intrusion",
       "text": "Transfers between banks are capped at about $500 each for two weeks from Dec 25; the central bank governor says fraudsters got into several banks."
