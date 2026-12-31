@@ -1,0 +1,4 @@
+question_id,kind,question_text,state,answer_text,label,claim_ids,rumor_type,what_would_settle_it,opened_at,answered_at
+q001,question,Was Tuscany's health and government IT outage a cyberattack?,answered,"Yes, by its own account: the Tuscany Region says a cyberattack caused the disruption on Dec 31. How it happened and whether data was taken are not known.",Confirmed,c001;c002,,,2026-12-31T17:35:00-05:00,2026-12-31T17:35:00-05:00
+q002,question,Was patient or personal data taken?,answered,Nobody has said either way. The Region says it is still assessing the impact.,Not established,c007,,A later statement from the Region or a regulator on what was accessed.,2026-12-31T17:35:00-05:00,2026-12-31T17:35:00-05:00
+q003,question,Are services back?,answered,Not as of the Region's statement on the evening of Dec 31: it said work to restore services was continuing.,Confirmed,c004,,,2026-12-31T17:35:00-05:00,2026-12-31T17:35:00-05:00

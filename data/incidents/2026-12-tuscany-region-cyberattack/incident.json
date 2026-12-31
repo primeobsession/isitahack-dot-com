@@ -1,0 +1,96 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-tuscany-region-cyberattack",
+  "title": "Tuscany Region cyberattack",
+  "subject": {
+    "name": "Tuscany Region",
+    "kind": "government",
+    "about": "Tuscany is a region in central Italy of about 3.66 million people, with Florence as its capital. Its regional government is known as Regione Toscana.",
+    "about_url": "https://it.wikipedia.org/wiki/Toscana"
+  },
+  "also_called": [
+    "attacco hacker alla Regione Toscana"
+  ],
+  "incident_type": "attack",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-31",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Tuscany Region, Italy's National Cybersecurity Agency, the Postal Police, Nove da Firenze, La Gazzetta del Serchio, La Nazione, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "A regional government of about 3.66 million residents, with some health services affected. How many people were affected has not been said.",
+  "who_is_affected": "People using the Tuscany Region's online and health services. The Region advises treating unexpected messages about the incident with care and not giving passwords, personal data or payments.",
+  "known": [
+    {
+      "text": "The Tuscany Region says a cyberattack caused the disruption.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Some health services were affected.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Police and Italy's National Cybersecurity Agency have been told.",
+      "claim_id": "c003"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether personal or health data was accessed.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Who carried out the attack and how."
+    },
+    {
+      "text": "Which health services were affected and when they will be restored."
+    }
+  ],
+  "figures": [],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what-happened",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has been said about the cause?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions and rumors",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline with evidence",
+      "open": true
+    }
+  ],
+  "lead_image": "palazzo-strozzi-sacrati",
+  "images": [
+    {
+      "title": "Palazzo Strozzi Sacrati in Florence",
+      "alt": "A three-storey cream-coloured palace with rows of shuttered windows and flags over its door, facing a square.",
+      "caption": "Palazzo Strozzi Sacrati in Florence, seat of the president of the Tuscany Region, in 2021.",
+      "credit": "Francesco Bini, CC BY-SA 4.0, via Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Piazza_del_duomo_10_angolo_via_dell%27Oriuolo_34-36-38,_palazzo_strozzi_sacrati,_00.jpg",
+      "id": "palazzo-strozzi-sacrati",
+      "file": "images/palazzo-strozzi-sacrati.jpg",
+      "rights": "licensed",
+      "sha256": "98cf1140f3fe6569e371e1b266dd68c45938ea3ca6a95b5fbd258c04246005bf",
+      "width": 1920,
+      "height": 1280
+    }
+  ],
+  "service": {
+    "state": "down",
+    "claim_id": "c004"
+  }
+}
