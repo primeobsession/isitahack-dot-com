@@ -1,0 +1,105 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-new-zealand-police-cyberattack",
+  "title": "New Zealand Police cyberattack, Dec 2026",
+  "also_called": [
+    "the NZ Police hack",
+    "the Police Vetting Portal outage"
+  ],
+  "subject": {
+    "name": "New Zealand Police",
+    "kind": "government",
+    "about": "New Zealand Police is the national police service of New Zealand. Its responsibilities include preventing crime, enforcing the law on the roads and licensing firearms.",
+    "about_url": "https://en.wikipedia.org/wiki/New_Zealand_Police"
+  },
+  "incident_type": "attack",
+  "answer_group": "hack-reported",
+  "incident_date": "2026-12-24",
+  "service": {
+    "state": "down",
+    "claim_id": "c004"
+  },
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by New Zealand Police, RNZ, 1News or any organisation named.",
+  "size": "Large",
+  "size_basis": "A national police service. Police say core operational systems are not affected, but online services including the vetting portal are unavailable. What information was taken, and about how many people, is not known.",
+  "who_is_affected": "Organisations that send police vetting requests cannot submit them, receive results or register through the portal for now, and news outlets cannot use the Media Event Publisher. Police have not said whether anyone's personal information was taken.",
+  "known": [
+    {
+      "text": "Police have taken some applications offline, including the Vetting Portal and the Media Event Publisher.",
+      "claim_id": "c004"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What information the attackers retrieved, and whether it includes personal information.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Who was behind it.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Whether the activity on a police web server is part of the Christmas Eve attack.",
+      "question_id": "q003"
+    },
+    {
+      "text": "When the offline services will be back."
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 24",
+      "label": "Suspicious activity noticed, police say",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Which services are offline?",
+      "group": "services",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was any information taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "images": [
+    {
+      "id": "police-station",
+      "title": "Auckland Central Police Station",
+      "alt": "A glass-walled police building on a city street with a police van parked in front",
+      "caption": "Auckland Central Police Station, January 2026. The attack was on computer systems, not this building.",
+      "credit": "Paora, CC0, via Wikimedia Commons",
+      "rights": "public-domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Auckland_Central_Police_Station_PA01.jpg",
+      "width": 1280,
+      "height": 868,
+      "file": "images/police-station.jpg",
+      "sha256": "5c6e4c32c23e6720a2be3f732f221d90b79aa952806807488e8a46e43546cf7e"
+    }
+  ],
+  "lead_image": "police-station",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null
+}
