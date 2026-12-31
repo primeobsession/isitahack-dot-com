@@ -15,7 +15,7 @@
   "lead_image": "octopus-reader-kmb-bus",
   "incident_type": "breach",
   "answer_group": "hack-stated",
-  "status": "resolved",
+  "status": "monitoring",
   "incident_date": "2026-11-27",
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by Octopus Cards Limited, any news outlet, company, or anyone else named.",
   "main_question_id": "q001",
@@ -42,8 +42,8 @@
       "claim_id": "c014"
     },
     {
-      "text": "Octopus says cards, Mobile Octopus and Octopus Wallet keep working; transfers to bank accounts by mobile phone number may be affected for some customers.",
-      "claim_id": "c016"
+      "text": "Octopus says the services it had suspended, including phone-number transfers and government bill payment, have resumed.",
+      "claim_id": "c020"
     }
   ],
   "not_known": [
@@ -56,7 +56,7 @@
       "question_id": "q004"
     },
     {
-      "text": "How many people the 600,000 payee records cover, and when mobile-number transfers will work again for everyone."
+      "text": "How many people the 600,000 payee records cover."
     }
   ],
   "figures": [
@@ -152,5 +152,9 @@
       "type": "timeline",
       "title": "Timeline of the Octopus cyberattack"
     }
-  ]
+  ],
+  "service": {
+    "state": "back",
+    "claim_id": "c020"
+  }
 }
