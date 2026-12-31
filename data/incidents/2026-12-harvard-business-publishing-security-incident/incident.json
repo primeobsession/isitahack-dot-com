@@ -40,14 +40,14 @@
       "question_id": "q003"
     },
     {
-      "text": "When hbr.org will be back."
+      "text": "When hbr.org will be back. The publisher's Dec 30 date passed and no new one has been seen."
     }
   ],
   "figures": [
     {
       "value": "Dec 30",
-      "label": "Recovery the publisher said it expected",
-      "claim_id": "c003"
+      "label": "Recovery date given, then missed",
+      "claim_id": "c008"
     }
   ],
   "images": [
@@ -103,6 +103,6 @@
   ],
   "service": {
     "state": "down",
-    "claim_id": "c002"
+    "claim_id": "c008"
   }
 }
