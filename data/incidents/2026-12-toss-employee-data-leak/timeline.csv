@@ -2,3 +2,5 @@ event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,note
 t001,2026-12-24T04:47:00+09:00,2026-12-24T09:30:00+09:00,,stated,An attacker uses a stolen access key to look up information in Toss internal work tools,c002,
 t002,2026-12-24T17:02:00+09:00,,,stated,Toss learns of the incident from the security vendor,c003,
 t003,2026-12-27,,,stated,Toss publishes a notice of the leak,c001,
+t004,2026-12-23,,,stated,"An unauthorised party gets into part of Nightfall's production systems, by Nightfall's account",c009,
+t005,2026-12-30,,,stated,Nightfall publishes a statement saying customer data was accessed,c009,
