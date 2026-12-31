@@ -12,12 +12,12 @@
     "about_url": "https://www.service-public.gouv.fr/particuliers/vosdroits/R3120"
   },
   "incident_type": "outage",
-  "answer_group": "unclear",
+  "answer_group": "no-sign-of-hack",
   "incident_date": "2026-12-30",
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by the French government, the DGFiP or any organisation named.",
   "size": "Nation-level",
   "size_basis": "It is the national tax website of France, and its notice says every online service for individuals, businesses and partners is unavailable.",
-  "who_is_affected": "Users of impots.gouv.fr: accounts, forms and services are closed until the morning of Jan 4, with allowances promised. Clubic reported that some tax disputes were due by Dec 31, 2026, and could be filed on signed paper.",
+  "who_is_affected": "Users of impots.gouv.fr: accounts, forms and services are closed until the morning of Jan 4, with allowances promised. The tax administration is reported to say no tax deadline is affected. Clubic reported that some tax disputes were due by Dec 31, 2026, and could be filed on signed paper.",
   "service": {
     "state": "down",
     "claim_id": "c012"
@@ -30,11 +30,11 @@
   ],
   "not_known": [
     {
-      "text": "Whether the tax site itself was attacked, or closed only as a precaution.",
+      "text": "Whether anyone outside the government has checked that the tax site was not attacked.",
       "question_id": "q001"
     },
     {
-      "text": "Whether any data was accessed.",
+      "text": "Whether any data was accessed: only the administration’s own assurance says tax data is safe.",
       "question_id": "q003"
     }
   ],
