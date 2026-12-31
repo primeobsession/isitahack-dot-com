@@ -2,3 +2,4 @@ event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,note
 t001,2026-12-24,,,stated,The outage at the third-party email provider begins,c001,
 t002,2026-12-28,,,stated,SRT says some people can access email again,c004,
 t003,2026-12-29,,,stated,Shentel says full restoration will take time,c005,
+t004,2026-12-31,,,stated,"CenturyLink says IMAP, used by email apps, is restored; missing mail is still coming back",c002,

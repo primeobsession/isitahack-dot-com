@@ -18,7 +18,7 @@
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by CenturyLink, Lumen Technologies, SRT Communications, Shentel, Mail2World or any organisation named.",
   "size": "Large",
   "size_basis": "Email customers of several internet providers lost access for days. No count of affected mailboxes has been published.",
-  "who_is_affected": "People with email from CenturyLink and some other providers, such as SRT and Shentel. CenturyLink recommends webmail while email apps are repaired. If an expected message has not arrived, ask the sender to resend it. Be wary of messages about the outage that ask for your password.",
+  "who_is_affected": "People with email from CenturyLink and some other providers, such as SRT and Shentel. CenturyLink said on Dec 31 that webmail and email apps work again, mail still returning. If expected mail is missing, ask the sender to resend it. Be wary of messages about the outage that ask for your password.",
   "service": {
     "state": "partly-back",
     "claim_id": "c002"
@@ -29,7 +29,7 @@
       "claim_id": "c001"
     },
     {
-      "text": "CenturyLink says webmail is restored and that the connection used by email apps is still being repaired.",
+      "text": "CenturyLink says webmail and IMAP email apps are working again, and that missing messages and folders are coming back gradually.",
       "claim_id": "c002"
     }
   ],
