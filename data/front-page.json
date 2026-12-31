@@ -1,8 +1,9 @@
 {
-  "updated": "2026-12-31T07:48:52-05:00",
+  "updated": "2026-12-31T15:48:12-05:00",
   "lead": [
     "2026-12-france-impots-tax-site-offline",
     "2026-12-france-titres-driving-licence-intrusion",
+    "2026-12-prisma-card-data-access",
     "2026-12-icici-bank-app-net-banking-outage",
     "2026-12-bng-bank-municipal-payments-outage",
     "2026-12-maybank-singapore-cyberattack",
@@ -26,6 +27,10 @@
     {
       "slug": "2026-12-bng-bank-municipal-payments-outage",
       "text": "Dutch towns are struggling to pay benefits; on Dec 31 the bank was reported saying it cannot yet say when its portal will return."
+    },
+    {
+      "slug": "2026-12-prisma-card-data-access",
+      "text": "Prisma says some card data was compromised; news reports put it at about a million cards and say affected ones are blocked for online shopping."
     }
   ]
 }
