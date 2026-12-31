@@ -13,7 +13,7 @@
     "about_url": "https://www.icici.bank.in/about-us"
   },
   "incident_type": "outage",
-  "answer_group": "unclear",
+  "answer_group": "no-sign-of-hack",
   "incident_date": "2026-12-31",
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by ICICI Bank, State Bank of India, Bank of Baroda, Punjab National Bank or any organisation named.",
   "size": "Large",
@@ -21,17 +21,21 @@
   "who_is_affected": "ICICI Bank customers trying to use the iMobile app or internet banking. If a payment looks unfinished, check your statement before paying again, and reach the bank only through its own website, app or the number on your card.",
   "service": {
     "state": "down",
-    "claim_id": "c001"
+    "claim_id": "c009"
   },
   "known": [
     {
       "text": "On December 31, 2026, ICICI Bank customers reported that the app and internet banking were failing.",
       "claim_id": "c001"
+    },
+    {
+      "text": "ICICI Bank said on December 31, 2026 that customers could not access its digital channels and that it was working to restore them.",
+      "claim_id": "c009"
     }
   ],
   "not_known": [
     {
-      "text": "What caused the outage, and whether it was an attack.",
+      "text": "What the internal technical issue was, when all services will be working again, and whether anyone outside the bank will confirm that no attack was involved.",
       "question_id": "q001"
     }
   ],
