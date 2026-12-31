@@ -17,25 +17,29 @@
   "incident_date": "2026-12-30",
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by France Titres, the French government or any organisation named.",
   "size": "Nation-level",
-  "size_basis": "A national government service for driving-licence applications was suspended. No figure for people affected has been given.",
-  "who_is_affected": "People in France applying for a driving licence online may have been unable to. The interior minister says no data was taken. Use only official French government sites and be wary of messages about your licence.",
+  "size_basis": "France Titres is a national government service for identity and driving documents, and its online services were reported suspended. No figure for people affected has been confirmed.",
+  "who_is_affected": "People who use France Titres online for licences, vehicle registration and ID documents: services were reported suspended on Dec 31. The ministry says personal data may have been compromised. Be wary of texts, emails and calls claiming to be from France Titres.",
   "known": [
     {
       "text": "The interior minister says there was an intrusion into France Titres' system.",
       "claim_id": "c001"
     },
     {
-      "text": "Online driving-licence applications were suspended on the evening of December 30.",
-      "claim_id": "c002"
+      "text": "The Interior Ministry says personal data may have been compromised.",
+      "claim_id": "c009"
     }
   ],
   "not_known": [
     {
-      "text": "Whether the intrusion was malicious, and who was behind it.",
+      "text": "Which personal data, if any, was taken, and how many people are concerned.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Who was behind the intrusion.",
       "question_id": "q003"
     },
     {
-      "text": "Whether applications are working again: reports on December 31 differ."
+      "text": "When the online services will be back."
     }
   ],
   "sections": [
@@ -92,5 +96,9 @@
       "rights": "licensed"
     }
   ],
-  "lead_image": "french-interior-ministry-beauvau"
+  "lead_image": "french-interior-ministry-beauvau",
+  "service": {
+    "state": "down",
+    "claim_id": "c010"
+  }
 }
