@@ -1,0 +1,125 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-privatbank-privat24-ddos-outage",
+  "title": "PrivatBank Privat24 outage, Dec 31, 2026",
+  "also_called": [
+    "the Privat24 outage",
+    "the PrivatBank DDoS attack"
+  ],
+  "subject": {
+    "name": "PrivatBank",
+    "kind": "finance",
+    "about": "PrivatBank is Ukraine’s largest state-owned bank. Privat24 is its app for banking. The bank says more than 19 million people and businesses are active clients.",
+    "about_url": "https://privatbank.ua/about"
+  },
+  "incident_type": "outage",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "back",
+    "claim_id": "c003"
+  },
+  "incident_date": "2026-12-31",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by PrivatBank, the National Bank of Ukraine or any organisation named.",
+  "size": "Large",
+  "size_basis": "Ukraine’s largest state-owned bank could not serve app users for part of a day. No count of people affected has been given.",
+  "who_is_affected": "People who use PrivatBank or Privat24 could not send money or pay for a few hours on December 31. The bank says services are restored. Check your transaction history before repeating a payment that failed.",
+  "figures": [
+    {
+      "value": "3+ hours",
+      "label": "Attack length, by the bank’s account",
+      "detail": "December 31, 2026",
+      "claim_id": "c001"
+    }
+  ],
+  "known": [
+    {
+      "text": "PrivatBank says a DDoS attack disrupted its services.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Privat24 users could not send money or pay during the outage.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "The bank says all services are restored.",
+      "claim_id": "c003"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who was behind the attack.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Whether anything besides the service’s availability was affected.",
+      "question_id": "q003"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What caused it?",
+      "group": "attack",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What stopped working?",
+      "group": "outage",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it back?",
+      "group": "back",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was any data or money taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who was behind it?",
+      "group": "who",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How many people use Privat24?",
+      "group": "scale",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "verdict": null,
+  "verdict_approved_at": null,
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "images": [
+    {
+      "id": "terminal",
+      "title": "A card payment terminal",
+      "file": "images/terminal.jpg",
+      "alt": "A black card payment terminal with a keypad on a white surface.",
+      "caption": "A card payment terminal. It is not a PrivatBank terminal, and the photograph does not show the incident.",
+      "credit": "Santeri Viinamäki, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:IZettle_PIN_payment_terminal.jpg",
+      "sha256": "81d6427c5b8f265a3cda97c7d3da707de1e617642e99898af5781bbd2712e0ac",
+      "width": 1920,
+      "height": 1370
+    }
+  ],
+  "lead_image": "terminal"
+}
