@@ -23,9 +23,13 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Regional",
-  "size_basis": "Brunello Cucinelli says personal data was taken but has given no count; its business was not disrupted, by its account. The group's claims name four luxury houses, which nobody has confirmed beyond Cucinelli's own case.",
-  "who_is_affected": "Investor-alert subscribers, recipients of product shipments and people who sent unsolicited job applications: the company says their personal data was taken. It warns them to be wary of unexpected messages in its name, especially ones asking for payments or login details.",
+  "size_basis": "Brunello Cucinelli says data including personal data was taken but has given no count; its business was not disrupted, by its account. The group's claims name four luxury houses, which nobody has confirmed beyond Cucinelli's own case.",
+  "who_is_affected": "Investor-alert subscribers, shipment recipients and job applicants, and likely also customers, employees and others, the company says. Be wary of unexpected messages in its name, especially ones asking for payments or login details.",
   "known": [
+    {
+      "text": "On Dec 31, 2026 the company said corporate files were taken and that it had received a payment demand.",
+      "claim_id": "c018"
+    },
     {
       "text": "Brunello Cucinelli says it found the first evidence of a cyber incident on the server hosting its investor website on Dec 15, 2026.",
       "claim_id": "c001"
@@ -45,7 +49,7 @@
   ],
   "not_known": [
     {
-      "text": "How many people's data was taken, and whether it has been published or sold."
+      "text": "How many people's data was taken, what the files hold, and whether anything has been published or sold."
     },
     {
       "text": "Whether Gucci, Prada or Loro Piana were hacked, as the group claims.",
@@ -54,6 +58,9 @@
     {
       "text": "How the attackers got into the server.",
       "question_id": "q006"
+    },
+    {
+      "text": "Who sent the payment demand, and whether the two incidents are connected."
     }
   ],
   "figures": [
