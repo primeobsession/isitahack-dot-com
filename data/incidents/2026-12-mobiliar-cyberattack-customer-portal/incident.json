@@ -32,21 +32,25 @@
   "answer_group": "hack-stated",
   "service": {
     "state": "down",
-    "claim_id": "c005"
+    "claim_id": "c014"
   },
   "status": "monitoring",
   "incident_date": "2026-12-11",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Mobiliar, Keystone-SDA, Inside IT, any organisation named, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Mobiliar, Keystone-SDA, Inside IT, SRF, watson, 20 Minuten, any organisation named, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "Mobiliar says one in three Swiss households and businesses is insured with it, more than 2.4 million customers, and its customer portal and app are blocked for all of them. It says attackers reached data of more than 10,000 insured people; whether data was taken is not yet known.",
-  "who_is_affected": "More than 10,000 people insured with Mobiliar whose data attackers reached; Mobiliar says it is contacting those it has identified. No Mobiliar customer can use the customer portal or the Meine Mobiliar app for now; phone, email and local agencies still work.",
+  "size_basis": "Mobiliar says attackers reached data of nearly 700,000 customers and that it insures more than 2.4 million. Its digital customer services have been restricted for all customers since Dec 11, 2026.",
+  "who_is_affected": "Nearly 700,000 customers whose data attackers could reach, says Mobiliar, which is writing to them. Some online services, including the portal and app, are unavailable to all customers; phone, email and agencies still work. Mobiliar advises care with unexpected messages.",
   "known": [
     {
-      "text": "Mobiliar says it was hit by a cyberattack in which attackers got access to data of more than 10,000 insured people.",
-      "claim_id": "c001"
+      "text": "Mobiliar says attackers got access to data of nearly 700,000 customers.",
+      "claim_id": "c011"
+    },
+    {
+      "text": "It says they could see names, customer numbers and email addresses, and in some cases contract and claim documents.",
+      "claim_id": "c012"
     },
     {
       "text": "It noticed unusual access to a system interface used to identify customers early in the week of Dec 7, 2026.",
@@ -63,34 +67,30 @@
   ],
   "not_known": [
     {
-      "text": "Whether, and which, data was actually taken.",
+      "text": "Whether data was copied out of Mobiliar's systems.",
       "question_id": "q002"
-    },
-    {
-      "text": "Which details beyond name, first name and customer number were reached; Mobiliar told one outlet other data may be affected.",
-      "question_id": "q005"
     },
     {
       "text": "How the attackers got in, and who they are.",
       "question_id": "q004"
     },
     {
-      "text": "When the customer portal and app will be back.",
+      "text": "On which day the customer portal and app will be back.",
       "question_id": "q003"
     }
   ],
   "figures": [
     {
-      "value": "10,000+",
-      "label": "Insured people whose data was reached",
-      "detail": "Mobiliar's figure as of Dec 11, 2026",
-      "claim_id": "c001"
+      "value": "Nearly 700,000",
+      "label": "Customers whose data was reached",
+      "detail": "Mobiliar's figure as of Dec 30, 2026; first given as more than 10,000",
+      "claim_id": "c011"
     },
     {
-      "value": "Blocked",
-      "label": "Customer portal and Meine Mobiliar app",
-      "detail": "Until the security gap is closed",
-      "claim_id": "c004"
+      "value": "Unavailable",
+      "label": "Portal and other online services",
+      "detail": "First services expected back in January 2027",
+      "claim_id": "c014"
     },
     {
       "value": "2.4 million",
