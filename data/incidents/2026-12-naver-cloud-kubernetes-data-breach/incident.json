@@ -17,7 +17,7 @@
   "answer_group": "hack-stated",
   "status": "monitoring",
   "incident_date": "2026-12-22",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Naver Cloud, Naver, the Korea Internet and Security Agency, South Korea's Personal Information Protection Commission, LG Electronics, SK Telecom, the Bank of Korea, the National Election Commission, Seoul National University Hospital, IBK or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Naver Cloud, Naver, the Korea Internet and Security Agency, South Korea's Personal Information Protection Commission, LG Electronics, SK Telecom, the Bank of Korea, the National Election Commission, Seoul National University Hospital, IBK, Mindlogic, Korea University, Daily SECU, Naeoe Economy TV, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
@@ -43,7 +43,7 @@
       "text": "How much data leaked."
     },
     {
-      "text": "Which organisations were affected.",
+      "text": "Which of the organisations Naver Cloud counts as affected are which.",
       "question_id": "q003"
     }
   ],
