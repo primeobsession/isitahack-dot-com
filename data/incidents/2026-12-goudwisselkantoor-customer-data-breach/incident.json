@@ -1,0 +1,102 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-goudwisselkantoor-customer-data-breach",
+  "title": "Goudwisselkantoor customer data breach, Dec 2026",
+  "also_called": [
+    "the Goudwisselkantoor data leak"
+  ],
+  "subject": {
+    "name": "Goudwisselkantoor",
+    "kind": "finance",
+    "about": "Goudwisselkantoor is a company where people buy, sell, pawn or auction gold and other precious metals, jewellery and other items, with customers in the Netherlands, Belgium and Germany.",
+    "about_url": "https://www.rtl.nl/nieuws/binnenland/artikel/5673270/datalek-bij-goudwisselkantoor-adres-en-transactiegegevens-gelekt"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-reported",
+  "incident_date": "2026-12-22",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Goudwisselkantoor or any organisation named.",
+  "size": "Regional",
+  "size_basis": "Tens of thousands of customers in the Netherlands, Belgium and Germany, as reported from the company.",
+  "who_is_affected": "Customers in the Netherlands, Belgium and Germany. Be wary of calls, messages or visitors claiming to be from the company or police, never hand gold or money to anyone at the door, and call 112 if someone unexpected is there.",
+  "known": [
+    {
+      "text": "Goudwisselkantoor says an IT security incident involved a data leak.",
+      "claim_id": "c001"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How the attackers got in, and who they are.",
+      "question_id": "q003"
+    },
+    {
+      "text": "The exact number of customers and everything that was taken."
+    }
+  ],
+  "service": {
+    "state": "back",
+    "claim_id": "c005"
+  },
+  "figures": [
+    {
+      "value": "Dec 22",
+      "label": "When the incident is reported found",
+      "claim_id": "c003"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was involved?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What has the company done?",
+      "group": "response",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is not known?",
+      "group": "open",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "verdict": null,
+  "verdict_approved_at": null,
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "images": [
+    {
+      "id": "goudwisselkantoor-deventer",
+      "title": "A Goudwisselkantoor shop in Deventer",
+      "alt": "The front of a small gold exchange shop on a Dutch street",
+      "caption": "A Goudwisselkantoor shop in Deventer, the Netherlands, photographed in 2022. This photograph does not show the incident.",
+      "credit": "Donald Trung Quoc Don, CC BY-SA 4.0, cropped, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Goudwisselkantoor,_Deventer_(2022)_01.jpg",
+      "width": 1206,
+      "height": 648,
+      "file": "images/goudwisselkantoor-deventer.jpg",
+      "sha256": "bf50148b5a5012e4af712904b8dcf26c7c79e8f28f3695a63bf9e2802c5ce60b"
+    }
+  ],
+  "lead_image": "goudwisselkantoor-deventer"
+}
