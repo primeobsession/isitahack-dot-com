@@ -1,0 +1,96 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-france-titres-driving-licence-intrusion",
+  "title": "France Titres driving licence system intrusion, Dec 2026",
+  "also_called": [
+    "the ANTS driving licence cyberattack",
+    "the permis de conduire site attack"
+  ],
+  "subject": {
+    "name": "France Titres",
+    "kind": "government",
+    "about": "France Titres, formerly the ANTS, is the French government agency that handles applications for documents such as identity cards, passports and driving licences.",
+    "about_url": "https://actu17.fr/faits-divers/cyberattaques-les-demandes-de-permis-de-conduire-suspendues-apres-une-intrusion-le-site-des-impots-ferme.html"
+  },
+  "incident_type": "attack",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-30",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by France Titres, the French government or any organisation named.",
+  "size": "Nation-level",
+  "size_basis": "A national government service for driving-licence applications was suspended. No figure for people affected has been given.",
+  "who_is_affected": "People in France applying for a driving licence online may have been unable to. The interior minister says no data was taken. Use only official French government sites and be wary of messages about your licence.",
+  "known": [
+    {
+      "text": "The interior minister says there was an intrusion into France Titres' system.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Online driving-licence applications were suspended on the evening of December 30.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether the intrusion was malicious, and who was behind it.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Whether applications are working again: reports on December 31 differ."
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was any data taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it working again?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is not known?",
+      "group": "open",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "verdict": null,
+  "verdict_approved_at": null,
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "images": [
+    {
+      "id": "hotel-de-beauvau",
+      "title": "The French Interior Ministry building in Paris",
+      "alt": "The Hôtel de Beauvau, a stone government building in Paris",
+      "caption": "The Hôtel de Beauvau in Paris, seat of the French Interior Ministry, in an older photograph. The building itself is not involved in the incident.",
+      "credit": "Croquant, CC BY-SA 3.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_de_Beauvau_JP2010_2.jpg",
+      "width": 1920,
+      "height": 1278,
+      "file": "images/hotel-de-beauvau.jpg",
+      "sha256": "5bd1c3db9712f9142358c78b222defd64b08aeab875bc229576ac0e72cbbdf16"
+    }
+  ],
+  "lead_image": "hotel-de-beauvau"
+}
