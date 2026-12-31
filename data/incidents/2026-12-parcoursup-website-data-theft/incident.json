@@ -1,0 +1,106 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-parcoursup-website-data-theft",
+  "title": "Parcoursup website data theft, Dec 2026",
+  "also_called": [
+    "the Parcoursup hack",
+    "the Parcoursup cyberattack"
+  ],
+  "subject": {
+    "name": "Parcoursup",
+    "kind": "government",
+    "about": "Parcoursup is the French government’s online platform for admissions to universities and other higher education. School leavers use it to apply.",
+    "about_url": "https://en.wikipedia.org/wiki/Parcoursup"
+  },
+  "incident_type": "attack",
+  "answer_group": "hack-reported",
+  "service": {
+    "state": "down",
+    "claim_id": "c007"
+  },
+  "incident_date": "2026-12-31",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Parcoursup, France’s higher education ministry or any organisation named.",
+  "size": "Large",
+  "size_basis": "A national admissions service’s information website was taken offline and its data published. The application platform is reported not to be affected.",
+  "who_is_affected": "Staff and service providers whose details were on the website; the ministry says it is telling them. Students can still reach their files and the course search.",
+  "known": [
+    {
+      "text": "The information website was unavailable on December 31, while student files and course search stayed open.",
+      "claim_id": "c007"
+    },
+    {
+      "text": "A published file holds accounts and contact details of people who manage the website.",
+      "claim_id": "c003"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who was behind it.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Whether anything beyond the published website database was accessed."
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What has the ministry said?",
+      "group": "ministry",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is being claimed?",
+      "group": "claim",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is in the published data?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Are students’ applications affected?",
+      "group": "candidates",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is the website back?",
+      "group": "back",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "verdict": null,
+  "verdict_approved_at": null,
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "images": [
+    {
+      "id": "lycee-vauvenargues-aix",
+      "title": "Lycée Vauvenargues in Aix-en-Provence, 2015",
+      "file": "images/lycee-vauvenargues-aix.jpg",
+      "alt": "A long pale-grey school building with a curved glass and metal roof, French and European flags over the entrance and a sign reading Lycée Vauvenargues, seen from a tree-lined street.",
+      "caption": "Lycée Vauvenargues, a state upper secondary school in Aix-en-Provence, photographed in 2015. Pupils apply to higher education through Parcoursup. The school is not involved in this incident.",
+      "credit": "Odejea, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aix-en-Provence_-_lyc%C3%A9e_Vauvenargues.JPG",
+      "sha256": "e4d2f8e23a76e18ebf4c5bb778d321dea1719a5e2e3019bbfca0f32ad640d50a",
+      "width": 1280,
+      "height": 960
+    }
+  ],
+  "lead_image": "lycee-vauvenargues-aix"
+}
