@@ -1,0 +1,104 @@
+{
+  "title": "ASN Bank pause on new accounts, Dec 2026",
+  "also_called": [
+    "the ASN Bank cyber threat"
+  ],
+  "subject": {
+    "name": "ASN Bank",
+    "kind": "finance",
+    "about": "ASN Bank is a Dutch retail bank whose services centre on payments, savings and mortgages. It says it serves three million customers.",
+    "about_url": "https://corporate.asnbank.nl/en/about-us/"
+  },
+  "incident_type": "outage",
+  "answer_group": "no-sign-of-hack",
+  "service": {
+    "state": "down",
+    "claim_id": "c001"
+  },
+  "incident_date": "2026-12-31",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by ASN Bank, Ayvens Bank, NIBC, BNG Bank, the National Cyber Security Centre, NOS, Hart van Nederland or ANP.",
+  "size": "Large",
+  "size_basis": "ASN Bank says it serves three million customers. What it has switched off is opening new accounts and insurance; it says existing customers can use all services.",
+  "who_is_affected": "People who want to open a payment or savings account or take out insurance with ASN Bank cannot do so for now. Existing customers can pay, transfer and reach their savings as normal, the bank says.",
+  "known": [
+    {
+      "text": "ASN Bank says new customers cannot open payment or savings accounts, or take out insurance, for now.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The bank says the reason is a continuing threat of cybercrime aimed at getting into its systems.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "The National Cyber Security Centre reports more suspicious activity across the Dutch financial sector.",
+      "claim_id": "c006"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether anyone outside the bank has checked that its systems were not entered.",
+      "question_id": "q001"
+    },
+    {
+      "text": "When new customers will be able to open accounts again.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Whether this is connected with the shutdowns at other Dutch banks this week.",
+      "question_id": "q005"
+    }
+  ],
+  "figures": [
+    {
+      "value": "3 million",
+      "label": "ASN Bank customers",
+      "detail": "The bank's own figure; existing customers keep their services",
+      "claim_id": "c009"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was it an attack?",
+      "group": "cause",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "lead_image": "terminal",
+  "images": [
+    {
+      "id": "terminal",
+      "title": "A card payment terminal",
+      "file": "images/terminal.jpg",
+      "alt": "A black card payment terminal with a keypad on a white surface.",
+      "caption": "A card payment terminal. It is not an ASN Bank terminal, and the photograph does not show the incident.",
+      "credit": "Santeri Viinamäki, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:IZettle_PIN_payment_terminal.jpg",
+      "sha256": "81d6427c5b8f265a3cda97c7d3da707de1e617642e99898af5781bbd2712e0ac",
+      "width": 1920,
+      "height": 1370
+    }
+  ],
+  "format_version": 1,
+  "slug": "2026-12-asn-bank-new-accounts-paused",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null
+}
