@@ -18,8 +18,8 @@
   "incident_date": "2026-12-31",
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by ASN Bank, Ayvens Bank, NIBC, BNG Bank, the National Cyber Security Centre, NOS, Hart van Nederland or ANP.",
   "size": "Large",
-  "size_basis": "ASN Bank says it serves three million customers. What it has switched off is opening new accounts and insurance; it says existing customers can use all services.",
-  "who_is_affected": "People who want to open a payment or savings account or take out insurance with ASN Bank cannot do so for now. Existing customers can pay, transfer and reach their savings as normal, the bank says.",
+  "size_basis": "ASN Bank says it serves three million customers. It has stopped new accounts and insurance. Existing customers can pay and save, the bank says, but new app registrations and browser codes are reported off.",
+  "who_is_affected": "People who want to open an account or take out insurance with ASN Bank cannot for now. Existing customers can pay and reach savings, the bank says, but are reported unable to set up the app on a new phone or get a new browser code.",
   "known": [
     {
       "text": "ASN Bank says new customers cannot open payment or savings accounts, or take out insurance, for now.",
@@ -44,15 +44,14 @@
       "question_id": "q003"
     },
     {
-      "text": "Whether this is connected with the shutdowns at other Dutch banks this week.",
-      "question_id": "q005"
+      "text": "Whether any authority finds a link with the shutdowns at other Dutch banks."
     }
   ],
   "figures": [
     {
       "value": "3 million",
       "label": "ASN Bank customers",
-      "detail": "The bank's own figure; existing customers keep their services",
+      "detail": "The bank's own figure",
       "claim_id": "c009"
     }
   ],
