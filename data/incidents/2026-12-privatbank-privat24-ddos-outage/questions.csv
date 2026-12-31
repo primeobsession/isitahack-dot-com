@@ -1,0 +1,5 @@
+question_id,kind,question_text,state,answer_text,label,claim_ids,rumor_type,what_would_settle_it,opened_at,answered_at
+q001,question,Was the PrivatBank and Privat24 outage a cyberattack?,answered,"Yes, by the bank’s account: PrivatBank says a DDoS attack, which floods a service with requests, disrupted it for over three hours on Dec 31, 2026. It says services are restored. It has not reported any break-in.",Confirmed,c001;c002;c003,,,2026-12-31T09:32:00-05:00,2026-12-31T09:32:00-05:00
+q002,question,Is Privat24 working again?,answered,"Yes, according to the bank, which said on the afternoon of December 31 that all services were working normally.",Confirmed,c003,,,2026-12-31T09:32:00-05:00,2026-12-31T09:32:00-05:00
+q003,question,Was customer data or money taken from PrivatBank?,open,,Not established,c005,,A statement from the bank or the National Bank of Ukraine on whether anything besides availability was affected.,2026-12-31T09:32:00-05:00,
+q004,question,Who attacked PrivatBank?,open,,Not established,c006,,"The bank, Ukrainian authorities or credible outlets naming who carried out the attack.",2026-12-31T09:32:00-05:00,

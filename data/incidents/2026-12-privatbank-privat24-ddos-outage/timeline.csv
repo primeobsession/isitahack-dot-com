@@ -1,0 +1,3 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-12-31,,"Daytime, Kyiv time",stated,Customers report that the Privat24 app is failing,c002,
+t002,2026-12-31T14:40:00+02:00,,By 2:40 PM Kyiv time,approximate,"The problem is solved, and the bank says a DDoS attack of more than three hours caused it",c003,
