@@ -1,0 +1,98 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-ubeeo-recruitment-software-breach",
+  "title": "Ubeeo recruitment software breach (NS and others), Dec 2026",
+  "also_called": [
+    "the NS applicant data leak",
+    "the Ubeeo data breach"
+  ],
+  "subject": {
+    "name": "Ubeeo",
+    "kind": "online-service",
+    "about": "Ubeeo is a Rotterdam supplier of recruitment software, which employers use to run their job sites and handle job applications.",
+    "about_url": "https://ubeeo.nl/en/resources/about-us/"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-24",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Ubeeo, NS, Waterschap Rivierenland, Zuidwester, Albert Heijn, Schiphol, Amsterdam UMC, de Rechtspraak, RDW or any organisation named.",
+  "size": "Large",
+  "size_basis": "NS, the Dutch national railway, says tens of thousands of people are affected, and other organisations are reported affected. No total across Ubeeo's customers has been given.",
+  "who_is_affected": "People who applied for a job at NS or showed interest in one; NS says it is emailing them. Applicants to Waterschap Rivierenland may also be affected. Be wary of unexpected messages about a job application.",
+  "known": [
+    {
+      "text": "Ubeeo says an unauthorised party got into part of its network and took customer data.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "NS says hackers could view data of tens of thousands of applicants and people interested in a job.",
+      "claim_id": "c003"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What has been done with the data.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Who broke in, and how.",
+      "question_id": "q004"
+    }
+  ],
+  "figures": [
+    {
+      "value": "10,000s",
+      "label": "Applicants and others, NS says",
+      "claim_id": "c003"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was accessed at NS?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who uses Ubeeo, and were they affected?",
+      "group": "users",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "images": [
+    {
+      "id": "notice",
+      "title": "Ubeeo's notice about the cyber incident",
+      "alt": "Top of a Ubeeo web page headed, in Dutch, Ubeeo hit by a cyber incident, dated December 31, 2026",
+      "caption": "Screenshot of Ubeeo's notice, December 31, 2026.",
+      "credit": "Ubeeo, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "width": 1600,
+      "height": 800,
+      "file": "images/notice.jpg",
+      "sha256": "0f4873af0b0dcc6f48a9a49bd93da053be245fa0d181692dc7a2d868bd044ae8"
+    }
+  ],
+  "lead_image": "notice"
+}
