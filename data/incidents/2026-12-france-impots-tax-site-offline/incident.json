@@ -17,7 +17,7 @@
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by the French government, the DGFiP or any organisation named.",
   "size": "Nation-level",
   "size_basis": "It is the national tax website of France, and its notice says every online service for individuals, businesses and partners is unavailable.",
-  "who_is_affected": "Anyone who needs impots.gouv.fr: individuals, businesses and partners cannot reach their accounts, forms or online services. If you have a tax deadline, keep a record that the site was unavailable and contact your tax office.",
+  "who_is_affected": "Anyone who needs impots.gouv.fr: individuals, businesses and partners cannot reach accounts, forms or services, reportedly until Jan 4. If you have a tax deadline, keep a record that the site was unavailable and contact your tax office.",
   "service": {
     "state": "down",
     "claim_id": "c001"
@@ -34,7 +34,7 @@
   ],
   "not_known": [
     {
-      "text": "Why the site went offline a day before an announced maintenance.",
+      "text": "Whether the tax site itself was attacked, or closed only as a precaution.",
       "question_id": "q001"
     },
     {
