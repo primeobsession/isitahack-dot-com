@@ -1,0 +1,101 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-prisma-card-data-access",
+  "title": "Prisma card data breach, Argentina",
+  "subject": {
+    "name": "Prisma",
+    "kind": "finance",
+    "about": "Prisma Medios de Pago is a payments company in Argentina that processes credit, debit and prepaid cards for the banks and other firms that issue them. It says it handles more than 75 million cards for over 70 issuers in Argentina and 12 other countries.",
+    "about_url": "https://www.prismamediosdepago.com/nosotros/sobre-nosotros"
+  },
+  "also_called": [
+    "the Prisma card hack",
+    "hackeo a Prisma"
+  ],
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-30",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Prisma Medios de Pago, Visa, Mastercard, American Express, Banco Nación, Santander, Banco Provincia, ICBC, the Grupo Petersen banks, the Banco Central, any news outlet, or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "Argentina's largest card issuer processor, by its own account. News reports put the cards affected at about one million; Prisma has given no number.",
+  "who_is_affected": "Holders of some Visa, Mastercard and American Express cards processed by Prisma. Check your bank's own app for a block or replacement, watch your statements, and do not give card details to anyone who calls or messages about it.",
+  "known": [
+    {
+      "text": "Prisma says some information from some cards was compromised by unauthorised access.",
+      "claim_id": "c001"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many cards were affected, and at which banks.",
+      "question_id": "q003"
+    },
+    {
+      "text": "What card data was taken, and whether any has been used for fraud."
+    },
+    {
+      "text": "Who got in, how, and when the access began."
+    },
+    {
+      "text": "What the affected banks themselves say has happened."
+    }
+  ],
+  "figures": [
+    {
+      "value": "1 million",
+      "label": "Cards reported affected",
+      "detail": "News reports, sector estimate; not from Prisma",
+      "claim_id": "c004"
+    },
+    {
+      "value": "Dec 30",
+      "label": "Central bank told",
+      "detail": "As reported",
+      "claim_id": "c007"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened to the cards?",
+      "group": "what-happened",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Which organisations use Prisma, and were they affected?",
+      "group": "users",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline with evidence",
+      "open": true
+    }
+  ],
+  "lead_image": "card-terminal",
+  "images": [
+    {
+      "id": "card-terminal",
+      "title": "A card payment terminal at a checkout",
+      "file": "images/card-terminal.jpg",
+      "alt": "A white card reader with a slot for a payment card at a shop checkout.",
+      "caption": "A card reader at a supermarket checkout in Japan. It is not involved in this incident.",
+      "credit": "Syced, CC0 1.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:LaCuCa_card_reader_-_payment_terminal_at_supermarket_register.jpg",
+      "sha256": "1e89a7200148206690d8a0569e48720d8df2018805c2da6614e12e1053dc7884",
+      "width": 1920,
+      "height": 1280
+    }
+  ]
+}
