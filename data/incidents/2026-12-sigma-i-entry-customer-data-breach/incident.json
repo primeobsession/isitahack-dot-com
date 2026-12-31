@@ -37,7 +37,7 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "Sompo Japan, one of Japan's largest insurers, says up to about 27.57 million records may have leaked through i-entry, counted per kind of record. SIGMA counts 79,798 customers, Curves up to 328,453 people and Toho University over 50,000 entries.",
+  "size_basis": "Scala Communications, which runs i-entry, says up to 28,299,546 records leaked, a total that includes duplicates and is not a count of people. Most are accounted for by Sompo Japan, which says up to about 27.57 million records of its data may have leaked.",
   "who_is_affected": "People in Japan whose details were in i-entry forms: SIGMA's customers, Sompo Japan policyholders and staff, Jaccs customers and employees, and people who asked Curves or Toho University about services. Do not open links in messages claiming to come from these companies.",
   "known": [
     {
@@ -47,10 +47,6 @@
     {
       "text": "SIGMA says names, postal addresses, phone numbers, email addresses and site passwords of 79,798 people may have leaked.",
       "claim_id": "c003"
-    },
-    {
-      "text": "SIGMA says it is reporting the incident to Japan's Personal Information Protection Commission.",
-      "claim_id": "c007"
     },
     {
       "text": "Scala Communications says a separate system of its, the i-ask FAQ service, was breached in October 2026. No source has linked the two.",
@@ -63,11 +59,15 @@
     {
       "text": "Curves Holdings says details of up to 328,453 people who inquired about its adverts may have leaked through i-entry.",
       "claim_id": "c014"
+    },
+    {
+      "text": "Scala Communications says up to 28,299,546 records leaked from i-entry, a total that includes duplicates.",
+      "claim_id": "c019"
     }
   ],
   "not_known": [
     {
-      "text": "How the attackers got into i-entry. SIGMA says the supplier is still investigating.",
+      "text": "How the attackers got into i-entry. An outside investigation is due to start in early January 2027, with findings expected in late February.",
       "question_id": "q004"
     },
     {
@@ -79,6 +79,12 @@
     }
   ],
   "figures": [
+    {
+      "value": "28.3 million",
+      "label": "Records leaked, at most",
+      "detail": "Scala's total, including duplicates; not a number of people",
+      "claim_id": "c019"
+    },
     {
       "value": "79,798",
       "label": "SIGMA customer records",
