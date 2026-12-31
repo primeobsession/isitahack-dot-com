@@ -1,20 +1,19 @@
 {
-  "updated": "2026-12-31T05:47:14-05:00",
+  "updated": "2026-12-31T07:48:52-05:00",
   "lead": [
     "2026-12-france-impots-tax-site-offline",
+    "2026-12-france-titres-driving-licence-intrusion",
     "2026-12-icici-bank-app-net-banking-outage",
-    "2026-12-cambodia-banks-it-intrusion",
-    "2026-12-google-gemini-code-theft",
-    "2026-12-blackboard-lms-security-incident",
     "2026-12-bng-bank-municipal-payments-outage",
-    "2026-12-maybank-singapore-cyberattack"
+    "2026-12-maybank-singapore-cyberattack",
+    "2026-12-cambodia-banks-it-intrusion"
   ],
   "keep": [],
   "hold": [],
   "lines": [
     {
       "slug": "2026-12-france-impots-tax-site-offline",
-      "text": "France's tax website is shut, reportedly as a precaution until Jan 4; nobody has shown that it was hacked."
+      "text": "France's tax website is shut as a precaution until the morning of Jan 4, the tax administration says; nobody has shown that it was hacked."
     },
     {
       "slug": "2026-12-cambodia-banks-it-intrusion",
@@ -25,16 +24,8 @@
       "text": "The bank says S$227,000 was moved without authorisation from 138 customers; web banking has been suspended since Dec 25."
     },
     {
-      "slug": "2026-12-blackboard-lms-security-incident",
-      "text": "Universities in many countries lost this learning system on Dec 26, some near exams; the company now says there was unauthorised access."
-    },
-    {
       "slug": "2026-12-bng-bank-municipal-payments-outage",
-      "text": "Dutch towns are struggling to pay benefits; the bank is reported saying service will not be restored on Dec 31 either."
-    },
-    {
-      "slug": "2026-12-google-gemini-code-theft",
-      "text": "Google says an attacker copied code from two Gemini 4 models on Dec 24 and 25, and that it sees no sign customer or user data was accessed."
+      "text": "Dutch towns are struggling to pay benefits; on Dec 31 the bank was reported saying it cannot yet say when its portal will return."
     }
   ]
 }
