@@ -17,19 +17,15 @@
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by the French government, the DGFiP or any organisation named.",
   "size": "Nation-level",
   "size_basis": "It is the national tax website of France, and its notice says every online service for individuals, businesses and partners is unavailable.",
-  "who_is_affected": "Anyone who needs impots.gouv.fr: individuals, businesses and partners cannot reach accounts, forms or services, reportedly until Jan 4. If you have a tax deadline, keep a record that the site was unavailable and contact your tax office.",
+  "who_is_affected": "Anyone who needs impots.gouv.fr: individuals, businesses and partners cannot reach accounts, forms or services until the morning of Jan 4. The tax administration says allowances will be made for affected procedures and payments.",
   "service": {
     "state": "down",
-    "claim_id": "c001"
+    "claim_id": "c012"
   },
   "known": [
     {
-      "text": "impots.gouv.fr says its site and all online services are unavailable for maintenance.",
-      "claim_id": "c001"
-    },
-    {
-      "text": "The notice gives no cause and no time for the site's return.",
-      "claim_id": "c002"
+      "text": "impots.gouv.fr says the site is temporarily closed and access is suspended until the morning of Jan 4, with allowances for affected procedures and payments.",
+      "claim_id": "c012"
     }
   ],
   "not_known": [
@@ -80,7 +76,7 @@
       "id": "notice",
       "title": "The maintenance notice on impots.gouv.fr",
       "alt": "The impots.gouv.fr page saying in French that the site is in maintenance and online services cannot be reached",
-      "caption": "Screenshot of the notice on impots.gouv.fr, December 31, 2026.",
+      "caption": "Screenshot of the earlier notice on impots.gouv.fr, December 31, 2026, before it was reworded.",
       "credit": "Direction générale des Finances publiques, screenshot by isitahack.com",
       "rights": "screenshot",
       "source_id": "s001",
