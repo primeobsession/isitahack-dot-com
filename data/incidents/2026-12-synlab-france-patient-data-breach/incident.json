@@ -1,0 +1,116 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-synlab-france-patient-data-breach",
+  "title": "SYNLAB France patient data breach, Dec 2026",
+  "also_called": [
+    "the SYNLAB cyberattack",
+    "fuite de données SYNLAB"
+  ],
+  "subject": {
+    "name": "SYNLAB France",
+    "kind": "health",
+    "about": "SYNLAB is an international network of medical testing laboratories. In France its network has close to 380 sample collection sites.",
+    "about_url": "https://www.synlab.fr/nous-connaitre/decouvrir-synlab/"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-10",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by SYNLAB, Cegedim, Ivanti or any organisation named.",
+  "size": "Large",
+  "size_basis": "The tool served laboratories in SYNLAB's French network, which has close to 380 sample collection sites. SYNLAB has not said how many patients are in the tickets.",
+  "who_is_affected": "Patients of SYNLAB laboratories in France whose details were in old IT support tickets. SYNLAB asks them to be wary of unexpected messages, calls or letters about their health, insurance or bank details.",
+  "known": [
+    {
+      "text": "SYNLAB says an outside attacker downloaded the content of an old IT support ticket portal on December 10, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "SYNLAB says the tickets may include names, email addresses, health data, addresses and phone numbers, and less often social security numbers and bank details.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many patients are affected.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Whether the data has been misused or published.",
+      "question_id": "q003"
+    },
+    {
+      "text": "How the attacker got in."
+    },
+    {
+      "text": "Who was behind it.",
+      "question_id": "q005"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 10",
+      "label": "Data downloaded, SYNLAB says",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Dec 15",
+      "label": "SYNLAB's group body is told",
+      "claim_id": "c005"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "what",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Who uses SM managers, and were they affected?",
+      "group": "users",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is anyone claiming the attack?",
+      "group": "claimed",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "images": [
+    {
+      "id": "notice",
+      "title": "SYNLAB France cybersecurity notice",
+      "alt": "Top of SYNLAB France's web page headed Alerte cybersécurité, dated December 29, 2026",
+      "caption": "Screenshot of SYNLAB France's notice, December 29, 2026. The notice's illustration was removed.",
+      "credit": "SYNLAB France, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "width": 1600,
+      "height": 800,
+      "file": "images/notice.jpg",
+      "sha256": "49d7eef0983ee0aaba53616d78b5a90861352f3484d4d16118db87342d7f27f6"
+    }
+  ],
+  "lead_image": "notice",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null
+}
