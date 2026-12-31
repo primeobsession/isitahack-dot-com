@@ -1,0 +1,5 @@
+question_id,kind,question_text,state,answer_text,label,claim_ids,rumor_type,what_would_settle_it,opened_at,answered_at
+q001,question,Was Equifax Australia hacked?,answered,"Yes, by Equifax's own account an outsider got into credit files, using login details that belong to one of its lending customers. Equifax says nothing suggests its own systems were compromised.",Confirmed,c001;c002,,,2026-12-31T13:30:10-05:00,2026-12-31T13:30:10-05:00
+q002,question,Were Equifax's own systems breached?,answered,Equifax says it has found nothing to suggest so. The access used a lender's login details.,Reported,c002;c001,,,2026-12-31T13:30:10-05:00,2026-12-31T13:30:10-05:00
+q003,question,Are the Pepper Money loan attempts linked to this?,open,,Not established,c007,,A statement from Equifax or an official body saying whether the loan attempts used the accessed files.,2026-12-31T13:30:10-05:00,
+q004,question,How many credit files were accessed?,open,,Not established,c001,,A count from Equifax or the privacy regulator.,2026-12-31T13:30:10-05:00,
