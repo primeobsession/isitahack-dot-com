@@ -9,31 +9,30 @@
     "about": "Mount Alvernia Hospital is a private, not-for-profit acute care hospital in Singapore with 353 beds. It was founded in 1961 by a Catholic order of sisters.",
     "about_url": "https://mtalvernia.sg/about/"
   },
-  "incident_type": "attack",
-  "answer_group": "unclear",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
   "incident_date": "2026-12-26",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Mount Alvernia Hospital.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Mount Alvernia Hospital, Mothership, The Straits Times, Stomp, or anyone else named.",
   "size": "Local",
-  "size_basis": "One private hospital in Singapore. It has not said which systems or how many people are affected.",
-  "who_is_affected": "Not yet known. The hospital has not said whether patients, staff or its services are affected.",
+  "size_basis": "One private hospital in Singapore. It says about 12,300 records of personal information may have been accessed, a preliminary figure.",
+  "who_is_affected": "Patients whose details were in an online services portal. The hospital warns of impersonation and unsolicited calls, emails or messages, and says it will never ask for passwords or verification codes that way.",
   "known": [
     {
-      "text": "The hospital says it is managing an IT security incident and investigating.",
-      "claim_id": "c001"
+      "text": "Mount Alvernia Hospital says there was unauthorised access to an online services portal holding personal information. It became aware on Dec 24, 2026.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "It says about 12,300 records of patients' personal information may have been accessed, on preliminary findings.",
+      "claim_id": "c003"
     }
   ],
   "not_known": [
     {
-      "text": "Whether anyone got into the hospital's systems.",
-      "question_id": "q001"
+      "text": "Who got in, and how.",
+      "question_id": "q004"
     },
     {
-      "text": "Whether patient or staff data was accessed.",
-      "question_id": "q002"
-    },
-    {
-      "text": "Whether patient care or any service is disrupted.",
-      "question_id": "q003"
+      "text": "How many people the records belong to, and the final count."
     }
   ],
   "format_version": 1,
@@ -73,6 +72,14 @@
     {
       "type": "timeline",
       "title": "Timeline"
+    }
+  ],
+  "figures": [
+    {
+      "value": "About 12,300",
+      "label": "Records that may have been accessed",
+      "detail": "Hospital's preliminary figure, Dec 28, 2026",
+      "claim_id": "c003"
     }
   ]
 }
