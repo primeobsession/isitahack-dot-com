@@ -22,7 +22,7 @@
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by Moneris, La Presse, CHCH News, Royal Bank of Canada, Bank of Montreal, Wikipedia or anyone else named.",
   "size": "Large",
   "size_basis": "La Presse reports that 325,000 businesses in Canada deal with Moneris. Moneris says the access affected applications used by a small portion of its merchants; how many businesses or cardholders are affected has not been published.",
-  "who_is_affected": "Businesses that use Moneris online tools, two tools still out on Dec 28 (one sign-in now needs a one-time passcode), and consumers whose card or contact data Moneris says was obtained, in very limited amounts. Cardholders can check statements and query anything unfamiliar.",
+  "who_is_affected": "Businesses that use Moneris online tools, open only 7 a.m. to 10 p.m. ET with some features still missing as of Dec 31, and consumers whose card or contact data Moneris says was obtained, in very limited amounts. Cardholders can check statements.",
   "known": [
     {
       "text": "Moneris says it identified unauthorized access to some of its applications.",
@@ -33,7 +33,7 @@
       "claim_id": "c004"
     },
     {
-      "text": "Moneris says its API, Portal and Merchant Resource Centre are back, the last two with limits; its Go Portal and Tap-to-Pay app were still out on Dec 28.",
+      "text": "Moneris said on Dec 31 that all services it took offline are reachable again, with access limited to 7 a.m. to 10 p.m. ET and some features still being restored.",
       "claim_id": "c015"
     }
   ],
@@ -47,7 +47,7 @@
       "question_id": "q004"
     },
     {
-      "text": "When the remaining services will be back.",
+      "text": "When full access hours and all features will be back.",
       "question_id": "q002"
     }
   ],
