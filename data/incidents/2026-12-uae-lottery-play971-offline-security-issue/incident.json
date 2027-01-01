@@ -1,0 +1,118 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-uae-lottery-play971-offline-security-issue",
+  "title": "UAE Lottery and Play971 platforms offline, Dec 2026",
+  "also_called": [
+    "the UAE Lottery website outage",
+    "the Play971 shutdown"
+  ],
+  "subject": {
+    "name": "UAE Lottery",
+    "kind": "other",
+    "about": "The UAE Lottery is a licensed lottery in the United Arab Emirates, launched in December 2024 and regulated by the General Commercial Gaming Regulatory Authority. Players buy tickets for draws, including a twice-weekly Lucky Day draw.",
+    "about_url": "https://www.thenationalnews.com/news/uae/2026/12/28/uae-lottery-postpones-second-lucky-day-draw-amid-ongoing-website-outage/"
+  },
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "service": {
+    "state": "down",
+    "claim_id": "c004"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-24",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the UAE Lottery, Play971, their operators, the General Commercial Gaming Regulatory Authority or any news outlet named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "Two licensed gaming platforms in the United Arab Emirates are offline. No number of affected players has been published.",
+  "who_is_affected": "People with a UAE Lottery or Play971 account, ticket or open bet. Neither service can be used. Both operators say balances will be honoured in full, and the lottery says tickets for draws during the shutdown remain valid.",
+  "known": [
+    {
+      "text": "The UAE Lottery says it took its platform offline after identifying a potential security issue.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Play971, a betting and gaming platform, says the same about its own platform.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "Both were offline on December 31, and each said the work would take several weeks.",
+      "claim_id": "c004"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether anyone got into either platform.",
+      "question_id": "q001"
+    },
+    {
+      "text": "Whether any player data or money was taken.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Whether the two shutdowns are connected.",
+      "question_id": "q005"
+    }
+  ],
+  "figures": [
+    {
+      "value": "2",
+      "label": "Platforms offline",
+      "detail": "UAE Lottery and Play971",
+      "claim_id": "c004"
+    },
+    {
+      "value": "Dec 26 and 30",
+      "label": "Draws postponed",
+      "detail": "Lucky Day",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "group": "what",
+      "title": "What happened?"
+    },
+    {
+      "type": "claims",
+      "group": "why",
+      "title": "Why did they go offline?"
+    },
+    {
+      "type": "claims",
+      "group": "hack",
+      "title": "Was anyone's account or data affected?"
+    },
+    {
+      "type": "claims",
+      "group": "money",
+      "title": "What about balances and tickets?"
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking"
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "images": [
+    {
+      "id": "abu-dhabi",
+      "title": "Abu Dhabi skyline",
+      "alt": "Towers along the Abu Dhabi waterfront under a blue sky, with small sailing boats on the water",
+      "caption": "The Abu Dhabi skyline in an earlier year. The picture shows the country where the platforms operate, not a place involved in the incident.",
+      "credit": "Wadiia, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Abu_dhabi_skylines_2014.jpg",
+      "width": 1920,
+      "height": 1054,
+      "file": "images/abu-dhabi.jpg",
+      "sha256": "453b60bc4121ce1d070c6e1362281ef8737512bbea892230560b400d24f71e32"
+    }
+  ],
+  "lead_image": "abu-dhabi"
+}
