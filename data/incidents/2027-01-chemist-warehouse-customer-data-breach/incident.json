@@ -1,0 +1,103 @@
+{
+  "title": "Chemist Warehouse customer data breach, Australia and New Zealand",
+  "also_called": [
+    "the Chemist Warehouse hack",
+    "the Chemist Warehouse website outage"
+  ],
+  "subject": {
+    "name": "Chemist Warehouse",
+    "kind": "other",
+    "about": "Chemist Warehouse is a chain of retail pharmacies that merged with the Australian pharmacy company Sigma Healthcare in 2025. It has stores in Australia, New Zealand and other countries.",
+    "about_url": "https://sigmahealthcare.com.au/about-us/"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-29",
+  "service": {
+    "state": "down",
+    "claim_id": "c005"
+  },
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Chemist Warehouse, Sigma Healthcare, 1News, Nine, the Otago Daily Times, the New Zealand Herald, RNZ, EFTM or anyone else named.",
+  "size": "Large",
+  "size_basis": "A large pharmacy chain whose website is offline. The company says about 4,300 customers in Australia and New Zealand had some details accessed.",
+  "who_is_affected": "About 4,300 customers in Australia and New Zealand, by the company's count, whose online card payments had been declined. The company says it will contact each of them. The website was offline when we last checked.",
+  "known": [
+    {
+      "text": "Chemist Warehouse says about 4,300 customers in Australia and New Zealand had some personal details accessed.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The company says the data included the last four digits and expiry dates of cards used in declined online payments.",
+      "claim_id": "c003"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who accessed the data, and how.",
+      "question_id": "q005"
+    },
+    {
+      "text": "When the access began.",
+      "question_id": "q006"
+    },
+    {
+      "text": "When the website will be back."
+    }
+  ],
+  "figures": [
+    {
+      "value": "About 4,300",
+      "label": "Customers affected",
+      "detail": "By the company's count",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Dec 29",
+      "label": "Breach shut down",
+      "detail": "By the company's account",
+      "claim_id": "c002"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "group": "what",
+      "title": "What happened?"
+    },
+    {
+      "type": "claims",
+      "group": "data",
+      "title": "What data was accessed?"
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking"
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "format_version": 1,
+  "slug": "2027-01-chemist-warehouse-customer-data-breach",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "images": [
+    {
+      "title": "A Chemist Warehouse store in Western Australia",
+      "alt": "A yellow and blue shopfront with large Chemist Warehouse discount chemist signs and a sliding glass entrance",
+      "caption": "A Chemist Warehouse store in Cannington, Western Australia, in January 2024. The incident concerns online records, not this store.",
+      "credit": "Samuel Wiki, CC0, via Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chemist_Warehouse,_Cannington_South.jpg",
+      "id": "store",
+      "width": 1920,
+      "height": 1280,
+      "file": "images/store.jpg",
+      "sha256": "70c094da5589b107c25ef6a9e1a6707ffce0dcbb59ac85ade8fc145287735153",
+      "rights": "licensed"
+    }
+  ],
+  "lead_image": "store"
+}
