@@ -18,10 +18,10 @@
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by ICICI Bank, State Bank of India, Bank of Baroda, Punjab National Bank or any organisation named.",
   "size": "Large",
   "size_basis": "A major Indian bank whose app and net banking people use daily. How many customers were affected is not known.",
-  "who_is_affected": "ICICI Bank customers. The bank is reported saying net banking is working again, with no word on the iMobile app. If a payment looks unfinished, check your statement before paying again, and reach the bank only through its own website, app or the number on your card.",
+  "who_is_affected": "ICICI Bank customers. The bank said on January 1, 2027 that its digital banking services are fully working again. If a payment looks unfinished, check your statement before paying again, and reach the bank only through its own website, app or the number on your card.",
   "service": {
-    "state": "partly-back",
-    "claim_id": "c011"
+    "state": "back",
+    "claim_id": "c012"
   },
   "known": [
     {
@@ -35,7 +35,7 @@
   ],
   "not_known": [
     {
-      "text": "What the internal technical issue was, whether the iMobile app is working again, and whether anyone outside the bank will confirm that no attack was involved.",
+      "text": "What the internal technical issue was, and whether anyone outside the bank will confirm that no attack was involved.",
       "question_id": "q001"
     }
   ],
