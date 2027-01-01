@@ -14,8 +14,8 @@
   "incident_type": "outage",
   "answer_group": "unclear",
   "service": {
-    "state": "partly-back",
-    "claim_id": "c009"
+    "state": "back",
+    "claim_id": "c012"
   },
   "incident_date": "2026-12-22",
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by BGL BNP Paribas, BNP Paribas, Spuerkeess, Caixa Geral de Depósitos, Argenta, L'essentiel, RTL Today, Delano, Wikipedia or anyone else named.",
@@ -40,9 +40,6 @@
     {
       "text": "Whether any money or customer data was taken.",
       "question_id": "q003"
-    },
-    {
-      "text": "Whether the mobile app and full service are back. L'essentiel reports the app returned on the evening of Dec 23; the bank has not been shown to say so."
     }
   ],
   "figures": [],
