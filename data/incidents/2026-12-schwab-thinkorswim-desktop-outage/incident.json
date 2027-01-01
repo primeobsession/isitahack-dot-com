@@ -23,7 +23,7 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "Schwab is one of the largest US brokerages, and its desktop trading application was out for more than a day for the active traders who use it. Schwab has not said how many clients were affected; its website, app and the web and mobile versions of thinkorswim kept working.",
-  "who_is_affected": "Schwab clients who trade with the thinkorswim Desktop application. Schwab says they can use thinkorswim on the web or mobile, schwab.com or the Schwab app, which kept working, and that client assets are safe.",
+  "who_is_affected": "Schwab clients who trade with the thinkorswim Desktop application, which Schwab is reported to say was restored on Dec 31, 2026. During the outage it pointed them to thinkorswim on the web or mobile, schwab.com or the Schwab app.",
   "known": [
     {
       "text": "thinkorswim Desktop stopped working on Dec 16, 2026, and was still out more than 24 hours later.",
@@ -42,10 +42,6 @@
     {
       "text": "What the activity Schwab found was, and whether anyone got into its systems.",
       "question_id": "q001"
-    },
-    {
-      "text": "Whether thinkorswim Desktop is fully back for every client. It was being restored in stages from Dec 17, 2026, and users reported new problems on Dec 21.",
-      "question_id": "q002"
     },
     {
       "text": "Whether any client data was involved, and how many clients were affected.",
@@ -121,5 +117,9 @@
       "type": "timeline",
       "title": "Timeline of the thinkorswim outage"
     }
-  ]
+  ],
+  "service": {
+    "state": "back",
+    "claim_id": "c011"
+  }
 }
