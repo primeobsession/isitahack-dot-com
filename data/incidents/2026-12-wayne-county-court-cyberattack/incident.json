@@ -18,7 +18,7 @@
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Third Judicial Circuit Court of Michigan, Wayne County or any news outlet named.",
   "size": "Local",
   "size_basis": "It is one court, the circuit court for Wayne County, and the people who deal with it.",
-  "who_is_affected": "People with business before the Wayne County Circuit Court. Its website, phones and court email were down on December 30, 2026. The court is closed for a holiday break and officials say it reopens on January 4.",
+  "who_is_affected": "People with business before the court. It is closed to non-essential business on Jan 4 and plans to reopen for most business on Jan 5. Trial jurors for Jan 4 to 15 need not report. The County Clerk's Office takes in-person filings from Jan 4. Updates: thirdcircuitcourtmi.gov.",
   "service": {
     "state": "down",
     "claim_id": "c002"
@@ -53,8 +53,8 @@
       "claim_id": "c001"
     },
     {
-      "value": "Jan 4",
-      "label": "Court due to reopen",
+      "value": "Jan 5",
+      "label": "Court plans to reopen for most business",
       "claim_id": "c003"
     }
   ],
