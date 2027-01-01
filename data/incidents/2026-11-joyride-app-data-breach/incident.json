@@ -1,7 +1,7 @@
 {
   "format_version": 1,
   "slug": "2026-11-joyride-app-data-breach",
-  "title": "JoyRide app data breach claim, Nov 2026",
+  "title": "JoyRide app data breach, Nov 2026",
   "also_called": [
     "the JoyRide data breach",
     "the JoyRide PH hack"
@@ -29,37 +29,37 @@
     }
   ],
   "incident_type": "breach",
-  "answer_group": "hack-reported",
-  "status": "resolved",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
   "incident_date": "2026-11-18",
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by JoyRide, the Philippine Department of Transportation, the Department of Information and Communications Technology, Lawyers for Commuters Safety and Protection, Deep Web Konek, Daily Tribune, Bilyonaryo News Channel, PhilNews, ManilaShaker, Bombo Radyo, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "JoyRide is a ride-booking app used across the Philippines, and a group claims it took 20.5 million customer profiles and 420,567 driver registrations. JoyRide has not confirmed those figures or said how many people were affected.",
-  "who_is_affected": "People who have used JoyRide as passengers, and drivers and riders who signed up with it, if the group's claim is true. The app is still working. Never share a one-time password, and be wary of texts, calls or messages about the breach.",
+  "size_basis": "JoyRide is a ride-booking app used across the Philippines. It says customer and driver data was posted online but gives no number; a group claims 20.5 million customer profiles and 420,567 driver registrations.",
+  "who_is_affected": "JoyRide customers and drivers. JoyRide says some of their data was posted online and that it cannot rule out that other users' data was accessed too. Never share a one-time password, PIN or password, and be wary of messages asking for money or personal details.",
   "known": [
     {
-      "text": "JoyRide says it was the target of a cybersecurity incident that may have compromised certain data, and is investigating.",
-      "claim_id": "c001"
+      "text": "JoyRide says some customer and driver data was posted online after a security setting in its app let it be accessed, and that it fixed this on Nov 18, 2026.",
+      "claim_id": "c012"
     },
     {
-      "text": "JoyRide says it is working with government authorities and cybersecurity experts, and will notify everyone affected directly once its investigation is complete.",
-      "claim_id": "c006"
+      "text": "It says it emailed on Nov 20 the people whose data it had confirmed was affected, and cannot rule out that others were affected too.",
+      "claim_id": "c012"
     },
     {
-      "text": "By Nov 28, 2026, JoyRide had not said how many people were affected or what data, if any, was exposed.",
-      "claim_id": "c002"
+      "text": "It says it reported the incident to the National Privacy Commission.",
+      "claim_id": "c013"
     }
   ],
   "not_known": [
     {
-      "text": "Whether anyone got into JoyRide's systems, and how.",
-      "question_id": "q004"
+      "text": "How many people were affected, and which details were exposed.",
+      "question_id": "q002"
     },
     {
-      "text": "Whether the 20.5 million customer profiles and 420,567 driver registrations the group claims are genuine and came from JoyRide.",
+      "text": "Whether the 20.5 million customer profiles and 420,567 driver registrations the group claims are genuine.",
       "question_id": "q002"
     },
     {
@@ -81,10 +81,10 @@
       "claim_id": "c003"
     },
     {
-      "value": "Nov 19",
-      "label": "JoyRide confirms an incident",
-      "detail": "2026; it says data may have been compromised",
-      "claim_id": "c001"
+      "value": "Nov 18",
+      "label": "JoyRide learns data was posted",
+      "detail": "2026, by its own Dec 18 advisory",
+      "claim_id": "c012"
     }
   ],
   "sections": [
