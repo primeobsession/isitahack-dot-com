@@ -1,0 +1,4 @@
+question_id,kind,question_text,state,answer_text,label,claim_ids,rumor_type,what_would_settle_it,opened_at,answered_at
+q001,question,Was Auckland Airport hacked?,answered,"Yes, by its own account: someone illegally accessed its duty-free pickup service, The Collection Point, through a retailer's account. About 9,400 customers' details may have been seen.",Confirmed,c001;c002,,,2026-12-31T19:38:06-05:00,2026-12-31T19:38:06-05:00
+q002,question,Were card details taken in the Auckland Airport breach?,answered,The airport says no bank account or credit card details were exposed. Nobody outside it has checked.,Reported,c003,,,2026-12-31T19:38:06-05:00,2026-12-31T19:38:06-05:00
+q003,question,Who was behind the Auckland Airport breach?,answered,Nobody has been named.,Not established,c007,,A finding by police or the airport.,2026-12-31T19:38:06-05:00,2026-12-31T19:38:06-05:00
