@@ -1,0 +1,107 @@
+{
+  "format_version": 1,
+  "slug": "2027-01-bank-of-maharashtra-zero-balance-glitch",
+  "title": "Bank of Maharashtra zero balances on salary day, Jan 2027",
+  "also_called": [
+    "the Mantralaya zero balance issue",
+    "the Mantralaya salary account glitch"
+  ],
+  "subject": {
+    "name": "Bank of Maharashtra",
+    "kind": "finance",
+    "about": "Bank of Maharashtra is an Indian public sector bank with its head office in Pune. It offers deposits, loans and digital banking to individuals, companies, small businesses and non-resident Indians.",
+    "about_url": "https://bankofmaharashtra.bank.in/about-us"
+  },
+  "incident_type": "outage",
+  "answer_group": "no-sign-of-hack",
+  "service": {
+    "state": "back",
+    "claim_id": "c004"
+  },
+  "lead_image": "bank-of-maharashtra-pune-branch",
+  "status": "monitoring",
+  "incident_date": "2027-01-01",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Bank of Maharashtra, the Government of Maharashtra, the Reserve Bank of India, Free Press Journal, Oneindia, Gujarat Samachar, Siasat, Zoom News, The Week or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Local",
+  "size_basis": "One bank's salary accounts, reported among government employees in Mumbai. No wider effect has been established.",
+  "who_is_affected": "Maharashtra government employees with Bank of Maharashtra salary accounts at the Mantralaya branch in Mumbai. The problem is reported fixed; anyone still seeing a wrong balance can check with the bank.",
+  "known": [
+    {
+      "text": "Employees in Mumbai saw zero balances on January 1 after salary messages.",
+      "claim_id": "c001"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether anyone outside the bank has checked its explanation."
+    },
+    {
+      "text": "How many accounts were affected."
+    },
+    {
+      "text": "Why the end-of-day processing ran late.",
+      "question_id": "q004"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Jan 1",
+      "label": "Zero balances reported",
+      "detail": "Salary day",
+      "claim_id": "c001"
+    }
+  ],
+  "images": [
+    {
+      "id": "bank-of-maharashtra-pune-branch",
+      "title": "Bank of Maharashtra's Pune main branch",
+      "file": "images/bank-of-maharashtra-pune-branch.jpg",
+      "alt": "A large blue and white office building with a Bank of Maharashtra sign along its roof, seen from across a road with trees, a lorry and motorbikes in front.",
+      "caption": "Bank of Maharashtra's main branch in Pune, photographed in 2023. The zero balances were reported at a branch in Mumbai.",
+      "credit": "DesiBoy101, CC BY 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bank_of_Maharashtra_Pune_Main_branch.jpg",
+      "sha256": "d9f54560d252c9150ba45e0ad4fe5e25735d436c45753c295d3b0f9ce18ebde2",
+      "width": 1280,
+      "height": 720
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "group": "what",
+      "title": "What happened?"
+    },
+    {
+      "type": "claims",
+      "group": "cause",
+      "title": "What does the bank say caused it?"
+    },
+    {
+      "type": "claims",
+      "group": "back",
+      "title": "Is it fixed?"
+    },
+    {
+      "type": "claims",
+      "group": "fear",
+      "title": "Why did people think of a hack?"
+    },
+    {
+      "type": "claims",
+      "group": "open",
+      "title": "What is not known?"
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking"
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ]
+}

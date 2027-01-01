@@ -1,0 +1,4 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-12-31,,,stated,"The bank's end-of-day processing runs long, by the bank's account",c002,
+t002,2027-01-01,,Morning,stated,Employees at Mantralaya find zero balances after salary messages,c001,
+t003,2027-01-01,,Afternoon,stated,The problem is reported fixed,c004,
