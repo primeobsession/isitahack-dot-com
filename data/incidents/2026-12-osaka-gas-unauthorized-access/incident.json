@@ -31,8 +31,8 @@
   "incident_type": "attack",
   "answer_group": "hack-stated",
   "service": {
-    "state": "down",
-    "claim_id": "c002"
+    "state": "partly-back",
+    "claim_id": "c015"
   },
   "status": "monitoring",
   "incident_date": "2026-12-03",
@@ -41,8 +41,8 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "Osaka Gas supplies city gas across the Kansai region. Its stopped household service My Osaka Gas has about 1.79 million registrations, and five business services are also down. The company says information on 1,816 business accounts leaked.",
-  "who_is_affected": "Household and business users of Osaka Gas's stopped online services. Information on 1,816 business-portal accounts leaked, and more may have, by the company's account. Gas and power keep flowing, it says. It has set up a phone line.",
+  "size_basis": "Osaka Gas supplies city gas across the Kansai region. Nine online services were stopped, including the household service My Osaka Gas, which has about 1.79 million registrations. The company says information on 1,816 business accounts leaked.",
+  "who_is_affected": "Household and business users of the online services Osaka Gas stopped; we have not been able to read whether My Osaka Gas has restarted. Information on 1,816 business-portal accounts leaked, and more may have, by the company's account. Gas and power keep flowing, it says. It has set up a phone line.",
   "known": [
     {
       "text": "Osaka Gas says a third party gained unauthorised access to its systems, which it found on Dec 3, 2026.",
@@ -53,7 +53,7 @@
       "claim_id": "c011"
     },
     {
-      "text": "It has stopped nine online services for households and businesses, including My Osaka Gas, with no restart date.",
+      "text": "On Dec 4, 2026 it stopped nine online services for households and businesses, including My Osaka Gas.",
       "claim_id": "c002"
     },
     {
@@ -83,7 +83,7 @@
       "question_id": "q006"
     },
     {
-      "text": "When the stopped services will restart."
+      "text": "Whether My Osaka Gas and the other services stopped on Dec 4 are all back."
     },
     {
       "text": "Whether it is connected to the unauthorised access announced the same day by Chubu Electric Power Miraiz and Hokuriku Electric Power.",
