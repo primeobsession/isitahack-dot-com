@@ -14,23 +14,26 @@
   "answer_group": "hack-stated",
   "incident_date": "2026-12-31",
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by the State Digital Solutions Agency, the Government of Lithuania, LRT, Tie 2 or anyone else named.",
-  "size": "Large",
-  "size_basis": "A national government platform. The agency says personal codes and contact details may have been accessed, and has not said how many people are concerned.",
-  "who_is_affected": "People and company users whose details are held on the Electronic Government Gateway. The agency says they need not take extra steps, but should watch for scam messages.",
+  "size": "Nation-level",
+  "size_basis": "A national government platform. The agency says the data of 2.9 million users, people and organisations, was taken.",
+  "who_is_affected": "People and organisations registered as users of the Electronic Government Gateway: 2.9 million of them, the agency says. It says the data is not enough to sign in to online banking or gateway accounts, and asks people to be wary of unexpected calls, emails and texts.",
   "known": [
     {
-      "text": "The State Digital Solutions Agency says someone got into the platform without permission, which it detected on December 31.",
+      "text": "The State Digital Solutions Agency says intruders got into the platform on December 31.",
       "claim_id": "c001"
     },
     {
-      "text": "It says names, contact details, personal codes and company names may have been accessed.",
+      "text": "It says the data of 2.9 million users, people and organisations, was taken.",
+      "claim_id": "c007"
+    },
+    {
+      "text": "It says the data taken includes names, dates of birth, personal codes and company names and codes.",
       "claim_id": "c002"
     }
   ],
   "not_known": [
     {
-      "text": "How many people's data was accessed, and whether it was copied.",
-      "question_id": "q003"
+      "text": "How many of the 2.9 million users are people rather than organisations."
     },
     {
       "text": "Who did it.",
@@ -38,6 +41,12 @@
     }
   ],
   "figures": [
+    {
+      "value": "2.9 million",
+      "label": "Users whose data was taken",
+      "detail": "The agency's figure: people and organisations",
+      "claim_id": "c007"
+    },
     {
       "value": "December 31",
       "label": "Day the access was detected",
