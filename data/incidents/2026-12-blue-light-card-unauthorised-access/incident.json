@@ -1,0 +1,103 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-blue-light-card-unauthorised-access",
+  "title": "Blue Light Card website and app taken offline after unauthorised access, UK, Dec 2026",
+  "also_called": [
+    "the Blue Light Card hack",
+    "the Blue Light Card outage"
+  ],
+  "subject": {
+    "name": "Blue Light Card",
+    "kind": "online-service",
+    "about": "Blue Light Card is a UK discount service for emergency services, NHS and social care workers and the armed forces. Members register online or in its app and use it for discounts online and in shops.",
+    "about_url": "https://discovermybenefits.mod.gov.uk/army/service-benefits/blue-light-card"
+  },
+  "incident_type": "attack",
+  "answer_group": "hack-reported",
+  "service": {
+    "state": "down",
+    "claim_id": "c001"
+  },
+  "lead_image": "blue-light-card-offline-notice",
+  "status": "monitoring",
+  "incident_date": "2026-12-31",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Blue Light Card, the Ministry of Defence, Skint Dad, Tesco, Facebook or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "A discount service used across the UK, with more than 3.6 million members by a Ministry of Defence page. How many are affected beyond losing access is not known.",
+  "who_is_affected": "Members, who cannot log in to the website or app. Some say they cannot use money loaded onto supermarket gift cards. Be wary of unexpected emails, texts or calls asking for passwords or payment details.",
+  "known": [
+    {
+      "text": "The website and app were offline on January 1, 2027.",
+      "claim_id": "c001"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether personal or payment details were accessed.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Who got in, and how."
+    },
+    {
+      "text": "When the service will return.",
+      "question_id": "q004"
+    }
+  ],
+  "figures": [
+    {
+      "value": "3.6 million+",
+      "label": "Members",
+      "detail": "Ministry of Defence page, undated",
+      "claim_id": "c007"
+    }
+  ],
+  "images": [
+    {
+      "sha256": "42ac7753547909ed4c592d06932eacece824b1bc2a1e424f2150b99c91679d1a",
+      "id": "blue-light-card-offline-notice",
+      "title": "Blue Light Card's offline notice",
+      "file": "images/blue-light-card-offline-notice.jpg",
+      "alt": "A blue page with the Blue Light Card name and the words: Blue Light Card is temporarily offline.",
+      "caption": "Screenshot of Blue Light Card's notice, January 1, 2027.",
+      "credit": "Blue Light Card, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "width": 1600,
+      "height": 800
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "group": "what",
+      "title": "What happened?"
+    },
+    {
+      "type": "claims",
+      "group": "open",
+      "title": "Was member data taken?"
+    },
+    {
+      "type": "claims",
+      "group": "members",
+      "title": "What does it mean for members?"
+    },
+    {
+      "type": "claims",
+      "group": "scale",
+      "title": "How many people use it?"
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking"
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ]
+}
