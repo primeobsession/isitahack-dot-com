@@ -16,20 +16,20 @@
   "answer_group": "hack-stated",
   "incident_date": "2026-12-23",
   "service": {
-    "state": "down",
-    "claim_id": "c010"
+    "state": "partly-back",
+    "claim_id": "c018"
   },
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by the City of Kraków, CSIRT NASK, or anyone else named.",
   "size": "Local",
   "size_basis": "One city’s administration and its app. The city has not said how many people use the services that are off.",
-  "who_is_affected": "Residents dealing with Kraków City Hall: since Dec 28, 2026, limits on documents, payments, email and phone, and most civil registry services, including birth registration, suspended. mKraków users cannot pay for parking or buy or show periodic tickets in the app; tickets bought there stay valid.",
+  "who_is_affected": "Residents dealing with Kraków City Hall: many services have been off or limited since December 2026. Some were back by December 30, including birth registration. Parking cannot be paid in mKraków; periodic tickets work in the separate Karta Krakowska app.",
   "known": [
     {
       "text": "The city says a cyberattack hit the city hall’s IT infrastructure on Dec 23 and 24, 2026.",
       "claim_id": "c009"
     },
     {
-      "text": "It has disconnected its systems from the internet, and most electronic services for residents are unavailable.",
+      "text": "On December 27 the city said it had disconnected its systems from the internet and most electronic services were unavailable.",
       "claim_id": "c010"
     },
     {
@@ -43,7 +43,7 @@
       "question_id": "q004"
     },
     {
-      "text": "When the services will be restored."
+      "text": "When all services will be restored."
     },
     {
       "text": "Whether residents' personal data was involved. The city says it cannot rule that out.",
