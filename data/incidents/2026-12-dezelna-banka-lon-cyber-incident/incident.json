@@ -1,0 +1,109 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-dezelna-banka-lon-cyber-incident",
+  "title": "Deželna banka Slovenije and Hranilnica LON cyber incidents, Dec 2026",
+  "also_called": [
+    "the DBS bank cyberattack in Slovenia",
+    "the Hranilnica LON outage"
+  ],
+  "subject": {
+    "name": "Deželna banka",
+    "kind": "finance",
+    "about": "Deželna banka Slovenije (DBS) is a Slovenian bank that serves households, businesses and farmers through a network of branches across the country.",
+    "about_url": "https://www.dbs.si/o-banki"
+  },
+  "incident_type": "attack",
+  "answer_group": "hack-reported",
+  "incident_date": "2026-12-27",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Deželna banka Slovenije, Hranilnica LON, RTV Slovenija, Delo, N1 or anyone else named.",
+  "size": "Regional",
+  "size_basis": "Two Slovenian institutions stopped online and mobile banking, and DBS also stopped branch and cash machine services for a time. DBS is a smaller national bank; how many customers were affected is not public.",
+  "who_is_affected": "Customers of DBS and Hranilnica LON. DBS online and mobile banking were still unavailable in its latest notice of December 30, but cards and Flik worked. LON customers must activate online and mobile banking again through Rekono. LON will never ask for passwords or PINs, it says.",
+  "service": {
+    "state": "partly-back",
+    "claim_id": "c003"
+  },
+  "known": [
+    {
+      "text": "DBS reported a cyber security incident and said it had contained it.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "As of December 30, DBS branches and cash machines were working again, but its online and mobile banking were not.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "LON’s online and mobile banking were available again on December 30.",
+      "claim_id": "c004"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether anyone got into either institution’s systems, and whether any data was taken.",
+      "question_id": "q001"
+    },
+    {
+      "text": "Whether the two incidents are connected.",
+      "question_id": "q004"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 27",
+      "label": "Online banking stops",
+      "detail": "Sunday, 2026",
+      "claim_id": "c002"
+    },
+    {
+      "value": "Dec 30",
+      "label": "DBS branches and LON online return",
+      "detail": "2026",
+      "claim_id": "c003"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "group": "event",
+      "title": "What happened?"
+    },
+    {
+      "type": "claims",
+      "group": "service",
+      "title": "What is working again?"
+    },
+    {
+      "type": "claims",
+      "group": "safety",
+      "title": "Are money and data safe?"
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking"
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "lead_image": "dbs-notice",
+  "images": [
+    {
+      "id": "dbs-notice",
+      "title": "DBS notice about the cyber incident",
+      "alt": "The top of the DBS website with the headline of its notice that the cyber incident was contained.",
+      "caption": "Screenshot of Deželna banka Slovenije’s notice, December 30, 2026 (picture below the headline removed).",
+      "credit": "Deželna banka Slovenije, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "file": "images/dbs-notice.jpg",
+      "sha256": "38dab51fc63acbb774fedfb71e43fb939f1e544ae069ec8e42ab0e3ab01f1bf4",
+      "width": 1600,
+      "height": 800
+    }
+  ]
+}
