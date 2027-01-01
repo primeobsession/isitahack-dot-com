@@ -1,7 +1,7 @@
 {
   "format_version": 1,
   "slug": "2026-12-a2a-cyberattack-website-app-outage",
-  "title": "A2A cyberattack attempt and website and app outage, Italy, Dec 2026",
+  "title": "A2A cyberattack, customer data theft and app outage, Italy, Dec 2026",
   "also_called": [
     "the A2A hacker attack",
     "the MyA2A app outage"
@@ -12,37 +12,40 @@
     "about": "A2A is an Italian utility company. It distributes electricity, gas, drinking water and district heating, and serves households and businesses.",
     "about_url": "https://www.gruppoa2a.it/en/about-us"
   },
-  "incident_type": "attack",
+  "incident_type": "breach",
   "answer_group": "hack-stated",
   "incident_date": "2026-12-24",
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by A2A, Radio Bruno Brescia, Bresciaoggi, Giornale di Brescia, Cyber Security 360, QuiBrescia, Il Fatto Quotidiano, Nexi or anyone else named.",
   "size": "Large",
   "size_basis": "A2A is a large Italian utility, and its website, customer area and app were all out. No number of affected customers has been given.",
-  "who_is_affected": "A2A customers who use a2a.it, the customer area or the MyA2A app. A2A's first notice also listed the Emoving app and online customer desks; its Dec 26 wording drops them without saying they are back. No report says electricity or gas supply was interrupted.",
+  "who_is_affected": "Customers who use a2a.it, the customer area or the MyA2A app, and some customers whose personal data A2A says was taken; no number has been given. No report says electricity or gas supply was interrupted.",
   "service": {
     "state": "down",
     "claim_id": "c007"
   },
   "known": [
     {
-      "text": "A2A says it closed its website and MyA2A app, unavailable since Dec 24, 2026, as a precaution after an attempted cyberattack.",
+      "text": "A2A says it closed its website and MyA2A app, unavailable since Dec 24, 2026, as a precaution after a cyberattack.",
       "claim_id": "c007"
     },
     {
       "text": "A2A says it found unauthorised activity on some servers behind its website, customer area and app.",
       "claim_id": "c008"
+    },
+    {
+      "text": "A2A has told customers that personal data of some of them was taken, including contact details, tax codes and encrypted passwords.",
+      "claim_id": "c009"
     }
   ],
   "not_known": [
     {
-      "text": "Whether customer data was accessed or taken.",
-      "question_id": "q002"
+      "text": "How many customers' data was taken."
     },
     {
       "text": "When the website and app will be back."
     },
     {
-      "text": "What kind of attack it was and who was behind it."
+      "text": "How the attackers got in and who they are."
     }
   ],
   "figures": [
