@@ -25,7 +25,7 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "A learning system used by universities in many countries was taken offline; Blackboard said on Dec 28, 2026 that it was restored apart from a small number of customers. Blackboard says more than 980 institutions use it; how many were affected has not been said.",
+  "size_basis": "A learning system used by universities in many countries was taken offline; Blackboard said on Dec 28, 2026 that it was restored apart from a small number of customers. Blackboard says more than 980 institutions use it; it says seven customers' systems were accessed without authorisation.",
   "who_is_affected": "Students and teachers at institutions that use Blackboard LMS. Check your school's own notices about exams and deadlines. Blackboard says some institutions must change their sign-in settings before access returns, and warns people to watch for phishing messages.",
   "known": [
     {
@@ -33,8 +33,8 @@
       "claim_id": "c039"
     },
     {
-      "text": "Blackboard says data at a limited number of institutions was reached without authorisation.",
-      "claim_id": "c040"
+      "text": "Blackboard says someone got into the systems of seven customers, in Spain, Bahrain, France, the Netherlands, the UK and Ireland.",
+      "claim_id": "c066"
     },
     {
       "text": "Blackboard said on Dec 28, 2026 that its system was restored except for a small number of customers hit by the security incident.",
@@ -52,6 +52,12 @@
     }
   ],
   "figures": [
+    {
+      "value": "7",
+      "label": "Customers whose systems were accessed",
+      "detail": "Blackboard's count as of Dec 29, 2026",
+      "claim_id": "c066"
+    },
     {
       "value": "980+",
       "label": "Institutions that use Blackboard LMS",
