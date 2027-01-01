@@ -18,16 +18,16 @@
   "incident_date": "2026-12-31",
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by ASN Bank, Ayvens Bank, NIBC, BNG Bank, the National Cyber Security Centre, NOS, Hart van Nederland, ANP, Rabobank, De Nederlandsche Bank or Security.NL.",
   "size": "Large",
-  "size_basis": "ASN Bank says it serves three million customers. It has stopped new accounts and insurance. Existing customers can pay and save, the bank says, but some service functions are off.",
-  "who_is_affected": "People who want to open an account or take out insurance with ASN Bank cannot for now. Existing customers can pay and reach savings, the bank says, but cannot for now change a PIN or daily limits, and are reported unable to set up the app on a new phone.",
+  "size_basis": "ASN Bank says it serves three million customers. Neither new nor existing customers can open new accounts or take out new insurance for now. Paying still works, the bank says, but some service functions are off.",
+  "who_is_affected": "People who want to open an account or take out insurance with ASN Bank, including existing customers, cannot for now. Paying and transfers still work, the bank says, but it has switched off functions such as changing daily limits and setting up the app on a new phone.",
   "known": [
     {
       "text": "ASN Bank says new customers cannot open payment or savings accounts, or take out insurance, for now.",
       "claim_id": "c001"
     },
     {
-      "text": "ASN Bank says it has also switched off some service functions for existing customers, such as changing a PIN or daily limits.",
-      "claim_id": "c012"
+      "text": "ASN Bank says existing customers also cannot open new accounts, change daily limits or set up the app on a new phone for now.",
+      "claim_id": "c016"
     },
     {
       "text": "The bank says the reason is a continuing threat of cybercrime aimed at getting into its systems.",
