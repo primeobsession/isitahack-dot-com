@@ -1,0 +1,5 @@
+question_id,kind,question_text,state,answer_text,label,claim_ids,rumor_type,what_would_settle_it,opened_at,answered_at
+q001,question,Was Blue Light Card hacked?,answered,"Yes, according to a company statement quoted by one outlet: Blue Light Card said it had identified unauthorised access to its systems and took its website and app offline. Who did it and whether member data was accessed is not known.",Reported,c002;c001,,,2027-01-01T11:32:59-05:00,2027-01-01T11:32:59-05:00
+q002,question,Were Blue Light Card members’ details or bank cards taken?,open,,,,,"A statement from Blue Light Card, or a notice from the UK Information Commissioner, saying what was accessed.",2027-01-01T11:32:59-05:00,
+q003,question,Can I still use my Blue Light Card supermarket gift cards?,open,,,,,Blue Light Card saying what happens to balances and unsent cards.,2027-01-01T11:32:59-05:00,
+q004,question,When will the Blue Light Card website and app be back?,open,,,,,"The website and app opening again, or a date from the company.",2027-01-01T11:32:59-05:00,
