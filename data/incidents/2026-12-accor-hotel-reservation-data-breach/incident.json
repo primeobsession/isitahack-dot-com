@@ -1,0 +1,102 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-accor-hotel-reservation-data-breach",
+  "title": "Accor hotel reservation data breach, Dec 2026",
+  "also_called": [
+    "the ALL Accor security incident"
+  ],
+  "subject": {
+    "name": "Accor",
+    "kind": "other",
+    "about": "Accor is an international hotel group whose brands include ibis, Novotel, Mercure and Sofitel.",
+    "about_url": "https://group.accor.com/en/group"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-28",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Accor, ibis, Novotel, Mercure, Sofitel, Cyberattaque.org, Danny the Deal Guru, FlyerTalk or anyone else named.",
+  "size": "Large",
+  "size_basis": "A large international hotel group says booking data was accessed. It describes the number of reservations as limited and has given no figure.",
+  "who_is_affected": "People whose reservations Accor says were accessed; it is writing to them. Be wary of emails, calls or WhatsApp messages asking for payment, even if they quote real booking details, and check with the hotel using contacts from its official website.",
+  "known": [
+    {
+      "text": "Accor told customers that hotel reservation data was accessed without permission on December 28 and 29, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Accor says the data can include names, contact details, loyalty numbers, stay details and some payment information.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many people or reservations are affected.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Who accessed the data, and whether it was copied."
+    },
+    {
+      "text": "Whether reported scam messages come from this incident.",
+      "question_id": "q003"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 28–29",
+      "label": "Unauthorized access",
+      "detail": "2026, by Accor's account",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "group": "what",
+      "title": "What happened?"
+    },
+    {
+      "type": "claims",
+      "group": "data",
+      "title": "What data was accessed?"
+    },
+    {
+      "type": "claims",
+      "group": "response",
+      "title": "What has Accor done?"
+    },
+    {
+      "type": "claims",
+      "group": "scams",
+      "title": "Are there scam messages?"
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking"
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "lead_image": "ibis-hotel-berlin",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "images": [
+    {
+      "id": "ibis-hotel-berlin",
+      "file": "images/ibis-hotel-berlin.jpg",
+      "title": "An ibis hotel in Berlin",
+      "alt": "A tall hotel building on a city street with ibis and ibis budget signs along its roof.",
+      "caption": "An ibis hotel in Berlin, one of Accor's brands, photographed in 2024. Accor has not said which hotels' reservations were affected; this one is not known to be involved.",
+      "credit": "Rkoster, CC BY 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ibis_Berlin_Kurf%C3%BCrstendamm.jpg",
+      "sha256": "e1e56a909d9903a37d8b55b4278ad066040aacaf68869472364bffdb145050b9",
+      "width": 1920,
+      "height": 1440
+    }
+  ]
+}
