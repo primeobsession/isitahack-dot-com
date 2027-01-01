@@ -1,0 +1,103 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-otp-banka-croatia-data-access",
+  "title": "OTP banka client data accessed, Croatia, Dec 2026",
+  "also_called": [
+    "the OTP banka cyberattack",
+    "the OTP banka data breach"
+  ],
+  "subject": {
+    "name": "OTP banka",
+    "kind": "finance",
+    "about": "OTP banka is a bank in Croatia and part of Hungary's OTP Bank group. People use it for accounts, cards and online and mobile banking.",
+    "about_url": "https://en.wikipedia.org/wiki/OTP_Bank"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-29",
+  "service": {
+    "state": "down",
+    "claim_id": "c003"
+  },
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by OTP banka, Privredna banka Zagreb, Konzum, the Croatian National Cyber Security Centre or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "A bank serving clients in Croatia. The bank has not said how many clients' data was accessed.",
+  "who_is_affected": "Some OTP banka clients. The bank says names, email and postal addresses and mobile numbers were accessed. It warns of calls, texts and emails posing as the bank, and says it never asks for PINs, passwords or one-time codes.",
+  "known": [
+    {
+      "text": "OTP banka says it recorded unauthorised access to some client data on December 29.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The bank says names, email and postal addresses and mobile numbers were affected.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many clients are affected.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Who got in, and how.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Whether this is connected to other recent incidents in Croatia.",
+      "question_id": "q006"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 29",
+      "label": "Unauthorised access recorded",
+      "detail": "By the bank's account",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "group": "what",
+      "title": "What happened?"
+    },
+    {
+      "type": "claims",
+      "group": "data",
+      "title": "What data was accessed?"
+    },
+    {
+      "type": "claims",
+      "group": "context",
+      "title": "What else is happening in Croatia?"
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking"
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "images": [
+    {
+      "id": "otp-building",
+      "title": "An OTP banka building in Croatia",
+      "alt": "A glass and grey office building topped by a green logo cube, with a low entrance building carrying the OTP banka name in front",
+      "caption": "An OTP banka building in Croatia, photographed before this incident.",
+      "credit": "OTP banka Hrvatska, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:OTP_banka_Hrvatska.jpg",
+      "width": 1920,
+      "height": 1079,
+      "file": "images/otp-building.jpg",
+      "sha256": "0dd73c5435db5a272ff95f84ef28f84e8f7455e5924b1ca2bbbd9034fd82159a"
+    }
+  ],
+  "lead_image": "otp-building"
+}
