@@ -1,6 +1,7 @@
 {
-  "updated": "2027-01-01T11:49:56-05:00",
+  "updated": "2027-01-01T12:48:30-05:00",
   "lead": [
+    "2026-12-lithuania-viisp-egovernment-gateway-breach",
     "2026-12-france-impots-tax-site-offline",
     "2026-12-france-titres-driving-licence-intrusion",
     "2026-12-blue-light-card-unauthorised-access",
@@ -14,6 +15,7 @@
   ],
   "hold": [],
   "lines": [
+    { "slug": "2026-12-lithuania-viisp-egovernment-gateway-breach", "text": "The state agency says intruders took the data of 2.9 million users, people and organisations, including names and personal codes." },
     {
       "slug": "2026-12-blue-light-card-unauthorised-access",
       "text": "The discount service for NHS, emergency and armed forces workers is offline, and the company is reported to say someone got into its systems."
