@@ -17,7 +17,7 @@
   "answer_group": "hack-stated",
   "service": {
     "state": "partly-back",
-    "claim_id": "c018"
+    "claim_id": "c019"
   },
   "status": "monitoring",
   "incident_date": "2026-12-18",
@@ -63,7 +63,7 @@
       "question_id": "q005"
     },
     {
-      "text": "When Shipping Manager will be fully back.",
+      "text": "Whether every affected service is fully back.",
       "question_id": "q002"
     }
   ],
