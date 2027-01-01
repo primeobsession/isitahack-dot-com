@@ -16,29 +16,29 @@
   "incident_type": "breach",
   "answer_group": "hack-stated",
   "service": {
-    "state": "down",
+    "state": "back",
     "claim_id": "c003"
   },
   "status": "monitoring",
   "incident_date": "2026-12-23",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by TotalEnergies, VRT, BRUZZ, La Libre, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by TotalEnergies, VRT, BRUZZ, La Libre, L'Avenir, Belga, or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "A major household energy supplier, with more than 450,000 customers in Belgium according to its website. How many of them are affected is not known.",
-  "who_is_affected": "Customers of TotalEnergies Power & Gas Belgium, who cannot log in to the customer area or app for now. The company says to pay bills as usual and to be careful with messages sent in its name.",
+  "who_is_affected": "Customers of TotalEnergies Power & Gas Belgium, whose data leaked; the company says it has emailed them. The area and app are open again with a new password. Watch your bank statements and direct debits, and be careful with messages sent in the company's name.",
   "known": [
     {
       "text": "TotalEnergies told customers it found unauthorised access to its Belgian customer area.",
       "claim_id": "c001"
     },
     {
-      "text": "It says customer data is involved, possibly email addresses, names and customer references.",
+      "text": "It says customers' personal data leaked, and for some customers bank details too.",
       "claim_id": "c002"
     },
     {
-      "text": "It closed the customer area and app.",
+      "text": "It closed the customer area and app and says they can be used again, with a new password.",
       "claim_id": "c003"
     }
   ],
