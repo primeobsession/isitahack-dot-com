@@ -1,0 +1,94 @@
+{
+  "title": "Peter Alexander and Smiggle customer data breach, Australia and New Zealand, Dec 2026",
+  "also_called": [
+    "the Smiggle data breach",
+    "the Peter Alexander hack"
+  ],
+  "subject": {
+    "name": "Premier Investments",
+    "kind": "other",
+    "about": "Premier Investments is a listed Australian company that owns two retail chains: Peter Alexander, which sells sleepwear, and Smiggle, which sells children's stationery.",
+    "about_url": "https://www.premierinvestments.com.au/about-us/"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-31",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Peter Alexander, Smiggle, Premier Investments, ABC News, iTWire or anyone else named.",
+  "size": "Large",
+  "size_basis": "Two well-known retail chains with shops in Australia and New Zealand. The number of customers affected has not been published.",
+  "who_is_affected": "Customers of Peter Alexander and Smiggle whose details were in the systems accessed. The chains ask customers not to click suspicious links or give out passwords, payment details or verification codes in reply to unexpected messages.",
+  "known": [
+    {
+      "text": "Both chains say someone without permission accessed their customers' information.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "They say the data included first names and email addresses, plus surnames and mobile numbers where customers had given them.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many customers are affected.",
+      "question_id": "q004"
+    },
+    {
+      "text": "When the access happened, and who did it.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Whether the two chains were hit in one break-in or two.",
+      "question_id": "q006"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 31",
+      "label": "Customers told",
+      "detail": "By email and website notices",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "group": "what",
+      "title": "What happened?"
+    },
+    {
+      "type": "claims",
+      "group": "data",
+      "title": "What data was accessed?"
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking"
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "format_version": 1,
+  "slug": "2026-12-peter-alexander-smiggle-customer-data-breach",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "images": [
+    {
+      "title": "A Smiggle shop in York, England",
+      "alt": "A Smiggle shopfront with a black sign above a brightly lit window full of backpacks and stationery",
+      "caption": "A Smiggle shop in York, England. The incident concerns customer records in Australia and New Zealand, not this shop.",
+      "credit": "Malcolmxl5, CC0, via Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Smiggle_Coney_Street_York_Feb25.jpg",
+      "id": "shop",
+      "width": 1280,
+      "height": 960,
+      "file": "images/shop.jpg",
+      "sha256": "5d4d83905504d5a33aca3016642a4e33c7c99f15ffe93c3568d1334d2dba8548",
+      "rights": "licensed"
+    }
+  ],
+  "lead_image": "shop"
+}
