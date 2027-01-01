@@ -1,0 +1,89 @@
+{
+  "title": "Circle Health Group cyber incident, UK private hospitals, Dec 2026",
+  "also_called": [
+    "the Circle Health Group cyber attack"
+  ],
+  "subject": {
+    "name": "Circle Health Group",
+    "kind": "health",
+    "about": "Circle Health Group is a healthcare company that runs private hospitals in the UK. It says it has the country's largest national network of private hospitals.",
+    "about_url": "https://www.circlehealthgroup.co.uk/about"
+  },
+  "incident_type": "attack",
+  "answer_group": "hack-reported",
+  "incident_date": "2026-12-26",
+  "service": {
+    "state": "down",
+    "claim_id": "c001"
+  },
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Circle Health Group, NHS England, the Information Commissioner's Office, the BBC, SomersetLive, the Daily Mail, The Express Gazette or anyone else named.",
+  "size": "Large",
+  "size_basis": "A company running private hospitals across the UK, which also treat NHS patients. How many patients are affected has not been said.",
+  "who_is_affected": "Patients of Circle's hospitals. Circle asks people with appointments to attend as planned unless it contacts them, and says it will contact patients or relatives about longer-term and planned care where necessary. Whether patient information was taken is not known.",
+  "known": [
+    {
+      "text": "Circle Health Group says it has been the subject of a cyber incident and shut down parts of its IT systems.",
+      "claim_id": "c001"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether any patient or staff information was taken.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Who was behind it.",
+      "question_id": "q004"
+    },
+    {
+      "text": "When the systems will be back."
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "group": "what",
+      "title": "What happened?"
+    },
+    {
+      "type": "claims",
+      "group": "care",
+      "title": "Are the hospitals open?"
+    },
+    {
+      "type": "claims",
+      "group": "data",
+      "title": "Was data taken?"
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking"
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "format_version": 1,
+  "slug": "2026-12-circle-health-group-cyber-incident",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "images": [
+    {
+      "title": "Sign at The Clementine Churchill Hospital in 2009",
+      "alt": "A white entrance sign reading The Clementine Churchill Hospital with a green BMI logo, behind low plants",
+      "caption": "The sign at The Clementine Churchill Hospital in London in 2009, when it was run by BMI Healthcare, which Circle later bought. Nothing says this hospital in particular was affected.",
+      "credit": "automaticrifle, CC BY 3.0, via Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:BMI_The_Clementine_Churchill_Hospital_-_panoramio.jpg",
+      "id": "hospital-sign",
+      "width": 1280,
+      "height": 960,
+      "file": "images/hospital-sign.jpg",
+      "sha256": "f28fe5986fbbe95d958d55a8246d96353e5275bba55c6f9c82f47b30890e6582",
+      "rights": "licensed"
+    }
+  ],
+  "lead_image": "hospital-sign"
+}
