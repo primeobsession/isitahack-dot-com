@@ -14,13 +14,13 @@
   "answer_group": "unclear",
   "incident_date": "2026-12-25",
   "service": {
-    "state": "partly-back",
-    "claim_id": "c011"
+    "state": "back",
+    "claim_id": "c024"
   },
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by PointClickCare, or anyone else named.",
   "size": "Large",
   "size_basis": "A records system that many nursing homes and senior care providers rely on every day was taken offline. The company has not said how many customers are affected.",
-  "who_is_affected": "Care facilities in the US and Canada using PointClickCare's records, including QuickMAR. Some connected services were still disrupted on Dec 28. Lab and radiology messages from Dec 25 on need no resending; check that others arrived.",
+  "who_is_affected": "Care facilities in the US and Canada using PointClickCare's records, including QuickMAR. The company's status page marked the connected services disrupted since Dec 25 as working again by Dec 31. Lab and radiology messages from Dec 25 on need no resending; check that others arrived.",
   "known": [
     {
       "text": "PointClickCare says it detected suspicious activity on its Senior Care records platform and took it offline.",
@@ -39,10 +39,6 @@
     {
       "text": "Whether any patient information was accessed or taken.",
       "question_id": "q003"
-    },
-    {
-      "text": "Whether every connected service is working normally again.",
-      "question_id": "q002"
     }
   ],
   "sections": [
