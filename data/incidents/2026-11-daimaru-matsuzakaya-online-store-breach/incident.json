@@ -32,7 +32,7 @@
   "answer_group": "hack-stated",
   "service": {
     "state": "back",
-    "claim_id": "c004"
+    "claim_id": "c011"
   },
   "status": "monitoring",
   "incident_date": "2026-11-27",
@@ -41,8 +41,8 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "Daimaru Matsuzakaya runs 15 department stores across Japan and a national online store, and 882,519 address book entries from its online store leaked, covering people who sent orders and people who received them. Passwords and card details were not involved, the company says.",
-  "who_is_affected": "People who saved addresses in the Daimaru Matsuzakaya Online Store, including former customers, and the people they saved as gift recipients. The company is emailing those affected. Be wary of calls, emails, texts or letters that quote your details; do not give passwords in reply.",
+  "size_basis": "Daimaru Matsuzakaya runs 15 department stores across Japan and a national online store. 882,519 address book entries leaked in November, and the company says up to 571,999 Connaissligne records and details in 199 accounts may have been viewed in December. The counts may overlap.",
+  "who_is_affected": "People who saved addresses in the online store, and the gift recipients they saved, for the November leak. For December, holders of the accounts concerned and Connaissligne members. The company says to change reused passwords and to be wary of calls, emails or texts using your details.",
   "known": [
     {
       "text": "Daimaru Matsuzakaya says an outside party got into its online store's address book download feature.",
@@ -53,21 +53,25 @@
       "claim_id": "c002"
     },
     {
-      "text": "The online store and Smashopi reopened at 9 AM on Nov 29, 2026, Japan time, after the vulnerability was fixed.",
-      "claim_id": "c004"
+      "text": "Daimaru Matsuzakaya says an outside party also got into its customer ID system and connected services on the night of Dec 16, 2026.",
+      "claim_id": "c009"
+    },
+    {
+      "text": "The online store was stopped from Dec 18 and restarted on Dec 23, 2026, the company says.",
+      "claim_id": "c011"
     }
   ],
   "not_known": [
     {
-      "text": "When the access happened and how long it went on.",
+      "text": "When the November access happened, and who was behind either intrusion.",
       "question_id": "q004"
     },
     {
-      "text": "Who was behind it. Nobody has named a person or group, and no claim has been reported.",
-      "question_id": "q004"
+      "text": "Whether the two intrusions are linked.",
+      "question_id": "q005"
     },
     {
-      "text": "Whether anyone outside the company has checked that passwords and card details were not reached."
+      "text": "Whether any data was actually viewed in December."
     }
   ],
   "figures": [
@@ -78,10 +82,16 @@
       "claim_id": "c002"
     },
     {
-      "value": "Nov 29",
-      "label": "Online store reopened",
-      "detail": "At 9 AM Japan time, 2026",
-      "claim_id": "c004"
+      "value": "571,999",
+      "label": "Records that may have been viewed",
+      "detail": "Connaissligne, December intrusion; at most",
+      "claim_id": "c010"
+    },
+    {
+      "value": "Dec 23",
+      "label": "Online store restarted",
+      "detail": "After being stopped from Dec 18, 2026",
+      "claim_id": "c011"
     }
   ],
   "sections": [
