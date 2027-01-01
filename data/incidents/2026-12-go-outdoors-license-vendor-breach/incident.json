@@ -21,9 +21,13 @@
   "incident_date": "2026-12-24",
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by Brandt Information Services, Go Outdoors, any state agency or any organisation named.",
   "size": "Large",
-  "size_basis": "Agencies in at least seven states from Florida to Idaho have published word of the incident. How many people's information was exposed is not known.",
+  "size_basis": "Agencies in at least nine states, from Florida to Idaho, have published word of the incident or are reported to have. How many people's information was exposed is not known.",
   "who_is_affected": "People who have bought licenses or registered through Go Outdoors in the states named may be affected; who actually is has not been worked out. The agencies say affected people will be notified. Be wary of emails, texts or calls about the breach that ask for personal or payment details.",
   "known": [
+    {
+      "text": "Brandt, which runs the platform, says an unauthorised actor got into parts of its systems.",
+      "claim_id": "c017"
+    },
     {
       "text": "Georgia says Brandt, which runs its licensing system, discovered unauthorized access on Dec 24 and 25.",
       "claim_id": "c001"
@@ -53,7 +57,7 @@
   "figures": [
     {
       "value": "Dec 24-25",
-      "label": "Access discovered, per Georgia",
+      "label": "Access discovered, 2026, per Georgia",
       "claim_id": "c001"
     }
   ],
