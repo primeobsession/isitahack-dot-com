@@ -1,0 +1,96 @@
+{
+  "title": "Sodra social insurance accounts breach, Lithuania, Dec 2026",
+  "also_called": [
+    "the Sodra data leak",
+    "the Sodra portal hack"
+  ],
+  "subject": {
+    "name": "Sodra",
+    "kind": "government",
+    "about": "Sodra is Lithuania's state social insurance organisation. It collects social insurance contributions and pays pensions and other benefits, such as sickness and maternity pay.",
+    "about_url": "https://lt.wikipedia.org/wiki/Valstybinio_socialinio_draudimo_fondas"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-29",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Sodra, the Government of Lithuania, 15min, TV3, LRT or anyone else named.",
+  "size": "Large",
+  "size_basis": "The national social insurance body. Sodra says the front pages of 5,550 residents' accounts were opened and 1,450 data summaries were taken.",
+  "who_is_affected": "Residents of Lithuania whose Sodra accounts were opened or whose data summaries were taken. Sodra says it will tell each affected person individually.",
+  "known": [
+    {
+      "text": "Sodra says someone got into residents' accounts on December 29 and 30.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says 1,450 summaries with more detailed data were taken.",
+      "claim_id": "c003"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Which residents' data was taken.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Who did it, and how they were able to use residents' personal codes.",
+      "question_id": "q005"
+    }
+  ],
+  "figures": [
+    {
+      "value": "5,550",
+      "label": "Account front pages opened",
+      "detail": "By Sodra's preliminary count",
+      "claim_id": "c002"
+    },
+    {
+      "value": "1,450",
+      "label": "Data summaries taken",
+      "detail": "The number of people may be smaller",
+      "claim_id": "c003"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "group": "what",
+      "title": "What happened?"
+    },
+    {
+      "type": "claims",
+      "group": "data",
+      "title": "What data was taken?"
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking"
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "format_version": 1,
+  "slug": "2026-12-sodra-lithuania-accounts-breach",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "images": [
+    {
+      "title": "A Sodra building in Vilnius",
+      "alt": "A large white and dark grey office building with sloping walls under a blue sky",
+      "caption": "A Sodra building in Vilnius. The incident concerns the online portal, not this building.",
+      "credit": "ViršuLF, CC0, via Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:SoDra_Vilnius.jpg",
+      "id": "building",
+      "width": 1920,
+      "height": 1440,
+      "file": "images/building.jpg",
+      "sha256": "29d4ba9ccad6a6f17f29da9e1fad51fd68083630409628c97eb72d9077fb3d13",
+      "rights": "licensed"
+    }
+  ],
+  "lead_image": "building"
+}
