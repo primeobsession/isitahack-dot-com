@@ -1,0 +1,129 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-virginia-social-services-cyberattack",
+  "title": "Virginia Social Services cyberattack, Dec 2026",
+  "also_called": [
+    "the CommonHelp cyberattack",
+    "the Virginia cyber emergency"
+  ],
+  "subject": {
+    "name": "Virginia DSS",
+    "kind": "government",
+    "about": "The Virginia Department of Social Services is the state agency that, with local departments, runs programmes such as food and cash assistance, child support and child protection.",
+    "about_url": "https://www.dss.virginia.gov/general-info/about-us/"
+  },
+  "incident_type": "attack",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-24",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Virginia Department of Social Services, the Governor of Virginia, Brandt Information Services or any organisation named.",
+  "size": "Regional",
+  "size_basis": "A statewide benefits agency and a second state agency's website supplier were attacked. The department has not said how many people's information was accessed.",
+  "who_is_affected": "Virginians who receive benefits through the Department of Social Services, including SNAP food assistance and TANF cash assistance. The department says it will never ask for your EBT card number or PIN, so do not answer calls, texts or emails that do. January TANF payments come one day late.",
+  "service": {
+    "state": "partly-back",
+    "claim_id": "c003"
+  },
+  "known": [
+    {
+      "text": "The department says a cyberattack affected several systems, including CommonHelp and its case management system.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says SNAP EBT card information and some residents' personal information were accessed.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "It says January TANF benefits will be issued one day late.",
+      "claim_id": "c005"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many people are affected.",
+      "question_id": "q003"
+    },
+    {
+      "text": "When all the department's online services will be back."
+    },
+    {
+      "text": "Who was behind the attack.",
+      "question_id": "q005"
+    },
+    {
+      "text": "How the attacker got in, and whether AI was used.",
+      "question_id": "q004"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 24-25",
+      "label": "Date of the attacks, Governor says",
+      "claim_id": "c006"
+    },
+    {
+      "value": "1 day",
+      "label": "Delay to January TANF benefits",
+      "claim_id": "c005"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "group": "what",
+      "title": "What happened?"
+    },
+    {
+      "type": "claims",
+      "group": "data",
+      "title": "What information was accessed?"
+    },
+    {
+      "type": "claims",
+      "group": "service",
+      "title": "What is working again?"
+    },
+    {
+      "type": "claims",
+      "group": "wildlife",
+      "title": "Was Go Outdoors Virginia attacked too?"
+    },
+    {
+      "type": "claims",
+      "group": "response",
+      "title": "What has the state done?"
+    },
+    {
+      "type": "claims",
+      "group": "who",
+      "title": "Who did it, and was AI involved?"
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking"
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "images": [
+    {
+      "id": "capitol",
+      "title": "Virginia State Capitol",
+      "alt": "The white, columned Virginia State Capitol on a green lawn in Richmond",
+      "caption": "The Virginia State Capitol in Richmond. The building itself is not involved in this incident.",
+      "credit": "Martin Kraft, CC BY-SA 3.0, via Wikimedia Commons (cropped)",
+      "rights": "licensed",
+      "width": 1646,
+      "height": 823,
+      "file": "images/capitol.jpg",
+      "sha256": "5d1ec1d0f698badd1322167cdc9890fc2781e09eada8832b182c49cdc6f090c8",
+      "source_url": "https://commons.wikimedia.org/wiki/File:MJK50147_Virginia_State_Capitol.jpg"
+    }
+  ],
+  "lead_image": "capitol",
+  "main_question_id": "q001",
+  "status": "monitoring",
+  "verdict": null,
+  "verdict_approved_at": null
+}
