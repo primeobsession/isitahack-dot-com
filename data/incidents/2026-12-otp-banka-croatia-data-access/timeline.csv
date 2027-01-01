@@ -1,3 +1,4 @@
 event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
 t001,2026-12-29,,,stated,OTP banka records unauthorised access to some client data and says some services are unavailable,c001,
 t002,2026-12-31,,,stated,The bank tells clients which data was affected,c002,
+t003,2026-12-31T22:00:00+01:00,,,stated,"OTP banka's announced block on internet and mobile banking from abroad begins, due to end on January 4",c011,
