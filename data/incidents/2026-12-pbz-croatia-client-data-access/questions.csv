@@ -1,0 +1,8 @@
+question_id,kind,question_text,state,answer_text,label,claim_ids,rumor_type,what_would_settle_it,opened_at,answered_at
+q001,question,Was PBZ bank in Croatia hacked?,answered,"Yes, by its own account: there was unauthorised access to some clients' email addresses and OIB personal ID numbers. The bank has not said who did it, how, when, or how many clients are affected.",Confirmed,c001;c002,,,2027-01-01T03:37:53-05:00,2027-01-01T03:37:53-05:00
+q002,question,Is money at PBZ safe?,answered,"The bank says financial data, assets and money are safe and that the accessed data alone does not allow transactions. Nobody outside has checked this.",Reported,c004;c005,,,2027-01-01T03:37:53-05:00,2027-01-01T03:37:53-05:00
+q003,question,What data was accessed at PBZ?,answered,"Email addresses and OIB numbers of a smaller share of clients, the bank's notice says.",Confirmed,c002,,,2027-01-01T03:37:53-05:00,2027-01-01T03:37:53-05:00
+q004,question,How many PBZ clients are affected?,open,,,,,A number from the bank or the data protection agency.,2027-01-01T03:37:53-05:00,
+q005,question,"Who got in, and how?",open,,,,,"Findings from the bank, the police or the cyber security centre.",2027-01-01T03:37:53-05:00,
+q006,question,Was the data copied or taken out?,open,,,,,Findings from the bank or the data protection agency.,2027-01-01T03:37:53-05:00,
+q007,question,Is this part of the AI-agent attacks on Croatia?,open,,,,,"A statement from the cyber security centre or the bank linking, or ruling out a link between, the two.",2027-01-01T03:37:53-05:00,
