@@ -14,8 +14,8 @@
   "answer_group": "hack-stated",
   "incident_date": "2026-12-28",
   "service": {
-    "state": "back",
-    "claim_id": "c005"
+    "state": "partly-back",
+    "claim_id": "c008"
   },
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by Datasport, Swissinfo or Keystone-SDA.",
   "size": "Large",
@@ -33,6 +33,10 @@
     {
       "text": "Datasport says online registration is available again as of Dec 29.",
       "claim_id": "c005"
+    },
+    {
+      "text": "It says registration is offline overnight as a precaution until Jan 4, 2027.",
+      "claim_id": "c008"
     }
   ],
   "not_known": [
