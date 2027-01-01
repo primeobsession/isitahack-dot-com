@@ -1,0 +1,103 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-michelin-cybersecurity-incident",
+  "title": "Michelin cybersecurity incident, Dec 2026",
+  "also_called": [
+    "the Michelin cyberattack"
+  ],
+  "subject": {
+    "name": "Michelin",
+    "kind": "other",
+    "about": "Michelin is a French group based in Clermont-Ferrand that makes tyres and composite materials. Its name is also on the Michelin Guide to restaurants.",
+    "about_url": "https://www.michelin.com/en/group"
+  },
+  "incident_type": "attack",
+  "answer_group": "unclear",
+  "incident_date": "2026-12-27",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Michelin, ViaMichelin, Midi Libre, Le Figaro, AFP, ICI, Stéphane Larue News or anyone else named.",
+  "size": "Large",
+  "size_basis": "A large international company says part of its information systems is affected and that services may be disrupted. It has not said which services or how many customers.",
+  "who_is_affected": "Michelin says its customers' services may be disrupted, without naming which. It has not said that any personal data is involved. Treat unexpected messages about this incident with care.",
+  "known": [
+    {
+      "text": "Michelin says a cybersecurity incident is affecting part of its information systems.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Michelin says it isolated affected systems and that some applications and services may be disrupted.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What kind of incident it is, and whether anyone got into Michelin's systems.",
+      "question_id": "q001"
+    },
+    {
+      "text": "Whether any data was taken.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Which services are disrupted, including whether the ViaMichelin problem is connected.",
+      "question_id": "q003"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Jan 1",
+      "label": "Michelin announced the incident",
+      "detail": "2027",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "group": "what",
+      "title": "What has Michelin said?"
+    },
+    {
+      "type": "claims",
+      "group": "when",
+      "title": "When did it start?"
+    },
+    {
+      "type": "claims",
+      "group": "hack",
+      "title": "Is it a cyberattack?"
+    },
+    {
+      "type": "claims",
+      "group": "via",
+      "title": "Is ViaMichelin affected?"
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking"
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "lead_image": "michelin-headquarters",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "images": [
+    {
+      "id": "michelin-headquarters",
+      "file": "images/michelin-headquarters.jpg",
+      "title": "Michelin's headquarters in Clermont-Ferrand",
+      "alt": "A modern glass and timber building with the Michelin name and figure on its front, under a blue sky, with tree branches overhead.",
+      "caption": "Michelin's headquarters in Clermont-Ferrand, photographed in 2024, before this incident.",
+      "credit": "Cyril5C, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Si%C3%A8ge_de_Michelin_%C3%A0_Clermont-Ferrand.jpg",
+      "sha256": "ed526586574281778178996926d4e30cbca49dfe701a70dab64c03559c727a23",
+      "width": 1920,
+      "height": 1440
+    }
+  ]
+}
