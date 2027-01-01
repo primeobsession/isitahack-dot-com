@@ -1,0 +1,99 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-gnp-seguros-security-incident",
+  "title": "GNP Seguros security incident, Mexico, Dec 2026",
+  "also_called": [
+    "the GNP cyberattack",
+    "the GNP hack"
+  ],
+  "subject": {
+    "name": "GNP Seguros",
+    "kind": "finance",
+    "about": "GNP Seguros is a large Mexican insurance company selling car, home, health and life cover to people and businesses. It says it has more than 10 million clients.",
+    "about_url": "https://www.gnp.com.mx/quienes-somos"
+  },
+  "incident_type": "breach",
+  "answer_group": "unclear",
+  "status": "monitoring",
+  "incident_date": "2026-12-31",
+  "service": {
+    "state": "partly-back",
+    "claim_id": "c003"
+  },
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by GNP Seguros, the Mexican Association of Insurance Institutions or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "A large insurer that says it has more than 10 million clients. GNP has not said how many of them the incident touches.",
+  "who_is_affected": "GNP clients who use its online services, and those whose information may be involved. GNP says it is contacting the latter directly. Its website points people who need help to its phone service, Línea GNP.",
+  "known": [
+    {
+      "text": "GNP says it identified an information security incident.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "GNP says it suspended some digital services as a precaution and is restoring them gradually.",
+      "claim_id": "c003"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether someone outside the company got into its systems.",
+      "question_id": "q001"
+    },
+    {
+      "text": "How many clients are involved and what information.",
+      "question_id": "q003"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 31",
+      "label": "GNP's statement",
+      "detail": "An information security incident",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "group": "what",
+      "title": "What happened?"
+    },
+    {
+      "type": "claims",
+      "group": "data",
+      "title": "Was client information taken?"
+    },
+    {
+      "type": "claims",
+      "group": "others",
+      "title": "What about other insurers and hacker claims?"
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking"
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "images": [
+    {
+      "id": "gnp-home",
+      "title": "GNP Seguros' home page",
+      "alt": "The top of the GNP Seguros website with a banner in Spanish saying its portals and applications are under maintenance",
+      "caption": "Screenshot of GNP Seguros' notice, January 1, 2027: the banner says its portals and apps are under maintenance (the rest of the page is blanked)",
+      "credit": "GNP Seguros, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "width": 1600,
+      "height": 800,
+      "file": "images/gnp-home.jpg",
+      "sha256": "e3b362b69dae803274230c87db6c3b66c528617c19fd3de1dffc059c8790a08e"
+    }
+  ],
+  "lead_image": "gnp-home"
+}
