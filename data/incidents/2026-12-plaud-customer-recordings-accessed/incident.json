@@ -1,0 +1,106 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-plaud-customer-recordings-accessed",
+  "title": "Plaud customer recordings accessed, Dec 2026",
+  "also_called": [
+    "the Plaud data breach",
+    "the Plaud cybersecurity incident"
+  ],
+  "subject": {
+    "name": "Plaud",
+    "kind": "devices",
+    "about": "Plaud makes AI note-taking devices and apps that record conversations and turn them into transcripts and summaries. People and teams use them for meetings and calls.",
+    "about_url": "https://www.plaud.ai/pages/about-us"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-31",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Plaud, Amazon Web Services or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Local",
+  "size_basis": "One company's customers. Plaud says a subset of customer workspaces was affected and has not published a number.",
+  "who_is_affected": "Some Plaud customers. Plaud says it is emailing those affected in stages and will never ask for passwords, codes or full payment details. Team users can ask their workspace administrator. Two-step verification can be turned on in account settings.",
+  "known": [
+    {
+      "text": "Plaud says an unauthorized actor accessed some customers' recordings, transcriptions and AI summaries.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Plaud says it found the activity in its cloud storage on December 15.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many customers are affected.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Who got in.",
+      "question_id": "q005"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 15",
+      "label": "Activity found",
+      "detail": "Plaud's notice",
+      "claim_id": "c002"
+    },
+    {
+      "value": "Dec 31",
+      "label": "Affected files determined",
+      "detail": "Plaud's notice",
+      "claim_id": "c002"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "group": "what",
+      "title": "What happened?"
+    },
+    {
+      "type": "claims",
+      "group": "data",
+      "title": "What was accessed?"
+    },
+    {
+      "type": "claims",
+      "group": "response",
+      "title": "What has Plaud said and done?"
+    },
+    {
+      "type": "claims",
+      "group": "who",
+      "title": "Who did it, and how?"
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking"
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "images": [
+    {
+      "id": "plaud-notice",
+      "title": "Plaud's notice about the incident",
+      "alt": "The top of Plaud's web page titled Plaud Cybersecurity Incident: What You Need to Know, last updated December 31, 2026",
+      "caption": "Screenshot of Plaud's notice, December 31, 2026",
+      "credit": "Plaud, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "width": 1600,
+      "height": 800,
+      "file": "images/plaud-notice.jpg",
+      "sha256": "a32b0bc291b703c4525837f18f74a2c9e04113fc2c94055acfa022e369431548"
+    }
+  ],
+  "lead_image": "plaud-notice"
+}

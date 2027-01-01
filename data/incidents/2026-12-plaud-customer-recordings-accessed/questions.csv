@@ -1,0 +1,6 @@
+question_id,kind,question_text,state,answer_text,label,claim_ids,rumor_type,what_would_settle_it,opened_at,answered_at
+q001,question,Was Plaud hacked?,answered,"Yes, by its own account: someone without permission accessed some customers' recordings, transcriptions and AI summaries in the company's cloud storage. Plaud has not said how many customers are affected or who did it.",Confirmed,c001;c002,,,2026-12-31T21:29:28-05:00,2026-12-31T21:29:28-05:00
+q002,question,Were Plaud recordings accessed?,answered,"Yes, Plaud says so: certain recordings, transcriptions and AI summaries belonging to a subset of customers.",Confirmed,c001,,,2026-12-31T21:29:28-05:00,2026-12-31T21:29:28-05:00
+q003,question,Are Plaud devices safe to keep using?,answered,Plaud says its devices remain secure and the access has been shut down. Nobody outside the company has published a finding.,Reported,c004;c005,,,2026-12-31T21:29:28-05:00,2026-12-31T21:29:28-05:00
+q004,question,How many Plaud users are affected?,open,,,,,A number from Plaud or a filing with a regulator.,2026-12-31T21:29:28-05:00,
+q005,question,Who accessed the Plaud data?,open,,,,,A finding by police or an investigator that Plaud or an authority publishes.,2026-12-31T21:29:28-05:00,
