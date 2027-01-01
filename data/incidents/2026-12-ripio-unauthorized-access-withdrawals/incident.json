@@ -34,17 +34,21 @@
       "claim_id": "c001"
     },
     {
+      "text": "Ripio told Argentina's securities regulator that an outsider got in through a flaw in one of its internet-facing services and reached its cloud accounts.",
+      "claim_id": "c006"
+    },
+    {
       "text": "Ripio's status page showed withdrawals and crypto transfers operating again on the evening of Dec 29.",
       "claim_id": "c005"
     }
   ],
   "not_known": [
     {
-      "text": "Who got into the developer's computer, how, and what they could reach.",
+      "text": "Who got in.",
       "question_id": "q003"
     },
     {
-      "text": "Whether it is so that no funds or personal data were lost: that rests on Ripio's word alone.",
+      "text": "Whether customer data was accessed. Ripio's filing to the regulator says access has not been confirmed.",
       "question_id": "q002"
     }
   ],
