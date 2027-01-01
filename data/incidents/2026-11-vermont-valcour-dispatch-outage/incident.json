@@ -1,15 +1,15 @@
 {
   "format_version": 1,
   "slug": "2026-11-vermont-valcour-dispatch-outage",
-  "title": "Vermont Valcour police dispatch system outage, Nov 2026",
+  "title": "Vermont Valcour police records breach and dispatch outage, Nov 2026",
   "subject": {
     "name": "Valcour",
     "kind": "government",
     "about": "Valcour is the records management and dispatch system used by law enforcement and other public safety agencies across Vermont. An outside vendor operates it for the state.",
     "about_url": "https://vtstatepolice.blogspot.com/2026/11/joint-statement-from-dps-and-ads-on.html"
   },
-  "incident_type": "outage",
-  "answer_group": "unclear",
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
   "service": {
     "state": "partly-back",
     "claim_id": "c030"
@@ -25,12 +25,16 @@
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Regional",
-  "size_basis": "Valcour runs dispatch and records for nearly all Vermont police and many fire and EMS agencies, 97 agencies by one count. It is statewide, but 911 still works and no use outside Vermont is known.",
-  "who_is_affected": "Vermont police, fire and EMS agencies. An interim system was operating for dispatch and field users by Dec 18, 2026, with the rollout still in phases. The public can still call 911 and non-emergency lines. Some records work may be slower.",
+  "size_basis": "Valcour runs dispatch and records for nearly all Vermont police and many fire and EMS agencies, 97 agencies by one count. It is statewide, but 911 still works and no use outside Vermont is known. How many people's details were copied is not known.",
+  "who_is_affected": "Vermont police, fire and EMS agencies, and people in police call records: the state believes such details and some user logins were copied, but not how many. About 53 agencies were using an interim system on Dec 31, 2026. The public can still call 911 and non-emergency lines.",
   "known": [
     {
-      "text": "The vendor told the state late on Nov 16 of a potential security incident, and the state took Valcour offline as a precaution.",
-      "claim_id": "c001"
+      "text": "The state says someone got into Valcour's records system on Nov 11 and 12, 2026 and copied a large amount of data.",
+      "claim_id": "c011"
+    },
+    {
+      "text": "The state believes the copied data includes information from police calls, including about people and vehicles, and some user login information.",
+      "claim_id": "c013"
     },
     {
       "text": "911 and emergency response still work.",
@@ -47,22 +51,24 @@
   ],
   "not_known": [
     {
-      "text": "What happened. No cause has been published."
+      "text": "Who got in, and how."
     },
     {
-      "text": "Whether it was a cyberattack, and if so, who was behind it."
-    },
-    {
-      "text": "Whether any police or personal data was accessed or taken."
+      "text": "Exactly what was copied, how much, and how many people it concerns."
     },
     {
       "text": "Whether it is connected to the national outages of mid-November 2026."
     },
     {
-      "text": "When every agency will be using all of the interim system."
+      "text": "When old Valcour records will be usable again."
     }
   ],
   "figures": [
+    {
+      "value": "Nov 11-12",
+      "label": "Data copied, the state says",
+      "claim_id": "c011"
+    },
     {
       "value": "Nov 16",
       "label": "Vendor reports incident",
