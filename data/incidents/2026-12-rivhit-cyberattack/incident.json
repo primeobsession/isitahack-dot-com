@@ -21,11 +21,15 @@
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by Rivhit, mako, Globes, TheMarker, JNS, Ynet or Meteor.",
   "size": "Regional",
   "size_basis": "A supplier used by businesses across Israel. It says on its site that it serves more than 50,000, according to Globes; how many were hit is not known.",
-  "who_is_affected": "Businesses and self-employed people in Israel who use Rivhit, and their customers. mako reports that Rivhit told all customers to change the passwords of their personal email accounts before signing in again, and to replace API keys.",
+  "who_is_affected": "Businesses and self-employed people in Israel who use Rivhit, and their customers. mako reports that Rivhit told all customers to change the passwords of their personal email accounts before signing in again, and to replace API keys. Users must now reset their Rivhit Online password.",
   "known": [
     {
       "text": "Rivhit's chief executive told customers on Dec 28 that an attempted attack had been identified in its systems.",
       "claim_id": "c001"
+    },
+    {
+      "text": "Rivhit said on Dec 31 that Rivhit Online and its other systems were running again.",
+      "claim_id": "c016"
     }
   ],
   "not_known": [
@@ -37,12 +41,12 @@
       "text": "Who was behind it."
     },
     {
-      "text": "When every service will work normally again."
+      "text": "Whether every customer can now sign in and work normally."
     }
   ],
   "service": {
     "state": "partly-back",
-    "claim_id": "c014"
+    "claim_id": "c016"
   },
   "figures": [
     {
