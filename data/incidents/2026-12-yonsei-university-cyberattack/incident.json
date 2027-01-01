@@ -15,16 +15,16 @@
   "incident_date": "2026-12-24",
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by Yonsei University, South Korea's Education Ministry or police, or anyone else named.",
   "size": "Local",
-  "size_basis": "One university and the people who use its systems. How many people's information was taken has not been said.",
-  "who_is_affected": "Students, staff and former students. Yonsei says it has messaged those affected, and said they can check what leaked from 9am Seoul time on Dec 28. Do not follow unexpected links or enter personal or payment details in messages posing as the school.",
+  "size_basis": "One university, two of whose campuses have reported leaks, and the people who use its systems. No number of people has been given.",
+  "who_is_affected": "Students, staff and former students. Yonsei says it has messaged those affected, said they could check what leaked from Dec 28, and says Mirae campus members can from Jan 5. Do not follow unexpected links or enter personal or payment details in messages posing as the school.",
   "known": [
     {
       "text": "Yonsei says an outside hacking group attacked some of its information systems.",
       "claim_id": "c001"
     },
     {
-      "text": "The university limited its information systems to the campus network until recovery is complete.",
-      "claim_id": "c006"
+      "text": "Yonsei says personal data was also taken from its Mirae campus website on Dec 29.",
+      "claim_id": "c016"
     },
     {
       "text": "Yonsei says personal information of some members was taken, including resident registration and bank account numbers.",
@@ -42,8 +42,8 @@
     }
   ],
   "service": {
-    "state": "down",
-    "claim_id": "c006"
+    "state": "partly-back",
+    "claim_id": "c018"
   },
   "sections": [
     {
