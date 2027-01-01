@@ -16,7 +16,7 @@
   "answer_group": "hack-stated",
   "service": {
     "state": "partly-back",
-    "claim_id": "c008"
+    "claim_id": "c011"
   },
   "status": "monitoring",
   "incident_date": "2026-12-25",
@@ -26,7 +26,7 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "A commercial bank with branches across Tajikistan, whose cards are also used abroad, including by Russians. Its app, transfers and online card payments were restricted. The number of customers affected is not known.",
-  "who_is_affected": "IBT customers, especially those abroad who rely on the app. The bank said on Dec 27, 2026 that the app was accessible again and that transfers within IBT were working. On Dec 26 it asked customers to check card transactions, as text alerts may not have arrived.",
+  "who_is_affected": "IBT customers, especially those abroad who rely on the app. The bank said transfers within IBT worked again on Dec 27, 2026, and more card functions on Dec 30. On Dec 26 it asked customers to check card transactions, as text alerts may not have arrived.",
   "known": [
     {
       "text": "The bank said on Dec 26, 2026 that it had been under a mass cyberattack for several days.",
@@ -35,6 +35,10 @@
     {
       "text": "On Dec 26, 2026 it restricted its app, money transfers, online card payments, text alerts, website and support chat.",
       "claim_id": "c003"
+    },
+    {
+      "text": "The National Bank of Tajikistan said on Dec 30, 2026 that there had been cyberattacks on the country's banking system.",
+      "claim_id": "c012"
     }
   ],
   "not_known": [
@@ -47,7 +51,7 @@
       "question_id": "q005"
     },
     {
-      "text": "When transfers to other banks, online card payments, text alerts, the website and the support chat will be back. No date was found."
+      "text": "When transfers to other banks, text alerts, the website and the support chat will be back. No date was found."
     }
   ],
   "sections": [
