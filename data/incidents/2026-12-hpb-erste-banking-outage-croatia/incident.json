@@ -22,10 +22,10 @@
   "verdict_approved_at": null,
   "size": "Regional",
   "size_basis": "Digital banking at HPB and Erste in one country, and a notice of the same kind from Podravska banka. None has said how many customers are affected.",
-  "who_is_affected": "HPB internet and mobile banking users, including e-Građani logins with HPB, Erste business customers and Podravska banka users. The three banks said on Dec 28 that their main services were back; HPB users must update the app. Never give a PIN or code to anyone offering to restore access.",
+  "who_is_affected": "HPB, Erste business and Podravska banka online banking users. Main services were back Dec 28, but Podravska says its digital banking is off until Jan 4, 2027 for a security upgrade. Never give a PIN or code to anyone offering to restore access.",
   "service": {
-    "state": "back",
-    "claim_id": "c016"
+    "state": "partly-back",
+    "claim_id": "c017"
   },
   "known": [
     {
