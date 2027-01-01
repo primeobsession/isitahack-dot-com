@@ -1,0 +1,114 @@
+{
+  "title": "Kinopoisk New Year's Eve stream outage, Russia, Dec 2026",
+  "also_called": [
+    "the Kinopoisk outage",
+    "the Kinopoisk New Year chimes failure"
+  ],
+  "subject": {
+    "name": "Kinopoisk",
+    "kind": "online-service",
+    "about": "Kinopoisk is a Russian online cinema and film database. Its app offers films, series and ticket booking, with a Yandex Plus subscription.",
+    "about_url": "https://apps.apple.com/ru/app/id477718890"
+  },
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "incident_date": "2026-12-31",
+  "service": {
+    "state": "back",
+    "claim_id": "c003"
+  },
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Kinopoisk, Yandex, Kommersant, Meduza, Fontanka or anyone else named.",
+  "size": "Large",
+  "size_basis": "A widely used Russian streaming service failed at the moment of the midnight broadcast. How many viewers were cut off has not been published.",
+  "who_is_affected": "People watching the New Year's Eve broadcast on Kinopoisk. The company says it will add 500 Yandex Plus points automatically for those affected, with nothing to apply for.",
+  "known": [
+    {
+      "text": "Kinopoisk's live broadcast broke off just before midnight on December 31, and viewers missed the chimes.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The company calls it a technical failure and has apologised.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "It says service was restored within a few minutes, after the chimes had sounded.",
+      "claim_id": "c003"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What caused the failure.",
+      "question_id": "q002"
+    },
+    {
+      "text": "How many viewers were cut off.",
+      "question_id": "q003"
+    }
+  ],
+  "figures": [
+    {
+      "value": "About 2,600",
+      "label": "Complaints by the morning of January 1",
+      "detail": "Detector404, as reported by Kommersant",
+      "claim_id": "c005"
+    },
+    {
+      "value": "500",
+      "label": "Yandex Plus points offered",
+      "detail": "Kinopoisk's statement",
+      "claim_id": "c006"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "group": "what",
+      "title": "What happened?"
+    },
+    {
+      "type": "claims",
+      "group": "company",
+      "title": "What does Kinopoisk say?"
+    },
+    {
+      "type": "claims",
+      "group": "cause",
+      "title": "What caused it?"
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking"
+    },
+    {
+      "type": "quotes",
+      "group": "company",
+      "title": "What was said"
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "format_version": 1,
+  "slug": "2026-12-kinopoisk-new-year-stream-outage",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "images": [
+    {
+      "id": "chimes",
+      "title": "The Kremlin clock on the Spasskaya Tower",
+      "alt": "The lit clock of a red brick tower against a black night sky",
+      "caption": "The clock on the Kremlin's Spasskaya Tower, whose chimes mark the Russian New Year, photographed in 2013. The tower was not involved in the outage.",
+      "credit": "Pavel Petrukhin, CC BY-SA 3.0, via Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%D0%9A%D1%80%D0%B5%D0%BC%D0%BB%D1%91%D0%B2%D1%81%D0%BA%D0%B8%D0%B5_%D0%BA%D1%83%D1%80%D0%B0%D0%BD%D1%82%D1%8B.JPG",
+      "width": 1280,
+      "height": 960,
+      "file": "images/chimes.jpg",
+      "sha256": "6ef988f2de4340549c2c3ab9569b9e913e9bf3443970e9219b7487f4e0074124",
+      "rights": "licensed"
+    }
+  ],
+  "lead_image": "chimes"
+}

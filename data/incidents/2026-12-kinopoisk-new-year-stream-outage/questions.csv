@@ -1,0 +1,5 @@
+question_id,kind,question_text,state,answer_text,label,claim_ids,rumor_type,what_would_settle_it,opened_at,answered_at
+q001,question,Was the Kinopoisk New Year's Eve outage a hack?,answered,"Nobody has shown this either way. Kinopoisk calls it a technical failure and had given no cause as of January 1, 2027.",Not established,c002;c004;c008,,"An account from Kinopoisk of what failed, or a finding from someone outside the company.",2027-01-01T09:38:47-05:00,2027-01-01T09:38:47-05:00
+q002,question,What caused the Kinopoisk broadcast to cut out?,open,,,,,A cause published by Kinopoisk.,2027-01-01T09:38:47-05:00,
+q003,question,How many Kinopoisk viewers missed the chimes?,open,,,,,A viewer count from the company.,2027-01-01T09:38:47-05:00,
+q004,question,Will viewers who missed the chimes get anything?,answered,"Yes, by the company's statement: 500 Yandex Plus points, added automatically.",Confirmed,c006,,,2027-01-01T09:38:47-05:00,2027-01-01T09:38:47-05:00
