@@ -1,0 +1,97 @@
+{
+  "format_version": 1,
+  "slug": "2027-01-rabobank-savings-account-changes-paused",
+  "title": "Rabobank savings account pause, Jan 2027",
+  "also_called": [
+    "the Rabobank cyber threat"
+  ],
+  "subject": {
+    "name": "Rabobank",
+    "kind": "finance",
+    "about": "Rabobank is a Dutch cooperative banking group based in Utrecht. It is the second largest bank in the Netherlands by total assets.",
+    "about_url": "https://en.wikipedia.org/wiki/Rabobank"
+  },
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "service": {
+    "state": "down",
+    "claim_id": "c001"
+  },
+  "incident_date": "2027-01-01",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Rabobank, NOS, Hart van Nederland, ANP, RTV Focus, AD, the National Cyber Security Centre, De Nederlandsche Bank or anyone else named.",
+  "size": "Large",
+  "size_basis": "The Netherlands' second largest bank has paused some savings account actions. It is reported that other services still work. The number of customers who are held up has not been given.",
+  "who_is_affected": "Rabobank customers, new or existing, who want to open, change or close a savings account cannot for now. It is reported that money can still be withdrawn from and added to existing savings, and that other services work.",
+  "known": [
+    {
+      "text": "Rabobank customers cannot for now open, change or close a savings account.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Rabobank says it is a precaution against a continuing cyber threat.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "The National Cyber Security Centre reports more suspicious activity across the Dutch financial sector.",
+      "claim_id": "c005"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether anyone got into Rabobank's systems.",
+      "question_id": "q001"
+    },
+    {
+      "text": "When savings account changes will work again.",
+      "question_id": "q003"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Jan 1",
+      "label": "Pause announced",
+      "detail": "2027",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "group": "what",
+      "title": "What is not working?"
+    },
+    {
+      "type": "claims",
+      "group": "cause",
+      "title": "Was it an attack?"
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking"
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "lead_image": "croeselaan",
+  "images": [
+    {
+      "id": "croeselaan",
+      "file": "images/croeselaan.jpg",
+      "title": "Buildings on the Croeselaan in Utrecht",
+      "alt": "A wide office block with green bands of cladding on a street corner, with a glass tower to the left and a bus in front.",
+      "caption": "Office buildings on the Croeselaan in Utrecht, the street where Rabobank has its head office, photographed in 2005, long before this incident.",
+      "credit": "Fabio from The Hague, CC BY 2.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rabo_aan_de_Croeselaan_(91135434).jpg",
+      "sha256": "cf58636b5ff41e1b6f2097f42767b0b3879c39701ecb3afdeb4ed1ab288d471a",
+      "width": 1280,
+      "height": 960
+    }
+  ]
+}
