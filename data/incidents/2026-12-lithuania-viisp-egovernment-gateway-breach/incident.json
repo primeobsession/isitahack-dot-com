@@ -1,0 +1,90 @@
+{
+  "title": "Lithuania e-government gateway (VIISP) breach, Dec 2026",
+  "also_called": [
+    "the Electronic Government Gateway hack",
+    "the VIISP incident"
+  ],
+  "subject": {
+    "name": "VIISP",
+    "kind": "government",
+    "about": "VIISP is Lithuania's main platform for exchanging government data, together with the Electronic Government Gateway, a portal where people and businesses reach public information and online public services.",
+    "about_url": "https://interoperable-europe.ec.europa.eu/sites/default/files/inline-files/DPA_Factsheets_2021_Lithuania_vFINAL.pdf"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-31",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the State Digital Solutions Agency, the Government of Lithuania, LRT, Tie 2 or anyone else named.",
+  "size": "Large",
+  "size_basis": "A national government platform. The agency says personal codes and contact details may have been accessed, and has not said how many people are concerned.",
+  "who_is_affected": "People and company users whose details are held on the Electronic Government Gateway. The agency says they need not take extra steps, but should watch for scam messages.",
+  "known": [
+    {
+      "text": "The State Digital Solutions Agency says someone got into the platform without permission, which it detected on December 31.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says names, contact details, personal codes and company names may have been accessed.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many people's data was accessed, and whether it was copied.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Who did it.",
+      "question_id": "q004"
+    }
+  ],
+  "figures": [
+    {
+      "value": "December 31",
+      "label": "Day the access was detected",
+      "detail": "By the agency's account",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "group": "what",
+      "title": "What happened?"
+    },
+    {
+      "type": "claims",
+      "group": "data",
+      "title": "What data was reached?"
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking"
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "format_version": 1,
+  "slug": "2026-12-lithuania-viisp-egovernment-gateway-breach",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "images": [
+    {
+      "title": "A government building in Vilnius",
+      "alt": "A long stone office building of three storeys on a city street, with flags over the door",
+      "caption": "Lithuania's Ministry of Agriculture on Gediminas Avenue, Vilnius, in 2023. It is not part of the incident.",
+      "credit": "Pofka, CC BY-SA 4.0, via Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Building_of_the_Ministry_of_Agriculture_of_Lithuania_in_Gediminas%27_Avenue,_Vilnius_in_2023.jpg",
+      "id": "building",
+      "width": 1920,
+      "height": 1440,
+      "file": "images/building.jpg",
+      "sha256": "a8267aee4b4e3ed33d7b6ee2eee558bf1f1dd2f5efcbf5630243ac36e4ff606d",
+      "rights": "licensed"
+    }
+  ],
+  "lead_image": "building"
+}
