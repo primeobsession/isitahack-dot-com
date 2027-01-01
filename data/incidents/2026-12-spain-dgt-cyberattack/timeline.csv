@@ -1,6 +1,8 @@
 event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
 t001,2026-12-06,,,approximate,"Unnamed sources tell EFE the intrusion began on this date, through a weakness in a DGT chat site",c005,
 t003,2026-12-18,,,stated,"El Plural, crediting El Mundo, reports from unnamed sources that data was allegedly taken from DGT through a technology supplier used by police and emergency services",c011,
-t002,2026-12-21,,Afternoon,approximate,"DGT announces a cybersecurity incident and limits the miDGT app and its online office",c001,
+t002,2026-12-21,,Afternoon,approximate,DGT announces a cybersecurity incident and limits the miDGT app and its online office,c001,
 t004,2026-12-22,,"Tuesday, Dec 22",stated,"El País reports that all public-facing services of the DGT online office are stopped, citing a DGT source",c017,Unnamed source.
 t005,2026-12-24,,,stated,"A DGT resolution extending the deadlines of all its procedures is published, news reports say",c020,
+t006,2026-12-18,,,stated,DGT later says it detected malicious activity in its systems on this date and began suspending online services,c027,
+t007,2026-12-29,,,stated,The Guardia Civil arrests a suspect in Barcelona,c022,
