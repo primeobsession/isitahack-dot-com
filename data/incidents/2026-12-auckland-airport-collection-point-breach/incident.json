@@ -1,0 +1,112 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-auckland-airport-collection-point-breach",
+  "title": "Auckland Airport duty-free data breach, Dec 2026",
+  "also_called": [
+    "The Collection Point data breach"
+  ],
+  "subject": {
+    "name": "Auckland Airport",
+    "kind": "aviation",
+    "about": "Auckland Airport is an international airport serving Auckland. It is the largest and busiest airport in New Zealand.",
+    "about_url": "https://en.wikipedia.org/wiki/Auckland_Airport"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-29",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Auckland Airport, the Privacy Commissioner or any organisation named.",
+  "size": "Local",
+  "size_basis": "One airport's shopping service. The airport says about 9,400 customers may be affected.",
+  "who_is_affected": "Customers of The Collection Point, the airport's service for duty-free and tax-free shopping. The airport says it has contacted those affected and asks them to be wary of unexpected emails, calls and texts asking for personal details.",
+  "service": {
+    "state": "back",
+    "claim_id": "c005"
+  },
+  "known": [
+    {
+      "text": "Auckland Airport says someone illegally accessed The Collection Point through a retailer's account.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says about 9,400 customers' details may have been accessed, which may include passport or driver licence numbers.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who accessed the data.",
+      "question_id": "q003"
+    },
+    {
+      "text": "How the retailer's account was compromised."
+    },
+    {
+      "text": "Whether the data has been misused."
+    }
+  ],
+  "figures": [
+    {
+      "value": "About 9,400",
+      "label": "Customers who may be affected",
+      "claim_id": "c002"
+    },
+    {
+      "value": "Dec 29",
+      "label": "Airport became aware",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "group": "what",
+      "title": "What happened?"
+    },
+    {
+      "type": "claims",
+      "group": "data",
+      "title": "What information was accessed?"
+    },
+    {
+      "type": "claims",
+      "group": "service",
+      "title": "Is online shopping back?"
+    },
+    {
+      "type": "claims",
+      "group": "response",
+      "title": "What has the airport done?"
+    },
+    {
+      "type": "claims",
+      "group": "who",
+      "title": "Who did it?"
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking"
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "images": [
+    {
+      "id": "terminal",
+      "title": "Auckland Airport international terminal",
+      "alt": "The road and entrance outside Auckland Airport's international terminal under a cloudy sky",
+      "caption": "Auckland Airport's international terminal, photographed before this incident.",
+      "credit": "Vitorabdala, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:AKL_international_terminal.jpg",
+      "width": 1920,
+      "height": 1440,
+      "file": "images/terminal.jpg",
+      "sha256": "dae1da322ece504edb40152fb10425048147a2b69ca6089f07839674c2c7af39"
+    }
+  ],
+  "lead_image": "terminal",
+  "main_question_id": "q001",
+  "status": "monitoring"
+}
