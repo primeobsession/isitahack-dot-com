@@ -1,0 +1,90 @@
+{
+  "title": "Konzum online shop customer data breach, Croatia, Dec 2026",
+  "also_called": [
+    "the Konzum hack",
+    "the Konzum.hr cyberattack"
+  ],
+  "subject": {
+    "name": "Konzum",
+    "kind": "other",
+    "about": "Konzum is a Croatian retail chain of food and household stores. It describes itself as the country's leading chain, and also sells online with home delivery.",
+    "about_url": "https://www.konzum.hr/o-nama"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-23",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Konzum, AZOP, tportal, Index.hr or anyone else named.",
+  "size": "Large",
+  "size_basis": "Konzum calls itself Croatia's leading retail chain. The incident concerns its online shop, and it has not said how many customers are involved.",
+  "who_is_affected": "Customers of the Konzum.hr online shop. Konzum says it is telling those whose data may be involved individually. Reports say it advises changing your password and distrusting unexpected calls or messages.",
+  "known": [
+    {
+      "text": "Konzum says an unknown person attacked its online shop's system on December 23 and 24 and accessed some customer data.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says it has told Croatia's data protection agency.",
+      "claim_id": "c005"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many customers are involved, and whether data was copied.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Who did it.",
+      "question_id": "q004"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 23-24",
+      "label": "When the online shop was attacked",
+      "detail": "By Konzum's account",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "group": "what",
+      "title": "What happened?"
+    },
+    {
+      "type": "claims",
+      "group": "data",
+      "title": "What data was reached?"
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking"
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "format_version": 1,
+  "slug": "2026-12-konzum-online-shop-data-breach",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "images": [
+    {
+      "title": "A Konzum store in Crikvenica",
+      "alt": "A concrete shop building with a large red Konzum sign, with market stalls in front",
+      "caption": "A Konzum store in Crikvenica, Croatia, in 2016. The incident concerns the online shop, not this store.",
+      "credit": "Elekes Andor, CC BY-SA 4.0, via Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Konzum_-_Crikvenica.jpg",
+      "id": "store",
+      "width": 1280,
+      "height": 960,
+      "file": "images/store.jpg",
+      "sha256": "aa30c38a44175cb4a85134bc3d0a7cb84032e07df78a6673ae006cb83238d84f",
+      "rights": "licensed"
+    }
+  ],
+  "lead_image": "store"
+}

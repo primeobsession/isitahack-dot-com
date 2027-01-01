@@ -1,0 +1,9 @@
+claim_id,group,claim_text,summary,detail,label,source_ids,why_it_supports,notes,last_checked
+c001,what,Konzum says an unknown person attacked its online shop's system and accessed some customer data,It dates the attack to December 23 and 24.,,Confirmed,s001,Konzum's own notice says so.,,2027-01-01T07:49:13-05:00
+c002,data,"The data may include names, email addresses, phone numbers, delivery and billing addresses and past orders","This is from the message to customers, as reported.",,Reported,s002;s003,tportal and Index.hr report the list; Konzum's public notice does not give it.,,2027-01-01T07:49:13-05:00
+c003,data,Konzum says its investigation has found no evidence that passwords were exposed,It says checks are continuing.,,Reported,s001,Konzum's own assurance.,,2027-01-01T07:49:13-05:00
+c004,what,"Konzum says it limited the access, replaced login credentials and stepped up monitoring",Nobody outside has checked this.,,Reported,s001,Konzum's own assurance.,,2027-01-01T07:49:13-05:00
+c005,what,"Konzum says it has told Croatia's data protection agency, AZOP",It made the report after the attack.,,Confirmed,s001,Konzum's own notice says so.,,2027-01-01T07:49:13-05:00
+c006,what,Konzum says it is telling affected customers individually,The public notice says this.,,Confirmed,s001,Konzum's own notice says so.,,2027-01-01T07:49:13-05:00
+c007,data,"How many customers are involved, and whether data was taken out of the system",Neither is known.,,Not established,s003,Index.hr reports that both are still unknown.,,2027-01-01T07:49:13-05:00
+c008,what,Whether the attack is linked to other recent cyberattacks in Croatia,No link has been confirmed.,,Not established,s003,Index.hr reports that there is no confirmation of a link.,,2027-01-01T07:49:13-05:00
