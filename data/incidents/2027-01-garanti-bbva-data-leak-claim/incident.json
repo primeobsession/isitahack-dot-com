@@ -1,0 +1,85 @@
+{
+  "format_version": 1,
+  "slug": "2027-01-garanti-bbva-data-leak-claim",
+  "title": "Garanti BBVA data leak claim, Jan 2027",
+  "also_called": [
+    "the Garanti data leak claim"
+  ],
+  "subject": {
+    "name": "Garanti BBVA",
+    "kind": "finance",
+    "about": "Garanti BBVA is a Turkish bank founded in 1946 and majority owned by Spain’s BBVA. It describes itself as Turkey’s second largest private bank.",
+    "about_url": "https://www.garantibbvainvestorrelations.com/en/"
+  },
+  "incident_type": "breach",
+  "answer_group": "no-sign-of-hack",
+  "incident_date": "2027-01-01",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Garanti BBVA, BBVA, Sözcü, Ekoturk, Onedio, BankaVitrini or anyone else named.",
+  "size": "Large",
+  "size_basis": "The claim concerns customers of one of Turkey’s largest private banks. The bank says no data of its own leaked, and nothing public shows how many people, if any, are affected.",
+  "who_is_affected": "No customer has been shown to be affected. The bank says the circulating data does not match its records. Do not share banking passwords or one-time codes with anyone who calls or messages you about this.",
+  "known": [
+    {
+      "text": "Claims that Garanti BBVA customer data had leaked spread on social media and websites on January 1, 2027.",
+      "claim_id": "c001"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether anyone outside the bank has checked the data against its denial.",
+      "question_id": "q001"
+    },
+    {
+      "text": "Where the circulating data came from.",
+      "question_id": "q003"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Jan 1",
+      "label": "Bank answers the claim",
+      "detail": "2027",
+      "claim_id": "c002"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "group": "claim",
+      "title": "What is being claimed?"
+    },
+    {
+      "type": "claims",
+      "group": "bank",
+      "title": "What does the bank say?"
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking"
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "lead_image": "garanti-branch",
+  "images": [
+    {
+      "id": "garanti-branch",
+      "file": "images/garanti-branch.jpg",
+      "title": "A Garanti bank branch in Istanbul",
+      "alt": "The stone front of a building on Istiklal Street with a green and white Garanti branch sign.",
+      "caption": "A Garanti branch on Istiklal Street, Istanbul, photographed in 2023, before this incident.",
+      "credit": "Fr124, CC BY-SA 4.0, via Wikimedia Commons (cropped)",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Garanti_Bank_Istiklal.jpg",
+      "sha256": "f5e03f53fa6f52d3b3a115b819590d8de29fd7f1caa5673b06f20dffb3ca69bc",
+      "width": 1920,
+      "height": 1080
+    }
+  ]
+}
