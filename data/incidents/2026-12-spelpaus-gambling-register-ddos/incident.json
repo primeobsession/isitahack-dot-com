@@ -16,8 +16,8 @@
   "incident_type": "attack",
   "answer_group": "hack-stated",
   "service": {
-    "state": "partly-back",
-    "claim_id": "c003"
+    "state": "back",
+    "claim_id": "c010"
   },
   "status": "monitoring",
   "incident_date": "2026-12-23",
@@ -38,8 +38,8 @@
       "claim_id": "c004"
     },
     {
-      "text": "On Dec 26 the authority said it could still be difficult to register or log in to gamble.",
-      "claim_id": "c003"
+      "text": "On Jan 1, 2027 Spelpaus.se was loading and spoke of the disruption as past.",
+      "claim_id": "c010"
     }
   ],
   "not_known": [
