@@ -1,0 +1,94 @@
+{
+  "format_version": 1,
+  "slug": "2027-01-youm7-website-hack-fake-army-statement",
+  "title": "Youm7 website hack, Jan 2027",
+  "also_called": [
+    "the Al-Youm Al-Sabea hack",
+    "the fake army statement on Youm7"
+  ],
+  "subject": {
+    "name": "Youm7",
+    "kind": "online-service",
+    "about": "Youm7 (al-Youm al-Sabea, \"The Seventh Day\") is an Egyptian daily newspaper with an Arabic news website, reported to be the most visited of any Egyptian newspaper.",
+    "about_url": "https://en.wikipedia.org/wiki/Youm7"
+  },
+  "incident_type": "attack",
+  "answer_group": "hack-stated",
+  "incident_date": "2027-01-01",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Youm7, United Media Services, the Egyptian Armed Forces, al-Manassa, Cairo 24, Telegraph Misr, Wikipedia or anyone else named.",
+  "size": "Large",
+  "size_basis": "One of Egypt’s best-known news websites carried a false statement saying the army had removed the president, and was taken offline. No wider effect on government or infrastructure is known.",
+  "who_is_affected": "Readers of Youm7. The statement it carried on January 1 in the name of the Supreme Council of the Armed Forces, saying the president had been removed, is false. Do not pass on copies or screenshots of it as news.",
+  "service": {
+    "state": "down",
+    "claim_id": "c004"
+  },
+  "known": [
+    {
+      "text": "Youm7 says hackers broke into its website on January 1, 2027, and published a fabricated statement.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The statement claiming the army had removed President Sisi is false.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who did it.",
+      "question_id": "q003"
+    },
+    {
+      "text": "How they got into the website.",
+      "question_id": "q004"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Jan 1",
+      "label": "Fake statement published",
+      "detail": "Friday, 2027",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "group": "event",
+      "title": "What happened to the website?"
+    },
+    {
+      "type": "claims",
+      "group": "statement",
+      "title": "Was the army statement real?"
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking"
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "lead_image": "cairo-newsstand",
+  "images": [
+    {
+      "id": "cairo-newsstand",
+      "title": "A newsstand in Cairo",
+      "alt": "A street kiosk in Cairo covered in newspapers and magazines.",
+      "caption": "A newspaper and magazine stand in Cairo, photographed in 2010. It is not part of this incident.",
+      "credit": "flyvancity, CC BY-SA 2.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2010_newsstand_Cairo_4508283265.jpg",
+      "file": "images/cairo-newsstand.jpg",
+      "sha256": "d1c7ad98352b0cb29877555e5bb0634ac15ff765d9f2939f477ecc413beaa139",
+      "width": 1280,
+      "height": 960
+    }
+  ]
+}
