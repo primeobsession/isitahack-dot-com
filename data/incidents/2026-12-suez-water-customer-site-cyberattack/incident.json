@@ -30,18 +30,18 @@
   ],
   "incident_type": "attack",
   "answer_group": "hack-stated",
-  "incident_date": "2026-12-24",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by SUEZ, Toulouse Métropole, the Brive agglomeration, France 3, Mediaterranee, Stephane Larue News, FrenchBreaches, Wikipedia, or anyone else named.",
+  "incident_date": "2026-12-22",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by SUEZ, Toulouse Métropole, the Brive agglomeration, France 3, Mediaterranee, Stephane Larue News, FrenchBreaches, Cyberattaque.org, Wikipedia, or anyone else named.",
   "size": "Large",
   "size_basis": "The customer website of a national water company, used by people across France to manage their water service. How many people or local websites are affected has not been said by SUEZ.",
-  "who_is_affected": "Water customers in France who use Tout sur mon eau or a local SUEZ water website: online bills and account steps are unavailable. SUEZ says its customer service centres remain available. Treat unexpected messages asking you to pay a water bill with care.",
+  "who_is_affected": "Water customers in France who use Tout sur mon eau or a local SUEZ water website: online bills and account steps are unavailable. SUEZ says bills can be paid by card over the phone or by bank transfer. Treat unexpected messages asking you to pay a water bill with care.",
   "known": [
     {
-      "text": "SUEZ says it suspended its customer website after a cyberattack.",
+      "text": "SUEZ says its online services are unavailable after a cyberattack on Dec 22, 2026.",
       "claim_id": "c001"
     },
     {
-      "text": "The website was still unavailable on Dec 28, 2026.",
+      "text": "The website was still unavailable on Jan 1, 2027.",
       "claim_id": "c002"
     }
   ],
