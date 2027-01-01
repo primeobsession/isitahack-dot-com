@@ -17,12 +17,12 @@
   "incident_date": "2026-12-16",
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by Vail Resorts, Vail Daily, WGME, DataBreach.com or any organisation named.",
   "size": "Large",
-  "size_basis": "Vail Resorts is a large ski company with many guests and staff. Whether any of their information was taken, and how much, is not known.",
-  "who_is_affected": "Nobody has been shown to be affected yet. Epic Pass holders, guests and current or former staff should be wary of emails, texts or calls about passes, bookings, payroll or taxes. The company told staff it will never call or text to ask for a login.",
+  "size_basis": "Vail Resorts is a large ski company with many guests and staff. Have I Been Pwned counts about 8.9 million unique email addresses in published data; the company has not confirmed the count.",
+  "who_is_affected": "Published data reportedly covers guests and employees. Be wary of messages about passes, bookings, payments, payroll or taxes; you can check your email address at haveibeenpwned.com. Vail told staff it will never call or text to ask for a login.",
   "known": [],
   "not_known": [
     {
-      "text": "Whether guest, Epic Pass or employee information was taken.",
+      "text": "What information Vail Resorts itself says was taken, and how many people it counts as affected.",
       "question_id": "q002"
     },
     {
@@ -33,7 +33,13 @@
       "text": "When the intrusion happened. The company has not given a date."
     }
   ],
-  "figures": [],
+  "figures": [
+    {
+      "value": "8.9 million",
+      "label": "Email addresses, per Have I Been Pwned",
+      "claim_id": "c009"
+    }
+  ],
   "sections": [
     {
       "type": "claims",
