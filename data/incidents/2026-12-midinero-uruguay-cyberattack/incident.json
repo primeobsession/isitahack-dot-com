@@ -21,14 +21,14 @@
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by Midinero, Redpagos, the Central Bank of Uruguay, El Observador, Montevideo Portal, El Telégrafo, la diaria, Caras y Caretas, the BPS or anyone else named.",
   "size": "Large",
   "size_basis": "A payment account used to receive pay and pensions has had its app out of service and incoming payments delayed. The number of customers affected has not been published.",
-  "who_is_affected": "Midinero customers, who cannot use the app. The company says card purchases and cash withdrawals work, standard transfers can be received within 24 business hours, and payments are being credited to accounts. The social security bank, BPS, says its benefits are paid as normal.",
+  "who_is_affected": "Midinero customers. The app is back but they must change their password, and only some services work: card purchases, cash withdrawals, balance checks and receiving transfers. The social security bank, BPS, says its benefits are paid as normal.",
   "known": [
     {
       "text": "Midinero says it suffered a cyberattack that affected some of its services.",
       "claim_id": "c001"
     },
     {
-      "text": "Its app has been out of service since Dec 20, 2026; the company says standard transfers can now be received, with a delay.",
+      "text": "Midinero's app, out since Dec 20, is back with only some services restored, its website said on Dec 31, 2026; users must change their password.",
       "claim_id": "c014"
     },
     {
@@ -45,7 +45,7 @@
       "text": "Whether customer information was copied."
     },
     {
-      "text": "When the app and website will be fully back, and when users can send transfers again."
+      "text": "When all services, including sending transfers, will be restored."
     },
     {
       "text": "How many customers are affected."
@@ -54,7 +54,7 @@
   "figures": [
     {
       "value": "Dec 20",
-      "label": "App and website out of service since",
+      "label": "App and website went out",
       "detail": "2026",
       "claim_id": "c002"
     }
