@@ -1,0 +1,99 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-pbz-croatia-client-data-access",
+  "title": "PBZ and PBZ Card client data accessed, Croatia, Dec 2026",
+  "also_called": [
+    "the PBZ data breach",
+    "the PBZ Card data breach"
+  ],
+  "subject": {
+    "name": "PBZ",
+    "kind": "finance",
+    "about": "Privredna banka Zagreb (PBZ) is a bank in Croatia and part of the Intesa Sanpaolo group. People use it for accounts, cards and loans; PBZ Card is its card business.",
+    "about_url": "https://en.wikipedia.org/wiki/Privredna_Banka_Zagreb"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-29",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Privredna banka Zagreb, PBZ Card, Intesa Sanpaolo, Konzum, the Croatian data protection agency, the Croatian National Cyber Security Centre or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "A major bank and card company in Croatia. They have not said how many clients' data was accessed.",
+  "who_is_affected": "Some PBZ and PBZ Card clients, whose email addresses and OIB personal ID numbers were accessed. Treat messages or calls that quote your OIB with care, and do not give out PINs, passwords, card security codes or one-time codes.",
+  "known": [
+    {
+      "text": "PBZ and PBZ Card told clients there had been unauthorised access to some of their data.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The data was email addresses and OIB personal ID numbers of a smaller share of clients.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many clients are affected.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Who got in, how and when.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Whether the data was copied or taken out.",
+      "question_id": "q006"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 29",
+      "label": "Clients told",
+      "detail": "PBZ and PBZ Card notice",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "group": "what",
+      "title": "What happened?"
+    },
+    {
+      "type": "claims",
+      "group": "data",
+      "title": "What data was accessed, and is money safe?"
+    },
+    {
+      "type": "claims",
+      "group": "context",
+      "title": "What else is happening in Croatia?"
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking"
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "images": [
+    {
+      "id": "pbz-branch",
+      "title": "A Privredna banka Zagreb branch",
+      "alt": "A bank branch front with a Privredna banka Zagreb sign, awnings, a cash machine and parked bicycles",
+      "caption": "A PBZ branch in Rovinj, photographed in 2015, before this incident.",
+      "credit": "Bjoertvedt, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Privredna_Banka_Zagreb_Rovinj_IMG_8881.jpg",
+      "width": 1280,
+      "height": 853,
+      "file": "images/pbz-branch.jpg",
+      "sha256": "acef7b0bc52e2746eda70a480a08fabf1ebfec41f5a74749dc1a2cfc819fe0fa"
+    }
+  ],
+  "lead_image": "pbz-branch"
+}
