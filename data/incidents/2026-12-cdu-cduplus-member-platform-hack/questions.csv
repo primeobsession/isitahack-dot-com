@@ -1,0 +1,6 @@
+question_id,kind,question_text,state,answer_text,label,claim_ids,rumor_type,what_would_settle_it,opened_at,answered_at
+q001,question,Was the CDU's member platform CDUplus hacked?,answered,"Yes, by the party's own account: it says unauthorised posts appeared and that it assumes it was an attack. Who did it, and how, has not been established.",Confirmed,c001;c002;c007,,,2027-01-01T09:38:35-05:00,2027-01-01T09:38:35-05:00
+q002,question,Who posted the messages about Merz?,open,,,,,"A statement from the party, the police or prosecutors naming who did it.",2027-01-01T09:38:35-05:00,
+q003,question,Did CDU associations write the posts themselves?,answered,"No, according to the party: a spokeswoman said the apparent senders assured it they had not sent them.",Reported,c005,,,2027-01-01T09:38:35-05:00,2027-01-01T09:38:35-05:00
+q004,question,Was CDU member data accessed?,open,,,,,The party or the authorities saying what was reached on the platform.,2027-01-01T09:38:35-05:00,
+q005,question,Is this connected to the 2024 attack on the CDU?,open,,,,,A finding from investigators. No source seen connects the two.,2027-01-01T09:38:35-05:00,

@@ -1,0 +1,113 @@
+{
+  "title": "CDU member platform CDUplus hack, Germany, Dec 2026",
+  "also_called": [
+    "the CDUplus hack",
+    "the CDU hack on New Year's Eve"
+  ],
+  "subject": {
+    "name": "CDU",
+    "kind": "government",
+    "about": "The Christian Democratic Union (CDU) is a German political party, chaired by Friedrich Merz. CDUplus is an internal online platform for its members.",
+    "about_url": "https://www.cdu.de/impressum"
+  },
+  "incident_type": "attack",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-31",
+  "service": {
+    "state": "down",
+    "claim_id": "c004"
+  },
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the CDU, ntv, RTL, dpa or anyone else named.",
+  "size": "Large",
+  "size_basis": "The internal members' platform of one of Germany's main political parties, whose leader is the Chancellor. Nothing seen says other systems were affected.",
+  "who_is_affected": "CDU members and local branches that use CDUplus, which was taken offline on December 31. Nothing has been said about what members need to do.",
+  "known": [
+    {
+      "text": "The CDU says unauthorised posts appeared on CDUplus in the name of party associations, and that it assumes it was an attack.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "The party took CDUplus offline on the evening of December 31.",
+      "claim_id": "c004"
+    },
+    {
+      "text": "It says it is in contact with the responsible authorities.",
+      "claim_id": "c006"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who made the posts.",
+      "question_id": "q002"
+    },
+    {
+      "text": "How they got in, and whether member data was accessed.",
+      "question_id": "q004"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 31",
+      "label": "Posts appear and platform goes offline",
+      "detail": "By the party's account",
+      "claim_id": "c004"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "group": "what",
+      "title": "What happened on CDUplus?"
+    },
+    {
+      "type": "claims",
+      "group": "response",
+      "title": "What has the party done?"
+    },
+    {
+      "type": "claims",
+      "group": "open",
+      "title": "What is not known?"
+    },
+    {
+      "type": "claims",
+      "group": "background",
+      "title": "Has the CDU been attacked before?"
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking"
+    },
+    {
+      "type": "quotes",
+      "group": "what",
+      "title": "What was said"
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "format_version": 1,
+  "slug": "2026-12-cdu-cduplus-member-platform-hack",
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "images": [
+    {
+      "id": "headquarters",
+      "title": "Konrad-Adenauer-Haus, Berlin",
+      "alt": "A glass office building with a curved upper part, CDU lettering and flags in front",
+      "caption": "The CDU's headquarters in Berlin, photographed in 2014.",
+      "credit": "Ansgar Koreng, CC BY-SA 3.0 DE, via Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Konrad-Adenauer-Haus_(Berlin).jpg",
+      "width": 1280,
+      "height": 853,
+      "file": "images/headquarters.jpg",
+      "sha256": "bbe37a664e538e2bc1d888764d6100dcbaf06abbf254afa5b739995ad06297b6",
+      "rights": "licensed"
+    }
+  ],
+  "lead_image": "headquarters"
+}
