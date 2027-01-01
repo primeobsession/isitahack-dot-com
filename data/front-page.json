@@ -1,9 +1,9 @@
 {
-  "updated": "2027-01-01T02:51:16-05:00",
+  "updated": "2027-01-01T11:49:56-05:00",
   "lead": [
     "2026-12-france-impots-tax-site-offline",
     "2026-12-france-titres-driving-licence-intrusion",
-    "2026-12-caixa-app-mega-da-virada-outage",
+    "2026-12-blue-light-card-unauthorised-access",
     "2026-12-prisma-card-data-access",
     "2026-12-bng-bank-municipal-payments-outage",
     "2026-12-maybank-singapore-cyberattack",
@@ -14,6 +14,10 @@
   ],
   "hold": [],
   "lines": [
+    {
+      "slug": "2026-12-blue-light-card-unauthorised-access",
+      "text": "The discount service for NHS, emergency and armed forces workers is offline, and the company is reported to say someone got into its systems."
+    },
     {
       "slug": "2026-12-france-impots-tax-site-offline",
       "text": "France's tax website is shut as a precaution until the morning of Jan 4, the tax administration says; nobody has shown that it was hacked."
