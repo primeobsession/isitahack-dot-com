@@ -1,0 +1,109 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-japan-regional-banks-new-year-outage",
+  "title": "Japanese regional banks' New Year outage, Dec 2026",
+  "also_called": [
+    "the PayPay top-up outage",
+    "the New Year bank ATM outage"
+  ],
+  "subject": {
+    "name": "Japan regional banks",
+    "kind": "finance",
+    "about": "Bank of Yokohama, Hokuriku, Hokkaido, 77 and Higashi-Nippon are regional banks in Japan. They share a core banking system called MEJAR, built by NTT Data.",
+    "about_url": "https://www.nttdata.com/global/ja/news/release/2024/010401"
+  },
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "status": "monitoring",
+  "incident_date": "2026-12-31",
+  "service": {
+    "state": "back",
+    "claim_id": "c002"
+  },
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Bank of Yokohama, Hokkaido Bank, 77 Bank, Hokuriku Bank, Higashi-Nippon Bank, PayPay, NTT Data or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "Five banks serving different parts of Japan were affected for a few hours at a time, two nights running.",
+  "who_is_affected": "Customers of Bank of Yokohama, Hokkaido, 77, Hokuriku and Higashi-Nippon banks. For a few hours overnight on December 31 and January 1 they could not top up PayPay from these accounts, and some could not use convenience-store cash machines or debit cards.",
+  "known": [
+    {
+      "text": "77 Bank says its customers could not use convenience-store cash machines, app top-ups or debit from about midnight to 2:30 am on January 1, and that this is over.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "Hokkaido Bank says similar services failed from about midnight to 2 am on December 31 and again to 2:35 am on January 1, and are back.",
+      "claim_id": "c004"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What caused the failures.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Whether an attack was involved.",
+      "question_id": "q001"
+    },
+    {
+      "text": "How many customers or payments were affected.",
+      "question_id": "q004"
+    }
+  ],
+  "figures": [
+    {
+      "value": "5",
+      "label": "Banks whose PayPay top-ups failed",
+      "detail": "Listed by PayPay for both nights",
+      "claim_id": "c001"
+    },
+    {
+      "value": "2",
+      "label": "Nights in a row",
+      "detail": "December 31 and January 1, Japan time",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "group": "what",
+      "title": "What happened?"
+    },
+    {
+      "type": "claims",
+      "group": "cause",
+      "title": "What caused it?"
+    },
+    {
+      "type": "claims",
+      "group": "context",
+      "title": "Why were some bank apps also switched off?"
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking"
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "images": [
+    {
+      "id": "bank77-hq",
+      "title": "77 Bank's head office in Sendai",
+      "alt": "A tall office block with rows of narrow windows beside a wide street, under a blue sky",
+      "caption": "77 Bank's head office in Sendai, one of the five banks, photographed before this incident.",
+      "credit": "掬茶, CC BY-SA 4.0, via Wikimedia Commons (cropped)",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Headquarters_of_the_77_Bank,_Sendai.jpg",
+      "width": 1920,
+      "height": 1440,
+      "file": "images/bank77-hq.jpg",
+      "sha256": "c19b05818739f77ed2bc8593467fb7b69e765802c066f069687785c58350d2d1"
+    }
+  ],
+  "lead_image": "bank77-hq"
+}

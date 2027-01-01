@@ -1,0 +1,6 @@
+question_id,kind,question_text,state,answer_text,label,claim_ids,rumor_type,what_would_settle_it,opened_at,answered_at
+q001,question,Was the New Year outage at five Japanese banks a cyberattack?,answered,"Nobody has said what caused it. 77, Hokkaido and Higashi-Nippon banks say the trouble is over. Their notices give no cause and do not say whether it was an attack.",Not established,c006;c008,,A statement from the banks or NTT Data saying what failed and whether an attack was involved.,2027-01-01T03:37:53-05:00,2027-01-01T03:37:53-05:00
+q002,question,Are the affected banks working again?,answered,"The overnight failures are over, by the banks' and PayPay's notices. Some apps remain paused until January 3 for reasons announced beforehand.",Confirmed,c002;c009,,,2027-01-01T03:37:53-05:00,2027-01-01T03:37:53-05:00
+q003,question,What caused the bank outage?,open,,,,,A statement from one of the banks or from NTT Data saying what failed.,2027-01-01T03:37:53-05:00,
+q004,question,How many people were affected?,open,,,,,A count from the banks.,2027-01-01T03:37:53-05:00,
+q005,question,Why is the Hokkaido Bank app still unavailable?,answered,"The bank switched it off on purpose from January 1 to 3, as announced on December 28, to guard against unauthorised access. It is not the overnight failure.",Confirmed,c009,,,2027-01-01T03:37:53-05:00,2027-01-01T03:37:53-05:00
