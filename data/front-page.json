@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T17:47:32-05:00",
+  "updated": "2026-12-31T20:49:00-05:00",
   "lead": [
     "2026-12-france-impots-tax-site-offline",
     "2026-12-france-titres-driving-licence-intrusion",
@@ -10,7 +10,9 @@
     "2026-12-maybank-singapore-cyberattack",
     "2026-12-cambodia-banks-it-intrusion"
   ],
-  "keep": [],
+  "keep": [
+    { "slug": "2026-12-vail-resorts-security-incident", "until": "2027-01-06" }
+  ],
   "hold": [],
   "lines": [
     {
