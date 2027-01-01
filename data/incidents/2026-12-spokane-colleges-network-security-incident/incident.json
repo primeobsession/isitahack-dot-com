@@ -17,7 +17,7 @@
   "answer_group": "unclear",
   "service": {
     "state": "down",
-    "claim_id": "c013"
+    "claim_id": "c014"
   },
   "status": "monitoring",
   "incident_date": "2026-12-14",
@@ -27,14 +27,14 @@
   "verdict_approved_at": null,
   "size": "Local",
   "size_basis": "One college district, with over 28,000 students a year, which took its computer services, websites and phones offline and has delayed winter quarter classes. Whether any data was reached is not known.",
-  "who_is_affected": "Students, staff and faculty of Spokane Community College and Spokane Falls Community College. Computer services were taken offline on Dec 14, 2026, and winter quarter classes now start on Jan 11, 2027. Students can register at the campuses.",
+  "who_is_affected": "Students, staff and faculty of Spokane Community College and Spokane Falls Community College. Websites and student email were still offline on Jan 1, 2027, and winter quarter classes now start on Jan 11. Students can register at the campuses or phone the colleges.",
   "known": [
     {
       "text": "Spokane Colleges says it had a serious network security incident on Dec 14, 2026.",
       "claim_id": "c001"
     },
     {
-      "text": "It took all its computer services, websites, phones and internet offline, and expects the outage to last several days.",
+      "text": "On Dec 14, 2026 it took its computer services, websites, phones and internet offline.",
       "claim_id": "c002"
     },
     {
