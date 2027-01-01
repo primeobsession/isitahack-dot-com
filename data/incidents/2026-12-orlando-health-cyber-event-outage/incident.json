@@ -18,7 +18,7 @@
   "answer_group": "hack-stated",
   "service": {
     "state": "partly-back",
-    "claim_id": "c033"
+    "claim_id": "c036"
   },
   "status": "monitoring",
   "incident_date": "2026-12-21",
@@ -28,15 +28,15 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "Orlando Health is the second-largest health system in Florida, with nearly 29,000 employees and hospitals in Florida, Alabama and Puerto Rico. It has not said which hospitals or how many patients are affected.",
-  "who_is_affected": "Patients, families and staff of Orlando Health in Florida and its Baptist Health hospitals in Alabama. MyChart was partly working again on Dec 24, 2026, without scheduling, bill payment or refill requests. For a scan, take a paper copy of the order; check before travelling.",
+  "who_is_affected": "Patients and staff of Orlando Health in Florida and its Baptist Health hospitals in Alabama. Orlando Health says its main record system was back on Dec 31, 2026; scheduling, bill payment and refills were reported unavailable. For a scan, take a paper copy of the order; check before travelling.",
   "known": [
     {
       "text": "Orlando Health says it took some systems offline following a cyberattack, and that it is defending some against Artex, an AI-enabled hacking tool.",
       "claim_id": "c031"
     },
     {
-      "text": "It said on Dec 24, 2026 that it is making progress restoring systems; some systems and phone lines remain affected.",
-      "claim_id": "c002"
+      "text": "It said on Dec 31, 2026 that its main patient record system is back and other systems are being reconnected in phases.",
+      "claim_id": "c036"
     },
     {
       "text": "It has not said which hospitals or how many patients are affected.",
