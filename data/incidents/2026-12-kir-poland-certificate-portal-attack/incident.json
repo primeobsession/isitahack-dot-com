@@ -18,7 +18,7 @@
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by KIR, CERT Polska, the KNF, the UODO, Gazeta Prawna, Sekurak or anyone else named.",
   "size": "Large",
   "size_basis": "KIR is a key part of Poland's payment system. It has not said how many customers' data was involved.",
-  "who_is_affected": "Some customers who applied online to renew a signature certificate on a card. KIR says it is telling each person concerned. It advises blocking your PESEL national ID number (gov.pl or the mObywatel app) and watching for loans in your name and for phishing.",
+  "who_is_affected": "Some customers who applied online to renew a signature certificate on a card. KIR says it has sent notice to everyone whose data may have been exposed. It advises blocking your PESEL national ID number (gov.pl or the mObywatel app) and watching for loans in your name and for phishing.",
   "known": [
     {
       "text": "KIR says a hacker attack on Dec 15, 2026, hit part of its online sales service for renewing certificates on cards.",
@@ -29,7 +29,7 @@
       "claim_id": "c002"
     },
     {
-      "text": "It says it reported the breach to the data protection office and is informing the people concerned.",
+      "text": "It says it reported the breach to the data protection office and has sent notice to everyone whose data may have been exposed.",
       "claim_id": "c006"
     }
   ],
