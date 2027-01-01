@@ -12,7 +12,7 @@
     "about_url": "https://www.parking-mobility.org/news/duncan-solutions-wins-philadelphia-parking-authority-contract/"
   },
   "incident_type": "outage",
-  "answer_group": "unclear",
+  "answer_group": "hack-reported",
   "incident_date": "2026-12-23",
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by Duncan Solutions, the Philadelphia Parking Authority, the City of Milwaukee, the City of San Diego, Billy Penn, The Philadelphia Inquirer, Urban Milwaukee, the International Parking & Mobility Institute or anyone else named.",
   "size": "Regional",
@@ -42,7 +42,7 @@
   ],
   "not_known": [
     {
-      "text": "Whether it was an attack, and whether anyone got into any system.",
+      "text": "Who was behind the security incident, and which third-party provider was involved.",
       "question_id": "q001"
     },
     {
@@ -50,7 +50,7 @@
       "question_id": "q002"
     },
     {
-      "text": "Which other client or partner the security incident began with."
+      "text": "How the company's account fits with Philadelphia's statement that the incident involved another Duncan client."
     }
   ],
   "figures": [
