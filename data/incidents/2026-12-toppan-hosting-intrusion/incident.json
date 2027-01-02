@@ -22,7 +22,7 @@
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by TOPPAN, Jimoto Holdings, Kirayaka Bank, Sendai Bank or SBI Neo Banking System.",
   "size": "Regional",
   "size_basis": "Several organisations: TOPPAN's hosting service and at least the websites of two regional banks. How many other sites are affected has not been published.",
-  "who_is_affected": "Customers of Kirayaka Bank and Sendai Bank who use their websites, and users of other sites on the hosting service, which have not been listed.",
+  "who_is_affected": "Customers of Kirayaka Bank and Sendai Bank who use their websites, and users of other sites on the hosting service, which have not been listed. Both banks also suspended personal internet banking from December 31, with a return set for January 4.",
   "status": "monitoring",
   "main_question_id": "q001",
   "verdict": null,
@@ -39,6 +39,10 @@
     {
       "text": "Kirayaka Bank and Sendai Bank say their websites were switched to temporary pages because of it.",
       "claim_id": "c006"
+    },
+    {
+      "text": "Kirayaka Bank and Sendai Bank suspended personal internet banking from December 31 to January 4 as a precaution.",
+      "claim_id": "c013"
     }
   ],
   "not_known": [
