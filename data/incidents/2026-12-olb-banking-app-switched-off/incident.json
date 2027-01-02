@@ -66,20 +66,20 @@
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
-  "lead_image": "olb-head-office",
+  "lead_image": "olb-notice",
   "images": [
     {
-      "id": "olb-head-office",
-      "file": "images/olb-head-office.jpg",
-      "title": "OLB building at Stau 15 in Oldenburg",
-      "alt": "A stone bank building with tall columns and a steep slate roof on a street corner in Oldenburg.",
-      "caption": "OLB's building at Stau 15 in Oldenburg, photographed in 2024; not taken during this outage.",
-      "credit": "JoachimKohler-HB, CC BY-SA 4.0, via Wikimedia Commons",
-      "rights": "licensed",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Stau_15_in_Oldenburg,_Sitz_der_OLB-Bank_(2024).jpg",
-      "sha256": "2bc8afe715c749edf4c8fd41050a1bbd75f5cb93e3866eed9f9a4fbaa999c7fb",
-      "width": 1920,
-      "height": 1280
+      "id": "olb-notice",
+      "file": "images/olb-notice.jpg",
+      "title": "Screenshot of OLB's notice",
+      "alt": "A notice in German headed Wichtiger Hinweis on OLB's website, saying the app is temporarily unavailable.",
+      "caption": "Screenshot of OLB's notice, Jan 2, 2027, with the page's photographs hidden.",
+      "credit": "OLB, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "78c516b71348d73ce04436956338f221b08758af767ee0e0977c051edfa639ff",
+      "width": 1600,
+      "height": 800
     }
   ]
 }
