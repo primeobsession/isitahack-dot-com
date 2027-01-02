@@ -1,0 +1,85 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-olb-banking-app-switched-off",
+  "title": "OLB banking app switched off, New Year 2027",
+  "also_called": [
+    "the OLB app outage",
+    "the Oldenburgische Landesbank outage"
+  ],
+  "subject": {
+    "name": "OLB",
+    "kind": "finance",
+    "about": "OLB (Oldenburgische Landesbank) is a German bank. It says it began as a regional branch bank in the northwest and is now a digital bank for the whole country, with about 80 locations.",
+    "about_url": "https://www.olb.de/ueber-uns"
+  },
+  "incident_type": "outage",
+  "answer_group": "no-sign-of-hack",
+  "service": {
+    "state": "down",
+    "claim_id": "c001"
+  },
+  "incident_date": "2026-12-30",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by OLB, Berliner Kurier, Ostfriesen-Zeitung, netz-trends, teltarif.de, Hanseatic Bank, or anyone else named.",
+  "size": "Large",
+  "size_basis": "A bank that serves customers across Germany switched off its banking app for several days. How many customers use the app has not been published.",
+  "who_is_affected": "OLB customers who use the banking app. The bank is reported to say that cards, cash machines and online banking in a web browser still work. Do not follow links that offer to reactivate the app, and never give out passwords or TANs.",
+  "known": [
+    {
+      "text": "OLB's website says its app is temporarily unavailable because of a short-term measure.",
+      "claim_id": "c001"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "When the app will be back.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Whether anyone besides OLB will confirm that the bank had no security incident.",
+      "question_id": "q001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was it a cyberattack, and why is the app off?",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it back, and what still works?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "lead_image": "olb-head-office",
+  "images": [
+    {
+      "id": "olb-head-office",
+      "file": "images/olb-head-office.jpg",
+      "title": "OLB building at Stau 15 in Oldenburg",
+      "alt": "A stone bank building with tall columns and a steep slate roof on a street corner in Oldenburg.",
+      "caption": "OLB's building at Stau 15 in Oldenburg, photographed in 2024; not taken during this outage.",
+      "credit": "JoachimKohler-HB, CC BY-SA 4.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Stau_15_in_Oldenburg,_Sitz_der_OLB-Bank_(2024).jpg",
+      "sha256": "2bc8afe715c749edf4c8fd41050a1bbd75f5cb93e3866eed9f9a4fbaa999c7fb",
+      "width": 1920,
+      "height": 1280
+    }
+  ]
+}

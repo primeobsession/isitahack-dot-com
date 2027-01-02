@@ -1,0 +1,5 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2026-12-30,,,stated,Customers begin reporting trouble with the OLB app,c005,
+t002,2026-12-31,,,stated,Many user reports of login problems,c005,
+t003,2027-01-01,,,stated,OLB says the shutdown is a precaution and that it has had no security incident,c002,
+t004,2027-01-02,,,stated,The bank's website still says the app is unavailable,c001,
