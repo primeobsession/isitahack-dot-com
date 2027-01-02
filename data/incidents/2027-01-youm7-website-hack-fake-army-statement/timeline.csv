@@ -1,4 +1,4 @@
 event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
 t001,2027-01-01,,,stated,"A fabricated army statement appears on Youm7’s website, which is then taken offline",c001,
 t002,2027-01-01,,,stated,Youm7 says the site is stopped while it counters the attack and should return within hours,c003,
-t003,2027-01-02,,,stated,Youm7's mobile site is carrying news while its main address still shows a maintenance notice,c004,
+t003,2027-01-02,,,stated,"Youm7's main address shows a maintenance notice; its mobile front page lists the day's news, but article pages tried later return errors",c004,
