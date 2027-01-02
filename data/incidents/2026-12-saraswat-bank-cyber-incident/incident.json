@@ -13,39 +13,36 @@
   },
   "no_photo": "Wikimedia Commons' two photos of Saraswat Bank branches are 960 pixels wide, under the 1200 minimum; other results show other banks. The bank's website was offline on Dec 27, 2026, so there was no notice to screenshot.",
   "incident_type": "outage",
-  "answer_group": "unclear",
+  "answer_group": "hack-reported",
   "status": "monitoring",
   "incident_date": "2026-12-27",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Saraswat Bank, the Reserve Bank of India, The Hans India, Free Press Journal or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Saraswat Bank, the Reserve Bank of India, Navi Mumbai police, The Hans India, Free Press Journal, Esakal or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Regional",
-  "size_basis": "One co-operative bank with more than 300 branches across several states. Its online and mobile banking are on hold; it has not said how many customers that affects.",
+  "size_basis": "One co-operative bank with more than 300 branches across several states. It suspended online and mobile banking; it has not said how many customers that affects.",
   "service": {
-    "state": "down",
-    "claim_id": "c001"
+    "state": "partly-back",
+    "claim_id": "c010"
   },
-  "who_is_affected": "Saraswat Bank customers who use its mobile or internet banking, both retail and corporate. The bank says customer accounts have not been affected, and that it will restore the services once it has secured them. A PTI report on Dec 28, 2026 said ATM cash withdrawals were also affected.",
+  "who_is_affected": "Customers of Saraswat Bank mobile and internet banking, retail and corporate. UPI and some other services were reported restored by January 1, 2027; mobile and internet banking were not. The bank says no customer account was affected.",
   "known": [
     {
-      "text": "Saraswat Bank says it has put mobile banking, internet banking and its website on hold because of a cyber incident.",
+      "text": "On December 27, 2026 Saraswat Bank said it had put mobile banking, internet banking and its website on hold because of a cyber incident.",
       "claim_id": "c001"
     }
   ],
   "not_known": [
     {
-      "text": "Whether someone got into the bank's systems.",
+      "text": "How the attackers are said to have got in, and who they are.",
       "question_id": "q001"
-    },
-    {
-      "text": "What kind of cyber incident it was."
     },
     {
       "text": "Whether any data was taken."
     },
     {
-      "text": "When the services will return.",
+      "text": "When mobile and internet banking will return.",
       "question_id": "q003"
     }
   ],
