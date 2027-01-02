@@ -42,7 +42,7 @@
   "verdict_approved_at": null,
   "size": "Local",
   "size_basis": "One university in Brussels and the students and staff who use its IT systems. ULB has not said whether any data was affected.",
-  "who_is_affected": "ULB students and staff. By Dec 18, 2026, 28,000 students and teachers had reset their passwords and logged in to the learning platform. On Dec 28 its My Cloud storage was back through VPN only, voting stays down until January, and other services are returning step by step. Elections are on hold.",
+  "who_is_affected": "ULB students and staff. By Dec 22, 2026, 32,300 students and teachers had logged back in to the learning platform. On Dec 28 My Cloud was back through VPN only and voting stays down until January. Online fee payment was not restored on Dec 23; fees can be paid by bank transfer.",
   "known": [
     {
       "text": "ULB told staff and students shortly before 10 a.m. on Dec 7, 2026 that a cyberattack was under way.",
@@ -57,7 +57,7 @@
       "claim_id": "c009"
     },
     {
-      "text": "ULB said that by Dec 18, 2026, 28,000 students and teachers had logged in to its learning platform after resetting their passwords, and on Dec 19 that My Cloud was back through VPN only.",
+      "text": "ULB said that by Dec 22, 2026, 32,300 students and teachers had logged in to its learning platform, and on Dec 28 that My Cloud was available through VPN.",
       "claim_id": "c015"
     }
   ],
@@ -91,9 +91,9 @@
       "claim_id": "c001"
     },
     {
-      "value": "28,000",
+      "value": "32,300",
       "label": "Users back on the learning platform",
-      "detail": "By 2 p.m. on Dec 18, 2026, ULB says",
+      "detail": "As of Dec 22, 2026, ULB says",
       "claim_id": "c015"
     }
   ],
