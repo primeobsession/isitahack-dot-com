@@ -14,8 +14,8 @@
   "incident_type": "attack",
   "answer_group": "hack-stated",
   "service": {
-    "state": "down",
-    "claim_id": "c004"
+    "state": "partly-back",
+    "claim_id": "c020"
   },
   "incident_date": "2026-12-31",
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by Vivaticket, FIBES, the Auditorio Alfredo Kraus and Teatro Pérez Galdós, Elche city council, Antequera city council, Baskonia-Alavés, Teatro Jovellanos, Divertia, Diario de Avisos, TeleElx, Gijón Radio TV, miGijón or anyone else named.",
@@ -36,8 +36,8 @@
       "claim_id": "c003"
     },
     {
-      "text": "Online ticket sales for two Las Palmas theatres were unavailable.",
-      "claim_id": "c004"
+      "text": "Ticket sales for two Las Palmas theatres were disrupted; their foundation said on Jan 2, 2027 they are working again.",
+      "claim_id": "c020"
     }
   ],
   "not_known": [
@@ -50,7 +50,7 @@
       "question_id": "q005"
     },
     {
-      "text": "When ticket sales will be back.",
+      "text": "When sales will be back at every venue that uses Vivaticket.",
       "question_id": "q006"
     }
   ],
