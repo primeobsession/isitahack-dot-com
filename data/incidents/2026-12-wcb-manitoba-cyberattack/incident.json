@@ -1,0 +1,99 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-wcb-manitoba-cyberattack",
+  "title": "WCB Manitoba cyberattack and data sharing, Dec 2026",
+  "also_called": [
+    "the Manitoba WCB cyberattack",
+    "the WCB data breach"
+  ],
+  "subject": {
+    "name": "WCB Manitoba",
+    "kind": "government",
+    "about": "The Workers Compensation Board of Manitoba is a statutory corporation that provides workplace injury and disability insurance for workers and employers in the Canadian province.",
+    "about_url": "https://www.wcb.mb.ca/about/"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-27",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Workers Compensation Board of Manitoba, the Winnipeg Police Service, the RCMP, CBC, or anyone else named.",
+  "size": "Regional",
+  "size_basis": "A provincial insurer that says it insures over 40,000 employers. It has not said how many people's information was shared.",
+  "who_is_affected": "People whose information the board holds, such as injured workers. The board says it will contact each affected person. Until then, check bank and credit card statements and check unexpected messages through wcb.mb.ca.",
+  "known": [
+    {
+      "text": "The board identified a cyberattack on Dec 27, 2026, and took services offline.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The board says the attackers shared personal information without permission.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What information was shared and how many people are affected.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Who carried out the attack and how they got in.",
+      "question_id": "q004"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 27",
+      "label": "Attack identified",
+      "detail": "2026, according to the board",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened at WCB Manitoba?",
+      "group": "attack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What information was shared?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What should people do?",
+      "group": "advice",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the attack"
+    }
+  ],
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "lead_image": "wcb-notice",
+  "images": [
+    {
+      "title": "WCB Manitoba's notice",
+      "alt": "The Workers Compensation Board of Manitoba website showing its notice headed WCB Manitoba confirms personal information was shared following cyberattack, dated December 31, 2026.",
+      "caption": "Screenshot of WCB Manitoba's notice, Dec 31, 2026",
+      "credit": "Workers Compensation Board of Manitoba, screenshot by isitahack.com",
+      "id": "wcb-notice",
+      "file": "images/wcb-notice.jpg",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "width": 1600,
+      "height": 800,
+      "sha256": "762bf7443740857ad4670490bad0da51eee461a8e4b3cb5c3d1018e19bac7ea3"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+question_id,kind,question_text,state,answer_text,label,claim_ids,rumor_type,what_would_settle_it,opened_at,answered_at
+q001,question,Was WCB Manitoba hacked?,answered,"Yes, by its own account: the board says it was hit by a cyberattack, identified on Dec 27, 2026, and that the attackers shared personal information without permission. It has not said who they are or how they got in.",Confirmed,c001;c002,,,2027-01-02T09:33:40-05:00,2027-01-02T09:33:40-05:00
+q002,question,Was my information shared in the WCB Manitoba cyberattack?,open,,,,,"A notice from the board to the person, or a published account of which groups of people are affected.",2027-01-02T09:33:40-05:00,
+q003,question,"What information was taken from WCB Manitoba, and about how many people?",open,,,,,"The board's findings, a notice to affected people or a report from the Manitoba Ombudsman.",2027-01-02T09:33:40-05:00,
+q004,question,Who attacked WCB Manitoba?,open,,,,,A statement from the board or from police.,2027-01-02T09:33:40-05:00,
