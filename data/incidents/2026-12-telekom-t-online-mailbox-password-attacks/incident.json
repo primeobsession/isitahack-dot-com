@@ -17,14 +17,14 @@
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by Deutsche Telekom, t-online, WinFuture or anyone else named.",
   "size": "Large",
   "size_basis": "Telekom is a national provider and @t-online.de mail is used by its customers and by free users. It has not said how many mailboxes are targeted or blocked.",
-  "who_is_affected": "People whose @t-online.de mailbox Telekom has found under attack. Mail programs such as Outlook, Thunderbird or Apple Mail cannot fetch their messages until the password for email programs is changed; web and app access may also be limited.",
+  "who_is_affected": "People whose @t-online.de mailbox Telekom has found under attack. They may be unable to sign in with their Telekom login, or to fetch messages with programs such as Outlook, Thunderbird or Apple Mail, until they set new passwords.",
   "known": [
     {
       "text": "Telekom says it is seeing more attacks on email mailboxes, with criminals trying to log in using stolen or easily guessed passwords.",
       "claim_id": "c001"
     },
     {
-      "text": "It is blocking mail retrieval for targeted @t-online.de mailboxes.",
+      "text": "It is blocking access as a precaution where it sees concrete attempts to break into a mailbox.",
       "claim_id": "c002"
     }
   ],
