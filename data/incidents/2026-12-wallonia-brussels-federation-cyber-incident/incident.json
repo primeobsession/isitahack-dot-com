@@ -13,7 +13,7 @@
     "about_url": "https://www.wbi.be/fr/federation-wallonie-bruxelles"
   },
   "incident_type": "outage",
-  "answer_group": "unclear",
+  "answer_group": "hack-stated",
   "incident_date": "2026-12-27",
   "service": {
     "state": "down",
@@ -22,15 +22,20 @@
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Wallonia-Brussels Federation, ETNIC, RTBF, Belga or RTL.",
   "size": "Regional",
   "size_basis": "A government serving French speakers in Brussels and Wallonia. It says several IT infrastructures are disrupted; which services, and how many people, has not been published.",
-  "who_is_affected": "People who use the Federation's websites and online portals, including in education, sport and culture, which are reported unreachable. The government says pay for civil servants and teachers is not threatened.",
+  "who_is_affected": "People who use the Federation's websites and online portals, including in education, sport and culture. The government says pay for civil servants and teachers is not threatened, and that services will return in stages over the coming weeks.",
   "status": "monitoring",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
-  "known": [],
+  "known": [
+    {
+      "text": "The Federation's government says a cyberattack hit it.",
+      "claim_id": "c011"
+    }
+  ],
   "not_known": [
     {
-      "text": "Whether anyone got into its systems, and what caused the incident."
+      "text": "How the attackers got in, and who they were."
     },
     {
       "text": "Whether any data was taken.",
