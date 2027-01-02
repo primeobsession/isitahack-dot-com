@@ -1,0 +1,104 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-claude-chat-titles-shared-sift",
+  "title": "Claude chat titles sent to Sift, Dec 2026",
+  "also_called": [
+    "the Claude Sift data sharing"
+  ],
+  "subject": {
+    "name": "Claude",
+    "kind": "online-service",
+    "about": "Claude is an AI chatbot made by Anthropic, an American software company. Claude-based tools are also used to write software.",
+    "about_url": "https://en.wikipedia.org/wiki/Claude_(AI)"
+  },
+  "incident_type": "breach",
+  "answer_group": "no-sign-of-hack",
+  "incident_date": "2026-12-31",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Anthropic, Sift, The Verge, The Hacker News, Hacker News or anyone else named.",
+  "size": "Large",
+  "size_basis": "A widely used AI service says titles were sent from its web and desktop apps on all plans over two and a half years. It has not said how many people that covers.",
+  "who_is_affected": "People who used Claude on the web or desktop from June 2024 to December 2026, and some mobile app users who had allowed location access. Anthropic asks mobile users to update, and web and desktop users to refresh or restart.",
+  "known": [
+    {
+      "text": "Anthropic says its apps sent chat, project and artifact titles to Sift, a fraud-check vendor.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Anthropic says titles can quote a prompt word for word.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Anthropic says mobile location data was shared in some limited cases.",
+      "claim_id": "c003"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many people had titles or location data sent.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Whether anyone outside Anthropic has confirmed what Sift did with the data or that it is deleted.",
+      "question_id": "q006"
+    }
+  ],
+  "figures": [
+    {
+      "value": "June 2024",
+      "label": "Titles sent from",
+      "detail": "To December 2026, web and desktop",
+      "claim_id": "c002"
+    },
+    {
+      "value": "1.260709",
+      "label": "Mobile app version to have",
+      "detail": "Or later",
+      "claim_id": "c008"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "group": "what",
+      "title": "What was sent to Sift?"
+    },
+    {
+      "type": "claims",
+      "group": "cause",
+      "title": "Was anyone hacked?"
+    },
+    {
+      "type": "claims",
+      "group": "tracking",
+      "title": "What is said about tracking on users’ devices?"
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking"
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "lead_image": "notice",
+  "images": [
+    {
+      "id": "notice",
+      "file": "images/notice.jpg",
+      "title": "Anthropic's notice about the data sent to Sift",
+      "alt": "A help centre page headed 'Chat titles and location data erroneously shared with our fraud prevention provider'.",
+      "caption": "Screenshot of Anthropic's notice about the data sent to Sift, taken January 1, 2027.",
+      "credit": "Anthropic, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "sha256": "698cd1444aefb1e94ee1b6142525acabeee60e852d312108988d8470b0edc459",
+      "width": 1600,
+      "height": 800,
+      "source_id": "s001"
+    }
+  ]
+}
