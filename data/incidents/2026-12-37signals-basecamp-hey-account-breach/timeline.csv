@@ -1,2 +1,6 @@
 event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
 t001,2026-12-30,,,stated,Someone uses a 37signals internal key to read account details; the company publishes a notice the same day,c001,
+t002,2026-12-30T11:02:00+00:00,,,stated,"Someone starts reading accounts with the key, 37signals says",c001,
+t003,2026-12-30T13:45:00+00:00,,,stated,37signals replaces the key and the old one stops working,c008,
+t004,2026-12-30T22:06:00+00:00,,,stated,37signals publishes its notice and starts emailing account owners,c009,
+t005,2027-01-01T12:52:00+00:00,,,stated,37signals publishes its account of how the key became public,c002,

@@ -17,11 +17,11 @@
   "incident_date": "2026-12-30",
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by 37signals, Autotrader, Full Sail University or any organisation named.",
   "size": "Regional",
-  "size_basis": "37signals puts the number at about 76,000 accounts across Basecamp, HEY, Fizzy and older products. What was read is account and billing details, not what customers keep in the products.",
-  "who_is_affected": "Owners of the affected Basecamp, HEY, Fizzy and older-product accounts, whom 37signals says it is emailing. Watch for convincing fake emails about your account or bill. 37signals says nothing in your account needs changing.",
+  "size_basis": "37signals puts the number at 75,868 accounts belonging to 73,201 people, across Basecamp, HEY, Fizzy and older products; 43,668 of those accounts were already closed. What was read is account and billing details, not what customers keep in the products.",
+  "who_is_affected": "Owners of the affected Basecamp, HEY, Fizzy and older-product accounts, including closed accounts. 37signals says it has emailed those it could, and that about 10,700 owners cannot be reached. Watch for convincing fake emails, especially invoices or payment requests.",
   "known": [
     {
-      "text": "37signals says someone used one of its internal keys on December 30, 2026 to read details of about 76,000 accounts.",
+      "text": "37signals says someone used one of its internal keys on December 30, 2026 to read details of 75,868 accounts.",
       "claim_id": "c001"
     },
     {
@@ -45,7 +45,7 @@
   ],
   "figures": [
     {
-      "value": "~76,000",
+      "value": "75,868",
       "label": "Accounts read, 37signals says",
       "claim_id": "c001"
     },
