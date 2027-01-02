@@ -1,0 +1,109 @@
+{
+  "format_version": 1,
+  "slug": "2027-01-jal-haneda-baggage-system-failure",
+  "title": "JAL baggage system failure at Tokyo Haneda, Jan 2027",
+  "also_called": [
+    "the Haneda baggage system failure",
+    "the JAL baggage outage"
+  ],
+  "subject": {
+    "name": "Japan Airlines",
+    "kind": "aviation",
+    "about": "Japan Airlines, known as JAL, is a major Japanese airline headquartered in Tokyo, with Haneda among its main hubs. It carries passengers within Japan and abroad.",
+    "about_url": "https://en.wikipedia.org/wiki/Japan_Airlines"
+  },
+  "incident_type": "outage",
+  "answer_group": "no-sign-of-hack",
+  "service": {
+    "state": "back",
+    "claim_id": "c003"
+  },
+  "incident_date": "2027-01-02",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Japan Airlines, Amadeus, the Asahi Shimbun, TBS, Kyodo News, ANN, KSB, Aviation Wire, or anyone else named.",
+  "size": "Large",
+  "size_basis": "One of Japan's biggest airlines could not handle checked bags normally at Tokyo Haneda for several hours in the New Year return rush. JAL counted 12 cancelled flights affecting 3,154 passengers and 29 delays.",
+  "who_is_affected": "People flying with JAL to or from Tokyo Haneda on Jan 2, 2027. Check your flight on JAL's website before travelling.",
+  "known": [
+    {
+      "text": "The baggage system was restored in the early afternoon of Jan 2, 2027, JAL says.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "As of 3pm that day, 12 flights had been cancelled and 29 delayed.",
+      "claim_id": "c004"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "What caused the failure.",
+      "question_id": "q001"
+    },
+    {
+      "text": "Whether anyone besides JAL will confirm it was not an attack.",
+      "question_id": "q001"
+    }
+  ],
+  "figures": [
+    {
+      "value": "12",
+      "label": "Flights cancelled",
+      "detail": "As of 3pm Japan time, Jan 2, 2027",
+      "claim_id": "c004"
+    },
+    {
+      "value": "3,154",
+      "label": "Passengers on cancelled flights",
+      "detail": "JAL's count at the same time",
+      "claim_id": "c004"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was it a cyberattack, and what caused it?",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What was disrupted?",
+      "group": "impact",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the failure"
+    }
+  ],
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "lead_image": "jal-737-haneda",
+  "images": [
+    {
+      "id": "jal-737-haneda",
+      "title": "Japan Airlines Boeing 737-800 at Tokyo Haneda Airport",
+      "file": "images/jal-737-haneda.jpg",
+      "alt": "A white Japan Airlines Boeing 737-800 with the red crane logo on its tail climbing against a clear blue sky after take-off from Tokyo Haneda.",
+      "caption": "A Japan Airlines Boeing 737-800 leaving Tokyo Haneda Airport, photographed in January 2017; not taken during this failure.",
+      "credit": "Masahiro TAKAGI, CC BY 2.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Japan_Airlines_Boeing_737-800_(JA348J)_at_Tokyo_Haneda_Airport.jpg",
+      "sha256": "fbd4e485cffa6f445e3464021cff8e0dce6d3721c484928c8ae63cae1db64050",
+      "width": 1920,
+      "height": 1281
+    }
+  ]
+}
