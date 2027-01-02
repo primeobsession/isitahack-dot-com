@@ -1,0 +1,108 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-german-state-parliaments-glomas-shutdown",
+  "title": "German state parliament IT services shutdown, Dec 2026",
+  "also_called": [
+    "the Glomas incident",
+    "the Brandenburg Landtag shutdown"
+  ],
+  "subject": {
+    "name": "Glomas",
+    "kind": "government",
+    "about": "Glomas is a German company that makes information management software, including document systems that parliaments use to record and look up their bills, questions and debates.",
+    "about_url": "https://www.glomas.com/"
+  },
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "service": {
+    "state": "down",
+    "claim_id": "c002"
+  },
+  "incident_date": "2026-12-31",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Brandenburg Landtag, the Berlin Abgeordnetenhaus, the Saxon Landtag, Glomas, the CDU, Tagesspiegel, dpa, taz, heise online, Niederlausitz Aktuell, Berliner Zeitung or anyone else named.",
+  "size": "Regional",
+  "size_basis": "Brandenburg's parliament switched off some online services. Reports say the same supplier serves more than ten state parliaments, but how many others are affected is not known.",
+  "who_is_affected": "Members, staff and the public who use the Brandenburg parliament's document database, library or lobby register. Most of the parliament's website was reported still available, and urgent motions could be sent to the parliament by email. Nothing suggests members of the public need to take any action.",
+  "known": [
+    {
+      "text": "Brandenburg's state parliament switched off some of its online services, including its parliamentary document database.",
+      "claim_id": "c001"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether Glomas was actually attacked.",
+      "question_id": "q001"
+    },
+    {
+      "text": "How many state parliaments are affected.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Whether any data was taken.",
+      "question_id": "q004"
+    },
+    {
+      "text": "When the services will be back.",
+      "question_id": "q002"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 31",
+      "label": "Shutdown reported",
+      "detail": "2026, Brandenburg state parliament",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "group": "what",
+      "title": "What happened?"
+    },
+    {
+      "type": "claims",
+      "group": "cause",
+      "title": "Was it a cyberattack?"
+    },
+    {
+      "type": "claims",
+      "group": "data",
+      "title": "Was data taken?"
+    },
+    {
+      "type": "claims",
+      "group": "others",
+      "title": "Which other parliaments are affected?"
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking"
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "lead_image": "potsdam-landtag",
+  "images": [
+    {
+      "id": "potsdam-landtag",
+      "file": "images/potsdam-landtag.jpg",
+      "title": "Brandenburg state parliament building",
+      "alt": "A courtyard of red and white palace-style buildings with flags, and a church dome behind.",
+      "caption": "The Brandenburg state parliament's courtyard in Potsdam, with St Nicholas Church behind (an earlier photograph)",
+      "credit": "GERmatti, CC BY 3.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Potsdamer_Stadtschloss_Aussenansicht_01.jpg",
+      "sha256": "a949aad4d4910810e2d891a8abf8196776da60d91bbc67ca81aaa71dc17f9220",
+      "width": 1920,
+      "height": 1081
+    }
+  ]
+}
