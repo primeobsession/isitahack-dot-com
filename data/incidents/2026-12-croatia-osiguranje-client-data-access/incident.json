@@ -1,0 +1,84 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-croatia-osiguranje-client-data-access",
+  "title": "Croatia osiguranje client data access, Dec 2026",
+  "also_called": [
+    "the Croatia osiguranje cyberattack"
+  ],
+  "subject": {
+    "name": "Croatia osiguranje",
+    "kind": "finance",
+    "about": "Croatia osiguranje is an insurance company based in Zagreb, founded in 1884. People and businesses in Croatia buy their insurance from it.",
+    "about_url": "https://en.wikipedia.org/wiki/Croatia_osiguranje"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "status": "monitoring",
+  "incident_date": "2026-12-31",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Croatia osiguranje, Adris grupa, N1, ICT Business or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "A major Croatian insurer. The number of clients affected has not been given.",
+  "who_is_affected": "Clients of Croatia osiguranje. Treat unexpected messages or calls about your insurance with care, and do not open links or give personal or banking details until you know who is asking.",
+  "known": [
+    {
+      "text": "Croatia osiguranje says there was unauthorised access to part of its information systems.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says clients' names and OIB numbers were potentially exposed.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether any data was taken.",
+      "question_id": "q002"
+    },
+    {
+      "text": "How many clients are affected.",
+      "question_id": "q003"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 31",
+      "label": "Clients told",
+      "detail": "2026",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "group": "what",
+      "title": "What happened?"
+    },
+    {
+      "type": "claims",
+      "group": "data",
+      "title": "What data was involved?"
+    },
+    {
+      "type": "claims",
+      "group": "response",
+      "title": "What has the insurer done and advised?"
+    },
+    {
+      "type": "claims",
+      "group": "context",
+      "title": "What else is known?"
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking"
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "no_photo": "A Wikimedia Commons search for the insurer's name on January 1, 2027 found no picture, and further searches were refused. No public notice from the insurer was found, and its website did not load."
+}
