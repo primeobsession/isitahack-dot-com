@@ -13,14 +13,14 @@
     "about_url": "https://www.consumerprotection.wa.gov.au/fuelwatch-and-fuel-prices"
   },
   "incident_type": "outage",
-  "answer_group": "unclear",
+  "answer_group": "hack-reported",
   "service": {
     "state": "down",
     "claim_id": "c003"
   },
   "status": "monitoring",
   "incident_date": "2027-01-01",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Government of Western Australia, the Department of Local Government, Industry Regulation and Safety, ABC News or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Government of Western Australia, the Department of Local Government, Industry Regulation and Safety, ABC News, The West Australian or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
@@ -43,8 +43,8 @@
   ],
   "not_known": [
     {
-      "text": "Whether anyone got into the systems.",
-      "question_id": "q002"
+      "text": "What information was accessed.",
+      "question_id": "q003"
     },
     {
       "text": "Whether any data was accessed or taken.",
