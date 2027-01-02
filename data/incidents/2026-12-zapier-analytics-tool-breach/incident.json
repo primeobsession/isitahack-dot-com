@@ -1,0 +1,113 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-zapier-analytics-tool-breach",
+  "title": "Zapier customer data breach, Dec 2026",
+  "also_called": [
+    "the Zapier Looker incident"
+  ],
+  "subject": {
+    "name": "Zapier",
+    "kind": "online-service",
+    "about": "Zapier is a company, started in 2011, whose service connects other apps so that work moves between them automatically. People and businesses use it to automate routine tasks.",
+    "about_url": "https://zapier.com/about"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-31",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Zapier, Looker, Palo Alto Networks, Okta, Mercari or anyone else named.",
+  "size": "Large",
+  "size_basis": "Zapier is a widely used service and says an intruder queried customer records and workflow settings. It has not said how many customers are affected.",
+  "who_is_affected": "Zapier customers. If you typed a password, API key or token straight into a step of a Zap (for example a Webhooks or Code step, or a web address), Zapier says to treat it as exposed: replace it at the service that issued it. Paused and deleted Zaps count too.",
+  "known": [
+    {
+      "text": "Zapier says someone used a team member account to query customer records and Zap settings between March 30 and July 27, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Zapier says credentials typed directly into Zap steps should be treated as exposed.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "Names, email addresses, hashed passwords and some support ticket content were among the records queried.",
+      "claim_id": "c004"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many customers are affected.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Who did it and how they got the team member account.",
+      "question_id": "q005"
+    },
+    {
+      "text": "Whether any exposed credential has been misused.",
+      "question_id": "q006"
+    }
+  ],
+  "figures": [
+    {
+      "value": "4 months",
+      "label": "Period of access",
+      "detail": "March 30 to July 27, 2026, according to Zapier",
+      "claim_id": "c001"
+    },
+    {
+      "value": "Dec 28",
+      "label": "Found",
+      "detail": "2026, according to Zapier",
+      "claim_id": "c002"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "group": "what",
+      "title": "What happened?"
+    },
+    {
+      "type": "claims",
+      "group": "data",
+      "title": "What was exposed?"
+    },
+    {
+      "type": "claims",
+      "group": "safe",
+      "title": "What was not affected?"
+    },
+    {
+      "type": "claims",
+      "group": "users",
+      "title": "Who uses Zapier, and were they affected?"
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking"
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "lead_image": "zapier-bulletin",
+  "images": [
+    {
+      "id": "zapier-bulletin",
+      "file": "images/zapier-bulletin.jpg",
+      "title": "Zapier's security bulletin",
+      "alt": "Zapier's help page headed Security Bulletin December 31, 2026: Unauthorized access to internal analytics tool.",
+      "caption": "Screenshot of Zapier's notice, December 31, 2026",
+      "credit": "Zapier, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "dc61dd7bad28ffca2dfe5e23fe799ff02d03e098bce0668d36e17682799f3e58",
+      "width": 1600,
+      "height": 800
+    }
+  ]
+}
