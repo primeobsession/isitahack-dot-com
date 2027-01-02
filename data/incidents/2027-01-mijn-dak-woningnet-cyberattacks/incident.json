@@ -25,8 +25,8 @@
   "incident_date": "2027-01-01",
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by WoningNet, Mijn DAK, AT5, RTV Utrecht, Omroep Zout, Rabobank, NIBC, or anyone else named.",
   "size": "Regional",
-  "size_basis": "The website serves people looking for rental homes in several Dutch regions, among them Utrecht, Amersfoort and Amsterdam.",
-  "who_is_affected": "People looking for a rental home through Mijn DAK, who could not respond to listings while the website was offline.",
+  "size_basis": "The website serves people looking for rental homes in several Dutch regions, among them Utrecht, Amersfoort, Amsterdam and Groningen.",
+  "who_is_affected": "People looking for a rental home through Mijn DAK and its regional websites, including Groningen Huurt, who could not respond to listings while they were offline.",
   "known": [
     {
       "text": "The organisation says it took the website offline as a precaution after suspicious activity and multiple cyberattacks.",
@@ -35,6 +35,10 @@
     {
       "text": "The website showed only an offline notice on January 2, 2027.",
       "claim_id": "c002"
+    },
+    {
+      "text": "Groningen Huurt, the social housing website for the province of Groningen, was offline with the same notice.",
+      "claim_id": "c008"
     }
   ],
   "not_known": [
