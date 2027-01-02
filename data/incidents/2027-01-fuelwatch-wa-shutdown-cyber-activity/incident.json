@@ -1,0 +1,113 @@
+{
+  "format_version": 1,
+  "slug": "2027-01-fuelwatch-wa-shutdown-cyber-activity",
+  "title": "FuelWatch and WA licensing systems taken offline, Jan 2027",
+  "also_called": [
+    "the FuelWatch shutdown",
+    "the LGIRS outage"
+  ],
+  "subject": {
+    "name": "FuelWatch",
+    "kind": "government",
+    "about": "FuelWatch is a Western Australian government service that shows fuel prices so drivers can choose where and when to fill up. Fuel retailers in its scheme must tell it their next day's prices.",
+    "about_url": "https://www.consumerprotection.wa.gov.au/fuelwatch-and-fuel-prices"
+  },
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "service": {
+    "state": "down",
+    "claim_id": "c003"
+  },
+  "status": "monitoring",
+  "incident_date": "2027-01-01",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Government of Western Australia, the Department of Local Government, Industry Regulation and Safety, ABC News or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "A state government service used across Western Australia, plus some of the same department's online forms, licence renewals and payments.",
+  "who_is_affected": "Western Australians who check fuel prices on FuelWatch, and people who need the department's online forms, licence renewals or payments. Check the department's pages before trying again, and do not act on unexpected messages asking you to pay or renew.",
+  "known": [
+    {
+      "text": "The department says it detected some cyber activity related to the FuelWatch website.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It shut down FuelWatch and some other functions and systems.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "On Jan 1, 2027 its outage page said its websites and systems were offline.",
+      "claim_id": "c003"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether anyone got into the systems.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Whether any data was accessed or taken.",
+      "question_id": "q003"
+    },
+    {
+      "text": "When the services will be back.",
+      "question_id": "q004"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Jan 1",
+      "label": "Shutdown announced",
+      "detail": "2027, over the New Year long weekend",
+      "claim_id": "c002"
+    },
+    {
+      "value": "~3 million",
+      "label": "Monthly FuelWatch visits",
+      "detail": "State government figure, Sep 2026",
+      "claim_id": "c007"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "group": "what",
+      "title": "What happened?"
+    },
+    {
+      "type": "claims",
+      "group": "cause",
+      "title": "Was it an attack, and was data taken?"
+    },
+    {
+      "type": "claims",
+      "group": "context",
+      "title": "How many people use FuelWatch?"
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking"
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "lead_image": "wa-notice",
+  "images": [
+    {
+      "id": "wa-notice",
+      "file": "images/wa-notice.jpg",
+      "title": "The department's notice",
+      "alt": "The Western Australian government page headed FuelWatch website temporarily closed, other LGIRS functions disabled.",
+      "caption": "Screenshot of the Western Australian government's notice, January 1, 2027",
+      "credit": "Government of Western Australia, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "sha256": "3eedacd1834dfb40938e087b17607722e620b551a0d3c731c36e8485f606cad8",
+      "width": 1600,
+      "height": 800,
+      "source_id": "s001"
+    }
+  ]
+}
