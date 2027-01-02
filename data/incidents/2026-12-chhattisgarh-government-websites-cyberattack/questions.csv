@@ -1,0 +1,5 @@
+question_id,kind,question_text,state,answer_text,label,claim_ids,rumor_type,what_would_settle_it,opened_at,answered_at
+q001,question,Was the Chhattisgarh government websites shutdown a cyberattack?,answered,"Yes, according to news reports: a suspected ransomware attack hit state government servers on Dec 31, and about 20 department websites were shut as a precaution. No public statement from the state government was found.",Reported,c001;c002,,,2027-01-02T11:43:07-05:00,2027-01-02T11:43:07-05:00
+q002,question,Was citizens' data stolen in the Chhattisgarh attack?,open,Nobody has shown this either way.,Not established,c008,,A statement from the state government or CERT-In on what was accessed.,2027-01-02T11:43:07-05:00,
+q003,question,Is there a ransom demand?,answered,"Yes, according to news reports, of 1,000 to 1,500 US dollars. No official has confirmed it in the reports read.",Reported,c005,,,2027-01-02T11:43:07-05:00,2027-01-02T11:43:07-05:00
+q004,question,When will the websites be back?,open,Reports on Jan 2 expected two to three days.,Not established,c003,,"The department websites loading again, or a government notice.",2027-01-02T11:43:07-05:00,

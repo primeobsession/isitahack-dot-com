@@ -1,0 +1,92 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-chhattisgarh-government-websites-cyberattack",
+  "title": "Chhattisgarh government websites cyberattack, Dec 2026",
+  "also_called": [
+    "the Chhattisgarh ransomware attack",
+    "the Mahanadi Bhawan cyberattack"
+  ],
+  "subject": {
+    "name": "Chhattisgarh govt",
+    "kind": "government",
+    "about": "Chhattisgarh is a state in central India, formed in 2000, with its capital at Raipur. Its government runs a state web portal and department websites.",
+    "about_url": "https://cgstate.gov.in/"
+  },
+  "incident_type": "attack",
+  "answer_group": "hack-reported",
+  "service": {
+    "state": "down",
+    "claim_id": "c002"
+  },
+  "incident_date": "2026-12-31",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by the Government of Chhattisgarh, CERT-In, Patrika, Amar Ujala, IBC24, Vistaar News, or anyone else named.",
+  "size": "Regional",
+  "size_basis": "Websites and servers of many departments in one Indian state. No official count has been published.",
+  "who_is_affected": "People who use the affected state department websites and services. Reports name health and skill development systems and the State Open School website. Whether anyone's personal data was taken is not known.",
+  "known": [],
+  "not_known": [
+    {
+      "text": "Whether any personal or government data was taken.",
+      "question_id": "q002"
+    },
+    {
+      "text": "When the department websites will be back.",
+      "question_id": "q004"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was it a cyberattack?",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is down?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was data taken?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "How did it start?",
+      "group": "open",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "lead_image": "chhattisgarh-state-portal",
+  "images": [
+    {
+      "id": "chhattisgarh-state-portal",
+      "file": "images/chhattisgarh-state-portal.jpg",
+      "title": "Screenshot of the Chhattisgarh state web portal",
+      "alt": "The top of the Chhattisgarh government's state portal in Hindi, with the state emblem, a menu and a scenic banner.",
+      "caption": "Screenshot of the Chhattisgarh state portal's home page, Jan 2, 2027, with officials' portraits hidden. It loaded at the time and is not shown here as one of the affected sites.",
+      "credit": "Government of Chhattisgarh, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s005",
+      "sha256": "fc95d4c1faa194a2f32ecf5c2bebf3df39ef7595b8d3f05f77f1ed11bec22e58",
+      "width": 1600,
+      "height": 800
+    }
+  ]
+}
