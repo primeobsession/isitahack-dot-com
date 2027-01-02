@@ -1,0 +1,80 @@
+{
+  "format_version": 1,
+  "slug": "2027-01-ptsb-website-cyber-incident",
+  "title": "PTSB website taken offline, Jan 2027",
+  "also_called": [
+    "the PTSB cyberattack",
+    "the Permanent TSB website incident"
+  ],
+  "subject": {
+    "name": "PTSB",
+    "kind": "finance",
+    "about": "PTSB, also known as Permanent TSB, is a bank that provides personal and business banking in Ireland.",
+    "about_url": "https://www.permanenttsbgroup.ie/"
+  },
+  "incident_type": "outage",
+  "answer_group": "hack-reported",
+  "service": {
+    "state": "back",
+    "claim_id": "c003"
+  },
+  "incident_date": "2027-01-01",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by PTSB, TheJournal.ie, or anyone else named.",
+  "size": "Local",
+  "size_basis": "One bank's public information website was affected. The bank says online banking, its app and customer data were not.",
+  "who_is_affected": "Visitors to ptsb.ie while it was offline. The bank says customers' data and funds are safe and online banking was not affected.",
+  "known": [],
+  "not_known": [
+    {
+      "text": "What the suspicious activity was and who was behind it.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Whether anyone besides PTSB will confirm that no customer data was reached.",
+      "question_id": "q003"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "Was it a cyberattack?",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it back, and was banking affected?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "lead_image": "ptsb-group-home-page",
+  "images": [
+    {
+      "id": "ptsb-group-home-page",
+      "file": "images/ptsb-group-home-page.jpg",
+      "title": "Screenshot of the Permanent TSB Group home page",
+      "alt": "The top of the Permanent TSB Group website, with the ptsb logo and a line saying PTSB provides personal and business banking in Ireland.",
+      "caption": "Screenshot of Permanent TSB Group's home page, Jan 2, 2027, with its photographs hidden. It is not ptsb.ie, the site in this incident.",
+      "credit": "Permanent TSB Group, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s002",
+      "sha256": "745db3a0ae4c816b9ab8f247714ed4fc9488f06c40a1392b62f0a12bd3ab9ea8",
+      "width": 1600,
+      "height": 800
+    }
+  ]
+}
