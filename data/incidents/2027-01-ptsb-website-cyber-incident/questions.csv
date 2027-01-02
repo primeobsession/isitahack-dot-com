@@ -1,0 +1,5 @@
+question_id,kind,question_text,state,answer_text,label,claim_ids,rumor_type,what_would_settle_it,opened_at,answered_at
+q001,question,Was the PTSB website outage a cyberattack?,answered,"Yes, it is reported as one: PTSB told TheJournal.ie it found suspicious activity targeting its information website and took the site offline as a precaution. It says online banking and customer data were not affected.",Reported,c001;c003,,,2027-01-02T05:29:15-05:00,2027-01-02T05:29:15-05:00
+q002,question,Who was behind the activity on the PTSB website?,open,Nobody has said who it was or what they did.,Not established,c005,,"A fuller statement from PTSB, or a finding by police or a regulator.",2027-01-02T05:29:15-05:00,
+q003,question,Was any PTSB customer data taken?,answered,"No, according to PTSB. Nobody outside the bank has confirmed it.",Reported,c002,,,2027-01-02T05:29:15-05:00,2027-01-02T05:29:15-05:00
+q004,question,Did it affect PTSB online banking?,answered,"No, according to PTSB: online banking and the app run on separate platforms.",Reported,c004,,,2027-01-02T05:29:15-05:00,2027-01-02T05:29:15-05:00
