@@ -16,7 +16,7 @@
   "incident_type": "breach",
   "answer_group": "hack-stated",
   "service": {
-    "state": "down",
+    "state": "back",
     "claim_id": "c004"
   },
   "status": "monitoring",
@@ -27,7 +27,7 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "Travelodge is one of the UK's largest budget hotel chains, with more than 632 hotels and over 22 million visitors a year by its own count. It has not said how many customers' details may have been accessed.",
-  "who_is_affected": "Travelodge customers in its booking system; Travelodge is emailing those affected. Bookings cannot be changed or cancelled online for now, but existing reservations stand. Be wary of messages about your booking that ask for payment: Travelodge says it does not contact guests by WhatsApp.",
+  "who_is_affected": "Travelodge customers in its booking system; Travelodge is emailing those affected. Online changes and cancellations are back, and existing reservations stand. Be wary of messages about your booking that ask for payment: Travelodge says it does not contact guests by WhatsApp.",
   "known": [
     {
       "text": "Travelodge says an unauthorised party got into its booking system, and told customers by email from Dec 13, 2026.",
@@ -38,7 +38,7 @@
       "claim_id": "c002"
     },
     {
-      "text": "Travelodge has temporarily turned off online changes and cancellations of bookings.",
+      "text": "Travelodge says online changes and cancellations of bookings, paused as a precaution, are back.",
       "claim_id": "c004"
     },
     {
@@ -66,9 +66,6 @@
     {
       "text": "Whether it is connected to the Premier Inn breach reported a week earlier.",
       "question_id": "q006"
-    },
-    {
-      "text": "When online changes and cancellations will return. Travelodge had published no notice about the incident on its own website when it was read on Dec 30, 2026."
     }
   ],
   "figures": [
