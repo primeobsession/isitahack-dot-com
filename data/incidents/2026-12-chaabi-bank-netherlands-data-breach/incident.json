@@ -1,0 +1,113 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-chaabi-bank-netherlands-data-breach",
+  "title": "Chaabi Bank Nederland customer data breach, Dec 2026",
+  "also_called": [
+    "the Mijn Chaabi Bank data breach",
+    "the Chaabi Bank datalek"
+  ],
+  "subject": {
+    "name": "Chaabi Bank",
+    "kind": "finance",
+    "about": "Chaabi Bank Nederland is the Dutch branch of Banque Chaabi du Maroc, part of Morocco's Groupe Banque Populaire. Customers in the Netherlands use it to send money to Morocco and to take out insurance.",
+    "about_url": "https://chaabibank.nl/over-ons"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c005"
+  },
+  "incident_date": "2026-12-27",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Chaabi Bank, Banque Chaabi du Maroc, Groupe Banque Populaire, the Autoriteit Persoonsgegevens, or anyone else named.",
+  "size": "Local",
+  "size_basis": "One bank's Dutch money transfer platform. The bank says the whole customer file was very likely copied but gives no number of people.",
+  "who_is_affected": "Customers of the Mijn Chaabi Bank platform, plus people whose details they gave it: transfer recipients and insured family members. Treat the password as unsafe and be wary of messages about your account.",
+  "known": [
+    {
+      "text": "Someone got into the Mijn Chaabi Bank platform on Dec 27 and 28, 2026, the bank says.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The bank says the platform's whole customer file was very likely copied.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "The platform is closed for now.",
+      "claim_id": "c005"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Who got in and how, and how many people are affected.",
+      "question_id": "q006"
+    },
+    {
+      "text": "When the platform will reopen.",
+      "question_id": "q004"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 27-28",
+      "label": "Unauthorised access",
+      "detail": "2026, according to the bank",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened to the platform?",
+      "group": "breach",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data is involved?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it back?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What should customers do?",
+      "group": "advice",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the breach"
+    }
+  ],
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "lead_image": "chaabi-notice",
+  "images": [
+    {
+      "id": "chaabi-notice",
+      "file": "images/chaabi-notice.jpg",
+      "title": "Chaabi Bank's data breach notice",
+      "alt": "Chaabi Bank's website showing its Dutch notice headed Datalek bij Mijn Chaabi Bank, describing unauthorised access on December 27 and 28, 2026.",
+      "caption": "Screenshot of Chaabi Bank's notice, published December 29, 2026",
+      "credit": "Chaabi Bank, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "width": 1600,
+      "height": 800,
+      "sha256": "d6b4de02a4a274c3fa45eeee460a1618d30fa38b8bf8d18c83d7a86473237414"
+    }
+  ]
+}
