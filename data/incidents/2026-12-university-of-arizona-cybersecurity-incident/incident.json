@@ -27,7 +27,7 @@
     "state": "down",
     "claim_id": "c004"
   },
-  "who_is_affected": "Students and staff who sign in with a University of Arizona NetID. On Dec 29 the university advised employees to stop using university-owned laptops, desktops and iPads. It says winter classes resumed that day, and asks people to report suspicious email or Duo prompts they did not start.",
+  "who_is_affected": "Students and staff who sign in with a University of Arizona NetID. The university plans to reopen on Jan 4, 2027, without email and main business systems, and to start spring term on Jan 13. On Dec 29 it advised employees to stop using university-owned laptops, desktops and iPads.",
   "known": [
     {
       "text": "The university says it is addressing a cybersecurity incident that happened on Thursday, Dec 24, 2026.",
@@ -44,6 +44,10 @@
     {
       "text": "On Dec 29 it advised employees to stop using university-owned laptops, desktops and iPads.",
       "claim_id": "c012"
+    },
+    {
+      "text": "The university says it has not attributed the incident to any person or group and is working with law enforcement.",
+      "claim_id": "c017"
     }
   ],
   "not_known": [
@@ -58,6 +62,10 @@
     {
       "text": "When access will return.",
       "question_id": "q003"
+    },
+    {
+      "text": "What caused the incident, and who is behind it.",
+      "question_id": "q001"
     }
   ],
   "sections": [
