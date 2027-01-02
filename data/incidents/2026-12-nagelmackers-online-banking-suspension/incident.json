@@ -14,8 +14,8 @@
   "incident_type": "outage",
   "answer_group": "unclear",
   "service": {
-    "state": "down",
-    "claim_id": "c007"
+    "state": "partly-back",
+    "claim_id": "c017"
   },
   "status": "monitoring",
   "incident_date": "2026-12-27",
@@ -25,10 +25,10 @@
   "verdict_approved_at": null,
   "size": "Local",
   "size_basis": "One Belgian private bank and its customers. The bank has not said how many are affected.",
-  "who_is_affected": "Customers who use its website, app or online services. Belga reported on Dec 29 that branches, cash and card payments work, online payments have some disruption, and accounts cannot be viewed online. The bank warns against unusual requests to make transactions.",
+  "who_is_affected": "Customers who use its online services. On Dec 30 online and mobile banking payments came back in steps, but instant transfers, Wero and investment features were unavailable and access was limited to 8am to 10pm, Belga reported. The bank warns against unusual requests to make transactions.",
   "known": [
     {
-      "text": "Nagelmackers has temporarily suspended access to its website.",
+      "text": "Nagelmackers said on Dec 27 that it had temporarily suspended access to its website.",
       "claim_id": "c001"
     },
     {
@@ -46,7 +46,7 @@
       "question_id": "q001"
     },
     {
-      "text": "When the website will be back.",
+      "text": "When instant transfers, Wero and investment features will be back.",
       "question_id": "q004"
     },
     {
