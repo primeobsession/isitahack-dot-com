@@ -1,0 +1,114 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-gandi-hosting-outage",
+  "title": "Gandi web hosting outage, Dec 2026",
+  "also_called": [
+    "the Gandi.net outage"
+  ],
+  "subject": {
+    "name": "Gandi",
+    "kind": "online-service",
+    "about": "Gandi is a company that sells domain names, web hosting, email and website certificates. People and businesses use it to run their websites.",
+    "about_url": "https://www.gandi.net/en"
+  },
+  "incident_type": "outage",
+  "answer_group": "unclear",
+  "service": {
+    "state": "partly-back",
+    "claim_id": "c002"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-28",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Gandi, Debian, Top10 Hébergeurs, Hacker News or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Regional",
+  "size_basis": "Customers of Gandi's hosting services, in more than one country. The number affected has not been given.",
+  "who_is_affected": "People and businesses with websites on Gandi's hosting. Check your own site and Gandi's status page, and do not act on unexpected messages asking for your password or payment.",
+  "known": [
+    {
+      "text": "Gandi has reported an incident on its hosting services since December 28, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "On January 1, SFTP, the emergency console and hosting administration were still not working.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether anyone got into Gandi's systems.",
+      "question_id": "q001"
+    },
+    {
+      "text": "What caused the incident.",
+      "question_id": "q005"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 28",
+      "label": "Incident began",
+      "detail": "2026, per Gandi's status page",
+      "claim_id": "c001"
+    },
+    {
+      "value": "200,000+",
+      "label": "Websites and apps hosted",
+      "detail": "Company total, not the number affected",
+      "claim_id": "c009"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "group": "what",
+      "title": "What happened?"
+    },
+    {
+      "type": "claims",
+      "group": "cause",
+      "title": "Was it an attack?"
+    },
+    {
+      "type": "claims",
+      "group": "data",
+      "title": "Was data taken?"
+    },
+    {
+      "type": "claims",
+      "group": "users",
+      "title": "Who uses Gandi?"
+    },
+    {
+      "type": "claims",
+      "group": "context",
+      "title": "How big is Gandi?"
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking"
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "lead_image": "gandi-status",
+  "images": [
+    {
+      "id": "gandi-status",
+      "file": "images/gandi-status.jpg",
+      "title": "Gandi's status page",
+      "alt": "Gandi's status page headed Ongoing Service Incident, listing functions that do not work.",
+      "caption": "Screenshot of Gandi's notice, January 1, 2027",
+      "credit": "Gandi, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "sha256": "8f8742d7fd96f44dbc5b5448e0a11c5afbe2981b2ef32f86cf1d4f47494a6e03",
+      "width": 1600,
+      "height": 800,
+      "source_id": "s001"
+    }
+  ]
+}
