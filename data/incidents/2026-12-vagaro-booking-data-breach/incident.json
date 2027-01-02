@@ -15,7 +15,7 @@
   "incident_date": "2026-10-23",
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by Vagaro, UNIQO Salon, Lash + Company, or anyone else named.",
   "size": "Large",
-  "size_basis": "Vagaro says more than 100,000 businesses use its software, and it reported 71,910 affected residents in Washington State alone. Its notice and that filing give no total.",
+  "size_basis": "Oregon's Justice Department lists 16,880,667 people affected in the report Vagaro filed. Vagaro also says more than 100,000 businesses use its software.",
   "who_is_affected": "People with Vagaro accounts who get its notice. Vagaro says to change your Vagaro password by opening the app or typing vagaro.com yourself, not through a link in an email or text, and to change it anywhere else you used the same or a similar one.",
   "known": [
     {
@@ -29,13 +29,13 @@
     {
       "text": "It reported 71,910 affected Washington State residents.",
       "claim_id": "c007"
+    },
+    {
+      "text": "Oregon's Justice Department lists 16,880,667 people affected in the report Vagaro filed.",
+      "claim_id": "c015"
     }
   ],
   "not_known": [
-    {
-      "text": "How many people are affected in total.",
-      "question_id": "q006"
-    },
     {
       "text": "Who was behind it.",
       "question_id": "q007"
@@ -45,6 +45,12 @@
     }
   ],
   "figures": [
+    {
+      "value": "16,880,667",
+      "label": "People affected",
+      "detail": "In Vagaro's report on Oregon's list, dated Dec 21, 2026",
+      "claim_id": "c015"
+    },
     {
       "value": "71,910",
       "label": "Washington residents affected",
