@@ -1,0 +1,119 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-freeway-japan-payroll-data-breach",
+  "title": "Freeway Japan payroll software data breach, Dec 2026",
+  "also_called": [
+    "the Freeway payroll breach",
+    "the フリーウェイ給与計算 leak"
+  ],
+  "subject": {
+    "name": "Freeway Japan",
+    "kind": "online-service",
+    "about": "Freeway Japan is a Japanese company that offers cloud software for small businesses and accounting firms, including payroll and customer management, with free plans.",
+    "about_url": "https://freeway-japan.com/"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "partly-back",
+    "claim_id": "c007"
+  },
+  "status": "monitoring",
+  "incident_date": "2026-12-20",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Freeway Japan, STANDS, Japan's Personal Information Protection Commission or anyone else named.",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "size": "Large",
+  "size_basis": "The company counts about 860,000 employee records in the payroll software and about 420,000 customer management records. Both counts include duplicates, so the number of people is not known.",
+  "who_is_affected": "Employees, family members and payees entered into Freeway's payroll software by a business, and people recorded in its customer management software. Freeway says employers, not the company, are to tell employees. Change reused passwords and watch for fake messages naming Freeway or a bank.",
+  "known": [
+    {
+      "text": "Freeway Japan says a third party got into the server that ran its payroll and customer management software.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "It says the information on that server was in a state where a third party could have obtained it.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Payroll software resumed on Dec 23, 2026; customer management was still suspended on Dec 31.",
+      "claim_id": "c007"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether any data was actually taken.",
+      "question_id": "q002"
+    },
+    {
+      "text": "How many different people are involved.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Who got in.",
+      "question_id": "q004"
+    }
+  ],
+  "figures": [
+    {
+      "value": "About 860,000",
+      "label": "Employee records",
+      "detail": "Payroll software; includes duplicates",
+      "claim_id": "c003"
+    },
+    {
+      "value": "About 420,000",
+      "label": "Customer management records",
+      "detail": "Includes duplicates",
+      "claim_id": "c004"
+    },
+    {
+      "value": "Dec 20–21",
+      "label": "Activity on the server",
+      "detail": "2026; start still being investigated",
+      "claim_id": "c001"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "group": "what",
+      "title": "What happened?"
+    },
+    {
+      "type": "claims",
+      "group": "data",
+      "title": "What information was on the server?"
+    },
+    {
+      "type": "claims",
+      "group": "users",
+      "title": "Which organisations use Freeway's software, and were they affected?"
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking"
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "lead_image": "fw-notice",
+  "images": [
+    {
+      "id": "fw-notice",
+      "file": "images/fw-notice.jpg",
+      "title": "Freeway Japan's notice",
+      "alt": "Freeway Japan's web page with its logo and a Japanese notice about possible leakage of information after unauthorised access.",
+      "caption": "Screenshot of Freeway Japan's notice, December 31, 2026",
+      "credit": "Freeway Japan, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "sha256": "f925b9761953baa5b9387ac49c1f091a69789f5548e6659a8e0ffeeb3cb35319",
+      "width": 1600,
+      "height": 800,
+      "source_id": "s001"
+    }
+  ]
+}
