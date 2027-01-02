@@ -1,0 +1,110 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-vivaticket-ticketing-cyberattack",
+  "title": "Vivaticket ticketing cyberattack, Spain, Dec 2026",
+  "also_called": [
+    "the VivaTicket incident"
+  ],
+  "subject": {
+    "name": "Vivaticket",
+    "kind": "online-service",
+    "about": "Vivaticket is a company that supplies ticketing systems to venues and event organisers, who use them to sell tickets and manage events.",
+    "about_url": "https://corporate.vivaticket.com/"
+  },
+  "incident_type": "attack",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c004"
+  },
+  "incident_date": "2026-12-31",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Vivaticket, FIBES, the Auditorio Alfredo Kraus and Teatro Pérez Galdós, Elche city council, Baskonia-Alavés, Diario de Avisos, TeleElx or anyone else named.",
+  "size": "Regional",
+  "size_basis": "Venues in several Spanish cities report problems through the same ticket supplier. The number of buyers affected has not been given.",
+  "who_is_affected": "People who bought or want to buy tickets through venues that use Vivaticket. Keep your proof of purchase, and do not follow links or give bank details in unexpected refund or cancellation messages.",
+  "known": [
+    {
+      "text": "Vivaticket told Seville’s FIBES venue it had suffered a computer attack.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Vivaticket says it found unauthorised operations in ticket transactions and refunds.",
+      "claim_id": "c002"
+    },
+    {
+      "text": "Some tickets for the Gran Teatro in Elche were refunded without being requested.",
+      "claim_id": "c003"
+    },
+    {
+      "text": "Online ticket sales for two Las Palmas theatres were unavailable.",
+      "claim_id": "c004"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether personal or bank data was taken.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Who carried out the attack.",
+      "question_id": "q005"
+    },
+    {
+      "text": "When ticket sales will be back.",
+      "question_id": "q006"
+    }
+  ],
+  "figures": [
+    {
+      "value": "Dec 31",
+      "label": "Attack detected",
+      "detail": "2026, in the morning",
+      "claim_id": "c002"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "group": "what",
+      "title": "What happened to tickets?"
+    },
+    {
+      "type": "claims",
+      "group": "cause",
+      "title": "Was data taken, and who did it?"
+    },
+    {
+      "type": "claims",
+      "group": "users",
+      "title": "Which organisations use Vivaticket, and were they affected?"
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking"
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "lead_image": "theatre",
+  "images": [
+    {
+      "id": "theatre",
+      "file": "images/theatre.jpg",
+      "title": "Teatro Pérez Galdós, Las Palmas",
+      "alt": "The lit stone front of a theatre at night, with arched doorways, tall windows and a street lamp.",
+      "caption": "Teatro Pérez Galdós in Las Palmas de Gran Canaria, a venue that says its ticket supplier Vivaticket is affected, photographed in 2020. Cropped.",
+      "credit": "Joergsam, CC BY-SA 4.0, via Wikimedia Commons (cropped)",
+      "rights": "licensed",
+      "sha256": "a089f362fb56f765242ecbd3afba7228dddea167784043e69a0e6b424863b5d8",
+      "width": 1420,
+      "height": 1060,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gran_Canaria_Teatro_Perez_Galdos_2020-3.jpg"
+    }
+  ]
+}
