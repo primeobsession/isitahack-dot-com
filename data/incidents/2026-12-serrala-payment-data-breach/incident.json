@@ -18,13 +18,13 @@
   "answer_group": "hack-stated",
   "status": "monitoring",
   "incident_date": "2026-12-23",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Serrala, Achmea, Zilveren Kruis, Centraal Beheer, FBTO, De Friesland, Menzis, DELA, or anyone else named.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Serrala, Achmea, Zilveren Kruis, Centraal Beheer, FBTO, De Friesland, Interpolis, Menzis, ONVZ, Kingpolis, DELA, Eneco, WoonEnergie or anyone else named.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "Several large Dutch insurers and the energy company Eneco, with more than 300,000 customers or customer contacts. Whether other Serrala customers are affected is not known.",
-  "who_is_affected": "Customers of Zilveren Kruis, Centraal Beheer, FBTO, De Friesland, Menzis, DELA, Eneco and WoonEnergie with payment pages or confirmations from Serrala. The organisations warn of phishing and say they are contacting or identifying those affected.",
+  "size_basis": "Several large Dutch insurers and the energy company Eneco, with more than 300,000 customers or customer contacts. No complete total has been published.",
+  "who_is_affected": "Some customers of Zilveren Kruis, Centraal Beheer, FBTO, De Friesland, Interpolis, Menzis, ONVZ, Kingpolis, DELA, Eneco and WoonEnergie who had payment pages or confirmations from Serrala. Watch for phishing.",
   "known": [
     {
       "text": "Serrala says it detected unauthorised access to certain Alevate Bill Pay payment pages.",
