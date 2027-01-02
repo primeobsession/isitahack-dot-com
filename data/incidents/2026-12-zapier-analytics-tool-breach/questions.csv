@@ -1,0 +1,7 @@
+question_id,kind,question_text,state,answer_text,label,claim_ids,rumor_type,what_would_settle_it,opened_at,answered_at
+q001,question,Was Zapier hacked?,answered,"Yes, by its own account: someone used a staff account to get into an internal analytics tool and query customer records and workflow settings between March 30 and July 27, 2026.",Confirmed,c001,,,2027-01-02T01:30:10-05:00,2027-01-02T01:30:10-05:00
+q002,question,Do Zapier users need to change passwords or keys?,answered,"Yes, for any password, key or token typed straight into a Zap step. Zapier says to replace it at the service that issued it.",Confirmed,c003,,,2027-01-02T01:30:10-05:00,2027-01-02T01:30:10-05:00
+q003,question,"Which organisations use Zapier, and were they affected?",answered,"Palo Alto Networks, Okta and Mercari appear in Zapier's own customer stories. No organisation has been found saying it was affected.",Reported,c007;c008;c009,,,2027-01-02T01:30:10-05:00,2027-01-02T01:30:10-05:00
+q004,question,How many customers are affected?,open,,,,,A figure from Zapier or a regulator filing.,2027-01-02T01:30:10-05:00,
+q005,question,"Who did it, and how?",open,,,,,"Zapier saying how the team member account was taken, or a named official or research finding.",2027-01-02T01:30:10-05:00,
+q006,question,Has any exposed credential been misused?,open,,,,,Zapier or an affected organisation saying whether a credential was used.,2027-01-02T01:30:10-05:00,
