@@ -23,7 +23,7 @@
   "verdict_approved_at": null,
   "size": "Regional",
   "size_basis": "A provincial government, whose IT systems hold information on Alberta's residents. The government estimated on Dec 19, 2026 that approximately 350,000 people could be affected, and says personal information, possibly including health care and social insurance numbers, was released online.",
-  "who_is_affected": "About 350,000 people could have had personal data exposed, including health care and social insurance numbers; a report says notices start in early January 2027. Student aid, land titles and vital statistics services were offline on Dec 23. The government never asks for a SIN by call, text or email.",
+  "who_is_affected": "About 350,000 people could have had personal data exposed, including health care and social insurance numbers; notices are to be mailed from January 2027. Student aid and land titles services were offline on Dec 23; some systems are since back.",
   "known": [
     {
       "text": "Alberta's government said on Dec 17, 2026 that an unauthorized party got into its systems and has released some data online.",
@@ -146,6 +146,6 @@
   ],
   "service": {
     "state": "partly-back",
-    "claim_id": "c017"
+    "claim_id": "c027"
   }
 }
