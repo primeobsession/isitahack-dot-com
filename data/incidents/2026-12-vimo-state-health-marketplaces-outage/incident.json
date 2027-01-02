@@ -43,7 +43,7 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "Nine states' sign-up sites went offline in the last week of enrollment for January coverage. Two say customers' data was accessed: 63,126 people in Illinois and about 41,000 in Nevada (preliminary). How many people could not enroll is not known.",
-  "who_is_affected": "People in Pennsylvania, Illinois, New Mexico, Minnesota, Nevada, New Jersey, Oregon, Virginia and Georgia who use their state marketplace. Some deadlines have moved. In Pennsylvania and Illinois, anything done on Dec 10, 2026 must be redone. HealthCare.gov is working, CMS says.",
+  "who_is_affected": "People who use state health marketplaces in Pennsylvania, Illinois, New Mexico, Minnesota, Nevada, New Jersey, Oregon, Virginia and Georgia. Jan 1 deadlines have passed. In Pennsylvania and Illinois, redo anything done on Dec 10, 2026. HealthCare.gov is working, CMS says.",
   "known": [
     {
       "text": "Vimo says consumer data was exposed in the Illinois and Nevada marketplaces.",
@@ -66,7 +66,7 @@
       "claim_id": "c008"
     },
     {
-      "text": "Pennsylvania and Georgia moved the deadline for Jan 1 coverage to Dec 22, 2026; Illinois and Nevada give Dec 31, and Nevada has extended open enrollment to Jan 31, 2027.",
+      "text": "Deadlines for Jan 1, 2027 coverage have passed. Open enrollment runs to Jan 15 in Illinois and Jan 31 in Nevada.",
       "claim_id": "c009"
     }
   ],
@@ -103,9 +103,9 @@
       "claim_id": "c001"
     },
     {
-      "value": "Dec 31",
-      "label": "Jan 1 coverage deadline",
-      "detail": "Illinois and Nevada; Dec 22 elsewhere has passed",
+      "value": "Jan 15",
+      "label": "Open enrollment ends in Illinois",
+      "detail": "2027; Nevada runs to Jan 31",
       "claim_id": "c009"
     }
   ],
