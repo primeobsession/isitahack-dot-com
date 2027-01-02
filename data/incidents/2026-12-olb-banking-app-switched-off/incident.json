@@ -13,7 +13,7 @@
     "about_url": "https://www.olb.de/ueber-uns"
   },
   "incident_type": "outage",
-  "answer_group": "no-sign-of-hack",
+  "answer_group": "hack-stated",
   "service": {
     "state": "down",
     "claim_id": "c001"
@@ -25,14 +25,26 @@
   "who_is_affected": "OLB customers who use the banking app. The bank is reported to say that cards, cash machines and online banking in a web browser still work. Do not follow links that offer to reactivate the app, and never give out passwords or TANs.",
   "known": [
     {
-      "text": "OLB's website says its app is temporarily unavailable because of a short-term measure.",
+      "text": "OLB says a cyberattack hit one of its outside service providers.",
+      "claim_id": "c007"
+    },
+    {
+      "text": "OLB switched its banking app off as a precaution on the evening of Dec 30, 2026.",
       "claim_id": "c001"
+    },
+    {
+      "text": "OLB says it expects the app back during Monday, Jan 4, 2027.",
+      "claim_id": "c009"
     }
   ],
   "not_known": [
     {
-      "text": "When the app will be back.",
-      "question_id": "q002"
+      "text": "Which provider was attacked, and how.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Whether any customer data was taken.",
+      "question_id": "q005"
     },
     {
       "text": "Whether anyone besides OLB will confirm that the bank had no security incident.",
@@ -73,7 +85,7 @@
       "file": "images/olb-notice.jpg",
       "title": "Screenshot of OLB's notice",
       "alt": "A notice in German headed Wichtiger Hinweis on OLB's website, saying the app is temporarily unavailable.",
-      "caption": "Screenshot of OLB's notice, Jan 2, 2027, with the page's photographs hidden.",
+      "caption": "Screenshot of OLB's first notice, taken early on Jan 2, 2027, before the bank replaced it; the page's photographs are hidden.",
       "credit": "OLB, screenshot by isitahack.com",
       "rights": "screenshot",
       "source_id": "s001",
