@@ -1,0 +1,97 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-gematik-internal-it-breach",
+  "title": "gematik internal IT breach, Germany, Dec 2026",
+  "also_called": [
+    "the gematik cyberattack",
+    "the gematik hack"
+  ],
+  "subject": {
+    "name": "gematik",
+    "kind": "health",
+    "about": "gematik develops and runs the telematics infrastructure, the digital network behind Germany's health care system.",
+    "about_url": "https://www.gematik.de/ueber-uns"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-24",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by gematik, medconweb, or anyone else named.",
+  "size": "Local",
+  "size_basis": "One organisation's internal systems. gematik says the national health network it runs is not affected.",
+  "who_is_affected": "Employees and partners of gematik whose business names and email addresses were viewed. gematik says it has informed them. Treat unexpected messages that claim to come from gematik with care.",
+  "known": [
+    {
+      "text": "gematik says there was unauthorised access to parts of its internal IT, detected on Dec 24, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "Names and email addresses of staff and partners were viewed, gematik says.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How the access happened and who was behind it.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Whether anyone besides gematik will confirm that the health network was not affected.",
+      "question_id": "q002"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened?",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was seen?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was the health network affected?",
+      "group": "reach",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What is not known?",
+      "group": "open",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "lead_image": "gematik-notice",
+  "images": [
+    {
+      "id": "gematik-notice",
+      "file": "images/gematik-notice.jpg",
+      "title": "Screenshot of gematik's notice",
+      "alt": "The top of gematik's website showing its notice dated Dec 30, 2026, headed with information on an internal security incident, in German.",
+      "caption": "Screenshot of gematik's notice, Dec 30, 2026 (cookie banner hidden)",
+      "credit": "gematik, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "a91bf605cd6e153507e19fcae4ff97992b3808108796b3579a2dbbb93e029bf7",
+      "width": 1600,
+      "height": 800
+    }
+  ]
+}
