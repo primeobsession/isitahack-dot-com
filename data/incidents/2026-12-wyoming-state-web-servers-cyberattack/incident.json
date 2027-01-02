@@ -31,8 +31,8 @@
   "incident_type": "attack",
   "answer_group": "hack-stated",
   "service": {
-    "state": "down",
-    "claim_id": "c020"
+    "state": "partly-back",
+    "claim_id": "c021"
   },
   "status": "monitoring",
   "incident_date": "2026-12-20",
@@ -42,7 +42,7 @@
   "verdict_approved_at": null,
   "size": "Regional",
   "size_basis": "Attacks on one state government that took many of its websites down and led to a state of emergency on Dec 28, 2026. The state has not said how many people are affected.",
-  "who_is_affected": "People using the governor's website, the Secretary of State's online services and several of the environmental agency's reporting services. The governor says some personal data was taken and affected people will be told. Be wary of unexpected requests for personal details.",
+  "who_is_affected": "People using the governor's website, some Secretary of State online services and other state websites and portals, which the state lists on its cyber incident page. The governor says some personal data was taken and affected people will be told. Be wary of unexpected requests for personal details.",
   "known": [
     {
       "text": "Wyoming says it detected unauthorized activity on a group of state web servers early on Sunday, Dec 20, 2026.",
@@ -51,6 +51,10 @@
     {
       "text": "The state took those servers offline, which made the governor's website and several Secretary of State online services unavailable.",
       "claim_id": "c003"
+    },
+    {
+      "text": "The state says three transportation and revenue applications were back online by Dec 30, 2026, while many other sites and portals were still offline on Jan 2, 2027.",
+      "claim_id": "c021"
     },
     {
       "text": "The governor said on Dec 28, 2026 that some personal information was taken in the attacks that began in early December.",
