@@ -34,11 +34,14 @@
   ],
   "not_known": [
     {
-      "text": "How the data was accessed, and whether someone broke in.",
+      "text": "How the data was accessed. The company has not said whether someone broke in.",
       "question_id": "q001"
     },
     {
       "text": "Who accessed it, and whether any of it has been misused."
+    },
+    {
+      "text": "Which people the company will notify. On Dec 31, 2026 it said it was still investigating."
     }
   ],
   "figures": [
