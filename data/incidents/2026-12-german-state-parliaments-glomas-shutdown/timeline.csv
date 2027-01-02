@@ -1,3 +1,4 @@
 event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
 t001,2026-12-31,,,stated,Tagesspiegel reports that Brandenburg's parliament has switched off some online services,c001,
 t002,2027-01-01T20:45:00+01:00,,,approximate,The documentation system and lobby register still cannot be reached,c002,
+t003,2027-01-02T11:15:00+01:00,,,approximate,The documentation system and lobby register still return an error,c002,
