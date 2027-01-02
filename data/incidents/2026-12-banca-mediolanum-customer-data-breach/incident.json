@@ -1,0 +1,74 @@
+{
+  "format_version": 1,
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "slug": "2026-12-banca-mediolanum-customer-data-breach",
+  "title": "Banca Mediolanum customer data breach, Dec 2026",
+  "also_called": [
+    "the Banca Mediolanum hack",
+    "the Mediolanum data theft"
+  ],
+  "subject": {
+    "name": "Banca Mediolanum",
+    "kind": "finance",
+    "about": "Banca Mediolanum is an Italian bank that is part of a banking, insurance and asset management group based in Basiglio, near Milan.",
+    "about_url": "https://en.wikipedia.org/wiki/Banca_Mediolanum"
+  },
+  "incident_type": "breach",
+  "answer_group": "hack-stated",
+  "incident_date": "2026-12-30",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by Banca Mediolanum, Banca Ifis, Criptovaluta.it, BusinessOnline, or anyone else named.",
+  "size": "Large",
+  "size_basis": "A national Italian bank says customer data was acquired. How many customers are affected has not been made public.",
+  "who_is_affected": "Banca Mediolanum customers who received the bank's message. The bank warns that contact details could be used for phishing or identity theft, and says it never asks for passwords or codes.",
+  "known": [
+    {
+      "text": "The bank says it detected unauthorised access to one of its systems on December 30, 2026.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The bank says some customer data, including identity and contact details, was acquired.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "How many customers are affected.",
+      "question_id": "q003"
+    },
+    {
+      "text": "How the access happened and who was behind it.",
+      "question_id": "q004"
+    },
+    {
+      "text": "Whether anyone besides the bank will confirm that passwords and account data were not reached.",
+      "question_id": "q002"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened at Banca Mediolanum?",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "What data was taken, and are accounts safe?",
+      "group": "data",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "no_photo": "Looked on Wikimedia Commons on January 2, 2027, for the bank's offices; Commons refused the searches as too frequent. The bank's website refused automated requests, and no public notice from it was found."
+}
