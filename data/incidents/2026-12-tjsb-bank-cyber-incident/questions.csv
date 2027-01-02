@@ -1,0 +1,5 @@
+question_id,kind,question_text,state,answer_text,label,claim_ids,rumor_type,what_would_settle_it,opened_at,answered_at
+q001,question,Was TJSB Bank hacked?,answered,"Not known. The bank says it faced a cyber incident and spotted an attempted attack, and it switched off online and mobile banking. It has not said that anyone got into its systems. It says no money was lost.",Not established,c001;c004;c003,,The bank or an official body saying whether anyone got into the systems.,2027-01-02T09:33:12-05:00,2027-01-02T09:33:12-05:00
+q002,question,Was any money taken from TJSB Bank accounts?,answered,"No, according to the bank: it says neither it nor any customer has lost money. Nobody outside the bank has said the same.",Reported,c003,,,2027-01-02T09:33:12-05:00,2027-01-02T09:33:12-05:00
+q003,question,When will TJSB internet and mobile banking be back?,open,,,,,A restoration date or notice from the bank.,2027-01-02T09:33:12-05:00,
+q004,question,Who tried to attack TJSB Bank?,open,,,,,"A statement from the bank, the police or India's cyber security agency.",2027-01-02T09:33:12-05:00,

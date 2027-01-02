@@ -1,0 +1,106 @@
+{
+  "format_version": 1,
+  "slug": "2026-12-tjsb-bank-cyber-incident",
+  "title": "TJSB Sahakari Bank cyber incident, Dec 2026",
+  "also_called": [
+    "the TJSB Bank cyber attack",
+    "the TJSB net banking suspension"
+  ],
+  "subject": {
+    "name": "TJSB Bank",
+    "kind": "finance",
+    "about": "TJSB Sahakari Bank is a multi-state co-operative bank in India, based in Thane and operating since 1972. Its customers use it for accounts, loans, payments and online banking.",
+    "about_url": "https://www.tjsb.bank.in/about_us"
+  },
+  "incident_type": "attack",
+  "answer_group": "unclear",
+  "service": {
+    "state": "down",
+    "claim_id": "c002"
+  },
+  "incident_date": "2026-12-31",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by TJSB Sahakari Bank, the Reserve Bank of India, ETV Bharat, Indian Cooperative, or anyone else named.",
+  "size": "Regional",
+  "size_basis": "One co-operative bank. Its online and mobile banking and NEFT and RTGS transfers were switched off. The bank gives no number of customers affected.",
+  "who_is_affected": "TJSB customers who bank online or by app, or send NEFT or RTGS transfers. The bank says branch services are available in normal business hours, so use a branch for anything urgent.",
+  "known": [
+    {
+      "text": "The bank says it faced a cyber incident on its banking systems and identified an attempted attack.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "NEFT, RTGS, internet banking and mobile banking were suspended.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether anyone got into the bank's systems or saw customer data."
+    },
+    {
+      "text": "When the suspended services will return.",
+      "question_id": "q003"
+    },
+    {
+      "text": "Who was behind the attempt.",
+      "question_id": "q004"
+    }
+  ],
+  "figures": [
+    {
+      "value": "4",
+      "label": "Services suspended",
+      "detail": "NEFT, RTGS, internet banking and mobile banking",
+      "claim_id": "c002"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What happened at TJSB Bank?",
+      "group": "incident",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Was money or data taken?",
+      "group": "impact",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Which services are off?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline of the incident"
+    }
+  ],
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "lead_image": "tjsb-notice",
+  "images": [
+    {
+      "title": "TJSB notice",
+      "alt": "TJSB Sahakari Bank's notice to account holders, saying it faced a cyber incident, identified an attempted attack and will restore NEFT, RTGS, internet and mobile banking after a security review.",
+      "caption": "The notice TJSB Sahakari Bank put on its home page, seen Jan 2, 2027",
+      "credit": "TJSB Sahakari Bank, copy saved by isitahack.com",
+      "id": "tjsb-notice",
+      "file": "images/tjsb-notice.jpg",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "width": 1600,
+      "height": 1014,
+      "sha256": "1a6e6ea87199c6c450dff6e08a238eed86c97a08bd49e22f33218a919c47dc19"
+    }
+  ]
+}
