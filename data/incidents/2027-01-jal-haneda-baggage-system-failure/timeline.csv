@@ -1,0 +1,4 @@
+event_id,event_time,event_end_time,time_text,time_basis,event_text,claim_id,notes
+t001,2027-01-02T08:00:00+09:00,,About 8am JST,approximate,The baggage handling system at Haneda begins to fail,c005,
+t002,2027-01-02T14:15:00+09:00,,By 2:15pm JST,approximate,JAL says the system is restored,c003,
+t003,2027-01-02T15:00:00+09:00,,,stated,JAL counts 12 cancelled and 29 delayed flights,c004,
