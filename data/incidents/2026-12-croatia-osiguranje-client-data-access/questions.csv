@@ -1,0 +1,5 @@
+question_id,kind,question_text,state,answer_text,label,claim_ids,rumor_type,what_would_settle_it,opened_at,answered_at
+q001,question,Was Croatia osiguranje hacked?,answered,"Yes, by its own account: there was unauthorised access to part of its information systems, and clients' names and OIB numbers may have been exposed. How many clients, and who did it, are not known.",Confirmed,c001;c002;c005,,,2027-01-01T23:36:35-05:00,2027-01-01T23:36:35-05:00
+q002,question,Was client data taken?,open,,,,,A finding from the insurer or a regulator saying whether data was copied out.,2027-01-01T23:36:35-05:00,
+q003,question,How many clients are affected?,open,,,,,A number from the insurer or the data protection agency.,2027-01-01T23:36:35-05:00,
+q004,rumor,Is this linked to the incidents at Croatian banks and shops?,answered,"Nobody has shown this. The other incidents came in the same weeks, but nothing public says the same attacker was behind them.",Not established,c006,other,"A finding from the police, the national cyber security centre or the companies connecting them or ruling it out.",2027-01-01T23:36:35-05:00,2027-01-01T23:36:35-05:00
