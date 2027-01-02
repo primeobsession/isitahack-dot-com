@@ -1,0 +1,93 @@
+{
+  "format_version": 1,
+  "status": "monitoring",
+  "main_question_id": "q001",
+  "verdict": null,
+  "verdict_approved_at": null,
+  "slug": "2027-01-mijn-dak-woningnet-cyberattacks",
+  "title": "Mijn DAK (WoningNet) housing website cyberattacks, Jan 2027",
+  "also_called": [
+    "the WoningNet cyberattack",
+    "the Mijn DAK outage"
+  ],
+  "subject": {
+    "name": "Mijn DAK",
+    "kind": "online-service",
+    "about": "DĀK, formerly known as WoningNet, is a website where people in the Netherlands search for and respond to rental homes, including social housing. WoningNet runs it for housing corporations and municipalities.",
+    "about_url": "https://www.woningnet.nl/"
+  },
+  "incident_type": "outage",
+  "answer_group": "hack-stated",
+  "service": {
+    "state": "down",
+    "claim_id": "c002"
+  },
+  "incident_date": "2027-01-01",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by WoningNet, Mijn DAK, AT5, RTV Utrecht, Omroep Zout, Rabobank, NIBC, or anyone else named.",
+  "size": "Regional",
+  "size_basis": "The website serves people looking for rental homes in several Dutch regions, among them Utrecht, Amersfoort and Amsterdam.",
+  "who_is_affected": "People looking for a rental home through Mijn DAK, who could not respond to listings while the website was offline.",
+  "known": [
+    {
+      "text": "The organisation says it took the website offline as a precaution after suspicious activity and multiple cyberattacks.",
+      "claim_id": "c001"
+    },
+    {
+      "text": "The website showed only an offline notice on January 2, 2027.",
+      "claim_id": "c002"
+    }
+  ],
+  "not_known": [
+    {
+      "text": "Whether anyone got into its systems or whether personal data was taken.",
+      "question_id": "q003"
+    },
+    {
+      "text": "When the website will be back.",
+      "question_id": "q002"
+    },
+    {
+      "text": "Who was behind the attacks.",
+      "question_id": "q004"
+    }
+  ],
+  "sections": [
+    {
+      "type": "claims",
+      "title": "What does Mijn DAK say happened?",
+      "group": "hack",
+      "open": true
+    },
+    {
+      "type": "claims",
+      "title": "Is it back, and who is affected?",
+      "group": "service",
+      "open": true
+    },
+    {
+      "type": "questions",
+      "title": "Questions people are asking",
+      "open": true
+    },
+    {
+      "type": "timeline",
+      "title": "Timeline"
+    }
+  ],
+  "lead_image": "mijn-dak-notice",
+  "images": [
+    {
+      "id": "mijn-dak-notice",
+      "file": "images/mijn-dak-notice.jpg",
+      "title": "Screenshot of the Mijn DAK offline notice",
+      "alt": "A notice in Dutch saying the website is temporarily offline as a precaution after suspicious activity and multiple cyberattacks.",
+      "caption": "Screenshot of Mijn DAK's notice, January 2, 2027",
+      "credit": "Mijn DAK, screenshot by isitahack.com",
+      "rights": "screenshot",
+      "source_id": "s001",
+      "sha256": "4e5391979cd91c57d379a3f1b424d71e2f38bfcb3a180f2cf69bb06d086de281",
+      "width": 1600,
+      "height": 800
+    }
+  ]
+}
