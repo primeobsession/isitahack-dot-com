@@ -17,7 +17,7 @@
   "answer_group": "hack-stated",
   "service": {
     "state": "partly-back",
-    "claim_id": "c041"
+    "claim_id": "c048"
   },
   "status": "monitoring",
   "incident_date": "2026-12-04",
@@ -27,7 +27,7 @@
   "verdict_approved_at": null,
   "size": "Large",
   "size_basis": "Woolworths is Australia's largest supermarket group, and the database that was accessed holds about 14 million Australian member and customer records. Woolworths has not yet said how many of those people were affected.",
-  "who_is_affected": "Woolworths customers in Australia and New Zealand. Since Dec 8, 2026 online shopping and the Rewards app and website are shut at Woolworths, BIG W and Milkrun; stores are open, and Rewards dollars and group gift cards work there. Stock is short in some stores. Beware scams.",
+  "who_is_affected": "Woolworths customers in Australia and New Zealand. Online shopping was shut on Dec 8, 2026. On Dec 31 Woolworths said its website can be browsed again and that it expects Australian online shopping back before the end of January 2027. Stores are open. Beware scams.",
   "known": [
     {
       "text": "Woolworths says cyber criminals got unauthorised access to its customer database.",
@@ -42,16 +42,16 @@
       "claim_id": "c002"
     },
     {
-      "text": "Woolworths says the data accessed included names, dates of birth, addresses, emails, phone numbers and Everyday Rewards card numbers.",
-      "claim_id": "c003"
-    },
-    {
-      "text": "Woolworths shut online shopping and Everyday Rewards on Dec 8, 2026; Rewards dollars work in store again from Dec 12.",
-      "claim_id": "c021"
-    },
-    {
       "text": "Woolworths says New Zealand customers' personal information may also have been accessed.",
       "claim_id": "c043"
+    },
+    {
+      "text": "Woolworths shut online shopping and Everyday Rewards on Dec 8, 2026, and expects Australian online shopping back before the end of January 2027.",
+      "claim_id": "c048"
+    },
+    {
+      "text": "Woolworths says about $1.0 billion in sales was lost from Dec 8 to Dec 30, 2026.",
+      "claim_id": "c047"
     }
   ],
   "not_known": [
@@ -72,7 +72,7 @@
       "text": "Whether anyone outside Woolworths has checked its statement that card details, bank details and passwords were not affected."
     },
     {
-      "text": "When exactly online shopping and the Rewards app and website will be back, and how long store shortages will last; Woolworths says not before the new year and gives no date."
+      "text": "The exact day online shopping will be back, and when the Everyday Rewards app will return."
     }
   ],
   "figures": [
@@ -83,16 +83,16 @@
       "claim_id": "c002"
     },
     {
-      "value": "Offline",
-      "label": "Online shopping, since Dec 8",
-      "detail": "Woolworths, BIG W and Milkrun; not before the new year, it said on Dec 18",
-      "claim_id": "c041"
+      "value": "End of January",
+      "label": "Online shopping expected back",
+      "detail": "Australia; the website can be browsed again since Dec 31, 2026",
+      "claim_id": "c048"
     },
     {
-      "value": "$180 million",
-      "label": "Sales lost, Dec 8 to Dec 13",
-      "detail": "About $140 million of it in Australian Food, Woolworths says",
-      "claim_id": "c035"
+      "value": "$1.0 billion",
+      "label": "Sales lost, Dec 8 to Dec 30",
+      "detail": "About $860 million of it in Australian Food, Woolworths says",
+      "claim_id": "c047"
     }
   ],
   "sections": [
