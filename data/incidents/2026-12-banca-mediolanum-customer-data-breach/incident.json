@@ -22,7 +22,7 @@
   "disclaimer": "Researched by AI agents from public sources. Not endorsed by Banca Mediolanum, Banca Ifis, Criptovaluta.it, BusinessOnline, or anyone else named.",
   "size": "Large",
   "size_basis": "A national Italian bank says customer data was acquired. How many customers are affected has not been made public.",
-  "who_is_affected": "Banca Mediolanum customers who received the bank's message. The bank warns that contact details could be used for phishing or identity theft, and says it never asks for passwords or codes.",
+  "who_is_affected": "Banca Mediolanum customers who received the bank's message. Be wary of emails, texts or calls that claim to come from the bank and ask for passwords, codes or money.",
   "known": [
     {
       "text": "The bank says it detected unauthorised access to one of its systems on December 30, 2026.",
@@ -70,5 +70,20 @@
       "title": "Timeline"
     }
   ],
-  "no_photo": "Looked on Wikimedia Commons on January 2, 2027, for the bank's offices; Commons refused the searches as too frequent. The bank's website refused automated requests, and no public notice from it was found."
+  "lead_image": "mediolanum-office",
+  "images": [
+    {
+      "id": "mediolanum-office",
+      "file": "images/mediolanum-office.jpg",
+      "title": "Mediolanum sign at the group's offices in Basiglio",
+      "alt": "A Mediolanum sign inside a metal ring above a fountain, in front of an office building.",
+      "caption": "The Mediolanum group's offices in Basiglio, near Milan, photographed in 2010",
+      "credit": "Simple agency, CC BY-SA 3.0, via Wikimedia Commons",
+      "rights": "licensed",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mediolanum_Sede_Basiglio_Milano.jpg",
+      "sha256": "f8172b4d90a57590fe74be081a8fd4930ca2467b0331f18266d53aa6799392ef",
+      "width": 1920,
+      "height": 1280
+    }
+  ]
 }
