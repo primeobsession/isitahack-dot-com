@@ -16,17 +16,21 @@
   "lead_image": "notice",
   "status": "monitoring",
   "incident_date": "2026-12-20",
-  "disclaimer": "Researched by AI agents from public sources. Not endorsed by TalentX, Hitachi, Mitsui Sumitomo Insurance, MS&AD, Chubu Electric Power, Persol Career, Members, Sony, Honda or Nikkei.",
+  "disclaimer": "Researched by AI agents from public sources. Not endorsed by TalentX, Hitachi, Mitsui Sumitomo Insurance, MS&AD, Chubu Electric Power, Persol Career, Members, Sony, Honda, Nichii Gakkan, Nichii Care Palace, Astemo, Aioi Nissay Dowa, NS Solutions, Tokyu Community or Nikkei.",
   "main_question_id": "q001",
   "verdict": null,
   "verdict_approved_at": null,
   "size": "Large",
-  "size_basis": "Five employers' own notices add up to more than 30,000 records, and a newspaper reports that up to 88,202 Sony applicants may also be affected. The counts are not de-duplicated and no total for the whole service has been found.",
+  "size_basis": "Twelve employers' own notices add up to more than 90,000 records, and a newspaper reports that up to 88,202 Sony applicants may also be affected. The counts mix people and records, include maximums, are not de-duplicated, and no total for the whole service has been found.",
   "who_is_affected": "Applicants and others registered with employers that used MyTalent CRM, including some former staff. Employers say they are contacting them. Be wary of emails, texts or calls claiming to be from an employer or recruiter, and do not enter passwords or card details through their links.",
   "known": [
     {
-      "text": "Companies that used MyTalent CRM say an outside party got into it on December 20 and information on their candidates was leaked.",
+      "text": "TalentX and employers that used MyTalent CRM say an outside party got into it on December 20 and information on job candidates was leaked.",
       "claim_id": "c001"
+    },
+    {
+      "text": "Nichii Gakkan says 47,733 records were leaked, the largest count in the employers' notices read so far.",
+      "claim_id": "c018"
     },
     {
       "text": "Mitsui Sumitomo Insurance says up to 21,159 candidate records were leaked.",
@@ -65,6 +69,11 @@
       "value": "21,159",
       "label": "Records at most, Mitsui Sumitomo",
       "claim_id": "c011"
+    },
+    {
+      "value": "47,733",
+      "label": "Records, Nichii Gakkan's count",
+      "claim_id": "c018"
     }
   ],
   "images": [
